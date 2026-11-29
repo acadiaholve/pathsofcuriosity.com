@@ -948,8 +948,8 @@
     <div class="res-tabs" role="tablist" aria-label="Choose a quarter">
       <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q1" data-quarter="q1" type="button">Quarter 1<span class="res-tab-sub">AI in Healthcare</span></button>
       <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q2" data-quarter="q2" type="button">Quarter 2<span class="res-tab-sub">Power &amp; Law</span></button>
-      <button class="res-tab active" role="tab" aria-selected="true" aria-controls="res-q3" data-quarter="q3" type="button">Quarter 3<span class="res-tab-sub">Data &amp; Behavior</span></button>
-      <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q4" data-quarter="q4" type="button">Quarter 4<span class="res-tab-sub">Engineering &amp; Discovery</span></button>
+      <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q3" data-quarter="q3" type="button">Quarter 3<span class="res-tab-sub">Data &amp; Behavior</span></button>
+      <button class="res-tab active" role="tab" aria-selected="true" aria-controls="res-q4" data-quarter="q4" type="button">Quarter 4<span class="res-tab-sub">Engineering &amp; Discovery</span></button>
     </div>
 
     <!-- ── Q1 · AI in Healthcare ── -->
@@ -1025,7 +1025,7 @@
     </div>
 
     <!-- ── Q3 · Data & Behavior ── -->
-    <div class="res-panel active" id="res-q3" role="tabpanel" aria-label="Quarter 3 resources">
+    <div class="res-panel" id="res-q3" role="tabpanel" aria-label="Quarter 3 resources">
       <div class="resources-grid">
         <div class="resource-card">
           <div class="resource-icon">🗺️</div>
@@ -1062,7 +1062,7 @@
 
 
     <!-- ── Q4 · Engineering, Science & Discovery (resources not made yet) ── -->
-    <div class="res-panel" id="res-q4" role="tabpanel" aria-label="Quarter 4 resources">
+    <div class="res-panel active" id="res-q4" role="tabpanel" aria-label="Quarter 4 resources">
       <div class="resources-grid">
         <div class="resource-card">
           <div class="resource-icon">🗺️</div>
@@ -1360,5 +1360,5 @@
   }
 
   // Open Q2 by default since it's now airing
-  window.addEventListener('load', function() { toggleAccordion('acc-q3'); });
+  window.addEventListener('load', function() { toggleAccordion('acc-q4'); });
 </script>
