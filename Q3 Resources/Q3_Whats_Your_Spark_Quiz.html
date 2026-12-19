@@ -4,8 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>What's Your Spark? | Paths of Curiosity in an AI World</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../fonts/fonts.css"/>
   <style>
     :root {
       --teal: #255ff1;
@@ -24,7 +23,7 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'DM Sans', Arial, sans-serif;
       background: #07090f;
       color: var(--white);
       min-height: 100vh;
@@ -49,7 +48,7 @@
     }
 
     .eyebrow {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 600;
       letter-spacing: 0.15em;
       color: var(--teal-light);
@@ -58,7 +57,7 @@
     }
 
     .header h1 {
-      font-family: 'DM Serif Display', serif;
+      font-family: 'DM Serif Display', Georgia, serif;
       font-size: 38px;
       line-height: 1.1;
       color: var(--white);
@@ -71,7 +70,7 @@
     }
 
     .subtitle {
-      font-size: 13px;
+      font-size: 14px;
       color: var(--gray);
       font-weight: 400;
     }
@@ -85,7 +84,7 @@
       display: inline-block;
       background: var(--teal);
       color: white;
-      font-size: 10px;
+      font-size: 12px;
       font-weight: 600;
       letter-spacing: 0.1em;
       text-transform: uppercase;
@@ -110,7 +109,7 @@
     }
 
     .intro-box p {
-      font-size: 13px;
+      font-size: 14px;
       line-height: 1.75;
       color: var(--white);
     }
@@ -158,7 +157,7 @@
     }
 
     .question-text {
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 600;
       color: white;
       line-height: 1.4;
@@ -195,7 +194,7 @@
     }
 
     .option-label {
-      font-size: 12.5px;
+      font-size: 14px;
       line-height: 1.5;
       color: var(--white);
       cursor: pointer;
@@ -203,7 +202,7 @@
 
     /* RESULTS SECTION */
     .section-title {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.13em;
       text-transform: uppercase;
@@ -247,7 +246,7 @@
     }
 
     .spark-subtitle {
-      font-size: 10px;
+      font-size: 12px;
       color: rgba(255,255,255,0.85);
       margin-top: 1px;
     }
@@ -258,7 +257,7 @@
     }
 
     .spark-card-body p {
-      font-size: 11.5px;
+      font-size: 12px;
       line-height: 1.6;
       color: var(--white);
       margin-bottom: 8px;
@@ -272,7 +271,7 @@
     }
 
     .cluster-pill {
-      font-size: 10px;
+      font-size: 12px;
       font-weight: 600;
       padding: 3px 8px;
       border-radius: 20px;
@@ -288,7 +287,7 @@
     }
 
     .start-action {
-      font-size: 11px;
+      font-size: 12px;
       color: var(--gray);
       font-style: italic;
       border-top: 1px solid #1a2a6a;
@@ -311,7 +310,7 @@
     }
 
     .score-title {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
@@ -338,18 +337,18 @@
     .score-col.teal-light-top { border-top-color: var(--teal-light); }
 
     .score-letter {
-      font-family: 'DM Serif Display', serif;
+      font-family: 'DM Serif Display', Georgia, serif;
       font-size: 22px;
       color: var(--white);
       display: block;
       margin-bottom: 3px;
     }
 
-    .score-label { font-size: 10px; color: var(--gray); line-height: 1.4; }
+    .score-label { font-size: 12px; color: var(--gray); line-height: 1.4; }
 
     .score-tally {
       display: block;
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
       color: var(--teal);
       margin-top: 4px;
@@ -368,7 +367,7 @@
     }
 
     .series-note-title {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
@@ -387,7 +386,7 @@
     .series-tag {
       background: var(--teal);
       color: white;
-      font-size: 9px;
+      font-size: 12px;
       font-weight: 700;
       padding: 2px 7px;
       border-radius: 2px;
@@ -399,7 +398,7 @@
     .series-tag.coming { background: var(--gold); color: #07090f; }
 
     .series-desc { color: var(--white); font-weight: 500; }
-    .series-sub { color: var(--gray); font-size: 11px; }
+    .series-sub { color: var(--gray); font-size: 12px; }
 
     /* FOOTER */
     .footer {
@@ -412,10 +411,10 @@
       margin-top: 28px;
     }
 
-    .footer-left p { font-size: 11px; color: var(--gray); line-height: 1.6; }
+    .footer-left p { font-size: 12px; color: var(--gray); line-height: 1.6; }
     .footer-right { text-align: right; }
     .footer-right .site { font-size: 12px; font-weight: 600; color: var(--teal-light); display: block; }
-    .footer-right .tagline { font-size: 10px; color: var(--gray); }
+    .footer-right .tagline { font-size: 12px; color: var(--gray); }
 
     /* INTERACTIVE RESULTS (web only) */
     .result-reveal {
@@ -434,14 +433,14 @@
     }
 
     .result-reveal h3 {
-      font-family: 'DM Serif Display', serif;
+      font-family: 'DM Serif Display', Georgia, serif;
       font-size: 22px;
       color: var(--teal-light);
       margin-bottom: 6px;
     }
 
     .result-reveal p {
-      font-size: 13px;
+      font-size: 14px;
       line-height: 1.7;
       color: var(--white);
       margin-bottom: 10px;
@@ -451,7 +450,7 @@
       display: inline-block;
       background: var(--teal);
       color: white;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'DM Sans', Arial, sans-serif;
       font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.08em;
@@ -493,8 +492,8 @@
       border: none;
       border-radius: 4px;
       padding: 7px 16px;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 11px;
+      font-family: 'DM Sans', Arial, sans-serif;
+      font-size: 12px;
       font-weight: 700;
       cursor: pointer;
       white-space: nowrap;
@@ -618,14 +617,46 @@
       .question-block { break-inside: avoid; }
       .spark-card { break-inside: avoid; }
     }
-  </style>
+  
+  /* Accessibility pass (Dec 2026): readable sizes, focus, motion, links */
+  a { text-decoration: underline; text-underline-offset: 2px; }
+  :focus-visible { outline: 3px solid #e8b84b !important; outline-offset: 2px; }
+  .option:focus-within { outline: 3px solid #e8b84b; outline-offset: -3px; }
+  .opt-letter { font-weight: 700; margin-right: 4px; }
+  .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .cluster-subtitle, .spark-subtitle { color: #ffffff !important; }
+  .spark-card-header.gold .spark-title, .spark-card-header.gold .spark-subtitle, .spark-card-header.teal-light .spark-title, .spark-card-header.teal-light .spark-subtitle { color: #07090f !important; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+  /* Ink saver: solid color blocks print as white with a thin colored outline */
+  @media print {
+    .podcast-badge, .series-tag { background: white !important; color: #255ff1 !important; border: 1.5px solid #255ff1 !important; }
+    .series-tag.coming { background: white !important; color: #8a6514 !important; border-color: #b8882a !important; }
+    .cluster-header, .cluster-full .cluster-header, .question-header,
+    .spark-card-header.teal, .spark-card-header.gold, .spark-card-header.dark, .spark-card-header.teal-light {
+      background: white !important; border-bottom: 2px solid #255ff1 !important;
+    }
+    .spark-card-header.gold { border-bottom-color: #b8882a !important; }
+    .cluster-title, .question-text, .spark-title { color: #07090f !important; }
+    .cluster-subtitle, .spark-subtitle { color: #444 !important; }
+    .cluster-number, .q-number { background: white !important; color: #255ff1 !important; border: 1.5px solid #255ff1 !important; }
+    .cluster-body, .cluster-full .cluster-body, .options-grid, .spark-card-body,
+    .intro-box, .path-section, .series-note, .score-box { background: white !important; }
+    .guest-dot, .guest-tag { background: white !important; color: #07090f !important; border: 1.5px solid #b8882a !important; }
+    .role-tag, .role-tag.skills, .role-tag.spark, .cluster-pill, .cluster-pill.gold { background: white !important; border: 1px solid currentColor !important; }
+  }
+
+  @media print {
+    .score-title, .score-tally.gold, .instructions { color: #8a6514 !important; }
+  }
+</style>
 </head>
 <body>
-<div class="page">
+<main class="page">
 
   <!-- PRINT NOTICE -->
   <div class="print-notice">
-    <div class="print-notice-text">🖨️ <strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
+    <div class="print-notice-text"><span aria-hidden="true">🖨️</span> <strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
     <button class="print-btn" onclick="window.print()">Print this page</button>
   </div>
 
@@ -650,121 +681,121 @@
   <div class="instructions">→ Circle or check one answer per question. Count your letters at the end.</div>
 
   <!-- QUESTIONS -->
-  <div class="question-block">
+  <div class="question-block" role="radiogroup" aria-labelledby="qt1">
     <div class="question-header">
       <div class="q-number">1</div>
-      <div class="question-text">It's a free Saturday and you can learn anything. What sounds most appealing?</div>
+      <div class="question-text" id="qt1">It's a free Saturday and you can learn anything. What sounds most appealing?</div>
     </div>
     <div class="options-grid">
-      <label class="option"><input type="radio" name="q1" value="A"><span class="option-label">Watching how people behave somewhere busy, like a cafeteria or a bus stop, and figuring out why</span></label>
-      <label class="option"><input type="radio" name="q1" value="B"><span class="option-label">Running a small experiment, like testing two versions of a poster to see which gets more attention</span></label>
-      <label class="option"><input type="radio" name="q1" value="C"><span class="option-label">Reading about how companies use people's personal data and whether it's fair</span></label>
-      <label class="option"><input type="radio" name="q1" value="D"><span class="option-label">Making a video or write-up that explains a surprising finding to your friends</span></label>
+      <label class="option"><input type="radio" name="q1" value="A"><span class="option-label"><span class="opt-letter">A.</span> Watching how people behave somewhere busy, like a cafeteria or a bus stop, and figuring out why</span></label>
+      <label class="option"><input type="radio" name="q1" value="B"><span class="option-label"><span class="opt-letter">B.</span> Running a small experiment, like testing two versions of a poster to see which gets more attention</span></label>
+      <label class="option"><input type="radio" name="q1" value="C"><span class="option-label"><span class="opt-letter">C.</span> Reading about how companies use people's personal data and whether it's fair</span></label>
+      <label class="option"><input type="radio" name="q1" value="D"><span class="option-label"><span class="opt-letter">D.</span> Making a video or write-up that explains a surprising finding to your friends</span></label>
     </div>
   </div>
 
-  <div class="question-block">
+  <div class="question-block" role="radiogroup" aria-labelledby="qt2">
     <div class="question-header">
       <div class="q-number">2</div>
-      <div class="question-text">Your school app starts showing every student a "recommended" schedule based on their data. What's your first reaction?</div>
+      <div class="question-text" id="qt2">Your school app starts showing every student a "recommended" schedule based on their data. What's your first reaction?</div>
     </div>
     <div class="options-grid">
-      <label class="option"><input type="radio" name="q2" value="A"><span class="option-label">I wonder how students would actually respond: would they follow it or ignore it?</span></label>
-      <label class="option"><input type="radio" name="q2" value="B"><span class="option-label">I want to see whether it actually improves anything, or if it just looks smart</span></label>
-      <label class="option"><input type="radio" name="q2" value="C"><span class="option-label">I'm worried about who sees the data and who benefits from it</span></label>
-      <label class="option"><input type="radio" name="q2" value="D"><span class="option-label">I'd want to explain to students what the app does and doesn't know about them</span></label>
+      <label class="option"><input type="radio" name="q2" value="A"><span class="option-label"><span class="opt-letter">A.</span> I wonder how students would actually respond: would they follow it or ignore it?</span></label>
+      <label class="option"><input type="radio" name="q2" value="B"><span class="option-label"><span class="opt-letter">B.</span> I want to see whether it actually improves anything, or if it just looks smart</span></label>
+      <label class="option"><input type="radio" name="q2" value="C"><span class="option-label"><span class="opt-letter">C.</span> I'm worried about who sees the data and who benefits from it</span></label>
+      <label class="option"><input type="radio" name="q2" value="D"><span class="option-label"><span class="opt-letter">D.</span> I'd want to explain to students what the app does and doesn't know about them</span></label>
     </div>
   </div>
 
-  <div class="question-block">
+  <div class="question-block" role="radiogroup" aria-labelledby="qt3">
     <div class="question-header">
       <div class="q-number">3</div>
-      <div class="question-text">A bank's AI denies someone a loan, and the applicant says it's unfair. What do you most want to know?</div>
+      <div class="question-text" id="qt3">A bank's AI denies someone a loan, and the applicant says it's unfair. What do you most want to know?</div>
     </div>
     <div class="options-grid">
-      <label class="option"><input type="radio" name="q3" value="A"><span class="option-label">What the applicant went through and how they understood the decision</span></label>
-      <label class="option"><input type="radio" name="q3" value="B"><span class="option-label">What data the model learned from and how often it gets things wrong</span></label>
-      <label class="option"><input type="radio" name="q3" value="C"><span class="option-label">Whether the data reflects old biases, and who is accountable</span></label>
-      <label class="option"><input type="radio" name="q3" value="D"><span class="option-label">How the bank explained the decision, and whether the explanation was clear</span></label>
+      <label class="option"><input type="radio" name="q3" value="A"><span class="option-label"><span class="opt-letter">A.</span> What the applicant went through and how they understood the decision</span></label>
+      <label class="option"><input type="radio" name="q3" value="B"><span class="option-label"><span class="opt-letter">B.</span> What data the model learned from and how often it gets things wrong</span></label>
+      <label class="option"><input type="radio" name="q3" value="C"><span class="option-label"><span class="opt-letter">C.</span> Whether the data reflects old biases, and who is accountable</span></label>
+      <label class="option"><input type="radio" name="q3" value="D"><span class="option-label"><span class="opt-letter">D.</span> How the bank explained the decision, and whether the explanation was clear</span></label>
     </div>
   </div>
 
-  <div class="question-block">
+  <div class="question-block" role="radiogroup" aria-labelledby="qt4">
     <div class="question-header">
       <div class="q-number">4</div>
-      <div class="question-text">Which school project sounds most like something you'd be proud of?</div>
+      <div class="question-text" id="qt4">Which school project sounds most like something you'd be proud of?</div>
     </div>
     <div class="options-grid">
-      <label class="option"><input type="radio" name="q4" value="A"><span class="option-label">Interviewing and observing people to understand how they really use an app</span></label>
-      <label class="option"><input type="radio" name="q4" value="B"><span class="option-label">Designing an experiment to test which reminder gets more people to recycle</span></label>
-      <label class="option"><input type="radio" name="q4" value="C"><span class="option-label">Writing a report on how a city's "smart" technology could shift who holds power</span></label>
-      <label class="option"><input type="radio" name="q4" value="D"><span class="option-label">Creating a podcast or visual explainer that makes a data finding click</span></label>
+      <label class="option"><input type="radio" name="q4" value="A"><span class="option-label"><span class="opt-letter">A.</span> Interviewing and observing people to understand how they really use an app</span></label>
+      <label class="option"><input type="radio" name="q4" value="B"><span class="option-label"><span class="opt-letter">B.</span> Designing an experiment to test which reminder gets more people to recycle</span></label>
+      <label class="option"><input type="radio" name="q4" value="C"><span class="option-label"><span class="opt-letter">C.</span> Writing a report on how a city's "smart" technology could shift who holds power</span></label>
+      <label class="option"><input type="radio" name="q4" value="D"><span class="option-label"><span class="opt-letter">D.</span> Creating a podcast or visual explainer that makes a data finding click</span></label>
     </div>
   </div>
 
-  <div class="question-block">
+  <div class="question-block" role="radiogroup" aria-labelledby="qt5">
     <div class="question-header">
       <div class="q-number">5</div>
-      <div class="question-text">Which kind of problem frustrates you most when it goes unsolved?</div>
+      <div class="question-text" id="qt5">Which kind of problem frustrates you most when it goes unsolved?</div>
     </div>
     <div class="options-grid">
-      <label class="option"><input type="radio" name="q5" value="A"><span class="option-label">Programs designed without understanding how real people behave</span></label>
-      <label class="option"><input type="radio" name="q5" value="B"><span class="option-label">Big decisions made on a hunch when they could have been tested</span></label>
-      <label class="option"><input type="radio" name="q5" value="C"><span class="option-label">Systems that quietly favor some people over others</span></label>
-      <label class="option"><input type="radio" name="q5" value="D"><span class="option-label">Good research that never reaches the people it could help</span></label>
+      <label class="option"><input type="radio" name="q5" value="A"><span class="option-label"><span class="opt-letter">A.</span> Programs designed without understanding how real people behave</span></label>
+      <label class="option"><input type="radio" name="q5" value="B"><span class="option-label"><span class="opt-letter">B.</span> Big decisions made on a hunch when they could have been tested</span></label>
+      <label class="option"><input type="radio" name="q5" value="C"><span class="option-label"><span class="opt-letter">C.</span> Systems that quietly favor some people over others</span></label>
+      <label class="option"><input type="radio" name="q5" value="D"><span class="option-label"><span class="opt-letter">D.</span> Good research that never reaches the people it could help</span></label>
     </div>
   </div>
 
-  <div class="question-block">
+  <div class="question-block" role="radiogroup" aria-labelledby="qt6">
     <div class="question-header">
       <div class="q-number">6</div>
-      <div class="question-text">Which subject do you find yourself going down rabbit holes in, even when it's not assigned?</div>
+      <div class="question-text" id="qt6">Which subject do you find yourself going down rabbit holes in, even when it's not assigned?</div>
     </div>
     <div class="options-grid">
-      <label class="option"><input type="radio" name="q6" value="A"><span class="option-label">Psychology, economics, and anthropology: why people choose what they choose</span></label>
-      <label class="option"><input type="radio" name="q6" value="B"><span class="option-label">Statistics, data science, and computer science: how patterns get measured</span></label>
-      <label class="option"><input type="radio" name="q6" value="C"><span class="option-label">Law, ethics, and political science: who holds power and how it's checked</span></label>
-      <label class="option"><input type="radio" name="q6" value="D"><span class="option-label">Writing, media, and storytelling: how ideas spread and who gets heard</span></label>
+      <label class="option"><input type="radio" name="q6" value="A"><span class="option-label"><span class="opt-letter">A.</span> Psychology, economics, and anthropology: why people choose what they choose</span></label>
+      <label class="option"><input type="radio" name="q6" value="B"><span class="option-label"><span class="opt-letter">B.</span> Statistics, data science, and computer science: how patterns get measured</span></label>
+      <label class="option"><input type="radio" name="q6" value="C"><span class="option-label"><span class="opt-letter">C.</span> Law, ethics, and political science: who holds power and how it's checked</span></label>
+      <label class="option"><input type="radio" name="q6" value="D"><span class="option-label"><span class="opt-letter">D.</span> Writing, media, and storytelling: how ideas spread and who gets heard</span></label>
     </div>
   </div>
 
-  <div class="question-block">
+  <div class="question-block" role="radiogroup" aria-labelledby="qt7">
     <div class="question-header">
       <div class="q-number">7</div>
-      <div class="question-text">You're on a team building an app that nudges people toward healthier habits. Which role do you naturally end up in?</div>
+      <div class="question-text" id="qt7">You're on a team building an app that nudges people toward healthier habits. Which role do you naturally end up in?</div>
     </div>
     <div class="options-grid">
-      <label class="option"><input type="radio" name="q7" value="A"><span class="option-label">The one watching how real users respond and what they actually do</span></label>
-      <label class="option"><input type="radio" name="q7" value="B"><span class="option-label">The one running tests to find out what actually works</span></label>
-      <label class="option"><input type="radio" name="q7" value="C"><span class="option-label">The one asking whether the nudges respect people's choices and privacy</span></label>
-      <label class="option"><input type="radio" name="q7" value="D"><span class="option-label">The one writing how it's described so users understand what's happening</span></label>
+      <label class="option"><input type="radio" name="q7" value="A"><span class="option-label"><span class="opt-letter">A.</span> The one watching how real users respond and what they actually do</span></label>
+      <label class="option"><input type="radio" name="q7" value="B"><span class="option-label"><span class="opt-letter">B.</span> The one running tests to find out what actually works</span></label>
+      <label class="option"><input type="radio" name="q7" value="C"><span class="option-label"><span class="opt-letter">C.</span> The one asking whether the nudges respect people's choices and privacy</span></label>
+      <label class="option"><input type="radio" name="q7" value="D"><span class="option-label"><span class="opt-letter">D.</span> The one writing how it's described so users understand what's happening</span></label>
     </div>
   </div>
 
-  <div class="question-block">
+  <div class="question-block" role="radiogroup" aria-labelledby="qt8">
     <div class="question-header">
       <div class="q-number">8</div>
-      <div class="question-text">Which sentence sounds most like something you'd say?</div>
+      <div class="question-text" id="qt8">Which sentence sounds most like something you'd say?</div>
     </div>
     <div class="options-grid">
-      <label class="option"><input type="radio" name="q8" value="A"><span class="option-label">"People rarely do what the model predicts, and I want to know why."</span></label>
-      <label class="option"><input type="radio" name="q8" value="B"><span class="option-label">"Let's run the test and see what the evidence says."</span></label>
-      <label class="option"><input type="radio" name="q8" value="C"><span class="option-label">"Technology isn't neutral. Someone decides who it works for."</span></label>
-      <label class="option"><input type="radio" name="q8" value="D"><span class="option-label">"Data only matters if people can understand what it's telling them."</span></label>
+      <label class="option"><input type="radio" name="q8" value="A"><span class="option-label"><span class="opt-letter">A.</span> "People rarely do what the model predicts, and I want to know why."</span></label>
+      <label class="option"><input type="radio" name="q8" value="B"><span class="option-label"><span class="opt-letter">B.</span> "Let's run the test and see what the evidence says."</span></label>
+      <label class="option"><input type="radio" name="q8" value="C"><span class="option-label"><span class="opt-letter">C.</span> "Technology isn't neutral. Someone decides who it works for."</span></label>
+      <label class="option"><input type="radio" name="q8" value="D"><span class="option-label"><span class="opt-letter">D.</span> "Data only matters if people can understand what it's telling them."</span></label>
     </div>
   </div>
 
   <!-- WEB: CALCULATE BUTTON -->
   <div class="web-only">
     <button class="calc-btn" onclick="calculateSpark()">→ See My Spark</button>
-    <div class="result-reveal" id="resultBox"></div>
+    <div class="result-reveal" id="resultBox" role="status" aria-live="polite" tabindex="-1"></div>
   </div>
 
   <!-- SCORE TALLY (print version) -->
   <div class="print-only">
-    <div class="section-title">Score Your Answers</div>
+    <div class="section-title" role="heading" aria-level="2">Score Your Answers</div>
     <div class="score-box">
-      <div class="score-title">Tally your letters below</div>
+      <div class="score-title" role="heading" aria-level="3">Tally your letters below</div>
       <div class="score-grid">
         <div class="score-col">
           <span class="score-letter">A</span>
@@ -792,14 +823,14 @@
   </div>
 
   <!-- RESULTS -->
-  <div class="section-title">What Your Spark Means</div>
+  <div class="section-title" role="heading" aria-level="2">What Your Spark Means</div>
   <div class="results-grid">
 
     <div class="spark-card">
       <div class="spark-card-header teal">
-        <div class="spark-icon">🧠</div>
+        <div class="spark-icon" aria-hidden="true">🧠</div>
         <div>
-          <div class="spark-title">Spark A — People &amp; Behavior</div>
+          <div class="spark-title" role="heading" aria-level="3">Spark A — People &amp; Behavior</div>
           <div class="spark-subtitle">You want to understand why people do what they do</div>
         </div>
       </div>
@@ -816,9 +847,9 @@
 
     <div class="spark-card">
       <div class="spark-card-header gold">
-        <div class="spark-icon">📊</div>
+        <div class="spark-icon" aria-hidden="true">📊</div>
         <div>
-          <div class="spark-title">Spark B — Data &amp; Experiments</div>
+          <div class="spark-title" role="heading" aria-level="3">Spark B — Data &amp; Experiments</div>
           <div class="spark-subtitle">You want to test it and measure it</div>
         </div>
       </div>
@@ -835,9 +866,9 @@
 
     <div class="spark-card">
       <div class="spark-card-header dark">
-        <div class="spark-icon">⚖️</div>
+        <div class="spark-icon" aria-hidden="true">⚖️</div>
         <div>
-          <div class="spark-title">Spark C — Power &amp; Policy</div>
+          <div class="spark-title" role="heading" aria-level="3">Spark C — Power &amp; Policy</div>
           <div class="spark-subtitle">You want to make sure data systems are fair</div>
         </div>
       </div>
@@ -854,9 +885,9 @@
 
     <div class="spark-card">
       <div class="spark-card-header teal-light">
-        <div class="spark-icon">🎙️</div>
+        <div class="spark-icon" aria-hidden="true">🎙️</div>
         <div>
-          <div class="spark-title">Spark D — Communicating Ideas</div>
+          <div class="spark-title" role="heading" aria-level="3">Spark D — Communicating Ideas</div>
           <div class="spark-subtitle">You want to translate what the data means</div>
         </div>
       </div>
@@ -875,7 +906,7 @@
 
   <!-- SERIES NOTE -->
   <div class="series-note">
-    <div class="series-note-title">Where to go from here — Paths of Curiosity Mini-Series</div>
+    <div class="series-note-title" role="heading" aria-level="2">Where to go from here — Paths of Curiosity Mini-Series</div>
     <div class="series-row">
       <span class="series-tag">Q1</span>
       <span class="series-desc">AI in Healthcare</span>
@@ -910,7 +941,7 @@
     </div>
   </div>
 
-</div>
+</main>
 
 <script>
   const sparks = {
@@ -972,12 +1003,13 @@
     }
 
     html += `<p style="margin-top:10px;"><strong style="color:var(--teal-light);">Your next step:</strong> ${s.action}</p>`;
-    html += `<p style="font-size:11px;color:var(--gray);margin-top:10px;">Your scores: A (People & Behavior): ${counts.A} | B (Data & Experiments): ${counts.B} | C (Power & Policy): ${counts.C} | D (Communicating Ideas): ${counts.D}</p>`;
+    html += `<p style="font-size:13px;color:var(--gray);margin-top:10px;">Your scores: A (People & Behavior): ${counts.A} | B (Data & Experiments): ${counts.B} | C (Power & Policy): ${counts.C} | D (Communicating Ideas): ${counts.D}</p>`;
 
     const box = document.getElementById('resultBox');
     box.innerHTML = html;
     box.style.display = 'block';
-    box.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+    box.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest'});
+    box.focus({preventScroll: true});
   }
 </script>
 </body>
