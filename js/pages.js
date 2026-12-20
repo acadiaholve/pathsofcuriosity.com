@@ -42,4 +42,12 @@
       });
     });
   }
+
+  // Phone menu (same behavior as the home page)
+  var nav = document.querySelector('.site-nav'), btn = document.querySelector('.nav-toggle');
+  if (nav && btn) {
+    var setOpen = function (open) { nav.classList.toggle('menu-open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
+    btn.addEventListener('click', function () { setOpen(!nav.classList.contains('menu-open')); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('menu-open')) { setOpen(false); btn.focus(); } });
+  }
 })();

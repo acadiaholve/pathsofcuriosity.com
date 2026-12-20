@@ -701,6 +701,14 @@
     .score-tally.dark { color: #a8432b !important; }
     .score-tally.teal-light { color: #1b6e64 !important; }
   }
+
+  /* Tighter print (Dec 2026): let big sections flow across pages, keep each role and card whole */
+  @media print {
+    .cluster, .cluster-full { break-inside: auto !important; }
+    .question-block { margin-bottom: 8px !important; }
+    .option { padding: 7px 12px !important; }
+    .footer { margin-top: 12px !important; }
+  }
 </style>
 </head>
 <body>

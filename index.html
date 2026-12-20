@@ -322,6 +322,7 @@
   .social-btn:hover { background: var(--cobalt); color: white; border-color: var(--cobalt); }
 
   @media (max-width: 900px) {
+    #home { min-height: 0; padding: 108px 20px 64px; }
     nav { padding: 0 20px; }
     .nav-links { display: none; }
     .hero-inner, .about-grid, .educators-grid, .team-grid, .contact-inner { grid-template-columns: 1fr; gap: 40px; }
@@ -769,18 +770,18 @@
     <p class="section-desc">See where you could go. Find your entry point. Understand how they got there.<br/>Share them with students and colleagues; just keep the credit line.</p>
 
     <div class="res-tabs" role="tablist" aria-label="Choose a quarter">
-      <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q1" data-quarter="q1" type="button">Quarter 1<span class="res-tab-sub">AI in Healthcare</span></button>
+      <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q1" data-quarter="q1" type="button">Quarter 1<span class="res-tab-sub">Mind &amp; Body</span></button>
       <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q2" data-quarter="q2" type="button">Quarter 2<span class="res-tab-sub">Power &amp; Law</span></button>
       <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q3" data-quarter="q3" type="button">Quarter 3<span class="res-tab-sub">Data &amp; Behavior</span></button>
       <button class="res-tab active" role="tab" aria-selected="true" aria-controls="res-q4" data-quarter="q4" type="button">Quarter 4<span class="res-tab-sub">Science &amp; Discovery</span></button>
     </div>
 
-    <!-- ── Q1 · AI in Healthcare ── -->
+    <!-- ── Q1 · Mind, Body & Living Systems ── -->
     <div class="res-panel" id="res-q1" role="tabpanel" aria-label="Quarter 1 resources">
       <div class="resources-grid">
         <div class="resource-card">
           <div class="resource-icon" aria-hidden="true"><svg class="q-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z" stroke="#5b87f5"/><path d="M9 4v13.5M15 6.5V20" stroke="#5b87f5" stroke-width="1.3"/><path d="M5.5 15.5c1.5-3 3.5-2 5-4.5s3.5-2 5-4.5" stroke="#e8b84b" stroke-dasharray="1.6 1.8"/><circle cx="18" cy="8.5" r="1.4" fill="#e8b84b" stroke="none"/></svg></div>
-          <div class="resource-quarter">Q1 · AI in Healthcare</div>
+          <div class="resource-quarter">Q1 · Mind &amp; Body</div>
           <div class="resource-title">Career Landscape Map</div>
           <div class="resource-desc">See the full picture. Every career across clinical care, health informatics, and medical AI, how the technology is changing each one, and which guests live where on the map.</div>
           <div class="resource-buttons">
@@ -790,7 +791,7 @@
         </div>
         <div class="resource-card">
           <div class="resource-icon" aria-hidden="true"><svg class="q-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5c.6 4 1.9 5.9 6 6.5-4.1.6-5.4 2.5-6 6.5-.6-4-1.9-5.9-6-6.5 4.1-.6 5.4-2.5 6-6.5Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".2"/><path d="M18.5 15.5c.3 1.6.9 2.2 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.3 2.2-.9 2.5-2.5ZM5 16v4M3 18h4" stroke="#5b87f5" stroke-width="1.4"/></svg></div>
-          <div class="resource-quarter">Q1 · AI in Healthcare</div>
+          <div class="resource-quarter">Q1 · Mind &amp; Body</div>
           <div class="resource-title">What's Your Spark?</div>
           <div class="resource-desc">Find out which corner of the AI-and-healthcare world fits how you think, and what to do about it. Takes five minutes.</div>
           <div class="resource-buttons">
@@ -800,7 +801,7 @@
         </div>
         <div class="resource-card">
           <div class="resource-icon" aria-hidden="true"><svg class="q-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z" stroke="#5b87f5"/><path d="M12 6.5V20" stroke="#e8b84b"/><path d="M6 9h3.5M6 12h3.5M14.5 9H18M14.5 12H18" stroke="#5b87f5" stroke-width="1.2" opacity=".8"/></svg></div>
-          <div class="resource-quarter">Q1 · AI in Healthcare</div>
+          <div class="resource-quarter">Q1 · Mind &amp; Body</div>
           <div class="resource-title">Teach This</div>
           <div class="resource-desc">Everything you need to use the healthcare mini-series in a classroom or advisory session. Discussion prompts, learning objectives, and activities, ready to go, no prep required.</div>
           <div class="resource-buttons">
@@ -1138,7 +1139,6 @@
       <div class="nav-title" style="font-size:15px; color:white;">Paths of <span style="color:var(--cobalt-light);">Curiosity</span> in an AI World</div>
       <p>© 2026 Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · pathsofcuriosity.com</p>
       <p>All resources are free to use, share and adapt for non-commercial use under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" style="color:var(--cobalt-light);">CC BY-NC-SA 4.0</a> license.</p>
-      <p class="footer-annual">Year 1 Annual Report coming soon. <a href="#contact">Ask us to send it →</a></p>
     </div>
     <div class="footer-links">
       <a href="#about">Roadmap</a><a href="#episodes">Episodes</a><a href="episodes.html">All episodes</a><a href="bookshelf.html">Guest Bookshelf</a>
