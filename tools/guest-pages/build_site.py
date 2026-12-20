@@ -361,6 +361,44 @@ def bookshelf_page(gs):
 </div></section>
 </main>''', footer(up)])
 
+# ---------- topic pages: one per topic, gathering that topic's series from every year ----------
+def topic_href(q, up=""): return f"{up}topics/{SERIES[q]['topic']}.html"
+
+def topic_page(q, eps, gs):
+    # Year 1 has one series per topic. When later years add series on the same topic,
+    # list them here newest first; each gets its own section below.
+    up = "../"; s = SERIES[q]
+    by = {(g["q"], g["ep"]): g for g in gs}
+    runs = [(YEAR, q)]
+    sections = ""
+    for yr, qq in sorted(runs, reverse=True):
+        ss = SERIES[qq]
+        cards = "".join(ep_card(ep, by.get((qq, ep["ep"])), up) for ep in eps if ep["q"] == qq)
+        res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in ss["res"])
+        sections += f'''<section aria-labelledby="run-{yr}-q{qq}"><div class="wrap">
+  <p class="eyebrow">{yr} \u00b7 Q{qq} \u00b7 {e(ss['status'])}</p>
+  <h2 id="run-{yr}-q{qq}">{e(ss['sub'])}</h2>
+  <p>{e(ss['desc'])} <a href="../{series_href(qq)}">Series page with Path Finders</a></p>
+  <ul class="grid">{cards}</ul>
+  <h3 style="margin-top:28px">Free resources</h3>
+  <ul class="btns" style="list-style:none">{res}</ul>
+</div></section>'''
+    fam = f'<p class="note" id="family-note"><span aria-hidden="true">* </span>{e(s["family"])}</p>' if s.get("family") else ""
+    tnav = "".join(f'<a class="btn" href="{SERIES[n]["topic"]}.html"{" aria-current=\"page\"" if n == q else ""}>{e(SERIES[n]["short"])}</a>' for n in SERIES)
+    return "".join([head(f"{s['title']} \u00b7 Paths of Curiosity in an AI World", f"Every Paths of Curiosity in an AI World series on {s['title']}: {s['areas']}.", up, f"Topic {s['short']}"),
+        header(up),
+        f'''<main id="main">
+<div class="hero"><div class="wrap">
+  <div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div>
+  <p class="eyebrow">Topic \u00b7 every year</p>
+  <h1>{e(s['title'])}</h1>
+  <p class="lede">{e(s['areas'])}. Every series we make on this topic, newest first.</p>
+  {fam}
+  <nav class="qnav" aria-label="Topics">{tnav}<a class="btn" href="../episodes.html">All episodes</a></nav>
+</div></div>
+{sections}
+</main>''', footer(up)])
+
 # ---------- "Meet the guests" block on the home page (between markers in index.html) ----------
 def home_guests_block(gs):
     cols = []
@@ -386,7 +424,7 @@ def update_home(gs):
 
 if __name__ == "__main__":
     eps = episodes(); gs = guests()
-    for d in ("guests", "path-finder", "series"): (OUT / d).mkdir(exist_ok=True)
+    for d in ("guests", "path-finder", "series", "topics"): (OUT / d).mkdir(exist_ok=True)
     for g in gs:
         (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs), encoding="utf-8")
         if g["has_pf"]:
@@ -394,6 +432,7 @@ if __name__ == "__main__":
             (OUT / "path-finder" / f"{pf_stem(g)}_low-ink.html").write_text(card_html(g, True), encoding="utf-8")
     for q in SERIES:
         (OUT / "series" / f"{YEAR}-q{q}.html").write_text(series_page(q, eps, gs), encoding="utf-8")
+        (OUT / "topics" / f"{SERIES[q]['topic']}.html").write_text(topic_page(q, eps, gs), encoding="utf-8")
     (OUT / "episodes.html").write_text(episodes_page(eps, gs), encoding="utf-8")
     (OUT / "bookshelf.html").write_text(bookshelf_page(gs), encoding="utf-8")
     update_home(gs)
