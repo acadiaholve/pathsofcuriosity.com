@@ -49,6 +49,9 @@
   .nav-links { display: flex; gap: 32px; list-style: none; }
   .nav-links a { color: rgba(252,252,255,0.7); text-decoration: none; font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; transition: color 0.2s; }
   .nav-links a:hover { color: var(--cobalt-light); }
+  .nav-links a { white-space: nowrap; }
+  @media (max-width: 1200px) { .nav-links { gap: 20px; } }
+  @media (max-width: 1060px) { .nav-links { gap: 14px; } .nav-links a { font-size: 12px; letter-spacing: 0.02em; } }
   .nav-cta { background: var(--cobalt); color: white !important; padding: 8px 20px; border-radius: 6px; transition: background 0.2s !important; }
   .nav-cta:hover { background: var(--royal) !important; color: white !important; }
 
@@ -95,7 +98,9 @@
   .about-tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .track-card { background: white; border-radius: 12px; padding: 20px; border: 1px solid rgba(37,95,241,0.15); transition: all 0.2s; }
   .track-card:hover { border-color: var(--cobalt); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,95,241,0.1); }
-  .track-icon { width: 36px; height: 36px; background: linear-gradient(135deg, var(--cobalt), var(--navy)); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; margin-bottom: 12px; }
+  .track-icon { width: 44px; height: 44px; background: var(--navy); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .series-q { display: inline-flex; align-items: center; gap: 8px; }
+  .series-icon { display: inline-flex; width: 30px; height: 30px; border-radius: 8px; background: rgba(255,255,255,0.06); align-items: center; justify-content: center; }
   .track-name { font-weight: 700; font-size: 13px; color: var(--dark); margin-bottom: 4px; }
   .track-desc { font-size: 12px; color: #555e7a; line-height: 1.5; }
   .arc-callout { background: linear-gradient(135deg, var(--navy), var(--cobalt)); border-radius: 16px; padding: 40px; color: white; }
@@ -385,7 +390,17 @@
   .explore-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; border: 2px solid #081e6a; color: #081e6a; font-weight: 600; text-decoration: none; }
   .explore-btn:hover { background: #081e6a; color: #fff; }
   .roadmap-subscribe-row { margin-top: 32px !important; }
-  .roadmap-subscribe-row { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+  /* Card alignment: keep tags, links and buttons lined up across cards */
+  .episode-card { display: flex; flex-direction: column; }
+  .episode-card .ep-tag, .episode-card .ep-guest-link { align-self: flex-start; }
+  .episode-card .ep-listen { margin-top: auto; padding-top: 16px; }
+  .resource-card { display: flex; flex-direction: column; align-items: center; }
+  .resource-card .resource-buttons { margin-top: auto; padding-top: 8px; }
+  .channel-icon { color: #fff; font-weight: 700; }
+  .ep-guest .fn { white-space: nowrap; }
+  @media (max-width: 900px) { .team-card.card-acadia .team-photo { order: 1; } .team-card.card-acadia .team-text { order: 2; } }
+
+  .roadmap-subscribe-row { display: flex; gap: 16px; flex-wrap: wrap; justify-content: flex-start; margin-top: 8px; }
   @media (max-width: 900px) {
     .accordion-trigger { padding: 18px 20px; }
     .accordion-body-inner { padding: 24px 16px; }
@@ -497,12 +512,13 @@
   </a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">
-    <li><a href="#about">About</a></li>
+    <li><a href="#about">Roadmap</a></li>
     <li><a href="#episodes">Episodes</a></li>
     <li><a href="#resources">Resources</a></li>
     <li><a href="bookshelf.html">Bookshelf</a></li>
     <li><a href="#educators">Teach This</a></li>
     <li><a href="#about-us">About Us</a></li>
+    <li><a href="press.html">Press</a></li>
     <li><a href="#contact" class="nav-cta">Contact</a></li>
   </ul>
 </nav>
@@ -541,10 +557,10 @@
         <p class="section-desc" style="margin-top:16px; font-style:italic; color:#5b87f5;">Designed for students, parents, teachers, counselors and librarians who want real clarity, not hype.</p>
       </div>
       <div class="about-tracks">
-        <div class="track-card"><div class="track-icon" aria-hidden="true">🧬</div><div class="track-name">Mind, Body & Living Systems</div><div class="track-desc">Health, biology, environment, cognitive science</div></div>
-        <div class="track-card"><div class="track-icon" aria-hidden="true">⚖️</div><div class="track-name">Power, Law & Civic Life</div><div class="track-desc">Justice, governance, democracy, security</div></div>
-        <div class="track-card"><div class="track-icon" aria-hidden="true">🧠</div><div class="track-name">Data, Behavior & Human Systems</div><div class="track-desc">Economics, psychology, markets, decisions</div></div>
-        <div class="track-card"><div class="track-icon" aria-hidden="true">⚙️</div><div class="track-name">Engineering, Science & Discovery</div><div class="track-desc">Physics, space, computing, discovery</div></div>
+        <div class="track-card"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></div><div class="track-name">Mind, Body & Living Systems</div><div class="track-desc">Health, biology, environment, cognitive science</div></div>
+        <div class="track-card"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></div><div class="track-name">Power, Law & Civic Life</div><div class="track-desc">Justice, governance, democracy, security</div></div>
+        <div class="track-card"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></div><div class="track-name">Data, Behavior & Human Systems</div><div class="track-desc">Economics, psychology, markets, decisions</div></div>
+        <div class="track-card"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></div><div class="track-name">Engineering, Science & Discovery</div><div class="track-desc">Physics, space, computing, discovery</div></div>
       </div>
     </div>
   </div>
@@ -557,7 +573,7 @@
     <div style="margin-bottom:40px;">
       <div class="section-label" style="color:var(--cobalt);">Now airing · Q4 2026</div>
       <h2>Engineering, Science &amp; <em>Discovery</em></h2>
-      <p style="color:#5a6482; font-size:15px; margin-top:8px;">From the Smallest Particles to the Universe. One mini-series per quarter, each a deep dive into a different domain where AI is reshaping careers. <a href="series/2026-q4.html" style="color:var(--cobalt);">See the full series page</a>.</p>
+      <p style="color:#5a6482; font-size:15px; margin-top:8px;">From the Smallest Particles to the Universe: six physicists and astronomers on how AI is changing discovery. <a href="series/2026-q4.html" style="color:var(--cobalt);">See the full series page</a>.</p>
     </div>
 
     <div class="current-series">
@@ -647,8 +663,8 @@
                 <span class="ep-tag">Quantum Physics</span>
                 <a class="ep-guest-link" href="guests/shohini-ghose.html">Guest page and books →</a>
                 <div class="ep-listen">
-                  <span class="btn-listen btn-spotify" style="opacity:0.45;cursor:not-allowed;" aria-disabled="true" title="Coming soon">♫ Spotify</span>
-                  <span class="btn-listen btn-apple" style="opacity:0.45;cursor:not-allowed;" aria-disabled="true" title="Coming soon">♫ Apple</span>
+                  <a href="https://open.spotify.com/episode/1xKtQdM1pj347WouAhvVDg" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 27" data-platform="spotify" target="_blank">♫ Spotify</a>
+                  <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000808479787" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 27" data-platform="apple" target="_blank">♫ Apple</a>
                   <span class="btn-listen btn-youtube" style="opacity:0.45;cursor:not-allowed;" aria-disabled="true" title="Coming soon">▶ YouTube</span>
                 </div>
               </div>
@@ -676,25 +692,25 @@
       <p class="explore-desc">Each series is its own page with all six guests, the recap and free resources. Want everything at once? See all episodes by year and topic.</p>
       <div class="series-grid">
       <a class="series-card" href="series/2026-q1.html">
-        <span class="series-q">Q1 · 2026</span>
+        <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></span>Q1 · 2026</span>
         <span class="series-title">Mind, Body &amp; Living Systems</span>
         <span class="series-sub">People, Data &amp; Decisions</span>
         <span class="series-status">Complete · 7 episodes</span>
       </a>
       <a class="series-card" href="series/2026-q2.html">
-        <span class="series-q">Q2 · 2026</span>
+        <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></span>Q2 · 2026</span>
         <span class="series-title">Power, Law &amp; Civic Life</span>
         <span class="series-sub">When Algorithms Govern Your Life</span>
         <span class="series-status">Complete · 7 episodes</span>
       </a>
       <a class="series-card" href="series/2026-q3.html">
-        <span class="series-q">Q3 · 2026</span>
+        <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></span>Q3 · 2026</span>
         <span class="series-title">Data, Behavior &amp; Human Systems</span>
         <span class="series-sub">How Data Shapes What We Do, Think, and Become</span>
         <span class="series-status">Complete · 7 episodes</span>
       </a>
       <a class="series-card" href="series/2026-q4.html">
-        <span class="series-q">Q4 · 2026</span>
+        <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></span>Q4 · 2026</span>
         <span class="series-title">Engineering, Science &amp; Discovery</span>
         <span class="series-sub">From the Smallest Particles to the Universe</span>
         <span class="series-status">Now airing</span>
@@ -889,7 +905,7 @@
         <p style="font-size:16px; color:#5a6482; line-height:1.7; margin-bottom:32px;">Paths of Curiosity is built for classrooms and advising sessions. Each quarter is a six-guest series plus a recap, with three free resources: a Career Landscape Map of the jobs in that field, a five-minute What’s Your Spark quiz students can take on their own, and a Teach This guide with learning objectives, discussion prompts and activities, ready to use with no prep.</p>
         <div class="use-case">
           <div class="use-icon" aria-hidden="true">🎯</div>
-          <div class="use-text"><h3>Career & College Advisory</h3><p>Use the Career Landscape Map and episode worksheets in individual advisory sessions to help students connect their interests to emerging career paths before choosing a major.</p></div>
+          <div class="use-text"><h3>Career & College Advisory</h3><p>Use the Career Landscape Map and each guest’s Path Finder card in individual advisory sessions to help students connect their interests to emerging career paths before choosing a major.</p></div>
         </div>
         <div class="use-case">
           <div class="use-icon" aria-hidden="true">🏫</div>
@@ -901,17 +917,13 @@
         </div>
         <div class="use-case">
           <div class="use-icon" aria-hidden="true">🏠</div>
-          <div class="use-text"><h3>Homeschool Families</h3><p>The quarterly mini-series structure makes it easy to incorporate as a unit study. The worksheet series builds critical thinking, research literacy, and career self-knowledge.</p></div>
-        </div>
-        <div class="use-case">
-          <div class="use-icon" aria-hidden="true">📊</div>
-          <div class="use-text"><h3>Track Student Engagement</h3><p>Use our Google Form worksheets (available on request) to collect student responses and measure engagement with a timestamped record.</p></div>
+          <div class="use-text"><h3>Homeschool Families</h3><p>Each quarterly mini-series works as a ready-made unit study. The quiz, career map and discussion prompts build critical thinking, research literacy and career self-knowledge.</p></div>
         </div>
         <div class="standards-list">
           <div class="standard-item"><span class="check">✓</span><span>All resources free, no account required, no paywall</span></div>
           <div class="standard-item"><span class="check">✓</span><span>Free to share and adapt for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" style="color:var(--royal);">CC BY-NC-SA 4.0</a></span></div>
           <div class="standard-item"><span class="check">✓</span><span>New mini-series materials released every quarter</span></div>
-          <div class="standard-item"><span class="check">✓</span><span>Available in print-ready and digital fillable formats</span></div>
+          <div class="standard-item"><span class="check">✓</span><span>Use on screen or print, with low-ink versions to save toner</span></div>
         </div>
       </div>
       <div class="educator-cta">
@@ -921,7 +933,7 @@
         <a href="#contact" class="btn-white">Get in Touch →</a>
         <div style="margin-top:32px; padding-top:32px; border-top:1px solid rgba(255,255,255,0.15);">
           <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.1em; color:rgba(255,255,255,0.6); margin-bottom:16px;">Educator Testimonial</div>
-          <p style="font-size:15px; font-style:italic; color:rgba(255,255,255,0.9); line-height:1.7;">"The guest quality and the way Acadia structures these conversations gives students direct access to people actually shaping these fields. That's rare at this level."</p>
+          <p style="font-size:15px; font-style:italic; color:rgba(255,255,255,0.9); line-height:1.7;">“The guest quality and the way Acadia structures these conversations gives students direct access to people actually shaping these fields. That's rare at this level.”</p>
           <p style="font-size:13px; color:rgba(255,255,255,0.6); margin-top:12px;">College Advisor</p>
         </div>
       </div>
@@ -1038,6 +1050,10 @@
           <div class="channel-icon" aria-hidden="true">in</div>
           <div><div class="channel-label">LinkedIn</div><div class="channel-value">Paths of Curiosity in an AI World</div></div>
         </a>
+        <a href="https://www.youtube.com/@PathsofCuriosity" rel="noopener" class="contact-channel" target="_blank">
+          <div class="channel-icon" aria-hidden="true">▶</div>
+          <div><div class="channel-label">YouTube</div><div class="channel-value">@PathsofCuriosity</div></div>
+        </a>
       </div>
     </div>
     <div class="contact-form">
@@ -1046,7 +1062,7 @@
         <div class="form-group"><label for="cf-name">Your Name</label><input id="cf-name" type="text" name="name" autocomplete="name" placeholder="First and last name" required/></div>
         <div class="form-group"><label for="cf-email">Email Address</label><input id="cf-email" type="email" name="email" autocomplete="email" placeholder="your@email.com" required/></div>
         <div class="form-group">
-          <label for="cf-type">I am a...</label>
+          <label for="cf-type">I am a…</label>
           <select id="cf-type" name="type">
             <option value="">Select one</option>
             <option>Student</option><option>Parent</option>
@@ -1099,7 +1115,7 @@
       <p class="footer-annual">Year 1 Annual Report coming soon. <a href="#contact">Ask us to send it →</a></p>
     </div>
     <div class="footer-links">
-      <a href="#about">About</a><a href="#episodes">Episodes</a><a href="episodes.html">All episodes</a><a href="bookshelf.html">Guest Bookshelf</a>
+      <a href="#about">Roadmap</a><a href="#episodes">Episodes</a><a href="episodes.html">All episodes</a><a href="bookshelf.html">Guest Bookshelf</a>
       <a href="#resources">Resources</a><a href="#educators">Teach This</a><a href="press.html">Press</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a>
     </div>
     <div class="footer-social">

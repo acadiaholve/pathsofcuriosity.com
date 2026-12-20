@@ -7,6 +7,7 @@ import html, pathlib, sys, urllib.parse
 import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, CURRENT_Q, episodes, guests
+from quarter_icons import icon as q_icon
 
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 SITE = "https://pathsofcuriosity.com"
@@ -129,7 +130,7 @@ def head(title, desc, up, page):
 
 def header(up, current=None):
     items = [("Series", series_href(CURRENT_Q, up), "series"), ("All episodes", f"{up}episodes.html", "episodes"),
-             ("Guest Bookshelf", f"{up}bookshelf.html", "bookshelf"), ("Free resources", f"{up}index.html#resources", "res")]
+             ("Guest Bookshelf", f"{up}bookshelf.html", "bookshelf"), ("Free resources", f"{up}index.html#resources", "res"), ("Press", f"{up}press.html", "press")]
     nav = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for t, h, k in items)
     return f'''<header class="site"><div class="wrap"><a href="{up}index.html">Paths of <span>Curiosity</span>&nbsp;in an AI World</a>
 <nav aria-label="Main">{nav}</nav></div></header>
@@ -164,14 +165,15 @@ def guest_page(g, all_guests):
     pron = {"he": ("he", "his"), "she": ("she", "her")}[g["he"]]
     hook = strip_tags(ep["focus"] or "")
     now = f'<p class="now"><strong>Now:</strong> {e(g["now"])}</p>' if g["now"] else ""
-    fam = f'<p class="note">{e(g["family"])}</p>' if g["family"] else ""
+    fam = f'<p class="note" id="family-note"><span aria-hidden="true">* </span>{e(g["family"])}</p>' if g["family"] else ""
+    fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
                 f"{g['name']} on Paths of Curiosity in an AI World: career path, episode links, books by {g['short']} and {pron[1]} picks for students.",
                 up, f"Guest {g['name']}"), header(up)]
     out.append(f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}</p>
-  <h1>{e(g['name'])} <span class="creds">{e(g['creds'])}</span></h1>
+  <h1>{e(g['name'])}{fn} <span class="creds">{e(g['creds'])}</span></h1>
   <p class="role">{e(role_of(ep))}<small>Role when we recorded</small></p>
   {now}
   <p class="lede" style="margin-top:18px">{e(hook)}</p>
@@ -270,6 +272,7 @@ def series_page(q, eps, gs):
         header(up, "series"),
         f'''<main id="main">
 <div class="hero"><div class="wrap">
+  <div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div>
   <p class="eyebrow">Year 1 \u00b7 Q{q} {YEAR} \u00b7 {e(s['status'])}</p>
   <h1>{e(s['title'])}</h1>
   <p class="lede">{e(s['sub'])}. {e(s['desc'])}</p>
@@ -294,7 +297,7 @@ def episodes_page(eps, gs):
     blocks = ""
     for q, s in SERIES.items():
         cards = "".join(ep_card(ep, by.get((q, ep["ep"])), up, True) for ep in eps if ep["q"] == q)
-        blocks += f'''<div class="series-block" data-q="q{q}"><h3><a href="{series_href(q)}">Q{q} \u00b7 {e(s['title'])}</a></h3><p class="meta" style="color:var(--gray)">{e(s['sub'])}</p><ul class="grid">{cards}</ul></div>'''
+        blocks += f'''<div class="series-block" data-q="q{q}"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span><a href="{series_href(q)}">Q{q} \u00b7 {e(s['title'])}</a></h3><p class="meta" style="color:var(--gray)">{e(s['sub'])}</p><ul class="grid">{cards}</ul></div>'''
     filt = '<button class="btn" type="button" data-filter="all" aria-pressed="true">All topics</button>' + "".join(
         f'<button class="btn" type="button" data-filter="q{q}" aria-pressed="false">{e(s["title"])}</button>' for q, s in SERIES.items())
     n = len(eps)
