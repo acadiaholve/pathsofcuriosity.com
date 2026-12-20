@@ -109,4 +109,6 @@ h3.with-icon { display: flex; align-items: center; gap: 12px; }
   .hero.has-photo .guest-photo { grid-row: 1; grid-column: 1; width: 132px; height: 132px; margin: 0 0 8px; }
   .hero.has-photo .hero-text { grid-row: 2; }
 }
+.hero.has-photo .guest-cover { width: 200px; height: auto; border-radius: 10px; border: 0; object-fit: contain; background: #fff; padding: 6px; }
+@media (max-width: 760px) { .hero.has-photo .guest-cover { width: 120px; height: auto; } }
 @media print { .guest-photo { display: none; } }

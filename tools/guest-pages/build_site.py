@@ -169,6 +169,10 @@ def guest_page(g, all_guests):
     # Guest photo (Acadia, Dec 20): only for guests who sent one; file is img/guests/<slug>.webp
     photo = (f'<img class="guest-photo" src="../img/guests/{g["slug"]}.webp" width="240" height="240" alt="Photo of {e(g["name"])}">'
              if (OUT / "img" / "guests" / f'{g["slug"]}.webp').exists() else "")
+    # A guest who prefers no photo can show a book cover instead (never a photo of them)
+    if not photo and g.get("cover"):
+        cw, ch = g["cover"]["size"]
+        photo = f'<img class="guest-photo guest-cover" src="../img/guests/{g["cover"]["file"]}" width="{cw}" height="{ch}" alt="{e(g["cover"]["alt"])}">'
     fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
                 f"{g['name']} on Paths of Curiosity in an AI World: career path, episode links, books by {g['short']} and {pron[1]} picks for students.",
