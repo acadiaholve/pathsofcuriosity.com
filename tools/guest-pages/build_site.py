@@ -285,7 +285,7 @@ def series_page(q, eps, gs):
 </div></section>
 <section class="band alt" aria-labelledby="res"><div class="wrap">
   <h2 id="res">Free resources for Q{q}</h2>
-  <p>No account, no paywall. Print or use on screen.</p>
+  <p>Print them or use them on screen.</p>
   <ul class="btns" style="list-style:none">{res}</ul>
   {pf_block}
 </div></section>

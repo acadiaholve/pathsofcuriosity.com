@@ -1,4 +1,4 @@
-# Q4 2026 · Engineering, Science & Discovery. No interview transcripts yet, so no Path Finder,
+# Q4 2026 · Science & Discovery. No interview transcripts yet, so no Path Finder,
 # key quote or recommendations. Add them when Acadia uploads the Q4 transcripts.
 G = [
 {"slug": "daniel-whiteson", "q": 4, "ep": 1, "name": "Daniel Whiteson", "short": "Dr. Whiteson", "he": "he",
