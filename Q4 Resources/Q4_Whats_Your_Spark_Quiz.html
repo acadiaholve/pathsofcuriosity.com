@@ -678,6 +678,50 @@
   .cluster-subtitle, .spark-subtitle { color: #ffffff !important; }
   .spark-card-header.gold .spark-title, .spark-card-header.gold .spark-subtitle, .spark-card-header.teal-light .spark-title, .spark-card-header.teal-light .spark-subtitle { color: #07090f !important; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+  /* Spark colors (Dec 2026): four distinct colors for A-D, letters always shown */
+  .spark-letter { width: 26px; height: 26px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; flex-shrink: 0; background: #07090f; color: #ffffff; }
+  .spark-card-header.teal { background: #255ff1; }
+  .spark-card-header.teal .spark-letter { background: #ffffff; color: #1b45b8; }
+  .spark-card-header.gold { background: #e8b84b; }
+  .spark-card-header.dark { background: #e8775c; }
+  .spark-card-header.teal-light { background: #2a9d8f; }
+  .spark-card-header.teal .spark-title, .spark-card-header.teal .spark-subtitle { color: #ffffff !important; }
+  .spark-card-header.gold .spark-title, .spark-card-header.gold .spark-subtitle,
+  .spark-card-header.dark .spark-title, .spark-card-header.dark .spark-subtitle,
+  .spark-card-header.teal-light .spark-title, .spark-card-header.teal-light .spark-subtitle { color: #07090f !important; }
+  .spark-c .cluster-pill { color: #f0937c; border-color: #5a2c22; background: #1a1012; }
+  .spark-d .cluster-pill { color: #4cc3b4; border-color: #17463f; background: #08191a; }
+  .spark-c .start-action strong { color: #f0937c; }
+  .spark-d .start-action strong { color: #4cc3b4; }
+  .score-col { border-top-color: #255ff1; }
+  .score-col.gold-top { border-top-color: #e8b84b; }
+  .score-col.dark-top { border-top-color: #e8775c; }
+  .score-col.teal-light-top { border-top-color: #2a9d8f; }
+  .score-tally { color: #5b87f5; }
+  .score-tally.gold { color: #e8b84b; }
+  .score-tally.dark { color: #f0937c; }
+  .score-tally.teal-light { color: #4cc3b4; }
+  @media print {
+    .spark-card-header.teal { border-bottom: 3px solid #255ff1 !important; }
+    .spark-card-header.gold { border-bottom: 3px solid #b8882a !important; }
+    .spark-card-header.dark { border-bottom: 3px solid #c4553b !important; }
+    .spark-card-header.teal-light { border-bottom: 3px solid #1f7a6f !important; }
+    .spark-letter { background: #ffffff !important; border: 2px solid currentColor; }
+    .spark-card-header.teal .spark-title { color: #07090f !important; }
+    .spark-card-header.teal .spark-subtitle { color: #444 !important; }
+    .spark-a .spark-letter { color: #255ff1 !important; }
+    .spark-b .spark-letter { color: #8a6514 !important; }
+    .spark-c .spark-letter { color: #a8432b !important; }
+    .spark-d .spark-letter { color: #1b6e64 !important; }
+    .spark-c .cluster-pill, .spark-c .start-action strong { color: #a8432b !important; }
+    .spark-d .cluster-pill, .spark-d .start-action strong { color: #1b6e64 !important; }
+    .score-col.gold-top { border-top-color: #b8882a !important; }
+    .score-col.dark-top { border-top-color: #c4553b !important; }
+    .score-col.teal-light-top { border-top-color: #1f7a6f !important; }
+    .score-tally.dark { color: #a8432b !important; }
+    .score-tally.teal-light { color: #1b6e64 !important; }
+  }
 </style>
 </head>
 <body>
@@ -685,7 +729,7 @@
 
   <!-- PRINT NOTICE -->
   <div class="print-notice">
-    <div class="print-notice-text"><span aria-hidden="true">🖨️</span> <strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
+    <div class="print-notice-text"><strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
     <button class="print-btn" onclick="window.print()">Print this page</button>
   </div>
 
@@ -855,9 +899,9 @@
   <div class="section-title" role="heading" aria-level="2">What Your Spark Means</div>
   <div class="results-grid">
 
-    <div class="spark-card">
+    <div class="spark-card spark-a">
       <div class="spark-card-header teal">
-        <div class="spark-icon" aria-hidden="true">⚛️</div>
+        <span class="spark-letter" aria-hidden="true">A</span>
         <div>
           <div class="spark-title" role="heading" aria-level="3">Spark A — Tiny Things &amp; Big Questions</div>
           <div class="spark-subtitle">You want to know what everything is made of</div>
@@ -874,9 +918,9 @@
       </div>
     </div>
 
-    <div class="spark-card">
+    <div class="spark-card spark-b">
       <div class="spark-card-header gold">
-        <div class="spark-icon" aria-hidden="true">🔭</div>
+        <span class="spark-letter" aria-hidden="true">B</span>
         <div>
           <div class="spark-title" role="heading" aria-level="3">Spark B — Signals From the Sky</div>
           <div class="spark-subtitle">You want to read what the universe is telling us</div>
@@ -893,9 +937,9 @@
       </div>
     </div>
 
-    <div class="spark-card">
+    <div class="spark-card spark-c">
       <div class="spark-card-header dark">
-        <div class="spark-icon" aria-hidden="true">💻</div>
+        <span class="spark-letter" aria-hidden="true">C</span>
         <div>
           <div class="spark-title" role="heading" aria-level="3">Spark C — Code &amp; Simulation</div>
           <div class="spark-subtitle">You want to model what no one can watch happen</div>
@@ -912,9 +956,9 @@
       </div>
     </div>
 
-    <div class="spark-card">
+    <div class="spark-card spark-d">
       <div class="spark-card-header teal-light">
-        <div class="spark-icon" aria-hidden="true">🛠️</div>
+        <span class="spark-letter" aria-hidden="true">D</span>
         <div>
           <div class="spark-title" role="heading" aria-level="3">Spark D — Build the Instrument</div>
           <div class="spark-subtitle">You want to make the machines that make discovery possible</div>

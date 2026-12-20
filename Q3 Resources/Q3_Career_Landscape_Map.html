@@ -565,6 +565,9 @@
   .qr-caption { font-size: 12px; color: var(--gray); display: block; margin-top: 4px; }
   @media (max-width: 800px) { .footer { grid-template-columns: 1fr; } .footer-right { justify-content: flex-start; text-align: left; } .footer-right .footer-text { text-align: left; } }
   @media print { .qr-box { border: 1px solid #dde2f0; } .qr-caption { color: #555 !important; } }
+
+  /* Curved path arrow on first steps (Dec 2026) */
+  .step-arrow { width: 1.05em; height: 1.05em; vertical-align: -0.2em; margin-right: 5px; flex-shrink: 0; }
 </style>
 </head>
 <body>
@@ -572,7 +575,7 @@
 
   <!-- PRINT NOTICE -->
   <div class="print-notice">
-    <div class="print-notice-text"><span aria-hidden="true">🖨️</span> <strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
+    <div class="print-notice-text"><strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
     <button class="print-btn" onclick="window.print()">Print this page</button>
   </div>
 
@@ -595,7 +598,7 @@
       <p>Data now shapes what we see, who gets a loan, how workers are managed, and even how we behave. The people who study, build, and question these systems come from economics, psychology, anthropology, computer science, law, and more. This map shows where those careers live, what they require, and how to start exploring them now.</p>
     </div>
     <div class="guest-legend">
-      <div class="legend-title" role="heading" aria-level="2"><span aria-hidden="true">&#11088;</span> Our Six Podcast Guests — See Where They Appear</div>
+      <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
       <div>
         <span class="guest-pill"><span class="guest-dot">1</span>Syon Bhanot · Swarthmore</span>
         <span class="guest-pill"><span class="guest-dot">2</span>Aaron Klein · Brookings</span>
@@ -631,7 +634,7 @@
           <div class="role-meta">
             <span class="role-tag">Economics / Research</span>
             <span class="role-tag skills">Statistics + experiment design + curiosity</span>
-            <span class="role-tag spark">&#8627; Run a small test at your school</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Run a small test at your school</span>
           </div>
         </div>
         <div class="role">
@@ -645,7 +648,7 @@
           <div class="role-meta">
             <span class="role-tag">Psychology / Marketing</span>
             <span class="role-tag skills">Experiments + statistics + psychology</span>
-            <span class="role-tag spark">&#8627; Read about algorithm aversion</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Read about algorithm aversion</span>
           </div>
         </div>
       </div>
@@ -672,7 +675,7 @@
           <div class="role-meta">
             <span class="role-tag">Policy / Finance</span>
             <span class="role-tag skills">Economics + writing + law</span>
-            <span class="role-tag spark">&#8627; Follow a financial regulation story</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Follow a financial regulation story</span>
           </div>
         </div>
         <div class="role">
@@ -686,7 +689,7 @@
           <div class="role-meta">
             <span class="role-tag">Data Science / Compliance</span>
             <span class="role-tag skills">Statistics + ethics + domain knowledge</span>
-            <span class="role-tag spark">&#8627; Examine a public dataset for bias</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Examine a public dataset for bias</span>
           </div>
         </div>
       </div>
@@ -713,7 +716,7 @@
           <div class="role-meta">
             <span class="role-tag">Anthropology / Sociology</span>
             <span class="role-tag skills">Interviewing + observation + writing</span>
-            <span class="role-tag spark">&#8627; Interview someone who uses an app for work</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Interview someone who uses an app for work</span>
           </div>
         </div>
         <div class="role">
@@ -727,7 +730,7 @@
           <div class="role-meta">
             <span class="role-tag">Policy / Labor</span>
             <span class="role-tag skills">Research + data + communication</span>
-            <span class="role-tag spark">&#8627; Read about gig work policy</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Read about gig work policy</span>
           </div>
         </div>
       </div>
@@ -754,7 +757,7 @@
           <div class="role-meta">
             <span class="role-tag">Social Science / Tech Studies</span>
             <span class="role-tag skills">Critical thinking + research + writing</span>
-            <span class="role-tag spark">&#8627; Pick a "smart" product and trace who benefits</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Pick a "smart" product and trace who benefits</span>
           </div>
         </div>
         <div class="role">
@@ -768,7 +771,7 @@
           <div class="role-meta">
             <span class="role-tag">Development / Public Interest</span>
             <span class="role-tag skills">Systems thinking + humility + data</span>
-            <span class="role-tag spark">&#8627; Study a tech-for-good program critically</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Study a tech-for-good program critically</span>
           </div>
         </div>
       </div>
@@ -798,7 +801,7 @@
         <div class="role-meta">
           <span class="role-tag">Design / HCI</span>
           <span class="role-tag skills">Research + empathy + prototyping</span>
-          <span class="role-tag spark">&#8627; Test a design with five real users</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Test a design with five real users</span>
         </div>
       </div>
       <div class="role">
@@ -813,7 +816,7 @@
         <div class="role-meta">
           <span class="role-tag">Product / Analytics</span>
           <span class="role-tag skills">Statistics + communication + judgment</span>
-          <span class="role-tag spark">&#8627; Analyze a real dataset about a question you care about</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Analyze a real dataset about a question you care about</span>
         </div>
       </div>
       <div class="role">
@@ -825,7 +828,7 @@
         <div class="role-meta">
           <span class="role-tag">Media / Education</span>
           <span class="role-tag skills">Writing + curiosity + data literacy</span>
-          <span class="role-tag spark">&#8627; Start a blog, podcast, or video series</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Start a blog, podcast, or video series</span>
         </div>
       </div>
     </div>
