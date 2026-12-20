@@ -12,6 +12,8 @@ from quarter_icons import icon as q_icon
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 SITE = "https://pathsofcuriosity.com"
 e = html.escape
+# Bump when css/pages.css or js/pages.js change, so browsers fetch the new files right away
+ASSET_V = "20261220b"
 LICENSE = "\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia &amp; Alora Holve \u00b7 CC BY-NC-SA 4.0"
 WC = "https://search.worldcat.org/search?q="
 
@@ -122,7 +124,7 @@ def head(title, desc, up, page):
 <link rel="icon" href="{up}favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png"/>
 <link rel="stylesheet" href="{up}fonts/fonts.css"/>
-<link rel="stylesheet" href="{up}css/pages.css"/>
+<link rel="stylesheet" href="{up}css/pages.css?v={ASSET_V}"/>
 </head>
 <body data-page="{e(page)}">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -152,7 +154,7 @@ def footer(up):
   </div>
   <div class="footer-links"><a href="{up}index.html#about">Roadmap</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}index.html#educators">Teach This</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
 </div></footer>
-<script src="{up}js/pages.js"></script>
+<script src="{up}js/pages.js?v={ASSET_V}"></script>
 </body>
 </html>
 '''
