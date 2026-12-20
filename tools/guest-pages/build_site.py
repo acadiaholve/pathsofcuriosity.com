@@ -118,7 +118,7 @@ def head(title, desc, up, page):
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}"/>
-<link rel="icon" href="{up}logo.png"/>
+<link rel="icon" href="{up}img/logo.webp" type="image/webp"/>
 <link rel="stylesheet" href="{up}fonts/fonts.css"/>
 <link rel="stylesheet" href="{up}css/pages.css"/>
 </head>
