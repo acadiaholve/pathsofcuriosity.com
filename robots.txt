@@ -1,3 +1,2 @@
 User-agent: *
-Disallow: /impact_dashboard.html
 Sitemap: https://pathsofcuriosity.com/sitemap.xml

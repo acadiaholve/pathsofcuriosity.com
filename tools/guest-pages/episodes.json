@@ -577,8 +577,17 @@
   "title": "Professor of Physics &amp; Computer Science, Wilfrid Laurier University",
   "focus": "Quantum physics says a particle can be in more than one state at once — and that strangeness may power the next generation of computing and communication. Prof. Ghose studies how to harness quantum laws, and wrote <em>Her Space, Her Time</em>.",
   "tag": "Quantum Physics",
-  "links": [],
-  "data_ep": null
+  "links": [
+   [
+    "https://open.spotify.com/episode/1xKtQdM1pj347WouAhvVDg",
+    "spotify"
+   ],
+   [
+    "https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000808479787",
+    "apple"
+   ]
+  ],
+  "data_ep": "Episode 27"
  },
  {
   "q": 4,

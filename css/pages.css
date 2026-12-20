@@ -93,4 +93,9 @@ footer.site a { display: inline-block; padding: 6px 2px; }
   .path::before { border-color: #000; }
   a { color: #000; }
 }
-.fn { color: var(--gold); text-decoration: none; font-weight: 700; margin-left: 2px; display: inline-block; min-width: 24px; min-height: 24px; text-align: center; }
+.fn { color: var(--gold); text-decoration: none; font-weight: 700; padding: 4px 8px; margin: -4px -6px -4px 0; }
+.fn:hover, .fn:focus-visible { text-decoration: underline; }
+
+.q-tile { width: 52px; height: 52px; border-radius: 12px; background: var(--navy, #081e6a); border: 1px solid rgba(91,135,245,0.35); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+.q-tile.sm { width: 38px; height: 38px; border-radius: 9px; margin: 0; flex: none; }
+h3.with-icon { display: flex; align-items: center; gap: 12px; }
