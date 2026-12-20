@@ -60,7 +60,9 @@ G = [
  ],
 },
 {
- "slug": "alex-rosenblat", "q": 3, "ep": 3, "name": "Alex Rosenblat", "short": "Dr. Rosenblat", "he": "she",
+ "slug": "alex-rosenblat", "q": 3, "ep": 3,
+ # No photo, at her request (Dec 20, 2026). Show her book cover only; never add a photo of her.
+ "cover": {"file": "alex-rosenblat-uberland.webp", "size": (381, 480), "alt": "Cover of Uberland: How Algorithms Are Rewriting the Rules of Work, by Alex Rosenblat"}, "name": "Alex Rosenblat", "short": "Dr. Rosenblat", "he": "she",
  "role_short": "Director of Sociotechnical Research, The Markup & CalMatters",
  "bio": [
   "Dr. Alex Rosenblat is the director of sociotechnical research at The Markup and CalMatters, where she investigates how AI and dark patterns affect patient privacy and health care.",

@@ -179,12 +179,19 @@ def guest_page(g, all_guests):
     hook = strip_tags(ep["focus"] or "")
     now = f'<p class="now"><strong>Now:</strong> {e(g["now"])}</p>' if g["now"] else ""
     fam = f'<p class="note" id="family-note"><span aria-hidden="true">* </span>{e(g["family"])}</p>' if g["family"] else ""
+    # Guest photo (Acadia, Dec 20): only for guests who sent one; file is img/guests/<slug>.webp
+    photo = (f'<img class="guest-photo" src="../img/guests/{g["slug"]}.webp" width="240" height="240" alt="Photo of {e(g["name"])}">'
+             if (OUT / "img" / "guests" / f'{g["slug"]}.webp').exists() else "")
+    # A guest who prefers no photo can show a book cover instead (never a photo of them)
+    if not photo and g.get("cover"):
+        cw, ch = g["cover"]["size"]
+        photo = f'<img class="guest-photo guest-cover" src="../img/guests/{g["cover"]["file"]}" width="{cw}" height="{ch}" alt="{e(g["cover"]["alt"])}">'
     fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
                 f"{g['name']} on Paths of Curiosity in an AI World: career path, episode links, books by {g['short']} and {pron[1]} picks for students.",
                 up, f"Guest {g['name']}"), header(up, "guest")]
     out.append(f'''<main id="main">
-<div class="hero"><div class="wrap">
+<div class="hero{' has-photo' if photo else ''}"><div class="wrap">{photo}<div class="hero-text">
   <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}</p>
   <h1>{e(g['name'])}{fn} <span class="creds">{e(g['creds'])}</span></h1>
   <p class="role">{e(role_of(ep))}<small>Role when we recorded</small></p>
@@ -192,7 +199,7 @@ def guest_page(g, all_guests):
   <p class="lede" style="margin-top:18px">{e(hook)}</p>
   {fam}
   <div class="btns" aria-label="Listen to the episode">{listen_btns(ep)}</div>
-</div></div>''')
+</div></div></div>''')
     if g.get("key_quote"):
         out.append(f'''<section class="band alt" aria-label="Key quote"><div class="wrap">
   <blockquote><p>\u201c{e(g['key_quote'])}\u201d</p></blockquote><p>{e(g['short'])}</p>
