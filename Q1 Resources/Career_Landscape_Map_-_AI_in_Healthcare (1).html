@@ -565,6 +565,9 @@
   .qr-caption { font-size: 12px; color: var(--gray); display: block; margin-top: 4px; }
   @media (max-width: 800px) { .footer { grid-template-columns: 1fr; } .footer-right { justify-content: flex-start; text-align: left; } .footer-right .footer-text { text-align: left; } }
   @media print { .qr-box { border: 1px solid #dde2f0; } .qr-caption { color: #555 !important; } }
+
+  /* Curved path arrow on first steps (Dec 2026) */
+  .step-arrow { width: 1.05em; height: 1.05em; vertical-align: -0.2em; margin-right: 5px; flex-shrink: 0; }
 </style>
 </head>
 <body>
@@ -572,7 +575,7 @@
 
   <!-- PRINT NOTICE -->
   <div class="print-notice">
-    <div class="print-notice-text"><span aria-hidden="true">🖨️</span> <strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
+    <div class="print-notice-text"><strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
     <button class="print-btn" onclick="window.print()">Print this page</button>
   </div>
 
@@ -595,7 +598,7 @@
       <p>AI isn't replacing healthcare workers — it's changing what they do. The most in-demand roles will belong to people who can think across data, people, ethics, and systems simultaneously. This map shows where those careers live, what they require, and how to start exploring them now.</p>
     </div>
     <div class="guest-legend">
-      <div class="legend-title" role="heading" aria-level="2"><span aria-hidden="true">&#11088;</span> Our Six Podcast Guests — See Where They Appear</div>
+      <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
       <div>
         <span class="guest-pill"><span class="guest-dot">1</span>Chris Longhurst · Seattle Children's</span>
         <span class="guest-pill"><span class="guest-dot">2</span>Julia Adler-Milstein · UCSF</span>
@@ -632,7 +635,7 @@
           <div class="role-meta">
             <span class="role-tag">Medicine / NP / PA</span>
             <span class="role-tag skills">Bio + empathy + ethics</span>
-            <span class="role-tag spark">&#8627; Volunteer in clinical settings</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Volunteer in clinical settings</span>
           </div>
         </div>
         <div class="role">
@@ -646,7 +649,7 @@
           <div class="role-meta">
             <span class="role-tag">Medicine / Critical Care</span>
             <span class="role-tag skills">Physiology + rapid decisions</span>
-            <span class="role-tag spark">&#8627; Study anatomy + statistics</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Study anatomy + statistics</span>
           </div>
         </div>
       </div>
@@ -674,7 +677,7 @@
           <div class="role-meta">
             <span class="role-tag">Informatics / Medicine</span>
             <span class="role-tag skills">Systems thinking + communication</span>
-            <span class="role-tag spark">&#8627; Learn SQL + explore public datasets</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Learn SQL + explore public datasets</span>
           </div>
         </div>
         <div class="role">
@@ -689,7 +692,7 @@
           <div class="role-meta">
             <span class="role-tag">Leadership / Medicine</span>
             <span class="role-tag skills">Strategy + clinical experience</span>
-            <span class="role-tag spark">&#8627; Follow AMIA / ACMI publications</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Follow AMIA / ACMI publications</span>
           </div>
         </div>
       </div>
@@ -717,7 +720,7 @@
           <div class="role-meta">
             <span class="role-tag">Data Science / ML</span>
             <span class="role-tag skills">Python + statistics + curiosity</span>
-            <span class="role-tag spark">&#8627; Try a public health dataset project</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Try a public health dataset project</span>
           </div>
         </div>
         <div class="role">
@@ -731,7 +734,7 @@
           <div class="role-meta">
             <span class="role-tag">HCI / CS Research</span>
             <span class="role-tag skills">Signal processing + ethics</span>
-            <span class="role-tag spark">&#8627; Study HCI + ML fundamentals</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Study HCI + ML fundamentals</span>
           </div>
         </div>
       </div>
@@ -759,7 +762,7 @@
           <div class="role-meta">
             <span class="role-tag">Ethics / Policy / AI</span>
             <span class="role-tag skills">Fairness + law + data literacy</span>
-            <span class="role-tag spark">&#8627; Study AI bias case studies</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Study AI bias case studies</span>
           </div>
         </div>
         <div class="role">
@@ -773,7 +776,7 @@
           <div class="role-meta">
             <span class="role-tag">Policy / Public Health</span>
             <span class="role-tag skills">Research design + advocacy</span>
-            <span class="role-tag spark">&#8627; Explore public health + epi</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Explore public health + epi</span>
           </div>
         </div>
       </div>
@@ -802,7 +805,7 @@
         <div class="role-meta">
           <span class="role-tag">Operations / Analytics</span>
           <span class="role-tag skills">Excel + Python + logistics</span>
-          <span class="role-tag spark">&#8627; Model a system you know</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Model a system you know</span>
         </div>
       </div>
       <div class="role">
@@ -816,7 +819,7 @@
         <div class="role-meta">
           <span class="role-tag">Public Health / Epi</span>
           <span class="role-tag skills">Statistics + equity focus</span>
-          <span class="role-tag spark">&#8627; Explore local community datasets</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Explore local community datasets</span>
         </div>
       </div>
       <div class="role">
@@ -828,7 +831,7 @@
         <div class="role-meta">
           <span class="role-tag">Media / Education</span>
           <span class="role-tag skills">Writing + curiosity + science literacy</span>
-          <span class="role-tag spark">&#8627; Start a blog, podcast, or video series</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Start a blog, podcast, or video series</span>
         </div>
       </div>
     </div>

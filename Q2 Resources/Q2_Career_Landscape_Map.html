@@ -565,6 +565,9 @@
   .qr-caption { font-size: 12px; color: var(--gray); display: block; margin-top: 4px; }
   @media (max-width: 800px) { .footer { grid-template-columns: 1fr; } .footer-right { justify-content: flex-start; text-align: left; } .footer-right .footer-text { text-align: left; } }
   @media print { .qr-box { border: 1px solid #dde2f0; } .qr-caption { color: #555 !important; } }
+
+  /* Curved path arrow on first steps (Dec 2026) */
+  .step-arrow { width: 1.05em; height: 1.05em; vertical-align: -0.2em; margin-right: 5px; flex-shrink: 0; }
 </style>
 </head>
 <body>
@@ -572,7 +575,7 @@
 
   <!-- PRINT NOTICE -->
   <div class="print-notice">
-    <div class="print-notice-text"><span aria-hidden="true">🖨️</span> <strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
+    <div class="print-notice-text"><strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
     <button class="print-btn" onclick="window.print()">Print this page</button>
   </div>
 
@@ -595,7 +598,7 @@
       <p>AI isn't replacing lawyers, advocates, or public servants. It's changing what they do, and raising new questions about rights, power, and fairness. The most important roles will belong to people who can think across law, technology, and human impact at once. This map shows where those careers live, what they require, and how to start exploring them now.</p>
     </div>
     <div class="guest-legend">
-      <div class="legend-title" role="heading" aria-level="2"><span aria-hidden="true">&#11088;</span> Our Six Podcast Guests — See Where They Appear</div>
+      <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
       <div>
         <span class="guest-pill"><span class="guest-dot">1</span>Nathan Wessler · ACLU</span>
         <span class="guest-pill"><span class="guest-dot">2</span>Veena Dubal · UC Irvine</span>
@@ -632,7 +635,7 @@
           <div class="role-meta">
             <span class="role-tag">Law / Constitutional Law</span>
             <span class="role-tag skills">Writing + argument + tech literacy</span>
-            <span class="role-tag spark">&#8627; Join mock trial or debate</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Join mock trial or debate</span>
           </div>
         </div>
         <div class="role">
@@ -646,7 +649,7 @@
           <div class="role-meta">
             <span class="role-tag">Law / Civil Rights</span>
             <span class="role-tag skills">Law + data literacy + empathy</span>
-            <span class="role-tag spark">&#8627; Study real cases of algorithmic bias</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Study real cases of algorithmic bias</span>
           </div>
         </div>
       </div>
@@ -673,7 +676,7 @@
           <div class="role-meta">
             <span class="role-tag">Law / Labor Studies</span>
             <span class="role-tag skills">Research + legal reasoning</span>
-            <span class="role-tag spark">&#8627; Read about gig worker lawsuits</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Read about gig worker lawsuits</span>
           </div>
         </div>
         <div class="role">
@@ -687,7 +690,7 @@
           <div class="role-meta">
             <span class="role-tag">Advocacy / Labor</span>
             <span class="role-tag skills">Organizing + communication</span>
-            <span class="role-tag spark">&#8627; Interview someone who works for an app</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Interview someone who works for an app</span>
           </div>
         </div>
       </div>
@@ -714,7 +717,7 @@
           <div class="role-meta">
             <span class="role-tag">Law / Legal Tech</span>
             <span class="role-tag skills">Data skills + legal process</span>
-            <span class="role-tag spark">&#8627; Try a basic text-search project</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Try a basic text-search project</span>
           </div>
         </div>
         <div class="role">
@@ -728,7 +731,7 @@
           <div class="role-meta">
             <span class="role-tag">Law / Management</span>
             <span class="role-tag skills">Strategy + change management</span>
-            <span class="role-tag spark">&#8627; Explore how legal teams use technology</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Explore how legal teams use technology</span>
           </div>
         </div>
       </div>
@@ -756,7 +759,7 @@
           <div class="role-meta">
             <span class="role-tag">Policy / Government</span>
             <span class="role-tag skills">Research + writing + data literacy</span>
-            <span class="role-tag spark">&#8627; Follow a local tech policy debate</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Follow a local tech policy debate</span>
           </div>
         </div>
         <div class="role">
@@ -770,7 +773,7 @@
           <div class="role-meta">
             <span class="role-tag">Social Science / Policy</span>
             <span class="role-tag skills">Listening + interviewing + analysis</span>
-            <span class="role-tag spark">&#8627; Read about who runs the internet</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Read about who runs the internet</span>
           </div>
         </div>
       </div>
@@ -800,7 +803,7 @@
         <div class="role-meta">
           <span class="role-tag">Academia / Law</span>
           <span class="role-tag skills">Research + teaching</span>
-          <span class="role-tag spark">&#8627; Write a short case summary</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Write a short case summary</span>
         </div>
       </div>
       <div class="role">
@@ -814,7 +817,7 @@
         <div class="role-meta">
           <span class="role-tag">Education / Professional Training</span>
           <span class="role-tag skills">Teaching + program design</span>
-          <span class="role-tag spark">&#8627; Compare how two fields train people</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Compare how two fields train people</span>
         </div>
       </div>
       <div class="role">
@@ -826,7 +829,7 @@
         <div class="role-meta">
           <span class="role-tag">Media / Civic Education</span>
           <span class="role-tag skills">Writing + curiosity + legal literacy</span>
-          <span class="role-tag spark">&#8627; Start a blog, podcast, or video series</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Start a blog, podcast, or video series</span>
         </div>
       </div>
     </div>
