@@ -8,6 +8,12 @@
 <meta property="og:title" content="Paths of Curiosity in an AI World"/>
 <meta property="og:description" content="Exploring tomorrow's careers through the lens of AI. A podcast by Acadia and Alora Holve."/>
 <meta property="og:image" content="https://pathsofcuriosity.com/logo-og.jpg"/>
+<link rel="icon" href="favicon.png" type="image/png"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<meta property="og:url" content="https://pathsofcuriosity.com/"/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://pathsofcuriosity.com/"/>
 <link rel="stylesheet" href="fonts/fonts.css"/>
 <style>
   :root {
@@ -459,6 +465,7 @@
     footer { padding: 40px 20px; }
   }
   .res-tab.active .res-tab-sub { color: #fff; opacity: 1; }
+  .ep-guest .fn { color: var(--cobalt-light); text-decoration: none; font-weight: 700; margin-left: 2px; }
   .family-note { font-size: 14px; color: #c6cfe6; background: rgba(91,135,245,0.1); border-left: 3px solid var(--cobalt-light); border-radius: 6px; padding: 12px 16px; margin-bottom: 24px; line-height: 1.6; }
   .ep-now { display: block; margin-top: 4px; color: #c6cfe6; font-weight: 400; }
 </style>
@@ -513,13 +520,13 @@
         <div class="section-divider"></div>
         <p class="section-desc">Each quarter we release a focused six-guest mini-series diving deep into one major domain. You'll hear directly from working professionals, researchers, leaders, builders, who break down what their jobs actually look like today and where their fields are heading.</p>
         <p class="section-desc" style="margin-top:16px;">We're students figuring this out alongside you. This podcast is how we do it, one conversation at a time.</p>
-        <p class="section-desc" style="margin-top:16px; font-style:italic; color:#5b87f5;">Designed for students, parents, and college advisors who want real clarity, not hype.</p>
+        <p class="section-desc" style="margin-top:16px; font-style:italic; color:#5b87f5;">Designed for students, parents, teachers, counselors and librarians who want real clarity, not hype.</p>
       </div>
       <div class="about-tracks">
         <div class="track-card"><div class="track-icon" aria-hidden="true">🧬</div><div class="track-name">Mind, Body & Living Systems</div><div class="track-desc">Health, biology, environment, cognitive science</div></div>
         <div class="track-card"><div class="track-icon" aria-hidden="true">⚖️</div><div class="track-name">Power, Law & Civic Life</div><div class="track-desc">Justice, governance, democracy, security</div></div>
         <div class="track-card"><div class="track-icon" aria-hidden="true">🧠</div><div class="track-name">Data, Behavior & Human Systems</div><div class="track-desc">Economics, psychology, markets, decisions</div></div>
-        <div class="track-card"><div class="track-icon" aria-hidden="true">⚙️</div><div class="track-name">Engineering, Science & Discovery</div><div class="track-desc">Infrastructure, energy, space, robotics</div></div>
+        <div class="track-card"><div class="track-icon" aria-hidden="true">⚙️</div><div class="track-name">Engineering, Science & Discovery</div><div class="track-desc">Physics, space, computing, discovery</div></div>
       </div>
     </div>
   </div>
@@ -540,7 +547,7 @@
 
       <!-- ── Q1 ── CLOSED BY DEFAULT, open via JS if desired -->
       <div class="accordion-item" id="acc-q1">
-        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q1-body" onclick="toggleAccordion(\'acc-q1\')">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q1-body" onclick="toggleAccordion('acc-q1')">
           <div class="accordion-trigger-left">
             <span class="accordion-q-badge q-badge-q1">Q1 · 2026</span>
             <div class="accordion-trigger-titles">
@@ -555,17 +562,17 @@
         </button>
         <div class="accordion-body" id="acc-q1-body">
           <div class="accordion-body-inner">
-            <p class="family-note">Two Q1 guests, Erin Holve and Chris Longhurst, are our aunt and uncle. We invited them because they lead their fields. Every other guest came through outreach.</p>
+            <p class="family-note" id="family-note"><span aria-hidden="true">* </span>Two Q1 guests, Erin Holve and Chris Longhurst, are our aunt and uncle. We invited them because they lead their fields. Every other guest came through outreach.</p>
             <div class="episodes-grid">
               <div class="episode-card">
                 <div class="ep-number">Episode 01</div>
-                <div class="ep-guest">Christopher Longhurst, MD, MS</div>
+                <div class="ep-guest">Christopher Longhurst, MD, MS<a class="fn" href="#family-note" aria-label="Family member, see note above">*</a></div>
                 <div class="ep-title">CEO, Seattle Children's Hospital</div>
                 <div class="ep-focus">Mission control centers, AI in hospital operations, restoring humanism in medicine through ambient AI scribes.</div>
                 <span class="ep-tag">Clinical Leadership</span>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/2x48cTz8DbMrvtGRpYSJOA" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 01" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/es/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000744203970&l=en-GB" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 01" data-platform="apple" target="_blank">♫ Apple</a>
+                  <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000744203970" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 01" data-platform="apple" target="_blank">♫ Apple</a>
                   <a href="https://www.youtube.com/watch?v=_1wQL3Dj3Vs&t=7s" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 01" data-platform="youtube" target="_blank">▶ YouTube</a>
                 </div>
               </div>
@@ -577,7 +584,7 @@
                 <span class="ep-tag">Health Policy</span>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/70nLEa4sE8cyVSpF1aG2SH" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 02" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/es/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000745893309&l=en-GB" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 02" data-platform="apple" target="_blank">♫ Apple</a>
+                  <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000745893309" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 02" data-platform="apple" target="_blank">♫ Apple</a>
                   <a href="https://www.youtube.com/watch?v=2SN85ZGeoMs" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 02" data-platform="youtube" target="_blank">▶ YouTube</a>
                 </div>
               </div>
@@ -589,7 +596,7 @@
                 <span class="ep-tag">Emergency &amp; Critical Care</span>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/6ApmXTfg1ymPNIokgMk9iP" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 03" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/es/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000747862994&l=en-GB" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 03" data-platform="apple" target="_blank">♫ Apple</a>
+                  <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000747862994" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 03" data-platform="apple" target="_blank">♫ Apple</a>
                   <a href="https://www.youtube.com/watch?v=VB8JRA4FoAQ" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 03" data-platform="youtube" target="_blank">▶ YouTube</a>
                 </div>
               </div>
@@ -601,13 +608,13 @@
                 <span class="ep-tag">Pediatric Informatics</span>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/3El9tbyUYcRosRY5fvjo2s" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 04" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/es/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000750152425&l=en-GB" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 04" data-platform="apple" target="_blank">♫ Apple</a>
+                  <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000750152425" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 04" data-platform="apple" target="_blank">♫ Apple</a>
                   <a href="https://www.youtube.com/watch?v=2W4NXAnMiuY" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 04" data-platform="youtube" target="_blank">▶ YouTube</a>
                 </div>
               </div>
               <div class="episode-card">
                 <div class="ep-number">Episode 05</div>
-                <div class="ep-guest">Erin Holve, PhD, MPH, MPP</div>
+                <div class="ep-guest">Erin Holve, PhD, MPH, MPP<a class="fn" href="#family-note" aria-label="Family member, see note above">*</a></div>
                 <div class="ep-title">Chief Research Infrastructure Officer, PCORI</div>
                 <div class="ep-focus">Dr. Holve helped write HIPAA, the federal law protecting your medical privacy. Now she's watching AI test every boundary of it.</div>
                 <span class="ep-tag">Outcomes Research</span>
@@ -635,7 +642,7 @@
               <div class="episode-card" style="max-width:400px; width:100%;">
                 <div class="ep-number">Episode 07</div>
                 <div class="ep-guest">AI in Healthcare Recap</div>
-                <div class="ep-title">Season 1 Finale</div>
+                <div class="ep-title">Quarter 1 Finale</div>
                 <div class="ep-focus">A synthesis of key insights from our six deep-dive conversations, mapping the future of healthcare careers.</div>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/0NtbmlI5hkBzlUMWuGwnrk" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Episode 7','play-spotify')">♫ Spotify</a>
@@ -650,7 +657,7 @@
 
       <!-- ── Q2 ── -->
       <div class="accordion-item" id="acc-q2">
-        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q2-body" onclick="toggleAccordion(\'acc-q2\')">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q2-body" onclick="toggleAccordion('acc-q2')">
           <div class="accordion-trigger-left">
             <span class="accordion-q-badge q-badge-q2">Q2 · 2026</span>
             <div class="accordion-trigger-titles">
@@ -774,7 +781,7 @@
 
       <!-- ── Q3 ── -->
       <div class="accordion-item" id="acc-q3">
-        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q3-body" onclick="toggleAccordion(\'acc-q3\')">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q3-body" onclick="toggleAccordion('acc-q3')">
           <div class="accordion-trigger-left">
             <span class="accordion-q-badge q-badge-q3">Q3 · 2026</span>
             <div class="accordion-trigger-titles">
@@ -898,7 +905,7 @@
 
       <!-- ── Q4 ── -->
       <div class="accordion-item" id="acc-q4">
-        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q4-body" onclick="toggleAccordion(\'acc-q4\')">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q4-body" onclick="toggleAccordion('acc-q4')">
           <div class="accordion-trigger-left">
             <span class="accordion-q-badge q-badge-q4">Q4 · 2026</span>
             <div class="accordion-trigger-titles">
@@ -1074,7 +1081,7 @@
           <div class="resource-title">Teach This</div>
           <div class="resource-desc">Everything you need to use the healthcare mini-series in a classroom or advisory session. Discussion prompts, learning objectives, and activities, ready to go, no prep required.</div>
           <div class="resource-buttons">
-            <a href="Q1%20Resources/educator_guide_AI_healthcare_v3%20(2).docx" target="_blank" class="btn-view res-btn" data-name="Teach This" data-action="view">👁 Preview</a>
+            <a href="Q1%20Resources/Q1_Educator_Guide.pdf" target="_blank" class="btn-view res-btn" data-name="Teach This" data-action="view">👁 Preview</a>
             <a href="Q1%20Resources/educator_guide_AI_healthcare_v3%20(2).docx" download class="btn-download res-btn" data-name="Teach This" data-action="download">↓ Download</a>
           </div>
         </div>
@@ -1110,7 +1117,7 @@
           <div class="resource-title">Teach This</div>
           <div class="resource-desc">Everything you need to teach the power-and-law mini-series. Discussion prompts, learning objectives, and activities built around algorithmic governance and civil liberties.</div>
           <div class="resource-buttons">
-            <a href="Q2%20Resources/Q2_Educator_Guide.docx" target="_blank" class="btn-view res-btn" data-name="Q2 Teach This" data-action="view">👁 Preview</a>
+            <a href="Q2%20Resources/Q2_Educator_Guide.pdf" target="_blank" class="btn-view res-btn" data-name="Q2 Teach This" data-action="view">👁 Preview</a>
             <a href="Q2%20Resources/Q2_Educator_Guide.docx" download class="btn-download res-btn" data-name="Q2 Teach This" data-action="download">↓ Download</a>
           </div>
         </div>
@@ -1146,7 +1153,7 @@
           <div class="resource-title">Teach This</div>
           <div class="resource-desc">Everything you need to teach the data-and-behavior mini-series. Discussion prompts, learning objectives, and activities on nudges, algorithm aversion, and data power.</div>
           <div class="resource-buttons">
-            <a href="Q3%20Resources/Q3_Educator_Guide.docx" target="_blank" class="btn-view res-btn" data-name="Q3 Teach This" data-action="view">👁 Preview</a>
+            <a href="Q3%20Resources/Q3_Educator_Guide.pdf" target="_blank" class="btn-view res-btn" data-name="Q3 Teach This" data-action="view">👁 Preview</a>
             <a href="Q3%20Resources/Q3_Educator_Guide.docx" download class="btn-download res-btn" data-name="Q3 Teach This" data-action="download">↓ Download</a>
           </div>
         </div>
@@ -1656,6 +1663,6 @@
     });
   }
 
-  // Open Q2 by default since it's now airing
+  // Open Q4 by default since it's now airing
   window.addEventListener('load', function() { toggleAccordion('acc-q4'); });
 </script>
