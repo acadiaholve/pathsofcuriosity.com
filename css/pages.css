@@ -99,3 +99,14 @@ footer.site a { display: inline-block; padding: 6px 2px; }
 .q-tile { width: 52px; height: 52px; border-radius: 12px; background: var(--navy, #081e6a); border: 1px solid rgba(91,135,245,0.35); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
 .q-tile.sm { width: 38px; height: 38px; border-radius: 9px; margin: 0; flex: none; }
 h3.with-icon { display: flex; align-items: center; gap: 12px; }
+
+/* Guest photo on guest pages (only when the guest sent one) */
+.hero.has-photo .wrap { display: grid; grid-template-columns: 1fr 240px; gap: 8px 40px; align-items: start; }
+.hero.has-photo .guest-photo { grid-column: 2; grid-row: 1; width: 240px; height: 240px; border-radius: 50%; object-fit: cover; border: 3px solid var(--gold); background: var(--panel); margin-top: 8px; }
+.hero.has-photo .hero-text { grid-column: 1; grid-row: 1; }
+@media (max-width: 760px) {
+  .hero.has-photo .wrap { grid-template-columns: 1fr; }
+  .hero.has-photo .guest-photo { grid-row: 1; grid-column: 1; width: 132px; height: 132px; margin: 0 0 8px; }
+  .hero.has-photo .hero-text { grid-row: 2; }
+}
+@media print { .guest-photo { display: none; } }
