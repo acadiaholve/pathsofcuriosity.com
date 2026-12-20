@@ -209,11 +209,6 @@ def guest_page(g, all_guests):
     <p>4 \u00d7 6 inches, front and back. Print double-sided and flip on the long edge. Collect all six from Q{q}. Free to share for teaching (CC BY-NC-SA 4.0).</p>
   </div>
 </div></section>''')
-    else:
-        out.append(f'''<section aria-labelledby="pf"><div class="wrap">
-  <h2 id="pf">Path Finder <span class="tag">{num(g)}</span></h2>
-  <p>{e(g['short'])}\u2019s Path Finder, a printable card that traces {pron[1]} career path, is coming soon.</p>
-</div></section>''')
     if g["bio"]:
         out.append(f'''<section aria-labelledby="about"><div class="wrap">
   <h2 id="about">About {e(g['short'])}</h2>{''.join(f'<p>{e(p)}</p>' for p in g['bio'])}
@@ -273,7 +268,7 @@ def series_page(q, eps, gs):
     pfl = "".join(f'<li><a class="btn" href="../path-finder/{pf_stem(g)}.pdf" data-track="Path Finder {num(g)}|download-color">{num(g)} {e(g["name"])}</a></li>' for g in pf)
     pfl_low = "".join(f'<a href="../path-finder/{pf_stem(g)}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink">{num(g)}</a>{" \u00b7 " if i < len(pf) - 1 else ""}' for i, g in enumerate(pf))
     pf_block = (f'''<h3 style="margin-top:28px">Path Finders: collect all six</h3><p>Printable 4 \u00d7 6 cards that trace each guest\u2019s career path.</p><ul class="btns" style="list-style:none">{pfl}</ul><p style="margin-top:12px">Printer-friendly low-ink versions: {pfl_low}</p>'''
-                if pf else '<h3 style="margin-top:28px">Path Finders</h3><p>Printable career-path cards for this series are coming soon.</p>')
+                if pf else '')
     fam = f'<p class="note" id="family-note"><span aria-hidden="true">* </span>{e(s["family"])}</p>' if s.get("family") else ""
     return "".join([head(f"Q{q} {YEAR}: {s['title']} \u00b7 Paths of Curiosity in an AI World", f"Q{q} {YEAR} of Paths of Curiosity in an AI World: {s['desc']}", up, f"Series Q{q}"),
         header(up, "series"),

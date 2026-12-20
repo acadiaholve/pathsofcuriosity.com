@@ -586,6 +586,9 @@
   .cluster-subtitle, .spark-subtitle { color: #ffffff !important; }
   .spark-card-header.gold .spark-title, .spark-card-header.gold .spark-subtitle, .spark-card-header.teal-light .spark-title, .spark-card-header.teal-light .spark-subtitle { color: #07090f !important; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+  /* Curved path arrow on first steps (Dec 2026) */
+  .step-arrow { width: 1.05em; height: 1.05em; vertical-align: -0.2em; margin-right: 5px; flex-shrink: 0; }
 </style>
 </head>
 <body>
@@ -593,7 +596,7 @@
 
   <!-- PRINT NOTICE -->
   <div class="print-notice">
-    <div class="print-notice-text"><span aria-hidden="true">🖨️</span> <strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
+    <div class="print-notice-text"><strong>Printer friendly.</strong> This page prints cleanly on a white background. No ink waste.</div>
     <button class="print-btn" onclick="window.print()">Print this page</button>
   </div>
 
@@ -616,7 +619,7 @@
       <p>Most of the universe is still unexplained. The people working on it hunt for particles no one has caught, recreate nuclei that last a fraction of a second, listen for black holes colliding, grow galaxies inside supercomputers, and turn quantum chips into detectors. AI now sorts their data, writes some of their code, and flags signals, but people still decide which questions matter and whether an answer is real. This map shows where those careers live, what they require, and how to start exploring them now.</p>
     </div>
     <div class="guest-legend">
-      <div class="legend-title" role="heading" aria-level="2"><span aria-hidden="true">&#11088;</span> Our Six Podcast Guests — See Where They Appear</div>
+      <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
       <div>
         <span class="guest-pill"><span class="guest-dot">1</span>Daniel Whiteson · UC Irvine</span>
         <span class="guest-pill"><span class="guest-dot">2</span>Artemis Spyrou · Michigan State / FRIB</span>
@@ -652,7 +655,7 @@
           <div class="role-meta">
             <span class="role-tag">Physics / Research</span>
             <span class="role-tag skills">Physics + statistics + coding</span>
-            <span class="role-tag spark">&#8627; Explore real CERN open data</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Explore real CERN open data</span>
           </div>
         </div>
         <div class="role">
@@ -666,7 +669,7 @@
           <div class="role-meta">
             <span class="role-tag">Physics / Astronomy</span>
             <span class="role-tag skills">Physics + math + lab work</span>
-            <span class="role-tag spark">&#8627; Trace where five elements in your body were made</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Trace where five elements in your body were made</span>
           </div>
         </div>
       </div>
@@ -693,7 +696,7 @@
           <div class="role-meta">
             <span class="role-tag">Astronomy / Physics</span>
             <span class="role-tag skills">Physics + data analysis + patience</span>
-            <span class="role-tag spark">&#8627; Classify glitches on Gravity Spy</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Classify glitches on Gravity Spy</span>
           </div>
         </div>
         <div class="role">
@@ -707,7 +710,7 @@
           <div class="role-meta">
             <span class="role-tag">Astronomy / Education</span>
             <span class="role-tag skills">Science + teaching + storytelling</span>
-            <span class="role-tag spark">&#8627; Visit a planetarium and ask a scientist a question</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Visit a planetarium and ask a scientist a question</span>
           </div>
         </div>
       </div>
@@ -734,7 +737,7 @@
           <div class="role-meta">
             <span class="role-tag">Physics / Computing</span>
             <span class="role-tag skills">Math + programming + physics</span>
-            <span class="role-tag spark">&#8627; Code a simple gravity simulation</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Code a simple gravity simulation</span>
           </div>
         </div>
         <div class="role">
@@ -748,7 +751,7 @@
           <div class="role-meta">
             <span class="role-tag">Engineering / IT</span>
             <span class="role-tag skills">Linux + hardware + problem solving</span>
-            <span class="role-tag spark">&#8627; Build or repair a computer</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Build or repair a computer</span>
           </div>
         </div>
       </div>
@@ -775,7 +778,7 @@
           <div class="role-meta">
             <span class="role-tag">Physics / Engineering</span>
             <span class="role-tag skills">Physics + electronics + coding</span>
-            <span class="role-tag spark">&#8627; Build a cloud chamber to see cosmic rays</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Build a cloud chamber to see cosmic rays</span>
           </div>
         </div>
         <div class="role">
@@ -789,7 +792,7 @@
           <div class="role-meta">
             <span class="role-tag">Physics / Computer Science</span>
             <span class="role-tag skills">Math + physics + logic</span>
-            <span class="role-tag spark">&#8627; Try a free online quantum computer</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Try a free online quantum computer</span>
           </div>
         </div>
       </div>
@@ -819,7 +822,7 @@
         <div class="role-meta">
           <span class="role-tag">Engineering</span>
           <span class="role-tag skills">Physics + electronics + design</span>
-          <span class="role-tag spark">&#8627; Join a robotics or electronics club</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Join a robotics or electronics club</span>
         </div>
       </div>
       <div class="role">
@@ -835,7 +838,7 @@
         <div class="role-meta">
           <span class="role-tag">Computer Science / Data</span>
           <span class="role-tag skills">Python + statistics + skepticism</span>
-          <span class="role-tag spark">&#8627; Train a simple classifier on real data</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Train a simple classifier on real data</span>
         </div>
       </div>
       <div class="role">
@@ -850,7 +853,7 @@
         <div class="role-meta">
           <span class="role-tag">Media / Education</span>
           <span class="role-tag skills">Writing + curiosity + science literacy</span>
-          <span class="role-tag spark">&#8627; Explain one physics idea a week</span>
+          <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Explain one physics idea a week</span>
         </div>
       </div>
     </div>
