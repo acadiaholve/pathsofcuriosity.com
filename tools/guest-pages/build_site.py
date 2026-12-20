@@ -129,16 +129,29 @@ def head(title, desc, up, page):
 '''
 
 def header(up, current=None):
-    items = [("Series", series_href(CURRENT_Q, up), "series"), ("All episodes", f"{up}episodes.html", "episodes"),
-             ("Guest Bookshelf", f"{up}bookshelf.html", "bookshelf"), ("Free resources", f"{up}index.html#resources", "res"), ("Press", f"{up}press.html", "press")]
-    nav = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for t, h, k in items)
-    return f'''<header class="site"><div class="wrap"><a href="{up}index.html">Paths of <span>Curiosity</span>&nbsp;in an AI World</a>
-<nav aria-label="Main">{nav}</nav></div></header>
+    # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
+    items = [("Roadmap", f"{up}index.html#about", "roadmap"), ("Episodes", f"{up}episodes.html", "episodes"),
+             ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
+             ("Teach This", f"{up}index.html#educators", "teach"), ("About Us", f"{up}index.html#about-us", "about"),
+             ("Press", f"{up}press.html", "press")]
+    if current in ("series", "topics", "guest"):
+        current = "episodes"
+    links = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a></li>' for t, h, k in items)
+    return f'''<header class="site"><nav class="site-nav" aria-label="Main">
+  <a href="{up}index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P\u2197C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="nav-links">{links}<li><a href="{up}index.html#contact" class="nav-cta">Contact</a></li></ul>
+</nav></header>
 '''
 
 def footer(up):
-    return f'''<footer class="site"><p>{LICENSE}</p>
-<p><a href="mailto:pathsofcuriosity@gmail.com">pathsofcuriosity@gmail.com</a> \u00b7 <a href="{up}press.html">Press</a> \u00b7 <a href="{up}privacy.html">Privacy</a> \u00b7 <a href="{up}accessibility.html">Accessibility</a></p></footer>
+    return f'''<footer class="site"><div class="footer-inner">
+  <div class="footer-left">
+    <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
+    <p>{LICENSE}</p>
+  </div>
+  <div class="footer-links"><a href="{up}index.html#about">Roadmap</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}index.html#educators">Teach This</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
+</div></footer>
 <script src="{up}js/pages.js"></script>
 </body>
 </html>
@@ -169,7 +182,7 @@ def guest_page(g, all_guests):
     fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
                 f"{g['name']} on Paths of Curiosity in an AI World: career path, episode links, books by {g['short']} and {pron[1]} picks for students.",
-                up, f"Guest {g['name']}"), header(up)]
+                up, f"Guest {g['name']}"), header(up, "guest")]
     out.append(f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}</p>
@@ -230,7 +243,6 @@ def guest_page(g, all_guests):
   <ul class="btns" style="list-style:none">{res}<li><a class="btn gold" href="../bookshelf.html">Guest Bookshelf</a></li></ul>
   <h3 style="margin-top:28px">More guests from <a href="../{series_href(q)}">Q{q}: {e(s['title'])}</a></h3>
   <ul class="btns" style="list-style:none">{oth}</ul>
-  <p style="margin-top:22px">A corrected transcript of this episode is coming in 2027.</p>
 </div></section>
 </main>''')
     out.append(footer(up))
@@ -381,7 +393,7 @@ def topic_page(q, eps, gs):
     fam = f'<p class="note" id="family-note"><span aria-hidden="true">* </span>{e(s["family"])}</p>' if s.get("family") else ""
     tnav = "".join(f'<a class="btn" href="{SERIES[n]["topic"]}.html"{" aria-current=\"page\"" if n == q else ""}>{e(SERIES[n]["short"])}</a>' for n in SERIES)
     return "".join([head(f"{s['title']} \u00b7 Paths of Curiosity in an AI World", f"Every Paths of Curiosity in an AI World series on {s['title']}: {s['areas']}.", up, f"Topic {s['short']}"),
-        header(up),
+        header(up, "topics"),
         f'''<main id="main">
 <div class="hero"><div class="wrap">
   <div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div>
