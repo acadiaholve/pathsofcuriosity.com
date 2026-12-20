@@ -125,6 +125,9 @@ def head(title, desc, up, page):
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png"/>
 <link rel="stylesheet" href="{up}fonts/fonts.css"/>
 <link rel="stylesheet" href="{up}css/pages.css?v={ASSET_V}"/>
+<style>/* Menu layout inline too, so it never depends on a cached stylesheet */
+.nav-links{{display:flex;align-items:center;list-style:none;margin:0;padding:0}}
+@media (max-width:900px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
 </head>
 <body data-page="{e(page)}">
 <a class="skip-link" href="#main">Skip to main content</a>
