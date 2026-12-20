@@ -1,0 +1,45 @@
+// Shared script for series, guest, episode and bookshelf pages.
+// Counts clicks the same way as the home page (no personal data; honors Do Not Track / GPC).
+(function () {
+  var API_URL = 'https://script.google.com/macros/s/AKfycbxx3XSQqfJphHAlYJuCSwNcTiB9vhtq7hTjU6EWnKf6U5lJBnKbP6hYlgP_IoRNrUom2w/exec';
+  function trackEvent(resource, action) {
+    if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+    fetch(API_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ resource: resource, action: action }) }).catch(function () {});
+  }
+  window.trackEvent = trackEvent;
+  var page = document.body.getAttribute('data-page') || document.title;
+  window.addEventListener('load', function () {
+    trackEvent(page, 'arrival');
+    var ok = ['flyer', 'newsletter', 'social', 'qr', 'email', 'youtube', 'linkedin', 'pathfinder'];
+    var m = /[?&]src=([a-z0-9-]+)/i.exec(location.search);
+    if (m && ok.indexOf(m[1].toLowerCase()) !== -1) trackEvent('Arrival', 'src-' + m[1].toLowerCase());
+  });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-ep], [data-track]');
+    if (!a) return;
+    if (a.hasAttribute('data-ep')) trackEvent(a.getAttribute('data-ep'), 'play-' + a.getAttribute('data-platform'));
+    else { var t = a.getAttribute('data-track').split('|'); trackEvent(t[0], t[1] || 'click'); }
+  });
+
+  // Topic filters on the All episodes and Bookshelf pages
+  var bar = document.querySelector('.filters');
+  if (bar) {
+    var buttons = bar.querySelectorAll('button');
+    var items = document.querySelectorAll('[data-q]');
+    var status = document.getElementById('filter-status');
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var q = b.getAttribute('data-filter');
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        var shown = 0;
+        items.forEach(function (it) {
+          var on = q === 'all' || it.getAttribute('data-q') === q;
+          it.hidden = !on;
+          if (on && it.matches('li, article')) shown++;
+        });
+        if (status) status.textContent = 'Showing ' + shown + ' ' + (status.getAttribute('data-noun') || 'items') + '.';
+      });
+    });
+  }
+})();
