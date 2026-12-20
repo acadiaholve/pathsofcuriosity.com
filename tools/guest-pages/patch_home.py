@@ -84,7 +84,7 @@ sub1('  .roadmap-subscribe-row {', '''  .ep-guest-link { display: inline-flex; a
   .roadmap-subscribe-row {''')
 
 # 5. Accordion is gone: drop its load-time opener
-sub1("  // Open Q2 by default since it's now airing\n  window.addEventListener('load', function() { toggleAccordion('acc-q4'); });\n", "")
+sub1("  // Open Q4 by default since it's now airing\n  window.addEventListener('load', function() { toggleAccordion('acc-q4'); });\n", "")
 
 # 6. Nav and footer links
 sub1('    <li><a href="#resources">Resources</a></li>', '    <li><a href="#resources">Resources</a></li>\n    <li><a href="bookshelf.html">Bookshelf</a></li>')

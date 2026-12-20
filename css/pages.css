@@ -93,3 +93,4 @@ footer.site a { display: inline-block; padding: 6px 2px; }
   .path::before { border-color: #000; }
   a { color: #000; }
 }
+.fn { color: var(--gold); text-decoration: none; font-weight: 700; margin-left: 2px; display: inline-block; min-width: 24px; min-height: 24px; text-align: center; }

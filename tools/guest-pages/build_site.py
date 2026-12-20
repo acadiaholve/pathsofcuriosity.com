@@ -118,7 +118,8 @@ def head(title, desc, up, page):
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}"/>
-<link rel="icon" href="{up}img/logo.webp" type="image/webp"/>
+<link rel="icon" href="{up}favicon.png" type="image/png"/>
+<link rel="apple-touch-icon" href="{up}apple-touch-icon.png"/>
 <link rel="stylesheet" href="{up}fonts/fonts.css"/>
 <link rel="stylesheet" href="{up}css/pages.css"/>
 </head>
@@ -244,6 +245,10 @@ def ep_card(ep, g, up, show_series=False):
     now = ""
     if g and g["now"]: now = f'<p class="meta"><strong style="color:var(--gold)">Now:</strong> {e(g["now"])}</p>'
     name = f'<a href="{guest_href(g, up)}">{e(title)}</a>' if g else e(title)
+    if g and g["family"]:
+        note = "#family-note" if not show_series else f"{series_href(g['q'], up)}#family-note"
+        name += f'<a class="fn" href="{note}" aria-label="Family member, see note">*</a>'
+
     label = f"Q{ep['q']} \u00b7 Episode {ep['ep']}" if show_series else f"Episode {ep['ep']}"
     more = f'<a class="more" href="{guest_href(g, up)}">Guest page{" and Path Finder" if g["has_pf"] else ""}</a>' if g else ""
     tag = f'<span class="tag">{e(strip_tags(ep["tag"]))}</span>' if ep["tag"] else ""
@@ -260,7 +265,7 @@ def series_page(q, eps, gs):
     pfl_low = "".join(f'<a href="../path-finder/{pf_stem(g)}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink">{num(g)}</a>{" \u00b7 " if i < len(pf) - 1 else ""}' for i, g in enumerate(pf))
     pf_block = (f'''<h3 style="margin-top:28px">Path Finders: collect all six</h3><p>Printable 4 \u00d7 6 cards that trace each guest\u2019s career path.</p><ul class="btns" style="list-style:none">{pfl}</ul><p style="margin-top:12px">Printer-friendly low-ink versions: {pfl_low}</p>'''
                 if pf else '<h3 style="margin-top:28px">Path Finders</h3><p>Printable career-path cards for this series are coming soon.</p>')
-    fam = f'<p class="note">{e(s["family"])}</p>' if s.get("family") else ""
+    fam = f'<p class="note" id="family-note"><span aria-hidden="true">* </span>{e(s["family"])}</p>' if s.get("family") else ""
     return "".join([head(f"Q{q} {YEAR}: {s['title']} \u00b7 Paths of Curiosity in an AI World", f"Q{q} {YEAR} of Paths of Curiosity in an AI World: {s['desc']}", up, f"Series Q{q}"),
         header(up, "series"),
         f'''<main id="main">
