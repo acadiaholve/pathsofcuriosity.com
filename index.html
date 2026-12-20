@@ -97,6 +97,9 @@
   .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
   .about-tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .track-card { background: white; border-radius: 12px; padding: 20px; border: 1px solid rgba(37,95,241,0.15); transition: all 0.2s; }
+  a.track-card { display: block; text-decoration: none; color: inherit; }
+  a.track-card:hover, a.track-card:focus-visible { border-color: var(--cobalt); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,95,241,0.15); }
+  .track-more { margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--cobalt); }
   .track-card:hover { border-color: var(--cobalt); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,95,241,0.1); }
   .track-icon { width: 44px; height: 44px; background: var(--navy); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
   .series-q { display: inline-flex; align-items: center; gap: 8px; }
@@ -398,6 +401,23 @@
   .resource-card .resource-buttons { margin-top: auto; padding-top: 8px; }
   .channel-icon { color: #fff; font-weight: 700; }
   .ep-guest .fn { white-space: nowrap; }
+  .ep-guest-name { color: inherit; text-decoration: none; }
+  .ep-guest-name:hover, .ep-guest-name:focus-visible { text-decoration: underline; }
+  .meet-guests { margin: 48px 0 32px; }
+  .meet-guests .family-note { color: #3a4466; background: #eef3ff; margin: 16px 0 0; max-width: 70ch; }
+  .meet-guests h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 28px; color: var(--dark); }
+  .meet-guests > p { color: #5a6482; font-size: 15px; margin-top: 8px; max-width: 70ch; }
+  .guests-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-top: 20px; }
+  .guests-col { background: var(--off-white); border-radius: 16px; padding: 20px 22px; border: 1px solid rgba(91,135,245,0.3); }
+  .guests-col h4 { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
+  .q-tile-sm { display: inline-flex; width: 30px; height: 30px; border-radius: 8px; background: rgba(255,255,255,0.06); align-items: center; justify-content: center; flex: none; }
+  .guests-col ul { list-style: none; padding: 0; margin: 0; }
+  .guests-col li { padding: 7px 0; border-top: 1px solid rgba(255,255,255,0.08); }
+  .guests-col li:first-child { border-top: 0; }
+  .guests-col li > a:first-child { color: var(--white); font-weight: 600; font-size: 15px; text-decoration: none; }
+  .guests-col li > a:first-child:hover, .guests-col li > a:first-child:focus-visible { color: var(--cobalt-light); text-decoration: underline; }
+  .guests-col li span { display: block; color: #a8b4cc; font-size: 12.5px; margin-top: 2px; }
+  .guests-col .fn { color: var(--gold); text-decoration: none; font-weight: 700; padding: 4px 8px; margin: -4px -6px -4px 0; }
   @media (max-width: 900px) { .team-card.card-acadia .team-photo { order: 1; } .team-card.card-acadia .team-text { order: 2; } }
 
   .roadmap-subscribe-row { display: flex; gap: 16px; flex-wrap: wrap; justify-content: flex-start; margin-top: 8px; }
@@ -557,10 +577,10 @@
         <p class="section-desc" style="margin-top:16px; font-style:italic; color:#5b87f5;">Designed for students, parents, teachers, counselors and librarians who want real clarity, not hype.</p>
       </div>
       <div class="about-tracks">
-        <div class="track-card"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></div><div class="track-name">Mind, Body & Living Systems</div><div class="track-desc">Health, biology, environment, cognitive science</div></div>
-        <div class="track-card"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></div><div class="track-name">Power, Law & Civic Life</div><div class="track-desc">Justice, governance, democracy, security</div></div>
-        <div class="track-card"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></div><div class="track-name">Data, Behavior & Human Systems</div><div class="track-desc">Economics, psychology, markets, decisions</div></div>
-        <div class="track-card"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></div><div class="track-name">Engineering, Science & Discovery</div><div class="track-desc">Physics, space, computing, discovery</div></div>
+        <a class="track-card" href="topics/mind-body-living-systems.html"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></div><div class="track-name">Mind, Body & Living Systems</div><div class="track-desc">Health, biology, environment, cognitive science</div><div class="track-more">See every episode →</div></a>
+        <a class="track-card" href="topics/power-law-civic-life.html"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></div><div class="track-name">Power, Law & Civic Life</div><div class="track-desc">Justice, governance, democracy, security</div><div class="track-more">See every episode →</div></a>
+        <a class="track-card" href="topics/data-behavior-human-systems.html"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></div><div class="track-name">Data, Behavior & Human Systems</div><div class="track-desc">Economics, psychology, markets, decisions</div><div class="track-more">See every episode →</div></a>
+        <a class="track-card" href="topics/engineering-science-discovery.html"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></div><div class="track-name">Engineering, Science & Discovery</div><div class="track-desc">Physics, space, computing, discovery</div><div class="track-more">See every episode →</div></a>
       </div>
     </div>
   </div>
@@ -582,7 +602,7 @@
               <!-- Ep 01 (Q4) · Daniel Whiteson -->
               <div class="episode-card">
                 <div class="ep-number">Episode 01</div>
-                <div class="ep-guest">Daniel Whiteson, PhD</div>
+                <div class="ep-guest"><a href="guests/daniel-whiteson.html" class="ep-guest-name">Daniel Whiteson, PhD</a></div>
                 <div class="ep-title">Professor of Physics &amp; Astronomy, University of California, Irvine</div>
                 <div class="ep-focus">What is the universe made of at its very smallest scale? Prof. Whiteson hunts for new particles with the ATLAS experiment at CERN’s Large Hadron Collider, using machine learning to sift through collision data no human could ever read.</div>
                 <span class="ep-tag">Particle Physics</span>
@@ -597,7 +617,7 @@
               <!-- Ep 02 (Q4) · Artemis Spyrou -->
               <div class="episode-card">
                 <div class="ep-number">Episode 02</div>
-                <div class="ep-guest">Artemis Spyrou, PhD</div>
+                <div class="ep-guest"><a href="guests/artemis-spyrou.html" class="ep-guest-name">Artemis Spyrou, PhD</a></div>
                 <div class="ep-title">Professor of Physics, Michigan State University &amp; Facility for Rare Isotope Beams</div>
                 <div class="ep-focus">Every atom of oxygen, iron, and gold was forged inside a star or a stellar explosion. Prof. Spyrou runs experiments at the Facility for Rare Isotope Beams to recreate the nuclear reactions that built the elements.</div>
                 <span class="ep-tag">Nuclear Astrophysics</span>
@@ -612,7 +632,7 @@
               <!-- Ep 03 (Q4) · Michael Zevin -->
               <div class="episode-card">
                 <div class="ep-number">Episode 03</div>
-                <div class="ep-guest">Michael Zevin, PhD</div>
+                <div class="ep-guest"><a href="guests/michael-zevin.html" class="ep-guest-name">Michael Zevin, PhD</a></div>
                 <div class="ep-title">Astrophysicist, Adler Planetarium</div>
                 <div class="ep-focus">When black holes collide, they shake spacetime itself. Dr. Zevin uses gravitational waves to uncover the lives and deaths of massive stars, and helps lead Gravity Spy, a citizen-science project that pairs volunteers with machine learning.</div>
                 <span class="ep-tag">Gravitational Waves</span>
@@ -627,7 +647,7 @@
               <!-- Ep 04 (Q4) · Brian O’Shea -->
               <div class="episode-card">
                 <div class="ep-number">Episode 04</div>
-                <div class="ep-guest">Brian O’Shea, PhD</div>
+                <div class="ep-guest"><a href="guests/brian-oshea.html" class="ep-guest-name">Brian O’Shea, PhD</a></div>
                 <div class="ep-title">Professor, Michigan State University &amp; Director, Institute for Cyber-Enabled Research</div>
                 <div class="ep-focus">How do you study the whole universe when you can’t run an experiment on it? Prof. O’Shea builds supercomputer simulations that grow galaxies from the early universe, tracing how cosmic structure came to be.</div>
                 <span class="ep-tag">Cosmology &amp; Simulation</span>
@@ -642,7 +662,7 @@
               <!-- Ep 05 (Q4) · Noah Kurinsky -->
               <div class="episode-card">
                 <div class="ep-number">Episode 05</div>
-                <div class="ep-guest">Noah Kurinsky, PhD</div>
+                <div class="ep-guest"><a href="guests/noah-kurinsky.html" class="ep-guest-name">Noah Kurinsky, PhD</a></div>
                 <div class="ep-title">Staff Scientist, SLAC National Accelerator Laboratory</div>
                 <div class="ep-focus">About 85% of the matter in the universe is dark, and no one has caught a single particle of it. Dr. Kurinsky builds ultra-sensitive detectors, borrowing technology from quantum computing, to go looking for it.</div>
                 <span class="ep-tag">Dark Matter</span>
@@ -657,7 +677,7 @@
               <!-- Ep 06 (Q4) · Shohini Ghose -->
               <div class="episode-card">
                 <div class="ep-number">Episode 06</div>
-                <div class="ep-guest">Shohini Ghose, PhD</div>
+                <div class="ep-guest"><a href="guests/shohini-ghose.html" class="ep-guest-name">Shohini Ghose, PhD</a></div>
                 <div class="ep-title">Professor of Physics &amp; Computer Science, Wilfrid Laurier University</div>
                 <div class="ep-focus">Quantum physics says a particle can be in more than one state at once — and that strangeness may power the next generation of computing and communication. Prof. Ghose studies how to harness quantum laws, and wrote <em>Her Space, Her Time</em>.</div>
                 <span class="ep-tag">Quantum Physics</span>
@@ -724,6 +744,14 @@
     </div>
 
     <!-- Subscribe buttons — always visible below the accordion -->
+<!-- guests-strip:start (generated by tools/guest-pages/build_site.py) -->
+<div class="meet-guests" id="guests">
+  <h3>Meet the guests</h3>
+  <p>Every guest has their own page with how they got where they are, their Path Finder card, their advice for students and the books they recommend.</p>
+  <div class="guests-cols"><div class="guests-col"><h4><span class="q-tile-sm" aria-hidden="true"><svg class="q-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></span>Q1 · Mind &amp; Body</h4><ul><li><a href="guests/christopher-longhurst.html">Christopher Longhurst</a><a class="fn" href="#family-note" aria-label="Family member, see note">*</a><span>CEO, Seattle Children’s Hospital</span></li><li><a href="guests/julia-adler-milstein.html">Julia Adler-Milstein</a><span>Professor and Chief, Clinical Informatics, UCSF</span></li><li><a href="guests/gabriel-wardi.html">Gabriel Wardi</a><span>Critical Care Physician and AI Researcher, UC San Diego</span></li><li><a href="guests/natalie-pageler.html">Natalie Pageler</a><span>SVP and Chief Information Officer, Seattle Children’s</span></li><li><a href="guests/erin-holve.html">Erin Holve</a><a class="fn" href="#family-note" aria-label="Family member, see note">*</a><span>Chief Research Infrastructure Officer, PCORI</span></li><li><a href="guests/mayank-goel.html">Mayank Goel</a><span>Professor, Carnegie Mellon University</span></li></ul></div><div class="guests-col"><h4><span class="q-tile-sm" aria-hidden="true"><svg class="q-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></span>Q2 · Power &amp; Law</h4><ul><li><a href="guests/nathan-wessler.html">Nathan Wessler</a><span>Deputy Director, ACLU Speech, Privacy &amp; Technology Project</span></li><li><a href="guests/veena-dubal.html">Veena Dubal</a><span>Professor of Law, UC Irvine School of Law</span></li><li><a href="guests/maura-grossman.html">Maura Grossman</a><span>Research Professor, University of Waterloo</span></li><li><a href="guests/ramesh-srinivasan.html">Ramesh Srinivasan</a><span>Professor and Author, UCLA</span></li><li><a href="guests/clarence-okoh.html">Clarence Okoh</a><span>Civil Rights Attorney and AI Policy Advocate</span></li><li><a href="guests/jennifer-leonard.html">Jennifer Leonard</a><span>Founder, Creative Lawyers</span></li></ul></div><div class="guests-col"><h4><span class="q-tile-sm" aria-hidden="true"><svg class="q-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></span>Q3 · Data &amp; Behavior</h4><ul><li><a href="guests/syon-bhanot.html">Syon Bhanot</a><span>Associate Professor of Economics, Swarthmore College</span></li><li><a href="guests/aaron-klein.html">Aaron Klein</a><span>Senior Fellow, Brookings Institution</span></li><li><a href="guests/alex-rosenblat.html">Alex Rosenblat</a><span>Director of Sociotechnical Research, The Markup &amp; CalMatters</span></li><li><a href="guests/jathan-sadowski.html">Jathan Sadowski</a><span>Associate Professor and ARC Future Fellow, Monash University</span></li><li><a href="guests/kentaro-toyama.html">Kentaro Toyama</a><span>Professor of Community Information, University of Michigan</span></li><li><a href="guests/berkeley-dietvorst.html">Berkeley Dietvorst</a><span>Professor of Marketing, University of Chicago Booth</span></li></ul></div><div class="guests-col"><h4><span class="q-tile-sm" aria-hidden="true"><svg class="q-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></span>Q4 · Science &amp; Discovery</h4><ul><li><a href="guests/daniel-whiteson.html">Daniel Whiteson</a><span>Professor of Physics &amp; Astronomy, UC Irvine</span></li><li><a href="guests/artemis-spyrou.html">Artemis Spyrou</a><span>Professor of Physics, Michigan State University &amp; FRIB</span></li><li><a href="guests/michael-zevin.html">Michael Zevin</a><span>Astrophysicist, Adler Planetarium</span></li><li><a href="guests/brian-oshea.html">Brian O’Shea</a><span>Professor, Michigan State University</span></li><li><a href="guests/noah-kurinsky.html">Noah Kurinsky</a><span>Staff Scientist, SLAC National Accelerator Laboratory</span></li><li><a href="guests/shohini-ghose.html">Shohini Ghose</a><span>Professor of Physics &amp; Computer Science, Wilfrid Laurier University</span></li></ul></div></div>
+  <p class="family-note" id="family-note"><span aria-hidden="true">* </span>Two Q1 guests, Erin Holve and Chris Longhurst, are our aunt and uncle. We invited them because they lead their fields. Every other guest came through outreach.</p>
+</div>
+<!-- guests-strip:end -->
     <div class="roadmap-subscribe-row">
       <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">♫ Follow on Spotify</a>
       <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">♫ Subscribe on Apple</a>
