@@ -1,0 +1,66 @@
+"""Shared data: series, episodes (parsed from the live index.html on Dec 20, 2026) and guests."""
+import json, pathlib, sys
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import guests_q1, guests_q2, guests_q3, guests_q4
+
+YEAR = 2026
+SERIES = {
+ 1: {"title": "Mind, Body & Living Systems", "sub": "People, Data & Decisions", "short": "Mind & Body",
+     "desc": "Six healthcare leaders on what it means to practice medicine, research and policy when AI is in the room.",
+     "areas": "Health, biology, environment, cognitive science", "status": "Complete",
+     "family": "Two Q1 guests, Erin Holve and Chris Longhurst, are our aunt and uncle. We invited them because they lead their fields. Every other guest came through outreach.",
+     "res": [("Career Landscape Map", "Q1%20Resources/Career_Landscape_Map_-_AI_in_Healthcare%20(1).html", "Career Landscape Map"),
+             ("What\u2019s Your Spark? quiz", "Q1%20Resources/whats_your_spark_quiz.html", "Whats Your Spark"),
+             ("Teach This educator guide (.docx)", "Q1%20Resources/educator_guide_AI_healthcare_v3%20(2).docx", "Teach This")]},
+ 2: {"title": "Power, Law & Civic Life", "sub": "When Algorithms Govern Your Life", "short": "Power & Law",
+     "desc": "Six lawyers and scholars on privacy, courts, work and civil rights when algorithms make the rules.",
+     "areas": "Justice, governance, democracy, security", "status": "Complete",
+     "res": [("Career Landscape Map", "Q2%20Resources/Q2_Career_Landscape_Map.html", "Q2 Career Landscape Map"),
+             ("What\u2019s Your Spark? quiz", "Q2%20Resources/Q2_Whats_Your_Spark_Quiz.html", "Q2 Whats Your Spark"),
+             ("Teach This educator guide (.docx)", "Q2%20Resources/Q2_Educator_Guide.docx", "Q2 Teach This")]},
+ 3: {"title": "Data, Behavior & Human Systems", "sub": "How Data Shapes What We Do, Think, and Become", "short": "Data & Behavior",
+     "desc": "Six researchers on how data and algorithms nudge, sort and steer the choices people make.",
+     "areas": "Economics, psychology, markets, decisions", "status": "Complete",
+     "res": [("Career Landscape Map", "Q3%20Resources/Q3_Career_Landscape_Map.html", "Q3 Career Landscape Map"),
+             ("What\u2019s Your Spark? quiz", "Q3%20Resources/Q3_Whats_Your_Spark_Quiz.html", "Q3 Whats Your Spark"),
+             ("Teach This educator guide (.docx)", "Q3%20Resources/Q3_Educator_Guide.docx", "Q3 Teach This")]},
+ 4: {"title": "Engineering, Science & Discovery", "sub": "From the Smallest Particles to the Universe", "short": "Science & Discovery",
+     "desc": "Six physicists and astronomers on how AI is changing discovery, from particles to galaxies.",
+     "areas": "Physics, astronomy, computing, discovery", "status": "Now airing",
+     "res": [("Career Landscape Map", "Q4%20Resources/Q4_Career_Landscape_Map.html", "Q4 Career Landscape Map"),
+             ("What\u2019s Your Spark? quiz", "Q4%20Resources/Q4_Whats_Your_Spark_Quiz.html", "Q4 Whats Your Spark"),
+             ("Teach This educator guide (PDF)", "Q4%20Resources/Q4_Educator_Guide.pdf", "Q4 Teach This"),
+             ("Teach This educator guide (.docx)", "Q4%20Resources/Q4_Educator_Guide.docx", "Q4 Teach This")]},
+}
+CURRENT_Q = 4
+# Tracking labels used on the home page (Sheet history); 07, 08, 10 had none, so they follow the same numbering.
+DATA_EP_FIX = {(1, 7): "Episode 07", (2, 1): "Episode 08", (2, 3): "Episode 10", (4, 6): "Episode 27", (4, 7): "Episode 28"}
+
+def episodes():
+    eps = json.load(open(HERE / "episodes.json", encoding="utf-8"))
+    for e in eps:
+        e["data_ep"] = e.get("data_ep") or DATA_EP_FIX.get((e["q"], e["ep"]))
+        links = {}
+        for l in e["links"]:
+            u = l[0] if isinstance(l, list) else l
+            k = "Spotify" if "spotify" in u else "Apple Podcasts" if "apple.com" in u else "YouTube" if "youtu" in u else None
+            if k: links[k] = u
+        e["listen"] = links
+    return eps
+
+def guests():
+    eps = {(e["q"], e["ep"]): e for e in episodes()}
+    out = []
+    for g in guests_q1.G + guests_q2.G + guests_q3.G + guests_q4.G:
+        g = dict(g)
+        e = eps[(g["q"], g["ep"])]
+        g["episode"] = e
+        name_creds = e["guest"]
+        g["creds"] = name_creds.split(", ", 1)[1] if ", " in name_creds else ""
+        g.setdefault("now", None); g.setdefault("family", None)
+        for k in ("books_by", "recommended", "made_by"): g.setdefault(k, [])
+        g.setdefault("recommended_note", None); g.setdefault("stops", None); g.setdefault("bio", [])
+        g["has_pf"] = bool(g["stops"])
+        out.append(g)
+    return out

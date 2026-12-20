@@ -362,6 +362,23 @@
   }
   .coming-soon-placeholder p { font-size: 14px; color: var(--gray); line-height: 1.7; }
   .coming-soon-placeholder strong { color: var(--white); }
+  .ep-guest-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; color: var(--cobalt-light); font-weight: 600; font-size: 14px; text-decoration: none; }
+  .ep-guest-link:hover { text-decoration: underline; }
+  .explore { margin-top: 56px; }
+  .explore-title { font-family: 'Playfair Display', Georgia, serif; font-size: 28px; color: #07090f; }
+  .explore-desc { color: #5a6482; font-size: 15px; margin-top: 8px; max-width: 70ch; }
+  .series-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 16px; margin-top: 20px; }
+  .series-card { display: flex; flex-direction: column; gap: 6px; padding: 22px; border-radius: 16px; background: var(--off-white); border: 1px solid rgba(91,135,245,0.3); text-decoration: none; color: var(--white); transition: border-color 0.2s; }
+  a.series-card:hover, a.series-card:focus-visible { border-color: var(--gold); }
+  .series-q { font-size: 13px; font-weight: 700; color: var(--gold); }
+  .series-title { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; line-height: 1.2; }
+  .series-sub { font-size: 14px; color: #c6cfe6; }
+  .series-status { font-size: 13px; color: #a8b4cc; margin-top: auto; padding-top: 8px; }
+  .series-next { border-style: dashed; }
+  .explore-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+  .explore-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; border: 2px solid #081e6a; color: #081e6a; font-weight: 600; text-decoration: none; }
+  .explore-btn:hover { background: #081e6a; color: #fff; }
+  .roadmap-subscribe-row { margin-top: 32px !important; }
   .roadmap-subscribe-row { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
   @media (max-width: 900px) {
     .accordion-trigger { padding: 18px 20px; }
@@ -476,6 +493,7 @@
     <li><a href="#about">About</a></li>
     <li><a href="#episodes">Episodes</a></li>
     <li><a href="#resources">Resources</a></li>
+    <li><a href="bookshelf.html">Bookshelf</a></li>
     <li><a href="#educators">Teach This</a></li>
     <li><a href="#about-us">About Us</a></li>
     <li><a href="#contact" class="nav-cta">Contact</a></li>
@@ -530,389 +548,12 @@
 
     <!-- Section header -->
     <div style="margin-bottom:40px;">
-      <div class="section-label" style="color:var(--cobalt);">Year 1 · 2026</div>
-      <h2>All <em>Four Quarters</em></h2>
-      <p style="color:#5a6482; font-size:15px; margin-top:8px;">One mini-series per quarter, each a deep dive into a different domain where AI is reshaping careers.</p>
+      <div class="section-label" style="color:var(--cobalt);">Now airing · Q4 2026</div>
+      <h2>Engineering, Science &amp; <em>Discovery</em></h2>
+      <p style="color:#5a6482; font-size:15px; margin-top:8px;">From the Smallest Particles to the Universe. One mini-series per quarter, each a deep dive into a different domain where AI is reshaping careers. <a href="series/2026-q4.html" style="color:var(--cobalt);">See the full series page</a>.</p>
     </div>
 
-    <!-- Accordion -->
-    <div class="accordion">
-
-      <!-- ── Q1 ── CLOSED BY DEFAULT, open via JS if desired -->
-      <div class="accordion-item" id="acc-q1">
-        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q1-body" onclick="toggleAccordion(\'acc-q1\')">
-          <div class="accordion-trigger-left">
-            <span class="accordion-q-badge q-badge-q1">Q1 · 2026</span>
-            <div class="accordion-trigger-titles">
-              <div class="accordion-title">Mind, Body &amp; Living Systems</div>
-              <div class="accordion-subtitle">People, Data &amp; Decisions</div>
-            </div>
-          </div>
-          <div class="accordion-trigger-right">
-            <span class="accordion-status status-live">Complete</span>
-            <div class="accordion-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-          </div>
-        </button>
-        <div class="accordion-body" id="acc-q1-body">
-          <div class="accordion-body-inner">
-            <p class="family-note">Two Q1 guests, Erin Holve and Chris Longhurst, are our aunt and uncle. We invited them because they lead their fields. Every other guest came through outreach.</p>
-            <div class="episodes-grid">
-              <div class="episode-card">
-                <div class="ep-number">Episode 01</div>
-                <div class="ep-guest">Christopher Longhurst, MD, MS</div>
-                <div class="ep-title">CEO, Seattle Children's Hospital</div>
-                <div class="ep-focus">Mission control centers, AI in hospital operations, restoring humanism in medicine through ambient AI scribes.</div>
-                <span class="ep-tag">Clinical Leadership</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/2x48cTz8DbMrvtGRpYSJOA" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 01" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/es/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000744203970&l=en-GB" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 01" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=_1wQL3Dj3Vs&t=7s" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 01" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-              <div class="episode-card">
-                <div class="ep-number">Episode 02</div>
-                <div class="ep-guest">Julia Adler-Milstein, PhD</div>
-                <div class="ep-title">Professor &amp; Chief, Clinical Informatics, UCSF</div>
-                <div class="ep-focus">AI tools are only as good as the humans overseeing them, and Dr. Adler-Milstein's research shows we may be asking clinicians to do something humans are genuinely bad at.</div>
-                <span class="ep-tag">Health Policy</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/70nLEa4sE8cyVSpF1aG2SH" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 02" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/es/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000745893309&l=en-GB" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 02" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=2SN85ZGeoMs" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 02" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-              <div class="episode-card">
-                <div class="ep-number">Episode 03</div>
-                <div class="ep-guest">Gabriel Wardi, MD</div>
-                <div class="ep-title">Critical Care Physician &amp; AI Researcher, UC San Diego</div>
-                <div class="ep-focus">Deep learning sepsis prediction model reducing mortality 17%, implementing AI in the emergency department.</div>
-                <span class="ep-tag">Emergency &amp; Critical Care</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/6ApmXTfg1ymPNIokgMk9iP" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 03" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/es/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000747862994&l=en-GB" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 03" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=VB8JRA4FoAQ" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 03" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-              <div class="episode-card">
-                <div class="ep-number">Episode 04</div>
-                <div class="ep-guest">Natalie Pageler, MD</div>
-                <div class="ep-title">Chief Medical Information Officer, Stanford Medicine Children’s Health (at recording)<span class="ep-now">Now SVP &amp; Chief Information Officer, Seattle Children’s</span></div>
-                <div class="ep-focus">Decisions made in childhood can echo for a lifetime. Dr. Pageler designs AI tools for kids, and the stakes, in both directions, are enormous.</div>
-                <span class="ep-tag">Pediatric Informatics</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/3El9tbyUYcRosRY5fvjo2s" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 04" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/es/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000750152425&l=en-GB" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 04" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=2W4NXAnMiuY" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 04" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-              <div class="episode-card">
-                <div class="ep-number">Episode 05</div>
-                <div class="ep-guest">Erin Holve, PhD, MPH, MPP</div>
-                <div class="ep-title">Chief Research Infrastructure Officer, PCORI</div>
-                <div class="ep-focus">Dr. Holve helped write HIPAA, the federal law protecting your medical privacy. Now she's watching AI test every boundary of it.</div>
-                <span class="ep-tag">Outcomes Research</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/3n7cZ7JabOPKjUWGJdW6hl" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 05" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000752881274" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 05" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=eSRwR8SZP0A" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 05" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-              <div class="episode-card">
-                <div class="ep-number">Episode 06</div>
-                <div class="ep-guest">Mayank Goel, PhD</div>
-                <div class="ep-title">Professor, Carnegie Mellon University</div>
-                <div class="ep-focus">What if your AirPods could tell you were getting sick three days before you felt anything? Dr. Goel is building the technology that makes that possible, and he's never treated a patient.</div>
-                <span class="ep-tag">Passive Sensing &amp; HCI</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/06W7wRRN8aIpyQG5bQY5mq" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 06" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world-ai-in/id1867335577?i=1000755758846" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 06" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=7bLzwAqb2RY&t=4s" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 06" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-            </div>
-            <!-- Episode 07 — centered finale card -->
-            <div style="display:flex; justify-content:center; margin-top:24px;">
-              <div class="episode-card" style="max-width:400px; width:100%;">
-                <div class="ep-number">Episode 07</div>
-                <div class="ep-guest">AI in Healthcare Recap</div>
-                <div class="ep-title">Season 1 Finale</div>
-                <div class="ep-focus">A synthesis of key insights from our six deep-dive conversations, mapping the future of healthcare careers.</div>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/0NtbmlI5hkBzlUMWuGwnrk" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Episode 7','play-spotify')">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world-ai-in-healthcare-recap/id1867335577?i=1000758470626" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Episode 7','play-apple')">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=HFotS5_n3hQ" class="btn-listen btn-youtube" target="_blank" onclick="trackEvent('Episode 7','play-youtube')">▶ YouTube</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ── Q2 ── -->
-      <div class="accordion-item" id="acc-q2">
-        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q2-body" onclick="toggleAccordion(\'acc-q2\')">
-          <div class="accordion-trigger-left">
-            <span class="accordion-q-badge q-badge-q2">Q2 · 2026</span>
-            <div class="accordion-trigger-titles">
-              <div class="accordion-title">Power, Law &amp; Civic Life</div>
-              <div class="accordion-subtitle">When Algorithms Govern Your Life</div>
-            </div>
-          </div>
-          <div class="accordion-trigger-right">
-            <span class="accordion-status status-live">Complete</span>
-            <div class="accordion-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-          </div>
-        </button>
-        <div class="accordion-body" id="acc-q2-body">
-          <div class="accordion-body-inner">
-            <div class="episodes-grid">
-
-              <!-- Ep 01 (Q2) · Nathan Wessler · LIVE -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 01</div>
-                <div class="ep-guest">Nathan Wessler, JD</div>
-                <div class="ep-title">Deputy Director, ACLU Speech, Privacy &amp; Technology Project</div>
-                <div class="ep-focus">Your phone knows everywhere you've been. Your face can unlock a door — or flag you to police. Nathan Wessler argued Carpenter v. United States before the Supreme Court and won. He talks to us about what civil liberties actually mean when AI is watching.</div>
-                <span class="ep-tag">Digital Civil Liberties</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/7F7awnK1NZCQZ2XDpBW8oi" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Episode 08','play-spotify')">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world-q2-power-law/id1867335577?i=1000759987698" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Episode 08','play-apple')">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=Dl4CVZDItg8&t=198s" class="btn-listen btn-youtube" target="_blank" onclick="trackEvent('Episode 08','play-youtube')">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 02 (Q2) · Veena Dubal · Coming Soon -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 02</div>
-                <div class="ep-guest">Veena Dubal, JD, PhD</div>
-                <div class="ep-title">Professor of Law, UC Irvine School of Law</div>
-                <div class="ep-focus">An app tells you when to work, what you'll earn, and whether you're still needed tomorrow. Prof. Dubal studies what happens to workers when the boss is an algorithm — and what the law has to say about it.</div>
-                <span class="ep-tag">Labor Law &amp; AI</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/2gi3JLWqQHgTC4qlySENhh" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 09" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q2-power-law-and-civic-life-when-algorithms-govern/id1867335577?i=1000762937512" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 09" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=L0CTgFD6ZPI" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 09" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 03 (Q2) · Maura Grossman · Coming Soon -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 03</div>
-                <div class="ep-guest">Maura Grossman, JD, PhD</div>
-                <div class="ep-title">Research Professor, University of Waterloo</div>
-                <div class="ep-focus">Courts now let AI sift through millions of documents to find evidence. Prof. Grossman helped write the playbook for how that's done responsibly — and she's still figuring out where the line is between useful and dangerous.</div>
-                <span class="ep-tag">AI Ethics &amp; the Courts</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/1UjAG8FavuwildscojjtAB" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Episode 10','play-spotify')">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q2-power-law-and-civic-life-when-algorithms-govern/id1867335577?i=1000766358437" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Episode 10','play-apple')">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=-dHewCeC58c" class="btn-listen btn-youtube" target="_blank" onclick="trackEvent('Episode 10','play-youtube')">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 04 (Q2) · Ramesh Srinivasan · LIVE -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 04</div>
-                <div class="ep-guest">Ramesh Srinivasan, PhD, MS</div>
-                <div class="ep-title">Professor &amp; Author, UCLA</div>
-                <div class="ep-focus">Who actually controls the internet — and who gets left out of that decision? Prof. Srinivasan has spent years listening to communities around the world answer that question, and what he's found should change how you think about technology and power.</div>
-                <span class="ep-tag">Technology &amp; Democracy</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/0H4EYoefVo7YoU8CvIB4Aj" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 11" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q2-power-law-and-civic-life-when-algorithms-govern/id1867335577?i=1000768580635" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 11" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=qdMwRtEPe6k" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 11" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 05 (Q2) · Clarence Okoh · Coming Soon -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 05</div>
-                <div class="ep-guest">Clarence Okoh, JD</div>
-                <div class="ep-title">Civil Rights Attorney &amp; AI Policy Advocate</div>
-                <div class="ep-focus">An algorithm denies your loan, flags your resume, or recommends you stay in jail. Nobody wrote that rule — a model learned it. Clarence Okoh is one of the lawyers figuring out how to fight decisions made by machines.</div>
-                <span class="ep-tag">Racial Equity &amp; AI</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/4ePV7nFAUYHKy5S7kR1eTO" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 12" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q2-power-law-and-civic-life-when-algorithms-govern/id1867335577?i=1000770782308" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 12" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=3SimvM4LJlE" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 12" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 06 (Q2) · Jennifer Leonard -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 06</div>
-                <div class="ep-guest">Jennifer Leonard, JD</div>
-                <div class="ep-title">Founder, Creative Lawyers</div>
-                <div class="ep-focus">If AI can research, draft, and argue — what exactly are law students learning to do? Jennifer Leonard is at the center of one of the legal profession's most uncomfortable questions, and she isn't afraid of the answer.</div>
-                <span class="ep-tag">Legal Innovation</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/3ILrTkZkwPooTWCGpEW59B" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 13" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/when-algorithms-govern-your-life-with-jennifer-leonard-jd/id1867335577?i=1000773119945" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 13" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=o-HEVtfv6b8" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 13" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-            </div>
-
-            <!-- Episode 07 (Q2) — Recap, centered -->
-            <div style="display:flex; justify-content:center; margin-top:24px;">
-              <div class="episode-card" style="max-width:400px; width:100%;">
-                <div class="ep-number">Episode 07</div>
-                <div class="ep-guest">Q2 Power &amp; Law Recap</div>
-                <div class="ep-title">Quarter 2 Finale</div>
-                <div class="ep-focus">Six conversations. Six different corners of law, governance, and civic life. This episode pulls the threads together and asks: what does it actually mean to build a career in law when the tools, the risks, and the rules are all changing at once?</div>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/3V4PLXCOgJ1FZbNYqWXpLC" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 14" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q2-power-law-and-civic-life-when-algorithms-govern/id1867335577?i=1000773973852" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 14" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=Quzl5I0eSAc" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 14" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- ── Q3 ── -->
-      <div class="accordion-item" id="acc-q3">
-        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q3-body" onclick="toggleAccordion(\'acc-q3\')">
-          <div class="accordion-trigger-left">
-            <span class="accordion-q-badge q-badge-q3">Q3 · 2026</span>
-            <div class="accordion-trigger-titles">
-              <div class="accordion-title">Data, Behavior &amp; Human Systems</div>
-              <div class="accordion-subtitle">How Data Shapes What We Do, Think, and Become</div>
-            </div>
-          </div>
-          <div class="accordion-trigger-right">
-            <span class="accordion-status status-live">Complete</span>
-            <div class="accordion-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-          </div>
-        </button>
-        <div class="accordion-body" id="acc-q3-body">
-          <div class="accordion-body-inner">
-            <div class="episodes-grid">
-
-              <!-- Ep 01 (Q3) · Syon Bhanot -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 01</div>
-                <div class="ep-guest">Syon Bhanot, BA, MPP, PhD</div>
-                <div class="ep-title">Associate Professor of Economics, Swarthmore College</div>
-                <div class="ep-focus">A nudge here, a default there — behavioral science says small design choices can move millions of people. Prof. Bhanot runs real-world field experiments to test what actually works, from water conservation in California to health programs in Kenya.</div>
-                <span class="ep-tag">Behavioral Economics</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/2CNEl7LAPDz3ynXaCLJXHK" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 15" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q2-ai-in-data-behavior-and-human-systems-with-syon-bhanot-phd/id1867335577?i=1000775797156" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 15" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=RGEZPqk_GMA" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 15" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 02 (Q3) · Aaron Klein -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 02</div>
-                <div class="ep-guest">Aaron Klein, AB, MPA</div>
-                <div class="ep-title">Miriam K. Carliner Chair &amp; Senior Fellow, Brookings Institution</div>
-                <div class="ep-focus">AI is deciding whether you get a loan, a job, or a mortgage — and the data it learns from reflects decades of human bias. Klein has worked in the U.S. Treasury, shaped Dodd-Frank, and now studies how financial technology either opens doors or quietly closes them.</div>
-                <span class="ep-tag">Fintech &amp; Fairness</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/5vrCMiBr8WlOwOyl1yA6Rn" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 18" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q3-ai-in-data-behavior-and-human-systems-with-aaron/id1867335577?i=1000777920381" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 18" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=F9Hg7EHivNk" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 18" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 03 (Q3) · Alex Rosenblat -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 03</div>
-                <div class="ep-guest">Alex Rosenblat, PhD</div>
-                <div class="ep-title">Director of Sociotechnical Research, The Markup &amp; CalMatters; Author of <em>Uberland</em></div>
-                <div class="ep-focus">She spent four years riding with Uber drivers across 25 cities to understand what happens when an app becomes your manager. Dr. Rosenblat's ethnographic work reveals what algorithms really do to workers — and why the gap between the pitch and the reality matters.</div>
-                <span class="ep-tag">Algorithmic Work</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/1CJDjWg2wdM1ejSFoAwj5W" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 17" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q3-ai-in-data-behavior-and-human-systems-with/id1867335577?i=1000779955120" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 17" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=o2Ws701FaAM" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 17" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 04 (Q3) · Jathan Sadowski -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 04</div>
-                <div class="ep-guest">Jathan Sadowski, PhD</div>
-                <div class="ep-title">Associate Professor &amp; ARC Future Fellow, Monash University</div>
-                <div class="ep-focus">Your thermostat, your car, your city block — all getting "smart," all quietly reshaping who holds the power. Dr. Sadowski studies how data and automated systems concentrate control, and argues that the tech isn't neutral — it's built to extract.</div>
-                <span class="ep-tag">Data &amp; Behavior</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/2JP0bP9TR3SjLKyhzwFz30" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 20" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q3-ai-in-data-behavior-and-human-systems-with/id1867335577?i=1000783951070" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 20" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=fMr3igPLRCM" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 20" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 05 (Q3) · Kentaro Toyama -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 05</div>
-                <div class="ep-guest">Kentaro Toyama, AB, PhD</div>
-                <div class="ep-title">W.K. Kellogg Professor of Community Information, University of Michigan</div>
-                <div class="ep-focus">He co-founded Microsoft Research India and spent a decade trying to use technology to fight poverty — then changed his mind. Prof. Toyama argues that tech amplifies the capacity already present in people and institutions, for better and for worse.</div>
-                <span class="ep-tag">Technology &amp; Society</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/3LF75It0CihHaru2VIPQmC" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 19" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q3-ai-in-data-behavior-and-human-systems-with/id1867335577?i=1000787580689" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 19" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=2SDswvDRts8" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 19" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 06 (Q3) · Berkeley Dietvorst -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 06</div>
-                <div class="ep-guest">Berkeley Dietvorst, BS, PhD</div>
-                <div class="ep-title">Professor of Marketing, University of Chicago Booth</div>
-                <div class="ep-focus">An algorithm beats a human expert — and people still refuse to trust it. Prof. Dietvorst coined "algorithm aversion" to explain why, and has spent years figuring out what it would actually take for people to let data make decisions for them.</div>
-                <span class="ep-tag">Algorithm Aversion</span>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/4YF4pVLeMUqxGbeezudX1a" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 16" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q3-ai-in-data-behavior-and-human-systems-with/id1867335577?i=1000789935551" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 16" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=D2z1w1gAwHs" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 16" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-            </div>
-
-            <!-- Episode 07 (Q3) — Recap, centered -->
-            <div style="display:flex; justify-content:center; margin-top:24px;">
-              <div class="episode-card" style="max-width:400px; width:100%;">
-                <div class="ep-number">Episode 07</div>
-                <div class="ep-guest">Q3 Data &amp; Behavior Recap</div>
-                <div class="ep-title">Quarter 3 Finale</div>
-                <div class="ep-focus">Six conversations. Six different angles on how data, behavior, and human systems collide. This episode pulls the threads together and asks: what does it mean to build a career at the intersection of people and data when both keep changing?</div>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/5way86ugjSdqgCW7ZFfvoD" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 21" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q3-recap-data-behavior-human-systems-how-data-shapes/id1867335577?i=1000792333258" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 21" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=AlaANu-T2GU&t=4s" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 21" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- ── Q4 ── -->
-      <div class="accordion-item" id="acc-q4">
-        <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-q4-body" onclick="toggleAccordion(\'acc-q4\')">
-          <div class="accordion-trigger-left">
-            <span class="accordion-q-badge q-badge-q4">Q4 · 2026</span>
-            <div class="accordion-trigger-titles">
-              <div class="accordion-title">Engineering, Science &amp; Discovery</div>
-              <div class="accordion-subtitle">From the Smallest Particles to the Universe</div>
-            </div>
-          </div>
-          <div class="accordion-trigger-right">
-            <span class="accordion-status status-live">Now Airing</span>
-            <div class="accordion-chevron"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-          </div>
-        </button>
-        <div class="accordion-body" id="acc-q4-body">
-          <div class="accordion-body-inner">
+    <div class="current-series">
             <div class="episodes-grid">
 
               <!-- Ep 01 (Q4) · Daniel Whiteson -->
@@ -922,6 +563,7 @@
                 <div class="ep-title">Professor of Physics &amp; Astronomy, University of California, Irvine</div>
                 <div class="ep-focus">What is the universe made of at its very smallest scale? Prof. Whiteson hunts for new particles with the ATLAS experiment at CERN’s Large Hadron Collider, using machine learning to sift through collision data no human could ever read.</div>
                 <span class="ep-tag">Particle Physics</span>
+                <a class="ep-guest-link" href="guests/daniel-whiteson.html">Guest page and books →</a>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/75yvXQSwclL40LgdV0KWbQ" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 22" data-platform="spotify" target="_blank">♫ Spotify</a>
                   <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000796529436" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 22" data-platform="apple" target="_blank">♫ Apple</a>
@@ -936,6 +578,7 @@
                 <div class="ep-title">Professor of Physics, Michigan State University &amp; Facility for Rare Isotope Beams</div>
                 <div class="ep-focus">Every atom of oxygen, iron, and gold was forged inside a star or a stellar explosion. Prof. Spyrou runs experiments at the Facility for Rare Isotope Beams to recreate the nuclear reactions that built the elements.</div>
                 <span class="ep-tag">Nuclear Astrophysics</span>
+                <a class="ep-guest-link" href="guests/artemis-spyrou.html">Guest page and books →</a>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/4JJdiAZcUJNQONONMpQevh" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 23" data-platform="spotify" target="_blank">♫ Spotify</a>
                   <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000797387507" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 23" data-platform="apple" target="_blank">♫ Apple</a>
@@ -950,6 +593,7 @@
                 <div class="ep-title">Astrophysicist, Adler Planetarium</div>
                 <div class="ep-focus">When black holes collide, they shake spacetime itself. Dr. Zevin uses gravitational waves to uncover the lives and deaths of massive stars, and helps lead Gravity Spy, a citizen-science project that pairs volunteers with machine learning.</div>
                 <span class="ep-tag">Gravitational Waves</span>
+                <a class="ep-guest-link" href="guests/michael-zevin.html">Guest page and books →</a>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/6rjiXqozvAsLi5Q2P3J9zh" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 24" data-platform="spotify" target="_blank">♫ Spotify</a>
                   <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000799815985" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 24" data-platform="apple" target="_blank">♫ Apple</a>
@@ -964,6 +608,7 @@
                 <div class="ep-title">Professor, Michigan State University &amp; Director, Institute for Cyber-Enabled Research</div>
                 <div class="ep-focus">How do you study the whole universe when you can’t run an experiment on it? Prof. O’Shea builds supercomputer simulations that grow galaxies from the early universe, tracing how cosmic structure came to be.</div>
                 <span class="ep-tag">Cosmology &amp; Simulation</span>
+                <a class="ep-guest-link" href="guests/brian-oshea.html">Guest page and books →</a>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/0Td5Pg6u9RUSQJSL4LSZKW" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 25" data-platform="spotify" target="_blank">♫ Spotify</a>
                   <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000802553659" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 25" data-platform="apple" target="_blank">♫ Apple</a>
@@ -978,6 +623,7 @@
                 <div class="ep-title">Staff Scientist, SLAC National Accelerator Laboratory</div>
                 <div class="ep-focus">About 85% of the matter in the universe is dark, and no one has caught a single particle of it. Dr. Kurinsky builds ultra-sensitive detectors, borrowing technology from quantum computing, to go looking for it.</div>
                 <span class="ep-tag">Dark Matter</span>
+                <a class="ep-guest-link" href="guests/noah-kurinsky.html">Guest page and books →</a>
                 <div class="ep-listen">
                   <a href="https://open.spotify.com/episode/1EIrjsk26tmQhw60OlaRNW" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 26" data-platform="spotify" target="_blank">♫ Spotify</a>
                   <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000805091894" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 26" data-platform="apple" target="_blank">♫ Apple</a>
@@ -992,6 +638,7 @@
                 <div class="ep-title">Professor of Physics &amp; Computer Science, Wilfrid Laurier University</div>
                 <div class="ep-focus">Quantum physics says a particle can be in more than one state at once — and that strangeness may power the next generation of computing and communication. Prof. Ghose studies how to harness quantum laws, and wrote <em>Her Space, Her Time</em>.</div>
                 <span class="ep-tag">Quantum Physics</span>
+                <a class="ep-guest-link" href="guests/shohini-ghose.html">Guest page and books →</a>
                 <div class="ep-listen">
                   <span class="btn-listen btn-spotify" style="opacity:0.45;cursor:not-allowed;" aria-disabled="true" title="Coming soon">♫ Spotify</span>
                   <span class="btn-listen btn-apple" style="opacity:0.45;cursor:not-allowed;" aria-disabled="true" title="Coming soon">♫ Apple</span>
@@ -1015,11 +662,43 @@
               </div>
             </div>
 
-          </div>
-        </div>
-      </div>
+</div>
 
-    </div><!-- /accordion -->
+    <div class="explore">
+      <h3 class="explore-title">Explore all series</h3>
+      <p class="explore-desc">Each series is its own page with all six guests, the recap and free resources. Want everything at once? See all episodes by year and topic.</p>
+      <div class="series-grid">
+      <a class="series-card" href="series/2026-q1.html">
+        <span class="series-q">Q1 · 2026</span>
+        <span class="series-title">Mind, Body &amp; Living Systems</span>
+        <span class="series-sub">People, Data &amp; Decisions</span>
+        <span class="series-status">Complete · 7 episodes</span>
+      </a>
+      <a class="series-card" href="series/2026-q2.html">
+        <span class="series-q">Q2 · 2026</span>
+        <span class="series-title">Power, Law &amp; Civic Life</span>
+        <span class="series-sub">When Algorithms Govern Your Life</span>
+        <span class="series-status">Complete · 7 episodes</span>
+      </a>
+      <a class="series-card" href="series/2026-q3.html">
+        <span class="series-q">Q3 · 2026</span>
+        <span class="series-title">Data, Behavior &amp; Human Systems</span>
+        <span class="series-sub">How Data Shapes What We Do, Think, and Become</span>
+        <span class="series-status">Complete · 7 episodes</span>
+      </a>
+      <a class="series-card" href="series/2026-q4.html">
+        <span class="series-q">Q4 · 2026</span>
+        <span class="series-title">Engineering, Science &amp; Discovery</span>
+        <span class="series-sub">From the Smallest Particles to the Universe</span>
+        <span class="series-status">Now airing</span>
+      </a>
+        <div class="series-card series-next"><span class="series-q">Year 2 · 2027</span><span class="series-title">New series starts January 5</span><span class="series-sub">New episodes the first and third Tuesday of each month.</span></div>
+      </div>
+      <div class="explore-links">
+        <a href="episodes.html" class="explore-btn">All episodes</a>
+        <a href="bookshelf.html" class="explore-btn">Guest Bookshelf</a>
+      </div>
+    </div>
 
     <!-- Subscribe buttons — always visible below the accordion -->
     <div class="roadmap-subscribe-row">
@@ -1413,7 +1092,7 @@
       <p class="footer-annual">Year 1 Annual Report coming soon. <a href="#contact">Ask us to send it →</a></p>
     </div>
     <div class="footer-links">
-      <a href="#about">About</a><a href="#episodes">Episodes</a>
+      <a href="#about">About</a><a href="#episodes">Episodes</a><a href="episodes.html">All episodes</a><a href="bookshelf.html">Guest Bookshelf</a>
       <a href="#resources">Resources</a><a href="#educators">Teach This</a><a href="press.html">Press</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a>
     </div>
     <div class="footer-social">
@@ -1577,7 +1256,7 @@
 
   // Where visitors came from: ?src=flyer|newsletter|social|qr|email (no personal data)
   (function() {
-    var ok = ['flyer', 'newsletter', 'social', 'qr', 'email', 'youtube', 'linkedin'];
+    var ok = ['flyer', 'newsletter', 'social', 'qr', 'email', 'youtube', 'linkedin', 'pathfinder'];
     var m = /[?&]src=([a-z0-9-]+)/i.exec(location.search);
     var src = m && ok.indexOf(m[1].toLowerCase()) !== -1 ? m[1].toLowerCase() : 'direct';
     window.addEventListener('load', function() { trackEvent('Arrival', 'src-' + src); });
@@ -1656,6 +1335,4 @@
     });
   }
 
-  // Open Q2 by default since it's now airing
-  window.addEventListener('load', function() { toggleAccordion('acc-q4'); });
 </script>
