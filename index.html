@@ -832,8 +832,7 @@
     <button type="button" data-role="teacher">Teacher</button>
     <button type="button" data-role="counselor">Counselor</button>
     <button type="button" data-role="librarian">Librarian</button>
-    <button type="button" data-role="parent">Parent</button>
-    <button type="button" data-role="homeschool">Homeschool</button>
+    <button type="button" data-role="parent">Parent or family</button>
     <button type="button" data-role="other">Other</button>
   </div>
   <div class="step2">
@@ -1060,7 +1059,7 @@
       b.addEventListener('click', function() {
         var role = b.getAttribute('data-role');
         trackEvent(current, 'role-' + role);
-        if (role === 'teacher' || role === 'counselor' || role === 'librarian' || role === 'homeschool') {
+        if (role === 'teacher' || role === 'counselor' || role === 'librarian') {
           box.classList.add('educator');
           box.querySelector('.step1').style.display = 'none';
         } else { thanks(); }
