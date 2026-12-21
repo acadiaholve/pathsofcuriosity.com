@@ -38,7 +38,7 @@
           it.hidden = !on;
           if (on && it.matches('li, article')) shown++;
         });
-        if (status) status.textContent = 'Showing ' + shown + ' ' + (status.getAttribute('data-noun') || 'items') + '.';
+        if (status) { var noun = status.getAttribute('data-noun') || 'items'; status.textContent = 'Showing ' + shown + ' ' + (shown === 1 ? noun.replace(/s$/, '') : noun) + '.'; }
       });
     });
   }
@@ -50,4 +50,24 @@
     btn.addEventListener('click', function () { setOpen(!nav.classList.contains('menu-open')); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('menu-open')) { setOpen(false); btn.focus(); } });
   }
+
+  // Educator feedback form (Formspree); counts the submission, never its contents
+  (function() {
+    var f = document.getElementById('feedback-form');
+    if (!f) return;
+    var st = document.getElementById('feedback-status');
+    f.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true;
+      trackEvent('Educator Feedback', 'submit');
+      fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
+        .then(function(r) {
+          if (r.ok) { f.reset(); st.textContent = 'Thank you! We read every one.'; }
+          else { st.textContent = 'Something went wrong. Please email pathsofcuriosity@gmail.com.'; }
+        })
+        .catch(function() { st.textContent = 'Something went wrong. Please email pathsofcuriosity@gmail.com.'; })
+        .then(function() { btn.disabled = false; });
+    });
+  })();
 })();

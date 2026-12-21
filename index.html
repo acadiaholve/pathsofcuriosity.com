@@ -200,90 +200,6 @@
   #about-us .section-label::before { background: var(--cobalt-light); }
   #about-us .section-desc { color: #b8c4dc; }
 
-  /* ── INTERLOCKING HOST CARDS ── */
-  .team-grid { display: flex; flex-direction: column; gap: 28px; margin-top: 48px; }
-  .team-card {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    border-radius: 20px;
-    overflow: hidden;
-    border: 1px solid rgba(232,184,75,0.18);
-    background: #0d1545;
-    transition: all 0.35s ease;
-    box-shadow: 0 4px 24px rgba(0,0,0,0.3);
-    min-height: 380px;
-  }
-  .team-card:hover {
-    border-color: rgba(232,184,75,0.55);
-    box-shadow: 0 0 0 1px rgba(232,184,75,0.4), 0 20px 60px rgba(232,184,75,0.15), 0 8px 32px rgba(0,0,0,0.4);
-    transform: translateY(-3px);
-  }
-  /* Acadia: text left, photo right */
-  .team-card.card-acadia .team-text { order: 1; }
-  .team-card.card-acadia .team-photo { order: 2; }
-  /* Alora: photo left, text right */
-  .team-card.card-alora .team-photo { order: 1; }
-  .team-card.card-alora .team-text { order: 2; }
-
-  .team-photo {
-    position: relative;
-    overflow: hidden;
-    min-height: 380px;
-  }
-  .team-photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-    display: block;
-    transition: transform 0.5s ease;
-  }
-  .team-card:hover .team-photo img { transform: scale(1.03); }
-  /* Gold shimmer overlay on photo on hover */
-  .team-photo::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(135deg, rgba(232,184,75,0.12) 0%, transparent 60%);
-    opacity: 0;
-    transition: opacity 0.35s ease;
-    pointer-events: none;
-  }
-  .team-card:hover .team-photo::after { opacity: 1; }
-
-  .team-text {
-    padding: 48px 44px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .team-role {
-    font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
-    color: rgba(232,184,75,0.75); margin-bottom: 12px;
-  }
-  .team-name {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 38px; font-weight: 900;
-    color: var(--gold);
-    line-height: 1.05;
-    margin-bottom: 20px;
-  }
-  .team-bio {
-    font-size: 15px; color: #b8c4dc; line-height: 1.78; margin-bottom: 16px;
-  }
-  .team-bio:last-child { margin-bottom: 0; }
-
-  @media (max-width: 900px) {
-    .team-card { grid-template-columns: 1fr; min-height: unset; }
-    .team-card.card-acadia .team-text,
-    .team-card.card-acadia .team-photo,
-    .team-card.card-alora .team-photo,
-    .team-card.card-alora .team-text { order: unset; }
-    .team-photo { min-height: 280px; }
-    .team-text { padding: 32px 28px; }
-    .team-name { font-size: 28px; }
-  }
-
   #contact { background: linear-gradient(160deg, var(--dark) 0%, var(--navy) 60%, var(--cobalt) 100%); position: relative; overflow: hidden; }
   #contact .hero-grid { opacity: 0.04; }
   .contact-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; position: relative; z-index: 1; }
@@ -325,7 +241,7 @@
     #home { min-height: 0; padding: 108px 20px 64px; }
     nav { padding: 0 20px; }
     .nav-links { display: none; }
-    .hero-inner, .about-grid, .educators-grid, .team-grid, .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+    .hero-inner, .about-grid, .educators-grid, .contact-inner { grid-template-columns: 1fr; gap: 40px; }
     .hero-visual { display: none; }
     .episodes-grid, .coming-soon-grid, .resources-grid { grid-template-columns: 1fr; }
     section { padding: 60px 20px; }
@@ -419,7 +335,6 @@
   .guests-col li > a:first-child:hover, .guests-col li > a:first-child:focus-visible { color: var(--cobalt-light); text-decoration: underline; }
   .guests-col li span { display: block; color: #a8b4cc; font-size: 12.5px; margin-top: 2px; }
   .guests-col .fn { color: var(--gold); text-decoration: none; font-weight: 400; font-size: 0.75em; display: inline-block; min-width: 24px; min-height: 24px; line-height: 24px; text-align: center; vertical-align: top; margin: -4px -6px -4px -2px; }
-  @media (max-width: 900px) { .team-card.card-acadia .team-photo { order: 1; } .team-card.card-acadia .team-text { order: 2; } }
 
   .roadmap-subscribe-row { display: flex; gap: 16px; flex-wrap: wrap; justify-content: flex-start; margin-top: 8px; }
   @media (max-width: 900px) {
@@ -439,14 +354,6 @@
     nav.menu-open .nav-links a { display: block; padding: 14px 0; font-size: 15px; }
     nav.menu-open .nav-links .nav-cta { display: inline-block; margin-top: 8px; padding: 10px 20px; }
   }
-
-  /* ── ABOUT THE PROJECT ── */
-  .project-about { margin-top: 64px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;  align-items: start; }
-  .project-about-card { background: var(--off-white); border: 1px solid rgba(37,95,241,0.2); border-radius: 14px; padding: 28px; }
-  .project-about-card h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; color: var(--white); margin-bottom: 12px; }
-  .project-about-card p { font-size: 15px; line-height: 1.7; color: var(--gray); }
-  .project-about-card p + p { margin-top: 12px; }
-  .project-about-card.wide { grid-column: 1 / -1; }
 
   /* ── NEWSLETTER ── */
   .newsletter { margin-top: 48px; background: linear-gradient(135deg, var(--navy), var(--royal)); border: 1px solid rgba(91,135,245,0.35); border-radius: 16px; padding: 32px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center; }
@@ -469,7 +376,7 @@
   .footer-newsletter h4 { color: white; font-size: 15px; margin-bottom: 4px; }
   .footer-newsletter > p { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 12px; }
   @media (max-width: 900px) {
-    .project-about, .newsletter { grid-template-columns: 1fr; }
+    .newsletter { grid-template-columns: 1fr; }
   }
 
   /* ── WHO IS THIS FOR (after a resource click) ── */
@@ -483,21 +390,6 @@
   .reach .close { position: absolute; top: 12px; right: 12px; background: none; border: none; color: var(--gray); font-size: 20px; cursor: pointer; width: 32px; height: 32px; }
   .reach .step2 { display: none; margin-top: 14px; }
   .reach.educator .step2 { display: block; }
-
-  /* ── TELL US HOW IT WENT ── */
-  .feedback { margin-top: 48px; background: #f3f6ff; border: 1px solid rgba(37,95,241,0.2); border-radius: 16px; padding: 32px; }
-  .feedback h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 24px; color: var(--navy); margin-bottom: 8px; }
-  .feedback > p { font-size: 15px; color: #4a5578; line-height: 1.7; margin-bottom: 20px; }
-  .feedback form { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px 20px; }
-  .feedback label { display: block; font-size: 13px; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
-  .feedback input[type=text], .feedback input[type=email], .feedback select, .feedback textarea { width: 100%; padding: 11px 13px; border: 1px solid rgba(37,95,241,0.25); border-radius: 8px; font: inherit; font-size: 15px; background: white; color: #07090f; }
-  .feedback textarea { min-height: 96px; resize: vertical; }
-  .feedback .full { grid-column: 1 / -1; }
-  .feedback .check-row { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; color: #33405f; }
-  .feedback .check-row input { margin-top: 3px; }
-  .feedback button[type=submit] { justify-self: start; background: var(--cobalt); color: white; border: none; border-radius: 8px; padding: 12px 22px; font: inherit; font-weight: 600; cursor: pointer; }
-  .feedback .note { font-size: 12px; color: #4a5578; }
-  @media (max-width: 900px) { .feedback form { grid-template-columns: 1fr; } }
 
   /* ── ACCESSIBILITY ── */
   .skip-link { position: absolute; left: 12px; top: -60px; z-index: 300; background: var(--gold); color: #07090f; padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; }
@@ -521,6 +413,29 @@
   .ep-guest .fn { color: var(--cobalt-light); text-decoration: none; font-weight: 400; font-size: 0.7em; vertical-align: 0.4em; line-height: 1; margin-left: 2px; }
   .family-note { font-size: 14px; color: #c6cfe6; background: rgba(91,135,245,0.1); border-left: 3px solid var(--cobalt-light); border-radius: 6px; padding: 12px 16px; margin-bottom: 24px; line-height: 1.6; }
   .ep-now { display: block; margin-top: 4px; color: #c6cfe6; font-weight: 400; }
+  /* ── 2027 SEASON + YEAR 1 (generated blocks) ── */
+  .btn-listen.soon { background: rgba(255,255,255,0.07); color: #b4bccd; border: 1px solid transparent; font-weight: 600; cursor: default; gap: 0; }
+  .season-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+  #about .season-grid .section-desc { max-width: 60ch; }
+  .season-follow { font-size: 14px; color: #b8c4dc; margin-top: 28px; }
+  .season-follow + .roadmap-subscribe-row { margin-top: 12px !important; }
+  .season-card { background: #101a52; padding: 32px; }
+  .season-card .ep-guest { font-size: 24px; }
+  .season-card .ep-title, .season-card .ep-focus, .latest .ep-title, .latest .ep-focus { font-size: 15px; }
+  .latest { margin: 32px 0; }
+  .latest .ep-listen { padding-top: 0; }
+  .explore-btn.solid { background: #255ff1; border-color: #255ff1; color: #fff; }
+  .explore-btn.solid:hover { background: #0f38a0; border-color: #0f38a0; }
+  .explore-btn.on-dark { color: var(--white); border-color: var(--cobalt-light); background: none; }
+  .explore-btn.on-dark:hover { background: rgba(91,135,245,0.18); }
+  .hosts { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 36px 0 32px; }
+  .host { display: flex; gap: 22px; align-items: center; background: #101a52; border: 1px solid rgba(91,135,245,0.3); border-radius: 16px; padding: 24px; }
+  .host img { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; object-position: center top; border: 2px solid var(--gold); flex: none; }
+  .host h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; color: var(--white); }
+  .host p { font-size: 15px; line-height: 1.6; color: #b8c4dc; }
+  .host .host-role { font-size: 13px; font-weight: 600; color: var(--gold); margin-bottom: 6px; }
+  @media (max-width: 900px) { .season-grid, .hosts { grid-template-columns: 1fr; gap: 32px; } .hosts { gap: 16px; } }
+  @media (max-width: 480px) { .host { gap: 16px; padding: 20px; align-items: flex-start; } .host img { width: 76px; height: 76px; } }
 </style>
 </head>
 <body>
@@ -533,12 +448,12 @@
   </a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">
-    <li><a href="#about">Roadmap</a></li>
+    <li><a href="#about">2027</a></li>
     <li><a href="#episodes">Episodes</a></li>
     <li><a href="#resources">Resources</a></li>
     <li><a href="bookshelf.html">Bookshelf</a></li>
     <li><a href="#educators">Teach This</a></li>
-    <li><a href="#about-us">About Us</a></li>
+    <li><a href="about.html">About Us</a></li>
     <li><a href="press.html">Press</a></li>
     <li><a href="#contact" class="nav-cta">Contact</a></li>
   </ul>
@@ -555,7 +470,7 @@
       <h1>Exploring <em>Tomorrow's Careers</em> Through the Lens of AI</h1>
       <p class="hero-desc">We started this show because we kept hearing about AI changing everything but nobody was explaining what that meant for real careers, in plain language, for students our age. So we decided to find out ourselves.</p>
       <div class="hero-buttons">
-        <a href="#episodes" class="btn-primary">Explore Episodes</a>
+        <a href="#episodes" class="btn-primary">Start Listening</a>
         <a href="#resources" class="btn-outline">Free Resources</a>
       </div>
 
@@ -566,169 +481,55 @@
   </div>
 </section>
 
+<!-- home-season:start (generated by tools/guest-pages/build_site.py) -->
 <section id="about">
-  <div class="section-inner">
-    <div class="about-grid">
-      <div>
-        <div class="section-label">What We're Building</div>
-        <h2>The <em>2026 Roadmap</em></h2>
-        <div class="section-divider"></div>
-        <p class="section-desc">Each quarter we release a focused six-guest mini-series diving deep into one major domain. You'll hear directly from working professionals, researchers, leaders, builders, who break down what their jobs actually look like today and where their fields are heading.</p>
-        <p class="section-desc" style="margin-top:16px;">We're students figuring this out alongside you. This podcast is how we do it, one conversation at a time.</p>
-        <p class="section-desc" style="margin-top:16px; font-style:italic; color:#5b87f5;">Designed for students, parents, teachers, counselors and librarians who want real clarity, not hype.</p>
-      </div>
-      <div class="about-tracks">
-        <a class="track-card" href="topics/mind-body-living-systems.html"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></div><div class="track-name">Mind, Body & Living Systems</div><div class="track-desc">Health, biology, environment, cognitive science</div><div class="track-more">See every episode&nbsp;→</div></a>
-        <a class="track-card" href="topics/power-law-civic-life.html"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></div><div class="track-name">Power, Law & Civic Life</div><div class="track-desc">Justice, governance, democracy, security</div><div class="track-more">See every episode&nbsp;→</div></a>
-        <a class="track-card" href="topics/data-behavior-human-systems.html"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></div><div class="track-name">Data, Behavior & Human Systems</div><div class="track-desc">Economics, psychology, markets, decisions</div><div class="track-more">See every episode&nbsp;→</div></a>
-        <a class="track-card" href="topics/science-discovery.html"><div class="track-icon" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></div><div class="track-name">Science & Discovery</div><div class="track-desc">Physics, space, computing, discovery</div><div class="track-more">See every episode&nbsp;→</div></a>
+  <div class="section-inner season-grid">
+    <div>
+      <div class="section-label">Year 2 · 2027</div>
+      <h2>Life, <em>Decoded</em></h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Our first series of 2027 opens with a computer scientist who teaches machines to read the genome. New episodes come out on the first and third Tuesday of each month.</p>
+      <p class="section-desc" style="margin-top:16px;">Each quarter we take one field and talk with six people who work in it about what their jobs look like today and where AI is taking them. It’s made for students, and for the parents, teachers, counselors and librarians who help them.</p>
+      <p class="season-follow">Follow the show and your app will tell you when an episode is out.</p>
+      <div class="roadmap-subscribe-row">
+        <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">♫ Follow on Spotify</a>
+        <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">♫ Follow on Apple</a>
+        <a href="https://www.youtube.com/@PathsofCuriosity" class="btn-listen btn-youtube" target="_blank" onclick="trackEvent('Main Series','watch-youtube')">▶ Subscribe on YouTube</a>
       </div>
     </div>
+    <div class="episode-card season-card">
+        <div class="ep-number">Episode 01 · January 5, 2027</div>
+        <h3 class="ep-guest">Maxwell Libbrecht, PhD</h3>
+        <div class="ep-title">Associate Professor of Computing Science, Simon Fraser University</div>
+        <div class="ep-focus">Your genome is a very long string of letters, and most of it is still hard to read. Prof. Libbrecht builds machine learning tools that help work out what each part does and how genes get switched on and off.</div>
+        <div class="ep-listen"><span class="btn-listen soon" data-release="2027-01-05">Spotify ·&nbsp;<span class="when">Jan 5</span></span><span class="btn-listen soon" data-release="2027-01-05">Apple ·&nbsp;<span class="when">Jan 5</span></span><span class="btn-listen soon" data-release="2027-01-05">YouTube ·&nbsp;<span class="when">Jan 5</span></span></div>
+      </div>
   </div>
 </section>
 
 <section id="episodes">
   <div class="section-inner">
-
-    <!-- Section header -->
-    <div style="margin-bottom:40px;">
-      <div class="section-label" style="color:var(--cobalt);">Now airing · Q4 2026</div>
-      <h2>Science &amp; <em>Discovery</em></h2>
-      <p style="color:#5a6482; font-size:15px; margin-top:8px;">From the Smallest Particles to the Universe: six physicists and astronomers on how AI is changing discovery. <a href="series/2026-q4.html" style="color:var(--cobalt);">See the full series page</a>.</p>
-    </div>
-
-    <div class="current-series">
-            <div class="episodes-grid">
-
-              <!-- Ep 01 (Q4) · Daniel Whiteson -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 01</div>
-                <div class="ep-guest"><a href="guests/daniel-whiteson.html" class="ep-guest-name">Daniel Whiteson, PhD</a></div>
-                <div class="ep-title">Professor of Physics &amp; Astronomy, University of California, Irvine</div>
-                <div class="ep-focus">What is the universe made of at its very smallest scale? Prof. Whiteson hunts for new particles with the ATLAS experiment at CERN’s Large Hadron Collider, using machine learning to sift through collision data no human could ever read.</div>
-                <span class="ep-tag">Particle Physics</span>
-                <a class="ep-guest-link" href="guests/daniel-whiteson.html">Guest page and books →</a>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/75yvXQSwclL40LgdV0KWbQ" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 22" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000796529436" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 22" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=GK5DSo74Y2I" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 22" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 02 (Q4) · Artemis Spyrou -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 02</div>
-                <div class="ep-guest"><a href="guests/artemis-spyrou.html" class="ep-guest-name">Artemis Spyrou, PhD</a></div>
-                <div class="ep-title">Professor of Physics, Michigan State University &amp; Facility for Rare Isotope Beams</div>
-                <div class="ep-focus">Every atom of oxygen, iron, and gold was forged inside a star or a stellar explosion. Prof. Spyrou runs experiments at the Facility for Rare Isotope Beams to recreate the nuclear reactions that built the elements.</div>
-                <span class="ep-tag">Nuclear Astrophysics</span>
-                <a class="ep-guest-link" href="guests/artemis-spyrou.html">Guest page and books →</a>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/4JJdiAZcUJNQONONMpQevh" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 23" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000797387507" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 23" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=_YEoPtCUtWY" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 23" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 03 (Q4) · Michael Zevin -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 03</div>
-                <div class="ep-guest"><a href="guests/michael-zevin.html" class="ep-guest-name">Michael Zevin, PhD</a></div>
-                <div class="ep-title">Astrophysicist, Adler Planetarium</div>
-                <div class="ep-focus">When black holes collide, they shake spacetime itself. Dr. Zevin uses gravitational waves to uncover the lives and deaths of massive stars, and helps lead Gravity Spy, a citizen-science project that pairs volunteers with machine learning.</div>
-                <span class="ep-tag">Gravitational Waves</span>
-                <a class="ep-guest-link" href="guests/michael-zevin.html">Guest page and books →</a>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/6rjiXqozvAsLi5Q2P3J9zh" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 24" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000799815985" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 24" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=MH7-1Nl-oYw" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 24" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 04 (Q4) · Brian O’Shea -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 04</div>
-                <div class="ep-guest"><a href="guests/brian-oshea.html" class="ep-guest-name">Brian O’Shea, PhD</a></div>
-                <div class="ep-title">Professor, Michigan State University &amp; Director, Institute for Cyber-Enabled Research</div>
-                <div class="ep-focus">How do you study the whole universe when you can’t run an experiment on it? Prof. O’Shea builds supercomputer simulations that grow galaxies from the early universe, tracing how cosmic structure came to be.</div>
-                <span class="ep-tag">Cosmology &amp; Simulation</span>
-                <a class="ep-guest-link" href="guests/brian-oshea.html">Guest page and books →</a>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/0Td5Pg6u9RUSQJSL4LSZKW" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 25" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000802553659" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 25" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=BBySn3T7sFs" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 25" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 05 (Q4) · Noah Kurinsky -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 05</div>
-                <div class="ep-guest"><a href="guests/noah-kurinsky.html" class="ep-guest-name">Noah Kurinsky, PhD</a></div>
-                <div class="ep-title">Staff Scientist, SLAC National Accelerator Laboratory</div>
-                <div class="ep-focus">About 85% of the matter in the universe is dark, and no one has caught a single particle of it. Dr. Kurinsky builds ultra-sensitive detectors, borrowing technology from quantum computing, to go looking for it.</div>
-                <span class="ep-tag">Dark Matter</span>
-                <a class="ep-guest-link" href="guests/noah-kurinsky.html">Guest page and books →</a>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/1EIrjsk26tmQhw60OlaRNW" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 26" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000805091894" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 26" data-platform="apple" target="_blank">♫ Apple</a>
-                  <a href="https://www.youtube.com/watch?v=rtpgZs03B4A" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 26" data-platform="youtube" target="_blank">▶ YouTube</a>
-                </div>
-              </div>
-
-              <!-- Ep 06 (Q4) · Shohini Ghose -->
-              <div class="episode-card">
-                <div class="ep-number">Episode 06</div>
-                <div class="ep-guest"><a href="guests/shohini-ghose.html" class="ep-guest-name">Shohini Ghose, PhD</a></div>
-                <div class="ep-title">Professor of Physics &amp; Computer Science, Wilfrid Laurier University</div>
-                <div class="ep-focus">Quantum physics says a particle can be in more than one state at once — and that strangeness may power the next generation of computing and communication. Prof. Ghose studies how to harness quantum laws, and wrote <em>Her Space, Her Time</em>.</div>
-                <span class="ep-tag">Quantum Physics</span>
-                <a class="ep-guest-link" href="guests/shohini-ghose.html">Guest page and books →</a>
-                <div class="ep-listen">
-                  <a href="https://open.spotify.com/episode/1xKtQdM1pj347WouAhvVDg" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 27" data-platform="spotify" target="_blank">♫ Spotify</a>
-                  <a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000808479787" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 27" data-platform="apple" target="_blank">♫ Apple</a>
-                  <span class="btn-listen btn-youtube" style="opacity:0.45;cursor:not-allowed;" aria-disabled="true" title="Coming soon">▶ YouTube</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Episode 07 (Q4) — Recap, centered -->
-            <div style="display:flex; justify-content:center; margin-top:24px;">
-              <div class="episode-card" style="max-width:400px; width:100%;">
-                <div class="ep-number">Episode 07</div>
-                <div class="ep-guest">Q4 Science &amp; Discovery Recap</div>
-                <div class="ep-title">Quarter 4 Finale</div>
-                <div class="ep-focus">Six conversations, from the smallest particles to the whole universe. This episode pulls the threads together and asks: what does it mean to build a career in science and engineering when AI is changing how discovery happens?</div>
-                <div class="ep-listen">
-                  <span class="btn-listen btn-spotify" style="opacity:0.45;cursor:not-allowed;" aria-disabled="true" title="Coming soon">♫ Spotify</span>
-                  <span class="btn-listen btn-apple" style="opacity:0.45;cursor:not-allowed;" aria-disabled="true" title="Coming soon">♫ Apple</span>
-                  <span class="btn-listen btn-youtube" style="opacity:0.45;cursor:not-allowed;" aria-disabled="true" title="Coming soon">▶ YouTube</span>
-                </div>
-              </div>
-            </div>
-
-</div>
-
-    <div class="explore">
-      <h3 class="explore-title">Explore all series</h3>
-      <p class="explore-desc">Each series is its own page with all six guests, the recap and resources. Want everything at once? See all episodes by year and topic.</p>
-      <div class="series-grid">
+    <div class="section-label" style="color:var(--cobalt);">Listen now</div>
+    <h2>Year 1: the <em>2026 season</em></h2>
+    <p class="explore-desc">Four series and 24 guests, from hospitals and courtrooms to particle colliders. Pick a series, or start with the newest episode.</p>
+    <div class="series-grid">
       <a class="series-card" href="series/2026-q1.html">
         <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></span>Q1 · 2026</span>
         <span class="series-title">Mind, Body &amp; Living Systems</span>
         <span class="series-sub">People, Data &amp; Decisions</span>
-        <span class="series-status">Complete · 7 episodes</span>
+        <span class="series-status">Complete</span>
       </a>
       <a class="series-card" href="series/2026-q2.html">
         <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></span>Q2 · 2026</span>
         <span class="series-title">Power, Law &amp; Civic Life</span>
         <span class="series-sub">When Algorithms Govern Your Life</span>
-        <span class="series-status">Complete · 7 episodes</span>
+        <span class="series-status">Complete</span>
       </a>
       <a class="series-card" href="series/2026-q3.html">
         <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></span>Q3 · 2026</span>
         <span class="series-title">Data, Behavior &amp; Human Systems</span>
         <span class="series-sub">How Data Shapes What We Do, Think, and Become</span>
-        <span class="series-status">Complete · 7 episodes</span>
+        <span class="series-status">Complete</span>
       </a>
       <a class="series-card" href="series/2026-q4.html">
         <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></span>Q4 · 2026</span>
@@ -736,31 +537,23 @@
         <span class="series-sub">From the Smallest Particles to the Universe</span>
         <span class="series-status">Now airing</span>
       </a>
-        <div class="series-card series-next"><span class="series-q">Year 2 · 2027</span><span class="series-title">New series starts January 5</span><span class="series-sub">New episodes the first and third Tuesday of each month.</span></div>
-      </div>
-      <div class="explore-links">
-        <a href="episodes.html" class="explore-btn">All episodes</a>
-        <a href="bookshelf.html" class="explore-btn">Guest Bookshelf</a>
-      </div>
     </div>
-
-    <!-- Subscribe buttons — always visible below the accordion -->
-<!-- guests-strip:start (generated by tools/guest-pages/build_site.py) -->
-<div class="meet-guests" id="guests">
-  <h3>Meet the guests</h3>
-  <p>Every guest has their own page with how they got where they are, their Path Finder card, their advice for students and the books they recommend.</p>
-  <div class="guests-cols"><div class="guests-col"><h4><span class="q-tile-sm" aria-hidden="true"><svg class="q-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></span>Q1 · Mind &amp; Body</h4><ul><li><a href="guests/christopher-longhurst.html">Christopher Longhurst</a><a class="fn" href="#family-note" aria-label="Family member, see note">*</a><span>CEO, Seattle Children’s Hospital</span></li><li><a href="guests/julia-adler-milstein.html">Julia Adler-Milstein</a><span>Professor and Chief, Clinical Informatics, UCSF</span></li><li><a href="guests/gabriel-wardi.html">Gabriel Wardi</a><span>Critical Care Physician and AI Researcher, UC San Diego</span></li><li><a href="guests/natalie-pageler.html">Natalie Pageler</a><span>SVP and Chief Information Officer, Seattle Children’s</span></li><li><a href="guests/erin-holve.html">Erin Holve</a><a class="fn" href="#family-note" aria-label="Family member, see note">*</a><span>Chief Research Infrastructure Officer, PCORI</span></li><li><a href="guests/mayank-goel.html">Mayank Goel</a><span>Professor, Carnegie Mellon University</span></li></ul></div><div class="guests-col"><h4><span class="q-tile-sm" aria-hidden="true"><svg class="q-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></span>Q2 · Power &amp; Law</h4><ul><li><a href="guests/nathan-wessler.html">Nathan Wessler</a><span>Deputy Director, ACLU Speech, Privacy &amp; Technology Project</span></li><li><a href="guests/veena-dubal.html">Veena Dubal</a><span>Professor of Law, UC Irvine School of Law</span></li><li><a href="guests/maura-grossman.html">Maura Grossman</a><span>Research Professor, University of Waterloo</span></li><li><a href="guests/ramesh-srinivasan.html">Ramesh Srinivasan</a><span>Professor and Author, UCLA</span></li><li><a href="guests/clarence-okoh.html">Clarence Okoh</a><span>Civil Rights Attorney and AI Policy Advocate</span></li><li><a href="guests/jennifer-leonard.html">Jennifer Leonard</a><span>Founder, Creative Lawyers</span></li></ul></div><div class="guests-col"><h4><span class="q-tile-sm" aria-hidden="true"><svg class="q-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></span>Q3 · Data &amp; Behavior</h4><ul><li><a href="guests/syon-bhanot.html">Syon Bhanot</a><span>Associate Professor of Economics, Swarthmore College</span></li><li><a href="guests/aaron-klein.html">Aaron Klein</a><span>Senior Fellow, Brookings Institution</span></li><li><a href="guests/alex-rosenblat.html">Alex Rosenblat</a><span>Director of Sociotechnical Research, The Markup &amp; CalMatters</span></li><li><a href="guests/jathan-sadowski.html">Jathan Sadowski</a><span>Associate Professor and ARC Future Fellow, Monash University</span></li><li><a href="guests/kentaro-toyama.html">Kentaro Toyama</a><span>Professor of Community Information, University of Michigan</span></li><li><a href="guests/berkeley-dietvorst.html">Berkeley Dietvorst</a><span>Professor of Marketing, University of Chicago Booth</span></li></ul></div><div class="guests-col"><h4><span class="q-tile-sm" aria-hidden="true"><svg class="q-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></span>Q4 · Science &amp; Discovery</h4><ul><li><a href="guests/daniel-whiteson.html">Daniel Whiteson</a><span>Professor of Physics &amp; Astronomy, UC Irvine</span></li><li><a href="guests/artemis-spyrou.html">Artemis Spyrou</a><span>Professor of Physics, Michigan State University &amp; FRIB</span></li><li><a href="guests/michael-zevin.html">Michael Zevin</a><span>Astrophysicist, Adler Planetarium</span></li><li><a href="guests/brian-oshea.html">Brian O’Shea</a><span>Professor, Michigan State University</span></li><li><a href="guests/noah-kurinsky.html">Noah Kurinsky</a><span>Staff Scientist, SLAC National Accelerator Laboratory</span></li><li><a href="guests/shohini-ghose.html">Shohini Ghose</a><span>Professor of Physics &amp; Computer Science, Wilfrid Laurier University</span></li></ul></div></div>
-  <p class="family-note" id="family-note"><span aria-hidden="true">* </span>Two Q1 guests, Erin Holve and Chris Longhurst, are our aunt and uncle. We invited them because they lead their fields. Every other guest came through outreach.</p>
-</div>
-<!-- guests-strip:end -->
-    <div class="roadmap-subscribe-row">
-      <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">♫ Follow on Spotify</a>
-      <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">♫ Subscribe on Apple</a>
-      <a href="https://www.youtube.com/@PathsofCuriosity" class="btn-listen btn-youtube" target="_blank" onclick="trackEvent('Main Series','watch-youtube')">▶ Watch on YouTube</a>
+    <div class="episode-card latest">
+        <div class="ep-number">Newest episode · Q4 2026</div>
+        <h3 class="ep-guest"><a href="guests/shohini-ghose.html" class="ep-guest-name">Shohini Ghose, PhD</a></h3>
+        <div class="ep-title">Professor of Physics &amp; Computer Science, Wilfrid Laurier University</div>
+        <div class="ep-focus">Quantum physics says a particle can be in more than one state at once — and that strangeness may power the next generation of computing and communication. Prof. Ghose studies how to harness quantum laws, and wrote Her Space, Her Time.</div>
+        <div class="ep-listen"><a href="https://open.spotify.com/episode/1xKtQdM1pj347WouAhvVDg" class="btn-listen btn-spotify ep-play-btn" data-ep="Episode 27" data-platform="spotify" target="_blank">♫ Spotify</a><a href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000808479787" class="btn-listen btn-apple ep-play-btn" data-ep="Episode 27" data-platform="apple" target="_blank">♫ Apple</a><a href="https://www.youtube.com/watch?v=t55nHe9xsP4" class="btn-listen btn-youtube ep-play-btn" data-ep="Episode 27" data-platform="youtube" target="_blank">▶ YouTube</a></div>
+      </div>
+    <div class="explore-links">
+      <a href="year-1.html" class="explore-btn solid">See all of Year 1</a>
+      <a href="year-1.html#guests" class="explore-btn">Meet the 24 guests</a>
+      <a href="episodes.html" class="explore-btn">All episodes</a>
+      <a href="bookshelf.html" class="explore-btn">Guest Bookshelf</a>
     </div>
-
   </div>
 </section>
+<!-- home-season:end -->
 
 <section id="resources">
   <div class="section-inner">
@@ -957,7 +750,7 @@
       <div class="educator-cta">
         <h3>Bring Paths of Curiosity to Your Students</h3>
         <p>We're actively building partnerships with schools, libraries, homeschool networks, and college advisors. If you'd like to use our materials, get advance copies of new series, or explore a formal partnership, we'd love to hear from you.</p>
-        <p style="margin-top:-8px;">If you use it with students, we’d love to <a href="#feedback" style="color:white;">hear how it went</a>.</p>
+        <p style="margin-top:-8px;">If you use it with students, we’d love to <a href="feedback.html" style="color:white;">hear how it went</a>.</p>
         <a href="#contact" class="btn-white">Get in Touch →</a>
         <div style="margin-top:32px; padding-top:32px; border-top:1px solid rgba(255,255,255,0.15);">
           <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.1em; color:rgba(255,255,255,0.6); margin-bottom:16px;">Educator Testimonial</div>
@@ -966,94 +759,19 @@
         </div>
       </div>
     </div>
-    <div class="feedback" id="feedback">
-      <h3>Used it with students? Tell us how it went.</h3>
-      <p>Your feedback tells us what to make next, and with your permission we may quote you. Please don’t include students’ names or work.</p>
-      <form id="feedback-form" action="https://formspree.io/f/maeqoazn" method="POST">
-        <input type="hidden" name="_subject" value="Classroom feedback from pathsofcuriosity.com"/>
-        <input type="hidden" name="form" value="feedback"/>
-        <div><label for="fb-role">I am a</label>
-          <select id="fb-role" name="role" required>
-            <option value="">Select one</option><option>Teacher</option><option>School counselor or advisor</option><option>Librarian</option><option>Parent</option><option>Other educator</option>
-          </select></div>
-        <div><label for="fb-school">School or organization (optional)</label><input type="text" id="fb-school" name="school" placeholder="e.g. Lincoln High School, Portland, OR"/></div>
-        <div><label for="fb-grade">Grade level</label>
-          <select id="fb-grade" name="grade" required>
-            <option value="">Select one</option><option>Middle school</option><option>Grades 9–10</option><option>Grades 11–12</option><option>Mixed high school</option><option>College</option><option>Other</option>
-          </select></div>
-        <div><label for="fb-students">About how many students?</label>
-          <select id="fb-students" name="students">
-            <option value="">Select one</option><option>1 to 10</option><option>11 to 30</option><option>31 to 100</option><option>More than 100</option>
-          </select></div>
-        <div class="full"><label for="fb-used">What did you use?</label><input type="text" id="fb-used" name="used" placeholder="e.g. Q2 episodes 3 and 5, Career Landscape Map"/></div>
-        <div class="full"><label for="fb-worked">What worked, and what would you change?</label><textarea id="fb-worked" name="worked" required></textarea></div>
-        <div><label for="fb-name">Your name (optional)</label><input type="text" id="fb-name" name="name" autocomplete="name"/></div>
-        <div><label for="fb-email">Your email (optional, if you’d like a reply)</label><input type="email" id="fb-email" name="email" autocomplete="email"/></div>
-        <label class="check-row full"><input type="checkbox" id="fb-quote" name="may_quote" value="yes"/> <span>You may quote what I wrote on your site and in reports, with my role and school (not my name unless I give it above).</span></label>
-        <p class="note full">We use your answers only to improve the resources and, if you tick the box above, to quote you. See our <a href="privacy.html">privacy note</a>.</p>
-        <button type="submit">Send feedback</button>
-        <div id="feedback-status" class="note full" role="status" aria-live="polite"></div>
-      </form>
-    </div>
   </div>
 </section>
 
 <section id="about-us">
   <div class="section-inner">
     <div class="section-label">The Hosts</div>
-    <h2>Created by <em>Two Sisters</em></h2>
-    <div class="section-divider"></div>
-    <p class="section-desc">We started this show because we wanted to understand what the future of work actually looks like before we got there. We're students figuring this out alongside you.</p>
-    <div class="team-grid">
-      <!-- Acadia: Text LEFT · Photo RIGHT -->
-      <div class="team-card card-acadia">
-        <div class="team-text">
-          <div class="team-role">Creator &amp; Host</div>
-          <div class="team-name">Acadia Holve</div>
-          <p class="team-bio">Acadia Holve created Paths of Curiosity in an AI World and hosts every episode. Analytical by nature and drawn to the big picture, she built this podcast to do what she does best: find the patterns beneath the surface and understand how complex systems actually fit together.</p>
-          <p class="team-bio">What drives her isn't just curiosity about technology, it's the connections. How a change in one field ripples into another. How the choices students make now map onto careers that don't fully exist yet.</p>
-          <p class="team-bio">She also posts videos about microplastics research on her own YouTube channel, <a href="https://www.youtube.com/@AcadiaHolve" target="_blank" rel="noopener" style="color:var(--gold);">@AcadiaHolve</a>.</p>
-        </div>
-        <div class="team-photo">
-          <img src="img/acadia-holve.webp" width="640" height="960" loading="lazy" alt="Acadia Holve"/>
-        </div>
-      </div>
-      <!-- Alora: Photo LEFT · Text RIGHT -->
-      <div class="team-card card-alora">
-        <div class="team-photo">
-          <img src="img/alora-holve.webp" width="640" height="960" loading="lazy" alt="Alora Holve"/>
-        </div>
-        <div class="team-text">
-          <div class="team-role">Co-Host &amp; Producer</div>
-          <div class="team-name">Alora Holve</div>
-          <p class="team-bio">Alora Holve is the producer of Paths of Curiosity in an AI World. Energetic and always thinking several steps ahead, she works behind every episode.</p>
-          <p class="team-bio">She handles research, editing, visual design, social media and show notes, and she thinks in terms of where this project is going, not just where it is.</p>
-        </div>
-      </div>
+    <h2>Meet <em>Acadia and Alora</em></h2>
+    <p class="section-desc">We’re sisters and students, and we started this show to understand what the future of work looks like before we get there.</p>
+    <div class="hosts">
+      <div class="host"><img src="img/acadia-holve.webp" width="104" height="104" loading="lazy" alt="Acadia Holve"/><div><h3>Acadia Holve</h3><p class="host-role">Creator &amp; Host</p><p>Created the show and hosts every episode. She looks for the patterns that connect one field to the next.</p></div></div>
+      <div class="host"><img src="img/alora-holve.webp" width="104" height="104" loading="lazy" alt="Alora Holve"/><div><h3>Alora Holve</h3><p class="host-role">Co-Host &amp; Producer</p><p>Handles research, editing, visual design, social media and show notes behind every episode.</p></div></div>
     </div>
-    <div class="project-about">
-      <div class="project-about-card wide">
-        <h3>Who’s behind this</h3>
-        <p>Paths of Curiosity in an AI World is a podcast and resource library created by Acadia Holve with her sister, Alora. Acadia hosts and interviews. Alora produces, from research and editing to design and show notes.</p>
-      </div>
-      <div class="project-about-card">
-        <h3>Why we made it</h3>
-        <p>We kept hearing that AI would change everything, but nobody was explaining what that meant for real careers, in plain language, for students. So we started asking the people doing the work.</p>
-      </div>
-      <div class="project-about-card">
-        <h3>Who it’s for</h3>
-        <p>High school students in grades 9 to 12, and early college students who haven’t chosen a major yet, plus the counselors, teachers, librarians and parents who help them decide, and curious adults of any age who want to understand how AI is changing work.</p>
-      </div>
-      <div class="project-about-card">
-        <h3>What it costs</h3>
-        <p>Nothing. Every episode and resource is completely free, with no account, no paywall and nothing to buy. We pay for the project ourselves. There are no ads and no sponsors.</p>
-      </div>
-      <div class="project-about-card">
-        <h3>How we choose guests</h3>
-        <p>Each quarter covers one field, such as healthcare or law. For each one we write to six professionals in different roles across that field, from hospital leaders and physicians to attorneys, researchers and scientists, so students hear about many paths instead of one.</p>
-        <p>We look for people who do the work every day and can explain it plainly, and we list each guest’s real title and institution so anyone can check. We come with no agenda about AI. Instead of asking whether it is good or bad, we ask guests how it is changing their field, where it is heading and what they would tell students, and they speak to both its promise and its risks.</p>
-      </div>
-    </div>
+    <a class="explore-btn on-dark" href="about.html">Read our story</a>
   </div>
 </section>
 
@@ -1137,12 +855,12 @@
   <div class="footer-inner">
     <div class="footer-left">
       <div class="nav-title" style="font-size:15px; color:white;">Paths of <span style="color:var(--cobalt-light);">Curiosity</span> in an AI World</div>
-      <p>© 2026 Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · pathsofcuriosity.com</p>
+      <p>© <span data-year>2026</span> Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · pathsofcuriosity.com</p>
       <p>All resources are free to use, share and adapt for non-commercial use under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" style="color:var(--cobalt-light);">CC BY-NC-SA 4.0</a> license.</p>
     </div>
     <div class="footer-links">
-      <a href="#about">Roadmap</a><a href="#episodes">Episodes</a><a href="episodes.html">All episodes</a><a href="bookshelf.html">Guest Bookshelf</a>
-      <a href="#resources">Resources</a><a href="#educators">Teach This</a><a href="press.html">Press</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a>
+      <a href="#about">2027</a><a href="year-1.html">Year 1 (2026)</a><a href="episodes.html">All episodes</a><a href="bookshelf.html">Guest Bookshelf</a>
+      <a href="#resources">Resources</a><a href="#educators">Teach This</a><a href="feedback.html">Classroom feedback</a><a href="about.html">About us</a><a href="press.html">Press</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a>
     </div>
     <div class="footer-social">
       <a href="https://x.com/PathsCuriosity" class="social-btn" aria-label="X" target="_blank">𝕏</a>
@@ -1153,7 +871,14 @@
   </div>
 </footer>
 
+<script src="js/site.js?v=20261221"></script>
 <script>
+  // Sections that moved to their own pages: keep old links working
+  (function() {
+    var moved = { '#feedback': 'feedback.html', '#guests': 'year-1.html#guests', '#family-note': 'year-1.html#family-note' };
+    if (moved[location.hash]) location.replace(moved[location.hash]);
+  })();
+
   // ── REPLACE THIS URL WITH YOUR APPS SCRIPT URL ──
   // Must start with https://  ← that was the bug before
   const API_URL = 'https://script.google.com/macros/s/AKfycbxx3XSQqfJphHAlYJuCSwNcTiB9vhtq7hTjU6EWnKf6U5lJBnKbP6hYlgP_IoRNrUom2w/exec';
@@ -1349,39 +1074,5 @@
       b.addEventListener('click', function() { trackEvent(current, 'reach-' + b.getAttribute('data-reach')); thanks(); });
     });
   })();
-
-  // Educator feedback form (Formspree); counts the submission, never its contents
-  (function() {
-    var f = document.getElementById('feedback-form');
-    if (!f) return;
-    var st = document.getElementById('feedback-status');
-    f.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var btn = f.querySelector('button[type=submit]');
-      btn.disabled = true;
-      trackEvent('Educator Feedback', 'submit');
-      fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
-        .then(function(r) {
-          if (r.ok) { f.reset(); st.textContent = 'Thank you! We read every one.'; }
-          else { st.textContent = 'Something went wrong. Please email pathsofcuriosity@gmail.com.'; }
-        })
-        .catch(function() { st.textContent = 'Something went wrong. Please email pathsofcuriosity@gmail.com.'; })
-        .then(function() { btn.disabled = false; });
-    });
-  })();
-
-  // Accordion toggle
-  function toggleAccordion(id) {
-    var item = document.getElementById(id);
-    var isOpen = item.classList.contains('is-open');
-    document.querySelectorAll('.accordion-item').forEach(function(el) {
-      el.classList.remove('is-open');
-    });
-    if (!isOpen) { item.classList.add('is-open'); }
-    document.querySelectorAll('.accordion-item').forEach(function(el) {
-      var t = el.querySelector('.accordion-trigger');
-      if (t) t.setAttribute('aria-expanded', el.classList.contains('is-open') ? 'true' : 'false');
-    });
-  }
 
 </script>

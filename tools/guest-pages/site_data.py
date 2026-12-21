@@ -40,8 +40,21 @@ CURRENT_Q = 4
 # Tracking labels used on the home page (Sheet history); 07, 08, 10 had none, so they follow the same numbering.
 DATA_EP_FIX = {(1, 7): "Episode 07", (2, 1): "Episode 08", (2, 3): "Episode 10", (4, 6): "Episode 27", (4, 7): "Episode 28"}
 
-def episodes():
-    eps = json.load(open(HERE / "episodes.json", encoding="utf-8"))
+# ---------- Year 2 (2027) ----------
+# The season on top of the home page. Add only guests who are confirmed.
+# "release": date shown on the buttons until the links are in ("YouTube \u00b7 Jan 5"). Leave it out for "Coming soon".
+# On release day paste the links into "links" and rebuild: the buttons turn into normal ones everywhere.
+NEXT_YEAR = 2027
+NEXT = {"q": 1, "key": "y2q1", "title": "Life, Decoded", "icon": 1, "starts": "January 5, 2027",
+        "desc": "Our first series of 2027 opens with a computer scientist who teaches machines to read the genome.",
+        "episodes": [
+            {"q": 1, "ep": 1, "key": "y2q1", "guest": "Maxwell Libbrecht, PhD",
+             "title": "Associate Professor of Computing Science, Simon Fraser University",
+             "focus": "Your genome is a very long string of letters, and most of it is still hard to read. Prof. Libbrecht builds machine learning tools that help work out what each part does and how genes get switched on and off.",
+             "tag": "Genomics & Machine Learning", "release": "2027-01-05", "links": [], "data_ep": "Episode 29"},
+        ]}
+
+def _add_listen(eps):
     for e in eps:
         e["data_ep"] = e.get("data_ep") or DATA_EP_FIX.get((e["q"], e["ep"]))
         links = {}
@@ -51,6 +64,12 @@ def episodes():
             if k: links[k] = u
         e["listen"] = links
     return eps
+
+def episodes():
+    return _add_listen(json.load(open(HERE / "episodes.json", encoding="utf-8")))
+
+def next_episodes():
+    return _add_listen([dict(e) for e in NEXT["episodes"]])
 
 def guests():
     eps = {(e["q"], e["ep"]): e for e in episodes()}
