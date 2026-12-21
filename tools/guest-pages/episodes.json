@@ -585,6 +585,10 @@
    [
     "https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000808479787",
     "apple"
+   ],
+   [
+    "https://www.youtube.com/watch?v=t55nHe9xsP4",
+    "youtube"
    ]
   ],
   "data_ep": "Episode 27"
@@ -596,12 +600,7 @@
   "title": "Quarter 4 Finale",
   "focus": "Six conversations, from the smallest particles to the whole universe. This episode pulls the threads together and asks: what does it mean to build a career in science and engineering when AI is changing how discovery happens?",
   "tag": null,
-  "links": [
-   "https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A",
-   "https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577",
-   "https://www.youtube.com/@PathsofCuriosity",
-   "Q1%20Resources/Career_Landscape_Map_-_AI_in_Healthcare%20(1).html"
-  ],
+  "links": [],
   "data_ep": null
  }
 ]

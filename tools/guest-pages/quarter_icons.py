@@ -21,7 +21,7 @@ def icon(q, size=26): return svg(ICONS[q], size)
 # Other site icons in the same line style (gold + cobalt), used on the home page.
 SITE_ICONS = {
  "map": (f'<path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z" stroke="{B}"/><path d="M9 4v13.5M15 6.5V20" stroke="{B}" stroke-width="1.3"/>'
-         f'<path d="M5.5 15.5c1.5-3 3.5-2 5-4.5s3.5-2 5-4.5" stroke="{G}" stroke-dasharray="1.6 1.8"/><circle cx="18" cy="8.5" r="1.4" fill="{G}" stroke="none"/>'),
+         f'<path d="M5 16.8C7.5 18 10.8 15.6 8.8 13.4S9.6 9.6 12.4 10.8 14.6 8.4 16.4 8.4" stroke="{G}" stroke-dasharray="1.6 1.6"/><circle cx="18" cy="8.5" r="1.4" fill="{G}" stroke="none"/>'),
  "spark": (f'<path d="M12 3.5c.6 4 1.9 5.9 6 6.5-4.1.6-5.4 2.5-6 6.5-.6-4-1.9-5.9-6-6.5 4.1-.6 5.4-2.5 6-6.5Z" stroke="{G}" fill="{G}" fill-opacity=".2"/>'
            f'<path d="M18.5 15.5c.3 1.6.9 2.2 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.3 2.2-.9 2.5-2.5ZM5 16v4M3 18h4" stroke="{B}" stroke-width="1.4"/>'),
  "book": (f'<path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z" stroke="{B}"/><path d="M12 6.5V20" stroke="{G}"/>'

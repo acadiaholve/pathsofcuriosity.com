@@ -1,0 +1,25 @@
+<form id="feedback-form" action="https://formspree.io/f/maeqoazn" method="POST">
+        <input type="hidden" name="_subject" value="Classroom feedback from pathsofcuriosity.com"/>
+        <input type="hidden" name="form" value="feedback"/>
+        <div><label for="fb-role">I am a</label>
+          <select id="fb-role" name="role" required>
+            <option value="">Select one</option><option>Teacher</option><option>School counselor or advisor</option><option>Librarian</option><option>Parent</option><option>Other educator</option>
+          </select></div>
+        <div><label for="fb-school">School or organization (optional)</label><input type="text" id="fb-school" name="school" placeholder="e.g. Lincoln High School, Portland, OR"/></div>
+        <div><label for="fb-grade">Grade level</label>
+          <select id="fb-grade" name="grade" required>
+            <option value="">Select one</option><option>Middle school</option><option>Grades 9–10</option><option>Grades 11–12</option><option>Mixed high school</option><option>College</option><option>Other</option>
+          </select></div>
+        <div><label for="fb-students">About how many students?</label>
+          <select id="fb-students" name="students">
+            <option value="">Select one</option><option>1 to 10</option><option>11 to 30</option><option>31 to 100</option><option>More than 100</option>
+          </select></div>
+        <div class="full"><label for="fb-used">What did you use?</label><input type="text" id="fb-used" name="used" placeholder="e.g. Q2 episodes 3 and 5, Career Landscape Map"/></div>
+        <div class="full"><label for="fb-worked">What worked, and what would you change?</label><textarea id="fb-worked" name="worked" required></textarea></div>
+        <div><label for="fb-name">Your name (optional)</label><input type="text" id="fb-name" name="name" autocomplete="name"/></div>
+        <div><label for="fb-email">Your email (optional, if you’d like a reply)</label><input type="email" id="fb-email" name="email" autocomplete="email"/></div>
+        <label class="check-row full"><input type="checkbox" id="fb-quote" name="may_quote" value="yes"/> <span>You may quote what I wrote on your site and in reports, with my role and school (not my name unless I give it above).</span></label>
+        <p class="note full">We use your answers only to improve the resources and, if you tick the box above, to quote you. See our <a href="privacy.html">privacy note</a>.</p>
+        <button type="submit">Send feedback</button>
+        <div id="feedback-status" class="note full" role="status" aria-live="polite"></div>
+      </form>

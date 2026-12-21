@@ -3,16 +3,20 @@
 Usage: python3 -I build_site.py /path/to/repo
 Then render the Path Finder PDFs with render_pdfs.js.
 """
-import html, pathlib, sys, urllib.parse
+import datetime, html, pathlib, sys, urllib.parse
 import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from site_data import SERIES, YEAR, CURRENT_Q, episodes, guests
+from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
 
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 SITE = "https://pathsofcuriosity.com"
 e = html.escape
+# Bump when css/pages.css or js/pages.js change, so browsers fetch the new files right away
+ASSET_V = "20261221"
 LICENSE = "\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia &amp; Alora Holve \u00b7 CC BY-NC-SA 4.0"
+# On web pages js/site.js keeps the year current; printed cards keep the year they were made.
+FOOT_LICENSE = LICENSE.replace("2026", "<span data-year>2026</span>", 1)
 WC = "https://search.worldcat.org/search?q="
 
 ICONS = {
@@ -122,7 +126,10 @@ def head(title, desc, up, page):
 <link rel="icon" href="{up}favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png"/>
 <link rel="stylesheet" href="{up}fonts/fonts.css"/>
-<link rel="stylesheet" href="{up}css/pages.css"/>
+<link rel="stylesheet" href="{up}css/pages.css?v={ASSET_V}"/>
+<style>/* Menu layout inline too, so it never depends on a cached stylesheet */
+.nav-links{{display:flex;align-items:center;list-style:none;margin:0;padding:0}}
+@media (max-width:900px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
 </head>
 <body data-page="{e(page)}">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -130,9 +137,9 @@ def head(title, desc, up, page):
 
 def header(up, current=None):
     # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
-    items = [("Roadmap", f"{up}index.html#about", "roadmap"), ("Episodes", f"{up}episodes.html", "episodes"),
+    items = [("2027", f"{up}index.html#about", "roadmap"), ("Episodes", f"{up}episodes.html", "episodes"),
              ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
-             ("Teach This", f"{up}index.html#educators", "teach"), ("About Us", f"{up}index.html#about-us", "about"),
+             ("Teach This", f"{up}index.html#educators", "teach"), ("About Us", f"{up}about.html", "about"),
              ("Press", f"{up}press.html", "press")]
     if current in ("series", "topics", "guest"):
         current = "episodes"
@@ -148,19 +155,40 @@ def footer(up):
     return f'''<footer class="site"><div class="footer-inner">
   <div class="footer-left">
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
-    <p>{LICENSE}</p>
+    <p>{FOOT_LICENSE}</p>
   </div>
-  <div class="footer-links"><a href="{up}index.html#about">Roadmap</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}index.html#educators">Teach This</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
+  <div class="footer-links"><a href="{up}index.html#about">2027</a><a href="{up}year-1.html">Year 1 (2026)</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}index.html#educators">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
 </div></footer>
-<script src="{up}js/pages.js"></script>
+<script src="{up}js/site.js?v={ASSET_V}"></script>
+<script src="{up}js/pages.js?v={ASSET_V}"></script>
 </body>
 </html>
 '''
 
+PLATFORMS = [("Spotify", "spotify"), ("Apple Podcasts", "apple"), ("YouTube", "youtube")]
+
+def soon_btn(name, ep, cls):
+    # A platform without a link yet: says so in words and is not a link. Same on every page.
+    rel = ep.get("release")
+    when = f"{datetime.date.fromisoformat(rel):%b} {int(rel[8:])}" if rel else "Coming soon"
+    data = f' data-release="{rel}"' if rel else ""
+    return f'<span class="{cls} soon"{data}>{name} \u00b7&nbsp;<span class="when">{when}</span></span>'
+
 def listen_btns(ep, cls="btn"):
-    if not ep["listen"]:
-        return f'<span class="{cls} soon">Coming soon</span>'
-    return "".join(f'<a class="{cls}" href="{e(u)}" data-ep="{e(ep["data_ep"])}" data-platform="{ {"Spotify": "spotify", "Apple Podcasts": "apple", "YouTube": "youtube"}[k] }">{k}</a>' for k, u in ep["listen"].items())
+    return "".join(
+        f'<a class="{cls}" href="{e(ep["listen"][n])}" data-ep="{e(ep["data_ep"])}" data-platform="{k}">{n}</a>' if n in ep["listen"]
+        else soon_btn(n, ep, cls) for n, k in PLATFORMS)
+
+def home_btns(ep):
+    # Same buttons in the home page's style
+    look = {"spotify": "\u266b Spotify", "apple": "\u266b Apple", "youtube": "\u25b6 YouTube"}
+    return "".join(
+        f'<a href="{e(ep["listen"][n])}" class="btn-listen btn-{k} ep-play-btn" data-ep="{e(ep["data_ep"])}" data-platform="{k}" target="_blank">{look[k]}</a>' if n in ep["listen"]
+        else soon_btn(look[k].split(" ", 1)[1], ep, "btn-listen") for n, k in PLATFORMS)
+
+def out_date(ep):
+    d = datetime.date.fromisoformat(ep["release"])
+    return f"{d:%B} {d.day}, {d.year}"
 
 def strip_tags(s):
     import re
@@ -266,15 +294,17 @@ def ep_card(ep, g, up, show_series=False):
         name += f'<a class="fn" href="{note}" aria-label="Family member, see note">*</a>'
 
     label = f"Q{ep['q']} \u00b7 Episode {ep['ep']}" if show_series else f"Episode {ep['ep']}"
+    if ep.get("release") and not ep["listen"]: label += f" \u00b7 Out {out_date(ep)}"
     more = f'<a class="more" href="{guest_href(g, up)}">Guest page{" and Path Finder" if g["has_pf"] else ""}</a>' if g else ""
     tag = f'<span class="tag">{e(strip_tags(ep["tag"]))}</span>' if ep["tag"] else ""
-    return f'''<li class="card" data-q="q{ep['q']}"><p class="num">{label}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}{tag}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep)}</div></li>'''
+    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}{tag}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep)}</div></li>'''
 
 def series_page(q, eps, gs):
     up = "../"; s = SERIES[q]
     by = {(g["q"], g["ep"]): g for g in gs}
     cards = "".join(ep_card(ep, by.get((q, ep["ep"])), up) for ep in eps if ep["q"] == q)
     qnav = "".join(f'<a class="btn" href="{YEAR}-q{n}.html"{" aria-current=\"page\"" if n == q else ""}>Q{n} \u00b7 {e(SERIES[n]["short"])}</a>' for n in SERIES)
+    qnav += f'<a class="btn" href="{NEXT_YEAR}-q{NEXT["q"]}.html">{NEXT_YEAR} \u00b7 {e(NEXT["title"])}</a>'
     res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in s["res"])
     pf = [g for g in gs if g["q"] == q and g["has_pf"]]
     pfl = "".join(f'<li><a class="btn" href="../path-finder/{pf_stem(g)}.pdf" data-track="Path Finder {num(g)}|download-color">{num(g)} {e(g["name"])}</a></li>' for g in pf)
@@ -287,7 +317,7 @@ def series_page(q, eps, gs):
         f'''<main id="main">
 <div class="hero"><div class="wrap">
   <div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div>
-  <p class="eyebrow">Year 1 \u00b7 Q{q} {YEAR} \u00b7 {e(s['status'])}</p>
+  <p class="eyebrow"><a href="../year-1.html" style="color:inherit">Year 1</a> \u00b7 Q{q} {YEAR} \u00b7 {e(s['status'])}</p>
   <h1>{e(s['title'])}</h1>
   <p class="lede">{e(s['sub'])}. {e(s['desc'])}</p>
   {fam}
@@ -305,7 +335,7 @@ def series_page(q, eps, gs):
 </div></section>
 </main>''', footer(up)])
 
-def episodes_page(eps, gs):
+def episodes_page(eps, gs, nxt):
     up = ""
     by = {(g["q"], g["ep"]): g for g in gs}
     blocks = ""
@@ -314,24 +344,27 @@ def episodes_page(eps, gs):
         blocks += f'''<div class="series-block" data-q="q{q}"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span><a href="{series_href(q)}">Q{q} \u00b7 {e(s['title'])}</a></h3><p class="meta" style="color:var(--gray)">{e(s['sub'])}</p><ul class="grid">{cards}</ul></div>'''
     filt = '<button class="btn" type="button" data-filter="all" aria-pressed="true">All topics</button>' + "".join(
         f'<button class="btn" type="button" data-filter="q{q}" aria-pressed="false">{e(s["title"])}</button>' for q, s in SERIES.items())
-    n = len(eps)
+    filt += f'<button class="btn" type="button" data-filter="{NEXT["key"]}" aria-pressed="false">{e(NEXT["title"])}</button>'
+    n = len(eps) + len(nxt)
+    y2 = "".join(ep_card(ep, None, up, True) for ep in nxt)
     return "".join([head("All episodes \u00b7 Paths of Curiosity in an AI World", "Every episode of Paths of Curiosity in an AI World, grouped by year and series, with topic filters.", up, "All episodes"),
         header(up, "episodes"),
         f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow">Every episode</p>
   <h1>All episodes</h1>
-  <p class="lede">Every conversation so far, grouped by year and series. Pick a topic to see just that series.</p>
+  <p class="lede">Every conversation, newest season first. Pick a topic to see just that series.</p>
   <div class="filters" role="group" aria-label="Filter by topic">{filt}</div>
   <p id="filter-status" class="meta" role="status" data-noun="episodes" style="margin-top:10px">Showing {n} episodes.</p>
 </div></div>
-<section aria-labelledby="y1"><div class="wrap">
-  <h2 id="y1">Year 1 \u00b7 {YEAR}</h2>
-  {blocks}
-</div></section>
 <section aria-labelledby="y2"><div class="wrap">
-  <h2 id="y2">Year 2 \u00b7 2027</h2>
-  <p>Our next series starts January 5, 2027, with new episodes on the first and third Tuesday of each month.</p>
+  <h2 id="y2">Year 2 \u00b7 {NEXT_YEAR}</h2>
+  <p>New episodes come out on the first and third Tuesday of each month.</p>
+  <div class="series-block" data-q="{NEXT['key']}"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(NEXT['icon'], 22)}</span><a href="{next_href()}">Q{NEXT['q']} \u00b7 {e(NEXT['title'])}</a></h3><ul class="grid">{y2}</ul></div>
+</div></section>
+<section aria-labelledby="y1"><div class="wrap">
+  <h2 id="y1"><a href="year-1.html" style="color:inherit">Year 1 \u00b7 {YEAR}</a></h2>
+  {blocks}
 </div></section>
 </main>''', footer(up)])
 
@@ -413,31 +446,163 @@ def topic_page(q, eps, gs):
 {sections}
 </main>''', footer(up)])
 
-# ---------- "Meet the guests" block on the home page (between markers in index.html) ----------
-def home_guests_block(gs):
-    cols = []
-    for q, s in SERIES.items():
-        items = "".join(
-            f'<li><a href="{guest_href(g)}">{e(g["name"])}</a>'
-            + ('<a class="fn" href="#family-note" aria-label="Family member, see note">*</a>' if g["family"] else "")
-            + f'<span>{e(g["role_short"])}</span></li>'
-            for g in sorted((g for g in gs if g["q"] == q), key=lambda g: g["ep"]))
-        cols.append(f'<div class="guests-col"><h4><span class="q-tile-sm" aria-hidden="true">{q_icon(q, 18)}</span>Q{q} \u00b7 {e(s["short"])}</h4><ul>{items}</ul></div>')
-    return ('<!-- guests-strip:start (generated by tools/guest-pages/build_site.py) -->\n'
-            '<div class="meet-guests" id="guests">\n  <h3>Meet the guests</h3>\n'
-            '  <p>Every guest has their own page with how they got where they are, their Path Finder card, their advice for students and the books they recommend.</p>\n'
-            f'  <div class="guests-cols">{"".join(cols)}</div>\n'
-            f'  <p class="family-note" id="family-note"><span aria-hidden="true">* </span>{e(SERIES[1]["family"])}</p>\n</div>\n<!-- guests-strip:end -->')
+# ---------- Year 2: the season on top of the home page ----------
+def next_href(up=""): return f"{up}series/{NEXT_YEAR}-q{NEXT['q']}.html"
 
-def update_home(gs):
+def next_series_page(nxt):
+    up = "../"
+    cards = "".join(ep_card(ep, None, up) for ep in nxt)
+    return "".join([head(f"{NEXT['title']} \u00b7 Paths of Curiosity in an AI World", f"{NEXT['title']}, Q{NEXT['q']} {NEXT_YEAR} of Paths of Curiosity in an AI World. Starts {NEXT['starts']}.", up, f"Series {NEXT_YEAR} Q{NEXT['q']}"),
+        header(up, "series"), f'''<main id="main">
+<div class="hero"><div class="wrap">
+  <div class="q-tile" aria-hidden="true">{q_icon(NEXT['icon'], 30)}</div>
+  <p class="eyebrow">Year 2 \u00b7 Q{NEXT['q']} {NEXT_YEAR}</p>
+  <h1>{e(NEXT['title'])}</h1>
+  <p class="lede">{e(NEXT['desc'])}</p>
+  <p style="margin-top:12px">Starts {NEXT['starts']}. New episodes come out on the first and third Tuesday of each month.</p>
+  <nav class="qnav" aria-label="Series"><a class="btn" href="../year-1.html">Year 1 \u00b7 {YEAR}</a><a class="btn" href="../episodes.html">All episodes</a></nav>
+</div></div>
+<section aria-labelledby="eps"><div class="wrap">
+  <h2 id="eps">Episodes</h2>
+  <ul class="grid">{cards}</ul>
+</div></section>
+</main>''', footer(up)])
+
+# ---------- Year 1 page: the whole 2026 season ----------
+def guest_items(gs, q):
+    return "".join(
+        f'<li><a href="{guest_href(g)}">{e(g["name"])}</a>'
+        + ('<a class="fn" href="#family-note" aria-label="Family member, see note">*</a>' if g["family"] else "")
+        + f'<span>{e(g["role_short"])}</span></li>'
+        for g in sorted((g for g in gs if g["q"] == q), key=lambda g: g["ep"]))
+
+def year1_page(gs):
+    cards = "".join(f'''<li class="card"><div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div><p class="num">Q{q} \u00b7 {e(s['status'])}</p><h3><a href="{series_href(q)}">{e(s['title'])}</a></h3><p class="meta">{e(s['sub'])}</p><p>{e(s['desc'])}</p><a class="more" href="{series_href(q)}">Episodes and resources<span class="sr-only"> for Q{q}</span></a></li>''' for q, s in SERIES.items())
+    cols = "".join(f'<li class="card"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>Q{q} \u00b7 {e(s["short"])}</h3><ul class="guest-list">{guest_items(gs, q)}</ul></li>' for q, s in SERIES.items())
+    topics = "".join(f'<li><a class="btn" href="{topic_href(q)}">{e(s["title"])}</a></li>' for q, s in SERIES.items())
+    return "".join([head(f"Year 1: the {YEAR} season \u00b7 Paths of Curiosity in an AI World", f"The {YEAR} season of Paths of Curiosity in an AI World: four series and {len(gs)} guests on how AI is changing their careers.", "", "Year 1"),
+        header("", "series"), f'''<main id="main">
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">Year 1 \u00b7 {YEAR}</p>
+  <h1>The {YEAR} season</h1>
+  <p class="lede">Four series and {len(gs)} guests, from hospitals and courtrooms to particle colliders, on how AI is changing the work they do.</p>
+  <nav class="qnav" aria-label="On this page and nearby"><a class="btn" href="#guests">Meet the guests</a><a class="btn" href="episodes.html">All episodes</a><a class="btn" href="index.html#resources">Free resources</a></nav>
+</div></div>
+<section aria-labelledby="series"><div class="wrap">
+  <h2 id="series">The four series</h2>
+  <ul class="grid four">{cards}</ul>
+  <h3 style="margin-top:32px">Browse by topic</h3>
+  <ul class="btns" style="list-style:none">{topics}</ul>
+</div></section>
+<section class="band alt" aria-labelledby="guests"><div class="wrap">
+  <h2 id="guests">Meet the guests</h2>
+  <p>Every guest has their own page with how they got where they are, their advice for students and the books they recommend.</p>
+  <ul class="grid four">{cols}</ul>
+  <p class="note" id="family-note"><span aria-hidden="true">* </span>{e(SERIES[1]["family"])}</p>
+</div></section>
+</main>''', footer("")])
+
+# ---------- About us and Classroom feedback (text lives in about_body.html and feedback_form.html) ----------
+HERE = pathlib.Path(__file__).resolve().parent
+
+def about_page():
+    return "".join([head("About us \u00b7 Paths of Curiosity in an AI World", "Meet Acadia and Alora Holve, the sisters behind Paths of Curiosity in an AI World, and read why they made it and how they choose guests.", "", "About us"),
+        header("", "about"), f'''<main id="main">
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">The hosts</p>
+  <h1>Created by two sisters</h1>
+  <p class="lede">We started this show because we wanted to understand what the future of work actually looks like before we got there. We\u2019re students figuring this out alongside you.</p>
+</div></div>
+<section aria-label="About the hosts and the show"><div class="wrap">
+{(HERE / "about_body.html").read_text(encoding="utf-8")}
+  <ul class="btns" style="list-style:none"><li><a class="btn gold" href="index.html#contact">Contact us</a></li><li><a class="btn" href="press.html">Press</a></li></ul>
+</div></section>
+</main>''', footer("")])
+
+def feedback_page():
+    return "".join([head("Classroom feedback \u00b7 Paths of Curiosity in an AI World", "Used Paths of Curiosity with students? Tell Acadia and Alora how it went.", "", "Classroom feedback"),
+        header("", "feedback"), f'''<main id="main">
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">For educators</p>
+  <h1>Used it with students?</h1>
+  <p class="lede">Tell us how it went. Your feedback tells us what to make next, and with your permission we may quote you. Please don\u2019t include students\u2019 names or work.</p>
+</div></div>
+<section aria-label="Feedback form"><div class="wrap"><div class="feedback">
+{(HERE / "feedback_form.html").read_text(encoding="utf-8")}</div></div></section>
+</main>''', footer("")])
+
+# ---------- home page: 2027 season and Year 1 blocks (between markers in index.html) ----------
+def home_card(ep, g, cls, label):
+    name = e(strip_tags(ep["guest"]))
+    if g: name = f'<a href="{guest_href(g)}" class="ep-guest-name">{name}</a>'
+    return f'''<div class="episode-card {cls}">
+        <div class="ep-number">{label}</div>
+        <h3 class="ep-guest">{name}</h3>
+        <div class="ep-title">{e(role_of(ep))}</div>
+        <div class="ep-focus">{e(strip_tags(ep["focus"]))}</div>
+        <div class="ep-listen">{home_btns(ep)}</div>
+      </div>'''
+
+def home_season_block(eps, gs, nxt):
+    by = {(g["q"], g["ep"]): g for g in gs}
+    # Featured 2027 episode: the newest one out, or the first one before the season starts
+    feat = ([x for x in nxt if x["listen"]] or nxt[:1])[-1]
+    when = f' \u00b7 {out_date(feat)}' if feat.get("release") else ""
+    last = [x for x in eps if x["listen"]][-1]
+    tag = "Latest from Year 1" if any(x["listen"] for x in nxt) else "Newest episode"
+    first, rest = NEXT["title"].split(" ", 1)
+    cards = "".join(f'''
+      <a class="series-card" href="{series_href(q)}">
+        <span class="series-q"><span class="series-icon" aria-hidden="true">{q_icon(q, 20)}</span>Q{q} \u00b7 {YEAR}</span>
+        <span class="series-title">{e(s["title"])}</span>
+        <span class="series-sub">{e(s["sub"])}</span>
+        <span class="series-status">{e(s["status"])}</span>
+      </a>''' for q, s in SERIES.items())
+    return f'''<section id="about">
+  <div class="section-inner season-grid">
+    <div>
+      <div class="section-label">Year 2 \u00b7 {NEXT_YEAR}</div>
+      <h2>{e(first)} <em>{e(rest)}</em></h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">{e(NEXT["desc"])} New episodes come out on the first and third Tuesday of each month.</p>
+      <p class="section-desc" style="margin-top:16px;">Each quarter we take one field and talk with six people who work in it about what their jobs look like today and where AI is taking them. It\u2019s made for students, and for the parents, teachers, counselors and librarians who help them.</p>
+      <p class="season-follow">Follow the show and your app will tell you when an episode is out.</p>
+      <div class="roadmap-subscribe-row">
+        <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">\u266b Follow on Spotify</a>
+        <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">\u266b Follow on Apple</a>
+        <a href="https://www.youtube.com/@PathsofCuriosity" class="btn-listen btn-youtube" target="_blank" onclick="trackEvent('Main Series','watch-youtube')">\u25b6 Subscribe on YouTube</a>
+      </div>
+    </div>
+    {home_card(feat, None, "season-card", f"Episode {feat['ep']:02d}{when}")}
+  </div>
+</section>
+
+<section id="episodes">
+  <div class="section-inner">
+    <div class="section-label" style="color:var(--cobalt);">Listen now</div>
+    <h2>Year 1: the <em>{YEAR} season</em></h2>
+    <p class="explore-desc">Four series and {len(gs)} guests, from hospitals and courtrooms to particle colliders. Pick a series, or start with the newest episode.</p>
+    <div class="series-grid">{cards}
+    </div>
+    {home_card(last, by.get((last["q"], last["ep"])), "latest", f"{tag} \u00b7 Q{last['q']} {YEAR}")}
+    <div class="explore-links">
+      <a href="year-1.html" class="explore-btn solid">See all of Year 1</a>
+      <a href="year-1.html#guests" class="explore-btn">Meet the {len(gs)} guests</a>
+      <a href="episodes.html" class="explore-btn">All episodes</a>
+      <a href="bookshelf.html" class="explore-btn">Guest Bookshelf</a>
+    </div>
+  </div>
+</section>'''
+
+def update_home(eps, gs, nxt):
     import re
     p = OUT / "index.html"; s = p.read_text(encoding="utf-8")
-    new, n = re.subn(r"<!-- guests-strip:start.*?<!-- guests-strip:end -->", lambda m: home_guests_block(gs), s, flags=re.S)
-    if n == 1: p.write_text(new, encoding="utf-8")
-    else: print("index.html: guests-strip markers not found, home block not updated")
+    new, n = re.subn(r"(<!-- home-season:start[^>]*-->\n).*?(<!-- home-season:end -->)", lambda m: m[1] + home_season_block(eps, gs, nxt) + "\n" + m[2], s, flags=re.S)
+    if n != 1: sys.exit("index.html: home-season markers not found, home page not updated")
+    p.write_text(new, encoding="utf-8")
 
 if __name__ == "__main__":
-    eps = episodes(); gs = guests()
+    eps = episodes(); gs = guests(); nxt = next_episodes()
     for d in ("guests", "path-finder", "series", "topics"): (OUT / d).mkdir(exist_ok=True)
     for g in gs:
         (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs), encoding="utf-8")
@@ -447,7 +612,11 @@ if __name__ == "__main__":
     for q in SERIES:
         (OUT / "series" / f"{YEAR}-q{q}.html").write_text(series_page(q, eps, gs), encoding="utf-8")
         (OUT / "topics" / f"{SERIES[q]['topic']}.html").write_text(topic_page(q, eps, gs), encoding="utf-8")
-    (OUT / "episodes.html").write_text(episodes_page(eps, gs), encoding="utf-8")
+    (OUT / "episodes.html").write_text(episodes_page(eps, gs, nxt), encoding="utf-8")
     (OUT / "bookshelf.html").write_text(bookshelf_page(gs), encoding="utf-8")
-    update_home(gs)
+    (OUT / next_href()).write_text(next_series_page(nxt), encoding="utf-8")
+    (OUT / "year-1.html").write_text(year1_page(gs), encoding="utf-8")
+    (OUT / "about.html").write_text(about_page(), encoding="utf-8")
+    (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
+    update_home(eps, gs, nxt)
     print(len(gs), "guests,", sum(g["has_pf"] for g in gs), "Path Finders")
