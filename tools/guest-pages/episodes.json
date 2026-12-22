@@ -4,7 +4,7 @@
   "ep": 1,
   "guest": "Christopher Longhurst, MD, MS",
   "title": "CEO, Seattle Children's Hospital",
-  "focus": "Mission control centers, AI in hospital operations, restoring humanism in medicine through ambient AI scribes.",
+  "focus": "Some hospitals now run a mission control center that uses data and AI to keep care moving. Dr. Longhurst helped build one, and he is bringing in AI scribes that listen and take notes so doctors can focus on the patient in front of them.",
   "tag": "Clinical Leadership",
   "links": [
    [
@@ -50,7 +50,7 @@
   "ep": 3,
   "guest": "Gabriel Wardi, MD",
   "title": "Critical Care Physician &amp; AI Researcher, UC San Diego",
-  "focus": "Deep learning sepsis prediction model reducing mortality 17%, implementing AI in the emergency department.",
+  "focus": "Sepsis is common, deadly and easy to miss. Dr. Wardi’s team built a deep learning model that warns emergency doctors early, and it cut sepsis deaths at UC San Diego Health by 17%.",
   "tag": "Emergency &amp; Critical Care",
   "links": [
    [
@@ -505,7 +505,7 @@
   "q": 4,
   "ep": 3,
   "guest": "Michael Zevin, PhD",
-  "title": "Astrophysicist, Adler Planetarium",
+  "title": "Astronomer, Adler Planetarium",
   "focus": "When black holes collide, they shake spacetime itself. Dr. Zevin uses gravitational waves to uncover the lives and deaths of massive stars, and helps lead Gravity Spy, a citizen-science project that pairs volunteers with machine learning.",
   "tag": "Gravitational Waves",
   "links": [
@@ -551,7 +551,7 @@
   "q": 4,
   "ep": 5,
   "guest": "Noah Kurinsky, PhD",
-  "title": "Staff Scientist, SLAC National Accelerator Laboratory",
+  "title": "Senior Scientist, SLAC National Accelerator Laboratory",
   "focus": "About 85% of the matter in the universe is dark, and no one has caught a single particle of it. Dr. Kurinsky builds ultra-sensitive detectors, borrowing technology from quantum computing, to go looking for it.",
   "tag": "Dark Matter",
   "links": [

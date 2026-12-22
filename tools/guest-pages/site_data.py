@@ -3,6 +3,7 @@ import json, pathlib, sys
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import guests_q1, guests_q2, guests_q3, guests_q4
+from paths import P as PATHS, TRY
 
 YEAR = 2026
 SERIES = {
@@ -83,6 +84,9 @@ def guests():
         g.setdefault("now", None); g.setdefault("family", None)
         for k in ("books_by", "recommended", "made_by"): g.setdefault(k, [])
         g.setdefault("recommended_note", None); g.setdefault("stops", None); g.setdefault("bio", [])
-        g["has_pf"] = bool(g["stops"])
+        pth = PATHS.get(g["slug"], {})
+        g["path"] = pth.get("stops"); g["about"] = pth.get("about"); g["site"] = pth.get("site")
+        if pth.get("try_this") or TRY.get(g["slug"]): g["try_this"] = pth.get("try_this") or TRY[g["slug"]]
+        g["has_pf"] = bool(g["stops"] and g["path"])
         out.append(g)
     return out

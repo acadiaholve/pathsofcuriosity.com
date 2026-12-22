@@ -44,23 +44,40 @@ blockquote + p { margin-top: 12px; padding-left: 24px; }
 .card .btn { min-height: 44px; padding: 0 14px; font-size: 14px; }
 .card .more { font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; min-height: 44px; }
 .tag { font-family: 'DM Sans', Arial, sans-serif; vertical-align: middle; display: inline-block; font-size: 13px; font-weight: 600; padding: 1px 10px; border-radius: 10px; background: rgba(232,184,75,0.18); color: #f1cf7e; align-self: flex-start; }
-.path { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 18px; position: relative; margin-top: 24px; }
-.path::before { content: ""; position: absolute; top: 22px; left: 22px; right: calc(25% - 35.5px); border-top: 2px dashed var(--gold); }
-.path li { position: relative; }
-.path .node { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--gold); color: var(--gold); background: var(--dark); display: grid; place-items: center; margin-bottom: 12px; }
-.path .ic { width: 22px; height: 22px; }
-.path h3 { color: var(--gold); }
-.path p { font-size: 15px; margin-top: 4px; }
-@media (max-width: 760px) {
-  .path { grid-template-columns: 1fr; gap: 20px; }
-  .path::before { top: 22px; bottom: 22px; left: 22px; right: auto; border-top: 0; border-left: 2px dashed var(--gold); }
-  .path li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; }
-  .path .node { margin: 0; }
-}
-.trio { margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
-.trio > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
-.trio h3 { font-size: 15px; color: var(--gold); margin-bottom: 6px; }
-.trio p { font-size: 15px; }
+/* Path Finder on guest pages: winding dotted trail from college to today (drawn by js/pages.js) */
+.pf-sub { color: var(--text); }
+.pf-grid { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 40px; align-items: start; margin-top: 22px; }
+@media (max-width: 860px) { .pf-grid { grid-template-columns: 1fr; gap: 28px; } }
+.pf-trail { list-style: none; position: relative; display: grid; gap: 18px; margin: 0; padding: 0; }
+.pf-trail svg.pf-line { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.pf-trail svg.pf-line path { fill: none; stroke: var(--gold); stroke-width: 3; stroke-dasharray: 1 9; stroke-linecap: round; }
+.pf-stop { display: grid; grid-template-columns: 24px 1fr; column-gap: 14px; position: relative; }
+.pf-mk { position: relative; z-index: 1; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--gold); color: var(--gold); background: #0d1545; display: grid; place-items: center; margin-top: 2px; }
+.pf-mk .ic { width: 13px; height: 13px; }
+.pf-hl { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pf-lbl { font-size: 13px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--gold); }
+.pf-stop h3 { font-size: 19px; line-height: 1.25; color: #fff; margin: 0; }
+.pf-stop p { font-size: 15px; color: var(--text); margin-top: 2px; }
+.pf-stop p strong, .pf-idea p strong { color: #fff; font-weight: 700; }
+.pf-stop.dest .pf-mk { background: var(--gold); color: #0d1545; margin-top: 14px; }
+.pf-stop.dest .pf-box { border: 2px solid var(--gold); background: rgba(232,184,75,.12); border-radius: 12px; padding: 10px 14px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.pf-quote blockquote { border: 0; padding: 0; margin: 6px 0 0; font-size: clamp(22px, 2.6vw, 27px); }
+.pf-quote .q { color: var(--gold); }
+.pf-side { display: grid; gap: 16px; }
+.pf-idea, .pf-try { border-radius: 12px; padding: 18px 20px; }
+.pf-idea { background: #101a52; border: 1px solid var(--line); }
+.pf-idea h3 { font-size: 19px; color: #fff; margin-top: 4px; }
+.pf-idea p { font-size: 15px; margin-top: 4px; }
+.pf-try { background: var(--gold); }
+.pf-try .pf-lbl, .pf-try p { color: #0d1545; }
+.pf-try p { font-size: 18px; font-weight: 700; line-height: 1.35; margin-top: 4px; }
+.lowink-link { font-size: 15px; margin-left: 6px; color: #cdd8ff; text-decoration: underline; display: inline-flex; align-items: center; min-height: 44px; }
+.recs { list-style: none; margin-top: 14px; display: grid; gap: 12px; padding: 0; }
+.recs li { font-size: 16px; }
+.recs a { font-weight: 700; color: #fff; margin-right: 6px; }
+.recs .kind { color: var(--gold); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin-right: 6px; }
+.site-link { margin-top: 12px; }
 .dl { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .dl p { font-size: 14px; color: var(--gray); flex-basis: 100%; }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
@@ -79,12 +96,14 @@ footer.site a { display: inline-block; padding: 6px 2px; }
 @media print {
   body { background: #fff; color: #000; }
   header.site, footer.site nav, .btns, .filters, .qnav, .skip-link { display: none; }
-  .hero, .band.alt, .card, .trio > div { background: none; border-color: #999; }
+  .hero, .band.alt, .card { background: none; border-color: #999; }
   h1, h2, h3, .role, .lede, blockquote, .now { color: #000; }
   p, .meta, .card p { color: #222; }
-  .eyebrow, .tag, .path h3, .trio h3, .card .num { color: #000; background: none; }
-  .path .node { background: #fff; color: #000; border-color: #000; }
-  .path::before { border-color: #000; }
+  .eyebrow, .tag, .pf-lbl, .pf-stop h3, .pf-idea h3, .card .num { color: #000; background: none; }
+  .pf-mk, .pf-stop.dest .pf-mk { background: #fff; color: #000; border-color: #000; }
+  .pf-try, .pf-idea, .pf-stop.dest .pf-box { background: none; border: 2px solid #000; }
+  .pf-try p, .pf-stop p strong, .recs a { color: #000; }
+  .pf-trail svg.pf-line path { stroke: #000; }
   a { color: #000; }
 }
 .fn { color: var(--gold); text-decoration: none; font-weight: 400; font-size: 0.7em; vertical-align: 0.4em; line-height: 1; padding: 6px 9px; margin: -6px -7px -6px -1px; }
@@ -144,8 +163,7 @@ footer.site .footer-links a:hover { color: var(--cobalt-light); }
 @media print { header.site, footer.site { display: none; } }
 /* Navy page background like the home page's dark sections; cards a step lighter */
 .band.alt { background: #0a1238; }
-.card, .trio > div { background: #101a52; }
-.path .node { background: #0d1545; }
+.card { background: #101a52; }
 
 /* About page */
 /* ── INTERLOCKING HOST CARDS ── */
