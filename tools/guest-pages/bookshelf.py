@@ -110,7 +110,7 @@ def cover(it, k):
     by = f'<span class="by">{e(it["by"])}</span>' if it["by"] else ""
     return f'<div class="cover {it["look"]} c{k}" aria-hidden="true"><span class="t">{e(it["short"])}</span>{by}<i></i></div>'
 
-def bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_icon, version):
+def bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_icon, ver):
     by_slug = {g["slug"]: g for g in gs}
     all_items = {g["slug"]: items_for(g, link_for) for g in gs}
     total = sum(len(v) for v in all_items.values())
@@ -144,8 +144,8 @@ def bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_ico
     top = head("Guest Bookshelf \u00b7 Paths of Curiosity in an AI World",
                "Books, podcasts, articles and videos that Paths of Curiosity guests made or recommend to students, and why they picked them.",
                "", "Guest Bookshelf")
-    top = top.replace("</head>", f'<link rel="stylesheet" href="css/bookshelf.css?v={version}"/>\n</head>', 1)
-    end = footer("").replace("</body>", f'<script src="js/bookshelf.js?v={version}"></script>\n</body>', 1)
+    top = top.replace("</head>", f'<link rel="stylesheet" href="css/bookshelf.css?v={ver("css/bookshelf.css")}"/>\n</head>', 1)
+    end = footer("").replace("</body>", f'<script src="js/bookshelf.js?v={ver("js/bookshelf.js")}"></script>\n</body>', 1)
     return top + header("", "bookshelf") + f'''<main id="main">
 <div class="hero"><div class="wrap">
   <h1>Guest Bookshelf</h1>
