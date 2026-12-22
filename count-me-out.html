@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Don't count this device · Paths of Curiosity in an AI World</title>
+<meta name="robots" content="noindex, nofollow"/>
+<link rel="icon" href="/favicon.png" type="image/png"/>
+<link rel="stylesheet" href="/fonts/fonts.css"/>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, #07090f 0%, #081e6a 60%, #255ff1 100%); color: #fff; font-family: 'DM Sans', Arial, sans-serif; padding: 24px; box-sizing: border-box; }
+  main { max-width: 580px; text-align: center; }
+  h1 { font-family: 'DM Serif Display', Georgia, serif; font-size: 36px; font-weight: 400; margin: 0 0 12px; }
+  p { font-size: 18px; line-height: 1.6; color: #dbe3f5; }
+  .status { font-weight: 700; color: #fff; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.35); border-radius: 12px; padding: 14px 18px; margin: 24px 0; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  button, a.home { font: inherit; font-size: 16px; font-weight: 600; color: #fff; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.45); border-radius: 999px; padding: 10px 20px; cursor: pointer; text-decoration: none; }
+  button.primary { background: #fff; color: #081e6a; }
+  button:hover, a.home:hover, button:focus-visible, a.home:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .small { font-size: 15px; color: #c3cde3; }
+  .small a { color: #fff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Don't count this device</h1>
+  <p>This page is for the Paths of Curiosity team. It stops the site from counting clicks and visits made on this browser, so our own checks don't inflate the numbers.</p>
+  <p class="status" id="status" role="status" aria-live="polite">Checking this browser…</p>
+  <div class="buttons">
+    <button type="button" class="primary" id="off">Don't count this device</button>
+    <button type="button" id="on">Count this device again</button>
+  </div>
+  <p class="small">The choice is saved only in this browser on this device, so do it once in each browser you use. Clearing your browsing data undoes it. Nothing is sent to us. <a href="/privacy.html">Privacy</a></p>
+  <p><a class="home" href="/">Back to the home page</a></p>
+</main>
+<script>
+(function () {
+  var KEY = 'poc-count-me-out';
+  var status = document.getElementById('status');
+  function show() {
+    var off;
+    try { off = localStorage.getItem(KEY) === '1'; } catch (e) { status.textContent = 'This browser blocks saved settings, so this page can’t turn counting off here.'; return; }
+    status.textContent = off ? 'This device is not being counted.' : 'This device is being counted.';
+  }
+  function set(off) {
+    try { if (off) localStorage.setItem(KEY, '1'); else localStorage.removeItem(KEY); } catch (e) {}
+    show();
+  }
+  document.getElementById('off').addEventListener('click', function () { set(true); });
+  document.getElementById('on').addEventListener('click', function () { set(false); });
+  var m = /[?&]count=(off|on)\b/.exec(location.search);
+  if (m) set(m[1] === 'off'); else show();
+})();
+</script>
+</body>
+</html>
