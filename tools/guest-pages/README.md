@@ -1,6 +1,6 @@
 # Guest pages, Path Finders, series pages and Guest Bookshelf
 
-Generated pages: `guests/`, `path-finder/`, `series/`, `topics/`, `episodes.html`, `bookshelf.html`, `year-1.html`, `about.html`, `feedback.html`, and the part of `index.html` between the `home-season` markers.
+Generated pages: `guests/`, `path-finder/`, `series/`, `topics/`, `episodes.html`, `bookshelf.html`, `year-1.html`, `about.html`, `teach-this.html`, `feedback.html`, and the part of `index.html` between the `home-season` markers.
 
 To add or change a guest:
 1. Edit the guest's entry in `guests_q1.py` to `guests_q4.py` (quotes must be word for word from the transcript).
@@ -12,3 +12,5 @@ For a new series, add it to `SERIES` in `site_data.py` and its episodes to `epis
 
 Release day: add the episode's links in `episodes.json` (2026) or `NEXT` in `site_data.py` (2027) and run step 2. Until a platform has a link, its button reads "YouTube · Jan 5" (if the episode has a `release` date) or "YouTube · Coming soon", the same on every page.
 Edit the About text in `about_body.html` and the feedback form in `feedback_form.html`. Host photos are `img/acadia-holve.webp` and `img/alora-holve.webp`.
+
+Teach This page: text, minutes and subject lists are in `teach_this.py`. After Path Finders change, run `node tools/teach/render_class_sets.js .` to remake the printable class sets in `teach/`. The Listening Sheet comes from `python3 tools/teach/build_listening_sheet.py .`.
