@@ -42,6 +42,8 @@ blockquote + p { margin-top: 12px; padding-left: 24px; }
 .card p { font-size: 15px; }
 .card .btns { margin-top: auto; padding-top: 10px; gap: 8px; }
 .card .btn { min-height: 44px; padding: 0 14px; font-size: 14px; }
+.pub { font-size: 14px; display: inline-flex; align-items: center; min-height: 32px; align-self: flex-start; }
+.card .pub { margin-top: -12px; }
 .card .more { font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; min-height: 44px; }
 .tag { font-family: 'DM Sans', Arial, sans-serif; vertical-align: middle; display: inline-block; font-size: 13px; font-weight: 600; padding: 1px 10px; border-radius: 10px; background: rgba(232,184,75,0.18); color: #f1cf7e; align-self: flex-start; }
 /* Path Finder on guest pages: winding dotted trail from college to today (drawn by js/pages.js) */

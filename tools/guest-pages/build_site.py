@@ -9,7 +9,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
 import teach_this
-from bookshelf import bookshelf_page
+from bookshelf import bookshelf_page, pub_link
 
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 SITE = "https://pathsofcuriosity.com"
@@ -355,7 +355,7 @@ def guest_page(g, all_guests):
     made = g["books_by"] + g["made_by"]
     if made:
         kinds = ("Books" if g["books_by"] else "") + (" and podcasts" if g["books_by"] and g["made_by"] else ("Podcasts" if g["made_by"] else ""))
-        items = "".join(f'''<li class="card"><p class="num">{e(b.get('kind', 'Book'))}</p><h3>{e(b['title'])}</h3><p class="meta">{e(b['meta'])}</p>{f"<p>{e(b['about'])}</p>" if b.get('about') else ''}<a class="more" href="{e(link_for(b))}">{'Find it at a library' if 'q' in b else 'Listen'}</a></li>''' for b in made)
+        items = "".join(f'''<li class="card"><p class="num">{e(b.get('kind', 'Book'))}</p><h3>{e(b['title'])}</h3><p class="meta">{e(b['meta'])}</p>{f"<p>{e(b['about'])}</p>" if b.get('about') else ''}<a class="more" href="{e(link_for(b))}">{'Find it at a library' if 'q' in b else 'Listen'}</a>{pub_link(b)}</li>''' for b in made)
         out.append(f'''<section aria-labelledby="by"><div class="wrap">
   <h2 id="by">{kinds} by {e(g['name'])}</h2>
   <p>Want more of {e(g['short'])}\u2019s thinking? Start here.</p>

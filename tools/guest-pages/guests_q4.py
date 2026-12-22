@@ -24,9 +24,9 @@ G = [
  "big_idea": ("Love the day-to-day", "Big discoveries are rare. Pick a field where the everyday work, like coding or lab time, is fun for you."),
  "try_this": "Try three kinds of science this year: coding, lab work and theory. Notice which one is fun.",
  "books_by": [
-  {"title": "We Have No Idea: A Guide to the Unknown Universe", "meta": "With Jorge Cham, Riverhead Books, 2017", "about": "A funny, illustrated tour of the biggest open questions in physics.", "q": "We Have No Idea Cham Whiteson"},
-  {"title": "Frequently Asked Questions About the Universe", "meta": "With Jorge Cham, Riverhead Books, 2021", "about": "Answers, with cartoons, to the questions people ask most about space and time.", "q": "Frequently Asked Questions About the Universe Whiteson"},
-  {"title": "Do Aliens Speak Physics? And Other Questions about Science and the Nature of Reality", "meta": "With Andy Warner, W. W. Norton, 2025", "about": "Would aliens discover the same physics we did? An illustrated look at how science works.", "q": "Do Aliens Speak Physics Whiteson"},
+  {"title": "We Have No Idea: A Guide to the Unknown Universe", "meta": "With Jorge Cham, Riverhead Books, 2017", "about": "A funny, illustrated tour of the biggest open questions in physics.", "q": "We Have No Idea Cham Whiteson", "pub": ("Penguin Random House", "https://www.penguinrandomhouse.com/books/545019/we-have-no-idea-by-jorge-cham-and-daniel-whiteson/")},
+  {"title": "Frequently Asked Questions About the Universe", "meta": "With Jorge Cham, Riverhead Books, 2021", "about": "Answers, with cartoons, to the questions people ask most about space and time.", "q": "Frequently Asked Questions About the Universe Whiteson", "pub": ("Penguin Random House", "https://www.penguinrandomhouse.com/books/625525/frequently-asked-questions-about-the-universe-by-jorge-cham-and-daniel-whiteson/")},
+  {"title": "Do Aliens Speak Physics? And Other Questions about Science and the Nature of Reality", "meta": "With Andy Warner, W. W. Norton, 2025", "about": "Would aliens discover the same physics we did? An illustrated look at how science works.", "q": "Do Aliens Speak Physics Whiteson", "pub": ("W. W. Norton", "https://wwnorton.com/books/9781324064657")},
  ],
  "made_by": [
   {"kind": "Podcast", "title": "Daniel and Kelly’s Extraordinary Universe", "meta": "Co-hosted by Daniel Whiteson", "url": "https://www.iheart.com/podcast/105-daniel-and-jorge-explain-t-29862087/"},
@@ -173,7 +173,7 @@ G = [
  "big_idea": ("Entanglement", "Two particles can be uncertain yet locked together, even at opposite ends of the universe."),
  "try_this": "Try a real quantum computer for free on IBM Quantum’s learning website.",
  "books_by": [
-  {"title": "Her Space, Her Time: How Trailblazing Women Scientists Decoded the Hidden Universe", "meta": "MIT Press, 2023", "about": "The stories of women scientists whose discoveries about the universe were overlooked.", "q": "Her Space Her Time Ghose"},
+  {"title": "Her Space, Her Time: How Trailblazing Women Scientists Decoded the Hidden Universe", "meta": "MIT Press, 2023", "about": "The stories of women scientists whose discoveries about the universe were overlooked.", "q": "Her Space Her Time Ghose", "pub": ("MIT Press", "https://mitpress.mit.edu/9780262552998/her-space-her-time/")},
  ],
  "recommended_note": "Dr. Ghose called Perimeter Institute’s Quantum 101 “one of my favorite series” and suggested her own short TED Talk as “a good place to start.” She also pointed to IBM Quantum’s introductory materials.",
  "recommended": [
