@@ -17,3 +17,5 @@ Teach This page: text, minutes and subject lists are in `teach_this.py`. After P
 
 Guest Bookshelf: `bookshelf.py` builds the page, with `css/bookshelf.css` and `js/bookshelf.js`. When you add a book, podcast or pick to a guest, also add its short title and the guest's reason to `shelf_data.py` (the build stops if one is missing). Reasons in quotation marks must be word for word from the transcript; leave the reason out if the guest gave none. The "Start here" row is the `START` list in the same file.
 Books a guest wrote can have `"pub": ("Publisher", "https://...")`, a smaller link to the publisher's page. Do not add it to books a guest only recommends.
+
+Link previews (the picture shown when a page is shared): text and icons are in `link_previews.py`. After changing a guest's name or role, a series or a card, run `node tools/guest-pages/render_previews.js .` and then the build. The build says so if a picture is out of date.

@@ -8,7 +8,7 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import teach_this
+import teach_this, link_previews
 from bookshelf import bookshelf_page, pub_link
 
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
@@ -682,4 +682,5 @@ if __name__ == "__main__":
     (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     update_home(eps, gs, nxt)
+    link_previews.add_tags(OUT, ver)
     print(len(gs), "guests,", sum(g["has_pf"] for g in gs), "Path Finders")
