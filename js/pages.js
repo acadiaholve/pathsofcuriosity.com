@@ -4,6 +4,7 @@
   var API_URL = 'https://script.google.com/macros/s/AKfycbxx3XSQqfJphHAlYJuCSwNcTiB9vhtq7hTjU6EWnKf6U5lJBnKbP6hYlgP_IoRNrUom2w/exec';
   function trackEvent(resource, action) {
     if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+    try { if (localStorage.getItem('poc-count-me-out') === '1') return; } catch (e) {} // our own devices: see count-me-out.html
     fetch(API_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ resource: resource, action: action }) }).catch(function () {});
   }
