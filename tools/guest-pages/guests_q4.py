@@ -123,7 +123,7 @@ G = [
 },
 {
  "slug": "noah-kurinsky", "q": 4, "ep": 5, "name": "Noah Kurinsky", "short": "Dr. Kurinsky", "he": "he",
- "role_short": "Staff Scientist, SLAC National Accelerator Laboratory",
+ "role_short": "Senior Scientist, SLAC National Accelerator Laboratory",
  "bio": [
   "Dr. Noah Kurinsky is a scientist at SLAC National Accelerator Laboratory, where he leads DMQIS (Dark Matter and Quantum Information Science), a lab that builds quantum sensors to search for dark matter.",
   "He earned his PhD at Stanford in 2018, designing detectors for the SuperCDMS dark matter experiment, then spent three years at Fermilab as a Lederman Fellow before returning to SLAC. In 2022 he received a Department of Energy Early Career Award to develop qubit-based dark matter detectors.",

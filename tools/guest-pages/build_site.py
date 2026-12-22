@@ -260,7 +260,7 @@ def guest_page(g, all_guests):
         items = "".join(f'''<li class="card"><p class="num">{e(b.get('kind', 'Book'))}</p><h3>{e(b['title'])}</h3><p class="meta">{e(b['meta'])}</p>{f"<p>{e(b['about'])}</p>" if b.get('about') else ''}<a class="more" href="{e(link_for(b))}">{'Find it at a library' if 'q' in b else 'Listen'}</a></li>''' for b in made)
         out.append(f'''<section aria-labelledby="by"><div class="wrap">
   <h2 id="by">{kinds} by {e(g['name'])}</h2>
-  <p>Want more of {e(g['short'])}\u2019s thinking? Start here. Most public libraries can get books for free, even ones they don\u2019t have on the shelf.</p>
+  <p>Want more of {e(g['short'])}\u2019s thinking? Start here.</p>
   <ul class="grid">{items}</ul>
 </div></section>''')
     if g["recommended"] or g["recommended_note"]:
