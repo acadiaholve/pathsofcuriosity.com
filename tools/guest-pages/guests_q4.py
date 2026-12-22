@@ -18,7 +18,7 @@ G = [
 {"slug": "brian-oshea", "q": 4, "ep": 4, "name": "Brian O\u2019Shea", "short": "Dr. O\u2019Shea", "he": "he",
  "role_short": "Professor, Michigan State University"},
 {"slug": "noah-kurinsky", "q": 4, "ep": 5, "name": "Noah Kurinsky", "short": "Dr. Kurinsky", "he": "he",
- "role_short": "Staff Scientist, SLAC National Accelerator Laboratory"},
+ "role_short": "Senior Scientist, SLAC National Accelerator Laboratory"},
 {"slug": "shohini-ghose", "q": 4, "ep": 6, "name": "Shohini Ghose", "short": "Dr. Ghose", "he": "she",
  "role_short": "Professor of Physics & Computer Science, Wilfrid Laurier University",
  "books_by": [
