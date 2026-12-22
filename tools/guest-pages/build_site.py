@@ -3,7 +3,7 @@
 Usage: python3 -I build_site.py /path/to/repo
 Then render the Path Finder PDFs with render_pdfs.js.
 """
-import datetime, html, pathlib, sys, urllib.parse
+import datetime, html, pathlib, re, sys, urllib.parse
 import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
@@ -13,7 +13,7 @@ OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 SITE = "https://pathsofcuriosity.com"
 e = html.escape
 # Bump when css/pages.css or js/pages.js change, so browsers fetch the new files right away
-ASSET_V = "20261221"
+ASSET_V = "20261222"
 LICENSE = "\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia &amp; Alora Holve \u00b7 CC BY-NC-SA 4.0"
 # On web pages js/site.js keeps the year current; printed cards keep the year they were made.
 FOOT_LICENSE = LICENSE.replace("2026", "<span data-year>2026</span>", 1)
@@ -29,90 +29,177 @@ ICONS = {
 def icon(k):
     return f'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{ICONS[k]}</svg>'
 
+# Path Finder stop markers: cap = studied, briefcase = job, spark = a moment, flag = today
+PF_ICONS = {
+    "studied": '<path d="M2 9.5L12 5l10 4.5L12 14z"/><path d="M6.5 11.5v4.5c3 2.2 8 2.2 11 0v-4.5"/>',
+    "job": '<rect x="3" y="7.5" width="18" height="12.5" rx="2"/><path d="M8.5 7.5V5.5a1.5 1.5 0 0 1 1.5-1.5h4a1.5 1.5 0 0 1 1.5 1.5v2"/>',
+    "moment": ICONS["spark"],
+    "today": '<path d="M5 21V4"/><path d="M5 4h11l-2.5 4L16 12H5"/>',
+}
+PF_KIND = {"studied": "Studied", "job": "Worked", "moment": "Moment", "today": "Today"}
+def pf_icon(k):
+    return f'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{PF_ICONS[k]}</svg>'
+
+def rich(s):
+    """Escape text and turn **bold** into <strong> (bold highlights on Path Finder lines)."""
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", e(s))
+
+def plain(s): return s.replace("**", "")
+
 def qr_svg(url):
     s = qrcode.make(url, image_factory=qrcode.image.svg.SvgPathImage, box_size=10, border=2).to_string(encoding="unicode")
     return s[s.find("<svg"):]
 
 def pf_stem(g): return f"q{g['q']}-{g['ep']:02d}-{g['slug']}"
+# num() is the internal tracking name (keep it so Sheet history doesn't split); label() is what people read.
 def num(g): return f"Q{g['q']} #{g['ep']}"
+def label(g): return f"Year {YEAR - 2025} \u00b7 Q{g['q']} \u00b7 Episode {g['ep']}"
 def series_href(q, up=""): return f"{up}series/{YEAR}-q{q}.html"
 def guest_href(g, up=""): return f"{up}guests/{g['slug']}.html"
 def link_for(item):
     return item.get("url") or WC + urllib.parse.quote_plus(item["q"])
 
 # ---------- Path Finder card (4x6, front + back) ----------
-CARD_CSS = '''@page { size: 4in 6in; margin: 0; }
+CARD_CSS = r'''@page { size: 4in 6in; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { background: #555; }
 body { font-family: 'DM Sans', Arial, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.card { width: 4in; height: 6in; padding: 0.28in 0.3in 0.24in; position: relative; overflow: hidden; display: flex; flex-direction: column; margin: 16px auto; break-after: page; }
-.color .card { background: #081e6a; color: #e8f0fa; }
+.card { width: 4in; height: 6in; padding: 0.26in 0.28in 0.22in; position: relative; overflow: hidden; display: flex; flex-direction: column; margin: 16px auto; break-after: page; }
+.color .card { background: #081e6a; color: #f2f5fc; }
 .lowink .card { background: #fff; color: #000; }
 .top { display: flex; justify-content: space-between; align-items: center; font-size: 12pt; font-weight: 700; }
-.num { border: 1.5pt solid currentColor; border-radius: 999px; padding: 1pt 8pt; font-size: 12pt; }
-.color .num, .color .brand span { color: #e8b84b; }
-h1 { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 25pt; line-height: 1.05; margin-top: 0.16in; }
+.num { font-size: 9pt; font-weight: 400; }
+.color .num { color: #c6cfe6; }
+.color .brand span { color: #e8b84b; }
+h1 { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 25pt; line-height: 1.05; margin-top: 0.12in; }
 h1.long { font-size: 22pt; }
-.role { font-size: 12pt; line-height: 1.25; margin-top: 4pt; }
+.role { font-size: 12pt; line-height: 1.25; margin-top: 3pt; }
 .color .role { color: #c6cfe6; }
-ol { list-style: none; margin-top: 0.14in; flex: 1; display: flex; flex-direction: column; gap: 11pt; }
-li { display: flex; gap: 9pt; align-items: flex-start; position: relative; }
-li:not(:last-child)::after { content: ""; position: absolute; left: 12.75pt; top: 27pt; bottom: -11pt; border-left: 1.5pt dashed currentColor; opacity: .6; }
-.color li::after { border-color: #e8b84b; opacity: 1; }
-.node { flex: none; width: 27pt; height: 27pt; border-radius: 50%; border: 1.5pt solid currentColor; display: grid; place-items: center; }
-.color .node { background: #081e6a; border-color: #e8b84b; color: #e8b84b; }
-.lowink .node { background: #fff; }
-.ic { width: 16pt; height: 16pt; }
-li b { font-size: 12pt; display: block; line-height: 1.2; }
-.color li b { color: #e8b84b; }
-li p { font-size: 12pt; line-height: 1.28; }
-.foot { font-size: 9pt; margin-top: 0.12in; padding-top: 5pt; border-top: 0.75pt solid currentColor; }
+.jobs { margin-top: 0.1in; border-top: 0.75pt solid currentColor; border-bottom: 0.75pt solid currentColor; padding: 4pt 0 5pt; }
+.color .jobs { border-color: rgba(232,240,250,.35); }
+.jobs p { font-size: 12pt; line-height: 1.3; font-weight: 700; }
+.jobs .ar { font-weight: 400; padding: 0 2pt; }
+.color .jobs .ar { color: #e8b84b; }
+.sub { font-size: 12pt; font-style: italic; margin-top: 0.08in; }
+.color .sub { color: #e8b84b; }
+.lbl { font-size: 9.5pt; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.color .lbl { color: #e8b84b; }
+/* trail */
+.trail { position: relative; list-style: none; margin-top: 0.08in; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.trail svg.line { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.trail svg.line path { fill: none; stroke-width: 2.2; stroke-dasharray: 1 6; stroke-linecap: round; }
+.color .trail svg.line path { stroke: #e8b84b; }
+.lowink .trail svg.line path { stroke: #000; }
+.stop { position: relative; display: grid; grid-template-columns: 15pt 1fr; column-gap: 9pt; align-items: start; }
+.mk { width: 15pt; height: 15pt; border-radius: 50%; display: grid; place-items: center; border: 1.2pt solid currentColor; position: relative; z-index: 1; margin-top: 1pt; }
+.color .mk { background: #081e6a; color: #e8b84b; border-color: #e8b84b; }
+.lowink .mk { background: #fff; }
+.mk .ic { width: 8.5pt; height: 8.5pt; }
+.stop.dest .mk { margin-top: 6pt; }
+.hl { display: flex; justify-content: space-between; align-items: baseline; gap: 6pt; }
+.hl .lbl { flex: none; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.stop h3 { font-size: 13pt; line-height: 1.15; font-weight: 700; }
+.stop p { font-size: 12pt; line-height: 1.22; margin-top: 0; }
+.color .stop p { color: #c6cfe6; }
+.stop p strong { font-weight: 700; }
+.color .stop p strong { color: #fff; }
+.stop.dest .box { border: 1.5pt solid currentColor; border-radius: 7pt; padding: 5pt 8pt 6pt; margin-left: -4pt; }
+.color .stop.dest .box { border-color: #e8b84b; background: rgba(232,184,75,.12); }
+.lowink .stop.dest .box { border-width: 2pt; }
+.stop.dest h3 { font-size: 14pt; margin-top: 1pt; }
+.color .stop.dest .mk { background: #e8b84b; color: #081e6a; }
+.lowink .stop.dest .mk { border-width: 2.5pt; }
+.foot { font-size: 9pt; margin-top: 0.1in; padding-top: 5pt; border-top: 0.75pt solid currentColor; }
 .color .foot { color: #c6cfe6; border-color: rgba(232,240,250,.35); }
-h2 { font-size: 12pt; font-weight: 700; margin-top: 0.12in; }
-.color h2 { color: #e8b84b; }
-blockquote { font-family: 'Playfair Display', Georgia, serif; font-size: 13pt; line-height: 1.3; margin-top: 4pt; }
-.back p { font-size: 12pt; line-height: 1.28; margin-top: 3pt; }
-.listen { display: flex; gap: 10pt; align-items: center; margin-top: auto; padding-top: 0.12in; }
-.qr { flex: none; width: 0.95in; height: 0.95in; background: #fff; padding: 2pt; border-radius: 4pt; }
+/* back */
+.quote { margin-top: 0.12in; position: relative; padding-left: 0; }
+
+.color .quote .mark { color: #e8b84b; }
+.quote blockquote { font-family: 'Playfair Display', Georgia, serif; font-size: 17pt; line-height: 1.22; font-weight: 700; margin-top: 4pt; }
+.quote blockquote.m { font-size: 14.5pt; }
+.quote blockquote.s { font-size: 12.5pt; line-height: 1.25; }
+.idea { margin-top: 0.1in; }
+.idea h3 { font-size: 13pt; font-weight: 700; margin-top: 2pt; }
+.idea p { font-size: 12pt; line-height: 1.27; margin-top: 2pt; }
+.color .idea p { color: #c6cfe6; }
+.try { margin-top: 0.1in; border-radius: 8pt; padding: 8pt 10pt 9pt; }
+.color .try { background: #e8b84b; color: #081e6a; }
+.color .try .lbl { color: #081e6a; }
+.lowink .try { border: 1.5pt solid #000; padding: 6pt 9pt 7pt; }
+.try p { font-size: 13pt; line-height: 1.25; font-weight: 700; margin-top: 2pt; }
+.listen { display: flex; gap: 10pt; align-items: center; margin-top: auto; padding-top: 0.06in; }
+.qr { flex: none; width: 0.82in; height: 0.82in; background: #fff; padding: 2pt; border-radius: 4pt; }
 .lowink .qr { border: 0.75pt solid #000; }
 .qr svg { width: 100%; height: 100%; display: block; }
-.listen p { font-size: 12pt; line-height: 1.25; margin: 0; }
+.listen p { font-size: 12pt; line-height: 1.25; }
 .listen strong { display: block; }
-.back .lic { font-size: 9pt; line-height: 1.3; margin-top: 0.1in; }
-.color .back .lic { color: #c6cfe6; }
+.lic { font-size: 9pt; line-height: 1.3; margin-top: 0.08in; }
+.color .lic { color: #c6cfe6; }
 @media print { html, body { background: none; } .card { margin: 0; } }'''
+
+CARD_JS = r'''<script>
+// Draw a winding dotted trail through the stop markers (ends under the Today flag marker).
+function trail(){document.querySelectorAll('.trail').forEach(function(t){
+  var r=t.getBoundingClientRect(), mk=[].slice.call(t.querySelectorAll('.mk')).map(function(m){var b=m.getBoundingClientRect();return [b.left+b.width/2-r.left,b.top+b.height/2-r.top];});
+  var d='M'+mk[0][0]+' '+mk[0][1];
+  for(var i=1;i<mk.length;i++){var a=mk[i-1],b=mk[i],dy=b[1]-a[1],s=(i%2?-18:10);
+    d+=' C'+(a[0]+s)+' '+(a[1]+dy*0.35)+' '+(b[0]+s)+' '+(b[1]-dy*0.35)+' '+b[0]+' '+b[1];}
+  var svg=t.querySelector('svg.line'); svg.setAttribute('viewBox','0 0 '+r.width+' '+r.height); svg.querySelector('path').setAttribute('d',d);
+});}
+document.fonts.ready.then(trail); window.addEventListener('resize',trail);
+</script>'''
+
+def qr_blurb(g):
+    """What the QR code leads to, matching what the guest page really has."""
+    pron = {"he": "His", "she": "Her"}[g["he"]]
+    bits = []
+    if g["books_by"]: bits.append("books")
+    if any(m.get("kind", "").lower().startswith("podcast") for m in g["made_by"]): bits.append("podcast")
+    if g["recommended"]: bits.append("picks")
+    six = f"all six Q{g['q']} Path Finders"
+    if not bits: return f"All six Q{g['q']} Path Finders at pathsofcuriosity.com"
+    lst = bits[0] if len(bits) == 1 else ", ".join(bits[:-1]) + " and " + bits[-1]
+    return f"{pron} {lst}, plus {six}, at pathsofcuriosity.com"
+
+def qsize(t):
+    # Long quotes get a smaller (still 12pt or larger) size so the back fits
+    return "" if len(t) <= 95 else "m" if len(t) <= 135 else "s"
 
 def card_html(g, lowink):
     page = f"{SITE}/guests/{g['slug']}.html?src=pathfinder"
-    stops = "".join(f'<li><span class="node">{icon(k)}</span><div><b>{e(l)}</b><p>{e(c)}</p></div></li>' for l, k, c, _ in g["stops"])
     s = SERIES[g["q"]]
     pron = {"he": "His", "she": "Her"}[g["he"]]
+    stops = ""
+    for k, tag, h, line in g["path"]:
+        dest = k == "today"
+        tg = f'<span class="lbl">{e(tag)}</span>' if tag and not dest else ""
+        inner = ('<span class="lbl">Today</span>' if dest else "") + f'<div class="hl"><h3><span class="vh">{PF_KIND[k]}: </span>{e(h)}</h3>{tg}</div>' + (f"<p>{rich(line)}</p>" if line else "")
+        stops += f'<li class="stop{" dest" if dest else ""}"><span class="mk">{pf_icon(k)}</span><div{" class=box" if dest else ""}>{inner}</div></li>'
+    lab = label(g)
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"/>
-<title>Path Finder {num(g)}: {e(g['name'])}{' (low-ink)' if lowink else ''}</title>
+<title>Path Finder, {lab}: {e(g['name'])}{' (low-ink)' if lowink else ''}</title>
 <link rel="stylesheet" href="../fonts/fonts.css"/>
 <style>{CARD_CSS}</style></head>
 <body class="{'lowink' if lowink else 'color'}">
 <section class="card front" aria-label="Front">
-  <div class="top"><span class="brand">Path <span>Finder</span></span><span class="num">{num(g)}</span></div>
+  <div class="top"><span class="brand">Path <span>Finder</span></span><span class="num">{lab}</span></div>
   <h1{' class="long"' if len(g['name']) > 17 else ''}>{e(g['name'])}</h1>
   <p class="role">{e(g['role_short'])}</p>
-  <ol>{stops}</ol>
-  <div class="foot">Q{g['q']} {YEAR} \u00b7 {e(s['title'])}</div>
+  <p class="sub">From college to today</p>
+  <ol class="trail" aria-label="Turning points in {pron.lower()} path"><svg class="line" aria-hidden="true"><path d=""/></svg>{stops}</ol>
+  <div class="foot">{e(s['title'])} \u00b7 pathsofcuriosity.com</div>
 </section>
 <section class="card back" aria-label="Back">
-  <div class="top"><span class="brand">Path <span>Finder</span></span><span class="num">{num(g)}</span></div>
-  <h2>{e(g['advice_label'])}</h2>
-  <blockquote>\u201c{e(g.get('advice_card') or g['advice'])}\u201d</blockquote>
-  <h2>Big idea: {e(g['big_idea'][0])}</h2>
-  <p>{e(g['big_idea'][1])}</p>
-  <h2>Try this</h2>
-  <p>{e(g['try_this'])}</p>
+  <div class="top"><span class="brand">Path <span>Finder</span></span><span class="num">{lab}</span></div>
+  <div class="quote"><span class="lbl">{e(g['advice_label'])}</span><blockquote class="{qsize(g.get('advice_card') or g['advice'])}"><span class="mark">\u201c</span>{e(g.get('advice_card') or g['advice'])}<span class="mark">\u201d</span></blockquote></div>
+  <div class="idea"><span class="lbl">Big idea</span><h3>{e(g['big_idea'][0])}</h3><p>{e(g['big_idea'][1])}</p></div>
+  <div class="try"><span class="lbl">Try this</span><p>{e(g['try_this'])}</p></div>
   <div class="listen"><div class="qr" role="img" aria-label="QR code to {e(g['short'])}\u2019s guest page">{qr_svg(page)}</div>
-    <p><strong>Hear the full episode</strong>{pron} books, picks and all six Q{g['q']} Path Finders at pathsofcuriosity.com</p></div>
+    <p><strong>Hear the full episode</strong>{e(qr_blurb(g))}</p></div>
   <p class="lic">{LICENSE}</p>
-</section>
-</body></html>'''
+</section>{CARD_JS}</body></html>'''
 
 # ---------- shared page chrome ----------
 def head(title, desc, up, page):
@@ -216,7 +303,7 @@ def guest_page(g, all_guests):
         photo = f'<img class="guest-photo guest-cover" src="../img/guests/{g["cover"]["file"]}" width="{cw}" height="{ch}" alt="{e(g["cover"]["alt"])}">'
     fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
-                f"{g['name']} on Paths of Curiosity in an AI World: career path, episode links, books by {g['short']} and {pron[1]} picks for students.",
+                f"{g['name']} on Paths of Curiosity in an AI World: path from college to today, episode links and picks for students.",
                 up, f"Guest {g['name']}"), header(up, "guest")]
     out.append(f'''<main id="main">
 <div class="hero{' has-photo' if photo else ''}"><div class="wrap">{photo}<div class="hero-text">
@@ -233,26 +320,31 @@ def guest_page(g, all_guests):
   <blockquote><p>\u201c{e(g['key_quote'])}\u201d</p></blockquote><p>{e(g['short'])}</p>
 </div></section>''')
     if g["has_pf"]:
-        stops = "".join(f'<li><span class="node">{icon(k)}</span><div><h3>{e(l)}</h3><p>{e(w or c)}</p></div></li>' for l, k, c, w in g["stops"])
+        li = ""
+        for k, tag, h, line in g["path"]:
+            dest = k == "today"
+            tg = f'<span class="pf-lbl">{e(tag)}</span>' if tag and not dest else ""
+            body = ('<span class="pf-lbl">Today</span>' if dest else "") + f'<div class="pf-hl"><h3><span class="vh">{PF_KIND[k]}: </span>{e(h)}</h3>{tg}</div>' + (f"<p>{rich(line)}</p>" if line else "")
+            li += f'<li class="pf-stop{" dest" if dest else ""}"><span class="pf-mk">{pf_icon(k)}</span><div class="pf-box">{body}</div></li>'
         base = f"../path-finder/{pf_stem(g)}"
         out.append(f'''<section aria-labelledby="pf"><div class="wrap">
-  <h2 id="pf">Path Finder <span class="tag">{num(g)}</span></h2>
-  <p>How {e(g['short'])} got from first spark to today, in four stops.</p>
-  <ol class="path">{stops}</ol>
-  <div class="trio">
-    <div><h3>{e(g['advice_label'])}</h3><p>\u201c{e(g['advice'])}\u201d</p></div>
-    <div><h3>Big idea: {e(g['big_idea'][0])}</h3><p>{e(g['big_idea'][1])}</p></div>
-    <div><h3>Try this</h3><p>{e(g['try_this'])}</p></div>
+  <h2 id="pf">Path Finder <span class="tag">{label(g)}</span></h2>
+  <p class="pf-sub">From college to today: a few turning points along the way.</p>
+  <div class="pf-grid">
+    <ol class="pf-trail" aria-label="Turning points in {pron[1]} path"><svg class="pf-line" aria-hidden="true" focusable="false"><path d=""/></svg>{li}</ol>
+    <div class="pf-side">
+      <div class="pf-quote"><span class="pf-lbl">{e(g['advice_label'])}</span><blockquote><p><span class="q">\u201c</span>{e(g['advice'])}<span class="q">\u201d</span></p></blockquote></div>
+      <div class="pf-idea"><span class="pf-lbl">Big idea</span><h3>{e(g['big_idea'][0])}</h3><p>{e(g['big_idea'][1])}</p></div>
+      <div class="pf-try"><span class="pf-lbl">Try this</span><p>{e(g['try_this'])}</p></div>
+    </div>
   </div>
-  <div class="dl">
-    <a class="btn gold" href="{base}.pdf" data-track="Path Finder {num(g)}|download-color">Print Path Finder (color PDF)</a>
-    <a class="btn" href="{base}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink">Printer-friendly low-ink PDF</a>
-    <p>4 \u00d7 6 inches, front and back. Print double-sided and flip on the long edge. Collect all six from Q{q}. Free to share for teaching (CC BY-NC-SA 4.0).</p>
-  </div>
+  <div class="dl"><a class="btn gold" href="{base}.pdf" data-track="Path Finder {num(g)}|download-color">Print the card (4\u00d76, two-sided)</a> <a class="lowink-link" href="{base}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink">Low-ink version</a></div>
 </div></section>''')
-    if g["bio"]:
+    about = [g["about"]] if g.get("about") else g["bio"]
+    if about:
+        site = f'<p class="site-link"><a href="{e(g["site"][0])}">{e(g["site"][1])}</a></p>' if g.get("site") else ""
         out.append(f'''<section aria-labelledby="about"><div class="wrap">
-  <h2 id="about">About {e(g['short'])}</h2>{''.join(f'<p>{e(p)}</p>' for p in g['bio'])}
+  <h2 id="about">About {e(g['short'])}</h2>{''.join(f'<p>{e(p)}</p>' for p in about)}{site}
 </div></section>''')
     made = g["books_by"] + g["made_by"]
     if made:
@@ -264,13 +356,13 @@ def guest_page(g, all_guests):
   <ul class="grid">{items}</ul>
 </div></section>''')
     if g["recommended"] or g["recommended_note"]:
-        items = "".join(f'''<li class="card"><p class="num">{e(r['kind'])}</p><h3>{e(r['title'])}</h3><p class="meta">{e(r['meta'])}</p><a class="more" href="{e(link_for(r))}">{'Find it at a library' if 'q' in r else 'Open'}</a></li>''' for r in g["recommended"])
+        items = "".join(f'''<li><a href="{e(link_for(r))}">{e(r['title'])}</a> <span class="kind">{e(r['kind'])}</span> {e(r['meta'])}{' (find it at a library)' if 'q' in r else ''}</li>''' for r in g["recommended"])
         out.append(f'''<section aria-labelledby="rec"><div class="wrap">
   <h2 id="rec">Recommended by {e(g['name'])}</h2>
   {f"<p>{e(g['recommended_note'])}</p>" if g['recommended_note'] else ''}
-  {f'<ul class="grid">{items}</ul>' if items else ''}
+  {f'<ul class="recs">{items}</ul>' if items else ''}
 </div></section>''')
-    res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">Q{q} {e(t)}</a></li>' for t, h, n in s["res"])
+    res = f'<li><a class="btn" href="../{series_href(q)}#res">Q{q} free classroom resources</a></li>'
     others = [o for o in all_guests if o["q"] == q and o["slug"] != g["slug"]]
     oth = "".join(f'<li><a class="btn" href="{o["slug"]}.html">{e(o["name"])}</a></li>' for o in others)
     out.append(f'''<section aria-labelledby="more"><div class="wrap">
@@ -307,9 +399,9 @@ def series_page(q, eps, gs):
     qnav += f'<a class="btn" href="{NEXT_YEAR}-q{NEXT["q"]}.html">{NEXT_YEAR} \u00b7 {e(NEXT["title"])}</a>'
     res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in s["res"])
     pf = [g for g in gs if g["q"] == q and g["has_pf"]]
-    pfl = "".join(f'<li><a class="btn" href="../path-finder/{pf_stem(g)}.pdf" data-track="Path Finder {num(g)}|download-color">{num(g)} {e(g["name"])}</a></li>' for g in pf)
-    pfl_low = "".join(f'<a href="../path-finder/{pf_stem(g)}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink">{num(g)}</a>{" \u00b7 " if i < len(pf) - 1 else ""}' for i, g in enumerate(pf))
-    pf_block = (f'''<h3 style="margin-top:28px">Path Finders: collect all six</h3><p>Printable 4 \u00d7 6 cards that trace each guest\u2019s career path.</p><ul class="btns" style="list-style:none">{pfl}</ul><p style="margin-top:12px">Printer-friendly low-ink versions: {pfl_low}</p>'''
+    pfl = "".join(f'<li><a class="btn" href="../path-finder/{pf_stem(g)}.pdf" data-track="Path Finder {num(g)}|download-color">Episode {g['ep']}: {e(g["name"])}</a></li>' for g in pf)
+    pfl_low = "".join(f'<a href="../path-finder/{pf_stem(g)}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink" aria-label="Low-ink Path Finder, Episode {g['ep']}: {e(g['name'])}">Episode {g['ep']}</a>{" \u00b7 " if i < len(pf) - 1 else ""}' for i, g in enumerate(pf))
+    pf_block = (f'''<h3 style="margin-top:28px">Path Finders: collect all six</h3><p>Printable 4 \u00d7 6 cards that trace each guest\u2019s path from college to today.</p><ul class="btns" style="list-style:none">{pfl}</ul><p style="margin-top:12px">Printer-friendly low-ink versions: {pfl_low}</p>'''
                 if pf else '')
     fam = f'<p class="note" id="family-note"><span aria-hidden="true">* </span>{e(s["family"])}</p>' if s.get("family") else ""
     return "".join([head(f"Q{q} {YEAR}: {s['title']} \u00b7 Paths of Curiosity in an AI World", f"Q{q} {YEAR} of Paths of Curiosity in an AI World: {s['desc']}", up, f"Series Q{q}"),

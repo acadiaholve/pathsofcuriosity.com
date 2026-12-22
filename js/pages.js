@@ -71,3 +71,25 @@
     });
   })();
 })();
+
+// Path Finder trail: a winding dotted line through the stop markers (decorative)
+(function () {
+  function pfTrail() {
+    document.querySelectorAll('.pf-trail').forEach(function (t) {
+      var r = t.getBoundingClientRect();
+      var m = [].slice.call(t.querySelectorAll('.pf-mk')).map(function (x) { var b = x.getBoundingClientRect(); return [b.left + b.width / 2 - r.left, b.top + b.height / 2 - r.top]; });
+      if (!m.length) return;
+      var d = 'M' + m[0][0] + ' ' + m[0][1];
+      for (var i = 1; i < m.length; i++) {
+        var a = m[i - 1], b = m[i], dy = b[1] - a[1], s = i % 2 ? -16 : 12;
+        d += ' C' + (a[0] + s) + ' ' + (a[1] + dy * .35) + ' ' + (b[0] + s) + ' ' + (b[1] - dy * .35) + ' ' + b[0] + ' ' + b[1];
+      }
+      var svg = t.querySelector('svg.pf-line');
+      svg.setAttribute('viewBox', '0 0 ' + r.width + ' ' + r.height);
+      svg.querySelector('path').setAttribute('d', d);
+    });
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(pfTrail); else window.addEventListener('load', pfTrail);
+  window.addEventListener('resize', pfTrail);
+  window.addEventListener('beforeprint', pfTrail);
+})();
