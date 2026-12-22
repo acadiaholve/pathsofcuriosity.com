@@ -12,8 +12,12 @@ from quarter_icons import icon as q_icon
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 SITE = "https://pathsofcuriosity.com"
 e = html.escape
-# Bump when css/pages.css or js/pages.js change, so browsers fetch the new files right away
-ASSET_V = "20261222"
+# ?v= is a hash of each file's content, so any change makes browsers fetch the new file right away
+# (and two updates on the same day never share a version)
+import hashlib
+def ver(rel):
+    try: return hashlib.sha1((OUT / rel).read_bytes()).hexdigest()[:10]
+    except FileNotFoundError: return "0"
 LICENSE = "\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia &amp; Alora Holve \u00b7 CC BY-NC-SA 4.0"
 # On web pages js/site.js keeps the year current; printed cards keep the year they were made.
 FOOT_LICENSE = LICENSE.replace("2026", "<span data-year>2026</span>", 1)
@@ -27,7 +31,7 @@ ICONS = {
     "today": '<path d="M12 22s7-6.6 7-12a7 7 0 0 0-14 0c0 5.4 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',
 }
 def icon(k):
-    return f'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{ICONS[k]}</svg>'
+    return f'<svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{ICONS[k]}</svg>'
 
 # Path Finder stop markers: cap = studied, briefcase = job, spark = a moment, flag = today
 PF_ICONS = {
@@ -38,7 +42,7 @@ PF_ICONS = {
 }
 PF_KIND = {"studied": "Studied", "job": "Worked", "moment": "Moment", "today": "Today"}
 def pf_icon(k):
-    return f'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{PF_ICONS[k]}</svg>'
+    return f'<svg class="ic" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{PF_ICONS[k]}</svg>'
 
 def rich(s):
     """Escape text and turn **bold** into <strong> (bold highlights on Path Finder lines)."""
@@ -188,7 +192,7 @@ def card_html(g, lowink):
   <h1{' class="long"' if len(g['name']) > 17 else ''}>{e(g['name'])}</h1>
   <p class="role">{e(g['role_short'])}</p>
   <p class="sub">From college to today</p>
-  <ol class="trail" aria-label="Turning points in {pron.lower()} path"><svg class="line" aria-hidden="true"><path d=""/></svg>{stops}</ol>
+  <ol class="trail" aria-label="Turning points in {pron.lower()} path"><svg class="line" width="100%" height="100%" aria-hidden="true"><path d=""/></svg>{stops}</ol>
   <div class="foot">{e(s['title'])} \u00b7 pathsofcuriosity.com</div>
 </section>
 <section class="card back" aria-label="Back">
@@ -213,7 +217,7 @@ def head(title, desc, up, page):
 <link rel="icon" href="{up}favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png"/>
 <link rel="stylesheet" href="{up}fonts/fonts.css"/>
-<link rel="stylesheet" href="{up}css/pages.css?v={ASSET_V}"/>
+<link rel="stylesheet" href="{up}css/pages.css?v={ver("css/pages.css")}"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
 .nav-links{{display:flex;align-items:center;list-style:none;margin:0;padding:0}}
 @media (max-width:900px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
@@ -246,8 +250,8 @@ def footer(up):
   </div>
   <div class="footer-links"><a href="{up}index.html#about">2027</a><a href="{up}year-1.html">Year 1 (2026)</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}index.html#educators">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
 </div></footer>
-<script src="{up}js/site.js?v={ASSET_V}"></script>
-<script src="{up}js/pages.js?v={ASSET_V}"></script>
+<script src="{up}js/site.js?v={ver("js/site.js")}"></script>
+<script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
 </body>
 </html>
 '''
@@ -331,7 +335,7 @@ def guest_page(g, all_guests):
   <h2 id="pf">Path Finder <span class="tag">{label(g)}</span></h2>
   <p class="pf-sub">From college to today: a few turning points along the way.</p>
   <div class="pf-grid">
-    <ol class="pf-trail" aria-label="Turning points in {pron[1]} path"><svg class="pf-line" aria-hidden="true" focusable="false"><path d=""/></svg>{li}</ol>
+    <ol class="pf-trail" aria-label="Turning points in {pron[1]} path"><svg class="pf-line" width="100%" height="100%" aria-hidden="true" focusable="false"><path d=""/></svg>{li}</ol>
     <div class="pf-side">
       <div class="pf-quote"><span class="pf-lbl">{e(g['advice_label'])}</span><blockquote><p><span class="q">\u201c</span>{e(g['advice'])}<span class="q">\u201d</span></p></blockquote></div>
       <div class="pf-idea"><span class="pf-lbl">Big idea</span><h3>{e(g['big_idea'][0])}</h3><p>{e(g['big_idea'][1])}</p></div>
