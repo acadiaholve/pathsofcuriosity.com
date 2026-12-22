@@ -22,6 +22,13 @@ def fmt_icon(look):
     return (f'<svg class="fi" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" '
             f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{FORMAT_ICON[look]}</svg>')
 
+def pub_link(b):
+    """Smaller second link for books a guest wrote: the publisher's page (Acadia, Dec 22). Picks get the library link only."""
+    if "pub" not in b:
+        return ""
+    name, url = b["pub"]
+    return f'<a class="pub" href="{e(url)}">See it at {e(name)}<span class="sr-only">: {e(b["title"])}</span></a>'
+
 def items_for(g, link_for):
     """All of one guest's items in shelf order: what they made first, then what they recommend."""
     out = []
@@ -38,7 +45,7 @@ def items_for(g, link_for):
                 verb = "Find it at a library"
             out.append({"own": own, "title": b["title"], "short": extra["short"], "by": extra.get("by", ""), "look": look,
                         "kind": b.get("kind", "Book"), "meta": b["meta"], "why": extra.get("why") or b.get("about", ""),
-                        "hard": extra.get("hard"), "href": link_for(b), "verb": b.get("link", verb)})
+                        "hard": extra.get("hard"), "pub": pub_link(b) if own else "", "href": link_for(b), "verb": b.get("link", verb)})
     return out
 
 def is_two(t, by):
@@ -83,7 +90,7 @@ def entry(it, gid, n):
     why = f'<p class="why">{e(it["why"])}</p>' if it["why"] else ""
     return (f'<li id="{gid}-{n}" data-format="{it["look"]}"><p class="kind">{fmt_icon(it["look"])}{e(it["kind"])}{hard}</p>'
             f'<h4>{e(it["short"])}</h4><p class="meta">{e(it["meta"])}</p>{why}'
-            f'<a href="{e(it["href"])}">{e(it["verb"])}<span class="sr-only">: {e(it["short"])}</span></a></li>')
+            f'<a href="{e(it["href"])}">{e(it["verb"])}<span class="sr-only">: {e(it["short"])}</span></a>{it["pub"]}</li>')
 
 def group(g, items, color, guest_href):
     gid = g["slug"]

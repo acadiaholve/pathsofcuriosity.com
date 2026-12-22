@@ -104,9 +104,9 @@ G = [
  "big_idea": ("Three levers for AI policy", "Transparency about our data, accountability for harms, and real public say in how AI is governed."),
  "try_this": "Pick an app you use daily and ask: Who does it serve? What else could it make possible?",
  "books_by": [
-  {"title": "Whose Global Village? Rethinking How Technology Shapes Our World", "meta": "NYU Press, 2017", "about": "How communities around the world use and reshape digital technology on their own terms.", "q": "Whose Global Village Srinivasan"},
-  {"title": "After the Internet", "meta": "With Adam Fish, Polity, 2017", "about": "What the internet could look like if it were built around people and communities instead of platforms.", "q": "After the Internet Srinivasan Fish"},
-  {"title": "Beyond the Valley: How Innovators around the World Are Overcoming Inequality and Creating the Technologies of Tomorrow", "meta": "MIT Press, 2019", "about": "Stories of people outside Silicon Valley building fairer technology.", "q": "Beyond the Valley Srinivasan"},
+  {"title": "Whose Global Village? Rethinking How Technology Shapes Our World", "meta": "NYU Press, 2017", "about": "How communities around the world use and reshape digital technology on their own terms.", "q": "Whose Global Village Srinivasan", "pub": ("NYU Press", "https://nyupress.org/9781479856084/whose-global-village/")},
+  {"title": "After the Internet", "meta": "With Adam Fish, Polity, 2017", "about": "What the internet could look like if it were built around people and communities instead of platforms.", "q": "After the Internet Srinivasan Fish", "pub": ("Polity", "https://www.politybooks.com/bookdetail?book_slug=after-the-internet--9781509506170")},
+  {"title": "Beyond the Valley: How Innovators around the World Are Overcoming Inequality and Creating the Technologies of Tomorrow", "meta": "MIT Press, 2019", "about": "Stories of people outside Silicon Valley building fairer technology.", "q": "Beyond the Valley Srinivasan", "pub": ("MIT Press", "https://mitpress.mit.edu/9780262539609/beyond-the-valley/")},
  ],
  "made_by": [
   {"kind": "Podcast", "title": "Utopias with Dr. Ramesh Srinivasan", "meta": "Hosted by Ramesh Srinivasan", "url": "https://www.buzzsprout.com/2272465"},

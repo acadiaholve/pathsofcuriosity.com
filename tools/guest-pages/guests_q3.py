@@ -83,7 +83,7 @@ G = [
  "big_idea": ("When an app is your boss", "Apps can steer workers while making them feel free to choose."),
  "try_this": "Ask for a copy of your medical records and see what\u2019s in them, and what\u2019s missing.",
  "books_by": [
-  {"title": "Uberland: How Algorithms Are Rewriting the Rules of Work", "meta": "University of California Press, 2018", "about": "What she learned riding with Uber drivers across 25 cities about life with an app as your manager.", "q": "Uberland Rosenblat"},
+  {"title": "Uberland: How Algorithms Are Rewriting the Rules of Work", "meta": "University of California Press, 2018", "about": "What she learned riding with Uber drivers across 25 cities about life with an app as your manager.", "q": "Uberland Rosenblat", "pub": ("University of California Press", "https://www.ucpress.edu/books/uberland/paper")},
  ],
  "recommended_note": "Dr. Rosenblat said reading suggestions depend on each student\u2019s interests, and invited students to email her for personal suggestions through her website.",
  "recommended": [
@@ -111,8 +111,8 @@ G = [
  "big_idea": ("Smart tech isn\u2019t neutral", "Many \u201csmart\u201d devices are built to extract data and expand control."),
  "try_this": "Pick one app from school and ask: What data does it collect, and who benefits?",
  "books_by": [
-  {"title": "Too Smart: How Digital Capitalism Is Extracting Data, Controlling Our Lives, and Taking Over the World", "meta": "MIT Press, 2020", "about": "How smart devices, from toasters to cities, are driven by collecting data and gaining control.", "q": "Too Smart Sadowski"},
-  {"title": "The Mechanic and the Luddite: A Ruthless Criticism of Technology and Capitalism", "meta": "University of California Press, 2025", "about": "What the Luddites really stood for, and how to think critically about technology today.", "q": "The Mechanic and the Luddite Sadowski"},
+  {"title": "Too Smart: How Digital Capitalism Is Extracting Data, Controlling Our Lives, and Taking Over the World", "meta": "MIT Press, 2020", "about": "How smart devices, from toasters to cities, are driven by collecting data and gaining control.", "q": "Too Smart Sadowski", "pub": ("MIT Press", "https://mitpress.mit.edu/9780262538589/too-smart/")},
+  {"title": "The Mechanic and the Luddite: A Ruthless Criticism of Technology and Capitalism", "meta": "University of California Press, 2025", "about": "What the Luddites really stood for, and how to think critically about technology today.", "q": "The Mechanic and the Luddite Sadowski", "pub": ("University of California Press", "https://www.ucpress.edu/books/the-mechanic-and-the-luddite/paper")},
  ],
  "made_by": [
   {"kind": "Podcast", "title": "This Machine Kills", "meta": "Co-hosted by Jathan Sadowski", "url": "https://podcasts.apple.com/us/podcast/this-machine-kills/id1526914048"},
@@ -144,7 +144,7 @@ G = [
  "big_idea": ("The law of amplification", "Technology doesn\u2019t fix problems by itself. It amplifies the people and systems already there, good or bad."),
  "try_this": "Look up colleges with a \u201cschool of information\u201d or a \u201ctechnology and policy\u201d program.",
  "books_by": [
-  {"title": "Geek Heresy: Rescuing Social Change from the Cult of Technology", "meta": "PublicAffairs, 2015", "about": "Why gadgets alone can\u2019t solve poverty or fix schools, drawn from his years at Microsoft Research India.", "q": "Geek Heresy Toyama"},
+  {"title": "Geek Heresy: Rescuing Social Change from the Cult of Technology", "meta": "PublicAffairs, 2015", "about": "Why gadgets alone can\u2019t solve poverty or fix schools, drawn from his years at Microsoft Research India.", "q": "Geek Heresy Toyama", "pub": ("Hachette", "https://www.hachettebookgroup.com/titles/kentaro-toyama/geek-heresy/9781610395281/")},
  ],
  "recommended_note": "Dr. Toyama recommended the books of Evgeny Morozov, which look at why technology doesn\u2019t save the world and what happened to our hopes for technology and democracy. He added: \u201cI don\u2019t necessarily agree with every detail, but the more we understand about technology \u2026 the better.\u201d These two Morozov titles fit what he described.",
  "recommended": [
