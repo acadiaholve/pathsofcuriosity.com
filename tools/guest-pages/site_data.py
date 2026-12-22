@@ -14,7 +14,7 @@ SERIES = {
      "res": [("Career Landscape Map", "Q1%20Resources/Career_Landscape_Map_-_AI_in_Healthcare%20(1).html", "Career Landscape Map"),
              ("What\u2019s Your Spark? quiz", "Q1%20Resources/whats_your_spark_quiz.html", "Whats Your Spark"),
              ("Teach This educator guide (PDF)", "Q1%20Resources/Q1_Educator_Guide.pdf", "Teach This"),
-             ("Teach This educator guide (.docx)", "Q1%20Resources/educator_guide_AI_healthcare_v3%20(2).docx", "Teach This")]},
+             ("Teach This educator guide (.docx)", "Q1%20Resources/Q1_Educator_Guide.docx", "Teach This")]},
  2: {"title": "Power, Law & Civic Life", "sub": "When Algorithms Govern Your Life", "short": "Power & Law",
      "desc": "Six lawyers and scholars on privacy, courts, work and civil rights when algorithms make the rules.",
      "topic": "power-law-civic-life", "areas": "Justice, governance, democracy, security", "status": "Complete",

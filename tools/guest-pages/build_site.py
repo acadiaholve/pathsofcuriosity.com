@@ -8,6 +8,7 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
+import teach_this
 from bookshelf import bookshelf_page, pub_link
 
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
@@ -231,7 +232,7 @@ def header(up, current=None):
     # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
     items = [("2027", f"{up}index.html#about", "roadmap"), ("Episodes", f"{up}episodes.html", "episodes"),
              ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
-             ("Teach This", f"{up}index.html#educators", "teach"), ("About Us", f"{up}about.html", "about"),
+             ("Teach This", f"{up}teach-this.html", "teach"), ("About Us", f"{up}about.html", "about"),
              ("Press", f"{up}press.html", "press")]
     if current in ("series", "topics", "guest"):
         current = "episodes"
@@ -249,7 +250,7 @@ def footer(up):
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
     <p>{FOOT_LICENSE}</p>
   </div>
-  <div class="footer-links"><a href="{up}index.html#about">2027</a><a href="{up}year-1.html">Year 1 (2026)</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}index.html#educators">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
+  <div class="footer-links"><a href="{up}index.html#about">2027</a><a href="{up}year-1.html">Year 1 (2026)</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}teach-this.html">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -576,6 +577,10 @@ def about_page():
 </div></section>
 </main>''', footer("")])
 
+def teach_page(gs):
+    return "".join([head("Teach This: free classroom guides \u00b7 Paths of Curiosity in an AI World", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
+        header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href), footer("")])
+
 def feedback_page():
     return "".join([head("Classroom feedback \u00b7 Paths of Curiosity in an AI World", "Used Paths of Curiosity with students? Tell Acadia and Alora how it went.", "", "Classroom feedback"),
         header("", "feedback"), f'''<main id="main">
@@ -674,6 +679,7 @@ if __name__ == "__main__":
     (OUT / next_href()).write_text(next_series_page(nxt), encoding="utf-8")
     (OUT / "year-1.html").write_text(year1_page(gs), encoding="utf-8")
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
+    (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     update_home(eps, gs, nxt)
     print(len(gs), "guests,", sum(g["has_pf"] for g in gs), "Path Finders")
