@@ -8,6 +8,7 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
+from bookshelf import bookshelf_page
 
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 SITE = "https://pathsofcuriosity.com"
@@ -460,46 +461,6 @@ def episodes_page(eps, gs, nxt):
 </div></section>
 </main>''', footer(up)])
 
-def bookshelf_page(gs):
-    up = ""
-    by_books, by_pods, recs = "", "", ""
-    nb = nr = 0
-    for g in gs:
-        gl = f'<a href="{guest_href(g)}">{e(g["name"])}</a>'
-        for b in g["books_by"]:
-            nb += 1
-            by_books += f'''<li class="card" data-q="q{g['q']}"><p class="num">Q{g['q']} \u00b7 Book by {gl}</p><h3>{e(b['title'])}</h3><p class="meta">{e(b['meta'])}</p><p>{e(b['about'])}</p><a class="more" href="{e(link_for(b))}">Find it at a library</a></li>'''
-        for b in g["made_by"]:
-            by_pods += f'''<li class="card" data-q="q{g['q']}"><p class="num">Q{g['q']} \u00b7 {e(b['kind'])} by {gl}</p><h3>{e(b['title'])}</h3><p class="meta">{e(b['meta'])}</p><a class="more" href="{e(link_for(b))}">Listen</a></li>'''
-        for r in g["recommended"]:
-            nr += 1
-            recs += f'''<li class="card" data-q="q{g['q']}"><p class="num">Q{g['q']} \u00b7 Recommended by {gl}</p><p class="tag">{e(r['kind'])}</p><h3>{e(r['title'])}</h3><p class="meta">{e(r['meta'])}</p><a class="more" href="{e(link_for(r))}">{'Find it at a library' if 'q' in r else 'Open'}</a></li>'''
-    filt = '<button class="btn" type="button" data-filter="all" aria-pressed="true">All topics</button>' + "".join(
-        f'<button class="btn" type="button" data-filter="q{q}" aria-pressed="false">{e(s["title"])}</button>' for q, s in SERIES.items())
-    return "".join([head("Guest Bookshelf \u00b7 Paths of Curiosity in an AI World", "Books written by Paths of Curiosity guests, and the books, podcasts and reading they recommend to students.", up, "Guest Bookshelf"),
-        header(up, "bookshelf"),
-        f'''<main id="main">
-<div class="hero"><div class="wrap">
-  <p class="eyebrow">Keep learning from our guests</p>
-  <h1>Guest Bookshelf</h1>
-  <p class="lede">Books our guests wrote, so you can learn more from each of them, plus the books, podcasts and reading they recommend for students.</p>
-  <p class="note">Library links search WorldCat, which shows libraries near you. If yours doesn\u2019t have a book, ask about interlibrary loan. It\u2019s usually free.</p>
-  <div class="filters" role="group" aria-label="Filter by topic">{filt}</div>
-  <p id="filter-status" class="meta" role="status" data-noun="items" style="margin-top:10px">Showing {nb + nr + by_pods.count('<li')} items.</p>
-</div></div>
-<section aria-labelledby="by"><div class="wrap">
-  <h2 id="by">Books by our guests</h2>
-  <ul class="grid">{by_books}</ul>
-  <h2 style="margin-top:40px">Podcasts our guests host</h2>
-  <ul class="grid">{by_pods}</ul>
-</div></section>
-<section aria-labelledby="rec"><div class="wrap">
-  <h2 id="rec">Recommended by our guests</h2>
-  <p>We ask every guest what a curious student should read or listen to next. Q4 picks will be added after the full series is out.</p>
-  <ul class="grid">{recs}</ul>
-</div></section>
-</main>''', footer(up)])
-
 # ---------- topic pages: one per topic, gathering that topic's series from every year ----------
 def topic_href(q, up=""): return f"{up}topics/{SERIES[q]['topic']}.html"
 
@@ -705,7 +666,7 @@ if __name__ == "__main__":
         (OUT / "series" / f"{YEAR}-q{q}.html").write_text(series_page(q, eps, gs), encoding="utf-8")
         (OUT / "topics" / f"{SERIES[q]['topic']}.html").write_text(topic_page(q, eps, gs), encoding="utf-8")
     (OUT / "episodes.html").write_text(episodes_page(eps, gs, nxt), encoding="utf-8")
-    (OUT / "bookshelf.html").write_text(bookshelf_page(gs), encoding="utf-8")
+    (OUT / "bookshelf.html").write_text(bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_icon, ASSET_V), encoding="utf-8")
     (OUT / next_href()).write_text(next_series_page(nxt), encoding="utf-8")
     (OUT / "year-1.html").write_text(year1_page(gs), encoding="utf-8")
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
