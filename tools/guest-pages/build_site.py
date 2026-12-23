@@ -550,8 +550,6 @@ def year1_page(gs):
 <section aria-labelledby="series"><div class="wrap">
   <h2 id="series">The four series</h2>
   <ul class="grid four">{cards}</ul>
-  <h3 style="margin-top:32px">Browse by topic</h3>
-  <ul class="btns" style="list-style:none">{topics}</ul>
 </div></section>
 <section class="band alt" aria-labelledby="guests"><div class="wrap">
   <h2 id="guests">Meet the guests</h2>
@@ -612,7 +610,7 @@ def feedback_page():
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For educators</p>
   <h1>Used it with students?</h1>
-  <p class="lede">Tell us how it went. Your feedback tells us what to make next, and with your permission we may quote you. Please don\u2019t include students\u2019 names or work.</p>
+  <p class="lede">Tell us how it went, so we know what to make next. Please leave out students\u2019 names.</p>
 </div></div>
 <section aria-label="Feedback form"><div class="wrap"><div class="feedback">
 {(HERE / "feedback_form.html").read_text(encoding="utf-8")}</div></div></section>
@@ -653,7 +651,6 @@ def home_season_block(eps, gs, nxt):
       <div class="section-divider"></div>
       <p class="section-desc">{e(NEXT["desc"])} New episodes come out on the first and third Tuesday of each month.</p>
       <p class="section-desc" style="margin-top:16px;">Each quarter we take one field and talk with six people who work in it about what their jobs look like today and where AI is taking them. It\u2019s made for students, and for the parents, teachers, counselors and librarians who help them.</p>
-      <p class="season-follow">Follow the show and your app will tell you when an episode is out.</p>
       <div class="roadmap-subscribe-row">
         <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">\u266b Follow on Spotify</a>
         <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">\u266b Follow on Apple</a>
