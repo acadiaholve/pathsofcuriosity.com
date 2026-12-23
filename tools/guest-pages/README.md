@@ -13,7 +13,7 @@ For a new series, add it to `SERIES` in `site_data.py` and its episodes to `epis
 Release day: add the episode's links in `episodes.json` (2026) or `NEXT` in `site_data.py` (2027) and run step 2. Until a platform has a link, its button reads "YouTube · Jan 5" (if the episode has a `release` date) or "YouTube · Coming soon", the same on every page.
 Edit the About text in `about_body.html` and the feedback form in `feedback_form.html`. Host photos are `img/acadia-holve.webp` and `img/alora-holve.webp`.
 
-Teach This page: text, minutes and subject lists are in `teach_this.py`. After Path Finders change, run `node tools/teach/render_class_sets.js .` to remake the printable class sets in `teach/`. The Listening Sheet comes from `python3 tools/teach/build_listening_sheet.py .`.
+Teach This page: text, minutes and subject lists are in `teach_this.py`. After Path Finders change, run `node tools/teach/render_class_sets.js .` to remake the printable class sets in `teach/`. The Listening Sheet comes from `python3 tools/teach/build_listening_sheet.py .` and the Student Reflection Page from `python3 tools/teach/build_reflection_page.py .`.
 
 Guest Bookshelf: `bookshelf.py` builds the page, with `css/bookshelf.css` and `js/bookshelf.js`. When you add a book, podcast or pick to a guest, also add its short title and the guest's reason to `shelf_data.py` (the build stops if one is missing). Reasons in quotation marks must be word for word from the transcript; leave the reason out if the guest gave none. The "Start here" row is the `START` list in the same file.
 Books a guest wrote can have `"pub": ("Publisher", "https://...")`, a smaller link to the publisher's page. Do not add it to books a guest only recommends.
