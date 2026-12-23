@@ -69,7 +69,7 @@ def body(series, gs, q_icon, guest_href):
   <h2 id="guides">Pick a topic</h2>
   <p>Each guide has discussion prompts for every episode, timed activities, learning goals and standards.</p>
   <ul class="kits">{rows}</ul>
-  <p class="fine">Path Finders are 4 \u00d7 6 cards, one per guest, that show the path from college to today. The set prints on three sheets: choose double-sided, flip on the short edge, then cut.</p>
+  <p class="fine">Path Finders are 4 \u00d7 6 cards, one per guest, that show the path from college to today.</p>
 </div></section>
 <section class="band alt" aria-labelledby="plan"><div class="wrap">
   <h2 id="plan">Use it in one class</h2>
