@@ -49,7 +49,7 @@
     border-bottom: 1px solid rgba(37, 95, 241, 0.2);
   }
   .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-  .nav-logo-mark { width: 38px; height: 38px; background: linear-gradient(135deg, var(--cobalt), var(--navy)); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 14px; color: white; letter-spacing: -1px; border: 1px solid rgba(91, 135, 245, 0.4); }
+  .nav-logo-mark { width: 38px; height: 38px; background: #081e6a url(img/logo-mark.png) center / cover no-repeat; border-radius: 8px; flex: none; font-size: 0; color: transparent; border: 1px solid rgba(91,135,245,0.4); }
   .nav-title { font-family: 'DM Sans', Arial, sans-serif; font-weight: 600; font-size: 14px; color: var(--white); letter-spacing: 0.02em; }
   .nav-title span { color: var(--cobalt-light); }
   .nav-links { display: flex; gap: 32px; list-style: none; }
@@ -443,7 +443,7 @@
 
 <nav>
   <a href="#home" class="nav-logo">
-    <div class="nav-logo-mark">P↗C</div>
+    <div class="nav-logo-mark" aria-hidden="true">P↗C</div>
     <div class="nav-title">Paths of <span>Curiosity</span></div>
   </a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -476,7 +476,7 @@
 
     </div>
     <div class="hero-visual">
-      <div class="logo-container"><img src="img/logo.webp" width="360" height="360" alt="Paths of Curiosity in an AI World"/></div>
+      <div class="logo-container"><img src="img/logo.webp" width="360" height="360" alt="Paths of Curiosity in an AI World logo: the letters P and C on either side of a brain with an AI chip at its center"/></div>
     </div>
   </div>
 </section>
