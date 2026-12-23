@@ -11,6 +11,13 @@ HERE = pathlib.Path(__file__).resolve().parent
 PARTS = {"[Intro]": "Introduction", "[Interview]": "Interview", "[Outro]": "Closing"}
 TURN = re.compile(r"^((?:Dr|Mr|Ms)\. [A-Z][\w'\u2019-]+|Acadia)(?: \[(\d+:\d\d)\])?: ")
 
+# Mistakes in what was said on the recording. The words in the transcript stay as spoken and the note sits above them.
+# If a line is cut from the recording and the transcript, remove its note here.
+CORRECTIONS = {
+    "erin-holve": "The introduction says Dr. Holve \u201chelped write the laws meant to protect you.\u201d That goes too far. Dr. Holve helped develop some of the first HIPAA privacy documents, including the notice patients get at the doctor\u2019s office.",
+    "syon-bhanot": "Acadia\u2019s question at 1:36 says the program in Kenya made people \u201ctwo-thirds more likely to finish\u201d their tuberculosis treatment. The study found that it cut unsuccessful treatment by about two-thirds: 4% of patients who used the program, compared with 13% of those who didn\u2019t.",
+}
+
 def source(g): return HERE / "transcripts" / f"q{g['q']}-{g['ep']:02d}-{g['slug']}.txt"
 def has(g): return source(g).exists()
 def href(g, up=""): return f"{up}transcripts/{g['slug']}.html"
@@ -37,6 +44,7 @@ def words(g):
 def page_body(g, series, listen):
     s = series[g["q"]]
     fam = f'<p class="note">{e(g["family"])}</p>' if g["family"] else ""
+    fix = f'\n<p class="note"><strong>Correction:</strong> {e(CORRECTIONS[g["slug"]])}</p>' if g["slug"] in CORRECTIONS else ""
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow"><a href="../transcripts.html" style="color:inherit">Transcripts</a> \u00b7 Year 1 \u00b7 Q{g['q']} \u00b7 Episode {g['ep']}</p>
@@ -46,7 +54,7 @@ def page_body(g, series, listen):
   <div class="btns" aria-label="Listen to the episode">{listen}<a class="btn gold" href="../guests/{g['slug']}.html">Guest page</a></div>
 </div></div>
 <div class="wrap transcript">
-<p class="t-note">Lightly edited so it is easier to read, so it is not word for word. The recording is the full record. Times are for the podcast audio, and the YouTube video can differ by a few seconds. See a mistake? <a href="mailto:pathsofcuriosity@gmail.com">Tell us</a>.</p>
+<p class="t-note">Lightly edited so it is easier to read, so it is not word for word. The recording is the full record. Times are for the podcast audio, and the YouTube video can differ by a few seconds. See a mistake? <a href="mailto:pathsofcuriosity@gmail.com">Tell us</a>.</p>{fix}
 {words(g)}
 </div>
 </main>'''

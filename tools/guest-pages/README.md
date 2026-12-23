@@ -19,7 +19,7 @@ Clip guide: clips are in `clips.json` (start and stop in seconds of the YouTube 
 
 Class slides: text is in `tools/teach/slide_data.py`. Run `python3 tools/teach/class_slides.py .` and then `node tools/teach/render_slides.js .` for the PowerPoint, PDF and low-ink files in `teach/`.
 
-Transcripts: the words are in `transcripts/q<N>-<NN>-<slug>.txt` and `transcripts.py` builds the pages. Correct the text file, never the HTML, then run the build.
+Transcripts: the words are in `transcripts/q<N>-<NN>-<slug>.txt` and `transcripts.py` builds the pages. Correct the text file, never the HTML, then run the build. If something said on the recording was wrong, leave the words and add a note to `CORRECTIONS` in `transcripts.py`.
 
 Guest Bookshelf: `bookshelf.py` builds the page, with `css/bookshelf.css` and `js/bookshelf.js`. When you add a book, podcast or pick to a guest, also add its short title and the guest's reason to `shelf_data.py` (the build stops if one is missing). Reasons in quotation marks must be word for word from the transcript; leave the reason out if the guest gave none. The "Start here" row is the `START` list in the same file.
 Books a guest wrote can have `"pub": ("Publisher", "https://...")`, a smaller link to the publisher's page. Do not add it to books a guest only recommends.
