@@ -78,6 +78,7 @@ def body(series, gs, q_icon, guest_href):
   <div class="btns"><a class="btn gold" href="teach/Listening_Sheet.pdf" data-track="Listening Sheet|view">Listening Sheet (PDF)</a><a class="btn" href="teach/Listening_Sheet.docx" download data-track="Listening Sheet|download">Listening Sheet (Word)</a></div>
   <p class="alt-plan"><strong>After listening?</strong> Students fill in the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> on a computer or on paper: what surprised them, a job to learn more about and a next step. It\u2019s theirs to keep or share with you.</p>
   <p class="alt-plan"><strong>Only 10 minutes?</strong> The <a href="clip-guide.html">clip guide</a> has one short part of every interview, with a start time and a question to ask.</p>
+  <p class="alt-plan"><strong>Rather read it?</strong> Every Year 1 interview has a full <a href="transcripts.html">transcript</a>.</p>
   <p class="alt-plan"><strong>Only 20 minutes?</strong> Take the Spark quiz, then read one Path Finder and share a result with a partner.</p>
   <p class="alt-plan"><strong>Two weeks or more?</strong> Assign one episode at a time as homework, talk about it in class, and finish with the guide\u2019s final reflection.</p>
 </div></section>

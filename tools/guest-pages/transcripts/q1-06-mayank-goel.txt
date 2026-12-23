@@ -1,0 +1,100 @@
+Paths of Curiosity in an AI World
+Episode Transcript: Dr. Mayank Goel
+
+[Intro]
+
+Welcome to Paths of Curiosity in an AI World, where we explore tomorrow's careers through the lens of AI.
+
+What if your headphones could tell you're about to get sick three days before you feel anything? Dr. Mayank Goel is building wearable sensors that turn everyday devices into health monitors, detecting disease before symptoms even appear.
+
+[Interview]
+
+Acadia [0:34]: Today we're continuing our AI and Healthcare mini-series with a different kind of healthcare innovator: someone who's never treated a patient, but whose work could change how millions of people monitor their health every single day. Dr. Mayank Goel is an assistant professor in the Human-Computer Interaction Institute and the Software and Societal Systems Department at Carnegie Mellon University. His research focuses on creating smarter watches: wearable devices that can continuously monitor your health without you even noticing. His lab has developed earbuds that measure blood pressure, smartwatches that detect medication levels through your skin, and sensors that can catch early signs of illness days before you feel sick. These aren't science fiction prototypes. They're technologies being tested today that could be in your Apple Watch or Fitbit tomorrow. Before joining CMU, Dr. Goel earned his PhD from the University of Washington, where he pioneered new ways to make everyday devices understand our bodies. His work has been recognized with multiple best paper awards and has appeared in top venues like CHI, UbiComp, and MobiCom. Dr. Goel, thank you so much for joining us.
+
+Dr. Goel [1:56]: Yeah, thanks a lot, Acadia, for having me. I'm looking forward to our discussion.
+
+Acadia [2:01]: If your student self could shadow you for a week, what would they see you doing? And what might surprise them the most about building wearable health technology?
+
+Dr. Goel [2:10]: That's a good question. I think they'll see me brainstorming a lot of new ideas with my students and talking to my collaborators. I often say I talk more to doctors at this point than to computer scientists, which is interesting but also weird. So I think that is something they will see, and it's also a bit of a surprising part. But frankly, when you ask what they'll be surprised by most, the first thought that came to my mind, and this is almost funny, is that they'll be surprised at how little coding I do now. Often what happens as a faculty member is that you think of new ideas and brainstorm with your students, but then, frankly, a lot of the implementation is taken up by the students. So I am always in awe of what my students are able to throw together, day after day, week after week.
+
+Acadia [3:08]: So most of your work really is that collaboration between you, your students, and doctors.
+
+Dr. Goel [3:16]: Yes.
+
+Acadia [3:18]: You don't have to be a physician to save lives. What drove you to create technology that does exactly that? And how did that lead you to where you are?
+
+Dr. Goel [3:30]: I won't say that I started with a vision that I had to convert phones, or other consumer devices, into medical devices. I was always interested in extending the capabilities of the technology we have around us to solve problems in interesting ways. As far as I can recall, even in middle school, the projects I used to do were always about doing more with less. Instead of learning something new, what I always wanted to do was take whatever I knew so far and find the best way to use it to solve an interesting problem.
+
+It was with that vision that I went to grad school. My advisors there at the University of Washington were already working on aspects of health, and on helping people in the developing world and other resource-constrained environments. The combination of those three passions, working on health, helping people in need, and doing more with less, meant that I was on this path that I've charted for the last 15 years.
+
+Acadia [4:37]: I love that: doing more with less. Your lab builds earbuds that measure blood pressure from just behind the ear. Can you describe the journey from something that sounds impossible to actually making it work?
+
+Dr. Goel [4:55]: Yeah, it's a good question. Frankly, I won't say it just works even now, because all of these are research prototypes that we test out. Even if it works really, really well, getting to the point where an end user can use it beyond our studies is a really, really high bar, and justifiably so. So there are still some steps we have to take to get there.
+
+I think this also started when I was a grad student at the University of Washington. My advisor came to us and said, "Hey, do you think this is something we can do?" Not on earbuds or anything, but just using the devices we have around us. All of us started brainstorming, and we thought of different ideas. And it's interesting that the three or four students who were thinking about how to solve this problem are now either researchers in big industrial labs or faculty members at big universities in North America, and everyone has their own take on that one problem.
+
+And that's just one example: you have a problem that someone brings to you. My advisor also wasn't the first person to bring it up at that point. He had talked to a doctor who introduced him to this problem. I remember that doctor, because we worked together on another health sensing project, and he said, "If you can give me a 24/7 measure of blood pressure, I am certain we can cure most of the illnesses that humans face." So we knew there was a champion in the field, a practitioner who believed there was value in solving this problem. We didn't have a solution at that point, but we had some interesting ideas, and then we all just ran with that in our own different ways. And yeah, it has been a journey.
+
+Acadia [6:36]: So it's a project you've been expanding on for quite a while.
+
+Dr. Goel [6:42]: Yes. What happens is that sometimes you start with a small idea, and it doesn't work in that moment, but you keep that problem with you because you're excited about it, even though you still don't have a solution. So it doesn't mean I've been working on these things for the last 15 years. A lot of times, you just keep the problem in your back pocket. And when some interesting technical breakthrough or eureka moment happens, either to you or to your collaborators, you bring it back.
+
+Acadia [7:08]: Right. Some students might think, "My smartwatch already tracks heart rate and steps. Isn't that enough?" What could next-generation wearables do that current devices cannot?
+
+Dr. Goel [7:20]: I can think of two high-level things that are missing from smartwatches right now. One: whatever smartwatches measure right now, we frankly don't make good use of it. No one really looks at the heart rate information on their watch, apart from an athlete trying to figure out how many calories they burned during a workout, or things like that. With step count as well, I feel that for the most part, people use it initially to figure out how active they are, and they try to use it for a bit of behavior change. But once they build a mental model of their behavior patterns and how much they're walking, most people stop looking at that number. So I feel like even the things a watch can already measure, we are not using to their potential. So that is one.
+
+Second, I think there's no end to what we can measure on these devices. Whether it's your smartwatch or your smartphone, they are by default designed to mimic the human senses, and humans are able to do so much with their senses. So these sensors can also do a lot. But what I need is different from what you need and what a third person needs. With the advent of modern AI algorithms, and as AI starts writing better and better code, I think we'll start seeing applications that are designed specifically for me: the app on my watch helps me take care of my health the way I and my doctor want.
+
+Acadia [8:58]: So we have all this data, and we're barely scratching the surface. You've mentioned AI a few times. How do you use it to truly add value? And where is it more trend than necessity?
+
+Dr. Goel [9:13]: I'll answer the second part first. Take the example I gave you of blood pressure, where a doctor collaborator came to us and said this is a problem worth solving. Every problem related to health sensing that we work on is a problem that came to us through a practitioner. So we always make sure we're working on things that practitioners, the experts in the field, believe are worth solving, and then we solve them. Actually, in some cases we come up with the idea initially, but before we even build that first version, we go to the doctors and tell them, "This is what we are thinking. Do you think it makes sense for us to do?"
+
+For example, we are right now working with children who have hyperactivity. One of the solutions we wanted to build was using AirPods, smartwatches, and smartphones to identify how the human body is moving. These devices can already count our steps, but my students have built algorithms that go much beyond that and can also see how the body is positioned at any given moment. How am I sitting right now? Am I sitting cross-legged? Am I hunching? What are my hands doing? All of that, with just these devices.
+
+So we had that algorithm, but we had not used it on children. The idea we had was: for children who have hyperactivity, would it make sense to try some of these algorithms that we built for grown-ups on small children, and provide a doctor a window into the child's life? Say their math teacher keeps saying they are inattentive or hyperactive. Can I provide the doctor a window into the child's behavior in that math class and see what is really happening, but without putting in cameras, because I do not want to invade the privacy of everyone involved? So we had that idea, and we took it to collaborators we've been working with for almost a decade at this point. They said, "This is a cool idea," and we started collecting data. We still don't have results, but I'm telling you that as an example of how these things take shape.
+
+Acadia [11:22]: Too true. As someone who is not a physician, how do you know what kinds of problems you should actually be focusing on?
+
+Dr. Goel [11:34]: Acadia, there's no one answer. A lot of it is organic, and a lot of it is based on brainstorming with your colleagues. When I talk to my doctor collaborators, they introduce us to new ideas and tell us things, and again, we keep those ideas at the back of our minds. You read research papers, you read articles, and one of the main things we do, frankly, is connect the dots.
+
+Acadia [11:57]: When a project doesn't work, what is usually the biggest challenge? The sensors, the algorithms, the users, something else?
+
+Dr. Goel [12:08]: Usually the biggest challenge is the sensors, or the data we need to collect. Sometimes the problem is hard enough that you need data from lots and lots of people, and that is not easy to do. For example, a lot of advances in machine learning are built on data sets that communities have collected together. That's really hard to do when you're working on health sensing or medicine-related projects, because the data is inherently private. So you'll see research labs across the world working on very similar problems, but very little data gets shared between them. That frankly ends up being a huge problem.
+
+Acadia [12:50]: That privacy piece is something I wouldn't have expected to be such a bottleneck. For students who want to build health wearables, what should they actually be learning right now? What skills do you wish more students came in with?
+
+Dr. Goel [13:06]: I think this is an answer the NVIDIA CEO gave a couple of months ago, but frankly, it's the answer I'll give as well: physics. I would love it if students spent more time learning physics, and maybe even chemistry and biology. I was not great at chemistry and biology, so I can relate less to those. But basic sciences are definitely the most important thing, because those are the things that don't change; those are the principles of our being here. A lot of the sensing we do is about making the connection between two physical modalities. If you know that two things are related because of what you learned in high school, that gives you the confidence that with enough data, and with enough processing of that data with machine learning, you'll be able to find a relationship between those two things.
+
+Acadia [13:55]: So it's really about understanding the fundamentals, not just chasing the latest tools. For a student listening who wants to build health technology as an engineer, what can they do now? And what should they focus on over the next year or two?
+
+Dr. Goel [14:12]: I think it's very important to keep up to date with modern advances in technology. I've hinted at the use of AI a few times already on the podcast, and I think the world is moving at breakneck speed. Being exactly at the forefront of it is just really tiring; I don't think any human can do that at this point. But in our own ways, we need to stay abreast of some of the advances, so that we know what others are working on. Ultimately, the world is built by standing on the shoulders of giants, so I think we just need to keep doing that.
+
+Acadia [14:47]: Keeping up without burning out is its own skill, honestly. Technology is evolving so fast. Over the next 10 to 20 years, what do you think will change most about wearable health technology? And what new opportunities might it create?
+
+Dr. Goel [15:05]: As I mentioned earlier, I think we will start building solutions tailored to individuals. Right now, we measure the things big corporations are able to build systems for, and what doctors believe we need right now. But the challenge is that doctors are also trained on the data we had 15 years ago. Building a mental model of what we can measure right now is not easy. We can already measure blood pressure 24/7. We can measure breathing 24/7, for however long someone sleeps, the whole time; heart rate; all these things. How is that data useful? What does it mean for the standard of care? Those are still unanswered questions.
+
+So I think as we answer these, and as we figure out the right use of these systems, we'll realize that all of our needs are slightly different. Companies like Apple, Google, Samsung, and Microsoft are not necessarily going to build solutions for one person; they'll build solutions that help billions of people. But for that one person, I think that's where the modern advances will end up proving much more useful.
+
+Acadia [16:10]: Solutions built for one person. That's a future most people haven't even imagined yet. If you could go back and talk to yourself as a student, what is one piece of advice you would give?
+
+Dr. Goel [16:25]: That's a good question. I actually don't have a good answer, apart from saying: build bridges. One of the things I said earlier is that I always challenged myself to do more with less. I feel I might have overdone that a bit. One message I would give myself is: build more bridges, learn more from others, and then see that when you do that, you are able to amplify the kind of impact you can have and the kind of solutions you can build. That's something I learned more in grad school, and after coming to CMU. Ideally, I would have liked to learn it slightly sooner.
+
+Acadia [17:00]: Build more bridges. I think every student needs to hear that. What is the best career advice you ever got?
+
+Dr. Goel [17:09]: Keep learning. And if people don't believe in your idea right now, keep trying. At some point, you'll be able to convince others of the value of your idea. And on a similar note, one more thing that comes to mind is something my advisor told me: if you ask someone and they say no, go ask someone else.
+
+Acadia [17:28]: So simple, but so hard to actually live by. Is there any project you have in mind right now that people might think is impossible, but that you strongly believe in anyway?
+
+Dr. Goel [17:42]: I think building a custom medical device for each human, one that the person is able to build by themselves, is something people don't believe in right now. For example, a lot of people say that AI will take a lot of the jobs humans do. There are reasons to believe that might happen, but I think one thing we're forgetting is that we will also have automated ways for everyone's problems to get solved at an individual level. So I think solutions that work for n equals one, not only in the digital world but also in the physical world, are the future I'm excited about. But I think not everyone is convinced of that yet.
+
+Acadia [18:26]: Finally, are there any books or podcasts you'd recommend to students who want to dive deeper into this space right now?
+
+Dr. Goel [18:36]: I think podcasts like yours. Listening to young folks, young readers, and young content creators is very, very important. I was recently listening to a podcast or interview with Barack Obama, where he said that a lot of the world's problems are because older people refuse to leave, or something like that; I'm paraphrasing him. I think we need to do the opposite of that. We need to learn from the younger generation, from younger people, because that is the best way of keeping up with the latest knowledge and trends.
+
+Acadia [19:10]: Dr. Goel, thank you so much for showing us what it looks like to engineer the future of health monitoring.
+
+[Outro]
+
+For students listening, remember: the goal isn't to find that one perfect major. It's to build skills at the intersection of your interests, whether that's engineering and health, AI and design, or hardware and human behavior. If today's conversation sparked your curiosity, explore the other episodes in our AI and Healthcare mini-series, from emergency room physicians using AI to save lives to pediatric informaticists designing AI for children. And to help you visualize how these careers are evolving, check out the AI and Healthcare Future Jobs map and resources linked in the show notes.
+
+This has been Paths of Curiosity in an AI World, exploring tomorrow's careers through the lens of AI. Until then, stay curious.

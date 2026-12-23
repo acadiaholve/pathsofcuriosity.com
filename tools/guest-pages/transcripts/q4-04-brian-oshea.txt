@@ -1,0 +1,130 @@
+Paths of Curiosity in an AI World
+Episode Transcript: Dr. Brian O'Shea
+
+[Intro]
+
+Welcome to Paths of Curiosity in an AI World, where we explore tomorrow's careers through the lens of AI.
+
+No one can watch a single galaxy form from start to finish. It takes a billion years. Dr. Brian O'Shea watches it happen inside a supercomputer, then compares it to what telescopes see. Let's get curious.
+
+[Interview]
+
+Acadia [0:35]: Dr. Brian O'Shea is a professor at Michigan State University with a joint appointment in computational mathematics, science and engineering; physics and astronomy; and the Facility for Rare Isotope Beams (FRIB). He is a computational astrophysicist who uses supercomputers to simulate how the stars of galaxies and galaxy clusters form, and he is the co-author of several open-source tools used to simulate astrophysical environments and plasma physics. He also directs the university's Institute for Cyber-Enabled Research (ICER). He earned his PhD in physics from the University of Illinois in 2005, worked as a postdoctoral fellow at Los Alamos National Laboratory, and was elected a fellow of the American Physical Society in 2016. Dr. O'Shea, thank you so much for joining us today.
+
+Dr. O'Shea [1:39]: My pleasure. Thanks for having me.
+
+Acadia [1:42]: You build universes inside a supercomputer. For someone new to this, what does it mean to simulate a universe?
+
+Dr. O'Shea [1:51]: Sure. When we do computational structure formation, or computational cosmology, we're taking mathematical models of how the universe evolves on very large scales. We start from a time shortly after the Big Bang and integrate forward in time. We take our sets of differential equations and integrate them forward using initial conditions that we get from analytic theory and a lot of observations of the universe. Then we simulate how populations of galaxies, and cosmological structure overall, evolve until we get to a time in the universe that's observable from Earth.
+
+Acadia [2:39]: I can't wait to dive into that. But first, how would you describe what you do today to your student self?
+
+Dr. O'Shea [2:47]: Oh, sure. On the research side, I would say that I'm using supercomputers and all of the math I learned as a student to understand how the world works, and in particular to understand how fluids and plasmas behave and how that impacts the universe.
+
+Acadia [3:08]: Could you walk us through your path and how an engineering physics degree led you to building universes inside a computer?
+
+Dr. O'Shea [3:16]: Sure. I actually started college as an electrical engineer, and I really enjoyed that. But I happened to take a physics class at the University of Illinois, where I was an undergraduate, with a professor I really, really loved. His name was Mats Selen, and he was incredibly inspiring. So I moved from electrical engineering into engineering physics, which is about halfway between an electrical engineering degree and a physics degree.
+
+While I was an undergraduate, I got involved in a research experience at the National Center for Supercomputing Applications, which is a big supercomputing center at the University of Illinois. I had taken some programming classes, and I went to a talk by a professor who was doing something I thought was really neat. After the talk, I went and talked to that professor and said I'd be happy to work for them, happy to do it for free. I ended up doing research with that professor for a couple of years as an undergraduate, and it was the coolest thing I had ever done. I was simulating how galaxies and the cosmic web worked, and I thought it was really fun. The math, physics, and programming I was learning in engineering physics prepared me really well for that.
+
+Acadia [4:40]: When you simulate these models, no computer can track every star in the universe. How do you decide what to include?
+
+Dr. O'Shea [4:48]: Sure. When you simulate any physical phenomenon, it's almost always impossible to include absolutely everything. If you were going to do it down to the atomic level, it would be virtually impossible, and galaxies and the universe are enormous, so you definitely can't do that. What you have to do is figure out what physics is important and what you can either ignore or approximate.
+
+In the simulations we do, we know the universe is expanding. We know what the initial conditions look like from the Big Bang based on a ton of observations, and we have the mathematics that describes how matter behaves in an expanding universe, which we solve. That includes the properties of dark matter. We don't know what dark matter is, but we know how it evolves. Then we have to study how the baryons in the universe behave. That's all the stuff on the periodic table, so hydrogen on up. You treat that as a fluid. You actually use the same equations you would use to model coffee in a cup or the water in the ocean, though in an expanding universe. Then you add some additional physics, because what you're really modeling is a plasma, so you have to include how radiation behaves, magnetic fields, and things like that. But when it gets to smaller-scale things like molecular clouds and stars, you have to approximate those at some level.
+
+Acadia [6:33]: How do you check that a simulated universe matches the real one?
+
+Dr. O'Shea [6:39]: That's a great question. We have tons of wonderful observations to compare to. There are a lot of observations from telescopes like the Hubble Space Telescope and the James Webb Space Telescope, and from a lot of ground-based telescopes that look in optical wavelengths, so what our eyes see, as well as infrared and radio wavelengths. So you're comparing to observations from all these different kinds of telescopes.
+
+In some of those observations, you're using one or more telescopes to look at specific galaxies in tremendous detail. When I'm comparing simulated galaxies to very well-observed galaxies, I'm trying to match all of the properties of one galaxy simultaneously. That could be things like the stellar populations, the interstellar medium, and what's technically called morphology, which is essentially how the galaxies look when you view them in a particular wavelength.
+
+In many ways, it's much more useful to look at populations of galaxies, because a population captures what galaxies look like as a whole. Any one galaxy, from the Big Bang to the present day, has grown by what's called hierarchical structure formation. Little galaxies form first and merge into bigger galaxies, and those merge and merge, and they grow and grow. Then you end up with galaxies like the Milky Way and all of the satellite galaxies around it. So the most statistically useful thing to do is find lots of galaxies that have been sampled in a way you can understand statistically, and then compare that to simulations. It's relatively easy to match the behavior of one galaxy, but matching a simulated population of galaxies to an observed population is much more challenging. So if you manage to do that, it gives you a lot more confidence that you're doing things correctly.
+
+Acadia [9:01]: How did Enzo, your simulation program, become something scientists around the world use?
+
+Dr. O'Shea [9:09]: Sure. Enzo is a code that I wrote as part of my research group when I was a graduate student. A whole bunch of people contributed to it, so I can't take credit for it. The primary author was Greg Bryan, who is now a professor at Columbia University. What we did was release it as open-source software. When it comes to cosmology and structure formation, so galaxy formation, it's not the kind of software people are necessarily interested in paying for, because the people using it are professors or graduate students funded by their universities and by research grants.
+
+We believe that when you produce software and make it open source, the benefit is that people can look at what you did, understand it, and replicate the results you've produced, and that improves confidence in the science you've done. They can also make their own modifications to your software so it can do the things they want. In terms of giving it away to people to use, partly it was because it takes a lot of time to write these things, and it's a very difficult process to write this kind of scientific software and validate it to make sure it's behaving correctly. We wanted to give it to the community so other people didn't have to go through that very labor-intensive process too. But we also wanted people to have confidence in the scientific results we produced. In astrophysics, a lot of people release their software as open source and hope it turns into a community resource. We were very fortunate that when we wrote and shared that software, people found it really useful, and they continue to use it to this day.
+
+Acadia [11:15]: You run a supercomputing center for a university. What are researchers asking you to do now because of AI?
+
+Dr. O'Shea [11:24]: Oh boy. There are a few different kinds of AI we can talk about, because artificial intelligence is a generic term that covers a lot of different technology. One of the techniques is deep learning, or deep neural networks. People use that for all sorts of things involving textual information, numerical information, and images. Processing image data, whether it's of galaxies or animals or something else, is a very, very popular use. So people want the capability to work with that.
+
+More recently, there are the large language models, which use a technology under the hood called a transformer, and that has risen much more rapidly. People are using large language models to do all sorts of really interesting things, including agentic AI, where they're trying to develop essentially independent software agents to do research tasks for them. Generally, people want us to install lots of large language models and agentic AI tools at the supercomputing center and provide them with the computing resources for that. And because so many big companies, like OpenAI and Anthropic, are also buying that hardware, it's actually a very challenging endeavor to make available the resources everybody needs.
+
+Acadia [13:09]: Which parts of your research would you let AI do on its own, and which would you never?
+
+Dr. O'Shea [13:22]: At this point in time, I would not let AI do anything on its own without supervision. To be precise here, I think you're talking about agentic AI, right?
+
+Acadia [13:35]: Yeah.
+
+Dr. O'Shea [13:36]: Sure. Let's talk about coding for a second. In my experience so far with the kinds of software development we do, software agents are pretty good at writing code, but they're not great at it. We've done quite a bit of work inside my research group using those tools, and we've found that we have to give very clear directions, provide a lot of constraints for the agents, and then do a tremendous amount of testing to have confidence in the results. The software that's written is not the kind of software that humans, like the PhD students and postdoctoral researchers who do most of that work in my research group, would write, or at least not in the style we would write it. It turns out to be fairly labor-intensive to monitor what the agents are doing and make sure they're doing it correctly. So it has been a net positive in terms of productivity, but you have to be really, really careful.
+
+Other things I would let AI agents do include automating parts of setting up simulations, like generating initial conditions, and actually running and monitoring simulations, as well as doing some analysis under very close supervision. But things I would never let AI do are formulate actual research questions and interpret results. That's the crucial part of the research process. Thus far, none of the large language models I've interacted with can do anything approaching what a research scientist can do in figuring out what the interesting and important questions are, and then deciding that you've actually answered them conclusively.
+
+Acadia [16:00]: In 10 to 20 years, what will someone doing your job likely be doing differently because of AI?
+
+Dr. O'Shea [16:11]: It's so hard to know what this is going to look like that far out. When I look at where the field was a year and a half or two years ago and compare it to right now, the speed with which agentic AI and large language model capabilities have advanced is astonishing. I've been a professor for almost 20 years, and I've never seen a piece of technology evolve this rapidly. I think that's a sentiment my colleagues who are paying attention to this tend to share.
+
+Most technologies go through a phase where their capabilities grow rapidly, and then they taper off. You find the natural limit of that technology's capabilities. So the question with large language models and agentic AI is when we'll reach the limits of what they're capable of, and we don't know yet. You almost never know. It's hard to predict that kind of thing. Historically, at least with technology, you only figure it out in retrospect.
+
+From a purely algorithmic standpoint, these tools use the information they can find on the internet, and you build on top of that. I do think we're reaching the limits of what the current models can do based on training on the data that's available now. But a tremendous amount of refinement might be possible just by engineering them to address the problems I was already talking about: making them more robust, making them hallucinate less when answering questions, and requiring them to back up answers with more factual data, as opposed to just giving you an answer when you ask a question. Those are engineering questions, not fundamental algorithmic questions.
+
+So in 10 or 20 years, with the technology we currently have, let's say it tapers off in terms of improvements and becomes something like the iPhone. The first couple of generations were a tremendous leap beyond what was there before, and over time they've gotten steadily nicer, but, despite what Apple's marketing hype would say, not revolutionary, just better over time. Assume that's the case, and that we don't achieve artificial general intelligence and these things don't take over the world. Who knows? It's unknowable what would happen in that circumstance, and quite frankly, I don't think it's likely.
+
+But let's just say there's a general improvement from now. Then what I could envision is using these tools to accelerate the research we do by making it easier to synthesize information: taking information from the research literature, sifting through it, and giving us what we need to know more efficiently. There's an ever-growing amount of literature out there, like journal articles, so keeping on top of it is hard. I think accelerating the writing of code would also be fantastic. You're never going to replace the human expertise of knowing what we need, and the mathematical algorithms themselves. Well, I shouldn't say never. It seems relatively unlikely that that's going to be completely replaced by AI.
+
+But accelerating how we write code matters, because when you're doing something like theoretical physics, supercomputers are your primary tool. What we spend most of our time doing in the present day is writing and debugging software, making sure it's validated against the problems you care about, and making sure it's producing correct answers. So that's the obvious place for agentic AI to help out. I would love to see, in a decade, that I could essentially describe in English what I need in terms of software, and the computer would write it, test it, and make sure it behaves correctly. Then I or my grad students could essentially tell it to run the simulations, and we could spend our time thinking about the science part of it, thinking about galaxies and plasma physics and fluid dynamics and stars and all that good stuff, as opposed to spending most of our time trying to understand bugs in our software. That's my hope. We'll see.
+
+Acadia [21:58]: So, in regards to coding: now that AI can code, even though you say it's messy, what would you tell a student about learning to program?
+
+Dr. O'Shea [22:09]: I think learning to program is absolutely essential, for a couple of reasons. One is that if you're going to work in this field, you have to have some understanding of what the computer is doing. The basic skills of programming are in many ways like the basic skills of mathematics. I have a calculator. I don't calculate compound interest by hand. I have spreadsheets and all these tools for doing arithmetic. I can write down and solve differential equations by hand, but I use MATLAB or Mathematica when I need to do something complicated, because it accelerates the work. But I also need to have intuition about how these things work. Learning to program, regardless of what programming language you use, is a way to develop that intuition, and it's the only way to understand how computers work.
+
+I have seen a lot of software written by people who are not programmers and don't really understand what computers can and can't do. Fundamentally, what happens is that the AI agent writes something that seems superficially plausible for a little while, but you don't know how to extend it, or what to do when it produces the wrong results or doesn't work at all. You, as the human being telling the agent what to do, have no intellectual tools for managing that. It just doesn't work, and you don't know why, and you don't know how to fix it. So it's really important to know how to program, so that when the tools don't work correctly, you have some idea of why.
+
+Acadia [24:14]: So AI will speed up the process of coding, but it doesn't replace the need to know how.
+
+Dr. O'Shea [24:22]: I think that's fair. Specifically, if you're using these tools to do research, you need to understand what your tools are doing, because the limitations of your tools fundamentally inform the limitations of what you can and can't know. In other words, if I'm trying to understand something about galaxies, I need to understand what my galaxy simulation code is and isn't capable of, so that when I see results from it, I have some intuition for which parts I can trust and which parts I can't. Then, when I communicate that to other scientists, I need to be able to say those things with some confidence. That might not be true if I weren't doing research, but it absolutely is if you want to be a scientist. You have to understand what the tools are doing, and that's true of physical tools as well as software.
+
+Acadia [25:25]: Yeah, and you still need to be able to interpret your results.
+
+Dr. O'Shea [25:28]: That's right, exactly.
+
+Acadia [25:31]: So, what is one concrete thing a student can do in the next year to move toward this kind of work?
+
+Dr. O'Shea [25:38]: Oh boy. When you say student, what grade level are you thinking? High school, college?
+
+Acadia [25:52]: High school to early college.
+
+Dr. O'Shea [25:54]: Right. If you're interested in doing theoretical physics research, whether that's theoretical astrophysics, which I do, or any other kind of theoretical physics, getting as much math, physics, and programming into your brain as you possibly can is, I think, the most important thing to do at that stage. Everything we do is built on a foundation of physics, and physics depends on calculus, differential equations, linear algebra, and statistics. Those things are all very, very important. If you're in high school, getting to the point where you can take AP-level calculus is a great thing to aim for, along with taking a programming class, whether through your high school or online through something like Coursera. Those are the really important things to move forward.
+
+If you're early in your undergraduate degree, carry on with those things and take astronomy and astrophysics classes, specifically for astrophysics. Getting involved in undergraduate research is also really, really important. Whether you're doing research individually with a professor, or at a university that offers cohort-based research courses where you and a few other people work on a project together, those are really important experiences. They make you synthesize a lot of different things you've learned and apply them to a problem that doesn't have an answer yet.
+
+That's fundamentally the difference between classroom work and research. For anything you do in a physics class, you know what the answer is. For anything you're doing in research, it's fundamentally unknown. Working on something where the answer is fundamentally unknown requires not just a synthesis of skills, but also additional skills on top of that, which you have to develop to manage how you approach answering something no one knows the answer to yet. So I cannot emphasize enough how important it is, especially early in college, to get involved in research.
+
+Acadia [28:36]: What is something your work has required that most people would never guess?
+
+Dr. O'Shea [28:46]: As a physicist, I do a shocking amount of writing. This is something I think surprises many students in physics, and many PhD students in STEM in general. I've always loved to write. I write journal articles, which people read, and that's how we communicate science. But I also write a lot of grant proposals and other kinds of documents that are read by my peers, other scientists. It's persuasive writing and technical writing, and it's a very important skill.
+
+In general, presentation skills are incredibly important too: learning to give an effective talk, thinking about your audience and what they're looking for, and communicating your results at the level your audience is at. Both written and oral communication around science are things people typically don't get a lot of practice in, and they're so, so crucial to success in our field, because science is fundamentally a social endeavor. If you're not directly collaborating with somebody, you're building on work other people have done, and then you're communicating your work back to other people so they can in turn build on what you're doing. Being able to do that effectively is so crucial. That's definitely something that has surprised my graduate students in the past, how important those skills are.
+
+Acadia [30:44]: It's not just math.
+
+Dr. O'Shea [30:46]: Right, not just math. Many of us get into it because we like the math and the physics, and then it's like, "Oh, actually, at some level, this is a public speaking career," or a writing career.
+
+Acadia [30:59]: Finally, what books, podcasts, or other media would you recommend for a student who wants to learn more?
+
+Dr. O'Shea [31:07]: Sure. In astronomy and astrophysics, there are a ton of wonderful public resources. The classics are things like Carl Sagan. The science he was writing about is pretty outdated, because it was all in the '70s, '80s, and '90s, but the way he thinks about science is incredibly relevant. More recently, Brian Greene has written some really good popular books. There are just a ton of really good popular books about science, and those are good things to read just to understand what's out there.
+
+Other than that, a lot of active researchers working in astronomy and astrophysics write about it. There are blogs, and a lot of people post on Bluesky or have YouTube channels. I'm honestly struggling to think of specific things, because I don't consume a lot of public media about my field, since it's what I work in, so I'm not the intended audience. But it's honestly very easy to find. I would say go to YouTube and find people who are popular for talking about science, or TikTok. A lot of people also write blog posts or contribute to online magazines, and websites like space.com or astronomy.com have a lot of really good writing. I'm being kind of vague, but there are just so many different people in astronomy and astrophysics who write about these things.
+
+In terms of AI, a lot of the most thoughtful writing about it is on Substack. Depending on exactly what you're interested in, whether it's the technology behind it or its cultural impact, you can find most of that on Substack.
+
+Acadia [33:36]: Once again, we're back to being able to articulate science. Well, thank you so much for joining us today.
+
+Dr. O'Shea [33:44]: It was my pleasure. Thank you for having me.
+
+[Outro]
+
+This has been Paths of Curiosity in an AI World, exploring careers through the lens of AI. Until then, stay curious.
