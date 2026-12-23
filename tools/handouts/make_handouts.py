@@ -67,9 +67,9 @@ def counselor():
 <p class="sub">A free student podcast where 24 experts explain how AI is changing their jobs, with a quiz, a career map and a Path Finder for every guest.</p>
 <h2>In a one-on-one</h2>
 <ol class="plan">
-<li><strong>3 minutes. Find a spark.</strong> The student takes the five-minute \u201cWhat\u2019s Your Spark?\u201d quiz for one series on a phone or laptop. The result names the guests to hear first.</li>
-<li><strong>5 minutes. Open the career map.</strong> Look at the series\u2019 Career Landscape Map together and pick one job that sounds interesting. Each job shows the guest who does it.</li>
-<li><strong>5 minutes. Read the Path Finder.</strong> Open that guest\u2019s page and read their path from college to today. Ask which turn surprised them.</li>
+<li><strong>5 minutes. Find a spark.</strong> The student takes the five-minute \u201cWhat\u2019s Your Spark?\u201d quiz for one series on a phone or laptop. The result names the guests to hear first.</li>
+<li><strong>5 minutes. Open the career map.</strong> Look at the series\u2019 Career Landscape Map together and pick one job that sounds interesting. Numbered dots show which guests connect to each job.</li>
+<li><strong>3 minutes. Read the Path Finder.</strong> Open that guest\u2019s page and read their path from college to today. Ask which turn surprised them.</li>
 <li><strong>2 minutes. Check the facts and set a next step.</strong> The career facts list links each job to My Next Move (U.S. Department of Labor) for pay, education and job outlook. The student listens to one episode before your next meeting.</li>
 </ol>
 <h2>Careers and guests by series</h2>
@@ -77,7 +77,7 @@ def counselor():
 <h2>Questions that open things up</h2>
 <p>What part of this person\u2019s day would you enjoy, and what would you skip? \u00b7 Which class you\u2019re taking now shows up in their path? \u00b7 What would you ask this guest if you could?</p>
 <div class="qrrow">{qr("https://pathsofcuriosity.com/start-here.html?src=counselor")}<div><p><strong>Scan for the student Start here page:</strong> quizzes, guests, the Guest Bookshelf and career facts.<br/>pathsofcuriosity.com/start-here.html</p><p>Class guides and handouts: pathsofcuriosity.com/teach-this.html</p></div></div>
-<p class="foot">\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia &amp; Alora Holve \u00b7 Free to share and adapt for non-commercial use (CC BY-NC-SA 4.0)</p>'''
+<p class="foot">\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia &amp; Alora Holve \u00b7 Free to share and adapt for non-commercial use (CC BY-NC-SA 4.0) \u00b7 pathsofcuriosity@gmail.com</p>'''
     return page("Counselor guide: a 15-minute career conversation", body)
 
 (OUT / "press_release.html").write_text(release(), encoding="utf-8")
