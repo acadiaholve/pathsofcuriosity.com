@@ -10,7 +10,7 @@ SERIES = {
  1: {"title": "Mind, Body & Living Systems", "sub": "People, Data & Decisions", "short": "Mind & Body",
      "desc": "Six healthcare leaders on what it means to practice medicine, research and policy when AI is in the room.",
      "topic": "mind-body-living-systems", "areas": "Health, biology, environment, cognitive science", "status": "Complete",
-     "family": "Two Q1 guests, Erin Holve and Chris Longhurst, are our aunt and uncle. We invited them because they lead their fields. Every other guest came through outreach.",
+     "family": "Erin Holve and Chris Longhurst are our aunt and uncle. Every other guest came through outreach.",
      "res": [("Career Landscape Map", "Q1%20Resources/Career_Landscape_Map_-_AI_in_Healthcare%20(1).html", "Career Landscape Map"),
              ("What\u2019s Your Spark? quiz", "Q1%20Resources/whats_your_spark_quiz.html", "Whats Your Spark"),
              ("Teach This educator guide (PDF)", "Q1%20Resources/Q1_Educator_Guide.pdf", "Teach This"),
