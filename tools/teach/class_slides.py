@@ -25,7 +25,7 @@ ABOUT = {k: t[0].upper() + t[1:] for _, items in SUBJECTS for k, t in items}
 CLIPS = {(c["q"], c["ep"]): c for c in clips()}
 WRITE = ["What surprised me", "What I\u2019m still wondering", "One career that now seems more interesting"]
 STEPS = ["Pick one guest and ask the \u201cBefore you listen\u201d question. Students write a quick guess.",
-         "Play the clip. Each one is about 4 to 7 minutes.",
+         f"Play the clip. Each one is about {min(map(minutes, CLIPS.values()))} to {max(map(minutes, CLIPS.values()))} minutes.",
          "Talk about the \u201cAfter the clip\u201d question, first in pairs, then together.",
          "Finish with the five-minute writing slide."]
 LEGAL = ["\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia & Alora Holve \u00b7 pathsofcuriosity@gmail.com",
