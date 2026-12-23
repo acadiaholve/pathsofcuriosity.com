@@ -256,6 +256,12 @@
     line-height: 1.3;
   }
 
+
+  /* Guest numbers link to guest pages (Dec 23) */
+  a.guest-pill { text-decoration: none; }
+  a.guest-pill:hover .pill-name, a.guest-pill:focus-visible .pill-name { text-decoration: underline; }
+  a.guest-tag { text-decoration: none; cursor: pointer; }
+  a.guest-tag:hover { box-shadow: 0 0 0 2px #e8f0fa; }
   .guest-tags {
     display: flex;
     gap: 4px;
@@ -643,12 +649,12 @@
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
       <div>
-        <span class="guest-pill"><span class="guest-dot">1</span>Daniel Whiteson · UC Irvine</span>
-        <span class="guest-pill"><span class="guest-dot">2</span>Artemis Spyrou · Michigan State / FRIB</span>
-        <span class="guest-pill"><span class="guest-dot">3</span>Michael Zevin · Adler Planetarium</span>
-        <span class="guest-pill"><span class="guest-dot">4</span>Brian O’Shea · Michigan State</span>
-        <span class="guest-pill"><span class="guest-dot">5</span>Noah Kurinsky · SLAC</span>
-        <span class="guest-pill"><span class="guest-dot">6</span>Shohini Ghose · Wilfrid Laurier</span>
+        <a class="guest-pill" href="../guests/daniel-whiteson.html"><span class="guest-dot" aria-hidden="true">1</span><span class="pill-name">Daniel Whiteson · UC Irvine</span></a>
+        <a class="guest-pill" href="../guests/artemis-spyrou.html"><span class="guest-dot" aria-hidden="true">2</span><span class="pill-name">Artemis Spyrou · Michigan State / FRIB</span></a>
+        <a class="guest-pill" href="../guests/michael-zevin.html"><span class="guest-dot" aria-hidden="true">3</span><span class="pill-name">Michael Zevin · Adler Planetarium</span></a>
+        <a class="guest-pill" href="../guests/brian-oshea.html"><span class="guest-dot" aria-hidden="true">4</span><span class="pill-name">Brian O’Shea · Michigan State</span></a>
+        <a class="guest-pill" href="../guests/noah-kurinsky.html"><span class="guest-dot" aria-hidden="true">5</span><span class="pill-name">Noah Kurinsky · SLAC</span></a>
+        <a class="guest-pill" href="../guests/shohini-ghose.html"><span class="guest-dot" aria-hidden="true">6</span><span class="pill-name">Shohini Ghose · Wilfrid Laurier</span></a>
       </div>
     </div>
   </div>
@@ -670,7 +676,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Experimental Particle Physicist</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Daniel Whiteson: searching for new particles with the ATLAS experiment at CERN">1</div>
+            <a class="guest-tag" href="../guests/daniel-whiteson.html" title="Daniel Whiteson: searching for new particles with the ATLAS experiment at CERN" aria-label="Guest 1, Daniel Whiteson: searching for new particles with the ATLAS experiment at CERN">1</a>
           </div>
           </div>
           <div class="role-desc">Works on giant collider experiments, searching billions of collisions for signs of new particles or dark matter, and cross-checks every "discovery" until it either holds up or falls apart.</div>
@@ -684,7 +690,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Nuclear Astrophysicist</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Artemis Spyrou: recreating the nuclear reactions inside stars at FRIB">2</div>
+            <a class="guest-tag" href="../guests/artemis-spyrou.html" title="Artemis Spyrou: recreating the nuclear reactions inside stars at FRIB" aria-label="Guest 2, Artemis Spyrou: recreating the nuclear reactions inside stars at FRIB">2</a>
           </div>
           </div>
           <div class="role-desc">Makes short-lived nuclei with particle accelerators to learn how stars and stellar explosions forged the elements, from the iron in your blood to the gold in a ring.</div>
@@ -711,7 +717,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Gravitational-Wave Astronomer</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Michael Zevin: what colliding black holes reveal about how massive stars live and die">3</div>
+            <a class="guest-tag" href="../guests/michael-zevin.html" title="Michael Zevin: what colliding black holes reveal about how massive stars live and die" aria-label="Guest 3, Michael Zevin: what colliding black holes reveal about how massive stars live and die">3</a>
           </div>
           </div>
           <div class="role-desc">Uses ripples in spacetime, picked up by detectors like LIGO, to learn how black holes and neutron stars form, and separates real signals from the noise of wind, traffic, and earthquakes.</div>
@@ -725,7 +731,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Planetarium &amp; Museum Scientist</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Michael Zevin: astronomer at the Adler Planetarium and former science educator">3</div>
+            <a class="guest-tag" href="../guests/michael-zevin.html" title="Michael Zevin: astronomer at the Adler Planetarium and former science educator" aria-label="Guest 3, Michael Zevin: astronomer at the Adler Planetarium and former science educator">3</a>
           </div>
           </div>
           <div class="role-desc">Does research and shares it with the public at the same time, building exhibits, shows, and programs that let visitors take part in real science.</div>
@@ -752,7 +758,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Computational Astrophysicist</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Brian O’Shea: simulating how galaxies form over billions of years">4</div>
+            <a class="guest-tag" href="../guests/brian-oshea.html" title="Brian O’Shea: simulating how galaxies form over billions of years" aria-label="Guest 4, Brian O’Shea: simulating how galaxies form over billions of years">4</a>
           </div>
           </div>
           <div class="role-desc">Builds simulated universes that start just after the Big Bang and run forward billions of years, then checks whether the galaxies they grow match what telescopes actually see.</div>
@@ -766,7 +772,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Research Computing &amp; Supercomputing Engineer</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Brian O’Shea: directs MSU’s Institute for Cyber-Enabled Research">4</div>
+            <a class="guest-tag" href="../guests/brian-oshea.html" title="Brian O’Shea: directs MSU’s Institute for Cyber-Enabled Research" aria-label="Guest 4, Brian O’Shea: directs MSU’s Institute for Cyber-Enabled Research">4</a>
           </div>
           </div>
           <div class="role-desc">Runs the supercomputers and GPU clusters that scientists depend on, helping researchers scale up their code as AI changes what they ask these machines to do.</div>
@@ -793,7 +799,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Quantum Sensor &amp; Detector Physicist</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Noah Kurinsky: turning qubits into dark matter detectors at SLAC">5</div>
+            <a class="guest-tag" href="../guests/noah-kurinsky.html" title="Noah Kurinsky: turning qubits into dark matter detectors at SLAC" aria-label="Guest 5, Noah Kurinsky: turning qubits into dark matter detectors at SLAC">5</a>
           </div>
           </div>
           <div class="role-desc">Designs ultra-sensitive instruments, including ones built from quantum computer chips, to catch things nothing else can, like a possible particle of dark matter.</div>
@@ -807,7 +813,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Quantum Information Scientist</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Shohini Ghose: how quantum laws could power new computing and communication">6</div>
+            <a class="guest-tag" href="../guests/shohini-ghose.html" title="Shohini Ghose: how quantum laws could power new computing and communication" aria-label="Guest 6, Shohini Ghose: how quantum laws could power new computing and communication">6</a>
           </div>
           </div>
           <div class="role-desc">Works out how the rules of quantum physics, such as a particle being in more than one state at once, can be used for new kinds of computing, secure communication, and sensing.</div>
@@ -836,8 +842,8 @@
         <div class="role-header">
           <div class="role-name" role="heading" aria-level="3">Detector &amp; Accelerator Engineer</div>
           <div class="guest-tags">
-          <div class="guest-tag" title="Artemis Spyrou: experiments at the Facility for Rare Isotope Beams">2</div>
-          <div class="guest-tag" title="Noah Kurinsky: building quantum sensors">5</div>
+          <a class="guest-tag" href="../guests/artemis-spyrou.html" title="Artemis Spyrou: experiments at the Facility for Rare Isotope Beams" aria-label="Guest 2, Artemis Spyrou: experiments at the Facility for Rare Isotope Beams">2</a>
+          <a class="guest-tag" href="../guests/noah-kurinsky.html" title="Noah Kurinsky: building quantum sensors" aria-label="Guest 5, Noah Kurinsky: building quantum sensors">5</a>
         </div>
         </div>
         <div class="role-desc">Designs and keeps running the machines of big science: accelerators, magnets, cryogenics, electronics, and detectors that must work for years at extreme precision.</div>
@@ -851,9 +857,9 @@
         <div class="role-header">
           <div class="role-name" role="heading" aria-level="3">Scientific Machine Learning Engineer</div>
           <div class="guest-tags">
-          <div class="guest-tag" title="Daniel Whiteson: machine learning on collider data">1</div>
-          <div class="guest-tag" title="Michael Zevin: Gravity Spy pairs machine learning with volunteers">3</div>
-          <div class="guest-tag" title="Noah Kurinsky: why AI-built analysis tools must be checked">5</div>
+          <a class="guest-tag" href="../guests/daniel-whiteson.html" title="Daniel Whiteson: machine learning on collider data" aria-label="Guest 1, Daniel Whiteson: machine learning on collider data">1</a>
+          <a class="guest-tag" href="../guests/michael-zevin.html" title="Michael Zevin: Gravity Spy pairs machine learning with volunteers" aria-label="Guest 3, Michael Zevin: Gravity Spy pairs machine learning with volunteers">3</a>
+          <a class="guest-tag" href="../guests/noah-kurinsky.html" title="Noah Kurinsky: why AI-built analysis tools must be checked" aria-label="Guest 5, Noah Kurinsky: why AI-built analysis tools must be checked">5</a>
         </div>
         </div>
         <div class="role-desc">Builds AI tools that sort huge scientific datasets, spot rare signals, and speed up analysis, and tests whether the model's answers actually obey the laws of physics.</div>
@@ -867,8 +873,8 @@
         <div class="role-header">
           <div class="role-name" role="heading" aria-level="3">Science Communicator<br><span style="font-weight:400;font-size:11.5px;color:#8892b0">Author / Podcaster / Educator</span></div>
           <div class="guest-tags">
-          <div class="guest-tag" title="Daniel Whiteson: author and podcast co-host">1</div>
-          <div class="guest-tag" title="Shohini Ghose: author of Her Space, Her Time">6</div>
+          <a class="guest-tag" href="../guests/daniel-whiteson.html" title="Daniel Whiteson: author and podcast co-host" aria-label="Guest 1, Daniel Whiteson: author and podcast co-host">1</a>
+          <a class="guest-tag" href="../guests/shohini-ghose.html" title="Shohini Ghose: author of Her Space, Her Time" aria-label="Guest 6, Shohini Ghose: author of Her Space, Her Time">6</a>
         </div>
         </div>
         <div class="role-desc">Turns the hardest ideas in physics into books, podcasts, videos, and lessons, helping the public understand what scientists know and what they still have no idea about.</div>

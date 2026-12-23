@@ -256,6 +256,12 @@
     line-height: 1.3;
   }
 
+
+  /* Guest numbers link to guest pages (Dec 23) */
+  a.guest-pill { text-decoration: none; }
+  a.guest-pill:hover .pill-name, a.guest-pill:focus-visible .pill-name { text-decoration: underline; }
+  a.guest-tag { text-decoration: none; cursor: pointer; }
+  a.guest-tag:hover { box-shadow: 0 0 0 2px #e8f0fa; }
   .guest-tags {
     display: flex;
     gap: 4px;
@@ -622,12 +628,12 @@
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
       <div>
-        <span class="guest-pill"><span class="guest-dot">1</span>Nathan Wessler · ACLU</span>
-        <span class="guest-pill"><span class="guest-dot">2</span>Veena Dubal · UC Irvine</span>
-        <span class="guest-pill"><span class="guest-dot">3</span>Maura Grossman · Waterloo</span>
-        <span class="guest-pill"><span class="guest-dot">4</span>Ramesh Srinivasan · UCLA</span>
-        <span class="guest-pill"><span class="guest-dot">5</span>Clarence Okoh · Civil Rights Attorney</span>
-        <span class="guest-pill"><span class="guest-dot">6</span>Jennifer Leonard · Creative Lawyers</span>
+        <a class="guest-pill" href="../guests/nathan-wessler.html"><span class="guest-dot" aria-hidden="true">1</span><span class="pill-name">Nathan Wessler · ACLU</span></a>
+        <a class="guest-pill" href="../guests/veena-dubal.html"><span class="guest-dot" aria-hidden="true">2</span><span class="pill-name">Veena Dubal · UC Irvine</span></a>
+        <a class="guest-pill" href="../guests/maura-grossman.html"><span class="guest-dot" aria-hidden="true">3</span><span class="pill-name">Maura Grossman · Waterloo</span></a>
+        <a class="guest-pill" href="../guests/ramesh-srinivasan.html"><span class="guest-dot" aria-hidden="true">4</span><span class="pill-name">Ramesh Srinivasan · UCLA</span></a>
+        <a class="guest-pill" href="../guests/clarence-okoh.html"><span class="guest-dot" aria-hidden="true">5</span><span class="pill-name">Clarence Okoh · Civil Rights Attorney</span></a>
+        <a class="guest-pill" href="../guests/jennifer-leonard.html"><span class="guest-dot" aria-hidden="true">6</span><span class="pill-name">Jennifer Leonard · Creative Lawyers</span></a>
       </div>
     </div>
   </div>
@@ -649,8 +655,8 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Civil Liberties &amp; Privacy Attorney</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Nathan Wessler: argued Carpenter v. United States; digital privacy and civil liberties">1</div>
-            <div class="guest-tag" title="Clarence Okoh: fighting machine-made decisions through civil rights law">5</div>
+            <a class="guest-tag" href="../guests/nathan-wessler.html" title="Nathan Wessler: argued Carpenter v. United States; digital privacy and civil liberties" aria-label="Guest 1, Nathan Wessler: argued Carpenter v. United States; digital privacy and civil liberties">1</a>
+            <a class="guest-tag" href="../guests/clarence-okoh.html" title="Clarence Okoh: fighting machine-made decisions through civil rights law" aria-label="Guest 5, Clarence Okoh: fighting machine-made decisions through civil rights law">5</a>
           </div>
           </div>
           <div class="role-desc">Brings cases that test how constitutional rights apply to surveillance, location tracking, facial recognition, and other data collection, in courtrooms and in public debate.</div>
@@ -664,7 +670,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Civil Rights &amp; Algorithmic Justice Lawyer</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Clarence Okoh: racial equity and AI policy advocacy">5</div>
+            <a class="guest-tag" href="../guests/clarence-okoh.html" title="Clarence Okoh: racial equity and AI policy advocacy" aria-label="Guest 5, Clarence Okoh: racial equity and AI policy advocacy">5</a>
           </div>
           </div>
           <div class="role-desc">Challenges automated decisions in lending, hiring, and criminal justice that treat people unfairly, working through courts, regulators, and public advocacy.</div>
@@ -691,7 +697,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Labor &amp; Employment Law Scholar</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Veena Dubal: law and the algorithmic management of workers">2</div>
+            <a class="guest-tag" href="../guests/veena-dubal.html" title="Veena Dubal: law and the algorithmic management of workers" aria-label="Guest 2, Veena Dubal: law and the algorithmic management of workers">2</a>
           </div>
           </div>
           <div class="role-desc">Studies how pay, scheduling, and firing decisions made by apps are covered (or not) by the law, and proposes how workplace rules should change.</div>
@@ -705,7 +711,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Worker Rights Advocate &amp; Policy Organizer</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Veena Dubal: what the law says when the boss is an algorithm">2</div>
+            <a class="guest-tag" href="../guests/veena-dubal.html" title="Veena Dubal: what the law says when the boss is an algorithm" aria-label="Guest 2, Veena Dubal: what the law says when the boss is an algorithm">2</a>
           </div>
           </div>
           <div class="role-desc">Helps workers understand and challenge decisions made by apps and automated systems, and pushes for rules that give workers a voice in how those systems are used.</div>
@@ -732,7 +738,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">eDiscovery &amp; Litigation Technology Specialist</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Maura Grossman: helped write the playbook for responsible AI-assisted document review">3</div>
+            <a class="guest-tag" href="../guests/maura-grossman.html" title="Maura Grossman: helped write the playbook for responsible AI-assisted document review" aria-label="Guest 3, Maura Grossman: helped write the playbook for responsible AI-assisted document review">3</a>
           </div>
           </div>
           <div class="role-desc">Uses AI tools to search millions of documents for evidence, and designs the checks that make sure the results are accurate, defensible, and fair to both sides.</div>
@@ -746,7 +752,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Legal Innovation &amp; Operations Leader</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Jennifer Leonard: Founder, Creative Lawyers">6</div>
+            <a class="guest-tag" href="../guests/jennifer-leonard.html" title="Jennifer Leonard: Founder, Creative Lawyers" aria-label="Guest 6, Jennifer Leonard: Founder, Creative Lawyers">6</a>
           </div>
           </div>
           <div class="role-desc">Helps law firms, courts, and legal departments adopt new tools and rethink how legal work gets done, and what lawyers should be trained to do.</div>
@@ -773,8 +779,8 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Technology Policy Analyst</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Ramesh Srinivasan: technology and democracy">4</div>
-            <div class="guest-tag" title="Clarence Okoh: AI policy advocacy">5</div>
+            <a class="guest-tag" href="../guests/ramesh-srinivasan.html" title="Ramesh Srinivasan: technology and democracy" aria-label="Guest 4, Ramesh Srinivasan: technology and democracy">4</a>
+            <a class="guest-tag" href="../guests/clarence-okoh.html" title="Clarence Okoh: AI policy advocacy" aria-label="Guest 5, Clarence Okoh: AI policy advocacy">5</a>
           </div>
           </div>
           <div class="role-desc">Researches how technology affects communities and drafts recommendations for lawmakers, regulators, and companies on how to govern it responsibly.</div>
@@ -788,7 +794,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Internet Governance &amp; Technology-and-Democracy Researcher</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Ramesh Srinivasan: who controls the internet and who gets left out">4</div>
+            <a class="guest-tag" href="../guests/ramesh-srinivasan.html" title="Ramesh Srinivasan: who controls the internet and who gets left out" aria-label="Guest 4, Ramesh Srinivasan: who controls the internet and who gets left out">4</a>
           </div>
           </div>
           <div class="role-desc">Studies who controls digital infrastructure and platforms, and works with communities around the world so that more voices shape the technology that affects them.</div>
@@ -817,8 +823,8 @@
         <div class="role-header">
           <div class="role-name" role="heading" aria-level="3">Law Professor &amp; Legal Researcher</div>
           <div class="guest-tags">
-          <div class="guest-tag" title="Veena Dubal: Professor of Law, UC Irvine School of Law">2</div>
-          <div class="guest-tag" title="Maura Grossman: Research Professor, University of Waterloo">3</div>
+          <a class="guest-tag" href="../guests/veena-dubal.html" title="Veena Dubal: Professor of Law, UC Irvine School of Law" aria-label="Guest 2, Veena Dubal: Professor of Law, UC Irvine School of Law">2</a>
+          <a class="guest-tag" href="../guests/maura-grossman.html" title="Maura Grossman: Research Professor, University of Waterloo" aria-label="Guest 3, Maura Grossman: Research Professor, University of Waterloo">3</a>
         </div>
         </div>
         <div class="role-desc">Teaches future lawyers, publishes research on how law applies to new technology, and informs courts and lawmakers with evidence.</div>
@@ -832,7 +838,7 @@
         <div class="role-header">
           <div class="role-name" role="heading" aria-level="3">Legal Educator &amp; Curriculum Innovator</div>
           <div class="guest-tags">
-          <div class="guest-tag" title="Jennifer Leonard: what law students should be learning to do">6</div>
+          <a class="guest-tag" href="../guests/jennifer-leonard.html" title="Jennifer Leonard: what law students should be learning to do" aria-label="Guest 6, Jennifer Leonard: what law students should be learning to do">6</a>
         </div>
         </div>
         <div class="role-desc">Rethinks what law students and professionals need to learn as AI handles routine research and drafting, building skills like judgment, ethics, and client trust.</div>

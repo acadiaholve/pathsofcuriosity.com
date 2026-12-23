@@ -258,7 +258,7 @@ footer.site .footer-links a:hover { color: var(--cobalt-light); }
 /* ── ABOUT THE PROJECT ── */
 .project-about { margin-top: 64px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;  align-items: start; }
 .project-about-card { background: var(--off-white); border: 1px solid rgba(37,95,241,0.2); border-radius: 14px; padding: 28px; }
-.project-about-card h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; color: var(--white); margin-bottom: 12px; }
+.project-about-card h2, .project-about-card h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; color: var(--white); margin-bottom: 12px; }
 .project-about-card p { font-size: 15px; line-height: 1.7; color: var(--gray); }
 .project-about-card p + p { margin-top: 12px; }
 .project-about-card.wide { grid-column: 1 / -1; }
@@ -351,3 +351,39 @@ main p a, .know-list a { text-underline-offset: 3px; }
   .know-list dd { margin-bottom: 12px; }
 }
 @media print { .kit h3, .plan h3, .subjects h3, .subjects li > a:first-child, .ways h3, .know, .know-list dt, .plan .min, .kit .kit-fits, .alt-plan strong { color: #000; } .know-list dd, .subjects li span { color: #222; } .btn.solid { background: none; color: #000; } }
+
+/* Press, Privacy and Accessibility (Dec 23): same chrome as other subpages */
+.doc > p, .doc > ul, .doc > ol, .doc > dl, .doc > .note, .doc > .contact { max-width: 780px; }
+.doc h2 { margin: 40px 0 12px; }
+.doc > h2:first-child { margin-top: 0; }
+.doc h3 { font-size: 18px; color: var(--white); margin: 24px 0 8px; }
+.doc p + p { margin-top: 12px; }
+.doc ul, .doc ol { padding-left: 22px; display: flex; flex-direction: column; gap: 10px; }
+.doc li { line-height: 1.55; }
+.doc strong, .doc th { color: var(--white); }
+.doc .facts { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin-top: 8px; }
+.doc .facts dt { font-weight: 600; color: var(--white); }
+.doc .angles li strong { display: block; }
+.doc .fn { color: #f1cf7e; text-decoration: none; font-size: 0.8em; display: inline-block; min-width: 24px; min-height: 24px; line-height: 24px; text-align: center; vertical-align: top; margin: -4px -6px -4px -2px; }
+.doc .fn:hover, .doc .fn:focus-visible { text-decoration: underline; }
+.doc .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 10px; background: rgba(232,184,75,0.18); color: #f1cf7e; margin-left: 6px; }
+.doc .tag.soon { background: rgba(168,180,204,0.18); color: var(--text); }
+.doc .note { margin-top: 16px; padding: 12px 16px; border-left: 3px solid var(--gold); background: #101a52; border-radius: 6px; }
+.doc .downloads { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 300px)); gap: 16px; margin-top: 12px; }
+.doc .dl, .doc .contact { background: #101a52; border: 1px solid rgba(91,135,245,0.3); border-radius: 12px; padding: 14px; }
+.doc .dl img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; display: block; background: #081e6a; }
+.doc .dl p { font-size: 14px; margin-top: 8px; }
+.doc .dl a { display: inline-block; margin-top: 6px; font-weight: 600; min-height: 24px; }
+.doc .contact { margin-top: 8px; padding: 20px; }
+.doc .updated { margin-top: 40px; font-size: 14px; color: var(--gray); }
+.doc .table-wrap { overflow-x: auto; margin-top: 8px; }
+.doc table { border-collapse: collapse; width: 100%; min-width: 560px; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.12); font-size: 14px; }
+@media (max-width: 640px) {
+  .doc .facts { grid-template-columns: 1fr; gap: 2px 0; } .doc .facts dd { margin-bottom: 8px; }
+  .doc table { min-width: 0; }
+  .doc thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .doc tr { display: block; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+  .doc td { display: block; border: 0; padding: 4px 0; }
+  .doc td::before { content: attr(data-l); display: block; font-weight: 600; color: var(--white); font-size: 13px; }
+}

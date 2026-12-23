@@ -577,6 +577,25 @@ def about_page():
 </div></section>
 </main>''', footer("")])
 
+# ---------- Press, Privacy and Accessibility (text lives in press_body.html etc.; first lines hold title, desc, lede) ----------
+DOC_PAGES = {"press": "For reporters", "privacy": "Your privacy", "accessibility": "For everyone"}
+
+def doc_page(name):
+    src = (HERE / f"{name}_body.html").read_text(encoding="utf-8")
+    meta = dict(re.findall(r"<!-- (title|desc|lede): (.*?) -->\n", src))
+    body = re.sub(r"^(<!-- (?:title|desc|lede): .*? -->\n)+", "", src)
+    h1 = meta["title"].split(" \u00b7 ")[0]
+    return "".join([head(meta["title"], meta["desc"], "", h1), header("", name), f'''<main id="main">
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">{DOC_PAGES[name]}</p>
+  <h1>{h1}</h1>
+  <p class="lede">{meta["lede"]}</p>
+</div></div>
+<section aria-label="{h1}"><div class="wrap doc">
+{body.strip()}
+</div></section>
+</main>''', footer("")])
+
 def teach_page(gs):
     return "".join([head("Teach This: free classroom guides \u00b7 Paths of Curiosity in an AI World", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
         header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href), footer("")])
@@ -681,6 +700,8 @@ if __name__ == "__main__":
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
     (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
+    for name in DOC_PAGES:
+        (OUT / f"{name}.html").write_text(doc_page(name), encoding="utf-8")
     update_home(eps, gs, nxt)
     link_previews.add_tags(OUT, ver)
     print(len(gs), "guests,", sum(g["has_pf"] for g in gs), "Path Finders")

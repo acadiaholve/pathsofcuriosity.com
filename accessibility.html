@@ -19,40 +19,28 @@
 <meta name="twitter:card" content="summary_large_image"/>
 <!-- link preview:end -->
 <link rel="icon" href="favicon.png" type="image/png"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
 <link rel="stylesheet" href="fonts/fonts.css"/>
-<style>
-  :root { --cobalt-light: #5b87f5; --white: #e8f0fa; --gray: #a8b4cc; --dark: #07090f; --gold: #e8b84b; }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: 'DM Sans', Arial, sans-serif; background: var(--dark); color: var(--white); line-height: 1.7; }
-  .skip-link { position: absolute; left: 12px; top: -60px; background: var(--gold); color: #07090f; padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; }
-  .skip-link:focus { top: 12px; }
-  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-  header { background: rgba(1,5,20,0.97); border-bottom: 1px solid rgba(37,95,241,0.2); padding: 18px 24px; }
-  header a { color: var(--white); text-decoration: none; font-weight: 600; font-size: 14px; }
-  header a span { color: var(--cobalt-light); }
-  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 40px; font-weight: 900; margin-bottom: 20px; line-height: 1.15; }
-  h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; margin: 36px 0 10px; }
-  p, li, td, th { font-size: 16px; color: #c6cfe6; }
-  p + p { margin-top: 12px; }
-  ul { padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }
-  strong, th { color: var(--white); }
-  a { color: var(--cobalt-light); }
-  .table-wrap { overflow-x: auto; margin-top: 8px; }
-  table { border-collapse: collapse; width: 100%; min-width: 560px; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.12); font-size: 14px; }
-  .updated { margin-top: 40px; font-size: 14px; color: var(--gray); }
-  footer { border-top: 1px solid rgba(255,255,255,0.1); padding: 24px; text-align: center; font-size: 13px; color: var(--gray); }
-</style>
+<link rel="stylesheet" href="css/pages.css?v=1b2059ce74"/>
+<style>/* Menu layout inline too, so it never depends on a cached stylesheet */
+.nav-links{display:flex;align-items:center;list-style:none;margin:0;padding:0}
+@media (max-width:900px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
 </head>
-<body>
+<body data-page="Accessibility">
 <a class="skip-link" href="#main">Skip to main content</a>
-<header><a href="index.html">← Paths of <span>Curiosity</span> in an AI World</a></header>
+<header class="site"><nav class="site-nav" aria-label="Main">
+  <a href="index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P↗C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="nav-links"><li><a href="index.html#about">2027</a></li><li><a href="episodes.html">Episodes</a></li><li><a href="index.html#resources">Resources</a></li><li><a href="bookshelf.html">Bookshelf</a></li><li><a href="teach-this.html">Teach This</a></li><li><a href="about.html">About Us</a></li><li><a href="press.html">Press</a></li><li><a href="index.html#contact" class="nav-cta">Contact</a></li></ul>
+</nav></header>
 <main id="main">
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">For everyone</p>
   <h1>Accessibility</h1>
-  <p>We want every student, educator and family to be able to use Paths of Curiosity in an AI World. We hold this site to the European accessibility standard EN 301 549, which follows the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA.</p>
-
-  <h2>What we’ve done</h2>
+  <p class="lede">We want every student, educator and family to be able to use Paths of Curiosity in an AI World. We hold this site to the European accessibility standard EN 301 549, which follows the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA.</p>
+</div></div>
+<section aria-label="Accessibility"><div class="wrap doc">
+<h2>What we’ve done</h2>
   <ul>
     <li>Text and buttons meet WCAG contrast ratios, and every page works with a keyboard, with a visible focus outline.</li>
     <li>A “Skip to main content” link, labelled form fields, and headings and landmarks that screen readers can follow.</li>
@@ -77,8 +65,15 @@
   <p>We reviewed the site ourselves against WCAG 2.2 AA in December 2026, including contrast measurements, keyboard-only use and a phone-sized screen. This is a self-assessment, not an outside audit.</p>
 
   <p class="updated">Last updated: December 2026</p>
-</main>
-<footer>© <span data-year>2026</span> Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · <a href="index.html">pathsofcuriosity.com</a> · <a href="privacy.html">Privacy</a></footer>
-<script src="js/site.js?v=20261221"></script>
+</div></section>
+</main><footer class="site"><div class="footer-inner">
+  <div class="footer-left">
+    <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
+    <p>© <span data-year>2026</span> Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · CC BY-NC-SA 4.0</p>
+  </div>
+  <div class="footer-links"><a href="index.html#about">2027</a><a href="year-1.html">Year 1 (2026)</a><a href="episodes.html">All episodes</a><a href="bookshelf.html">Guest Bookshelf</a><a href="index.html#resources">Resources</a><a href="teach-this.html">Teach This</a><a href="feedback.html">Classroom feedback</a><a href="about.html">About us</a><a href="press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></div>
+</div></footer>
+<script src="js/site.js?v=48c273f7e8"></script>
+<script src="js/pages.js?v=4a4c1bf6bf"></script>
 </body>
 </html>
