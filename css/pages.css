@@ -93,6 +93,22 @@ blockquote + p { margin-top: 12px; padding-left: 24px; }
 footer.site { padding: 28px 24px 36px; text-align: center; font-size: 13px; color: var(--gray); }
 footer.site p { font-size: 13px; color: var(--gray); max-width: none; margin-top: 6px; }
 footer.site a { display: inline-block; padding: 6px 2px; }
+/* Transcripts */
+.t-link { margin-top: 14px; }
+.t-link a { font-weight: 600; display: inline-flex; align-items: center; min-height: 44px; color: #cdd8ff; }
+.transcript { padding-top: 32px; padding-bottom: 48px; }
+.transcript .t-note { font-size: 15px; }
+.t-part { padding-top: 28px; }
+.t-part p { font-size: 17px; line-height: 1.7; }
+.t-part .t-who { margin-top: 28px; }
+.t-part .t-who + p { margin-top: 2px; }
+.t-who strong { color: #fff; }
+.t-who.host strong { color: var(--gold); }
+.t-at { font-size: 14px; color: var(--gray); margin-left: 6px; }
+.t-list { list-style: none; margin-top: 8px; }
+.t-list li { display: flex; flex-wrap: wrap; align-items: center; column-gap: 14px; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.t-list a { font-weight: 600; color: #fff; display: inline-flex; align-items: center; min-height: 44px; }
+.t-list span { font-size: 15px; color: var(--gray); }
 [hidden] { display: none !important; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 @media print {
@@ -100,6 +116,7 @@ footer.site a { display: inline-block; padding: 6px 2px; }
   header.site, footer.site nav, .btns, .filters, .qnav, .skip-link { display: none; }
   .hero, .band.alt, .card { background: none; border-color: #999; }
   h1, h2, h3, .role, .lede, blockquote, .now { color: #000; }
+  .t-who strong, .t-who.host strong, .t-list a { color: #000; } .t-at, .t-list span { color: #333; } .t-who { break-after: avoid; }
   p, .meta, .card p { color: #222; }
   .eyebrow, .tag, .pf-lbl, .pf-stop h3, .pf-idea h3, .card .num { color: #000; background: none; }
   .pf-mk, .pf-stop.dest .pf-mk { background: #fff; color: #000; border-color: #000; }
@@ -113,7 +130,7 @@ footer.site a { display: inline-block; padding: 6px 2px; }
 
 .q-tile { width: 52px; height: 52px; border-radius: 12px; background: var(--navy, #081e6a); border: 1px solid rgba(91,135,245,0.35); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
 .q-tile.sm { width: 38px; height: 38px; border-radius: 9px; margin: 0; flex: none; }
-h3.with-icon { display: flex; align-items: center; gap: 12px; }
+h3.with-icon, h2.with-icon { display: flex; align-items: center; gap: 12px; }
 
 /* Guest photo on guest pages (only when the guest sent one) */
 .hero.has-photo .wrap { display: grid; grid-template-columns: 1fr 240px; gap: 8px 40px; align-items: start; }

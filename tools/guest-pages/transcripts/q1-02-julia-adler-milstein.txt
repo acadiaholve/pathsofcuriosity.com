@@ -1,0 +1,90 @@
+Paths of Curiosity in an AI World
+Episode Transcript: Dr. Julia Adler-Milstein
+
+[Intro]
+
+Welcome to Paths of Curiosity in an AI World, where we explore tomorrow's careers through the lens of AI.
+
+What if I told you that we're asking doctors to do something humans are actually bad at? Dr. Julia Adler-Milstein studies how to build systems that catch AI mistakes before people miss them. Let's get curious.
+
+[Interview]
+
+Acadia [0:34]: Today we're continuing our AI and Healthcare mini-series, and I'm excited to be joined by Dr. Julia Adler-Milstein. Dr. Julia is the founding chief of the University of California, San Francisco's Division of Clinical Informatics and Digital Transformation, as well as a professor of medicine. She's a national leader at the intersection of health policy and health informatics, with over 250 peer-reviewed publications shaping federal and state policy, especially around AI governance. Her work is frequently cited by the New York Times, NPR, and Politico, and she was elected to the National Academy of Medicine in 2019 as one of its youngest inductees.
+
+At UCSF, she's led major advances in applied clinical informatics, securing more than $40 million in research funding, launching new research centers, and partnering with UCSF Health to pioneer approaches to AI monitoring. Dr. Julia, thank you so much for joining us today.
+
+Dr. Adler-Milstein [1:54]: Thank you for having me.
+
+Acadia [1:56]: To start off, if your teenage self could shadow you for a week, how would you explain what you do, and what would surprise them the most about your day-to-day work?
+
+Dr. Adler-Milstein [2:08]: Great question. My teenage self definitely had no idea that my career existed, because I think it was doctor, lawyer; those were the categories I thought of as careers. How I would describe it is that I get to do research, which in and of itself is, I think, the best career, because you get to ask big questions and then figure out how to answer them using data. It's fun because it's super creative, and you always have to think about what's coming next. At the same time, you get to be really in the weeds, figuring out: how do I answer this really hard question? Where do I get to collect data? Where does data already exist? And for someone who really loves math, it's a great career, because I get to use math every day, but it's not just number crunching. So that's why I love research.
+
+And for me, being able to do research in the world of healthcare technology is just endlessly fascinating, because healthcare is such a complex industry and technology is so powerful. When you put those two things together, technology can do unexpected things. It's not always obvious what impact technology has on healthcare. That's why it's been so fun to be a researcher in this particular area.
+
+Acadia [3:38]: You mentioned that at a younger age you would've had no idea your career existed. What first drew you to health policy, technology, and healthcare?
+
+Dr. Adler-Milstein [3:49]: My career started in management consulting, again partly because I just didn't really know what was out there. I always knew I was interested in healthcare, so I got to work with a lot of large healthcare clients and understand who the players in healthcare are. Who is CMS, who is UnitedHealthcare, and what does it mean when we say a healthcare delivery system? It was a really helpful way to understand the players in healthcare, and also some of the complexity around how care is delivered, organized, and paid for.
+
+But I knew that consulting was not going to be the career I wanted. So from there, I hopped to the provider side of things and went to work for a large health system. I really just got lucky that I ended up in a research group and got exposed to research, because I had no idea I was interested in it. I was a research assistant, just an entry-level position, but I was like, "Oh, I really love research." So then it was, okay: I love healthcare, I love technology, I love research. And the pathway clearly opened up from there. You go get a PhD and get training in how to be a researcher. But I did have to forge my own way in terms of studying my particular focus area, because at that point in time, there weren't programs that specialized in what I was interested in. Again, in research there are ways to really pioneer your own pathway, and I was lucky that I was able to do that.
+
+Acadia [5:10]: That's really inspiring! Which parts of your training do you think mattered more than you thought they would?
+
+Dr. Adler-Milstein [5:21]: I'd say probably the most important part was learning to be a good writer. I wouldn't have thought that in a research career, your ability to write clearly would be so important. But the ability to get grants is all about good writing, and the ability to publish your papers in prestigious venues is similarly all about good writing. So I spent a lot of time in my doctoral program just learning how to be a good writer, because that is, I think, the most essential but underappreciated skill in a research career.
+
+Acadia [5:52]: In previous podcasts, you've talked about the limits of clinical vigilance. What does that mean day to day?
+
+Dr. Adler-Milstein [6:03]: That's an example of an emergent topic in my field that we've been thinking about as something really in need of research. As clinicians increasingly use AI tools to support their work, we know that these AI tools are imperfect. In the case of generative AI tools, they hallucinate. They make things up that aren't true. What we expect is that our clinicians who are using these tools will be able to identify when a hallucination has happened, or when a tool is otherwise inaccurate or imperfect.
+
+And that's actually something that's really hard for humans to do in general: to look at something that's right most of the time and catch the few instances when it's not right. So I wrote that first piece as just a thought piece: are we setting our clinicians up for failure by expecting that they'll be good at doing this? But now we've gone on to ask: how do we study this concept? How do we measure whether a clinician is being vigilant? How do we think about interventions that would help people be better at being vigilant? Or should we just give up on this concept and say this is not something a human can do, so we need to design other systems that will help catch when AI is making mistakes?
+
+Acadia [7:16]: Could you give an example of what type of systems you would use to try to catch these errors?
+
+Dr. Adler-Milstein [7:23]: Somewhat comically, I think we are thinking about how to use AI to catch another AI tool's errors. There are models emerging that are referred to as an "LLM as a judge" or an "LLM as a jury," so they can start to check each other's output. That's an example of a strategy that doesn't rely on humans, but it will still be error-prone. So it's not perfect. But again, neither are the humans in that case.
+
+Acadia [7:48]: Yeah, it's an interesting thought. Research and policy can sometimes sound abstract to students like me. When have you seen your work change how doctors use AI or EHRs, electronic health records?
+
+Dr. Adler-Milstein [8:07]: In the policy world, we think about research having impacts on state or federal policymakers. For some people who do policy research, their goal isn't really to specifically shape policies or legislation. For other people, that really is the goal: for their research to change the way a policy is approached. I'd say I do both kinds of research. But for me, the goal is not so much to change a doctor's behavior; it's really more to change a policy decision.
+
+Acadia [8:41]: So could you give an example of one of the policies you helped change?
+
+Dr. Adler-Milstein [8:48]: Yeah, absolutely. I do work not only in AI. For most of my career, a lot of my work has been around interoperability: how do we help health data move when and where it's needed to support patient care and other use cases? The federal policy framework to promote that was pretty lightweight at the start. Some of the work I did was showing that there were economic incentives inhibiting the sharing of information, particularly when two hospitals perceived each other as competitors. They weren't that excited to share their data with their competitor down the street. So a lot of my work showed that competition was a barrier to this data sharing.
+
+I won't say that was the exclusive driver, but there was a piece of legislation that came after that body of work that started to create penalties for health systems and EHR vendors that were shown to be engaging in what was called information blocking: not sharing information when they otherwise could. So that's an example of where I used data to show that there was a problem, and then a policy response came about as a result.
+
+Acadia [9:59]: We hope that AI will ease burnout, but sometimes it accidentally does the opposite. Where do you see AI helping clinicians, and where do you think it might make things harder?
+
+Dr. Adler-Milstein [10:13]: That's a great question. I think a lot of the first wave of AI tools being widely adopted are really focused on burden reduction. In particular, we ask clinicians to do a lot of cognitive work: taking in information, remembering it, synthesizing it, summarizing it. So the first wave of tools is really relieving a lot of the cognitive burden associated with clinical work. A lot of the studies that have come out have shown that AI scribe tools, for example, don't save a huge amount of time, but clinicians report that they really decrease cognitive burden. I think that's a real benefit.
+
+The flip side is that AI is also going to produce a lot of new information that clinicians may need to factor into decision-making. So on the one hand, we'll have tools that reduce burden, but AI could also increase that cognitive burden as there are more and more predictions coming from AI tools that a clinician has to look at, saying, "Oh, your patient might be at risk of A or B or C." Then they'll have to look at that output and figure out how it should factor into their decision-making. So I feel like anything that adds information could add burden, and anything that takes away the need to understand, make sense of, process, and write down information will reduce burden. AI, I think, is acting on both sides of that equation.
+
+Acadia [11:47]: What kinds of new roles or responsibilities are you seeing emerge now that AI is part of healthcare?
+
+Dr. Adler-Milstein [11:58]: I definitely think AI has created a need for what we usually call AI governance, which is the oversight of AI tools. Some of that is deciding what tools a given health system needs. What problems are they trying to solve, and how do we find the right AI strategies to address those problems? That's the strategic piece. Then there's the oversight piece: how do we ensure that a tool is safe and effective? So I think we're seeing a whole set of new roles around AI governance doing that work, which is both strategic and oversight work.
+
+Acadia [12:49]: What advice would you give a student who loves data, cares about patients, and is considering a research or policy path outside clinical practice?
+
+Dr. Adler-Milstein [13:03]: There are so many different kinds of opportunities at the intersection you just described. So I think the advice is really to figure out what part of that world you are passionate about. Not everyone loves to do research. It's a lot of work to apply for grants, collect the data, and write the papers. So I really only recommend investing in a research career if you really think you want to do the research. But a lot of people are interested in adjacent areas, like going to work for think tanks, or even for state or federal government. There are so many ways to be involved in or close to this work and this world. Health systems themselves have policy shops within them, where you get to think specifically about healthcare policy.
+
+I think it's really about figuring out the skill sets and topics you're interested in, and then finding the match to the types of job opportunities that exist for that. But again, a lot of them, I think, are not obvious from the outside. That's where I find talking to people helps: informational interviews, and snowballing, where you talk to one person who recommends the next two or three people to talk to. I was always intrigued: if I didn't do my current job, I might be really interested in working at a foundation that's trying to think about how to use philanthropic support to create change and impact. Again, there are lots of different ways to either do the research or be in the world of research and policy.
+
+Acadia [14:30]: That's very insightful. Sometimes it's hard to get exposure to these different careers. Is there anything we haven't talked about today that you think students exploring AI, healthcare, or policy should really hear?
+
+Dr. Adler-Milstein [14:52]: What I've found is that there are people who are technology people. They're excited about the technology part of it, and those people tend to be more excited about building and developing the technology; that's where they're drawn. And then there are people who are more interested in the humans, for lack of a better word, the human side of things. They're more interested in the social science, the behavior, how the healthcare system is organized, and what levers you use to change behavior in a complex system. So I think first and foremost is thinking about where you fall on that spectrum.
+
+Are you someone who wants to build technologies? As you try to get those technologies into the real world, that's when you start having to encounter the messiness of how things are paid for and how you sell a technology to a health system. So you decide how far into it you want to go. And then there are people like me, who are very technologically inept. I couldn't program. I don't build AI tools. But I'm fundamentally interested in the question of how AI tools will change the way humans do their work. That's just a totally different set of interests and skills. So even though it all sounds like one thing, I actually think it's quite different. There's space for everyone to do their work, but I've found that it's a fundamental difference in how you will find your place in this world, based on which of those two camps you fall into.
+
+Acadia [16:12]: One last question before we wrap up this podcast. Over the next few years versus the next decade, how do you think AI will change healthcare?
+
+Dr. Adler-Milstein [16:26]: It's a great question, and I think it's the big question. I certainly don't feel like I know the answer to it. The biggest way I think about where AI could be transformative is: who is the gatekeeper of big decisions? By and large, today it is still humans who are the gatekeepers of big decisions. AI is enabling them to do their jobs with more information or more efficiently. But I think the question is: are we going to get to a point where AI is more the decision-maker, and the humans are flipped into a role of more oversight and approval, while the thinking and decision-making work really sits with AI? Will AI learn how to run a health system, and will it start to think about things at much bigger units of scale than the tools we're working with right now, which are largely focused on pretty narrow problems?
+
+So as I look around and think about how quickly we will move to a very different future, that's what I look at: to what unit of problem is AI being applied, and who is the decision-maker around those questions? In healthcare, for good reason, we're conservative and slow-moving. I think it'll be a while before AI runs a health system, but that would be transformative. If and when that day comes, that's when we will know the future has really arrived.
+
+Acadia [17:50]: Yeah, it will be slow due to all the regulations, but it is a fascinating idea. Well, Dr. Julia, it has been wonderful having you with us. Thank you so much for sharing your time and insights today.
+
+[Outro]
+
+You remind us that progress in AI and healthcare isn't just about new technology, but about asking better questions, designing systems that actually work, and keeping people at the center of innovation.
+
+And for our listeners, if today's conversation sparked your curiosity, explore our AI and Healthcare Future Jobs map and other resources in the show notes.
+
+This has been Paths of Curiosity in an AI World, exploring tomorrow's careers through the lens of AI. Join us next time as we continue mapping the future, one field at a time. Until then, stay curious.

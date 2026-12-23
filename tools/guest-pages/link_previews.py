@@ -10,6 +10,7 @@ Cards use words and line icons only: no guest photos.
 import hashlib, html, json, pathlib, re, sys, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, guests
+import transcripts
 from quarter_icons import ICONS, SITE_ICONS
 
 SITE = "https://pathsofcuriosity.com"
@@ -51,6 +52,10 @@ def cards():
     add("about.html", "about", "The hosts", "Meet Acadia and Alora", "The two sisters behind the podcast", MIC)
     add("feedback.html", "feedback", "For educators", "Used it with students?", "Tell us how it went", SITE_ICONS["mail"])
     add("press.html", "press", "Press kit", "Press", "Fact sheet, story ideas, guest list and photos", SITE_ICONS["mail"])
+    # Transcripts share the guest's picture, and their list shares the home picture
+    for g in guests():
+        if transcripts.has(g): c[transcripts.href(g)] = dict(c[f"guests/{g['slug']}.html"], desc=None)
+    c["transcripts.html"] = c["index.html"]
     # Policy pages share the home picture
     for p in ("privacy.html", "accessibility.html"): c[p] = c["index.html"]
     maps = {1: "Q1 Resources/Career_Landscape_Map_-_AI_in_Healthcare (1).html"}

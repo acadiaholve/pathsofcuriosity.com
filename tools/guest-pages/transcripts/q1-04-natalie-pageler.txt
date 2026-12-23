@@ -1,0 +1,136 @@
+Paths of Curiosity in an AI World
+Episode Transcript: Dr. Natalie Pageler
+
+[Intro]
+
+Welcome to Paths of Curiosity in an AI World, where we explore tomorrow's careers through the lens of AI.
+
+The choices we make for kids today echo for a lifetime. Dr. Natalie Pageler uses AI to help doctors notice the moments that could change a child's life, for better or worse. Let's get curious.
+
+[Interview]
+
+Acadia [0:33]: Today we're continuing our AI and Healthcare mini-series with a guest who works at the intersection of pediatrics, technology, and systems-level thinking. Dr. Natalie Pageler is a board-certified pediatrician, pediatric intensivist, and clinical informaticist at Stanford Medicine. She serves as the inaugural Division Chief of Clinical Informatics, a clinical professor of pediatrics, and the Associate Dean for Maternal and Child Health. Her work focuses on designing safe, ethical, and meaningful uses of AI for children and families, a challenge that looks very different when your patients are growing, changing, and often unable to speak for themselves.
+
+Before stepping into her current leadership roles, Dr. Pageler spent more than a decade transforming how Stanford Medicine Children's Health uses digital systems, earning national recognition for improving care delivery. She also helped launch one of the country's earliest clinical informatics training programs, helping define a career path that didn't really exist a generation ago. Dr. Natalie, thank you so much for joining us.
+
+Dr. Pageler [1:49]: My pleasure.
+
+Acadia [1:50]: To start off, if your teenage self could follow you around for a week, what would they see you doing, and what might surprise them the most about your job today?
+
+Dr. Pageler [2:00]: Thank you so much. It's a great question, and I definitely did not foresee myself having this role when I was a teenager. My role has changed quite a bit, and I've been very lucky. I had considered going into medicine even as a teenager, but I didn't realize how many different opportunities there were within medicine. I envisioned it as being purely clinical practice. So I think I would be surprised to see how much of my time has been about shaping systems and helping to influence how healthcare is practiced, and that a lot of my time is spent in meetings and conversations, in addition to my clinical practice.
+
+Acadia [2:42]: Interesting, especially that shift from one patient at a time to reshaping the whole system. What was the moment that helped you make that leap?
+
+Dr. Pageler [2:52]: Another really great question. I love being a clinician. As you said, I'm a pediatrician. I've worked in pediatric critical care for many years, and I'm also now working in pediatric primary care, so different ends of the spectrum of pediatrics. In both worlds, what you see is that a lot of what you can do for an individual patient and family is influenced by the system we're working in.
+
+Back when I was doing my training in pediatric critical care, we were simultaneously rolling out our electronic health record and new technologies, and I could see how much that technology was shaping my ability to provide safe pediatric care. Our chief medical information officer at the time, Dr. Longhurst, was talking with me about the potential to improve how we ordered laboratory tests in the pediatric ICU. That got me into a project to try to improve general ordering, which got me really interested in the idea that in direct pediatric care, I can affect one patient and family at a time. But if I try to make it easier for clinicians to practice, I can affect multiple patients and families at a time. I really found that I love that balance between doing direct patient care, having that meaningful engagement with children and families, and then going to the bigger system level and trying to improve how all pediatricians can provide care.
+
+Acadia [4:37]: How do you decide which problems are worth solving at the system level, rather than one patient at a time?
+
+Dr. Pageler [4:45]: It is challenging. I think part of what we look for is general trends. Again, I love pediatric care, and it's very important for me to continue that piece of my career. In my practice, I'll notice that sometimes I run into the same issues over and over and over. That's where you begin to realize that if I address that issue, it decreases the burden on me, so I can focus on the individual child and family and address their specific medical issues.
+
+I am one perspective, but having that experience helped me understand that we really need to gain the perspectives of all of our caregivers across the health system, our pediatricians, our nurses, our respiratory therapists, to understand which issues are coming up over and over. Some of that we can do by talking with them, by rounding, and by having advisory groups. And some of that we can do by looking at the data critically and saying, "Hey, we're hearing or seeing this particular issue. Can we look into the system and see how often this is happening?" Sometimes something that seems common may not be when you look at the data, and vice versa. So we really try to get both an understanding from our clinicians of where the real pain points and potential danger zones are, and a look at the data to understand where there's truly a high-value intervention, and then prioritize accordingly.
+
+Acadia [6:18]: I love that balance between listening to clinicians and checking the data. Now, kids are obviously very different from adults. They're growing and can't always speak up for themselves. How does that change the way you design AI in pediatric care?
+
+Dr. Pageler [6:37]: It is challenging to think about how AI should play a role in children's care. There are many differences between children and adults, as most people know. When I'm thinking about how we deploy AI in pediatric care, there are four different categories of issues I think about.
+
+First, children and their families may have different needs than our adult patients. So as we're thinking about which issues to tackle in pediatrics, we need to make sure we have the right stakeholders at the table. We need pediatric care providers. We need pediatric patients and their families; again, in pediatric care, we're always thinking about the child and the family. And we need to make sure we've got a whole range of health system leaders who specifically focus on kids, to help us shape the right questions and make sure we're prioritizing appropriately. So category one is getting the right people at the table to prioritize what we're going to tackle.
+
+Category two is thinking about whether we have the right data. For many reasons, we tend to have less data available for kids. In general, kids are healthier than adults, thankfully, so when you're looking at any one pediatric medical condition, you may have a lot less data around it. Children make up about 25% of our population, depending on exactly which age groups you look at, but again, that's a smaller portion of our population than what we have in the adult space. Children are also very different across the age spectrum; a baby is very different from a teenager. So when you start thinking about how to get data for each of those age groups, the data becomes even smaller. Add on the ethical considerations of wanting to make sure we're getting pediatric data and protecting it appropriately, and sometimes there are extra barriers to getting that data, or perceived extra barriers, that make some people just say, "I'm going to cut out kids altogether." For all those reasons, we need to be really thoughtful about how we get enough pediatric data to feed the AI models.
+
+Third, we need to think about testing those models in pediatrics and across the age spectrum. A lot of models are created for adults. A classic example is the Apple Watch. It can detect abnormal heart rates and heart rhythms in the people wearing it, but it wasn't initially designed or tested on children. We've had teen patients walk into clinic and say, "Hey, look, I've got this arrhythmia alert on my Apple Watch," and we're realizing maybe there is some value for teens, even though it wasn't tested there. So we need to test models specifically in pediatric age groups, and in different pediatric age groups, because something may work for a teenager but not for an infant.
+
+And finally, there's thinking about the interventions we pair with that. Again, in pediatrics, we're often thinking about children and families. So we really need to decide: are we choosing the right intervention, and do we understand both the positive and negative impact on both the child and the family?
+
+Acadia [10:04]: That's a really helpful way of framing the impact of AI. In pediatrics, the cost of mistakes can echo for decades. How does that long-term horizon affect how cautious or ambitious you are with AI?
+
+Dr. Pageler [10:20]: That's such an important point. Even though children are a smaller part of our population, the point you're getting at is that interventions we make in childhood can last a lifetime. So you have to think about it cautiously, because it could potentially negatively affect a lifetime. But it's also a huge opportunity, because interventions in childhood could lead to years of healthier and more productive lives. I really advocate, and a lot of my colleagues really advocate, for more thought, more interventions, and more preventive care going into the pediatric space, so that we can really help shape health, happiness, and productivity for a lifetime.
+
+So I think that's what we want to look at. We know there are certain behaviors and certain interventions in early childhood that will help shape healthier practices. So we're trying to focus on those, where we know what the right thing to do is, and asking whether we can use some of those AI interventions to help support that path. So yes, we need to think about it. Yes, we need to understand that it affects a lifetime. And I think that's where the opportunity is.
+
+Acadia [11:40]: We've talked about children as the patients. But for students who may imagine AI as something that appears overnight, what kind of invisible work determines whether an AI tool will succeed?
+
+Dr. Pageler [11:53]: Great question. We're thinking and talking a lot about AI, especially this latest version of AI, because it is very exciting. And I think it's important to recognize, and I know you know this, that AI in different forms has existed for many decades now. We're really now in the age of generative AI, which is incredibly exciting. But a lot of the considerations we think about in AI are the same considerations we think about in technology in general.
+
+The way I often think about putting technology into the health system is based on my training in clinical informatics. For those of you who haven't heard that term, the way I define clinical informatics is the implementation, evaluation, and optimization of health information systems within healthcare to improve quality of care, patient safety, the patient, family, and provider experience, and ultimately outcomes. As we're trying to optimize our health information systems, we're not only thinking about the technology. In fact, the technology can often be the smallest piece. What we're thinking about more often is people, process, and technology.
+
+So we're really thinking: how can I take a new technology, in this case generative AI, which is so exciting, train the people who need to use it appropriately, and put it into the process, into the workflow, in the right place so that it can enhance what we're doing? Yes, there's lots of technology, and it's super exciting, but we're being really thoughtful about how and where we use it and how we test it. So even though it seems like it's coming in overnight, what you're seeing in clinical practice is the result of many years of developing it, thinking about the workflows, and then doing tests and trials in clinical practice to understand which technology is helpful and what some of the unintended negative consequences might be, so that we can put it into practice safely, meaningfully, effectively, and ethically.
+
+Acadia [14:19]: Keeping that in mind, can you share an example of a digital or AI-driven system that didn't work as expected, and what that taught you about designing technology for healthcare?
+
+Dr. Pageler [14:33]: Unfortunately, there are way too many examples of that. That's why it's so important to be thoughtful about how you put it in, study it, and then take it back out if it's not working.
+
+Stepping away from AI into a little bit more mundane interventions: as the electronic health record was being put in, we suddenly had a lot more opportunity to document and capture information, which is helpful, because it helps us track things and it helps us study. But what we often found is that getting that information in required people to enter it, to become data clerks. There have been several examples over the years where we've tried an intervention to theoretically improve patient safety: we'll have people document an extra step to make sure they're all doing it. But when you add all that documentation, it sometimes means that nurse or physician is stepping away from the bedside and spending their time entering information into the computer.
+
+We've had examples where we added a documentation step to improve patient safety because there was some concern, and then later on down the line, the same thing happened again. We realized that the documentation step didn't happen at the right time. So, back to that process question: it happened afterward, so it didn't help people make the right decision and act at the right time. So we think about both: how can we make sure we've put that intervention into the right place in the workflow, so the person is getting the information, getting the reminder, at the right time? And how can we automate some of that documentation, whether it's through computer vision or through integrating another system, so we're automatically getting the information instead of somebody having to type it? The more we can automate that, the more accurate it is, and the less it takes away from the clinician's time at the bedside.
+
+That's been a common theme throughout, and there have been several interventions that we've redesigned to put them in the right place in the workflow so you get the right response, while also thinking about how we can automate capturing some of this data so that we're not putting so much documentation burden on people.
+
+Acadia [16:57]: Honestly, that theme of reducing burden keeps coming up a lot in my conversations.
+
+Dr. Pageler [17:05]: Absolutely.
+
+Acadia [17:06]: Given the real consequences you face in healthcare, when you train clinicians or trainees, how do you teach judgment around AI rather than just how to use a specific tool?
+
+Dr. Pageler [17:19]: Yes, that's a super important point. The tools are evolving so quickly that it's important not only to teach people about the newest tools, but to teach people how to constantly learn. That's going to be a theme. It has been a theme for a long time, and now it's becoming even more important, because everything is changing so quickly. So I think teaching people some of the fundamental principles around technology, and how people interact with technology, can be really helpful.
+
+For example, one of the concepts I often like to talk about is automation bias, or complacency; automation neglect is a newer term. This goes back a long time, to other, more basic forms of technology. As we introduce new technologies and get used to them, people may change the way they think through their processes. They may say, "Oh, the machine's telling me to do this. The computer's telling me to do this. It may be right. So even though I would've done something else, the computer must be right." Conversely, sometimes with our more experienced physicians, especially in this age of AI, we're seeing automation neglect, where somebody says, "Oh, I know how to do this. The computer must be wrong," and inappropriately ignores what it's saying.
+
+So even teaching these principles about how humans naturally interact with automation and technology can be really important in helping people evaluate going forward: Where might the pitfalls be? How do I make sure I'm appropriately monitoring? How do I make sure I'm thinking about my own internal biases and whether or not I accept this advice from the computer?
+
+Similarly, continuing to teach people how these technologies work can help them understand where their limitations may be. This is changing rapidly. If you think about generative AI right now, we know there are things like bias being integrated into large language models. It's important that people understand that, and understand where that bias may seep in. We know about hallucinations, where the systems sometimes make up facts, and again, that's based on the technology underlying those systems. People need to be very aware of that and recognize that they are responsible for checking every piece of data. So that's how we think about large language models. But each technology is going to have new limitations and new advantages. So we need to train people in how and where to go to learn about each new technology, how to learn what its limitations are, and what they need to be watching for and bringing to the table. A lot of it is about teaching people to learn and to teach themselves as the technologies evolve.
+
+Acadia [20:36]: You gave a great example of ethical tension. Could you give a specific example of where one of these ethical issues appeared in day-to-day decisions?
+
+Dr. Pageler [20:47]: There are a lot of examples. One I like to cite, because I think it's so clear as we're thinking about AI, is using AI to predict who may not show up to clinic. One of the common examples is using a predictive model, an AI model, to decide who may be at risk for not showing up to their clinic visit. I talked about all the different considerations in pediatrics; you'd want to make sure you have a model that's specific to children and families and to some of the concerns that might create barriers to them arriving at clinic.
+
+But as a health system, once you've got this model, there are a couple of different ways you could use it. In some health systems, when these models were first created, they said, "Okay, I know some people aren't going to show up to their clinic visit, and I want to make sure I'm being efficient in clinic, so I'm going to overbook my clinic. I'm going to book more people than I think could actually fit, because I know there's a high likelihood that a certain portion of people won't show, and I want to make sure we're using all that time efficiently."
+
+The challenge with that is that if a person who had trouble getting to their clinic did actually make it, they're arriving at an overpacked clinic. You can imagine in pediatrics, you might have a mom or dad who is very busy, has multiple children, and has challenges with transportation or with getting childcare in order to bring their sick child to the clinic. If they show up and the clinic is over-busy and overpacked, and the waiting room is filled to the brim, that makes their experience worse and decreases how much time they can get for their healthcare.
+
+So instead, at Stanford Children's and at a few other organizations that I know of, we look at those algorithms and think, "Okay, why are they not likely to show?" And then we call those patients and families and ask, "Are there barriers we can help you overcome? Can we change your visit to a telehealth visit? Is there a way we can help with transportation?" That's one of the very subtle ethical questions: when we have AI, how do we use it? What intervention do we pair it with? Depending on the intervention, we can have one that makes things worse for a family, or one that helps improve health equity, makes things more fair, and gets some of our families with the highest burdens better care.
+
+Acadia [23:25]: That's such a powerful example of how AI tools can either worsen inequality or help reduce it, depending on the way we shape them. As someone shaping training programs, what skills do you think future pediatricians will need that weren't emphasized when you were a student?
+
+Dr. Pageler [23:45]: I think some of this has been in existence, but it's becoming more important. Re-emphasizing the points I was making a little earlier: everything is changing so quickly. Technology is changing so quickly. So more than ever before, we need people to be lifelong learners. We've talked about that for a while, but it used to be mostly in the medical knowledge realm. We knew medicine was advancing and medical care was going to change, so we talked about training physicians to be lifelong learners, so that as medical advances came into existence, they would learn about them, knowing they needed to keep studying and keep reading journal articles to understand the latest advances. Now it's not just about healthcare advances, but also about the technology that's shaping our systems and that we need to integrate into our practices to provide the best care.
+
+So I think it's really important that some of these fundamental concepts of clinical informatics are taught to all of our medical students, residents, and fellows, so that they understand where the potential is, where the limitations are, and how to optimize the use of these technologies to provide the best care, and so they can continue to learn and stay on top of the newest technologies and incorporate them safely into their practice.
+
+Acadia [25:17]: So you're saying the key is adaptability.
+
+Dr. Pageler [25:20]: Absolutely. Absolutely. Which is challenging, but so important. And I think it can be really exciting and engaging.
+
+Acadia [25:29]: Similarly, clinical informatics wasn't even a recognized field a generation ago. How should students think about building careers around topics that don't have clear job titles yet?
+
+Dr. Pageler [25:42]: Right. For clinical informatics as a physician subspecialty, the first board exams were offered in 2013, and the first class of physicians who were board-certified in clinical informatics was in 2014. So you're right, it is a very new field, and nothing I had ever heard of when I was thinking about medicine. And that will continue to happen if we keep having new technologies and new ways to practice.
+
+On that point, I think the most important thing is to know that you're going to have to keep learning throughout your practice and throughout your lifetime, to prepare to become that lifelong learner, and to be open-minded. I had an engineering background in undergrad, so I had a little bit of a technology background, but I didn't know what clinical informatics was, because it didn't exist. When I was going through my training, my residency and my fellowship, I started to see some of these exciting questions and this new technology, the electronic health records at the time, and I got excited and interested. Like I said, I ended up working with Dr. Longhurst on a study in it, both learning the results of my particular study and learning about the broader field. And then I got to help shape the field, because we were some of the earliest people practicing it.
+
+So I think that's the trick: be open-minded. Know that you're going to be learning. Jump in, get curious, and then, as you're getting excited about something, think about how you can help shape the next generation and how you can help shape the field. It's one way to have a really great and rewarding career.
+
+Acadia [27:22]: Looking ahead, if we get AI right in pediatric healthcare, what do you hope changes for today's kids when they're patients decades from now?
+
+Dr. Pageler [27:34]: I think the potential is huge here. As we've talked about, we know that interventions in childhood can affect a lifetime and can affect our entire world. Everybody starts off as a child, so it gives you an opportunity to intervene in everybody's life. What we're hoping is that as we capture the power of AI, we can become more precise in our care. We can understand the individual child and what they specifically need to be healthy, happy, and productive throughout their life. And we can switch from intermittent, reactive care, where we only jump in and do something when something's gone wrong, to a continuous, supportive, proactive approach. We can predict, "Hey, if we do this now, it will prevent you from having problems." That's the real potential we see with AI in pediatrics, and I'm excited that so many people are working to make it a reality.
+
+Acadia [28:35]: What a beautiful vision, and I can't wait to see how it plays out.
+
+Dr. Pageler [28:40]: Me too.
+
+Acadia [28:42]: One last question. For students who care deeply about kids, systems, and impact, but worry they may need to choose just one, what would you want them to hear?
+
+Dr. Pageler [28:53]: I want them to hear that there is so much opportunity, and so much potential at the intersection of different fields. I love that there are people interested in pediatrics and technology and computer science and systems. The more we can bring together the knowledge from those different fields and really think about the opportunity at this intersection, the better off we will be. Again, I had a background in engineering and went to medical school. I didn't think those two aligned, and I've found so many places where my knowledge in different fields has really helped me see a clear path forward. So bring it on! There's so much opportunity.
+
+Acadia [29:34]: Well, Dr. Natalie, thank you so much for sharing your perspective on AI, education, systems, and what safe care looks like for kids.
+
+Dr. Pageler [29:44]: Thank you for having me. I love this podcast, and it's been my pleasure to talk with you.
+
+Acadia [29:50]: Thank you again.
+
+[Outro]
+
+And for our students listening, remember: the goal isn't to predict that one perfect job. It's to build judgment, adaptability, and curiosity, skills that grow as AI and healthcare continue to evolve.
+
+If today's conversation sparked your interest, explore the other episodes in our AI and Healthcare mini-series. And to help you visualize how these roles are changing, check out our AI and Healthcare Future Jobs map and resources linked in the show notes.
+
+This has been Paths of Curiosity in an AI World, exploring tomorrow's careers through the lens of AI. Until then, stay curious.

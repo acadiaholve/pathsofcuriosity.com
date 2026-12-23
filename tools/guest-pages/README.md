@@ -1,6 +1,6 @@
 # Guest pages, Path Finders, series pages and Guest Bookshelf
 
-Generated pages: `guests/`, `path-finder/`, `series/`, `topics/`, `episodes.html`, `bookshelf.html`, `year-1.html`, `about.html`, `teach-this.html`, `feedback.html`, and the part of `index.html` between the `home-season` markers.
+Generated pages: `guests/`, `path-finder/`, `series/`, `topics/`, `episodes.html`, `bookshelf.html`, `year-1.html`, `about.html`, `teach-this.html`, `feedback.html`, `transcripts.html`, `transcripts/`, and the part of `index.html` between the `home-season` markers.
 
 To add or change a guest:
 1. Edit the guest's entry in `guests_q1.py` to `guests_q4.py` (quotes must be word for word from the transcript).
@@ -18,6 +18,8 @@ Teach This page: text, minutes and subject lists are in `teach_this.py`. After P
 Clip guide: clips are in `clips.json` (start and stop in seconds of the YouTube video; a clip without a start stays off the page) and `clip_guide.py` builds the page. Then run `node tools/teach/render_clip_guide.js .` for the printable in `teach/`. The class slides use the same clips, so rebuild them too.
 
 Class slides: text is in `tools/teach/slide_data.py`. Run `python3 tools/teach/class_slides.py .` and then `node tools/teach/render_slides.js .` for the PowerPoint, PDF and low-ink files in `teach/`.
+
+Transcripts: the words are in `transcripts/q<N>-<NN>-<slug>.txt` and `transcripts.py` builds the pages. Correct the text file, never the HTML, then run the build.
 
 Guest Bookshelf: `bookshelf.py` builds the page, with `css/bookshelf.css` and `js/bookshelf.js`. When you add a book, podcast or pick to a guest, also add its short title and the guest's reason to `shelf_data.py` (the build stops if one is missing). Reasons in quotation marks must be word for word from the transcript; leave the reason out if the guest gave none. The "Start here" row is the `START` list in the same file.
 Books a guest wrote can have `"pub": ("Publisher", "https://...")`, a smaller link to the publisher's page. Do not add it to books a guest only recommends.

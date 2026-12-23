@@ -8,7 +8,7 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import teach_this, link_previews, start_here, clip_guide
+import teach_this, link_previews, start_here, clip_guide, transcripts
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
 
@@ -309,6 +309,7 @@ def guest_page(g, all_guests):
         cw, ch = g["cover"]["size"]
         photo = f'<img class="guest-photo guest-cover" src="../img/guests/{g["cover"]["file"]}" width="{cw}" height="{ch}" alt="{e(g["cover"]["alt"])}">'
     fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
+    transcript = f'<p class="t-link"><a href="{transcripts.href(g, up)}">Read the transcript</a></p>' if transcripts.has(g) else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
                 f"{g['name']} on Paths of Curiosity in an AI World: path from college to today, episode links and picks for students.",
                 up, f"Guest {g['name']}"), header(up, "guest")]
@@ -321,6 +322,7 @@ def guest_page(g, all_guests):
   <p class="lede" style="margin-top:18px">{e(hook)}</p>
   {fam}
   <div class="btns" aria-label="Listen to the episode">{listen_btns(ep)}</div>
+  {transcript}
 </div></div></div>''')
     if g.get("key_quote"):
         out.append(f'''<section class="band alt" aria-label="Key quote"><div class="wrap">
@@ -452,7 +454,7 @@ def episodes_page(eps, gs, nxt):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">Every episode</p>
   <h1>All episodes</h1>
-  <p class="lede">Every conversation, newest season first. Pick a topic to see just that series.</p>
+  <p class="lede">Every conversation, newest season first. Pick a topic to see just that series. Prefer to read? See the <a href="transcripts.html" style="color:inherit">transcripts</a>.</p>
   <div class="filters" role="group" aria-label="Filter by topic">{filt}</div>
   <p id="filter-status" class="meta" role="status" data-noun="episodes" style="margin-top:10px">Showing {n} episodes.</p>
 </div></div>
@@ -608,6 +610,15 @@ def clip_page(eps, gs):
     return "".join([head("Clip guide for teachers \u00b7 Paths of Curiosity in an AI World", "Short parts of our interviews to play in class, each with a start time and one question to ask.", "", "Clip guide"),
         header("", "teach"), clip_guide.body(SERIES, eps, gs, q_icon, guest_href), footer("")])
 
+def transcript_page(g):
+    up = "../"
+    return "".join([head(f"Transcript: {g['name']} \u00b7 Paths of Curiosity in an AI World", f"Read the full interview with {g['name']} from Paths of Curiosity in an AI World.", up, f"Transcript {g['name']}"),
+        header(up, "episodes"), transcripts.page_body(g, SERIES, listen_btns(g["episode"])), footer(up)])
+
+def transcripts_page(gs):
+    return "".join([head("Transcripts \u00b7 Paths of Curiosity in an AI World", "Full transcripts of every Year 1 interview from Paths of Curiosity in an AI World.", "", "Transcripts"),
+        header("", "episodes"), transcripts.list_body(gs, SERIES, q_icon), footer("")])
+
 def feedback_page():
     return "".join([head("Classroom feedback \u00b7 Paths of Curiosity in an AI World", "Used Paths of Curiosity with students? Tell Acadia and Alora how it went.", "", "Classroom feedback"),
         header("", "feedback"), f'''<main id="main">
@@ -693,9 +704,11 @@ if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes()
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
-    for d in ("guests", "path-finder", "series", "topics"): (OUT / d).mkdir(exist_ok=True)
+    for d in ("guests", "path-finder", "series", "topics", "transcripts"): (OUT / d).mkdir(exist_ok=True)
     for g in gs:
         (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs), encoding="utf-8")
+        if transcripts.has(g):
+            (OUT / transcripts.href(g)).write_text(transcript_page(g), encoding="utf-8")
         if g["has_pf"]:
             (OUT / "path-finder" / f"{pf_stem(g)}.html").write_text(card_html(g, False), encoding="utf-8")
             (OUT / "path-finder" / f"{pf_stem(g)}_low-ink.html").write_text(card_html(g, True), encoding="utf-8")
@@ -709,6 +722,7 @@ if __name__ == "__main__":
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
     (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
     (OUT / "clip-guide.html").write_text(clip_page(eps, gs), encoding="utf-8")
+    (OUT / "transcripts.html").write_text(transcripts_page(gs), encoding="utf-8")
     (OUT / "start-here.html").write_text(start_page(), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:
