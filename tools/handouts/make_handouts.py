@@ -5,7 +5,7 @@ Both are black on white, so they are already low-ink."""
 import html, pathlib, subprocess, sys
 REPO = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path.insert(0, str(REPO / "tools" / "guest-pages"))
-from press_quotes import QUOTES
+from press_quotes import RELEASE_QUOTES as QUOTES
 from start_here import CAREERS
 from site_data import SERIES, guests
 import qrcode, qrcode.image.svg

@@ -1,8 +1,13 @@
-"""Host quotes for the Press page and the one-page press release. Change them here, then run
-build_site.py and tools/handouts/make_handouts.py. (Acadia picked these Dec 23, 2026, to improve later.)"""
-# Alora's quote waits for her OK (Dec 23); add it back here once she says yes:
-# ("When I\u2019m editing, I listen for the moment that would make another student stop and think, \u2018I could do that.\u2019", "Alora Holve, producer"),
+"""Host quotes for the Press page (QUOTES) and the one-page press release (RELEASE_QUOTES).
+Change them here, then run build_site.py and tools/handouts/make_handouts.py.
+Picked Dec 23, 2026, to improve later."""
+ACADIA = ("Everyone tells students that AI will change careers. I wanted to ask the people already doing those jobs what that really looks like.",
+          "Acadia Holve, creator and host")
 QUOTES = [
-    ("Everyone tells students that AI will change careers. I wanted to ask the people already doing those jobs what that really looks like.",
-     "Acadia Holve, creator and host"),
+    ACADIA,
+    ("I want a student to finish an episode and think, \u2018I didn\u2019t know that job existed.\u2019", "Alora Holve, producer"),
+]
+RELEASE_QUOTES = [
+    ACADIA,
+    ("You don\u2019t have to love coding to have a future with AI. Our guests come from law, medicine, physics and more.", "Alora Holve, producer"),
 ]
