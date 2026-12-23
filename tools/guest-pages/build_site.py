@@ -8,7 +8,8 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import teach_this, link_previews
+import teach_this, link_previews, start_here
+from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
 
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
@@ -250,7 +251,7 @@ def footer(up):
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
     <p>{FOOT_LICENSE}</p>
   </div>
-  <div class="footer-links"><a href="{up}index.html#about">2027</a><a href="{up}year-1.html">Year 1 (2026)</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}teach-this.html">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
+  <div class="footer-links"><a href="{up}index.html#about">2027</a><a href="{up}year-1.html">Year 1 (2026)</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}teach-this.html">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -584,6 +585,7 @@ def doc_page(name):
     src = (HERE / f"{name}_body.html").read_text(encoding="utf-8")
     meta = dict(re.findall(r"<!-- (title|desc|lede): (.*?) -->\n", src))
     body = re.sub(r"^(<!-- (?:title|desc|lede): .*? -->\n)+", "", src)
+    body = body.replace("  <!-- quotes -->\n", "".join(f'  <blockquote class="quote"><p>\u201c{e(q)}\u201d</p><footer>{e(who)}</footer></blockquote>\n' for q, who in QUOTES))
     h1 = meta["title"].split(" \u00b7 ")[0]
     return "".join([head(meta["title"], meta["desc"], "", h1), header("", name), f'''<main id="main">
 <div class="hero"><div class="wrap">
@@ -595,6 +597,10 @@ def doc_page(name):
 {body.strip()}
 </div></section>
 </main>''', footer("")])
+
+def start_page():
+    return "".join([head("Start here: for students \u00b7 Paths of Curiosity in an AI World", "Four steps for students: take a five-minute quiz, hear from someone who does the job, see how they got there, and check the facts on a career.", "", "Start here"),
+        header("", "start"), start_here.body(SERIES, q_icon), footer("")])
 
 def teach_page(gs):
     return "".join([head("Teach This: free classroom guides \u00b7 Paths of Curiosity in an AI World", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
@@ -699,6 +705,7 @@ if __name__ == "__main__":
     (OUT / "year-1.html").write_text(year1_page(gs), encoding="utf-8")
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
     (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
+    (OUT / "start-here.html").write_text(start_page(), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:
         (OUT / f"{name}.html").write_text(doc_page(name), encoding="utf-8")

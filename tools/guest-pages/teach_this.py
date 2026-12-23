@@ -88,7 +88,7 @@ def body(series, gs, q_icon, guest_href):
 <section class="band alt" aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
   <div class="ways">
-    <div><h3>Counselors</h3><p>Open the career map in a one-on-one, find a job that sounds interesting, then hand over that guest\u2019s Path Finder.</p></div>
+    <div><h3>Counselors</h3><p>Open the career map in a one-on-one, find a job that sounds interesting, then hand over that guest\u2019s Path Finder. The <a href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">one-page counselor guide</a> has a 15-minute plan, and <a href="start-here.html#careers">career facts</a> link to official pay and outlook figures.</p></div>
     <div><h3>Librarians</h3><p>Build a display from the <a href="bookshelf.html">Guest Bookshelf</a>, with a Path Finder next to each guest\u2019s book.</p></div>
     <div><h3>Families</h3><p>Listen together, take the quiz, and talk over one discussion prompt. A full series also works as a homeschool unit.</p></div>
   </div>
