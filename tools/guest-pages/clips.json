@@ -102,12 +102,12 @@
  {
   "q": 2,
   "ep": 5,
-  "title": "Grounded on Monday for something you might do Thursday",
-  "about": "A Florida sheriff’s office used grades and attendance to guess which students might commit crimes. Clarence Okoh explains it with a story any teenager will get, and how the community fought back.",
-  "question": "Is it ever fair to act on something a person might do? What if the goal is to help them?",
-  "heads_up": "Mentions child abuse, police harassment and psychiatric holds. Please listen before you play it.",
-  "start": 489,
-  "stop": 771
+  "title": "Will a person ever read your application?",
+  "about": "Clarence Okoh walks through what AI may do with a job application before any person sees it, from sorting resumes to scoring video interviews, and why unfair choices can be hard to spot.",
+  "question": "A company uses AI to sort job applications. What should it have to tell you, and how could you check that it was fair?",
+  "heads_up": "",
+  "start": 1170,
+  "stop": 1370
  },
  {
   "q": 2,
