@@ -15,7 +15,6 @@ TURN = re.compile(r"^((?:Dr|Mr|Ms)\. [A-Z][\w'\u2019-]+|Acadia)(?: \[(\d+:\d\d)\
 # If a line is cut from the recording and the transcript, remove its note here.
 CORRECTIONS = {
     "erin-holve": "The introduction says Dr. Holve \u201chelped write the laws meant to protect you.\u201d That goes too far. Dr. Holve helped develop some of the first HIPAA privacy documents, including the notice patients get at the doctor\u2019s office.",
-    "syon-bhanot": "Acadia\u2019s question at 1:36 says the program in Kenya made people \u201ctwo-thirds more likely to finish\u201d their tuberculosis treatment. The study found that it cut unsuccessful treatment by about two-thirds: 4% of patients who used the program, compared with 13% of those who didn\u2019t.",
 }
 
 def source(g): return HERE / "transcripts" / f"q{g['q']}-{g['ep']:02d}-{g['slug']}.txt"
