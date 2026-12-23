@@ -102,9 +102,9 @@ G = [
 {
  "slug": "erin-holve", "q": 1, "ep": 5, "name": "Erin Holve", "short": "Dr. Holve", "he": "she",
  "family": "Dr. Holve is our aunt.",
- "role_short": "Chief Research Infrastructure Officer, PCORI",
+ "role_short": "Health Services Researcher",
  "bio": [
-  "Dr. Erin Holve is a health services researcher and methodologist, and one of the people behind the data systems that make AI in healthcare possible. She is Chief Research Infrastructure Officer at PCORI, the Patient-Centered Outcomes Research Institute.",
+  "Dr. Erin Holve is a health services researcher and methodologist, and one of the people behind the data systems that make AI in healthcare possible.",
   "Over two decades she has worked across government, research and policy to turn health data into evidence that improves care. She has also helped create shared language and standards for AI and data in health policy, so patients, clinicians and technologists can understand one another and decide together.",
  ],
  "key_quote": "Everything in research comes back to asking good questions.",
@@ -114,7 +114,7 @@ G = [
   ("Fork", "fork", "Moved from environmental science into public health.", None),
   ("Leap", "leap", "Realized she was \u201ca good translator\u201d between technical people and everyone else.",
    "She saw that people often talk past one another with jargon, and that technical people can\u2019t always talk to less technical people. She realized early that she was \u201ca good translator.\u201d"),
-  ("Today", "today", "Builds the research data systems at PCORI that make trustworthy health AI possible.", None),
+  ("Today", "today", "Works on the data systems behind trustworthy health AI.", None),
  ],
  "advice_label": "Her advice to you",
  "advice": "One of the things you really want to try to do in your career is continue to follow the things that interest you.",

@@ -60,7 +60,7 @@ P = {
   ("studied", "", "PhD in public health, Johns Hopkins", ""),
   ("job", "", "Policy analyst, Kaiser Family Foundation", ""),
   ("job", "Leap", "AcademyHealth, then DC\u2019s health care agency", "Found she was \u201c**a good translator**.\u201d"),
-  ("today", "", "Chief Research Infrastructure Officer, PCORI", "Builds the data systems behind trustworthy health AI."),
+  ("today", "", "Health Services Researcher", "Works on the data systems behind trustworthy health AI."),
  ],
  about="Over two decades she has worked across government, research and policy to turn health data into evidence that improves care. She has helped create shared language and standards for AI and data in health policy, so patients, clinicians and technologists can understand one another.",
  site=None),
