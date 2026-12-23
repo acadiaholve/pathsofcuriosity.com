@@ -233,7 +233,7 @@ def header(up, current=None):
     # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
     items = [("2027", f"{up}index.html#about", "roadmap"), ("Episodes", f"{up}episodes.html", "episodes"),
              ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
-             ("Teach This", f"{up}teach-this.html", "teach"), ("About Us", f"{up}about.html", "about"),
+             ("Students", f"{up}start-here.html", "start"), ("Teach This", f"{up}teach-this.html", "teach"), ("About Us", f"{up}about.html", "about"),
              ("Press", f"{up}press.html", "press")]
     if current in ("series", "topics", "guest"):
         current = "episodes"
