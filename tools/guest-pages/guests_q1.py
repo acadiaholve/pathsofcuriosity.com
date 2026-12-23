@@ -3,7 +3,7 @@
 G = [
 {
  "slug": "christopher-longhurst", "q": 1, "ep": 1, "name": "Christopher Longhurst", "short": "Dr. Longhurst", "he": "he",
- "family": "Dr. Longhurst is our uncle. We invited him because he leads his field.",
+ "family": "Dr. Longhurst is our uncle.",
  "role_short": "CEO, Seattle Children\u2019s Hospital",
  "bio": [
   "Dr. Christopher Longhurst is a pediatrician, a national leader in digital health, and the chief executive officer of Seattle Children\u2019s Hospital.",
@@ -101,7 +101,7 @@ G = [
 },
 {
  "slug": "erin-holve", "q": 1, "ep": 5, "name": "Erin Holve", "short": "Dr. Holve", "he": "she",
- "family": "Dr. Holve is our aunt. We invited her because she leads her field.",
+ "family": "Dr. Holve is our aunt.",
  "role_short": "Chief Research Infrastructure Officer, PCORI",
  "bio": [
   "Dr. Erin Holve is a health services researcher and methodologist, and one of the people behind the data systems that make AI in healthcare possible. She is Chief Research Infrastructure Officer at PCORI, the Patient-Centered Outcomes Research Institute.",
