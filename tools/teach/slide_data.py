@@ -79,7 +79,7 @@ GUEST_SLIDES = {
    "hook": "In fourth grade, wanted to be a Supreme Court justice or the head of NASA.",
    "open": "If an algorithm makes a biased decision and no person chose it, who is responsible?",
    "talk": "How should someone challenge a decision made by a model? What would you want a company or government to be required to explain?",
-   "know": "child abuse, police harassment and psychiatric holds"},
+   "know": "child abuse, police harassment and psychiatric holds (not in the clip)"},
  "jennifer-leonard": {"name": "Jennifer Leonard", "role": "Founder, Creative Lawyers",
    "hook": "Was chief innovation officer at Penn\u2019s law school. Now helps lawyers and law schools adapt to AI.",
    "open": "If AI can research, draft, and argue, what should a law student actually learn to do?",
