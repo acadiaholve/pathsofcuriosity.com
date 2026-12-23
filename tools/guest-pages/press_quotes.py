@@ -1,7 +1,7 @@
 """Host quotes for the Press page (QUOTES) and the one-page press release (RELEASE_QUOTES).
 Change them here, then run build_site.py and tools/handouts/make_handouts.py.
 Picked Dec 23, 2026, to improve later."""
-ACADIA = "Acadia Holve, creator and host"
+ACADIA = "Acadia Holve, host"
 QUOTES = [
     ("I\u2019m growing up at the same time as AI. So I decided to ask the experts the questions my generation is already asking.", ACADIA),
     ("I want a student to finish an episode and think, \u2018I didn\u2019t know that job existed.\u2019", "Alora Holve, producer"),
