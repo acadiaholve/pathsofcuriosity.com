@@ -1,0 +1,242 @@
+[
+ {
+  "q": 1,
+  "ep": 1,
+  "title": "Can AI give doctors more time with patients?",
+  "about": "Going digital made care safer, but it put doctors behind keyboards. Dr. Longhurst thinks AI note-taking can bring back eye contact, and explains why he doesn’t expect people to disappear from health care.",
+  "question": "Computers fixed one problem in hospitals and caused another. What new problem might AI note-taking cause, and how would you catch it early?",
+  "heads_up": "",
+  "start": 341,
+  "stop": 673
+ },
+ {
+  "q": 1,
+  "ep": 2,
+  "title": "Are people any good at catching AI’s mistakes?",
+  "about": "It is hard for anyone to catch a rare mistake in something that is usually right. Dr. Adler-Milstein asks whether doctors are being set up to fail, and describes using one AI to check another.",
+  "question": "Think of a tool you trust because it is usually right. How would you notice the one time it was wrong?",
+  "heads_up": "",
+  "start": 352,
+  "stop": 707
+ },
+ {
+  "q": 1,
+  "ep": 3,
+  "title": "The AI that spots sepsis hours early",
+  "about": "Dr. Wardi explains sepsis in plain words, why it is so easy to miss, and how a warning four to six hours early was followed by fewer deaths at UC San Diego.",
+  "question": "The AI warns that a patient may get sepsis, but the patient looks fine to you. What do you do next, and what would you want to know first?",
+  "heads_up": "Talks about patients dying.",
+  "start": 374,
+  "stop": 688
+ },
+ {
+  "q": 1,
+  "ep": 4,
+  "title": "Same AI prediction, two very different choices",
+  "about": "First, why people trust computers too much or too little. Then a clear example: an AI predicts which families may miss a visit. One clinic overbooks. Another calls to ask how it can help.",
+  "question": "Both clinics used the same prediction. What made one use fair and the other unfair? Where else could a prediction be used to help or to punish?",
+  "heads_up": "",
+  "start": 1025,
+  "stop": 1414
+ },
+ {
+  "q": 1,
+  "ep": 5,
+  "title": "Who does your health information belong to?",
+  "about": "Sharing health records could help doctors learn what works. It can also make companies money. Dr. Holve explains what HIPAA protects, and why health details typed into a chatbot may not be covered.",
+  "question": "Would you share your health information if it helped other patients? Would your answer change if a company made money from it?",
+  "heads_up": "",
+  "start": 485,
+  "stop": 796
+ },
+ {
+  "q": 1,
+  "ep": 6,
+  "title": "What could your earbuds tell your doctor?",
+  "about": "Dr. Goel says we barely use what our watches already measure. His lab is testing whether earbuds and watches can show a doctor how a child with hyperactivity moves in class, without a camera.",
+  "question": "Would you be OK with your earbuds telling a doctor how you sit and move in math class? What rules would you want first?",
+  "heads_up": "Mentions children with hyperactivity.",
+  "start": 427,
+  "stop": 770
+ },
+ {
+  "q": 2,
+  "ep": 1,
+  "title": "What your phone tells people as you walk around town",
+  "about": "A walk through town, and everything that records it: cell towers, apps, license plate readers and store cameras. It includes the Supreme Court case Nathan Wessler argued and won.",
+  "question": "Police need a warrant to get your location from a phone company. Should they need one to buy it from a data company? Why or why not?",
+  "heads_up": "Names federal agencies, including ICE and the FBI. Mentions a gynecologist visit and a boyfriend as examples of private stops.",
+  "start": 751,
+  "stop": 1068
+ },
+ {
+  "q": 2,
+  "ep": 2,
+  "title": "Same ride, different pay",
+  "about": "Two drivers can be offered different pay for the same ride and never know why. Professor Dubal explains why drivers compare the work to gambling.",
+  "question": "Two people do the same job at the same time. Is it ever fair to pay them different amounts? What should the company have to tell them?",
+  "heads_up": "A strong point of view on gig companies, so a good one to pair with another side. She also says clearly that one viral post about “desperation scores” was fake.",
+  "start": 1200,
+  "stop": 1586
+ },
+ {
+  "q": 2,
+  "ep": 3,
+  "title": "The AI judge and the broken earring",
+  "about": "Dr. Grossman shows audiences real and fake photos, and most people do no better than guessing. Then a true story: she took a $12 pair of earrings to an online AI judge and won $2.38.",
+  "question": "Which disputes would you let an AI judge decide, and which need a person? Where do you draw the line?",
+  "heads_up": "Mentions immigration arrests at courthouses, murder cases and drug use, each in passing.",
+  "start": 1474,
+  "stop": 1815
+ },
+ {
+  "q": 2,
+  "ep": 4,
+  "title": "Two students, two feeds, two realities",
+  "about": "Two people sitting side by side on the same app can see worlds that don’t overlap. Dr. Srinivasan explains why that is a problem for democracy, and how the internet was meant to work.",
+  "question": "Open the same app as the person next to you, or picture doing it. What is on your feed that isn’t on theirs, and who decided that?",
+  "heads_up": "Kept short on purpose. Just before and just after this part, the talk turns to current politics, so stop on time.",
+  "start": 1059,
+  "stop": 1293
+ },
+ {
+  "q": 2,
+  "ep": 5,
+  "title": "Grounded on Monday for something you might do Thursday",
+  "about": "A Florida sheriff’s office used grades and attendance to guess which students might commit crimes. Clarence Okoh explains it with a story any teenager will get, and how the community fought back.",
+  "question": "Is it ever fair to act on something a person might do? What if the goal is to help them?",
+  "heads_up": "Mentions child abuse, police harassment and psychiatric holds. Please listen before you play it.",
+  "start": 489,
+  "stop": 771
+ },
+ {
+  "q": 2,
+  "ep": 6,
+  "title": "Weeks of work, done in minutes",
+  "about": "As a new lawyer, Jennifer Leonard sorted boxes of paper by hand for weeks. AI can now do it in minutes. So how will beginners learn, and will we need fewer lawyers?",
+  "question": "Beginners often learn by doing the boring work. If AI does that work, how should new people learn the job?",
+  "heads_up": "",
+  "start": 512,
+  "stop": 856
+ },
+ {
+  "q": 3,
+  "ep": 1,
+  "title": "Why the fruit is at eye level",
+  "about": "What a nudge is, with a school cafeteria as the example. Then how apps keep you scrolling, and how to tell a helpful nudge from a sneaky one.",
+  "question": "Find one nudge in our school or on your phone. Who does it help, you or the person who made it?",
+  "heads_up": "",
+  "start": 542,
+  "stop": 964
+ },
+ {
+  "q": 3,
+  "ep": 2,
+  "title": "Why can car insurance ask, but a credit card can’t?",
+  "about": "Car insurance can charge teenage boys more than girls. A credit card company can’t use gender at all. Aaron Klein shows how the same fact can be legal in one place and illegal in another.",
+  "question": "Should a company be able to charge you more for something you can’t control? Make a rule that works for both car insurance and credit cards.",
+  "heads_up": "Talks about divorce and bankruptcy.",
+  "start": 1585,
+  "stop": 1905
+ },
+ {
+  "q": 3,
+  "ep": 3,
+  "title": "When the only button says “I accept”",
+  "about": "Alex Rosenblat reads the forms most people skip. One was marked “Required” when it wasn’t. She also tells how hard it was to get a copy of her own signed form from a hospital.",
+  "question": "Think of the last time you tapped “I accept.” Could you have said no? What would a fair form look like?",
+  "heads_up": "Talks about a pregnancy and a child’s minor surgery.",
+  "start": 852,
+  "stop": 1201
+ },
+ {
+  "q": 3,
+  "ep": 4,
+  "title": "Does this make my life better?",
+  "about": "The mechanic asks how a technology works. The Luddite asks who it works for. Dr. Sadowski borrows a tidying-up trick, holding each thing up and asking a question, and tries it on technology.",
+  "question": "Pick one technology you use every day and hold it up to the test: does it make your life better, and does it make society better? What should happen if the answer is no?",
+  "heads_up": "A strong point of view about tech companies.",
+  "start": 1922,
+  "stop": 2224
+ },
+ {
+  "q": 3,
+  "ep": 5,
+  "title": "Five students, one computer, five mice",
+  "about": "A clever idea let five children share one computer. It worked in tests, then failed in many schools. Dr. Toyama learned that technology makes more of whatever is already there, good or bad.",
+  "question": "Pick an app you know well. What good thing in people does it make bigger, and what bad thing?",
+  "heads_up": "",
+  "start": 109,
+  "stop": 489
+ },
+ {
+  "q": 3,
+  "ep": 6,
+  "title": "The AI says skip your dream school. Now what?",
+  "about": "An algorithm may be better than you at guessing your chances. It still can’t tell you what those chances are worth to you. Dr. Dietvorst explains with a rainy concert, then with courts.",
+  "question": "The AI says you have a 5% chance of getting into your dream school. Would you apply? What do you know that the AI doesn’t?",
+  "heads_up": "Mentions jail and punishing people for crimes they haven’t committed.",
+  "start": 772,
+  "stop": 1213
+ },
+ {
+  "q": 4,
+  "ep": 1,
+  "title": "The discovery that wasn’t",
+  "about": "A student brought Dr. Whiteson data that looked just like a new particle. After six months of checking, they opened the half of the data they had saved, and it was gone.",
+  "question": "Why did the team keep half of the data closed until the end? What could have gone wrong if they had looked at all of it first?",
+  "heads_up": "",
+  "start": 742,
+  "stop": 1021
+ },
+ {
+  "q": 4,
+  "ep": 2,
+  "title": "Where did the elements come from?",
+  "about": "At first the universe was nearly all hydrogen and helium. Stars made the rest, up to iron. Dr. Spyrou explains what is still a mystery, and how a lab on Earth can copy the inside of a star.",
+  "question": "Your blood has iron in it. Trace that iron back as far as you can. Where does the story start?",
+  "heads_up": "",
+  "start": 669,
+  "stop": 937
+ },
+ {
+  "q": 4,
+  "ep": 3,
+  "title": "What volunteers spotted that the machine missed",
+  "about": "A detector built to hear black holes also picks up wind, cars and earthquakes. Volunteers around the world help sort the noise, and they found kinds the AI had never seen.",
+  "question": "What are people still better at than AI in this project? Name another job where you would want both.",
+  "heads_up": "",
+  "start": 1057,
+  "stop": 1336
+ },
+ {
+  "q": 4,
+  "ep": 4,
+  "title": "How do you fit a universe in a computer?",
+  "about": "No computer can track every star, so Dr. O’Shea has to choose what to leave out. Then he checks his pretend galaxies against real ones seen by telescopes.",
+  "question": "Say you had to build a computer model of our school lunch line. What would you include, what would you leave out, and how would you check it?",
+  "heads_up": "",
+  "start": 279,
+  "stop": 541
+ },
+ {
+  "q": 4,
+  "ep": 5,
+  "title": "Looking for a donut in the dark",
+  "about": "If dark matter hits this camera, one kind should show up as a donut. Dr. Kurinsky explains how to tell a real signal from a glow, and tells how an AI gave him a confident answer that broke a law of physics.",
+  "question": "The AI’s answer was wrong, but its explanation sounded great. How could you catch that in a subject you are still learning?",
+  "heads_up": "The hardest science of the 24. Best after students know the word “qubit”.",
+  "start": 644,
+  "stop": 992
+ },
+ {
+  "q": 4,
+  "ep": 6,
+  "title": "Quantum paint",
+  "about": "Dr. Ghose explains a quantum computer with Lego and a dial, then entanglement with two colors of paint you can’t separate.",
+  "question": "Dr. Ghose uses Lego, a dial and paint. Which picture helped you most, and where does that picture stop working?",
+  "heads_up": "",
+  "start": 519,
+  "stop": 933
+ }
+]

@@ -407,3 +407,18 @@ main p a, .know-list a { text-underline-offset: 3px; }
 .doc .quote p { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; line-height: 1.5; color: var(--white); }
 .doc .quote footer { margin-top: 6px; font-size: 14px; color: var(--gray); }
 .doc > .btns { margin: 16px 0 8px; }
+
+/* Clip guide for teachers (Dec 23) */
+.clip-h { display: flex; align-items: center; gap: 12px; }
+.clips { list-style: none; padding: 0; }
+.clip { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 14px 40px; padding: 26px 0; border-top: 1px solid var(--line); }
+.clip:first-child { border-top: 0; padding-top: 10px; }
+.clip h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; }
+.clip-who a:first-child { color: var(--white); font-weight: 600; }
+.clip-q { border-left: 3px solid var(--gold); padding-left: 16px; color: var(--white); font-size: 17px; }
+.clip-q strong { display: block; font-size: 14px; color: var(--gold); }
+.clip-heads { font-size: 15px; }
+.clip-heads strong { color: var(--white); }
+.clip-play span:not(.sr-only) { display: block; font-size: 14px; margin-top: 8px; color: var(--text); }
+@media (max-width: 720px) { .clip { grid-template-columns: 1fr; } }
+@media print { .clip-q, .clip-q strong, .clip-heads strong, .clip-who a:first-child { color: #000; } }
