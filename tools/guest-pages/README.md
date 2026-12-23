@@ -15,7 +15,9 @@ Edit the About text in `about_body.html` and the feedback form in `feedback_form
 
 Teach This page: text, minutes and subject lists are in `teach_this.py`. After Path Finders change, run `node tools/teach/render_class_sets.js .` to remake the printable class sets in `teach/`. The Listening Sheet comes from `python3 tools/teach/build_listening_sheet.py .` and the Student Reflection Page from `python3 tools/teach/build_reflection_page.py .`.
 
-Clip guide: clips are in `clips.json` (start and stop in seconds of the YouTube video; a clip without a start stays off the page) and `clip_guide.py` builds the page. Then run `node tools/teach/render_clip_guide.js .` for the printable in `teach/`.
+Clip guide: clips are in `clips.json` (start and stop in seconds of the YouTube video; a clip without a start stays off the page) and `clip_guide.py` builds the page. Then run `node tools/teach/render_clip_guide.js .` for the printable in `teach/`. The class slides use the same clips, so rebuild them too.
+
+Class slides: text is in `tools/teach/slide_data.py`. Run `python3 tools/teach/class_slides.py .` and then `node tools/teach/render_slides.js .` for the PowerPoint, PDF and low-ink files in `teach/`.
 
 Guest Bookshelf: `bookshelf.py` builds the page, with `css/bookshelf.css` and `js/bookshelf.js`. When you add a book, podcast or pick to a guest, also add its short title and the guest's reason to `shelf_data.py` (the build stops if one is missing). Reasons in quotation marks must be word for word from the transcript; leave the reason out if the guest gave none. The "Start here" row is the `START` list in the same file.
 Books a guest wrote can have `"pub": ("Publisher", "https://...")`, a smaller link to the publisher's page. Do not add it to books a guest only recommends.
