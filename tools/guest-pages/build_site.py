@@ -8,7 +8,7 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import teach_this, link_previews, start_here
+import teach_this, link_previews, start_here, clip_guide
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
 
@@ -604,6 +604,10 @@ def teach_page(gs):
     return "".join([head("Teach This: free classroom guides \u00b7 Paths of Curiosity in an AI World", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
         header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href), footer("")])
 
+def clip_page(eps, gs):
+    return "".join([head("Clip guide for teachers \u00b7 Paths of Curiosity in an AI World", "Short parts of our interviews to play in class, each with a start time and one question to ask.", "", "Clip guide"),
+        header("", "teach"), clip_guide.body(SERIES, eps, gs, q_icon, guest_href), footer("")])
+
 def feedback_page():
     return "".join([head("Classroom feedback \u00b7 Paths of Curiosity in an AI World", "Used Paths of Curiosity with students? Tell Acadia and Alora how it went.", "", "Classroom feedback"),
         header("", "feedback"), f'''<main id="main">
@@ -687,6 +691,8 @@ def update_home(eps, gs, nxt):
 
 if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes()
+    if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
+        print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
     for d in ("guests", "path-finder", "series", "topics"): (OUT / d).mkdir(exist_ok=True)
     for g in gs:
         (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs), encoding="utf-8")
@@ -702,6 +708,7 @@ if __name__ == "__main__":
     (OUT / "year-1.html").write_text(year1_page(gs), encoding="utf-8")
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
     (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
+    (OUT / "clip-guide.html").write_text(clip_page(eps, gs), encoding="utf-8")
     (OUT / "start-here.html").write_text(start_page(), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:

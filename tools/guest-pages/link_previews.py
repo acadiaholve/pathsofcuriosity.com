@@ -44,6 +44,7 @@ def cards():
         add(f"topics/{s['topic']}.html", f"topic-{s['topic']}", "Browse by topic", s["title"], s["areas"], ICONS[q])
     add(f"series/{NEXT_YEAR}-q{NEXT['q']}.html", f"series-{NEXT_YEAR}-q{NEXT['q']}", f"Q{NEXT['q']} {NEXT_YEAR} series", NEXT["title"], f"Starts {NEXT['starts']}", ICONS[NEXT["icon"]])
     add("teach-this.html", "teach-this", "For educators", "Teach This", "Free classroom guides, student handouts and a one-class plan", SITE_ICONS["board"])
+    add("clip-guide.html", "clip-guide", "For educators", "Clip Guide", "Short parts of our interviews to play in class, with a question to ask", MIC)
     add("bookshelf.html", "bookshelf", "From our guests", "Guest Bookshelf", "Books our guests wrote and the ones they recommend", SITE_ICONS["book"])
     add("year-1.html", "year-1", f"Year 1 \u00b7 {YEAR}", f"The {YEAR} Season", "Four series and 24 guests on how AI is changing their work", MIC)
     add("episodes.html", "episodes", "Listen", "All Episodes", "Every conversation, by year and topic", MIC)
