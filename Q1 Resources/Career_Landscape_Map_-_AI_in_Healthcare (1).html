@@ -256,6 +256,12 @@
     line-height: 1.3;
   }
 
+
+  /* Guest numbers link to guest pages (Dec 23) */
+  a.guest-pill { text-decoration: none; }
+  a.guest-pill:hover .pill-name, a.guest-pill:focus-visible .pill-name { text-decoration: underline; }
+  a.guest-tag { text-decoration: none; cursor: pointer; }
+  a.guest-tag:hover { box-shadow: 0 0 0 2px #e8f0fa; }
   .guest-tags {
     display: flex;
     gap: 4px;
@@ -622,12 +628,12 @@
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
       <div>
-        <span class="guest-pill"><span class="guest-dot">1</span>Chris Longhurst · Seattle Children's</span>
-        <span class="guest-pill"><span class="guest-dot">2</span>Julia Adler-Milstein · UCSF</span>
-        <span class="guest-pill"><span class="guest-dot">3</span>Gabriel Wardi · UC San Diego</span>
-        <span class="guest-pill"><span class="guest-dot">4</span>Natalie Pageler · Stanford Children's</span>
-        <span class="guest-pill"><span class="guest-dot">5</span>Erin Holve · PCORI</span>
-        <span class="guest-pill"><span class="guest-dot">6</span>Mayank Goel · Carnegie Mellon</span>
+        <a class="guest-pill" href="../guests/christopher-longhurst.html"><span class="guest-dot" aria-hidden="true">1</span><span class="pill-name">Chris Longhurst · Seattle Children's</span></a>
+        <a class="guest-pill" href="../guests/julia-adler-milstein.html"><span class="guest-dot" aria-hidden="true">2</span><span class="pill-name">Julia Adler-Milstein · UCSF</span></a>
+        <a class="guest-pill" href="../guests/gabriel-wardi.html"><span class="guest-dot" aria-hidden="true">3</span><span class="pill-name">Gabriel Wardi · UC San Diego</span></a>
+        <a class="guest-pill" href="../guests/natalie-pageler.html"><span class="guest-dot" aria-hidden="true">4</span><span class="pill-name">Natalie Pageler · Seattle Children's</span></a>
+        <a class="guest-pill" href="../guests/erin-holve.html"><span class="guest-dot" aria-hidden="true">5</span><span class="pill-name">Erin Holve · PCORI</span></a>
+        <a class="guest-pill" href="../guests/mayank-goel.html"><span class="guest-dot" aria-hidden="true">6</span><span class="pill-name">Mayank Goel · Carnegie Mellon</span></a>
       </div>
     </div>
   </div>
@@ -649,8 +655,8 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">AI-Augmented Clinician<br><span style="font-weight:400;font-size:11.5px;color:#8892b0">Physician / NP / PA</span></div>
             <div class="guest-tags">
-              <div class="guest-tag" title="Chris Longhurst — restoring clinician time through AI">1</div>
-              <div class="guest-tag" title="Gabriel Wardi — AI-assisted ICU decision-making">3</div>
+              <a class="guest-tag" href="../guests/christopher-longhurst.html" title="Chris Longhurst — restoring clinician time through AI" aria-label="Guest 1, Chris Longhurst — restoring clinician time through AI">1</a>
+              <a class="guest-tag" href="../guests/gabriel-wardi.html" title="Gabriel Wardi — AI-assisted ICU decision-making" aria-label="Guest 3, Gabriel Wardi — AI-assisted ICU decision-making">3</a>
             </div>
           </div>
           <div class="role-desc">Delivers hands-on patient care while using AI tools to flag risks, draft notes, and surface patterns — freeing more time for human judgment and connection.</div>
@@ -664,7 +670,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">ICU / Critical Care Specialist</div>
             <div class="guest-tags">
-              <div class="guest-tag" title="Gabriel Wardi — predictive models in the ICU">3</div>
+              <a class="guest-tag" href="../guests/gabriel-wardi.html" title="Gabriel Wardi — predictive models in the ICU" aria-label="Guest 3, Gabriel Wardi — predictive models in the ICU">3</a>
             </div>
           </div>
           <div class="role-desc">Uses predictive AI models to anticipate patient deterioration hours before it happens, enabling earlier, targeted interventions in high-stakes environments.</div>
@@ -691,8 +697,8 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Clinical / Physician Informaticist</div>
             <div class="guest-tags">
-              <div class="guest-tag" title="Julia Adler-Milstein — health data systems and EHR evolution">2</div>
-              <div class="guest-tag" title="Natalie Pageler — CHIO designing trustworthy AI tools">4</div>
+              <a class="guest-tag" href="../guests/julia-adler-milstein.html" title="Julia Adler-Milstein — health data systems and EHR evolution" aria-label="Guest 2, Julia Adler-Milstein — health data systems and EHR evolution">2</a>
+              <a class="guest-tag" href="../guests/natalie-pageler.html" title="Natalie Pageler — CHIO designing trustworthy AI tools" aria-label="Guest 4, Natalie Pageler — CHIO designing trustworthy AI tools">4</a>
             </div>
           </div>
           <div class="role-desc">Acts as the translator between clinicians and technology teams — designing health records and AI tools that actually work in real hospitals and earn clinician trust.</div>
@@ -706,8 +712,8 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Chief Health Information Officer<br><span style="font-weight:400;font-size:11.5px;color:#8892b0">(CHIO / CMIO)</span></div>
             <div class="guest-tags">
-              <div class="guest-tag" title="Chris Longhurst — health system CEO, former CMIO">1</div>
-              <div class="guest-tag" title="Natalie Pageler — CHIO at Stanford Children's">4</div>
+              <a class="guest-tag" href="../guests/christopher-longhurst.html" title="Chris Longhurst — health system CEO, former CMIO" aria-label="Guest 1, Chris Longhurst — health system CEO, former CMIO">1</a>
+              <a class="guest-tag" href="../guests/natalie-pageler.html" title="Natalie Pageler — CHIO at Stanford Children's" aria-label="Guest 4, Natalie Pageler — CHIO at Stanford Children's">4</a>
             </div>
           </div>
           <div class="role-desc">Leads an entire health system's technology strategy, deciding which AI tools to deploy, how to monitor them, and how to protect patients when models behave unexpectedly.</div>
@@ -734,8 +740,8 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Health Data Scientist / ML Engineer</div>
             <div class="guest-tags">
-              <div class="guest-tag" title="Julia Adler-Milstein — data systems and evidence generation">2</div>
-              <div class="guest-tag" title="Mayank Goel — passive sensing ML research">6</div>
+              <a class="guest-tag" href="../guests/julia-adler-milstein.html" title="Julia Adler-Milstein — data systems and evidence generation" aria-label="Guest 2, Julia Adler-Milstein — data systems and evidence generation">2</a>
+              <a class="guest-tag" href="../guests/mayank-goel.html" title="Mayank Goel — passive sensing ML research" aria-label="Guest 6, Mayank Goel — passive sensing ML research">6</a>
             </div>
           </div>
           <div class="role-desc">Builds machine learning models using clinical and environmental data to predict risk, identify patterns, and support diagnostic decisions — with a constant eye on fairness and interpretability.</div>
@@ -749,7 +755,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Passive Sensing Researcher</div>
             <div class="guest-tags">
-              <div class="guest-tag" title="Mayank Goel — using everyday devices to monitor health unobtrusively">6</div>
+              <a class="guest-tag" href="../guests/mayank-goel.html" title="Mayank Goel — using everyday devices to monitor health unobtrusively" aria-label="Guest 6, Mayank Goel — using everyday devices to monitor health unobtrusively">6</a>
             </div>
           </div>
           <div class="role-desc">Designs AI systems that use everyday devices — phones, laptops, cameras — to monitor health signals without patients actively doing anything, raising powerful questions about privacy and consent.</div>
@@ -776,8 +782,8 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">AI Safety &amp; Ethics Lead</div>
             <div class="guest-tags">
-              <div class="guest-tag" title="Natalie Pageler — trust and safe deployment of AI in pediatric care">4</div>
-              <div class="guest-tag" title="Erin Holve — patient-centered research priorities and equity">5</div>
+              <a class="guest-tag" href="../guests/natalie-pageler.html" title="Natalie Pageler — trust and safe deployment of AI in pediatric care" aria-label="Guest 4, Natalie Pageler — trust and safe deployment of AI in pediatric care">4</a>
+              <a class="guest-tag" href="../guests/erin-holve.html" title="Erin Holve — patient-centered research priorities and equity" aria-label="Guest 5, Erin Holve — patient-centered research priorities and equity">5</a>
             </div>
           </div>
           <div class="role-desc">Audits AI tools for bias, designs responsible deployment guidelines, and advocates for patients whose needs might be overlooked in model training or health system priorities.</div>
@@ -791,7 +797,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Health Research Policy Director</div>
             <div class="guest-tags">
-              <div class="guest-tag" title="Erin Holve — PCORI directs patient-centered outcomes research funding">5</div>
+              <a class="guest-tag" href="../guests/erin-holve.html" title="Erin Holve — PCORI directs patient-centered outcomes research funding" aria-label="Guest 5, Erin Holve — PCORI directs patient-centered outcomes research funding">5</a>
             </div>
           </div>
           <div class="role-desc">Shapes which health problems AI research actually targets — deciding funding priorities, setting evidence standards, and ensuring research reflects what patients actually need.</div>
@@ -820,7 +826,7 @@
         <div class="role-header">
           <div class="role-name" role="heading" aria-level="3">Healthcare Operations Analyst</div>
           <div class="guest-tags">
-            <div class="guest-tag" title="Chris Longhurst — health system leadership and operational AI">1</div>
+            <a class="guest-tag" href="../guests/christopher-longhurst.html" title="Chris Longhurst — health system leadership and operational AI" aria-label="Guest 1, Chris Longhurst — health system leadership and operational AI">1</a>
           </div>
         </div>
         <div class="role-desc">Uses AI to optimize hospital flow, predict staffing needs, reduce bottlenecks in surgical scheduling, and make health systems run more efficiently — often invisible but high-impact.</div>
@@ -834,7 +840,7 @@
         <div class="role-header">
           <div class="role-name" role="heading" aria-level="3">Public Health &amp; Community Analyst</div>
           <div class="guest-tags">
-            <div class="guest-tag" title="Erin Holve — population-level health equity and outcomes research">5</div>
+            <a class="guest-tag" href="../guests/erin-holve.html" title="Erin Holve — population-level health equity and outcomes research" aria-label="Guest 5, Erin Holve — population-level health equity and outcomes research">5</a>
           </div>
         </div>
         <div class="role-desc">Applies AI to population-level data to identify health disparities, forecast outbreaks, measure access gaps, and translate findings into community-level interventions that reach the most vulnerable.</div>

@@ -256,6 +256,12 @@
     line-height: 1.3;
   }
 
+
+  /* Guest numbers link to guest pages (Dec 23) */
+  a.guest-pill { text-decoration: none; }
+  a.guest-pill:hover .pill-name, a.guest-pill:focus-visible .pill-name { text-decoration: underline; }
+  a.guest-tag { text-decoration: none; cursor: pointer; }
+  a.guest-tag:hover { box-shadow: 0 0 0 2px #e8f0fa; }
   .guest-tags {
     display: flex;
     gap: 4px;
@@ -622,12 +628,12 @@
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
       <div>
-        <span class="guest-pill"><span class="guest-dot">1</span>Syon Bhanot · Swarthmore</span>
-        <span class="guest-pill"><span class="guest-dot">2</span>Aaron Klein · Brookings</span>
-        <span class="guest-pill"><span class="guest-dot">3</span>Alex Rosenblat · The Markup &amp; CalMatters</span>
-        <span class="guest-pill"><span class="guest-dot">4</span>Jathan Sadowski · Monash</span>
-        <span class="guest-pill"><span class="guest-dot">5</span>Kentaro Toyama · U. Michigan</span>
-        <span class="guest-pill"><span class="guest-dot">6</span>Berkeley Dietvorst · Chicago Booth</span>
+        <a class="guest-pill" href="../guests/syon-bhanot.html"><span class="guest-dot" aria-hidden="true">1</span><span class="pill-name">Syon Bhanot · Swarthmore</span></a>
+        <a class="guest-pill" href="../guests/aaron-klein.html"><span class="guest-dot" aria-hidden="true">2</span><span class="pill-name">Aaron Klein · Brookings</span></a>
+        <a class="guest-pill" href="../guests/alex-rosenblat.html"><span class="guest-dot" aria-hidden="true">3</span><span class="pill-name">Alex Rosenblat · The Markup &amp; CalMatters</span></a>
+        <a class="guest-pill" href="../guests/jathan-sadowski.html"><span class="guest-dot" aria-hidden="true">4</span><span class="pill-name">Jathan Sadowski · Monash</span></a>
+        <a class="guest-pill" href="../guests/kentaro-toyama.html"><span class="guest-dot" aria-hidden="true">5</span><span class="pill-name">Kentaro Toyama · U. Michigan</span></a>
+        <a class="guest-pill" href="../guests/berkeley-dietvorst.html"><span class="guest-dot" aria-hidden="true">6</span><span class="pill-name">Berkeley Dietvorst · Chicago Booth</span></a>
       </div>
     </div>
   </div>
@@ -649,7 +655,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Behavioral Economist</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Syon Bhanot: field experiments on nudges and behavior">1</div>
+            <a class="guest-tag" href="../guests/syon-bhanot.html" title="Syon Bhanot: field experiments on nudges and behavior" aria-label="Guest 1, Syon Bhanot: field experiments on nudges and behavior">1</a>
           </div>
           </div>
           <div class="role-desc">Designs and runs real-world experiments to learn which small design choices (defaults, reminders, framing) change what people do, from saving water to using health programs.</div>
@@ -663,7 +669,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Decision Scientist &amp; Judgment Researcher</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Berkeley Dietvorst: algorithm aversion and decision-making">6</div>
+            <a class="guest-tag" href="../guests/berkeley-dietvorst.html" title="Berkeley Dietvorst: algorithm aversion and decision-making" aria-label="Guest 6, Berkeley Dietvorst: algorithm aversion and decision-making">6</a>
           </div>
           </div>
           <div class="role-desc">Studies how people make decisions and why they trust or reject advice from algorithms, helping organizations design tools that people will actually use.</div>
@@ -690,7 +696,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Consumer Finance &amp; Fintech Policy Advisor</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Aaron Klein: fintech, lending, and fairness; Brookings Institution">2</div>
+            <a class="guest-tag" href="../guests/aaron-klein.html" title="Aaron Klein: fintech, lending, and fairness; Brookings Institution" aria-label="Guest 2, Aaron Klein: fintech, lending, and fairness; Brookings Institution">2</a>
           </div>
           </div>
           <div class="role-desc">Helps regulators and lawmakers understand how technology changes who gets loans and mortgages, and shapes rules that expand access without hiding unfair treatment.</div>
@@ -704,7 +710,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Algorithmic Fairness Auditor</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Aaron Klein: how biased data can quietly close doors">2</div>
+            <a class="guest-tag" href="../guests/aaron-klein.html" title="Aaron Klein: how biased data can quietly close doors" aria-label="Guest 2, Aaron Klein: how biased data can quietly close doors">2</a>
           </div>
           </div>
           <div class="role-desc">Tests lending, hiring, and pricing models for hidden bias, checking whether the data they learned from is leading to unfair results for some groups.</div>
@@ -731,7 +737,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Technology Ethnographer</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Alex Rosenblat: four years riding with Uber drivers; author of Uberland">3</div>
+            <a class="guest-tag" href="../guests/alex-rosenblat.html" title="Alex Rosenblat: four years riding with Uber drivers; author of Uberland" aria-label="Guest 3, Alex Rosenblat: four years riding with Uber drivers; author of Uberland">3</a>
           </div>
           </div>
           <div class="role-desc">Spends time with workers and users to understand how technology really works in daily life, and where the story a company tells differs from what people experience.</div>
@@ -745,7 +751,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Platform Labor &amp; Worker Policy Researcher</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Alex Rosenblat: what algorithms really do to workers">3</div>
+            <a class="guest-tag" href="../guests/alex-rosenblat.html" title="Alex Rosenblat: what algorithms really do to workers" aria-label="Guest 3, Alex Rosenblat: what algorithms really do to workers">3</a>
           </div>
           </div>
           <div class="role-desc">Turns field research on gig and platform work into evidence that policymakers, unions, and companies can use to improve how algorithmic management works.</div>
@@ -772,7 +778,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Critical Data Studies Scholar</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Jathan Sadowski: how data and automated systems concentrate control">4</div>
+            <a class="guest-tag" href="../guests/jathan-sadowski.html" title="Jathan Sadowski: how data and automated systems concentrate control" aria-label="Guest 4, Jathan Sadowski: how data and automated systems concentrate control">4</a>
           </div>
           </div>
           <div class="role-desc">Studies how data collection and "smart" systems shift power between companies, governments, and people, and asks who benefits when everything gets measured.</div>
@@ -786,7 +792,7 @@
           <div class="role-header">
             <div class="role-name" role="heading" aria-level="3">Technology for Social Impact Strategist</div>
             <div class="guest-tags">
-            <div class="guest-tag" title="Kentaro Toyama: technology, poverty, and community information">5</div>
+            <a class="guest-tag" href="../guests/kentaro-toyama.html" title="Kentaro Toyama: technology, poverty, and community information" aria-label="Guest 5, Kentaro Toyama: technology, poverty, and community information">5</a>
           </div>
           </div>
           <div class="role-desc">Works out when technology can genuinely help communities and when the real need is stronger people and institutions, then designs programs accordingly.</div>
@@ -815,8 +821,8 @@
         <div class="role-header">
           <div class="role-name" role="heading" aria-level="3">Human-Centered AI Designer / UX Researcher</div>
           <div class="guest-tags">
-          <div class="guest-tag" title="Alex Rosenblat: observing how people actually experience systems">3</div>
-          <div class="guest-tag" title="Berkeley Dietvorst: what it takes for people to trust an algorithm">6</div>
+          <a class="guest-tag" href="../guests/alex-rosenblat.html" title="Alex Rosenblat: observing how people actually experience systems" aria-label="Guest 3, Alex Rosenblat: observing how people actually experience systems">3</a>
+          <a class="guest-tag" href="../guests/berkeley-dietvorst.html" title="Berkeley Dietvorst: what it takes for people to trust an algorithm" aria-label="Guest 6, Berkeley Dietvorst: what it takes for people to trust an algorithm">6</a>
         </div>
         </div>
         <div class="role-desc">Designs products and algorithms around how people actually behave and what they trust, using interviews, testing, and data to make tools that get used well.</div>
@@ -830,8 +836,8 @@
         <div class="role-header">
           <div class="role-name" role="heading" aria-level="3">Decision Analytics &amp; Data Product Manager</div>
           <div class="guest-tags">
-          <div class="guest-tag" title="Syon Bhanot: testing what works">1</div>
-          <div class="guest-tag" title="Berkeley Dietvorst: when to let data make the call">6</div>
+          <a class="guest-tag" href="../guests/syon-bhanot.html" title="Syon Bhanot: testing what works" aria-label="Guest 1, Syon Bhanot: testing what works">1</a>
+          <a class="guest-tag" href="../guests/berkeley-dietvorst.html" title="Berkeley Dietvorst: when to let data make the call" aria-label="Guest 6, Berkeley Dietvorst: when to let data make the call">6</a>
         </div>
         </div>
         <div class="role-desc">Turns data and experiments into products and decisions inside organizations, deciding what to measure, what to test, and when to trust the numbers.</div>
