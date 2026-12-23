@@ -46,7 +46,7 @@ def page_body(g, series, listen):
   <div class="btns" aria-label="Listen to the episode">{listen}<a class="btn gold" href="../guests/{g['slug']}.html">Guest page</a></div>
 </div></div>
 <div class="wrap transcript">
-<p class="t-note">Lightly edited so it is easier to read. The recording is the full record. Times are for the podcast audio, and the YouTube video can differ by a few seconds. See a mistake? <a href="mailto:pathsofcuriosity@gmail.com">Tell us</a>.</p>
+<p class="t-note">Lightly edited so it is easier to read, so it is not word for word. The recording is the full record. Times are for the podcast audio, and the YouTube video can differ by a few seconds. See a mistake? <a href="mailto:pathsofcuriosity@gmail.com">Tell us</a>.</p>
 {words(g)}
 </div>
 </main>'''
