@@ -189,15 +189,15 @@ footer.site .footer-links a:hover { color: var(--cobalt-light); }
 .team-grid { display: flex; flex-direction: column; gap: 28px; margin-top: 48px; }
 .team-card {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 260px;
   border-radius: 20px;
   overflow: hidden;
   border: 1px solid rgba(232,184,75,0.18);
   background: #0d1545;
   transition: all 0.35s ease;
   box-shadow: 0 4px 24px rgba(0,0,0,0.3);
-  min-height: 380px;
 }
+.team-card.card-alora { grid-template-columns: 260px 1fr; }
 .team-card:hover {
   border-color: rgba(232,184,75,0.55);
   box-shadow: 0 0 0 1px rgba(232,184,75,0.4), 0 20px 60px rgba(232,184,75,0.15), 0 8px 32px rgba(0,0,0,0.4);
@@ -213,7 +213,6 @@ footer.site .footer-links a:hover { color: var(--cobalt-light); }
 .team-photo {
   position: relative;
   overflow: hidden;
-  min-height: 380px;
 }
 .team-photo img {
   width: 100%;
@@ -259,19 +258,20 @@ footer.site .footer-links a:hover { color: var(--cobalt-light); }
 .team-bio:last-child { margin-bottom: 0; }
 
 @media (max-width: 900px) {
-  .team-card { grid-template-columns: 1fr; min-height: unset; }
-  .team-card.card-acadia .team-text,
-  .team-card.card-acadia .team-photo,
-  .team-card.card-alora .team-photo,
-  .team-card.card-alora .team-text { order: unset; }
-  .team-photo { min-height: 280px; }
   .team-text { padding: 32px 28px; }
   .team-name { font-size: 28px; }
+}
+/* Phones: small photo above the text */
+@media (max-width: 640px) {
+  .team-card, .team-card.card-alora { grid-template-columns: 1fr; }
+  .team-card.card-acadia .team-photo { order: 1; }
+  .team-card.card-acadia .team-text { order: 2; }
+  .team-photo { width: 160px; margin: 28px 28px 0; border-radius: 14px; }
+  .team-text { padding: 20px 28px 32px; }
 }
 
 .team-card { background: #101a52; }
 .team-bio a { color: var(--gold); }
-@media (max-width: 900px) { .team-card.card-acadia .team-photo { order: 1; } .team-card.card-acadia .team-text { order: 2; } .project-about { grid-template-columns: 1fr; } }
 /* ── ABOUT THE PROJECT ── */
 .project-about { margin-top: 64px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;  align-items: start; }
 .project-about-card { background: var(--off-white); border: 1px solid rgba(37,95,241,0.2); border-radius: 14px; padding: 28px; }
