@@ -54,7 +54,7 @@ def release():
 <div class="box"><strong>By the numbers:</strong> 24 guest interviews in 2026 \u00b7 4 series, each with a free career map, quiz and teacher\u2019s guide \u00b7 2,780 downloads and views from 39 countries and territories, as of December 22, 2026.</div>
 <h2>About Paths of Curiosity in an AI World</h2>
 <p>Paths of Curiosity in an AI World is a free podcast for students about how AI is changing real careers. Sisters Acadia and Alora Holve, homeschooled high school students from the Lake Tahoe area, interviewed 24 experts in 2026, from a children\u2019s hospital CEO to particle physicists, and made a free career map, quiz and teacher\u2019s guide for every series. Holve is said HOHL-vee.</p>
-<div class="box"><strong>Press contact:</strong> pathsofcuriosity@gmail.com. Acadia and Alora answer press requests together with their mother, Dana Holve, and are happy to do interviews by phone or video. Fact sheet, guest list and logo: pathsofcuriosity.com/press</div>
+<div class="box"><strong>Press contact:</strong> To set up a phone or video interview with Acadia and Alora, email pathsofcuriosity@gmail.com. Fact sheet, guest list and logo: pathsofcuriosity.com/press</div>
 <p class="end">###</p>'''
     return page("Press release: Paths of Curiosity in an AI World", body)
 
