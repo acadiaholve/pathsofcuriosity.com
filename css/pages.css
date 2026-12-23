@@ -131,7 +131,7 @@ h3.with-icon { display: flex; align-items: center; gap: 12px; }
 header.site { position: sticky; top: 0; z-index: 50; }
 .site-nav { background: rgba(1,5,20,0.97); border-bottom: 1px solid rgba(37,95,241,0.2); height: 68px; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; position: relative; }
 .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.nav-logo-mark { width: 38px; height: 38px; background: linear-gradient(135deg, var(--cobalt), var(--navy)); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 14px; color: #fff; letter-spacing: -1px; border: 1px solid rgba(91,135,245,0.4); }
+.nav-logo-mark { width: 38px; height: 38px; background: #081e6a url(../img/logo-mark.png) center / cover no-repeat; border-radius: 8px; flex: none; font-size: 0; color: transparent; border: 1px solid rgba(91,135,245,0.4); }
 .nav-title { font-weight: 600; font-size: 14px; color: var(--white); letter-spacing: 0.02em; }
 .nav-title span { color: var(--cobalt-light); }
 .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; }
