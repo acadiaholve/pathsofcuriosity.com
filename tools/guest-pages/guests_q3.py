@@ -5,7 +5,7 @@ G = [
  "role_short": "Associate Professor of Economics, Swarthmore College",
  "bio": [
   "Dr. Syon Bhanot is an associate professor of economics at Swarthmore College. He is a behavioral economist who runs real-world field experiments with governments and international organizations to test which small design choices actually change behavior.",
-  "His experiments range from water conservation in California to health programs in Kenya, where one study made people two-thirds more likely to finish their tuberculosis treatment.",
+  "His experiments range from water conservation in California to health programs in Kenya, where a phone program he helped test cut failed tuberculosis treatment by about two-thirds.",
  ],
  "key_quote": "It\u2019s almost like surfing: you\u2019re in control of the board, but the waves and the forces of nature are pretty powerful too.",
  "stops": [

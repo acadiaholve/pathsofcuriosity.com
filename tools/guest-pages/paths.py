@@ -146,7 +146,7 @@ P = {
   ("studied", "Fork", "MPP and PhD, Harvard Kennedy School", "\u201c**Stumbled into**\u201d the study of decision-making."),
   ("today", "", "Economics professor, Swarthmore", "Runs field experiments with governments around the world."),
  ],
- about="His experiments range from water conservation in California to health programs in Kenya, where one study made people two-thirds more likely to finish their tuberculosis treatment.",
+ about="His experiments range from water conservation in California to health programs in Kenya, where a phone program he helped test cut failed tuberculosis treatment by about two-thirds.",
  site=("https://www.swarthmore.edu/profile/syon-bhanot", "His Swarthmore page"),
  try_this="Skim the short summaries (abstracts) in a recent issue of the American Economic Review. Which ones grab you?"),
 "aaron-klein": dict(
