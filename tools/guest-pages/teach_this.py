@@ -8,11 +8,18 @@ MINUTES = {(1, 1): 24, (1, 2): 19, (1, 3): 32, (1, 4): 31, (1, 5): 33, (1, 6): 2
            (3, 1): 45, (3, 2): 51, (3, 3): 33, (3, 4): 52, (3, 5): 25, (3, 6): 37,
            (4, 1): 34, (4, 2): 35, (4, 3): 30, (4, 4): 34, (4, 5): 27, (4, 6): 44}
 
-# (classes it fits, one activity in the guide)
-GUIDES = {1: ("Biology, health, computer science", "The AI and the doctor disagree about a patient. Students decide what happens next."),
-          2: ("Civics, government, debate", "Students play judge, lawyers and expert in a hearing on using AI in court."),
-          3: ("Economics, psychology, statistics", "Students design two nudges for the school library and plan how to test them."),
-          4: ("Physics, chemistry, space science", "Groups decide if a \u201cdiscovery\u201d is a real signal or just noise.")}
+# (classes it fits, one activity in the guide: kind, minutes, its name in the guide, what students do, PDF page)
+GUIDES = {1: ("Biology, health, computer science", ("Group debate", 20, "The Trust Question", "The AI and the doctor disagree about a patient. Students decide what happens next.", 3)),
+          2: ("Civics, government, debate", ("Role play", 20, "AI in the Courtroom", "Students play judge, lawyers and expert in a hearing on using AI in court.", 3)),
+          3: ("Economics, psychology, statistics", ("Design challenge", 20, "The Nudge Test", "Students design two nudges for the school library and plan how to test them.", 3)),
+          4: ("Physics, chemistry, space science", ("Group challenge", 20, "Signal or Noise?", "Groups decide how they would check a \u201cdiscovery\u201d before believing it.", 3))}
+
+# For a student leading other students: about 40 minutes with a clip and one activity
+LEAD = [("Before", "Get ready", "Pick an episode you liked and listen to all of it. Choose its short part in the <a href=\"clip-guide.html\">clip guide</a>. If you\u2019re meeting at a school or library, ask a teacher or librarian first."),
+        ("5 min", "Ask", "Read out the question that goes with the clip. Everyone shares a quick guess."),
+        ("6 min", "Play", "Play the clip, then ask who changed their mind."),
+        ("20 min", "Do", "Run the group activity from that series\u2019 <a href=\"#guides\">guide</a>. Keep time, and let the group do most of the talking."),
+        ("10 min", "Wrap up", "Everyone names one job they want to look up. Hand out the <a href=\"teach/Student_Reflection_Page.pdf\" data-track=\"Student Reflection Page|view\">Student Reflection Page</a> to keep.")]
 
 SUBJECTS = [
     ("Biology and health", [((1, 3), "AI in the ICU"), ((1, 4), "AI tools for kids\u2019 hospitals"), ((1, 5), "medical privacy and research"), ((1, 6), "devices that notice you\u2019re sick")]),
@@ -33,7 +40,7 @@ def body(series, gs, q_icon, guest_href):
     by = {(g["q"], g["ep"]): g for g in gs}
     rows = ""
     for q, s in series.items():
-        fits, act = GUIDES[q]
+        fits, (kind, mins, act, does, page) = GUIDES[q]
         r = {t: h for t, h, n in s["res"]}
         name = "Teach This" if q == 1 else f"Q{q} Teach This"
         pre = "" if q == 1 else f"Q{q} "
@@ -42,13 +49,15 @@ def body(series, gs, q_icon, guest_href):
         sr = f'<span class="sr-only"> for {e(s["title"])}</span>'
         rows += f'''<li class="kit">
       <span class="q-tile" aria-hidden="true">{q_icon(q, 30)}</span>
-      <div class="kit-text"><h3>{e(s["title"])}</h3><p class="kit-fits">{e(fits)}</p><p>{e(act)}</p></div>
+      <div class="kit-text"><h3>{e(s["title"])}</h3><p class="kit-fits">{e(fits)}</p>
+        <div class="kit-act"><p class="kit-kind">{kind} \u00b7 {mins} min</p><p><strong>{e(act)}</strong> {e(does)}</p><p><a href="{pdf}#page={page}" data-track="{name}|view-activity">See the activity<span class="sr-only">, {e(act)}</span> (guide, page {page})</a></p></div></div>
       <div class="kit-links">
         <p class="kit-main"><a class="btn solid" href="{pdf}" data-track="{name}|view">Open the guide{sr}</a><span><a href="{word}" download data-track="{name}|download">Word<span class="sr-only"> guide{sr}</span></a> <a href="{pdf.replace(".pdf", "_low-ink.pdf")}" data-track="{name}|download-lowink">Low-ink<span class="sr-only"> guide{sr}</span></a></span></p>
         <p class="kit-more"><span>Class slides:</span> <a href="teach/Class_Slides_Q{q}.pptx" download data-track="Class Slides Q{q}|download">PowerPoint<span class="sr-only"> slides{sr}</span></a> <a href="teach/Class_Slides_Q{q}.pdf" data-track="Class Slides Q{q}|view">PDF<span class="sr-only"> slides{sr}</span></a> <a href="teach/Class_Slides_Q{q}_low-ink.pdf" data-track="Class Slides Q{q}|download-lowink">Low-ink<span class="sr-only"> slides{sr}</span></a></p>
         <p class="kit-more"><span>For students:</span> <a href="{quiz}" data-track="{pre}Whats Your Spark|view">Spark quiz{sr}</a> <a href="{cmap}" data-track="{pre}Career Landscape Map|view">Career map{sr}</a> <a href="teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">Path Finders{sr}</a></p>
       </div></li>'''
     steps = "".join(f'<li style="--m:{m}"><span class="min">{m} min</span><h3>{t}</h3><p>{e(d)}</p></li>' for m, t, d in PLAN)
+    lead = "".join(f'<li><span class="min">{m}</span><h3>{t}</h3><p>{d}</p></li>' for m, t, d in LEAD)
     subj = ""
     for name, items in SUBJECTS:
         li = ""
@@ -61,15 +70,16 @@ def body(series, gs, q_icon, guest_href):
     if missing: raise SystemExit(f"teach_this.py: add these episodes to SUBJECTS: {sorted(missing)}")
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
-  <p class="eyebrow">For teachers, counselors, librarians and families</p>
+  <p class="eyebrow">For teachers, counselors, librarians, families and student leaders</p>
   <h1>Teach This</h1>
   <p class="lede">Free guides and handouts for every series, ready for your next class. No account and no prep.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#guides">Get a guide</a><a class="btn" href="#plan">One-class plan</a><a class="btn" href="clip-guide.html">Short clips</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#more">Other ways to use it</a></nav>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#guides">Guides and activities</a><a class="btn" href="#plan">One-class plan</a><a class="btn" href="clip-guide.html">Short clips</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#lead">For student leaders</a><a class="btn" href="#more">Other ways to use it</a></nav>
 </div></div>
 <section aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
-  <p>Each guide has discussion prompts for every episode, timed activities, learning goals and standards. The class slides have one slide per guest, with a short clip to play and a question to ask.</p>
+  <p>Each guide has discussion prompts for every episode, group activities, learning goals and standards. The class slides have one slide per guest, with a short clip to play and a question to ask.</p>
   <ul class="kits">{rows}</ul>
+  <p class="alt-plan"><strong>Want more activities?</strong> Every guide also has Design the Job (25 min), where students redesign a career for 2035. The Science &amp; Discovery guide adds Check the AI (20 min), where students hunt for mistakes in an AI\u2019s answer.</p>
   <p class="fine">Path Finders are 4 \u00d7 6 cards, one per guest, that show the path from college to today.</p>
 </div></section>
 <section class="band alt" aria-labelledby="plan"><div class="wrap">
@@ -89,7 +99,14 @@ def body(series, gs, q_icon, guest_href):
   <div class="subjects">{subj}</div>
   <p class="note" id="family-note"><span aria-hidden="true">* </span>{e(series[1]["family"])}</p>
 </div></section>
-<section class="band alt" aria-labelledby="more"><div class="wrap">
+<section class="band alt" aria-labelledby="lead"><div class="wrap">
+  <h2 id="lead">Students: lead a session</h2>
+  <p>Want to run this for a club, a study group or a library meetup? You don\u2019t need to be an expert. Your job is to ask good questions and make sure everyone gets a turn. This plan takes about 40 minutes.</p>
+  <ol class="plan lead">{lead}</ol>
+  <p class="alt-plan"><strong>Nobody talking?</strong> Give pairs one minute to talk first, then ask again.</p>
+  <p class="alt-plan"><strong>Got a question you can\u2019t answer?</strong> Say so, write it down and look it up together. You can also <a href="index.html#contact">send it to us</a>.</p>
+</div></section>
+<section aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
   <div class="ways">
     <div><h3>Counselors</h3><p>Open the career map in a one-on-one, find a job that sounds interesting, then hand over that guest\u2019s Path Finder. The <a href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">one-page counselor guide</a> has a 15-minute plan, and <a href="start-here.html#careers">career facts</a> link to official pay and outlook figures.</p></div>
@@ -103,7 +120,7 @@ def body(series, gs, q_icon, guest_href):
     <dt>Sharing</dt><dd>Copy it, post it for your class or change it, as long as it stays free and keeps our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</dd>
   </dl>
 </div></section>
-<section aria-labelledby="tell"><div class="wrap">
+<section class="band alt" aria-labelledby="tell"><div class="wrap">
   <h2 id="tell">Used it with students?</h2>
   <p>Two minutes of feedback tells us what to make next. We\u2019d also love to hear from schools and libraries that want to work with us.</p>
   <div class="btns"><a class="btn gold" href="feedback.html">Tell us how it went</a><a class="btn" href="index.html#contact">Get in touch</a></div>
