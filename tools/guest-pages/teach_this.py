@@ -104,7 +104,7 @@ def body(series, gs, q_icon, guest_href):
   <p>Want to run this for a club, a study group or a library meetup? You don\u2019t need to be an expert. Your job is to ask good questions and make sure everyone gets a turn. This plan takes about 40 minutes.</p>
   <ol class="plan lead">{lead}</ol>
   <p class="alt-plan"><strong>Nobody talking?</strong> Give pairs one minute to talk first, then ask again.</p>
-  <p class="alt-plan"><strong>Got a question you can\u2019t answer?</strong> Say so, write it down and look it up together. You can also <a href="index.html#contact">send it to us</a>.</p>
+  <p class="alt-plan"><strong>Got a question you can\u2019t answer?</strong> Say so, write it down and look it up together. You can also <a href="index.html#ask">send it to us</a> for an upcoming guest.</p>
 </div></section>
 <section aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
