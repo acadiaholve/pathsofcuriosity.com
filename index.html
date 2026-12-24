@@ -220,6 +220,9 @@
   .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 16px; border: 1px solid rgba(37,95,241,0.2); border-radius: 8px; font-family: 'DM Sans', Arial, sans-serif; font-size: 14px; color: var(--dark); background: #f5f7ff; transition: border-color 0.2s; outline: none; }
   .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--cobalt); background: white; }
   .form-group textarea { resize: vertical; min-height: 100px; }
+  .ask-note { font-size: 14px; line-height: 1.6; color: #333c57; background: #eef2ff; border-left: 3px solid var(--cobalt); border-radius: 0 8px 8px 0; padding: 10px 14px; margin-bottom: 20px; }
+  .form-group[hidden], .ask-note[hidden] { display: none; }
+  #ask { scroll-margin-top: 150px; }
   .form-submit { width: 100%; background: linear-gradient(135deg, var(--cobalt), var(--navy)); color: white; padding: 14px; border: none; border-radius: 8px; font-family: 'DM Sans', Arial, sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; transition: all 0.2s; }
   .form-submit:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(37,95,241,0.4); }
 
@@ -757,6 +760,7 @@
       <div class="section-label" style="color:var(--cobalt-light);">Get in Touch</div>
       <h2 style="color:white;">Let's <em>Connect</em></h2>
       <p>Questions, ideas, or want to be a guest? We’d love to hear from you.</p>
+      <p><strong style="color:white;">Students:</strong> what would you ask someone who works with AI? <a href="#ask" style="color:#8fb0ff;">Send a question for a guest</a>, and we may ask it in an interview.</p>
       <div class="contact-channels">
         <div class="contact-channel">
           <div class="channel-icon" aria-hidden="true"><svg class="q-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2" stroke="#5b87f5"/><path d="m3.5 7 8.5 6 8.5-6" stroke="#e8b84b"/></svg></div>
@@ -779,6 +783,11 @@
     <div class="contact-form">
       <h3>Send a Message</h3>
       <form id="contact-form" action="https://formspree.io/f/maeqoazn" method="POST">
+        <div class="form-group" id="ask">
+          <label for="cf-topic">What are you sending?</label>
+          <select id="cf-topic" name="topic"><option>A message</option><option>A question for a guest</option></select>
+        </div>
+        <p class="ask-note" id="ask-note" hidden>We don’t ask for your name or email. Please leave names, your school and anything private out of your question. If you’re under 13, ask a parent or teacher to send it.</p>
         <div class="form-group"><label for="cf-name">Your Name</label><input id="cf-name" type="text" name="name" autocomplete="name" placeholder="First and last name" required/></div>
         <div class="form-group"><label for="cf-email">Email Address</label><input id="cf-email" type="email" name="email" autocomplete="email" placeholder="your@email.com" required/></div>
         <div class="form-group">
@@ -791,8 +800,8 @@
             <option>Potential Guest</option><option>Librarian</option><option>Other</option>
           </select>
         </div>
-        <div class="form-group"><label for="cf-message">Message</label><textarea id="cf-message" name="message" placeholder="What's on your mind?" required></textarea></div>
-        <p style="font-size:12px;color:#4a5578;margin:-4px 0 12px;">We use your details only to reply to you. See our <a href="privacy.html" style="color:#0f38a0;">privacy note</a>.</p>
+        <div class="form-group"><label for="cf-message" id="cf-message-label">Message</label><textarea id="cf-message" name="message" placeholder="What's on your mind?" required></textarea></div>
+        <p style="font-size:12px;color:#4a5578;margin:-4px 0 12px;"><span id="cf-use">We use your details only to reply to you.</span> See our <a href="privacy.html" style="color:#0f38a0;">privacy note</a>.</p>
         <button type="submit" class="form-submit">Send Message →</button>
         <div id="form-status" role="status" aria-live="polite" style="display:none;margin-top:16px;padding:12px 16px;border-radius:10px;font-size:14px;line-height:1.5;"></div>
       </form>
@@ -909,10 +918,34 @@
       var body = 'Name: ' + fd.get('name') + '\nEmail: ' + fd.get('email') + '\nI am a: ' + (fd.get('type') || 'not specified') + '\n\n' + fd.get('message');
       window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Message from pathsofcuriosity.com') + '&body=' + encodeURIComponent(body);
     }
+    // A question for a guest needs no name or email, so those fields are switched off and never sent.
+    // Links to index.html#ask open the form this way.
+    var topic = document.getElementById('cf-topic');
+    function asking() { return topic.selectedIndex === 1; }
+    function setTopic() {
+      var q = asking();
+      ['cf-name', 'cf-email'].forEach(function(id) {
+        var f = document.getElementById(id);
+        f.disabled = q;
+        f.parentNode.hidden = q;
+      });
+      document.getElementById('ask-note').hidden = !q;
+      document.getElementById('cf-message-label').textContent = q ? 'Your question' : 'Message';
+      document.getElementById('cf-message').placeholder = q ? 'What would you ask someone who works with AI?' : "What's on your mind?";
+      document.getElementById('cf-use').textContent = q ? 'We use your question only to plan interviews. We may read it in an episode, without saying who sent it.' : 'We use your details only to reply to you.';
+      form.querySelector('.form-submit').textContent = q ? 'Send Question →' : 'Send Message →';
+    }
+    function fromLink() { if (location.hash === '#ask') { topic.selectedIndex = 1; setTopic(); } }
+    topic.addEventListener('change', setTopic);
+    document.querySelectorAll('a[href="#ask"]').forEach(function(a) { a.addEventListener('click', function() { topic.selectedIndex = 1; setTopic(); }); });
+    window.addEventListener('hashchange', fromLink);
+    setTopic(); fromLink();
     form.addEventListener('submit', function(e) {
       e.preventDefault();
       var fd = new FormData(form);
-      trackEvent('Contact Form', 'submit');
+      var q = asking();
+      if (q) fd.append('_subject', 'Question for a guest');
+      trackEvent('Contact Form', q ? 'submit-question' : 'submit');
       if (FORM_ENDPOINT.indexOf('your-form-id') !== -1) {
         mailtoFallback(fd);
         show('Opening your email app. If nothing opens, write to ' + CONTACT_EMAIL + ' directly.', true);
@@ -922,7 +955,7 @@
       btn.disabled = true;
       fetch(FORM_ENDPOINT, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } })
         .then(function(r) {
-          if (r.ok) { form.reset(); show('Thank you! Your message was sent. We will get back to you soon.', true); }
+          if (r.ok) { form.reset(); setTopic(); show(q ? 'Thank you! Your question was sent. We can’t ask every question, but we read them all.' : 'Thank you! Your message was sent. We will get back to you soon.', true); }
           else { show('Something went wrong. Please email us at ' + CONTACT_EMAIL + '.', false); }
         })
         .catch(function() { show('Something went wrong. Please email us at ' + CONTACT_EMAIL + '.', false); })
