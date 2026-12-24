@@ -231,7 +231,7 @@ def head(title, desc, up, page):
 
 def header(up, current=None):
     # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
-    items = [("2027", f"{up}index.html#about", "roadmap"), ("Episodes", f"{up}episodes.html", "episodes"),
+    items = [("Episodes", f"{up}episodes.html", "episodes"), ("2027 Season", f"{up}index.html#about", "roadmap"),
              ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
              ("Students", f"{up}start-here.html", "start"), ("Teach This", f"{up}teach-this.html", "teach"), ("About Us", f"{up}about.html", "about"),
              ("Press", f"{up}press.html", "press")]
@@ -251,7 +251,7 @@ def footer(up):
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
     <p>{FOOT_LICENSE}</p>
   </div>
-  <div class="footer-links"><a href="{up}index.html#about">2027</a><a href="{up}year-1.html">Year 1 (2026)</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}teach-this.html">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
+  <div class="footer-links"><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}teach-this.html">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -454,17 +454,17 @@ def episodes_page(eps, gs, nxt):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">Every episode</p>
   <h1>All episodes</h1>
-  <p class="lede">Every conversation, newest season first. Pick a topic to see just that series. Prefer to read? See the <a href="transcripts.html" style="color:inherit">transcripts</a>.</p>
+  <p class="lede">Every episode from the {YEAR} and {NEXT_YEAR} seasons, newest season first. You can listen in any order. Pick a topic to see just that series. Prefer to read? See the <a href="transcripts.html" style="color:inherit">transcripts</a>.</p>
   <div class="filters" role="group" aria-label="Filter by topic">{filt}</div>
   <p id="filter-status" class="meta" role="status" data-noun="episodes" style="margin-top:10px">Showing {n} episodes.</p>
 </div></div>
 <section aria-labelledby="y2"><div class="wrap">
-  <h2 id="y2">Year 2 \u00b7 {NEXT_YEAR}</h2>
+  <h2 id="y2">Year 2 \u00b7 {NEXT_YEAR} season</h2>
   <p>New episodes come out on the first and third Tuesday of each month.</p>
   <div class="series-block" data-q="{NEXT['key']}"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(NEXT['icon'], 22)}</span><a href="{next_href()}">Q{NEXT['q']} \u00b7 {e(NEXT['title'])}</a></h3><ul class="grid">{y2}</ul></div>
 </div></section>
 <section aria-labelledby="y1"><div class="wrap">
-  <h2 id="y1"><a href="year-1.html" style="color:inherit">Year 1 \u00b7 {YEAR}</a></h2>
+  <h2 id="y1"><a href="year-1.html" style="color:inherit">Year 1 \u00b7 {YEAR} season</a></h2>
   {blocks}
 </div></section>
 </main>''', footer(up)])
@@ -661,7 +661,7 @@ def home_season_block(eps, gs, nxt):
     return f'''<section id="about">
   <div class="section-inner season-grid">
     <div>
-      <div class="section-label">Year 2 \u00b7 {NEXT_YEAR}</div>
+      <div class="section-label">Year 2 \u00b7 {NEXT_YEAR} season</div>
       <h2>{e(first)} <em>{e(rest)}</em></h2>
       <div class="section-divider"></div>
       <p class="section-desc">{e(NEXT["desc"])} New episodes come out on the first and third Tuesday of each month.</p>
@@ -687,7 +687,7 @@ def home_season_block(eps, gs, nxt):
     <div class="explore-links">
       <a href="year-1.html" class="explore-btn solid">See all of Year 1</a>
       <a href="year-1.html#guests" class="explore-btn">Meet the {len(gs)} guests</a>
-      <a href="episodes.html" class="explore-btn">All episodes</a>
+      <a href="episodes.html" class="explore-btn">All episodes, {YEAR} and {NEXT_YEAR}</a>
       <a href="bookshelf.html" class="explore-btn">Guest Bookshelf</a>
     </div>
   </div>
