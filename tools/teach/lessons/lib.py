@@ -71,8 +71,8 @@ def check(L):
 clock = lambda s: f"{s//60}:{s%60:02d}"
 def video(L, start):
     import clip_guide
-    links = {k.lower(): u for u, k in EPISODES[(L["q"], L["ep"])]["links"]}
-    return clip_guide.video({"listen": {"YouTube": links["youtube"]}}, start)
+    urls = [x if isinstance(x, str) else x[0] for x in EPISODES[(L["q"], L["ep"])]["links"]]
+    return clip_guide.video({"listen": {"YouTube": next(u for u in urls if "youtube" in u)}}, start)
 site = lambda L, d, src="": f"https://pathsofcuriosity.com/{d}/{L['slug']}.html{src}"
 
 # ---- blocks -------------------------------------------------------------------------------------------------
