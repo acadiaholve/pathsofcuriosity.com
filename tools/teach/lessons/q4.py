@@ -198,7 +198,7 @@ dict(slug="noah-kurinsky", title="Can you catch the wrong answer?", sub="A lesso
  big="An AI gives you a wrong answer with a great explanation. How would you know?",
  can=["Use conservation of energy to check an answer.", "Explain why a good explanation isn't proof.", "Say what a check can't tell you.", "Argue, with evidence, which skills people still need."],
  need=["A calculator for each pair.", "Students should have met the idea of energy. The formulas are on the worksheet."],
- warn="This interview has some of the hardest science of the year. You don't need to explain a qubit to teach this lesson. If students ask, there's a short answer below.",
+ warn="This interview has some of the hardest science of the year. You don't need to explain a qubit to teach this lesson. If students ask, the teacher pack has a short answer.",
  clips=[("The problem it creates is verifiability.", "if you didn't have as much experience."), ("One strategy is to design your experiment so that", "even though each individual interaction is the same."), ("At the same time, there's a way of reframing a problem", "unless you have a smart way of reducing the possibilities.")],
  words=[("Verify", "to check that something is true."), ("Conservation of energy", "energy can move or change form, but the total stays the same."), ("Control data", "data where you already know the answer, used to test a method."), ("Dark matter", "invisible stuff that we know about because of its gravity.")],
  opener="\"Someone explains something to you very confidently. What makes you believe them? What makes you check?\" Share two answers.",

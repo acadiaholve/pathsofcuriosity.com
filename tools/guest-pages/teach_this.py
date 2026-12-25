@@ -103,7 +103,7 @@ def body(series, gs, q_icon, guest_href):
   <p class="eyebrow">For teachers, counselors, librarians, families and student leaders</p>
   <h1>Teach This</h1>
   <p class="lede">Free guides and handouts for every series, ready for your next class. No account, and very little prep.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#guides">Guides and activities</a><a class="btn" href="#kits">Activity kits</a><a class="btn" href="#plan">One-class plan</a><a class="btn" href="clip-guide.html">Short clips</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#lead">For student leaders</a><a class="btn" href="#more">Other ways to use it</a></nav>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#guides">Guides and activities</a><a class="btn" href="#kits">Activity kits</a><a class="btn" href="lessons.html">Lessons</a><a class="btn" href="#plan">One-class plan</a><a class="btn" href="clip-guide.html">Short clips</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#lead">For student leaders</a><a class="btn" href="#more">Other ways to use it</a></nav>
 </div></div>
 <section class="try-first" aria-labelledby="first"><div class="wrap">
   <h2 id="first">New here? Try this first</h2>
@@ -123,6 +123,11 @@ def body(series, gs, q_icon, guest_href):
   <p>Print one and go. Each kit fills a 45-minute class with a short story, cards to sort, six roles to play and a decision to argue about. It has the teacher plan, answers, student sheet, a page of real jobs and a note for families.</p>
   <ul class="kits">{kits}</ul>
   <p class="alt-plan"><strong>These are new.</strong> No class has tried them yet, so the timings are our best guess. If you use one, <a href="feedback.html">tell us how it went</a>.</p>
+</div></section>
+<section class="band alt" aria-labelledby="lessons"><div class="wrap">
+  <h2 id="lessons">A lesson for every interview</h2>
+  <p>All {len(by)} interviews have their own 45 or 50-minute lesson: a teacher pack with answers and a scoring guide, a student worksheet, and the clips in print in case the video is blocked. Every file comes as a PDF and in Word.</p>
+  <div class="btns"><a class="btn gold" href="lessons.html">Find a lesson</a></div>
 </div></section>
 <section aria-labelledby="plan"><div class="wrap">
   <h2 id="plan">Use it in one class</h2>
