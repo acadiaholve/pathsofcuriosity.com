@@ -233,7 +233,7 @@ dict(slug="noah-kurinsky", title="Can you catch the wrong answer?", sub="A lesso
         "**Dark matter hasn't been caught yet.** Scientists know it's there from its gravity. Nobody knows what it's made of."],
  sources=["Patent rule: ipwatchdog.com/2011/10/11/the-patent-law-of-perpetual-motion", "Energy sums: our own"],
  ifask=[("What is a qubit?", "A normal computer bit is 0 or 1. A quantum bit, or qubit, can be in a mix of both until it's measured. His are tiny circuits, and they are so easy to disturb that they could work as sensors."), ("Can AI check its own work?", "It can help. But if it made the mistake once, it may make it again. A rule from outside, like conservation of energy, is a better test."), ("Can a car roll higher if it gets a push at the start?", "Yes. Then the push is part of the energy in. That's why B and D say \"from rest.\"")],
- std=[("ngss_math", "Part 2"), ("ngss_data", "Parts 2 and 4"), ("cs_ps05", "Part 2"), ("cs_ce46", "Part 4"), ("rst9", "Discussion question 3")],
+ std=[("ngss_math", "Part 2"), ("ngss_data", "Parts 2 and 4"), ("cs_ps05", "Part 2"), ("cs_ce46", "Part 4")],
  xt="A spot, a glow or a donut", xintro="Dr. Kurinsky wants to make a camera out of qubits. Imagine that each box below is one sensor. The number is how many times it was hit. (These numbers are made up.)",
  x=[grid([["**A**", "", "", "", "", "", "**B**", "", "", "", "", "", "**C**", "", "", "", ""]]+[
       a+[""]+b+[""]+c for a, b, c in zip(

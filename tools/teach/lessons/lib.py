@@ -154,6 +154,7 @@ def teacher(L):
     b += [("h2", "Standards"), ("p", "Each code is matched to the part of the lesson where students do the work. The descriptions are short summaries in our words, so use the official documents for the full text.")]
     std = [("sl1", "Discussion"), ("sl3", "Part 3, discussion"), ("whst1", "Part 4")] + L["std"] + [("asca", "Part 4, next step")]
     b.append(light([["Standard", "In short", "Where"]] + [[f"**{BANK[k][0]}**  \n{BANK[k][1]}", BANK[k][2], w] for k, w in std], [38, 40, 22]))
+    if any("(+)" in BANK[k][1] for k, _ in std): b.append(("small", "(+) marks math that Common Core sets for students taking advanced courses."))
     if any(k.startswith("ngss") for k, _ in std): b.append(("small", L.get("ngss_note", "We list NGSS practices only. The lesson doesn't fully teach any one NGSS performance expectation, so we don't claim one.")))
     return b
 
