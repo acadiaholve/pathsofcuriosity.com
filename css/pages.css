@@ -176,8 +176,10 @@ footer.site .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; ju
 footer.site .footer-title { font-size: 15px; color: #fff; font-weight: 600; }
 footer.site .footer-title span { color: var(--cobalt-light); }
 footer.site .footer-left p + p { font-size: 13px; color: rgba(255,255,255,0.65); margin-top: 8px; }
-footer.site .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
-footer.site .footer-links a { font-size: 13px; color: rgba(255,255,255,0.7); text-decoration: none; display: inline-block; padding: 4px 0; }
+footer.site .footer-links { display: grid; grid-template-columns: repeat(4, auto); gap: 24px 48px; flex-basis: 100%; justify-content: start; }
+footer.site .footer-links .foot-h { color: #fff; font-size: 14px; font-weight: 600; margin: 0 0 4px; }
+@media (max-width: 900px) { footer.site .footer-links { grid-template-columns: 1fr 1fr; } }
+footer.site .footer-links a { font-size: 13px; color: rgba(255,255,255,0.7); text-decoration: none; display: block; padding: 5px 0; }
 footer.site .footer-links a:hover { color: var(--cobalt-light); }
 @media (max-width: 900px) { footer.site { padding: 40px 20px; } }
 @media print { header.site, footer.site { display: none; } }
@@ -493,3 +495,8 @@ blockquote.paste { margin-top: 16px; font-family: 'DM Sans', Arial, sans-serif; 
 .tf-go a { font-size: 15px; font-weight: 600; color: #cdd8ff; display: inline-block; padding: 10px 0; }
 .tf-go a span:not(.sr-only) { font-weight: 400; }
 @media print { .fine { color: #333; } .tf-about { color: #000; } .tf-form, .tf-go { display: none; } .tf-list li { break-inside: avoid; } .tf-who a:not(.fn), .tf-list mark { color: #000; background: none; } .tf-who span { color: #333; } .transcript p:target { background: none; box-shadow: none; } }
+.kit-act a { margin-right: 14px; }
+.kit-act p:last-child a { margin-right: 0; }
+.more-facts { margin-top: 20px; }
+.more-facts summary { cursor: pointer; padding: 9px 0; font-weight: 600; color: #8fb0ff; text-decoration: underline; text-underline-offset: 3px; }
+.more-facts summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }

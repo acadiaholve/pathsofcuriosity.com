@@ -234,7 +234,9 @@
   .footer-annual a:hover { color: white; }
   .footer-admin-link { color: var(--cobalt-light); text-decoration: none; font-size: 12px; margin-left: 12px; opacity: 0.5; transition: opacity 0.2s; }
   .footer-admin-link:hover { opacity: 1; }
-  .footer-links { display: flex; gap: 24px; }
+  .footer-links { display: grid; grid-template-columns: repeat(4, auto); gap: 24px 48px; flex-basis: 100%; justify-content: start; }
+  .footer-links a { display: block; padding: 5px 0; }
+  .footer-links .foot-h { color: #fff; font-size: 14px; font-weight: 600; margin-bottom: 4px; }
   .footer-links a { font-size: 13px; color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
   .footer-links a:hover { color: var(--cobalt-light); }
   .footer-social { display: flex; gap: 12px; }
@@ -404,7 +406,7 @@
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
 
-  .footer-links { flex-wrap: wrap; }
+  @media (max-width: 900px) { .footer-links { grid-template-columns: 1fr 1fr; } }
   .footer-annual a { text-decoration: underline; }
   @media (max-width: 480px) {
     .accordion-trigger { padding: 16px; }
@@ -730,9 +732,10 @@
     <h2>Ready for your <em>next class</em></h2>
     <div class="teach-teaser">
       <div>
-        <p>Free guides for every series, a one-class plan, student handouts, and episodes sorted by the subject you teach. For teachers, counselors, librarians and families.</p>
+        <p>A ready-made lesson for every interview, a hands-on kit for every series, and guides, slides and short clips. For teachers, counselors, librarians and families.</p>
         <div class="explore-links">
           <a href="teach-this.html" class="explore-btn solid">Open Teach This</a>
+          <a href="lessons.html" class="explore-btn">Lessons</a>
           <a href="counselors.html" class="explore-btn">For counselors</a>
           <a href="families.html" class="explore-btn">For families</a>
         </div>
@@ -842,10 +845,7 @@
       <p>© <span data-year>2026</span> Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · pathsofcuriosity.com</p>
       <p>All resources are free to use, share and adapt for non-commercial use under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" style="color:var(--cobalt-light);">CC BY-NC-SA 4.0</a> license.</p>
     </div>
-    <div class="footer-links">
-      <a href="episodes.html">All episodes</a><a href="#about">2027 season</a><a href="year-1.html">2026 season</a><a href="bookshelf.html">Guest Bookshelf</a>
-      <a href="#resources">Resources</a><a href="start-here.html">Start here (students)</a><a href="careers.html">Career library</a><a href="teach-this.html">Teach This</a><a href="lessons.html">Lessons</a><a href="counselors.html">Counselors</a><a href="families.html">Families</a><a href="feedback.html">Classroom feedback</a><a href="about.html">About us</a><a href="press.html">Press</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a>
-    </div>
+    <div class="footer-links"><div><p class="foot-h">Listen</p><a href="episodes.html">All episodes</a><a href="#about">2027 season</a><a href="year-1.html">2026 season</a><a href="topic-finder.html">Topic finder</a><a href="transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="start-here.html">Start here</a><a href="careers.html">Career library</a><a href="bookshelf.html">Guest Bookshelf</a><a href="families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="teach-this.html">Teach This</a><a href="lessons.html">Lessons</a><a href="#resources">Resources</a><a href="counselors.html">Counselors</a><a href="feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="about.html">About us</a><a href="press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></div></div>
     <div class="footer-social">
       <a href="https://x.com/PathsCuriosity" class="social-btn" aria-label="X" target="_blank">𝕏</a>
       <a href="https://www.linkedin.com/in/paths-of-curiosity-in-an-ai-world-2117803aa/" rel="noopener" class="social-btn" target="_blank">in<span class="sr-only"> LinkedIn</span></a>
