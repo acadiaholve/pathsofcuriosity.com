@@ -1,0 +1,94 @@
+title: Mind, Body & Living Systems
+line: Quarter 1 Mini-Series • Paths of Curiosity in an AI World
+
+# ABOUT THIS GUIDE
+This guide accompanies the first mini-series of Paths of Curiosity in an AI World, a student-created podcast exploring how AI is reshaping real careers. Six leaders in healthcare and health informatics share what their jobs actually look like today, how AI fits into their daily work, and where their fields are heading.
+Designed for: Advisory periods • College & career counseling • STEM electives • Early undergraduate
+Series format: 6 guest episodes plus a quarter recap, about 20 to 50 minutes each
+
+# HOW TO USE THIS GUIDE
+Each episode can be used independently or as a full six-part unit. Suggested uses:
+- Play an episode (or a 5–10 min clip) before a class discussion
+- Assign one episode per week as homework with a brief reflection
+- Use the career map handout alongside this guide for small-group exploration
+- Pair with the discussion prompts below for advisory or homeroom sessions
+- Hand out the one-page Listening Sheet, which works with any episode (pathsofcuriosity.com/teach-this)
+- Use the final reflection activity as a capstone after all six episodes
+
+# LEARNING OBJECTIVES
+After engaging with this series, students will be able to:
+- Describe at least three healthcare careers that involve AI in meaningful ways
+- Distinguish between AI replacing jobs and AI changing how jobs are done
+- Identify which skills and mindsets matter most in an AI-shaped healthcare field
+- Connect their own interests to at least one emerging career pathway
+- Ask better questions about their own future education and career decisions
+
+# CURRICULUM CONNECTIONS
+This series connects naturally to existing coursework in:
+- Biology & Health Science: AI in diagnosis, patient monitoring, ICU decision-making
+- Computer Science & Data Science: machine learning in medicine, passive sensing, health data systems
+- Ethics & Philosophy: informed consent, algorithmic bias, data privacy, human vs. AI judgment
+- Economics & Policy: how research funding shapes innovation, who benefits from health AI
+- English & Media Literacy: how complex science is communicated to different audiences
+Supports: CCSS ELA SL.9-10.1 and SL.11-12.1 (discussion) • SL.9-10.3 and SL.11-12.3 (evaluating a speaker's reasoning and evidence) • ASCA student standards M 6, B-LS 1, B-LS 7 (education after high school, critical thinking, career goals)
+
+# EPISODE GUIDE & DISCUSSION PROMPTS
+
+## Episode 1: [Dr. Chris Longhurst](https://pathsofcuriosity.com/guests/christopher-longhurst.html) · 24 min
+_ CEO | Seattle Children's Hospital
+Focus: How AI is reducing administrative burden and restoring time for patient care
+Opening Question: What would healthcare look like if doctors spent 80% of their time with patients instead of paperwork?
+Discussion Prompt: If AI can handle notes and scheduling, what should doctors be doing with that extra time? What does 'human' care actually mean?
+
+## Episode 2: [Dr. Julia Adler-Milstein](https://pathsofcuriosity.com/guests/julia-adler-milstein.html) · 19 min
+_ Professor & Health Informatics Leader | UCSF
+Focus: How electronic health records and health data systems are evolving with AI
+Opening Question: Your medical record contains your entire health history. Who should be able to use that data, and for what?
+Discussion Prompt: Who decides what data gets collected, what it's used for, and who benefits? What's at stake when AI shapes medical records?
+
+## Episode 3: [Dr. Gabriel Wardi](https://pathsofcuriosity.com/guests/gabriel-wardi.html) · 32 min
+_ Critical Care Physician & Researcher | UC San Diego
+Focus: AI in the ICU: how predictive models are changing decisions in high-stakes care
+Opening Question: Would you want a doctor to follow an AI's recommendation, even if they weren't sure why it made it?
+Discussion Prompt: If an AI model predicts a patient will deteriorate in 6 hours, what should a doctor do with that information? Who is responsible for the outcome?
+
+## Episode 4: [Dr. Natalie Pageler](https://pathsofcuriosity.com/guests/natalie-pageler.html) · 31 min
+_ Chief Medical Information Officer | Stanford Medicine Children's Health (at recording) · Now: SVP & Chief Information Officer, Seattle Children's (since August 2026)
+Focus: Designing AI tools that clinicians actually trust and use in pediatric care
+Opening Question: What's the difference between a tool that's technically accurate and one that's actually useful?
+Discussion Prompt: Why do well-designed AI tools sometimes get ignored by doctors? What does it take to build something people trust enough to act on?
+
+## Episode 5: [Dr. Erin Holve](https://pathsofcuriosity.com/guests/erin-holve.html) · 33 min
+_ Health Services Researcher
+Focus: How patient-centered research shapes which AI tools get built and funded
+Opening Question: If you could direct $1 billion in health research toward one problem AI might solve, what would it be and why?
+Discussion Prompt: Who gets to decide which health problems AI should solve? What happens when research priorities don't match patient needs?
+
+## Episode 6: [Dr. Mayank Goel](https://pathsofcuriosity.com/guests/mayank-goel.html) · 20 min
+_ Associate Professor, Computer Science | Carnegie Mellon University
+Focus: Passive sensing and AI: using everyday devices to monitor health without patients noticing
+Opening Question: If your device could predict a health problem weeks early, would you want to know, and who else should?
+Discussion Prompt: Should your phone or laptop be able to detect if you're getting sick before you feel it? Who owns that data?
+
+## Episode 7: Quarter 1 Recap · 37 min
+Focus: Acadia and Alora pull the six conversations together and look at where healthcare careers are heading. A good wrap-up before the final reflection.
+
+# CLASSROOM ACTIVITIES
+
+## Activity 1: Career Spark (15 min)
+After listening to one episode, students write for 5 minutes on: What surprised me. What I'm still wondering. One career from the map that now seems more interesting. Share in pairs, then open to full group.
+
+## Activity 2: The Trust Question (20 min)
+Present a scenario: An AI model says a patient has a 90% chance of a heart attack in the next 48 hours. The doctor disagrees based on clinical intuition. What should happen? Students argue in small groups, then debrief. Connects to Episodes 3 and 4.
+
+## Activity 3: Design the Job (25 min)
+Students pick one career from the job map and redesign it for 2035. What tasks does AI handle? What does the human do? What new skills are required? What new ethical questions arise? Present to class in 2 minutes.
+
+## Final Reflection (After all 6 episodes)
+Students write 1 page on: Which guest's work most surprised you and why? What's one thing you'll think about differently when you visit a doctor, hospital, or health app? What question do you still have that none of the guests answered?
+
+# ABOUT THE PODCAST
+Paths of Curiosity in an AI World is a student-created podcast built to help students, families, and advisors understand how AI is reshaping real careers, before students ever walk across a graduation stage. Created and hosted by two sisters, the show releases one focused mini-series per quarter, each covering a different professional domain.
+Erin Holve and Chris Longhurst are our aunt and uncle. Every other guest came through outreach.
+Also available: Q2 Power, Law & Civic Life • Q3 Data, Behavior & Human Systems • Q4 Science & Discovery. Each quarter has its own Career Landscape Map, "What's Your Spark?" quiz, and educator guide.
+Find the podcast: [Apple Podcasts](https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577) • [Spotify](https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A) • [YouTube](https://www.youtube.com/@PathsofCuriosity) • [pathsofcuriosity.com](https://pathsofcuriosity.com)

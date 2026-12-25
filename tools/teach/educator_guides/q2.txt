@@ -1,0 +1,94 @@
+title: Power, Law & Civic Life: Your Future Jobs
+line: Quarter 2 Mini-Series • Paths of Curiosity in an AI World
+
+# ABOUT THIS GUIDE
+This guide accompanies the second mini-series of Paths of Curiosity in an AI World, a student-created podcast exploring how AI is reshaping real careers. Six leaders in law, civil rights, and technology policy share what their work looks like today, where AI is entering their fields, and what it means for rights, power, and civic life.
+Designed for: Advisory periods • College & career counseling • Civics & social studies • Debate & pre-law programs • Early undergraduate
+Series format: 6 guest episodes plus a quarter recap, about 20 to 50 minutes each
+
+# HOW TO USE THIS GUIDE
+Each episode can be used independently or as a full six-part unit. Suggested uses:
+- Play an episode (or a 5–10 min clip) before a class discussion
+- Assign one episode per week as homework with a brief reflection
+- Use the career map handout alongside this guide for small-group exploration
+- Pair with the discussion prompts below for advisory or homeroom sessions
+- Hand out the one-page Listening Sheet, which works with any episode (pathsofcuriosity.com/teach-this)
+- Use the final reflection activity as a capstone after all six episodes
+
+# LEARNING OBJECTIVES
+After engaging with this series, students will be able to:
+- Describe at least three law, policy, or civic careers that are being shaped by AI
+- Explain how AI-driven decisions can affect people's rights, work, and fairness
+- Distinguish between a technology being legal and a technology being just
+- Identify which skills and mindsets matter most in AI-shaped legal and civic work
+- Connect their own interests to at least one emerging career pathway
+
+# CURRICULUM CONNECTIONS
+This series connects naturally to existing coursework in:
+- Civics & Government: the Fourth Amendment, privacy, due process, who regulates technology
+- Law & Debate: mock trial, evidence, argument, how courts review technology
+- Economics & Labor Studies: gig work, algorithmic management, worker rights
+- Ethics & Philosophy: fairness, accountability, bias, human vs. machine judgment
+- Computer Science & Data Science: how models learn from data and where bias enters
+- English & Media Literacy: how legal and technical ideas are explained to the public
+Supports: CCSS ELA SL.9-10.1 and SL.11-12.1 (discussion) • SL.9-10.3 and SL.11-12.3 (evaluating a speaker's reasoning and evidence) • C3 D2.Civ.12.9-12 (how people use and challenge laws), D2.Civ.13.9-12 (intended and unintended outcomes of policies) • ASCA student standards M 6, B-LS 1, B-LS 7 (education after high school, critical thinking, career goals)
+
+# EPISODE GUIDE & DISCUSSION PROMPTS
+
+## Episode 1: [Nathan Wessler](https://pathsofcuriosity.com/guests/nathan-wessler.html) · 38 min
+_ Deputy Director, ACLU Speech, Privacy & Technology Project
+Focus: Civil liberties when AI and data collection are watching everyday life
+Opening Question: If your phone records everywhere you've been, who should be allowed to look, and when?
+Discussion Prompt: Should police need a warrant to get location data or use facial recognition? Where should the line be, and who decides?
+
+## Episode 2: [Dr. Veena Dubal](https://pathsofcuriosity.com/guests/veena-dubal.html) · 39 min
+_ Professor of Law | UC Irvine School of Law
+Focus: What happens to workers when an algorithm acts as the boss
+Opening Question: If an app sets your pay and can end your job, is it really just a platform?
+Discussion Prompt: What protections should workers have when software makes decisions about their pay and work? Who should be able to see and challenge how those decisions are made?
+
+## Episode 3: [Dr. Maura Grossman](https://pathsofcuriosity.com/guests/maura-grossman.html) · 35 min
+_ Research Professor | University of Waterloo
+Focus: How courts use AI to sift through millions of documents, and where the line is between useful and dangerous
+Opening Question: If an AI finds the evidence a human missed, should a court trust it, and how would you check?
+Discussion Prompt: What would a responsible standard for using AI in court look like? Who should verify the results, and how?
+
+## Episode 4: [Dr. Ramesh Srinivasan](https://pathsofcuriosity.com/guests/ramesh-srinivasan.html) · 44 min
+_ Professor & Author | UCLA
+Focus: Who controls the internet, and who gets left out of that decision
+Opening Question: Who gets a say in how the technology that shapes your life is built?
+Discussion Prompt: Whose voices are missing from decisions about technology? How could communities be included earlier in the process?
+
+## Episode 5: [Clarence Okoh](https://pathsofcuriosity.com/guests/clarence-okoh.html) · 38 min
+_ Civil Rights Attorney & AI Policy Advocate (at recording) · Now: National Director of Civil Rights and Technology, TechTonic Justice
+Focus: How lawyers challenge decisions made by machines, from loans to hiring to policing
+Opening Question: If an algorithm makes a biased decision and no person chose it, who is responsible?
+Discussion Prompt: How should someone challenge a decision made by a model? What would you want a company or government to be required to explain?
+
+## Episode 6: [Jennifer Leonard](https://pathsofcuriosity.com/guests/jennifer-leonard.html) · 41 min
+_ Founder | Creative Lawyers
+Focus: How AI is changing what lawyers do, and what law students need to learn
+Opening Question: If AI can research, draft, and argue, what should a law student actually learn to do?
+Discussion Prompt: Which legal skills will matter more as AI improves, and which might matter less? What should stay human?
+
+## Episode 7: Quarter 2 Recap · 27 min
+Focus: Acadia and Alora pull the six conversations together and ask what it means to build a career in law while the tools and rules are changing. A good wrap-up before the final reflection.
+
+# CLASSROOM ACTIVITIES
+
+## Activity 1: Career Spark (15 min)
+After listening to one episode, students write for 5 minutes on: What surprised me. What I'm still wondering. One career from the map that now seems more interesting. Share in pairs, then open to full group.
+
+## Activity 2: AI in the Courtroom (20 min)
+Present a scenario: A court wants to use AI to review two million documents in a lawsuit, and one side objects. What standards should apply? Students take roles (judge, each side's lawyer, a technology expert) and argue, then debrief. Connects to Episodes 3 and 6.
+
+## Activity 3: Design the Job (25 min)
+Students pick one career from the job map and redesign it for 2035. What tasks does AI handle? What does the human do? What new skills are required? What new ethical questions arise? Present to class in 2 minutes.
+
+## Final Reflection (After all 6 episodes)
+Students write 1 page on: Which guest's work most surprised you and why? What's one thing you'll think about differently the next time a decision about you is made by an app, a company, or a court? What question do you still have that none of the guests answered?
+
+# ABOUT THE PODCAST
+Paths of Curiosity in an AI World is a student-created podcast built to help students, families, and advisors understand how AI is reshaping real careers, before students ever walk across a graduation stage. Created and hosted by two sisters, the show releases one focused mini-series per quarter, each covering a different professional domain.
+Also available: Q1 Mind, Body & Living Systems • Q3 Data, Behavior & Human Systems • Q4 Science & Discovery. Each quarter has its own Career Landscape Map, "What's Your Spark?" quiz, and educator guide.
+Find the podcast: [Apple Podcasts](https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577) • [Spotify](https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A) • [YouTube](https://www.youtube.com/@PathsofCuriosity) • [pathsofcuriosity.com](https://pathsofcuriosity.com)
