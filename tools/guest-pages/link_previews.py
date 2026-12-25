@@ -57,6 +57,10 @@ def cards():
     add("careers.html", "careers", "For students", "Career Library", "What the work is like, what it pays and how people get in", SITE_ICONS["compass"])
     # Each job page shares the library's picture
     for j in careers.CAREERS: c[careers.href(j)] = dict(c["careers.html"], desc=None)
+    add("topic-finder.html", "topic-finder", "Search our interviews", "Topic Finder", "Ask a question about AI and see what each guest said", SITE_ICONS["compass"])
+    # The question pages share the topic finder's picture
+    for q in json.loads((pathlib.Path(__file__).resolve().parent / "topic_questions.json").read_text(encoding="utf-8")):
+        c[f"questions/{q['slug']}.html"] = c["topic-finder.html"]
     # Transcripts share the guest's picture, and their list shares the home picture
     for g in guests():
         if transcripts.has(g): c[transcripts.href(g)] = dict(c[f"guests/{g['slug']}.html"], desc=None)

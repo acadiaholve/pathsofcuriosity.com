@@ -60,18 +60,23 @@ def body(series, q_icon):
   <ul class="picks">{quizzes}</ul>
   <div class="btns"><a class="btn" href="year-1.html#guests">Browse all 24 guests</a><a class="btn" href="bookshelf.html">Guest Bookshelf</a></div>
 </div></section>
-<section aria-labelledby="ask"><div class="wrap">
+<section aria-labelledby="finder"><div class="wrap">
+  <h2 id="finder">Have a question about AI?</h2>
+  <p>\u201cWill AI take people\u2019s jobs?\u201d \u201cWhat should you study?\u201d See what different guests said about the same question, in their own words.</p>
+  <div class="btns"><a class="btn gold" href="topic-finder.html">Open the topic finder</a></div>
+</div></section>
+<section class="band alt" aria-labelledby="ask"><div class="wrap">
   <h2 id="ask">Ask a guest</h2>
   <p>What would you ask someone who works with AI every day? Send us your question and we may ask it in an upcoming interview. We don\u2019t ask for your name or email.</p>
   <div class="btns"><a class="btn gold" href="index.html#ask">Send a question</a></div>
 </div></section>
-<section class="band alt" aria-labelledby="careers"><div class="wrap">
+<section aria-labelledby="careers"><div class="wrap">
   <h2 id="careers">Check the facts on a career</h2>
   <p>Each link opens <strong>My Next Move</strong>, the U.S. Department of Labor\u2019s free career site, with pay, the education you need and how many jobs are expected.</p>
   <p>Want the whole picture for one job? Our <a href="careers.html">career library</a> adds what guests said about it, the ways in and something to try. It also shows <a href="careers.html#no-degree">jobs you can start without a four-year degree</a>.</p>
   <div class="facts-grid">{facts}</div>
 </div></section>
-<section aria-labelledby="adults"><div class="wrap">
+<section class="band alt" aria-labelledby="adults"><div class="wrap">
   <h2 id="adults">For counselors and teachers</h2>
   <p>Use these steps in a one-on-one or a class. The <a href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">one-page counselor guide (PDF)</a> has a 15-minute plan, and <a href="teach-this.html">Teach This</a> has class guides and handouts.</p>
 </div></section>
