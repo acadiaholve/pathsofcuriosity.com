@@ -445,6 +445,16 @@ main p a, .know-list a { text-underline-offset: 3px; }
 .clip-play span:not(.sr-only) { display: block; font-size: 14px; margin-top: 8px; color: var(--text); }
 @media (max-width: 720px) { .clip { grid-template-columns: 1fr; } }
 @media print { .clip-q, .clip-q strong, .clip-heads strong, .clip-who a:first-child { color: #000; } }
+/* Lessons page */
+.lesson { grid-template-columns: minmax(0, 1fr) 290px; scroll-margin-top: 90px; }
+.lesson .lesson-fits { color: var(--gold); font-size: 15px; margin-top: 2px; }
+.lesson .clip-q { margin-top: 12px; }
+.lesson-files { list-style: none; padding: 0; margin: 0; }
+.lesson-files li { display: flex; align-items: baseline; gap: 16px; border-bottom: 1px solid var(--line); }
+.lesson-files li > span { flex: 1; color: var(--white); font-size: 16px; }
+.lesson-files a { padding: 11px 2px; font-size: 15px; color: #8fb0ff; }
+@media (max-width: 720px) { .lesson { grid-template-columns: 1fr; } }
+@media print { .lesson-files li > span, .lesson .lesson-fits { color: #000; } }
 /* Clip and heads-up lines on guest pages; Teach This starter box; Families and Counselors pages */
 .before { margin-top: 18px; font-size: 16px; }
 .before strong { color: var(--gold); }
