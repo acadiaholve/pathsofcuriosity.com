@@ -1,0 +1,2509 @@
+1
+00:00:04,420 --> 00:00:09,650
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,690 --> 00:00:12,315
+careers through the lens of AI.
+
+3
+00:00:13,270 --> 00:00:18,870
+Most of the matter in our universe is
+something humans are unable to see, touch,
+
+4
+00:00:18,910 --> 00:00:24,780
+or fully explain. Daniel Whiteson
+has spent his career hunting for it,
+
+5
+00:00:24,820 --> 00:00:28,255
+then wrote a book called We Have No Idea.
+
+6
+00:00:28,330 --> 00:00:30,295
+Let's get curious
+
+7
+00:00:36,610 --> 00:00:41,620
+Dr. Daniel Whiteson is a professor of
+physics and astronomy at the University of
+
+8
+00:00:41,660 --> 00:00:47,220
+California, Irvine, and a member of the
+ATLAS Collaboration at the Large Hadron
+
+9
+00:00:47,260 --> 00:00:51,800
+Collider at CERN, where he
+searches for exotic new particles.
+
+10
+00:00:51,840 --> 00:00:58,120
+He's a fellow of the American Physical
+Society and also an author and podcaster.
+
+11
+00:00:58,170 --> 00:01:02,310
+With cartoonist Jorge Cham,
+he wrote We Have No Idea.
+
+12
+00:01:02,350 --> 00:01:08,920
+And with cartoonist Andy Warner, he wrote
+his newest book, Do Aliens Speak Physics?
+
+13
+00:01:08,960 --> 00:01:13,080
+Dr. Whiteson, thank you so
+much for joining us today.
+
+14
+00:01:13,120 --> 00:01:14,680
+Dr. Whiteson: Thanks so
+much for the invitation.
+
+15
+00:01:14,720 --> 00:01:18,120
+Always happy to talk to people
+about the mysteries of the universe.
+
+16
+00:01:18,160 --> 00:01:22,040
+Acadia: Your first book
+is called We Have No Idea.
+
+17
+00:01:22,080 --> 00:01:23,790
+What inspired
+
+18
+00:01:25,120 --> 00:01:25,640
+that title.
+
+19
+00:01:25,680 --> 00:01:29,385
+Dr. Whiteson: Was suggested to me by
+a friend who was reading early drafts.
+
+20
+00:01:29,520 --> 00:01:35,160
+The first title I think we had was
+something like What the Heck or Mysteries
+
+21
+00:01:35,200 --> 00:01:37,480
+of the Universe or something.
+
+22
+00:01:37,520 --> 00:01:41,560
+In the book, we kept talking about all
+the things we didn't understand about the
+
+23
+00:01:41,600 --> 00:01:46,360
+universe. The book is about the open
+mysteries, and I often wrote in there,
+
+24
+00:01:46,400 --> 00:01:48,440
+"How does this work? We have no idea.
+
+25
+00:01:48,480 --> 00:01:50,280
+What's this? We don't know."
+
+26
+00:01:50,320 --> 00:01:53,720
+And so a friend of mine underlined that
+and said, "This should be the title of
+
+27
+00:01:53,760 --> 00:01:56,440
+your book." And so that's
+how we ended up there.
+
+28
+00:01:56,480 --> 00:02:01,960
+But the inspiration was to write a book
+about the open mysteries because we have
+
+29
+00:02:02,000 --> 00:02:05,720
+lots of books out there about everything
+physics has figured out, which is awesome,
+
+30
+00:02:05,760 --> 00:02:10,200
+and I love it. You know, physics is very
+cool, But I think it gives people the
+
+31
+00:02:10,240 --> 00:02:15,080
+impression that physics is mostly done
+or that we have a big fraction of the
+
+32
+00:02:15,120 --> 00:02:18,920
+universe figured out. And you know,
+it's true that when you walk around in the
+
+33
+00:02:18,960 --> 00:02:23,160
+world, most of the things that happen to
+you are not mysterious the way they used
+
+34
+00:02:23,200 --> 00:02:27,560
+to be. Like in our macroscopic world,
+you know, there used to be lightning and
+
+35
+00:02:27,600 --> 00:02:31,160
+magnets and all sorts of weird
+phenomena you couldn't explain,
+
+36
+00:02:31,200 --> 00:02:33,240
+and now we've explained all of those.
+
+37
+00:02:33,280 --> 00:02:36,360
+So a lot of the mystery of
+the day-to-day life has gone.
+
+38
+00:02:36,400 --> 00:02:39,720
+But that doesn't mean that there aren't
+mysteries still to be figured out.
+
+39
+00:02:39,760 --> 00:02:44,440
+And so the book is about all the big
+questions in physics because I sincerely
+
+40
+00:02:44,480 --> 00:02:50,040
+believe that most of the answers to how
+the universe works are in our future,
+
+41
+00:02:50,080 --> 00:02:55,405
+that the bigger fraction of human
+knowledge is yet to be discovered.
+
+42
+00:02:55,680 --> 00:02:57,800
+Acadia: I can't wait to dive into that.
+
+43
+00:02:57,840 --> 00:03:03,065
+But first, how would you describe what
+you do today to your student self?".
+
+44
+00:03:04,240 --> 00:03:10,120
+Dr. Whiteson: Wow. If I could talk to
+myself from, like, 30 years ago, you know,
+
+45
+00:03:10,160 --> 00:03:13,160
+I think I would It's interesting.
+
+46
+00:03:13,200 --> 00:03:18,485
+I actually am on the path that the
+Daniel 30 years ago wanted to be on.
+
+47
+00:03:18,640 --> 00:03:22,600
+You know, I would say that
+I'm mostly doing research.
+
+48
+00:03:22,640 --> 00:03:26,120
+I've spent a lot of time
+also on teaching and writing,
+
+49
+00:03:26,160 --> 00:03:30,680
+but that basically I spend my
+time following my curiosity.
+
+50
+00:03:30,720 --> 00:03:33,400
+You know, what's interesting
+about the universe?
+
+51
+00:03:33,440 --> 00:03:36,600
+What don't we know?
+And what can we figure out?
+
+52
+00:03:36,640 --> 00:03:39,240
+You know, science is so
+much more The job of, like,
+
+53
+00:03:39,280 --> 00:03:44,280
+actually being a scientist is so much more
+than just wondering about the universe.
+
+54
+00:03:44,320 --> 00:03:49,000
+It's looking for opportunities to make
+progress, which means figuring out, like,
+
+55
+00:03:49,040 --> 00:03:52,840
+what question can we answer in a
+reasonable amount of time with our
+
+56
+00:03:52,880 --> 00:03:57,240
+resources? Not just, you know, smoking
+banana peels and lying on the roof and
+
+57
+00:03:57,280 --> 00:04:01,960
+looking at the stars. It's wondering,
+like, what's a practical way forward?
+
+58
+00:04:02,000 --> 00:04:08,120
+So a lot of my job is trying to identify
+new ideas that can tell us something
+
+59
+00:04:08,160 --> 00:04:13,240
+interesting in a few years, you know, not,
+50-year projects or totally impractical
+
+60
+00:04:13,280 --> 00:04:16,600
+stuff. I have some of those also,
+but, you know, you got to,
+
+61
+00:04:16,640 --> 00:04:20,760
+actually produce something. So I think
+maybe that's the biggest surprise to,
+
+62
+00:04:20,800 --> 00:04:23,640
+the student version of
+me from 30 years ago.
+
+63
+00:04:23,680 --> 00:04:26,840
+Acadia: And there is so much
+out there to be questioned.
+
+64
+00:04:26,880 --> 00:04:31,560
+Walk us through your path. How did a
+physicist and a computer science degree
+
+65
+00:04:31,600 --> 00:04:34,840
+lead you to searching for new particles?
+
+66
+00:04:35,200 --> 00:04:40,280
+Dr. Whiteson: Sure. I grew up in Los
+Alamos, and my parents worked for the lab,
+
+67
+00:04:40,320 --> 00:04:42,890
+and so physics was sort of in the air.
+
+68
+00:04:43,120 --> 00:04:47,960
+I took AP Physics from a
+physicist, Antonio Redondo,
+
+69
+00:04:48,000 --> 00:04:52,040
+who taught at the high school in the
+morning before he went to the lab for his
+
+70
+00:04:52,080 --> 00:04:53,640
+full-time job as a physicist.
+
+71
+00:04:53,680 --> 00:04:57,560
+And he was great. He was so enthusiastic,
+and I could see that he was having fun
+
+72
+00:04:57,600 --> 00:04:59,880
+teaching and also in his job.
+
+73
+00:04:59,920 --> 00:05:02,520
+So, like many people,
+you know, my story starts with,
+
+74
+00:05:02,560 --> 00:05:06,760
+"I had a great teacher in high
+school in this subject," and I did.
+
+75
+00:05:06,800 --> 00:05:11,560
+And then I was looking for a
+way to get involved in physics,
+
+76
+00:05:11,600 --> 00:05:17,400
+and I tried plasma physics because I
+thought, "Hey, fusion is important,
+
+77
+00:05:17,440 --> 00:05:19,480
+and that's going to, like,
+solve the energy crisis,
+
+78
+00:05:19,520 --> 00:05:23,560
+and it seems really valuable, and it's
+around the corner," and this is the '90s.
+
+79
+00:05:23,600 --> 00:05:29,880
+And I spent two summers working in
+plasma physics labs before I realized
+
+80
+00:05:29,920 --> 00:05:33,000
+don't like this at all.
+Like, it's just not my thing.
+
+81
+00:05:33,040 --> 00:05:38,200
+Like, it's all vacuum tubes, or it's
+magnetohydrodynamics calculations and,
+
+82
+00:05:38,240 --> 00:05:40,680
+like, no shade on the people doing it.
+
+83
+00:05:40,720 --> 00:05:44,440
+It's great for them. But, you know,
+research is very personal.
+
+84
+00:05:44,480 --> 00:05:47,000
+Like, do you find this fun or not?
+
+85
+00:05:47,040 --> 00:05:48,920
+It's not a judgment on the subject.
+
+86
+00:05:48,960 --> 00:05:50,600
+It's just a reflection of who you are.
+
+87
+00:05:50,640 --> 00:05:53,960
+And some people like, you know,
+chocolate, dark chocolate.
+
+88
+00:05:54,000 --> 00:05:56,280
+Some people like white
+chocolate, you know?
+
+89
+00:05:56,320 --> 00:05:58,760
+And I just discovered I
+didn't like it very much.
+
+90
+00:05:58,800 --> 00:06:03,320
+And, that was weird because I
+thought I was supposed to like it.
+
+91
+00:06:03,360 --> 00:06:05,800
+And so then I tried a
+different kind of physics.
+
+92
+00:06:05,840 --> 00:06:07,480
+I tried condensed matter physics.
+
+93
+00:06:07,520 --> 00:06:13,480
+Spent a summer at Texas Tech shooting,
+lasers at different kinds of goo and,
+
+94
+00:06:13,520 --> 00:06:14,840
+you know, seeing what it did.
+
+95
+00:06:14,880 --> 00:06:19,560
+But the problem was that the laser is,
+like, made of 100 components,
+
+96
+00:06:19,600 --> 00:06:23,880
+each of which work 99% of the time,
+which means the laser never works 'because
+
+97
+00:06:23,920 --> 00:06:25,240
+there's always something broken.
+
+98
+00:06:25,280 --> 00:06:29,640
+So I spent the whole summer fixing the
+laser, and I didn't really like It wasn't
+
+99
+00:06:29,680 --> 00:06:31,240
+fun for me. It was frustrating.
+
+100
+00:06:31,280 --> 00:06:33,640
+Kid next to me in the
+same lab, he loved it.
+
+101
+00:06:33,680 --> 00:06:36,280
+He was like, "This is the best
+thing ever, debugging the laser.
+
+102
+00:06:36,320 --> 00:06:41,560
+Yay." And so it's just, you know,
+it's personal, so I just kept hunting.
+
+103
+00:06:41,600 --> 00:06:45,400
+And then I took a class in particle
+physics, and I was like, "Wow,
+
+104
+00:06:45,440 --> 00:06:50,680
+this is the stuff." This is like zoomed
+down to the lowest layer of reality.
+
+105
+00:06:50,720 --> 00:06:56,040
+The math of it was fascinating to me
+and really fun, so I really liked it.
+
+106
+00:06:56,080 --> 00:07:01,160
+And then I did research in that area
+the next summer and Five minutes in,
+
+107
+00:07:01,200 --> 00:07:06,120
+I could tell this is my thing because the
+big picture questions were fascinating,
+
+108
+00:07:06,160 --> 00:07:08,920
+the math was fun, and the day-to-day
+work was actually enjoyable.
+
+109
+00:07:08,960 --> 00:07:11,960
+It was like writing
+programs and analyzing data.
+
+110
+00:07:12,000 --> 00:07:14,200
+So that's how I got hooked
+on particle physics.
+
+111
+00:07:14,240 --> 00:07:16,920
+And I was always a computer
+science person also.
+
+112
+00:07:16,960 --> 00:07:19,720
+Writing programs was,
+you know, a fun thing to do.
+
+113
+00:07:19,760 --> 00:07:23,640
+So particle physics was a great
+combination because the questions were
+
+114
+00:07:23,680 --> 00:07:27,560
+fascinating from a scientific point of
+view, and the day-to-day work was really
+
+115
+00:07:27,600 --> 00:07:32,415
+fun and satisfying from like an
+algorithmic craft point of view.
+
+116
+00:07:32,480 --> 00:07:35,160
+So it really was a good
+combination for me.
+
+117
+00:07:35,200 --> 00:07:39,480
+And then when I graduated, I thought about
+like going to grad school in computer
+
+118
+00:07:39,520 --> 00:07:41,720
+science or in physics or getting a job.
+
+119
+00:07:41,760 --> 00:07:47,000
+And, I looked around pretty broadly, but I
+decided I wanted to be a tool user instead
+
+120
+00:07:47,040 --> 00:07:51,160
+of a tool builder. I wanted to use things
+to answer questions about the universe
+
+121
+00:07:51,200 --> 00:07:53,560
+rather than build tools
+for other people to use.
+
+122
+00:07:53,600 --> 00:07:58,580
+So I ended up, taking the physics route
+instead of computer science route.
+
+123
+00:07:58,640 --> 00:08:02,440
+And, in grad school, it was still
+particle physics for me, and,
+
+124
+00:08:02,480 --> 00:08:07,560
+I worked on an experiment at Fermilab,
+smashing protons and antiprotons to make
+
+125
+00:08:07,600 --> 00:08:13,000
+top quarks and study those.
+And then I got That was in the, era of,
+
+126
+00:08:13,040 --> 00:08:16,520
+big collider physics, and so that was
+the biggest collider in the world.
+
+127
+00:08:16,560 --> 00:08:20,520
+And so ever since then, I've just followed
+the biggest collider in the world around
+
+128
+00:08:20,560 --> 00:08:25,640
+the world. So my son was born in
+Chicago near the big collider,
+
+129
+00:08:25,680 --> 00:08:28,920
+and then we moved to Geneva
+to be near the other collider,
+
+130
+00:08:28,960 --> 00:08:30,520
+and my daughter was born there.
+
+131
+00:08:30,560 --> 00:08:34,360
+So I've had one kid born near
+each of the big colliders.
+
+132
+00:08:34,640 --> 00:08:37,720
+Acadia: To help our audience
+better understand your work,
+
+133
+00:08:37,760 --> 00:08:40,805
+can you describe dark matter for us?
+
+134
+00:08:41,760 --> 00:08:46,200
+Dr. Whiteson: Yeah. So most of the stuff
+around us is made of a particular kind of
+
+135
+00:08:46,240 --> 00:08:50,280
+matter, atoms, know,
+oxygen, carbon, cetera.
+
+136
+00:08:50,320 --> 00:08:53,240
+And that's great, and we're studying it,
+and we're trying to understand what it's
+
+137
+00:08:53,280 --> 00:08:57,400
+made out of, etc. But It turns out that
+most of the stuff in the universe is not
+
+138
+00:08:57,440 --> 00:08:59,960
+dark matter. This Or is not atomic matter.
+
+139
+00:09:00,000 --> 00:09:02,120
+It's made of something different.
+
+140
+00:09:02,160 --> 00:09:06,120
+When we look out into the universe, we
+can't account for all the gravity that's
+
+141
+00:09:06,160 --> 00:09:10,600
+out there. Like, we see galaxies spinning,
+and something has to be holding them
+
+142
+00:09:10,640 --> 00:09:14,440
+together so they don't throw them,
+their stars into intergalactic space.
+
+143
+00:09:14,480 --> 00:09:18,760
+But there isn't enough mass in the stars
+and the gas and the dust to hold them
+
+144
+00:09:18,800 --> 00:09:21,960
+together. Not by a little bit,
+not by a lot.
+
+145
+00:09:22,000 --> 00:09:26,040
+So we thought maybe there's some other
+kind of invisible matter out there It's
+
+146
+00:09:26,080 --> 00:09:30,840
+not made of atoms that is that has mass
+and provides gravity and is holding the
+
+147
+00:09:30,880 --> 00:09:34,920
+universe together. That's a big idea,
+but then we saw it in other areas.
+
+148
+00:09:34,960 --> 00:09:38,120
+We saw it bending the path of
+light as it goes through space.
+
+149
+00:09:38,160 --> 00:09:44,040
+We saw it, changing how things
+slosh around in the early universe.
+
+150
+00:09:44,080 --> 00:09:48,680
+We saw it affecting the formation of
+structure, like why we have galaxies at
+
+151
+00:09:48,720 --> 00:09:54,200
+all. And now basically everywhere we look,
+you can't avoid seeing the evidence of
+
+152
+00:09:54,240 --> 00:09:57,160
+dark matter. We see dark
+matter's gravity in, like,
+
+153
+00:09:57,200 --> 00:10:02,840
+ten different independent ways that
+really tell us that dark matter is matter.
+
+154
+00:10:02,880 --> 00:10:04,520
+It's some kind of stuff out there.
+
+155
+00:10:04,560 --> 00:10:08,600
+It's not made of quarks and leptons
+and atoms like our stuff is.
+
+156
+00:10:08,640 --> 00:10:11,880
+It's something else, and it's
+most of the stuff in the universe.
+
+157
+00:10:11,920 --> 00:10:16,585
+It's like eighty something percent of the
+matter in the universe is dark matter.
+
+158
+00:10:16,800 --> 00:10:21,800
+Acadia: So how do we know it
+exists if no one has ever seen it?
+
+159
+00:10:21,840 --> 00:10:24,920
+Dr. Whiteson: Yeah, it's a
+great question, and, you know,
+
+160
+00:10:24,960 --> 00:10:27,080
+it depends on what you mean by see.
+
+161
+00:10:27,120 --> 00:10:32,440
+Like, you know, we know that it's there
+because we detect it gravitationally,
+
+162
+00:10:32,480 --> 00:10:34,920
+the same way that you could
+detect things that are invisible.
+
+163
+00:10:34,960 --> 00:10:37,160
+Like, have you ever seen the wind?
+
+164
+00:10:37,200 --> 00:10:38,920
+No. But you know it's there.
+
+165
+00:10:38,960 --> 00:10:41,400
+You feel It presses on you, right?
+
+166
+00:10:41,440 --> 00:10:45,080
+So in the same way that we can't
+shine light on dark matter,
+
+167
+00:10:45,120 --> 00:10:48,360
+it doesn't absorb light, it doesn't
+reflect light, it doesn't give off light,
+
+168
+00:10:48,400 --> 00:10:53,800
+we can tell that it's there because it
+does interact with us gravitationally.
+
+169
+00:10:53,840 --> 00:10:56,840
+We hope it also interacts in other ways.
+
+170
+00:10:56,880 --> 00:11:01,240
+You know, that there are some other forces
+that it uses to interact with us that we
+
+171
+00:11:01,280 --> 00:11:05,080
+can use to identify its particle nature.
+
+172
+00:11:05,120 --> 00:11:07,960
+But so far, we've only been
+able to see it through gravity.
+
+173
+00:11:08,000 --> 00:11:11,480
+And so that feels confusing
+'because on one hand you say, "Well,
+
+174
+00:11:11,520 --> 00:11:13,640
+We know it's there. We've detected it."
+
+175
+00:11:13,680 --> 00:11:16,440
+On the other hand, you say,
+"Well, We can't see it,
+
+176
+00:11:16,480 --> 00:11:19,320
+and we have no forces to interact
+with it in a particle level.
+
+177
+00:11:19,360 --> 00:11:24,520
+How does that make sense?" Well, it makes
+sense because the only way we can interact
+
+178
+00:11:24,560 --> 00:11:27,720
+with dark matter is via gravity,
+and gravity is very, very weak.
+
+179
+00:11:27,760 --> 00:11:30,840
+Like, there's hardly any power in gravity.
+
+180
+00:11:30,880 --> 00:11:34,600
+In order to sense something's gravity,
+you have to have a lot of it.
+
+181
+00:11:34,640 --> 00:11:38,600
+Like, can tell that the Earth
+is there because of its gravity,
+
+182
+00:11:38,640 --> 00:11:42,280
+but you can't tell that, like, a book
+is on your table because of its gravity.
+
+183
+00:11:42,320 --> 00:11:44,520
+You can't detect the gravity of a book.
+
+184
+00:11:44,560 --> 00:11:50,520
+It's so small. And in the same way, we can
+tell that huge blobs of dark matter are
+
+185
+00:11:50,560 --> 00:11:52,440
+out there because of their gravity.
+
+186
+00:11:52,480 --> 00:11:55,560
+But we can't tell that an
+individual dark matter particle,
+
+187
+00:11:55,600 --> 00:11:59,960
+whatever dark matter is made out of, is
+there because of its Gravity is just too
+
+188
+00:12:00,000 --> 00:12:02,840
+weak to detect books or particles.
+
+189
+00:12:02,880 --> 00:12:07,240
+So we've seen dark matter from
+a gravitational point of view,
+
+190
+00:12:07,280 --> 00:12:11,240
+which means we know that it's there,
+where it is, how much of it there is,
+
+191
+00:12:11,280 --> 00:12:15,800
+but we haven't seen it interact in any
+other way, so we can't tell what it's made
+
+192
+00:12:15,840 --> 00:12:21,240
+out of, and we can't ex probe its,
+like, fine structure.
+
+193
+00:12:22,800 --> 00:12:28,190
+Acadia: How does it feel to search for
+a particle for years and find nothing?
+
+194
+00:12:31,280 --> 00:12:32,280
+Dr. Whiteson: Ouch.
+
+195
+00:12:34,720 --> 00:12:37,040
+Yeah, I wish we had found it.
+
+196
+00:12:37,080 --> 00:12:41,960
+But you know, the thing for me
+is that research is exploration,
+
+197
+00:12:42,000 --> 00:12:47,400
+and you never know what you're going to
+find or what day might be the day you
+
+198
+00:12:47,440 --> 00:12:49,560
+discover something. Could be today.
+
+199
+00:12:49,600 --> 00:12:53,880
+I come in, I find something in my data,
+and, "Oh my gosh, look at that."
+
+200
+00:12:53,920 --> 00:12:59,080
+So that's always exciting. After years
+and decades of not finding something,
+
+201
+00:12:59,120 --> 00:13:03,000
+is it still fun? It is because
+to me, the craft is fun also.
+
+202
+00:13:03,040 --> 00:13:07,640
+Like, I would love to discover dark
+matter or something else even crazier,
+
+203
+00:13:07,680 --> 00:13:09,080
+but I still have fun every day.
+
+204
+00:13:09,120 --> 00:13:12,360
+I'm writing programs, I'm analyzing data,
+I'm thinking about statistics.
+
+205
+00:13:12,400 --> 00:13:14,600
+These are topics that are fun for me.
+
+206
+00:13:14,640 --> 00:13:16,830
+They're interesting puzzles.
+
+207
+00:13:16,960 --> 00:13:19,480
+This is why I chose this
+field because 30 years ago,
+
+208
+00:13:19,520 --> 00:13:24,040
+I had fun working on little programs to
+analyze data, and I'm still doing it,
+
+209
+00:13:24,080 --> 00:13:27,560
+and it's still fun. Even if we
+discover nothing, it's a good time.
+
+210
+00:13:27,600 --> 00:13:32,680
+So that's why it's so important for
+students to figure out not just what field
+
+211
+00:13:32,720 --> 00:13:37,400
+seems like it's asking fun, big questions,
+but what field involves work that you
+
+212
+00:13:37,440 --> 00:13:39,240
+enjoy doing day to day, right?
+
+213
+00:13:39,280 --> 00:13:43,970
+You can't hate the work because you
+can't rely on the big discoveries.
+
+214
+00:13:44,160 --> 00:13:48,280
+Acadia: I love the way you put that,
+how even if you don't find what you're
+
+215
+00:13:48,320 --> 00:13:54,520
+searching for, you can still have lots of
+fun along the way, and to this day too.
+
+216
+00:13:54,560 --> 00:13:59,080
+Has there ever been a moment when the
+data looked like you found something new?
+
+217
+00:13:59,120 --> 00:14:01,215
+What happens next?
+
+218
+00:14:03,040 --> 00:14:06,600
+Dr. Whiteson: Yeah. Time a
+student came into my office,
+
+219
+00:14:06,640 --> 00:14:11,720
+and he had data that we couldn't explain,
+and it looked a lot like the data you
+
+220
+00:14:11,760 --> 00:14:13,560
+would expect from a new particle.
+
+221
+00:14:13,600 --> 00:14:17,160
+Like a bunch of collisions
+produced numbers that were very,
+
+222
+00:14:17,200 --> 00:14:21,000
+very similar in exactly the way you
+would expect from a new particle.
+
+223
+00:14:21,040 --> 00:14:24,760
+And we thought, "Oh my gosh,
+maybe we found something."
+
+224
+00:14:24,800 --> 00:14:27,720
+But, you know,
+the data are always indirect.
+
+225
+00:14:27,760 --> 00:14:31,320
+When you collide new particles,
+it's not like you produce a particle,
+
+226
+00:14:31,360 --> 00:14:33,400
+and then it sits there,
+and you can, like, look at it.
+
+227
+00:14:33,440 --> 00:14:35,400
+Like, I can't show you any Higgs bosons.
+
+228
+00:14:35,440 --> 00:14:37,160
+I don't have any in my hand.
+
+229
+00:14:37,200 --> 00:14:38,600
+We only saw them indirectly.
+
+230
+00:14:38,640 --> 00:14:43,720
+We saw what they turned into because the
+Higgs boson or a new other particle lasts
+
+231
+00:14:43,760 --> 00:14:48,200
+for, like, the tiniest fraction of a
+second and then explodes into debris.
+
+232
+00:14:48,240 --> 00:14:52,120
+And so the patterns of the debris tell
+you what's there but never uniquely.
+
+233
+00:14:52,160 --> 00:14:56,360
+You can say, "Oh, This debris looks like
+a new particle," only because a bunch of
+
+234
+00:14:56,400 --> 00:15:00,185
+different, collisions
+produced similar debris.
+
+235
+00:15:00,480 --> 00:15:05,320
+It's never conclusive, and so you can
+always find ways to convince yourself
+
+236
+00:15:05,360 --> 00:15:07,000
+something's there when it isn't.
+
+237
+00:15:07,040 --> 00:15:10,920
+So we did, like, six months of
+cross-checks and understanding and, like,
+
+238
+00:15:10,960 --> 00:15:13,880
+"Is it this? Is it that?
+Can we explain it away this way?"
+
+239
+00:15:13,920 --> 00:15:15,720
+And we couldn't explain it away.
+
+240
+00:15:15,760 --> 00:15:21,000
+There was no explanation for it was just
+a pile of events in exactly the way you
+
+241
+00:15:21,040 --> 00:15:24,035
+would expect from a new particle.
+
+242
+00:15:24,160 --> 00:15:27,050
+But we hadn't yet looked
+at all of our collisions.
+
+243
+00:15:27,090 --> 00:15:30,360
+We'd only looked at half of the data on
+purpose because we wanted to save the
+
+244
+00:15:30,400 --> 00:15:32,170
+second half of the data
+
+245
+00:15:33,280 --> 00:15:37,080
+help us understand if the particle was
+there after we'd cross-checked and made
+
+246
+00:15:37,120 --> 00:15:39,160
+sure we didn't make any mistakes.
+
+247
+00:15:39,200 --> 00:15:42,440
+We were very excited. We opened the
+box on the second half of the data.
+
+248
+00:15:42,480 --> 00:15:48,360
+We It was untouched, and, we were hoping
+to see a similar pile of events in just
+
+249
+00:15:48,400 --> 00:15:51,960
+the same way in the new data, which would
+tell us, "Buy a ticket to Stockholm.
+
+250
+00:15:52,000 --> 00:15:53,560
+You just discovered something."
+
+251
+00:15:53,600 --> 00:15:57,960
+But instead, there was nothing there,
+Which meant that the first pile of data
+
+252
+00:15:58,000 --> 00:16:01,640
+was just luck, just bad luck or good
+luck, whichever you think about it.
+
+253
+00:16:01,680 --> 00:16:07,880
+Like, in the same way that you can flip a
+coin 100 times and you expect 50, heads,
+
+254
+00:16:07,920 --> 00:16:13,320
+and sometimes you get 52 or 57,
+occasionally, very rarely, you will get,
+
+255
+00:16:13,360 --> 00:16:17,785
+like, 75, and that doesn't
+mean that the coin is biased.
+
+256
+00:16:18,160 --> 00:16:19,560
+Just sometimes that's what happens.
+
+257
+00:16:19,600 --> 00:16:23,400
+And so that's what happened here,
+is that we weirdly randomly got a bunch of
+
+258
+00:16:23,440 --> 00:16:26,440
+collisions that happened to
+pile up in the same place,
+
+259
+00:16:26,480 --> 00:16:30,360
+the same way you would expect from a new
+particle, but this time it was just luck.
+
+260
+00:16:30,400 --> 00:16:33,400
+And that's why when we talk about
+discoveries in particle physics,
+
+261
+00:16:33,440 --> 00:16:37,720
+we always say, you know, at three sigma
+confidence or five sigma confidence,
+
+262
+00:16:37,760 --> 00:16:42,840
+that's telling you the probability for the
+background to randomly pile up in exactly
+
+263
+00:16:42,880 --> 00:16:47,320
+this way. And we only claim discovery when
+that's, that probability is, like, very,
+
+264
+00:16:47,360 --> 00:16:51,000
+very tiny, one in millions and
+millions of chances for that reason,
+
+265
+00:16:51,040 --> 00:16:54,200
+that we don't want to be
+fooled by random fluctuations.
+
+266
+00:16:54,240 --> 00:16:57,560
+So it was exciting for a few minutes,
+actually for a few months,
+
+267
+00:16:57,600 --> 00:17:01,215
+while we thought maybe we had
+something, but then it went away.
+
+268
+00:17:01,440 --> 00:17:05,800
+Acadia: In addition to searching
+for particles, you also write books.
+
+269
+00:17:05,840 --> 00:17:11,470
+What inspired you to collaborate with
+cartoonists for books on physics?
+
+270
+00:17:11,760 --> 00:17:17,160
+Dr. Whiteson: Well, I always wanted to
+share physics with everybody because it's
+
+271
+00:17:17,200 --> 00:17:22,920
+publicly funded research and, you know,
+it's The universe belongs to everybody.
+
+272
+00:17:22,960 --> 00:17:26,840
+And I think there are a lot of people out
+there who are curious about it and want to
+
+273
+00:17:26,880 --> 00:17:30,440
+know about it and want to understand
+what do we know and what don't we know,
+
+274
+00:17:30,480 --> 00:17:33,000
+without getting a PhD in physics.
+
+275
+00:17:33,040 --> 00:17:39,400
+And so I wanted to share the ideas and
+the joy and the mysteries with them.
+
+276
+00:17:39,440 --> 00:17:43,000
+And I thought that cartoons would be a
+fun way to do it because they're very
+
+277
+00:17:43,040 --> 00:17:49,480
+unintimidating. Know, sometimes I read
+books by famous physicists and I don't
+
+278
+00:17:49,520 --> 00:17:52,520
+understand what they're talking about, and
+I think like, "Well, if I can't get it,
+
+279
+00:17:52,560 --> 00:17:54,840
+like, who's understanding this?"
+
+280
+00:17:54,880 --> 00:17:58,040
+I wanted a book that was really
+accessible, really understandable,
+
+281
+00:17:58,080 --> 00:18:00,840
+and that instead of
+intimidating you into silence,
+
+282
+00:18:00,880 --> 00:18:04,680
+put you at ease and made you feel like,
+"Oh, Look, they're making fart jokes,
+
+283
+00:18:04,720 --> 00:18:08,840
+so obviously this isn't something
+too serious that I can understand."
+
+284
+00:18:08,880 --> 00:18:12,360
+And so I reached out to a cartoonist and
+said, "Hey, Do you want to collaborate?"
+
+285
+00:18:12,400 --> 00:18:15,400
+And he was interested. And so we
+wrote a couple books together,
+
+286
+00:18:15,440 --> 00:18:19,720
+and now I'm working with another
+cartoonist on a different couple of books.
+
+287
+00:18:19,760 --> 00:18:22,120
+I just think it's a fun way.
+
+288
+00:18:22,160 --> 00:18:24,040
+Number one, I like collaborating.
+
+289
+00:18:24,080 --> 00:18:26,360
+Writing by yourself is lonely.
+
+290
+00:18:26,400 --> 00:18:28,040
+Writing with somebody else is fun.
+
+291
+00:18:28,080 --> 00:18:33,000
+And I like the flow of having both text
+and images because the text can be telling
+
+292
+00:18:33,040 --> 00:18:35,240
+one story and the images
+can be telling another one,
+
+293
+00:18:35,280 --> 00:18:39,160
+and they can sort of be in conversation,
+making fun of each other a little bit back
+
+294
+00:18:39,200 --> 00:18:44,280
+and forth. And so, it also gives me a
+chance to work with really incredibly
+
+295
+00:18:44,320 --> 00:18:48,820
+talented artists, which,
+you know, just elevates the books.
+
+296
+00:18:49,120 --> 00:18:51,800
+So, that, that's why I
+work with cartoonists.
+
+297
+00:18:51,840 --> 00:18:53,850
+It's, I just think it's fun.
+
+298
+00:18:54,000 --> 00:18:58,840
+Acadia: Can you tell us how you balance
+being a scientist, author, and podcaster,
+
+299
+00:18:58,880 --> 00:19:01,775
+and what each brings to your life?
+
+300
+00:19:02,720 --> 00:19:05,240
+Dr. Whiteson: Well, they're
+very different kind of work.
+
+301
+00:19:05,280 --> 00:19:10,600
+So, you know, being a scientist
+means, trying to get resources,
+
+302
+00:19:10,640 --> 00:19:15,400
+thinking of questions, mentoring
+students, all this kind of stuff.
+
+303
+00:19:15,440 --> 00:19:19,720
+And, you daily puzzles of
+programming and data analysis.
+
+304
+00:19:19,760 --> 00:19:21,320
+It uses one part of your brain.
+
+305
+00:19:21,360 --> 00:19:26,120
+Writing and podcasting and communicating,
+uses a very different part of your brain.
+
+306
+00:19:26,160 --> 00:19:29,960
+It's explaining, it's translating,
+it's writing, it's choosing words,
+
+307
+00:19:30,000 --> 00:19:32,360
+it's coming up with analogies.
+
+308
+00:19:32,400 --> 00:19:35,480
+For me, it's a nice break.
+Like, when I'm stuck on physics,
+
+309
+00:19:35,520 --> 00:19:40,360
+I switch over some writing jobs and, know,
+it's a different kind of part of my brain,
+
+310
+00:19:40,400 --> 00:19:45,320
+and so it gives my physics brain a break
+while my writing brain is working and vice
+
+311
+00:19:45,360 --> 00:19:51,320
+versa. So for me, it's pleasant to have
+these different kinds of things 'because I
+
+312
+00:19:51,360 --> 00:19:53,160
+enjoy switching back and forth.
+
+313
+00:19:53,200 --> 00:19:55,800
+It's like, you know,
+deciding to go for a walk.
+
+314
+00:19:55,840 --> 00:19:58,920
+You put you exercise your legs
+while you give your brain a rest.
+
+315
+00:19:58,960 --> 00:19:59,880
+For me, it's the same thing.
+
+316
+00:19:59,920 --> 00:20:04,020
+I'm exercising my walking legs
+while my physics brain rests.
+
+317
+00:20:04,160 --> 00:20:06,280
+So they're different kinds of challenges.
+
+318
+00:20:06,320 --> 00:20:10,360
+They're both fun. I like meeting the
+different kinds of people in both worlds.
+
+319
+00:20:10,400 --> 00:20:13,800
+Like, the writing world and the physics
+world are very different communities,
+
+320
+00:20:13,840 --> 00:20:19,240
+operate very differently. You learn a lot
+about people and sociology and economics.
+
+321
+00:20:19,680 --> 00:20:22,440
+Yeah, it's been a fun adventure.
+
+322
+00:20:22,640 --> 00:20:27,640
+Acadia: Switching over to the AI side of
+things, if a machine found a pattern in
+
+323
+00:20:27,680 --> 00:20:33,230
+collider data that no one could explain,
+would it still be physics?
+
+324
+00:20:34,000 --> 00:20:35,480
+Dr. Whiteson: Yeah, great question.
+
+325
+00:20:35,520 --> 00:20:39,480
+You know, that's exactly my research is
+like, let's use machine learning to find
+
+326
+00:20:39,520 --> 00:20:41,880
+patterns that nobody else can find.
+
+327
+00:20:41,920 --> 00:20:45,720
+And whether it's physics depends
+on whether we can understand it.
+
+328
+00:20:45,760 --> 00:20:50,920
+You know, if machines find a pattern and
+we wouldn't have found it on our own,
+
+329
+00:20:50,960 --> 00:20:53,800
+but once we see it, we know what it means.
+
+330
+00:20:53,840 --> 00:20:56,840
+We could tell, oh, this is
+something new, then yeah.
+
+331
+00:20:56,880 --> 00:21:01,320
+It's sort of like if machine
+learning found Bigfoot, you know,
+
+332
+00:21:01,360 --> 00:21:03,490
+could we understand it?
+Yeah, man, we probe it.
+
+333
+00:21:03,530 --> 00:21:06,840
+we test it. We'd like,
+you know, try to understand it.
+
+334
+00:21:06,880 --> 00:21:11,400
+The fact that machine learning or AI found
+it doesn't change what you do when you
+
+335
+00:21:11,440 --> 00:21:13,845
+find it and how you understand it.
+
+336
+00:21:14,080 --> 00:21:18,280
+On the other hand, if AI is
+doing the interpreting, you know,
+
+337
+00:21:18,320 --> 00:21:21,560
+if AI is studying the Bigfoot and
+it comes back with its conclusions,
+
+338
+00:21:21,600 --> 00:21:26,040
+and we don't get to study Bigfoot
+ourselves, that we don't get to be the
+
+339
+00:21:26,080 --> 00:21:30,280
+ones asking the questions, then I don't
+know that that is really understanding.
+
+340
+00:21:30,320 --> 00:21:34,280
+So I think the crucial thing is that
+humans are still the ones asking the
+
+341
+00:21:34,320 --> 00:21:40,655
+questions, driving the study, and that's
+where the understanding comes from.
+
+342
+00:21:42,240 --> 00:21:47,375
+Acadia: Could a machine learn physics
+in a way that looks nothing like ours?
+
+343
+00:21:48,160 --> 00:21:49,480
+Dr. Whiteson: Probably, yeah.
+
+344
+00:21:49,520 --> 00:21:55,160
+I mean, machines think differently and
+they're good at different kinds of things.
+
+345
+00:21:55,200 --> 00:21:58,840
+You know, a machine is not
+hesitant to make really big,
+
+346
+00:21:58,880 --> 00:22:02,680
+complicated structures involving lots
+and lots of parameters because, like,
+
+347
+00:22:02,720 --> 00:22:04,760
+whatever, it's got a perfect memory.
+
+348
+00:22:04,800 --> 00:22:08,920
+It, doesn't struggle to remember what the
+seventy-seventh coefficient of something
+
+349
+00:22:08,960 --> 00:22:13,240
+is, so it doesn't need the
+same kind of simplicity.
+
+350
+00:22:13,280 --> 00:22:17,160
+So I think a machine would definitely
+build a different kind of explanation than
+
+351
+00:22:17,200 --> 00:22:19,880
+we naturally would, for sure.
+
+352
+00:22:19,920 --> 00:22:23,240
+the same way that, like, you know,
+aliens might think differently and their
+
+353
+00:22:23,280 --> 00:22:27,080
+explanations of physics might be very
+different from ours in a way that reflects
+
+354
+00:22:27,120 --> 00:22:31,480
+the way their brain works in contrast
+to the way that our brain works.
+
+355
+00:22:31,520 --> 00:22:34,010
+Acadia: That's an interesting thought.
+
+356
+00:22:34,050 --> 00:22:39,160
+10 to 20 years from now, what will someone
+doing your job do differently because of
+
+357
+00:22:39,200 --> 00:22:40,200
+AI?
+
+358
+00:22:40,960 --> 00:22:43,720
+Dr. Whiteson: Oh man, I don't think
+I could predict that in one year,
+
+359
+00:22:43,760 --> 00:22:46,580
+not to mention 10 to 20 years.
+
+360
+00:22:46,880 --> 00:22:53,320
+Everything is changing in how our jobs
+work because things that used to be hard
+
+361
+00:22:53,360 --> 00:22:58,360
+technically are now easy. You know, I
+want to write a program that analyzes this
+
+362
+00:22:58,400 --> 00:23:02,040
+data, and it requires pulling this kind of
+data and that kind of data and pulling it
+
+363
+00:23:02,080 --> 00:23:05,880
+together and using packages
+that are badly documented.
+
+364
+00:23:05,920 --> 00:23:09,400
+That used to take weeks or months,
+so you have to find an expert to help you.
+
+365
+00:23:09,440 --> 00:23:13,800
+And now you can do that in an afternoon
+with AI, which reads the documentation and
+
+366
+00:23:13,840 --> 00:23:17,215
+solves these problems and writes the code.
+
+367
+00:23:17,560 --> 00:23:20,440
+In a in six months ago, it would write
+code that was garbage and produce
+
+368
+00:23:20,480 --> 00:23:22,840
+nonsense. But now it writes
+code that's really good,
+
+369
+00:23:22,880 --> 00:23:27,240
+and it produces real results that you can
+check and you can verify and that work.
+
+370
+00:23:27,280 --> 00:23:33,160
+And so it's accelerated
+science by making hard things
+
+371
+00:23:33,200 --> 00:23:37,800
+faster. And so far it hasn't
+changed the process itself.
+
+372
+00:23:37,840 --> 00:23:42,120
+It's still again, humans ask a
+question, do an investigation.
+
+373
+00:23:42,160 --> 00:23:47,800
+AI has, souped up those investigations,
+but it's still the cycle of human
+
+374
+00:23:47,840 --> 00:23:52,280
+understanding. In the same way that like
+50 years ago when we first developed
+
+375
+00:23:52,320 --> 00:23:56,600
+digital computers, they tremendously
+advanced the pace at which we could do
+
+376
+00:23:56,640 --> 00:24:00,970
+science. Like it used to be
+that to predict the weather six,
+
+377
+00:24:01,040 --> 00:24:05,160
+hours in advance took
+six weeks of calculation.
+
+378
+00:24:05,200 --> 00:24:07,320
+People like pen and paper or whatever.
+
+379
+00:24:07,360 --> 00:24:12,760
+When computers came about, we could for
+the first time make predictions that took
+
+380
+00:24:12,800 --> 00:24:15,160
+less time than the universe, right?
+
+381
+00:24:15,200 --> 00:24:18,360
+We could say, "Okay, in six hours" It
+could take six minutes to predict what was
+
+382
+00:24:18,400 --> 00:24:19,320
+going to happen in six hours.
+
+383
+00:24:19,360 --> 00:24:23,480
+So it was actually useful.
+That's huge, right?
+
+384
+00:24:23,520 --> 00:24:27,240
+And as a result,
+we didn't like doing science.
+
+385
+00:24:27,280 --> 00:24:32,600
+What we lost were people whose jobs were
+to do the things that used to be hard and
+
+386
+00:24:32,640 --> 00:24:36,440
+were now easy. Like we used to have
+people whose jobs was computer,
+
+387
+00:24:36,480 --> 00:24:38,040
+and they were a person, like a guy.
+
+388
+00:24:38,080 --> 00:24:42,520
+Like Einstein had a computer, a particular
+guy who would like do calculations for
+
+389
+00:24:42,560 --> 00:24:47,240
+him. That job went away because now we had
+digital computers that could do those jobs
+
+390
+00:24:47,280 --> 00:24:51,480
+much more efficiently. And so it's
+changed the way we do science.
+
+391
+00:24:51,520 --> 00:24:54,920
+It's changed the questions we ask,
+the answers we can reach.
+
+392
+00:24:54,960 --> 00:24:59,240
+And I think AI is going to have the same
+effect, radically change the kinds of
+
+393
+00:24:59,280 --> 00:25:03,800
+things we can do, but in a way that
+empowers humans to do more science.
+
+394
+00:25:03,840 --> 00:25:07,770
+I'm not worried about
+like AI taking my job.
+
+395
+00:25:07,920 --> 00:25:09,880
+We're always going to be doing physics.
+
+396
+00:25:09,920 --> 00:25:14,280
+We're always going to have questions about
+the universe, no matter what AI can do.
+
+397
+00:25:14,320 --> 00:25:18,440
+No matter what aliens share with us,
+we're always going to be curious.
+
+398
+00:25:18,480 --> 00:25:21,560
+And so we just have to keep, you know,
+following that curiosity and asking
+
+399
+00:25:21,600 --> 00:25:25,960
+questions. Whether there will still be
+academia and research funding in five
+
+400
+00:25:26,000 --> 00:25:29,720
+years, I don't even know.
+So predicting the future that way,
+
+401
+00:25:29,760 --> 00:25:32,015
+that's a social question. Yeah.
+
+402
+00:25:33,040 --> 00:25:37,720
+Acadia: Humans asking the questions while
+the algorithms just help speed up the
+
+403
+00:25:37,760 --> 00:25:43,720
+code. What is one concrete thing a student
+can do in the next year to move towards
+
+404
+00:25:43,760 --> 00:25:45,535
+this kind of work?
+
+405
+00:25:46,720 --> 00:25:50,920
+Dr. Whiteson: I think the most important
+thing for students is to figure out who
+
+406
+00:25:50,960 --> 00:25:55,720
+they are. What is your jam? What is the
+thing that's going to make you happy and
+
+407
+00:25:55,760 --> 00:25:58,600
+keep you occupied and feel satisfied?
+
+408
+00:25:58,640 --> 00:26:02,760
+If you knew today who you
+wanted to be at forty-five,
+
+409
+00:26:02,800 --> 00:26:07,160
+like what your life what kind of life you
+wanted, you could just move towards it
+
+410
+00:26:07,200 --> 00:26:10,760
+now. It would be much easier than like,
+you know, trying this and trying that and
+
+411
+00:26:10,800 --> 00:26:15,320
+wandering around. It's sort of
+like, you know, finding love.
+
+412
+00:26:15,360 --> 00:26:18,360
+It's hard to know what you
+need and who to look for.
+
+413
+00:26:18,400 --> 00:26:20,920
+If you knew today who you
+wanted to be with at forty-five,
+
+414
+00:26:20,960 --> 00:26:22,920
+you could just go find them, right?
+
+415
+00:26:22,960 --> 00:26:24,680
+But you don't. You have to search around.
+
+416
+00:26:24,720 --> 00:26:27,800
+And so that's the thing is like
+try a bunch of different stuff,
+
+417
+00:26:27,840 --> 00:26:30,920
+try different kinds of research,
+try computational stuff,
+
+418
+00:26:30,960 --> 00:26:35,960
+try spending time in the lab,
+try, you know, theoretical stuff,
+
+419
+00:26:36,000 --> 00:26:42,120
+try different fields. Just see how you
+react, and then pay close attention to
+
+420
+00:26:42,160 --> 00:26:46,090
+that voice inside you that tells
+you whether you're having fun.
+
+421
+00:26:46,160 --> 00:26:48,680
+Do things that you think
+you're supposed to like.
+
+422
+00:26:48,720 --> 00:26:50,760
+Do the things you actually do enjoy.
+
+423
+00:26:50,800 --> 00:26:55,630
+Pay attention to that voice, that tells
+you whether this is your jam or not,
+
+424
+00:26:55,670 --> 00:26:59,640
+'because that's the most important
+thing is figuring out where you fit in.
+
+425
+00:26:59,680 --> 00:27:03,640
+Because if you're doing the
+thing that you're excited about,
+
+426
+00:27:03,680 --> 00:27:08,680
+then you're going to do your best work
+because it's going to keep you occupied,
+
+427
+00:27:08,720 --> 00:27:12,120
+it's going to keep you up at night, you're
+going to have ideas while you're you know,
+
+428
+00:27:12,160 --> 00:27:14,680
+watching a movie, you're
+going to scribble them down.
+
+429
+00:27:14,720 --> 00:27:18,280
+It's going to bring out your
+creativity and your passion.
+
+430
+00:27:18,320 --> 00:27:21,880
+And also, then as long as you're
+working on that, you're having fun.
+
+431
+00:27:21,920 --> 00:27:25,000
+And then when it whether it works out
+and you get to be a professor in that,
+
+432
+00:27:25,040 --> 00:27:28,400
+or you end up in industry making
+zillions of dollars or whatever,
+
+433
+00:27:28,440 --> 00:27:32,920
+If you've been having fun, then you
+learned something and you had a good time.
+
+434
+00:27:32,960 --> 00:27:37,215
+And whether you end up getting
+a job in that, you know,
+
+435
+00:27:37,280 --> 00:27:40,760
+you can't feel like bitter about
+the time you spent, you know?
+
+436
+00:27:40,800 --> 00:27:44,520
+So don't work on something you think
+you're supposed to that you secretly hate,
+
+437
+00:27:44,560 --> 00:27:47,080
+and then five years later you can't
+get a job and you're like, "Eh,
+
+438
+00:27:47,120 --> 00:27:49,240
+And I hated it for five years," you know?
+
+439
+00:27:49,280 --> 00:27:53,695
+If you're sobbing into your keyboard,
+then you're in the wrong area.
+
+440
+00:27:54,560 --> 00:27:58,600
+Acadia: For the student who's still
+trying to figure out what they enjoy,
+
+441
+00:27:58,640 --> 00:28:01,615
+what advice do you have for them?
+
+442
+00:28:02,720 --> 00:28:04,280
+Dr. Whiteson:
+Try a bunch of different stuff.
+
+443
+00:28:04,320 --> 00:28:06,680
+You know, what are your friends enjoying?
+
+444
+00:28:06,720 --> 00:28:10,760
+Does that sound fun to you? What do your
+parents what do your friends' parents do?
+
+445
+00:28:10,800 --> 00:28:15,560
+You know, just you got to explore because
+the things you know about now are a tiny
+
+446
+00:28:15,600 --> 00:28:18,440
+fraction of the possible
+lives that you could live,
+
+447
+00:28:18,480 --> 00:28:24,520
+and the people you've met so far, you
+know, don't give you the full breadth of
+
+448
+00:28:24,560 --> 00:28:28,120
+possibility. Not because they're,
+you know, not trying to,
+
+449
+00:28:28,160 --> 00:28:30,520
+but you just haven't met enough people.
+
+450
+00:28:30,560 --> 00:28:35,080
+And so you gotta to go out and
+meet people, travel, move away.
+
+451
+00:28:35,120 --> 00:28:38,040
+You know, don't go to college
+where you went to high school.
+
+452
+00:28:38,080 --> 00:28:40,120
+Don't go to grad school
+where you went to college.
+
+453
+00:28:40,160 --> 00:28:42,760
+Meet new people, explore,
+get different perspectives.
+
+454
+00:28:42,800 --> 00:28:45,560
+Eat weird stuff for breakfast, you know.
+
+455
+00:28:45,600 --> 00:28:48,920
+Seriously, like, you go to different
+countries where, like, you know,
+
+456
+00:28:48,960 --> 00:28:51,480
+they have spicy fish soup for
+breakfast, and you're like, "What?
+
+457
+00:28:51,520 --> 00:28:54,850
+That's insane." And then you discover,
+"Oh my gosh, this whole time,
+
+458
+00:28:54,890 --> 00:28:57,240
+the spicy fish soup is what
+I wanted for breakfast.
+
+459
+00:28:57,280 --> 00:28:59,320
+I didn't even know it existed."
+
+460
+00:28:59,360 --> 00:29:03,320
+You know, that's just a silly example,
+but, like, how do you know you don't want
+
+461
+00:29:03,360 --> 00:29:06,440
+it until you try it? And so you
+have to discover who you are,
+
+462
+00:29:06,480 --> 00:29:10,440
+and the best way to do that is to just
+go explore different ways of living and
+
+463
+00:29:10,480 --> 00:29:12,260
+thinking and being.
+
+464
+00:29:13,120 --> 00:29:16,600
+Acadia: What surprised you the most
+about this job when you started,
+
+465
+00:29:16,640 --> 00:29:20,125
+and which skills do you
+think are underrated?
+
+466
+00:29:21,520 --> 00:29:27,880
+Dr. Whiteson: I didn't realize how being
+a professor had so many aspects to it
+
+467
+00:29:27,920 --> 00:29:33,800
+you're never taught. I got taught physics,
+and I got taught how to do research,
+
+468
+00:29:33,840 --> 00:29:38,440
+but a big part of my job is teaching,
+and nobody ever taught me to teach.
+
+469
+00:29:38,480 --> 00:29:42,440
+I just, like, show up, and they expect me
+to know how to do it and do a good job at
+
+470
+00:29:42,480 --> 00:29:45,000
+it, but there's no education in teaching.
+
+471
+00:29:45,040 --> 00:29:50,440
+Like, there's no training.
+And I manage a group which requires, like,
+
+472
+00:29:50,480 --> 00:29:54,680
+understanding the finances and
+budgets and all sorts of stuff.
+
+473
+00:29:54,720 --> 00:29:56,760
+There's no training in that.
+
+474
+00:29:56,800 --> 00:30:01,640
+I mentor students. Like, I have to find
+projects for them and think about how they
+
+475
+00:30:01,680 --> 00:30:03,960
+can grow and what their
+strengths and weaknesses are.
+
+476
+00:30:04,000 --> 00:30:05,640
+There's no training for that.
+
+477
+00:30:05,680 --> 00:30:11,960
+So it's a many-faceted job, and you're
+trained in one area and selected for
+
+478
+00:30:12,000 --> 00:30:16,280
+your work in that area. The reason that
+you get a job in physics is because of
+
+479
+00:30:16,320 --> 00:30:20,920
+your research, and then you're expected to
+be good at all these other things also for
+
+480
+00:30:20,960 --> 00:30:25,000
+which there's no training.
+So it's fascinating.
+
+481
+00:30:25,040 --> 00:30:29,160
+And I like all those other things, so
+that's worked out well for me 'because I
+
+482
+00:30:29,200 --> 00:30:32,680
+like teaching, and I like students,
+and I like, all that stuff.
+
+483
+00:30:32,720 --> 00:30:36,840
+One of my favorite things that's a
+surprise to me and this is going to sound
+
+484
+00:30:36,880 --> 00:30:41,850
+obvious, is that I get older,
+but the students stay the same age.
+
+485
+00:30:42,000 --> 00:30:43,480
+You know, they're always college students.
+
+486
+00:30:43,520 --> 00:30:46,350
+They're always eighteen to twenty-two,
+or the grad students are always, you know,
+
+487
+00:30:46,390 --> 00:30:51,400
+twenty-one to twenty-six. And there's,
+like, a, an energy there and an enthusiasm
+
+488
+00:30:51,440 --> 00:30:56,120
+and a little bit of naiveté,
+and it's wonderful, and I love this age.
+
+489
+00:30:56,160 --> 00:31:01,400
+They're so fun to talk to. There's so
+much optimism about life and the future,
+
+490
+00:31:01,440 --> 00:31:07,205
+and I like, helping them and
+guiding them and, it fuels me.
+
+491
+00:31:07,920 --> 00:31:13,960
+Acadia: Out of all the wonderful mysteries
+in the universe what is one question you
+
+492
+00:31:14,000 --> 00:31:16,505
+most wish you could answer?
+
+493
+00:31:16,800 --> 00:31:22,440
+Dr. Whiteson: Oh man, you know,
+I've devoted my whole life to asking the
+
+494
+00:31:22,480 --> 00:31:25,525
+question, what's the universe made out of?
+
+495
+00:31:25,600 --> 00:31:31,800
+Think that if the universe has
+like a base layer of reality and
+
+496
+00:31:31,840 --> 00:31:35,720
+some bits it's made out of that
+are not made of smaller bits,
+
+497
+00:31:35,760 --> 00:31:41,400
+they're just made of themselves, that that
+tells you something about the nature of
+
+498
+00:31:41,440 --> 00:31:47,000
+the universe, something deep about its,
+quality, and I want to know that,
+
+499
+00:31:47,040 --> 00:31:50,840
+you know. What is the thing, the most
+basic thing the universe is made out of?
+
+500
+00:31:50,880 --> 00:31:53,640
+Because then everything that
+comes afterwards, you know,
+
+501
+00:31:53,680 --> 00:31:57,680
+quarks and leptons and atoms and dark
+matter and ice cream and kittens and lava,
+
+502
+00:31:57,720 --> 00:32:01,640
+that's just chemistry. It's like,
+you know, how do you arrange this stuff to
+
+503
+00:32:01,680 --> 00:32:07,160
+make different stuff? I want to know the
+core nature of it because philosophically,
+
+504
+00:32:07,200 --> 00:32:09,000
+that's, I think, very revealing.
+
+505
+00:32:09,040 --> 00:32:10,920
+Or maybe it doesn't even have one.
+
+506
+00:32:10,960 --> 00:32:15,640
+Maybe it's just like, you know, layers
+upon layers all the way down infinitely.
+
+507
+00:32:15,680 --> 00:32:19,855
+There's no base layer of reality,
+and that would be fun to know also.
+
+508
+00:32:19,920 --> 00:32:24,265
+You know, if I could speak to an
+oracle or like super advanced aliens,
+
+509
+00:32:24,320 --> 00:32:27,720
+then that's the question I would ask
+is what is everything made out of
+
+510
+00:32:27,760 --> 00:32:29,000
+fundamentally?
+
+511
+00:32:29,040 --> 00:32:34,120
+Acadia: And before you go what books,
+podcasts, or other media would you
+
+512
+00:32:34,160 --> 00:32:38,015
+recommend for a student
+who wants to learn more?
+
+513
+00:32:38,960 --> 00:32:42,280
+Dr. Whiteson: Well, you can check out my
+podcast, Daniel and Kelly's Extraordinary
+
+514
+00:32:42,320 --> 00:32:46,440
+Universe. We talk about all the physics
+and biology and mysteries of the universe
+
+515
+00:32:46,480 --> 00:32:48,920
+in a fun and accessible way.
+
+516
+00:32:48,960 --> 00:32:52,520
+I also like, Sean Carroll's
+podcast, Mindscape.
+
+517
+00:32:52,560 --> 00:32:54,440
+That's a little bit more advanced.
+
+518
+00:32:54,480 --> 00:32:57,960
+Guy's a very deep thinker,
+but he's a great explainer.
+
+519
+00:32:58,240 --> 00:33:02,760
+The Joy of Why from Quanta is
+an excellent podcast on science.
+
+520
+00:33:02,800 --> 00:33:06,680
+A lot of fun. Steven Strogatz
+and Janna Levin are excellent.
+
+521
+00:33:06,720 --> 00:33:11,800
+Acadia: Dr. Whiteson, thank you so much
+for joining us on Paths of Curiosity.
+
+522
+00:33:15,920 --> 00:33:19,335
+Dr. Whiteson: Thanks so much
+for the fun, conversation.
+
+523
+00:33:25,310 --> 00:33:28,780
+Acadia: This has been Paths
+of Curiosity in an AI World,
+
+524
+00:33:28,820 --> 00:33:31,925
+exploring careers through the lens of AI.
+
+525
+00:33:32,120 --> 00:33:35,080
+Until then, stay curious.

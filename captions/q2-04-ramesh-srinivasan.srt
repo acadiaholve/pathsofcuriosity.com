@@ -1,0 +1,3079 @@
+1
+00:00:04,240 --> 00:00:09,640
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,680 --> 00:00:12,165
+careers through the lens of AI.
+
+3
+00:00:13,440 --> 00:00:18,840
+Every time you open TikTok or YouTube,
+a system you didn't choose has already
+
+4
+00:00:18,880 --> 00:00:21,800
+decided what you're
+going to believe today.
+
+5
+00:00:21,840 --> 00:00:27,640
+Dr. Ramesh Srinivasan has spent 20
+years traveling to nearly 70 countries
+
+6
+00:00:27,680 --> 00:00:33,240
+asking people how we can build technology
+that actually reflects our humanity
+
+7
+00:00:33,280 --> 00:00:36,200
+instead of just someone's profit.
+
+8
+00:00:36,240 --> 00:00:38,430
+Let's get curious.
+
+9
+00:00:43,840 --> 00:00:50,040
+Dr. Ramesh Srinivasan is a professor at
+UCLA and the founder of Digital Cultures
+
+10
+00:00:50,080 --> 00:00:56,200
+Lab. He has spent his career studying
+how algorithms encode cultural and racial
+
+11
+00:00:56,240 --> 00:01:02,280
+bias and asking whose values actually get
+built into the platforms that billions of
+
+12
+00:01:02,320 --> 00:01:06,200
+people use every day.
+He is the author of several books,
+
+13
+00:01:06,240 --> 00:01:11,610
+including Whose Global Village and
+is a regular contributor to CNN,
+
+14
+00:01:12,000 --> 00:01:18,440
+MSNBC, and the BBC. He has also served
+as an advisor to the White House and
+
+15
+00:01:18,480 --> 00:01:23,800
+the European Union on how to build a
+digital future that is more equitable and
+
+16
+00:01:23,840 --> 00:01:30,420
+human-centered. Dr. Srinivasan,
+thank you so much for joining us today.
+
+17
+00:01:30,640 --> 00:01:31,400
+Dr. Srinivasan: Oh, thank you.
+
+18
+00:01:31,440 --> 00:01:35,560
+I'm very happy to join you and thanks
+for putting this podcast together.
+
+19
+00:01:35,600 --> 00:01:37,285
+I appreciate it.
+
+20
+00:01:37,840 --> 00:01:42,815
+Acadia: So to start off, how would you
+describe what you do to your student self?
+
+21
+00:01:43,600 --> 00:01:46,440
+Dr. Srinivasan: Well, I have quite
+a few students every quarter.
+
+22
+00:01:46,480 --> 00:01:52,335
+Right now I have two courses with
+maybe 30 to 40 students in each.
+
+23
+00:01:53,440 --> 00:01:58,920
+And in a way, I think of myself as a
+lifelong student because I'm constantly
+
+24
+00:01:59,120 --> 00:02:04,600
+exploring and being exposed
+to ideas, possibilities,
+
+25
+00:02:04,640 --> 00:02:09,720
+new ways of thinking about, in my case,
+technology and its relationship to the
+
+26
+00:02:09,760 --> 00:02:14,920
+planet. But I guess I would describe
+myself as a lifelong learner,
+
+27
+00:02:14,960 --> 00:02:17,080
+someone who's really curious.
+
+28
+00:02:17,120 --> 00:02:21,560
+And I've learned a great deal in
+my own case, my own strange case,
+
+29
+00:02:21,600 --> 00:02:27,400
+not through merely being in universities,
+but really by working with different
+
+30
+00:02:27,440 --> 00:02:29,000
+communities around the world.
+
+31
+00:02:29,040 --> 00:02:31,480
+I've worked in a couple dozen countries.
+
+32
+00:02:31,520 --> 00:02:34,760
+I've been to nearly 80 countries.
+
+33
+00:02:34,960 --> 00:02:41,240
+And learning from people and places
+as they are, rather than based on my
+
+34
+00:02:41,280 --> 00:02:44,760
+own worldview, has been
+deeply illuminating to me.
+
+35
+00:02:44,800 --> 00:02:50,040
+So I think we're all students at all
+times, regardless of all these ridiculous
+
+36
+00:02:50,080 --> 00:02:53,145
+and sometimes over-the-top titles.
+
+37
+00:02:54,320 --> 00:02:57,160
+Acadia: So you described
+yourself as a student.
+
+38
+00:02:57,200 --> 00:03:01,850
+Can you walk us from where you were
+as a student to where you are now?
+
+39
+00:03:03,280 --> 00:03:06,840
+Dr. Srinivasan: Sure. Where I was
+as a student, so in my own case,
+
+40
+00:03:06,880 --> 00:03:08,520
+I'll try to say this quickly.
+
+41
+00:03:08,560 --> 00:03:14,760
+I was in high school, I was very,
+very interested in the humanities,
+
+42
+00:03:14,800 --> 00:03:18,360
+the arts, the sciences,
+like almost everything.
+
+43
+00:03:18,400 --> 00:03:20,200
+I wasn't very good at chemistry.
+
+44
+00:03:20,240 --> 00:03:26,360
+I never felt like I was precise
+enough to measure things and gosh,
+
+45
+00:03:26,400 --> 00:03:29,935
+put together and something
+might explode in my face.
+
+46
+00:03:30,160 --> 00:03:34,090
+When I went to college,
+I went to Stanford in the late 90s,
+
+47
+00:03:34,160 --> 00:03:39,320
+and I would say a huge influence
+on me was being a college radio DJ.
+
+48
+00:03:39,360 --> 00:03:44,920
+I was a musician, very into the arts and
+music, and I think that gave me something
+
+49
+00:03:44,960 --> 00:03:49,800
+of an activist consciousness because I was
+very influenced by like both hip-hop and
+
+50
+00:03:49,840 --> 00:03:55,240
+punk culture. And I'm also not only
+a DJ in bands and things like that.
+
+51
+00:03:55,280 --> 00:03:59,240
+So that sort of framed the way
+I looked at almost everything.
+
+52
+00:03:59,280 --> 00:04:05,320
+I looked at anything I would study
+in terms of questions of who does or
+
+53
+00:04:05,360 --> 00:04:10,200
+doesn't have voice. I looked at
+things more in an imaginary way,
+
+54
+00:04:10,240 --> 00:04:14,440
+not imaginary meaning not real, but what
+is possible, what could be possible,
+
+55
+00:04:14,480 --> 00:04:18,200
+rather than simply being
+a cynic or a critic.
+
+56
+00:04:18,240 --> 00:04:21,800
+I had a healthy skepticism
+of big corporate power,
+
+57
+00:04:21,840 --> 00:04:25,080
+and that was very inculcated
+in me at a young age.
+
+58
+00:04:25,120 --> 00:04:30,520
+So this is all happening while I'm
+studying engineering at Stanford in the
+
+59
+00:04:30,560 --> 00:04:36,760
+late 90s, where Silicon Valley wasn't
+as sort of brazen, I would say,
+
+60
+00:04:36,800 --> 00:04:41,640
+in its sort of shameless
+peddling of, I would say,
+
+61
+00:04:41,680 --> 00:04:45,860
+increasingly anti-human
+and anti-planet views.
+
+62
+00:04:45,920 --> 00:04:50,920
+But at the same time, I didn't really
+feel comfortable simply taking all of my
+
+63
+00:04:50,960 --> 00:04:54,200
+intellectual capacity and
+curiosity simply to be, you know,
+
+64
+00:04:54,240 --> 00:04:56,680
+a middle manager at
+Google or what have you.
+
+65
+00:04:56,720 --> 00:05:00,280
+No offense. I have two
+folks in those companies.
+
+66
+00:05:00,320 --> 00:05:03,560
+I have quite a few friends there,
+and they're brilliant and they're amazing.
+
+67
+00:05:03,600 --> 00:05:07,720
+And there are some amazing things that
+some of these companies have created.
+
+68
+00:05:07,760 --> 00:05:11,800
+But I was I've always been interested in
+this bigger question that I think maybe
+
+69
+00:05:11,840 --> 00:05:14,280
+all of us can ask, which is
+like, what is it all for?
+
+70
+00:05:14,320 --> 00:05:17,720
+Including technology. I mean,
+what is X, Y, or Z for?
+
+71
+00:05:17,760 --> 00:05:20,360
+Who does it serve?
+What else made possible?
+
+72
+00:05:20,400 --> 00:05:26,200
+Those questions were with me in a less
+sort of explicit way when I was 18 years
+
+73
+00:05:26,240 --> 00:05:28,440
+old, but had a huge influence on me.
+
+74
+00:05:28,480 --> 00:05:32,120
+Because while I was taking engineering
+courses, which my parents kind of made to
+
+75
+00:05:32,160 --> 00:05:33,880
+do engineering, I'm glad though.
+
+76
+00:05:33,920 --> 00:05:37,080
+It's really great that I have
+that knowledge, you know,
+
+77
+00:05:37,120 --> 00:05:41,000
+the technical knowledge. It gives me
+credibility these days as a publicly
+
+78
+00:05:41,040 --> 00:05:46,280
+engaged scholar, and a writer and a
+journalist, and I think an activist and a
+
+79
+00:05:46,320 --> 00:05:49,705
+storyteller and a podcaster
+and all these things.
+
+80
+00:05:49,840 --> 00:05:52,760
+But I would say that,
+you know, taking other classes,
+
+81
+00:05:52,800 --> 00:05:57,400
+I was taking classes in comp lit and
+anthropology and sociology and geography
+
+82
+00:05:57,440 --> 00:06:01,080
+and economics, you know, I mean,
+almost everything and anything.
+
+83
+00:06:01,120 --> 00:06:03,960
+That would influence me.
+And then when I finished college,
+
+84
+00:06:04,000 --> 00:06:07,080
+I worked at a startup out of
+the University of Amsterdam.
+
+85
+00:06:07,120 --> 00:06:09,880
+So I moved thousands of miles away.
+
+86
+00:06:09,920 --> 00:06:13,880
+And then I was working at a
+startup around AI, actually.
+
+87
+00:06:13,920 --> 00:06:15,880
+I was completely different than this AI.
+
+88
+00:06:15,920 --> 00:06:19,560
+It wasn't all built on surveillance
+and the reduction of life to data.
+
+89
+00:06:19,600 --> 00:06:23,370
+Those are major changes that
+we're sitting through right now.
+
+90
+00:06:24,240 --> 00:06:29,000
+So as I worked, you know, living in
+Amsterdam and working in an AI company,
+
+91
+00:06:29,040 --> 00:06:31,400
+all these different reference points,
+and it was a startup too.
+
+92
+00:06:31,440 --> 00:06:36,120
+And in the meantime, I was moonlighting as
+a pirate radio DJ and a college radio DJ
+
+93
+00:06:36,160 --> 00:06:38,520
+into art. So this had
+a huge influence on me.
+
+94
+00:06:38,560 --> 00:06:42,680
+So the thing I would just
+say is remember who we are.
+
+95
+00:06:42,720 --> 00:06:47,865
+We should always and cherish and
+connect to who we are as human beings,
+
+96
+00:06:48,000 --> 00:06:51,320
+independent of all these titles,
+like I mentioned earlier,
+
+97
+00:06:51,360 --> 00:06:55,715
+independent of all these shallow
+and flattened notions of identity,
+
+98
+00:06:55,840 --> 00:07:00,840
+and recognize that as we are is always
+changing based on what we're exposed to
+
+99
+00:07:00,880 --> 00:07:02,680
+and what we're experiencing.
+
+100
+00:07:02,720 --> 00:07:05,480
+Even the person that you're
+speaking to right now, Acadia,
+
+101
+00:07:05,520 --> 00:07:09,560
+is different than who I was
+on some level two hours ago,
+
+102
+00:07:09,600 --> 00:07:14,245
+when I was like grumpier and drinking
+coffee to try to wake myself up.
+
+103
+00:07:14,320 --> 00:07:18,040
+It's just the biggest, I don't know if
+it's advice you're at you want me to
+
+104
+00:07:18,080 --> 00:07:22,440
+state. Sort of like my the lesson
+I'm I learned and continue to learn,
+
+105
+00:07:22,480 --> 00:07:28,600
+and I'm trying to always learn is
+to be true to who you are as a human
+
+106
+00:07:28,640 --> 00:07:31,400
+being, first and foremost.
+And forget about the rest.
+
+107
+00:07:31,440 --> 00:07:33,400
+Start with that. That's what matters.
+
+108
+00:07:33,440 --> 00:07:37,560
+So also I practice meditation sitting
+for about 30 minutes earlier today,
+
+109
+00:07:37,600 --> 00:07:40,040
+and that also clears my head.
+
+110
+00:07:40,080 --> 00:07:45,160
+And these are all very helpful and useful
+things people can do because so many of us
+
+111
+00:07:45,200 --> 00:07:49,240
+feel anxious and overwhelmed
+with information.
+
+112
+00:07:49,280 --> 00:07:53,720
+We don't feel like we have power, you
+know, as we're sitting in a nation right
+
+113
+00:07:53,760 --> 00:07:59,320
+now governed by an administration that I
+think the vast majority of us feel do not
+
+114
+00:07:59,360 --> 00:08:01,860
+represent what we're all about.
+
+115
+00:08:01,920 --> 00:08:04,440
+Acadia: Wow, you did everything.
+
+116
+00:08:04,480 --> 00:08:07,800
+While you were exploring, you know,
+having an engineering degree,
+
+117
+00:08:07,840 --> 00:08:10,520
+but also drawn to arts and humanities.
+
+118
+00:08:10,560 --> 00:08:14,440
+Was there one thing you wish someone
+had told you before you committed to a
+
+119
+00:08:14,480 --> 00:08:16,095
+particular path?
+
+120
+00:08:16,160 --> 00:08:21,640
+Dr. Srinivasan: Well, I'm a big fan
+of liberal arts university schools.
+
+121
+00:08:21,680 --> 00:08:26,200
+Look, I know that sometimes it's fun to
+make fun of people who are a little over
+
+122
+00:08:26,240 --> 00:08:28,200
+the top who you probably have friends.
+
+123
+00:08:28,240 --> 00:08:34,440
+I have friends who are at Oberlin and
+Wesleyan and Reed College and Pitzer and
+
+124
+00:08:34,480 --> 00:08:37,480
+this and that. But I find
+that a lot of my friends,
+
+125
+00:08:37,520 --> 00:08:41,480
+I have a lot of good friends who studied
+in art schools and liberal arts schools.
+
+126
+00:08:41,520 --> 00:08:45,960
+I went to Stanford, as I mentioned, and I
+feel they had they developed some of that,
+
+127
+00:08:46,000 --> 00:08:50,600
+those critical chops of a
+humanistic approach toward inquiry.
+
+128
+00:08:50,640 --> 00:08:54,200
+So remember, when we say humanistic,
+I don't mean you have to major in the
+
+129
+00:08:54,240 --> 00:08:55,960
+humanities. It doesn't mean you
+have to be an English major.
+
+130
+00:08:56,000 --> 00:09:01,000
+It means you are exploring and looking at
+everything from the sciences to technology
+
+131
+00:09:01,040 --> 00:09:05,960
+to economics from a human-centered
+perspective, which is asking and answering
+
+132
+00:09:06,000 --> 00:09:10,920
+big questions, you know, that people like
+Dr. Cornel West, who joined our podcast,
+
+133
+00:09:10,960 --> 00:09:15,160
+Utopias, has asked me, which is like,
+what does it mean to be human?
+
+134
+00:09:15,200 --> 00:09:17,000
+What does it mean to be alive?
+
+135
+00:09:17,040 --> 00:09:23,320
+So I think that that is what
+guided me in a very incipient way,
+
+136
+00:09:23,360 --> 00:09:28,600
+because I don't really feel like I was
+quite explicit like about these questions.
+
+137
+00:09:28,640 --> 00:09:33,855
+But I think I was checking in with my
+heart and my spirit the whole time.
+
+138
+00:09:34,400 --> 00:09:39,080
+And you know, like everybody,
+I've stumbled, I've fallen into traps,
+
+139
+00:09:39,120 --> 00:09:42,580
+I've fallen into pits,
+I've had my ups, I've had my downs,
+
+140
+00:09:42,800 --> 00:09:46,975
+but I feel like that has been
+my guide along my own path.
+
+141
+00:09:48,160 --> 00:09:53,400
+You know, my own path being one of
+trying to learn, trying to be open,
+
+142
+00:09:53,440 --> 00:09:58,840
+trying to look for and toward
+a world where quite honestly,
+
+143
+00:09:58,880 --> 00:10:02,360
+my own purpose has very
+little to do with academia.
+
+144
+00:10:02,400 --> 00:10:05,400
+It's very deeply human,
+it's very spiritual, I would say.
+
+145
+00:10:05,440 --> 00:10:11,720
+I'm Buddhist myself, so that also
+influences me, which is I truly wish and I
+
+146
+00:10:11,760 --> 00:10:16,760
+will do everything I can in my own limited
+way, because I'm not powerful or that
+
+147
+00:10:16,800 --> 00:10:22,360
+important, to make these digital
+technologies work for all beings rather
+
+148
+00:10:22,400 --> 00:10:28,920
+than place the extremely limited number
+of people who are holding the reins
+
+149
+00:10:28,960 --> 00:10:33,480
+of tech, either as investors or
+executives, which is representative of
+
+150
+00:10:33,520 --> 00:10:37,880
+maybe one fiftieth of 1%
+of the global population,
+
+151
+00:10:37,920 --> 00:10:41,560
+rather than create these schisms
+and you're either this or that.
+
+152
+00:10:41,600 --> 00:10:46,920
+You know, I don't want an amplification
+of a feudal direction that technology is
+
+153
+00:10:46,960 --> 00:10:50,840
+taking. I don't want these digital
+technologies that are not worth a penny
+
+154
+00:10:50,880 --> 00:10:55,400
+without our data to leave us all feeling
+anxious, like we're not going to get jobs,
+
+155
+00:10:55,440 --> 00:10:58,920
+that they're going to destroy the only
+planet where we've known life to be,
+
+156
+00:10:58,960 --> 00:11:05,240
+to live upon. So it's a very personal
+and moral and spiritual calling for
+
+157
+00:11:05,280 --> 00:11:10,600
+me. It's not a righteousness, because
+it's just that our world and our we human
+
+158
+00:11:10,640 --> 00:11:15,560
+beings and our planet are sacred and very
+powerful and very I've learned so much
+
+159
+00:11:15,600 --> 00:11:19,640
+from all sorts of folks, including many,
+vast majority of who never went to
+
+160
+00:11:19,680 --> 00:11:23,400
+college. Not even because like college
+is great, but it's like many people don't
+
+161
+00:11:23,440 --> 00:11:28,600
+even have that opportunity. So just
+encourage everybody and anybody to keep
+
+162
+00:11:28,640 --> 00:11:33,160
+their eyes open and explore and be
+curious and look widely, look beyond,
+
+163
+00:11:33,200 --> 00:11:39,480
+look in between. Do not give into
+the polarization of cancel culture.
+
+164
+00:11:39,520 --> 00:11:43,480
+Do not give things where you're like,
+I'm you're the You look like this,
+
+165
+00:11:43,520 --> 00:11:47,320
+or you talk with this accent,
+so I'm just going to dehumanize you.
+
+166
+00:11:47,360 --> 00:11:51,560
+This is a big trap.
+So we can do so much better.
+
+167
+00:11:51,600 --> 00:11:57,720
+And so I personally am very dedicated
+to being in dialogue and support of
+
+168
+00:11:57,760 --> 00:12:03,160
+any and all movements and
+figures who stand for that.
+
+169
+00:12:03,200 --> 00:12:08,280
+When I was not in a very significant way,
+but when I was involved with Senator
+
+170
+00:12:08,320 --> 00:12:13,880
+Sanders' 2020 campaign, part of that
+campaign because I believed in it truly.
+
+171
+00:12:13,920 --> 00:12:18,280
+Some of the people in the U.S Congress
+that I try to talk to or influence are
+
+172
+00:12:18,320 --> 00:12:22,600
+also similar, or having been a friend,
+though I'm not actively working with them
+
+173
+00:12:22,640 --> 00:12:26,200
+now of The Young Turks for
+over a decade for that reason.
+
+174
+00:12:26,240 --> 00:12:30,840
+Even though they rhetorically approach
+the world a little different, you know,
+
+175
+00:12:30,880 --> 00:12:32,200
+kind of more yelling and all this.
+
+176
+00:12:32,240 --> 00:12:38,280
+I know that all online want that to not
+become something that enters our hearts so
+
+177
+00:12:38,320 --> 00:12:43,470
+we no longer even treat others
+with dignity and respect.
+
+178
+00:12:44,080 --> 00:12:46,200
+Acadia: I think that is so wonderful.
+
+179
+00:12:46,240 --> 00:12:51,080
+Our world could definitely use
+a more human view on everything.
+
+180
+00:12:51,120 --> 00:12:53,240
+Dr. Srinivasan: And to do,
+I'll just say this one thing.
+
+181
+00:12:53,280 --> 00:12:57,400
+It's like I just encourage anyone and
+everyone who's like checking this podcast
+
+182
+00:12:57,440 --> 00:13:03,160
+out, just go study abroad. It's a great
+thing to Do independent research so you
+
+183
+00:13:03,200 --> 00:13:05,320
+can actually explore things more deeply.
+
+184
+00:13:05,360 --> 00:13:08,440
+And often universities have
+money, even these days,
+
+185
+00:13:08,480 --> 00:13:11,480
+with the attacks on universities
+by the Trump administration.
+
+186
+00:13:11,520 --> 00:13:17,000
+A lot of universities have the money to
+fund independent research and things like
+
+187
+00:13:17,040 --> 00:13:21,400
+that. in my case, what blew my mind and
+opened me up was moving to Amsterdam,
+
+188
+00:13:21,440 --> 00:13:24,200
+traveling around India when
+I was like 20 years old.
+
+189
+00:13:24,240 --> 00:13:29,480
+And then the big thing that changed my
+life is I had gotten into MIT for graduate
+
+190
+00:13:29,520 --> 00:13:32,760
+school. I had this job in
+Amsterdam that I mentioned.
+
+191
+00:13:32,800 --> 00:13:35,720
+I traveled all the way from
+Amsterdam to Western China,
+
+192
+00:13:35,760 --> 00:13:42,200
+backpacking with cassette tapes and
+physical film for six months almost.
+
+193
+00:13:42,240 --> 00:13:46,280
+And then I traveling on the Silk Road,
+and that just changed blew my mind.
+
+194
+00:13:46,320 --> 00:13:48,040
+And people don't have to do that.
+
+195
+00:13:48,080 --> 00:13:52,920
+But go somewhere new, be open to what
+happens, recognize that things just
+
+196
+00:13:52,960 --> 00:13:55,720
+happen, and you don't have
+to force things to be.
+
+197
+00:13:55,760 --> 00:14:00,680
+Maybe move away from the world being
+directed to you by your phones toward a
+
+198
+00:14:00,720 --> 00:14:05,080
+more expansive worldview that has many
+different kinds of flows of information,
+
+199
+00:14:05,120 --> 00:14:07,240
+including ones that
+are digitally mediated.
+
+200
+00:14:07,280 --> 00:14:11,725
+But I don't but not have this be the
+start and end of your experience.
+
+201
+00:14:12,080 --> 00:14:16,760
+Acadia: Because well, if you see different
+cultures and you try to learn about them,
+
+202
+00:14:16,800 --> 00:14:20,015
+you can be more accepting of them as well.
+
+203
+00:14:20,960 --> 00:14:25,690
+Dr. Srinivasan: Yeah, because the
+thing is I it's very well known now.
+
+204
+00:14:25,920 --> 00:14:29,480
+These digital platforms are
+corporate and proprietary,
+
+205
+00:14:29,520 --> 00:14:34,680
+and they're interested in ordering
+our worlds, ordering our experiencing,
+
+206
+00:14:34,720 --> 00:14:38,520
+constructing a sense of desire,
+influencing our consumption,
+
+207
+00:14:38,560 --> 00:14:45,080
+in many cases, overwhelming our dopamine,
+cortisol, and adrenaline receptors.
+
+208
+00:14:45,360 --> 00:14:51,640
+So that so they're not particularly
+like representative of ways of
+
+209
+00:14:51,680 --> 00:14:55,400
+experiencing reality that are, I mean,
+they're one way of experiencing reality,
+
+210
+00:14:55,440 --> 00:14:59,160
+but they're reality that's being
+pushed forward algorithmically and
+
+211
+00:14:59,200 --> 00:15:02,760
+computationally by these private
+corporations for their own benefit and not
+
+212
+00:15:02,800 --> 00:15:04,575
+necessarily ours.
+
+213
+00:15:05,440 --> 00:15:07,240
+Acadia: So that's my next question.
+
+214
+00:15:07,280 --> 00:15:11,960
+Say I'm a student scrolling TikTok right
+now, and I think the algorithm just knows
+
+215
+00:15:12,000 --> 00:15:14,120
+what I like. Why is that wrong?
+
+216
+00:15:14,160 --> 00:15:18,760
+And how does a platform that claimed to
+be neutral end up showing different things
+
+217
+00:15:18,800 --> 00:15:22,565
+based on race, class, or where we grew up?
+
+218
+00:15:22,960 --> 00:15:25,160
+Dr. Srinivasan: Well, first of all,
+there's no such thing as neutral.
+
+219
+00:15:25,200 --> 00:15:30,280
+I mean, anything and everything is
+conditioned based on how we choose to see
+
+220
+00:15:30,320 --> 00:15:34,120
+the world, or how a technology quote
+unquote chooses, or its designer,
+
+221
+00:15:34,160 --> 00:15:39,480
+or the engineer who builds a learning
+algorithm, chooses to order information.
+
+222
+00:15:39,520 --> 00:15:41,160
+So there's no such thing as neutral.
+
+223
+00:15:41,200 --> 00:15:45,640
+I'm obviously biased, just like you are,
+in terms of the questions you're asking,
+
+224
+00:15:45,680 --> 00:15:47,320
+or how I'm choosing to answer that.
+
+225
+00:15:47,360 --> 00:15:49,320
+That doesn't make us bad or problematic.
+
+226
+00:15:49,360 --> 00:15:54,280
+It just means we're humans who are
+conditioned based on our experiences.
+
+227
+00:15:54,320 --> 00:15:56,680
+In Buddhism, we say causes and conditions.
+
+228
+00:15:56,720 --> 00:16:00,975
+Everything is tied to causes
+and conditions, you know.
+
+229
+00:16:02,080 --> 00:16:07,800
+So, okay. So given that, I think the
+question is not about saying that it's all
+
+230
+00:16:07,840 --> 00:16:09,880
+doom and gloom when you scroll TikTok.
+
+231
+00:16:09,920 --> 00:16:13,880
+Of course not. Many of my students, I know
+TikTok's algorithm has changed what it's
+
+232
+00:16:13,920 --> 00:16:18,040
+making visible, especially since Larry
+Ellison has become involved with it,
+
+233
+00:16:18,080 --> 00:16:21,720
+a very close friend again of Trump's
+and very interested in a certain kind of
+
+234
+00:16:21,760 --> 00:16:23,880
+censorship, no question about it.
+
+235
+00:16:23,920 --> 00:16:29,160
+But a lot of my students were able to
+be exposed to the genocide in Gaza,
+
+236
+00:16:29,200 --> 00:16:32,360
+for example, by looking at TikTok.
+
+237
+00:16:32,400 --> 00:16:37,320
+They weren't seeing it on other
+platforms, especially not Twitter.
+
+238
+00:16:37,360 --> 00:16:42,680
+And so we should just understand
+these platforms for what they are.
+
+239
+00:16:42,720 --> 00:16:46,600
+They're conditioned and biased
+ways of experiencing the world.
+
+240
+00:16:46,640 --> 00:16:51,375
+And of course, they will influence our
+desires, what we like, what we don't like.
+
+241
+00:16:51,600 --> 00:16:56,920
+But there's lots of different forces that
+influence what we like, what we want,
+
+242
+00:16:56,960 --> 00:17:00,280
+what we consume,
+what we think, how we feel.
+
+243
+00:17:00,320 --> 00:17:06,760
+Those are conditioned by different forces,
+whether it's who I speak to or what I
+
+244
+00:17:06,800 --> 00:17:09,880
+see, in this case, with what I see.
+
+245
+00:17:09,920 --> 00:17:16,360
+So I would just caution us to not
+assume that we like something and
+
+246
+00:17:16,400 --> 00:17:19,880
+TikTok fills it or TikTok
+creates what we like.
+
+247
+00:17:19,920 --> 00:17:24,040
+Maybe it's more the latter. But just to
+recognize that even our desires and fears
+
+248
+00:17:24,080 --> 00:17:29,240
+and anxieties and thoughts are always
+conditioned based on how we experience
+
+249
+00:17:29,280 --> 00:17:33,720
+information and the in this case the
+technologies by which we experience
+
+250
+00:17:33,760 --> 00:17:35,330
+information.
+
+251
+00:17:36,560 --> 00:17:39,880
+Acadia: So you've studied this
+across nearly 70 countries.
+
+252
+00:17:39,920 --> 00:17:44,280
+If a student here compares their feed
+to a student in a different country,
+
+253
+00:17:44,320 --> 00:17:47,150
+are they living in the same reality?
+
+254
+00:17:47,440 --> 00:17:50,920
+Dr. Srinivasan: No, and that's also true
+if it's a student in this country is
+
+255
+00:17:50,960 --> 00:17:53,480
+sitting next to a student in this country.
+
+256
+00:17:53,520 --> 00:17:55,400
+Oh, let me just get to that.
+
+257
+00:17:55,440 --> 00:17:57,880
+So I have traveled to over 70 countries.
+
+258
+00:17:57,920 --> 00:18:00,600
+I've only worked in you
+know a couple dozen.
+
+259
+00:18:00,640 --> 00:18:06,520
+And when I say work, I mean, you know,
+maybe a brief meeting or an interview or
+
+260
+00:18:06,560 --> 00:18:10,360
+even participating in a conference, which
+is not really like working or doing field
+
+261
+00:18:10,400 --> 00:18:12,360
+work in a country. Critically important.
+
+262
+00:18:12,400 --> 00:18:16,840
+I don't write about people, I'm not
+like an anthropologist who thinks I can
+
+263
+00:18:16,880 --> 00:18:22,325
+describe people better than they can
+themselves, as much as I write about how
+
+264
+00:18:22,640 --> 00:18:27,160
+different visions and possibilities
+for people and places to transform and
+
+265
+00:18:27,200 --> 00:18:29,720
+influence what technology is.
+
+266
+00:18:29,760 --> 00:18:34,840
+Now, to your question, say you and I
+were both at UCLA where I'm a professor,
+
+267
+00:18:34,880 --> 00:18:36,920
+and we're sitting next to one another.
+
+268
+00:18:36,960 --> 00:18:40,920
+We could both be on TikTok,
+we could both be on acts slash Twitter,
+
+269
+00:18:40,960 --> 00:18:44,840
+we could both be on Bluesky,
+and we could be presented with completely
+
+270
+00:18:44,880 --> 00:18:49,960
+non-overlapping worlds.
+That's the problem at scale,
+
+271
+00:18:50,000 --> 00:18:55,000
+is that you can't really have a democracy
+unless you have the capacity to have two
+
+272
+00:18:55,040 --> 00:18:59,560
+things. One, the capacity to have
+dialogue, and that's very difficult to
+
+273
+00:18:59,600 --> 00:19:04,840
+have any deep dialogue, let alone
+arguments or debates in any respectful way
+
+274
+00:19:04,880 --> 00:19:10,600
+on social media. And then the other is you
+have to have some common basis of reality.
+
+275
+00:19:10,640 --> 00:19:14,360
+But if I'm being presented with completely
+different versions of reality, in fact,
+
+276
+00:19:14,400 --> 00:19:17,960
+ones that contradict one another, and
+I'm sitting right next to someone else,
+
+277
+00:19:18,000 --> 00:19:21,960
+and we're both on the same platform, and
+maybe we're very demographically similar
+
+278
+00:19:22,000 --> 00:19:25,160
+to the same age, same gender, blah.
+
+279
+00:19:25,200 --> 00:19:27,640
+It still could mean that
+we have no overlaps.
+
+280
+00:19:27,680 --> 00:19:31,000
+So basically, your reality is
+completely different than my reality,
+
+281
+00:19:31,040 --> 00:19:32,840
+even though I'm sitting right next to you.
+
+282
+00:19:32,880 --> 00:19:36,520
+And I just want to make the point, this is
+not what the internet was supposed to be
+
+283
+00:19:36,560 --> 00:19:39,720
+about. And this is an argument
+I was raising in my first book,
+
+284
+00:19:39,760 --> 00:19:41,400
+which is called Whose Global Village?
+
+285
+00:19:41,440 --> 00:19:45,935
+I've written three. The second one was
+co-authored with my friend Adam Fish.
+
+286
+00:19:46,240 --> 00:19:52,600
+But basically, when we are no
+longer having any common basis
+
+287
+00:19:52,640 --> 00:19:57,365
+of reality, and these digital technologies
+are essentially fragmenting us,
+
+288
+00:19:57,440 --> 00:20:03,800
+algorithmically fragmenting us,
+then we are no longer able to use
+
+289
+00:20:03,840 --> 00:20:09,880
+the incredible capacities of the internet
+to, in theory, publish anyone's voice.
+
+290
+00:20:09,920 --> 00:20:14,520
+Obviously, we know it's not as simple
+as that, and make everyone's voice
+
+291
+00:20:14,560 --> 00:20:20,680
+accessible. That whole dream is gone
+because of these platforms, right?
+
+292
+00:20:20,720 --> 00:20:25,080
+Platformization actually destroys the
+actual original dream of the internet to
+
+293
+00:20:25,120 --> 00:20:31,000
+be a place that overcame, overcomes
+boundaries and borders and so on.
+
+294
+00:20:31,040 --> 00:20:35,560
+But we've also known long before you know
+big tech and big tech platforms kind of
+
+295
+00:20:35,600 --> 00:20:41,480
+took over our lives, we've also known
+for a long time that those creating
+
+296
+00:20:41,520 --> 00:20:47,720
+content, even editing Wikipedia,
+I love Wikipedia, tend to be mainly male,
+
+297
+00:20:47,760 --> 00:20:51,400
+mainly from the Global North,
+mainly, you know, Caucasian.
+
+298
+00:20:51,440 --> 00:20:56,200
+That is not a basis for an identitarian
+cancellation or a flattening of who these
+
+299
+00:20:56,240 --> 00:21:00,360
+folks are, but just a recognition that we
+all have our worldviews conditioned based
+
+300
+00:21:00,400 --> 00:21:06,200
+on who or what we are. So the internet's
+dream of everyone's voice equally
+
+301
+00:21:06,240 --> 00:21:11,240
+mattering, and everyone's voice being
+expressed based on how the truth of their
+
+302
+00:21:11,280 --> 00:21:15,400
+own voice, which could be a different
+way of thinking about information or
+
+303
+00:21:15,440 --> 00:21:20,760
+knowledge, different way of thinking about
+a map, different way of thinking about
+
+304
+00:21:20,800 --> 00:21:24,835
+environmental issues, a thinking
+way of thinking about religion.
+
+305
+00:21:26,000 --> 00:21:32,280
+That dream has not only not come to be,
+we've now dramatically headed in the
+
+306
+00:21:32,320 --> 00:21:36,840
+opposite direction, which is
+why we see nativism, neofascism,
+
+307
+00:21:36,880 --> 00:21:43,000
+neo-authoritarianism, xenophobia
+increasingly taking root on the level of
+
+308
+00:21:43,040 --> 00:21:47,800
+the state. I think I hope it's
+just the last gasp for these folks.
+
+309
+00:21:47,840 --> 00:21:52,280
+But that's why we see this emerging
+in many parts of the world,
+
+310
+00:21:52,320 --> 00:21:58,040
+not just in the U.S. In India, now this
+is heartbreaking to me in some places in
+
+311
+00:21:58,080 --> 00:22:01,720
+South America. Obviously,
+in other places in the world too,
+
+312
+00:22:01,760 --> 00:22:03,720
+and some parts of Europe as well.
+
+313
+00:22:03,760 --> 00:22:09,080
+So this is why we see this kind of, you
+know, xenophobic immigrants thing, blah.
+
+314
+00:22:09,120 --> 00:22:15,160
+This is just a retrenched,
+nativist, ignorant response to
+
+315
+00:22:15,200 --> 00:22:18,280
+the and I have compassion for
+people who have these views,
+
+316
+00:22:18,320 --> 00:22:23,000
+but I recognize that they have these views
+because they are conditioned to see the
+
+317
+00:22:23,040 --> 00:22:27,145
+world in ways that are not
+overlapping with others.
+
+318
+00:22:27,600 --> 00:22:30,680
+Acadia: You've sat with
+communities in Afghanistan, Egypt,
+
+319
+00:22:30,720 --> 00:22:34,280
+and rural India and asked what
+they want from technology.
+
+320
+00:22:34,320 --> 00:22:38,425
+What did they say that Silicon
+Valley would never expect?
+
+321
+00:22:39,600 --> 00:22:41,720
+Dr. Srinivasan: I don't know if
+Silicon Valley expects it or not,
+
+322
+00:22:41,760 --> 00:22:45,960
+or cares about it or not, but most people
+just want to live a life of basic dignity.
+
+323
+00:22:46,000 --> 00:22:49,800
+You know, and I think it's there's
+also like something to like Maslow,
+
+324
+00:22:49,840 --> 00:22:52,440
+Abraham Maslow, and hierarchies of needs.
+
+325
+00:22:52,480 --> 00:22:56,520
+I mean, a lot of people as
+we saw with the you know,
+
+326
+00:22:56,560 --> 00:23:01,375
+election and the incredible campaign
+of Zohran Mamdani in New York City,
+
+327
+00:23:01,440 --> 00:23:06,200
+people want to be able to afford the
+basics so they can live a life of dignity.
+
+328
+00:23:06,240 --> 00:23:11,000
+Most people are interested in their own
+families, most people are interested in
+
+329
+00:23:11,040 --> 00:23:16,360
+being able to, again, have housing,
+healthcare, food, you know,
+
+330
+00:23:16,400 --> 00:23:21,480
+basic income, basic,
+you know, the dignity of work.
+
+331
+00:23:21,520 --> 00:23:27,880
+Like these are what people want,
+everyday people want here and in Kenya
+
+332
+00:23:27,920 --> 00:23:32,285
+and in I was just in Ghana, everywhere.
+
+333
+00:23:32,560 --> 00:23:35,720
+We're actually much more
+similar in that on that level.
+
+334
+00:23:35,760 --> 00:23:41,720
+You know, there's a basic universalism
+or humanism to wanting to live a life of
+
+335
+00:23:41,760 --> 00:23:48,040
+dignity. Of course, you know, also feeling
+like you can speak and share your opinion
+
+336
+00:23:48,080 --> 00:23:53,000
+and learn from others in a fairly free
+way that is kind of a core to a demo
+
+337
+00:23:53,040 --> 00:23:55,480
+democracy, that also matters.
+
+338
+00:23:55,520 --> 00:24:01,400
+But, you know, for example, in my time
+in Egypt, I was living in Cairo 2011,
+
+339
+00:24:01,440 --> 00:24:05,320
+2012, 2013, in the middle
+of the Arab Revolutions,
+
+340
+00:24:05,360 --> 00:24:08,200
+working with Al Jazeera
+at that time and stuff.
+
+341
+00:24:08,240 --> 00:24:13,320
+I mean, the motto for the you know Tahrir
+Square Revolution was bread, freedom,
+
+342
+00:24:13,360 --> 00:24:16,180
+and social justice. In that order.
+
+343
+00:24:16,400 --> 00:24:22,360
+Bread was first. You know, I wrote quite
+extensively about the price of petrol,
+
+344
+00:24:22,400 --> 00:24:27,480
+the price, which is a big issue right now
+as we record this because of the you know
+
+345
+00:24:27,520 --> 00:24:30,760
+illegal, immoral attack on Iran.
+
+346
+00:24:30,800 --> 00:24:34,585
+So it's you know, there's
+
+347
+00:24:36,240 --> 00:24:37,960
+people are pretty similar, right?
+
+348
+00:24:38,000 --> 00:24:42,420
+Like we, you you've got to figure out
+how you're going to live in this world.
+
+349
+00:24:43,200 --> 00:24:45,560
+Acadia: That is so impactful.
+
+350
+00:24:45,600 --> 00:24:49,080
+Dr. Srinivasan: Yeah, especially,
+and this is an important point.
+
+351
+00:24:49,120 --> 00:24:53,880
+This is especially because these
+technologies have the capacity to create
+
+352
+00:24:53,920 --> 00:24:59,640
+immense amounts of wealth, partly because
+they replace what we do as human beings.
+
+353
+00:24:59,680 --> 00:25:03,320
+These technologies, in this case,
+I'm talking about generative AI systems,
+
+354
+00:25:03,360 --> 00:25:06,760
+right? But none of them would be
+worth a penny without our data,
+
+355
+00:25:06,800 --> 00:25:10,280
+and none of it would be worth anything
+without living on top of an internet that
+
+356
+00:25:10,320 --> 00:25:16,520
+U.S. Taxpayers paid for. Yet and using our
+roads, like in the case of like, you know,
+
+357
+00:25:16,560 --> 00:25:19,000
+these Amazon Prime vehicles,
+you know, etc., right?
+
+358
+00:25:19,040 --> 00:25:22,600
+Uber, all of it. But we don't
+get paid anything for it.
+
+359
+00:25:22,640 --> 00:25:26,360
+There's not a single country right now in
+the entire world where people get paid for
+
+360
+00:25:26,400 --> 00:25:32,120
+their data. Not one. I was just in Ghana
+like begging ministers of parliament to
+
+361
+00:25:32,160 --> 00:25:35,960
+try to do that. I said, Hey, you all
+in Ghana, which is Ghana's an amazing
+
+362
+00:25:36,000 --> 00:25:38,280
+country, you all can lead the world.
+
+363
+00:25:38,320 --> 00:25:40,360
+You all can lead the world, you know?
+
+364
+00:25:40,400 --> 00:25:45,880
+We just need someone to Lead with dignity,
+lead with care, lead with compassion,
+
+365
+00:25:45,920 --> 00:25:50,280
+you know, and so that's
+the bait and switch.
+
+366
+00:25:50,320 --> 00:25:53,000
+They're using our roads, not paying
+for it, people aren't paying taxes.
+
+367
+00:25:53,040 --> 00:25:56,440
+You know, this is
+ridiculous and nonsensical.
+
+368
+00:25:56,480 --> 00:26:02,440
+But it's also because in many parts of
+the world, neoliberalism crushed the
+
+369
+00:26:02,480 --> 00:26:08,200
+possibility of the state providing a check
+and a balance to privatized corporate
+
+370
+00:26:08,240 --> 00:26:09,640
+power. Now that's been true.
+
+371
+00:26:09,680 --> 00:26:15,070
+That's true across many industries,
+military industrial complex, finance,
+
+372
+00:26:15,200 --> 00:26:19,160
+healthcare, obviously fossil fuels, etc.
+
+373
+00:26:19,200 --> 00:26:23,480
+Right now, big tech is big part is a big
+part of all this because here's a big
+
+374
+00:26:23,520 --> 00:26:26,520
+thing to mention big tech's not just tech.
+
+375
+00:26:26,560 --> 00:26:28,920
+Big tech has taken over everything.
+
+376
+00:26:28,960 --> 00:26:31,720
+Military industrial complex is big tech.
+
+377
+00:26:31,760 --> 00:26:38,040
+It's Palantir, it's Project Maven, it's
+you know, the Lavender system trained on
+
+378
+00:26:38,080 --> 00:26:41,360
+dead Gazans, you know. So
+
+379
+00:26:43,760 --> 00:26:47,960
+tech has become a little like a you
+kind of a little gremlin that took over
+
+380
+00:26:48,000 --> 00:26:52,440
+everything and anything. You know, the
+biggest taxi driver company is a tech comp
+
+381
+00:26:52,480 --> 00:26:57,160
+tech company who obliterated taxi
+unionized taxi drivers fighting for living
+
+382
+00:26:57,200 --> 00:27:02,200
+wages. So, you know, I know you've some
+of your guests have spoken with you about
+
+383
+00:27:02,240 --> 00:27:07,290
+this. So, you know, I just
+want to really remind us that
+
+384
+00:27:08,640 --> 00:27:13,400
+these technologies, which are only
+worth anything because of all of us,
+
+385
+00:27:13,440 --> 00:27:17,480
+have to support all of us. So there's
+been throughout history, you know,
+
+386
+00:27:17,520 --> 00:27:21,960
+proclamations by folk folks like John
+Maynard Keynes, the famous economist,
+
+387
+00:27:22,000 --> 00:27:25,480
+that advancing automating technology
+should mean that we would only work 15
+
+388
+00:27:25,520 --> 00:27:30,440
+hours a week. Yesterday, we saw Sam
+Altman propose a four-day work week,
+
+389
+00:27:30,480 --> 00:27:32,280
+and it was two days ago, actually.
+
+390
+00:27:32,320 --> 00:27:36,920
+And I know that's kind of maybe cover for
+him now being investigated with some new
+
+391
+00:27:36,960 --> 00:27:40,645
+investigations occurring,
+or OpenAI, that is.
+
+392
+00:27:42,480 --> 00:27:48,120
+But gosh, there's so much we can do now
+to restore dignity and make this digital
+
+393
+00:27:48,160 --> 00:27:52,965
+world sure work great for these companies,
+but not at the cost of the rest of us.
+
+394
+00:27:53,920 --> 00:27:56,335
+How about that? You know?
+
+395
+00:27:56,800 --> 00:28:01,080
+Acadia: So you've shaped AI policy for
+President Biden, the European Union,
+
+396
+00:28:01,120 --> 00:28:03,800
+and governments across four continents.
+
+397
+00:28:03,840 --> 00:28:08,360
+You just mentioned Ghana. How did your
+conversation with different people
+
+398
+00:28:08,400 --> 00:28:13,510
+influence how you approached your
+own work or policy recommendations?
+
+399
+00:28:14,080 --> 00:28:15,000
+Dr. Srinivasan: Great question.
+
+400
+00:28:15,040 --> 00:28:20,885
+I mean, for me, you know, I would say
+
+401
+00:28:21,280 --> 00:28:27,000
+the congressmen, we've seen the U.S.
+Congress do nothing when it came to social
+
+402
+00:28:27,040 --> 00:28:32,280
+media, just photo ops, and we're looking
+at the same dynamic repeating itself.
+
+403
+00:28:32,320 --> 00:28:35,160
+We do not want AI to go down
+the same path as social media,
+
+404
+00:28:35,200 --> 00:28:40,840
+which is unregulated and divisive and
+polarizing, and also bad for people's
+
+405
+00:28:40,880 --> 00:28:43,240
+mental health and
+loneliness and so on, right?
+
+406
+00:28:43,280 --> 00:28:47,800
+It social media is great in some limited
+ways, but it shouldn't be become our
+
+407
+00:28:47,840 --> 00:28:50,020
+social lives, right?
+
+408
+00:28:50,960 --> 00:28:55,960
+But I would say Congressman Ro Khanna,
+I think is very smart on these issues.
+
+409
+00:28:56,000 --> 00:29:01,935
+He's someone I've been talking to for
+several years, often his staff as well.
+
+410
+00:29:02,080 --> 00:29:05,400
+But I would just say, you know,
+we have to think about it in.
+
+411
+00:29:05,440 --> 00:29:08,280
+I often think about policy
+in three around three levers.
+
+412
+00:29:08,320 --> 00:29:11,320
+Transparency. We should know what's
+being collected about us, by whom,
+
+413
+00:29:11,360 --> 00:29:15,160
+how it's being used. We should have the
+right of opting surveillance and data
+
+414
+00:29:15,200 --> 00:29:17,800
+collection as the default rather
+than the converse of that,
+
+415
+00:29:17,840 --> 00:29:21,560
+which is what's happening.
+Accountability, right?
+
+416
+00:29:21,600 --> 00:29:25,240
+Jobs, economic livelihoods,
+environmental issues, right?
+
+417
+00:29:25,280 --> 00:29:29,560
+The environmental issues tied to
+generative AI are really not discussed.
+
+418
+00:29:29,600 --> 00:29:32,825
+And the environmental issues
+are affordability issues.
+
+419
+00:29:32,960 --> 00:29:36,600
+So that's the second accountability,
+and third, governance.
+
+420
+00:29:36,640 --> 00:29:42,200
+We stakeholders should have power over
+designing these technologies in lots of
+
+421
+00:29:42,240 --> 00:29:45,240
+ways, and we should be able
+to audit these technologies.
+
+422
+00:29:45,280 --> 00:29:47,960
+So there's a lot of jobs in the
+future that could be created.
+
+423
+00:29:48,000 --> 00:29:50,920
+I can think of a dozen just
+off the top of my head.
+
+424
+00:29:50,960 --> 00:29:56,280
+And that's not just me. If you ask some
+of my friends who are colleagues and
+
+425
+00:29:56,320 --> 00:29:58,760
+scholars, and even public
+figures, like, you know,
+
+426
+00:29:58,800 --> 00:30:02,280
+someone who's joined our podcast
+a couple times is Andrew Yang,
+
+427
+00:30:02,320 --> 00:30:05,640
+who ran for president four
+years ago, a friend of mine.
+
+428
+00:30:05,680 --> 00:30:08,360
+He thinks a lot about these
+issues as well, you know,
+
+429
+00:30:08,400 --> 00:30:14,280
+from his own vantage point. So we can
+identify a lot of new jobs of the future.
+
+430
+00:30:14,320 --> 00:30:19,320
+We can get to what you know, Daron
+Acemoglu, the great MIT economist who just
+
+431
+00:30:19,360 --> 00:30:23,800
+won the Nobel Prize friend and
+colleague of mine and ours,
+
+432
+00:30:23,840 --> 00:30:27,960
+he argues that there's a difference
+between AI and technology that augments,
+
+433
+00:30:28,000 --> 00:30:33,000
+that expands, and builds on human
+capacity, even human creativity,
+
+434
+00:30:33,040 --> 00:30:37,845
+versus technologies that copy
+and mimic us to replace us.
+
+435
+00:30:38,080 --> 00:30:42,040
+That's qualitatively like kind
+of the opposite of one another.
+
+436
+00:30:42,080 --> 00:30:46,040
+And we could just go with the
+former rather than the latter.
+
+437
+00:30:46,080 --> 00:30:49,160
+And by the way, in the history of
+tech and the history of the internet,
+
+438
+00:30:49,200 --> 00:30:51,520
+a lot of the great, you know, kind of
+
+439
+00:30:52,560 --> 00:30:57,540
+writers, thinkers, inventors,
+you know, Doug Engelbart, J.C.R.
+
+440
+00:30:58,000 --> 00:31:02,520
+Licklider, and, Alan Kay,
+who is still alive, other folks,
+
+441
+00:31:02,560 --> 00:31:08,600
+they all were constantly extolling the
+power of digital technology to expand what
+
+442
+00:31:08,640 --> 00:31:11,080
+we already do rather than replace us.
+
+443
+00:31:11,120 --> 00:31:14,280
+Leonard Kleinrock, who basically
+is the inventor of the internet,
+
+444
+00:31:14,320 --> 00:31:19,130
+my colleague at UCLA, who's you
+know probably 80-plus years old,
+
+445
+00:31:19,200 --> 00:31:22,490
+he is he's all about that too.
+
+446
+00:31:22,800 --> 00:31:26,255
+So why don't we do that?
+
+447
+00:31:29,040 --> 00:31:33,320
+Acadia: So in this series, we've covered
+how algorithms can control wages and
+
+448
+00:31:33,360 --> 00:31:37,550
+surveillance. Now you're saying
+they control what we believe.
+
+449
+00:31:38,320 --> 00:31:40,760
+Is that the same problem?
+
+450
+00:31:40,800 --> 00:31:42,600
+Dr. Srinivasan: That's a
+very interesting question.
+
+451
+00:31:42,640 --> 00:31:44,760
+Yeah, I mean they're similar.
+
+452
+00:31:44,800 --> 00:31:48,840
+So the ability, the ways in which
+algorithms are able to they so basically
+
+453
+00:31:48,880 --> 00:31:54,600
+the way a lot of algorithms work is they
+use patterns, data, patterns in data.
+
+454
+00:31:54,640 --> 00:31:59,800
+I don't even mean history here, I mean
+just past patterns in data to predict and
+
+455
+00:31:59,840 --> 00:32:04,520
+model and therefore construct the future,
+but they do it invisibly and they do it
+
+456
+00:32:04,560 --> 00:32:08,440
+under you know the hood. So basically
+you have no idea how the world's being
+
+457
+00:32:08,480 --> 00:32:13,400
+ordered, right? So a lot of people, I
+always say this, are directly, explicitly,
+
+458
+00:32:13,440 --> 00:32:18,200
+intimately interacting with algorithmic
+systems, even if they're never in front of
+
+459
+00:32:18,240 --> 00:32:22,200
+a single phone or computer screen.
+
+460
+00:32:22,240 --> 00:32:25,720
+Because you go to the bank, you ask
+for a loan, how is that loan determined
+
+461
+00:32:25,760 --> 00:32:29,720
+computationally? So this is a big problem.
+
+462
+00:32:29,760 --> 00:32:35,640
+If patterns, especially dominant patterns,
+become the basis of governing and
+
+463
+00:32:35,680 --> 00:32:39,720
+exposing and influencing one's
+life, that's a big issue.
+
+464
+00:32:39,760 --> 00:32:44,200
+So, what we do know is that a lot of the
+algorithms that influence loneliness and
+
+465
+00:32:44,240 --> 00:32:48,760
+mental health and social media are
+basically algorithms optimized for one
+
+466
+00:32:48,800 --> 00:32:54,680
+major dependent variable, which is getting
+and keeping your attention no matter
+
+467
+00:32:54,720 --> 00:33:00,120
+what. So that's somewhat different than
+an algorithm that determines wages,
+
+468
+00:33:00,160 --> 00:33:06,520
+that influences, for example, a courtroom
+system that makes a decision around the
+
+469
+00:33:06,560 --> 00:33:10,200
+likelihood someone will commit a future
+crime and turns out to be incredibly
+
+470
+00:33:10,240 --> 00:33:15,475
+racist. Those are probably examples
+you've covered in previous episodes.
+
+471
+00:33:16,080 --> 00:33:20,440
+but I think that algorithms that are
+driving content to you based on what will
+
+472
+00:33:20,480 --> 00:33:24,760
+capture and grab your dopamine, you can
+imagine if we're all like dopamines out
+
+473
+00:33:24,800 --> 00:33:28,200
+and we're all like, you know, then it
+will just mean we're kind of living like
+
+474
+00:33:28,240 --> 00:33:32,890
+headless chickens without even
+knowing who one another are.
+
+475
+00:33:33,360 --> 00:33:35,720
+So algorithms are not the boogeyman.
+
+476
+00:33:35,760 --> 00:33:37,480
+I want to also really emphasize this.
+
+477
+00:33:37,520 --> 00:33:40,920
+An algorithm is just a way
+of ordering information.
+
+478
+00:33:40,960 --> 00:33:44,280
+I always explain it in my
+classes or my students know this,
+
+479
+00:33:44,320 --> 00:33:48,120
+write some piece of code that
+alphabetizes our last names.
+
+480
+00:33:48,160 --> 00:33:51,720
+That's not inherently offensive,
+and as long as no one thinks of that as
+
+481
+00:33:51,760 --> 00:33:57,880
+offensive. So an algorithm is this recipe
+or set of rules applied to a body of data.
+
+482
+00:33:57,920 --> 00:34:03,455
+But if those algorithms are
+written by and for a few folks
+
+483
+00:34:04,080 --> 00:34:09,960
+with the goal of just constantly trapping
+us or gathering our data or influencing
+
+484
+00:34:10,000 --> 00:34:15,000
+our desire, influencing our beliefs,
+then you can imagine the devastating
+
+485
+00:34:15,040 --> 00:34:21,000
+consequences that has for democracy
+or any sort of basic economic dignity.
+
+486
+00:34:21,040 --> 00:34:24,120
+And that's why we've seen,
+you know, Facebook, for example,
+
+487
+00:34:24,160 --> 00:34:28,120
+algorithms directly complicit
+in multiple genocides.
+
+488
+00:34:28,960 --> 00:34:30,920
+Quite a lot of things can change.
+
+489
+00:34:30,960 --> 00:34:33,080
+Actually, there's so
+much we can do right now.
+
+490
+00:34:33,120 --> 00:34:38,760
+I mean, I think first of all, everyone
+should have a right to know what's being
+
+491
+00:34:38,800 --> 00:34:40,520
+collected about them by whom.
+
+492
+00:34:40,560 --> 00:34:44,120
+They should have the opting out
+of data collection be the default.
+
+493
+00:34:44,160 --> 00:34:47,240
+I think data brokers should
+be banned in this country.
+
+494
+00:34:47,280 --> 00:34:51,720
+You know, people don't know this, but you
+know, you sure it's one thing for my data
+
+495
+00:34:51,760 --> 00:34:55,800
+to be pulled from Instagram, but it's
+another thing for that to be aggregated
+
+496
+00:34:55,840 --> 00:34:59,560
+with my credit card data. Almost
+everything we do leaves what we call
+
+497
+00:34:59,600 --> 00:35:02,280
+digital footprints or data traces, right?
+
+498
+00:35:02,320 --> 00:35:04,600
+So that that data should
+not be aggregated.
+
+499
+00:35:04,640 --> 00:35:08,760
+And there are these companies called data
+brokers that are it's a multi, I think,
+
+500
+00:35:08,800 --> 00:35:14,200
+billion-dollar business that is in the
+business of selling people's data in an
+
+501
+00:35:14,240 --> 00:35:16,440
+aggregated way. That's
+that should not be there.
+
+502
+00:35:16,480 --> 00:35:21,320
+Data retention, data, you know,
+when you're about you know,
+
+503
+00:35:21,360 --> 00:35:27,240
+when you're 18 should not be available
+to third parties unless you deem it to be
+
+504
+00:35:27,280 --> 00:35:33,400
+worthy of being accessible, say, in a
+couple years or even in five years, right?
+
+505
+00:35:33,440 --> 00:35:37,400
+But at the same time, if data about you
+when you're 18 is available to third
+
+506
+00:35:37,440 --> 00:35:41,880
+parties, whether it's the police or
+potential employers when you're 30,
+
+507
+00:35:41,920 --> 00:35:46,360
+that seems very unjust and very unfair
+because our lives always change.
+
+508
+00:35:46,400 --> 00:35:48,920
+Like, why should we be monitored?
+
+509
+00:35:48,960 --> 00:35:52,040
+No one consented to this.
+There was no vote for any of this.
+
+510
+00:35:52,080 --> 00:35:54,280
+So these are some of the basic things.
+
+511
+00:35:54,320 --> 00:35:59,080
+We have to deal with the economics of
+these things because this data economy is
+
+512
+00:35:59,120 --> 00:36:05,480
+basically pulling us apart and adding
+more economic insecurity to our
+
+513
+00:36:05,520 --> 00:36:10,360
+lives. And that's why the affordability
+issues that you know folks like Mayor
+
+514
+00:36:10,400 --> 00:36:14,920
+Mamdani and others have highlighted
+are very, very important to deal with.
+
+515
+00:36:14,960 --> 00:36:18,200
+So you can think about ways to
+deal with the economic issues.
+
+516
+00:36:18,240 --> 00:36:19,960
+I think there are lots of ways.
+
+517
+00:36:20,000 --> 00:36:23,400
+You can pay people for their data,
+you can give us equity in these companies.
+
+518
+00:36:23,440 --> 00:36:27,320
+If they're using our data, shouldn't we
+own some small part of these companies?
+
+519
+00:36:27,360 --> 00:36:31,800
+Just some questions to ask. I think the
+environmental issues are massive as well
+
+520
+00:36:31,840 --> 00:36:35,240
+here. The environmental
+issues need to be explicit.
+
+521
+00:36:35,280 --> 00:36:40,760
+People need to understand that we are
+competing with data centers for our
+
+522
+00:36:40,800 --> 00:36:43,400
+utility costs. And there's
+no question about it.
+
+523
+00:36:43,440 --> 00:36:45,880
+When the president in his
+recent State of the Union,
+
+524
+00:36:45,920 --> 00:36:50,280
+he acknowledged this issue in his own
+strange way, but he basically said,
+
+525
+00:36:50,320 --> 00:36:53,160
+I'm going to make the data
+centers create their own energy.
+
+526
+00:36:53,200 --> 00:36:58,200
+So I'm not really sure if someone in
+rural Ohio or just here in the San Gabriel
+
+527
+00:36:58,240 --> 00:37:03,400
+Valley near where I live, they're already
+very angry about data centers being there.
+
+528
+00:37:03,440 --> 00:37:04,360
+They're trying to stop them.
+
+529
+00:37:04,400 --> 00:37:08,920
+You think they also want a fossil fuel
+plant there to power the data for those
+
+530
+00:37:08,960 --> 00:37:12,760
+companies? So the president keeps
+saying clean, beautiful coal,
+
+531
+00:37:12,800 --> 00:37:16,840
+those are his words, not mine,
+is what's going to power our AI.
+
+532
+00:37:16,880 --> 00:37:20,680
+And I'm wondering what's the AI for?
+
+533
+00:37:20,720 --> 00:37:25,960
+Who is it for? Why? What is it creating?
+
+534
+00:37:26,000 --> 00:37:30,520
+For whom? I mean, just should
+life be expressed by numbers?
+
+535
+00:37:30,560 --> 00:37:32,200
+Let's ask that question too.
+
+536
+00:37:32,240 --> 00:37:34,520
+Is intelligence the same as correlation?
+
+537
+00:37:34,560 --> 00:37:37,720
+That's another question.
+I mean, I got lots of questions.
+
+538
+00:37:37,760 --> 00:37:43,000
+So the problem is there's an absence of
+democratic governance and accountability
+
+539
+00:37:43,040 --> 00:37:47,800
+tied to these technologies. When and we
+push that through and force that through,
+
+540
+00:37:47,840 --> 00:37:51,560
+then everything's going to change so
+that these companies can continue to be
+
+541
+00:37:51,600 --> 00:37:55,130
+lucrative, but not in the zero-sum way.
+
+542
+00:37:56,640 --> 00:38:01,720
+Acadia: So, what should this person do
+right now to create that more equitable
+
+543
+00:38:01,760 --> 00:38:06,510
+world where it can support
+basic human dignity?
+
+544
+00:38:06,960 --> 00:38:10,680
+Dr. Srinivasan: I think first and
+foremost, try to live a life where you
+
+545
+00:38:10,720 --> 00:38:15,080
+treat yourself and others with dignity
+independent of these technologies.
+
+546
+00:38:15,120 --> 00:38:17,800
+Stories should never be about technology.
+
+547
+00:38:17,840 --> 00:38:19,800
+I mean, who cares about technology?
+
+548
+00:38:19,840 --> 00:38:23,800
+It's all about life and what
+life should be like, right?
+
+549
+00:38:23,840 --> 00:38:28,600
+I mean, I'm I always am just kind of
+wondering why everyone foregrounds
+
+550
+00:38:28,640 --> 00:38:32,600
+technology, including people, by the way,
+who are very well known as kind of quote
+
+551
+00:38:32,640 --> 00:38:34,920
+unquote critics of technology.
+
+552
+00:38:34,960 --> 00:38:40,670
+Like I'm sure you're familiar with Tristan
+Harris, the guy from The Social Dilemma.
+
+553
+00:38:41,200 --> 00:38:44,680
+He makes all the problems
+with technology an apocalypse.
+
+554
+00:38:44,720 --> 00:38:48,840
+And I'm just like, why do we
+have to make it an apocalypse?
+
+555
+00:38:48,880 --> 00:38:51,160
+Let's just stop it and
+transform it right now.
+
+556
+00:38:51,200 --> 00:38:55,960
+And I'm not sure if you the more and
+more we believe and buy into apocalyptic
+
+557
+00:38:56,000 --> 00:38:59,320
+scenarios, Terminator,
+this, that, and the other.
+
+558
+00:38:59,360 --> 00:39:03,640
+You know, you maybe shouldn't even
+have kids, the world is aft this, that,
+
+559
+00:39:03,680 --> 00:39:09,400
+and the other. The more it makes
+us paralyzed and unable to act.
+
+560
+00:39:09,440 --> 00:39:14,040
+But give me a break. These this AI
+story is like less than five years old.
+
+561
+00:39:14,080 --> 00:39:17,000
+The social media story
+is 10 to 15 years old.
+
+562
+00:39:17,040 --> 00:39:20,360
+Most of us, including you,
+are older than that age.
+
+563
+00:39:20,400 --> 00:39:25,480
+Like, there's no reason we
+have to make this a Leviathan.
+
+564
+00:39:26,160 --> 00:39:30,680
+We just need to figure out the levers
+of power to transform these things.
+
+565
+00:39:30,720 --> 00:39:35,240
+So I would just say to your question, live
+a life of dignity, whatever that means.
+
+566
+00:39:35,280 --> 00:39:38,120
+Treat others with dignity,
+engage with technology,
+
+567
+00:39:38,160 --> 00:39:41,080
+with that as your moral compass,
+as your North Star.
+
+568
+00:39:41,120 --> 00:39:45,720
+These are, by the way, not great
+pieces of advice that I always follow.
+
+569
+00:39:45,760 --> 00:39:48,520
+These are pieces of advice
+I'm giving to myself.
+
+570
+00:39:48,560 --> 00:39:53,880
+I'm no better or worse. I'm also not
+worse, I hope, but I'm no better.
+
+571
+00:39:53,920 --> 00:39:59,080
+You know, I mean, we're all just human
+beings living in one incarnation on this
+
+572
+00:39:59,120 --> 00:40:01,720
+planet. How do we wish for life to be?
+
+573
+00:40:01,760 --> 00:40:07,400
+Let's ask and answer that question in
+our own hearts, and then we can engage,
+
+574
+00:40:07,440 --> 00:40:11,000
+we can sandbox with
+technology accordingly.
+
+575
+00:40:11,040 --> 00:40:15,400
+Acadia: So finally, do you have any books
+or podcasts you'd point a student towards
+
+576
+00:40:15,440 --> 00:40:17,465
+if they want to go deeper?
+
+577
+00:40:17,600 --> 00:40:19,880
+Dr. Srinivasan: And we
+have the Utopias podcast.
+
+578
+00:40:19,920 --> 00:40:22,280
+You I'm sure you're familiar with it.
+
+579
+00:40:22,320 --> 00:40:24,360
+We've had so many cool guests on there.
+
+580
+00:40:24,400 --> 00:40:29,240
+I've had a number of monks join us,
+including monks very close to His Holiness
+
+581
+00:40:29,280 --> 00:40:32,760
+the Dalai Lama. I brought
+female monks on there.
+
+582
+00:40:32,800 --> 00:40:38,120
+I've brought iconic female punk rock
+feminist icons onto the podcast like
+
+583
+00:40:38,160 --> 00:40:43,960
+Kathleen Hanna. I'm working on,
+I've had anthropologists, philosophers,
+
+584
+00:40:44,000 --> 00:40:46,200
+but people who know how
+to talk to a wider public.
+
+585
+00:40:46,240 --> 00:40:49,160
+I've brought members of
+Congress on the podcast.
+
+586
+00:40:49,200 --> 00:40:52,440
+That's a great way we're
+trying to reach people.
+
+587
+00:40:52,480 --> 00:40:58,360
+You know, it's called Utopias,
+not because you to a utopia or
+
+588
+00:40:58,400 --> 00:41:04,360
+utopias are a real thing, but that we it's
+more about recognizing we can move beyond
+
+589
+00:41:04,400 --> 00:41:09,640
+cancel culture and kind of conceive
+of new horizons, new possibilities,
+
+590
+00:41:09,680 --> 00:41:15,640
+fight for those, design those, imagine
+those, identify those in our own lives,
+
+591
+00:41:15,680 --> 00:41:20,520
+not give in to the cynicism trap,
+not give in to you know,
+
+592
+00:41:20,560 --> 00:41:24,760
+the goals of this administration is to
+which is to make us feel deflated and to
+
+593
+00:41:24,800 --> 00:41:26,255
+lose hope.
+
+594
+00:41:28,560 --> 00:41:34,840
+Yeah, so that podcast is, you know,
+I encourage everybody to please check us
+
+595
+00:41:34,880 --> 00:41:36,760
+out. We're on all the platforms.
+
+596
+00:41:36,800 --> 00:41:38,840
+We also have a free version on YouTube.
+
+597
+00:41:38,880 --> 00:41:42,520
+We don't have any ads still,
+we're managing to avoid that.
+
+598
+00:41:42,560 --> 00:41:47,080
+We need everybody's support because we're
+super non-commercial and a labor of love,
+
+599
+00:41:47,120 --> 00:41:51,400
+and we're not trying to be all
+like hip and fancy, you know,
+
+600
+00:41:51,440 --> 00:41:52,600
+in the way we approach things.
+
+601
+00:41:52,640 --> 00:41:57,560
+We're trying to be like real, genuine,
+sincere, what you were asking me about.
+
+602
+00:41:57,600 --> 00:41:59,880
+That's one way.
+I've written in several books.
+
+603
+00:41:59,920 --> 00:42:06,200
+People can check my work out via
+my website, RameshSrinivasan.org.
+
+604
+00:42:06,240 --> 00:42:12,520
+You can share the link. We have my I've
+written three books that touch on a lot of
+
+605
+00:42:12,560 --> 00:42:17,080
+these issues. On my website, is I'm
+constantly writing articles or involved in
+
+606
+00:42:17,120 --> 00:42:18,920
+articles. I work a lot with journalists.
+
+607
+00:42:18,960 --> 00:42:24,120
+I love journalists. I think journalists
+are so important more than ever now,
+
+608
+00:42:24,160 --> 00:42:27,640
+especially with threats on
+journalism tied to big tech,
+
+609
+00:42:27,680 --> 00:42:31,320
+but also threats of AI
+replacing journalists.
+
+610
+00:42:31,360 --> 00:42:35,080
+So, you know, via my website,
+you could Google me, etc.
+
+611
+00:42:35,120 --> 00:42:36,440
+But it's really not about me.
+
+612
+00:42:36,480 --> 00:42:42,680
+It's just I'm just one small voice
+that's trying to shine a small light on
+
+613
+00:42:42,720 --> 00:42:47,960
+new horizons, new possibilities,
+new imaginaries, new ways of knowing,
+
+614
+00:42:48,000 --> 00:42:51,720
+new ways of being. And that is really
+those voices are just constantly
+
+615
+00:42:51,760 --> 00:42:54,200
+circulating on our podcast as well.
+
+616
+00:42:54,240 --> 00:42:57,240
+So we would love for
+you all to share this.
+
+617
+00:42:57,280 --> 00:43:02,200
+You know, our dedication and devotion is
+first and foremost to our students across
+
+618
+00:43:02,240 --> 00:43:06,840
+the UC system, knowing fully well that
+as professors, we are also students,
+
+619
+00:43:06,880 --> 00:43:09,320
+like we started our interview discussing.
+
+620
+00:43:09,360 --> 00:43:11,960
+Like I'm constantly
+learning from my students.
+
+621
+00:43:12,000 --> 00:43:13,640
+They know tons of things I don't know.
+
+622
+00:43:13,680 --> 00:43:18,280
+You know what I mean?
+So it's like I would just say like,
+
+623
+00:43:18,320 --> 00:43:20,040
+let's just all build together.
+
+624
+00:43:20,080 --> 00:43:26,440
+Let's take a breath of fresh air
+and recognize the impermanence and
+
+625
+00:43:26,480 --> 00:43:32,600
+the transient nature of many crises that
+we face, and let's overcome them together.
+
+626
+00:43:32,640 --> 00:43:33,880
+We have a great opportunity.
+
+627
+00:43:33,920 --> 00:43:36,680
+And life is beautiful
+beyond these crises too.
+
+628
+00:43:36,720 --> 00:43:38,600
+We can always remember that.
+
+629
+00:43:38,640 --> 00:43:40,760
+And there's lots of ways to
+remind ourselves of that.
+
+630
+00:43:40,800 --> 00:43:45,160
+For me, I just can go outside and look
+at the sun, and that helps, you know.
+
+631
+00:43:45,200 --> 00:43:48,200
+Take 21 breaths in and out really helps.
+
+632
+00:43:48,240 --> 00:43:50,255
+Just things like that.
+
+633
+00:43:51,040 --> 00:43:55,080
+Acadia: Well, Dr. Srinivasan,
+thank you so much for joining us today.
+
+634
+00:43:55,120 --> 00:43:57,720
+I really enjoyed our conversation.
+
+635
+00:43:57,760 --> 00:44:00,200
+Dr. Srinivasan: I loved it too,
+and thank you so much for.
+
+636
+00:44:00,240 --> 00:44:03,285
+Reaching out to me and
+
+637
+00:44:04,320 --> 00:44:06,280
+thank you for making all of this happen.
+
+638
+00:44:06,320 --> 00:44:07,925
+Appreciate it.
+
+639
+00:44:13,840 --> 00:44:17,560
+Acadia: This has been Paths
+of Curiosity in an AI World,
+
+640
+00:44:17,600 --> 00:44:20,565
+exploring careers through the lens of AI.
+
+641
+00:44:20,800 --> 00:44:23,990
+Until then, stay curious.

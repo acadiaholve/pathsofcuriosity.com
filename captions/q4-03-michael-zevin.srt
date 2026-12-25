@@ -1,0 +1,2043 @@
+1
+00:00:04,930 --> 00:00:09,640
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,680 --> 00:00:12,085
+careers through the lens of AI.
+
+3
+00:00:12,960 --> 00:00:17,320
+Somewhere in the data from the most
+sensitive instruments ever built,
+
+4
+00:00:17,360 --> 00:00:22,920
+plain noise can look almost exactly
+like two black holes colliding.
+
+5
+00:00:22,960 --> 00:00:28,760
+Dr. Michael Zevin helps teach machines
+and volunteers to tell the difference.
+
+6
+00:00:28,800 --> 00:00:30,910
+Let's get curious.
+
+7
+00:00:36,340 --> 00:00:42,200
+Dr. Michael Zevin is an astronomer at
+the Adler Planetarium in Chicago who
+
+8
+00:00:42,240 --> 00:00:47,080
+studies how black holes form and
+what makes two of them collide.
+
+9
+00:00:47,120 --> 00:00:52,200
+He is one of the lead researchers of
+Gravity Spy, a project where machine
+
+10
+00:00:52,240 --> 00:00:57,850
+learning and volunteers work together to
+sort real signals from noise in LIGO's
+
+11
+00:00:57,890 --> 00:01:03,935
+data. He earned his PhD in astronomy
+and physics from Northwestern in 2020,
+
+12
+00:01:04,080 --> 00:01:09,400
+And then a NASA Hubble Fellow,
+Kavli Institute for Cosmological Physics,
+
+13
+00:01:09,440 --> 00:01:12,940
+an Enrico Fermi Fellowship
+at the University of Chicago.
+
+14
+00:01:12,980 --> 00:01:19,020
+He is also among the contributors who
+shared the 2016 Special Breakthrough Prize
+
+15
+00:01:19,060 --> 00:01:24,820
+in Fundamental Physics for LIGO's
+detection of gravitational waves.
+
+16
+00:01:24,860 --> 00:01:28,325
+Dr. Zevin, thank you
+so much for joining us.
+
+17
+00:01:28,720 --> 00:01:30,405
+Dr. Zevin: Thanks for having me.
+
+18
+00:01:30,640 --> 00:01:36,310
+Acadia: In 2015, LIGO picked up two
+black holes colliding more than a billion
+
+19
+00:01:36,350 --> 00:01:42,255
+light-years away. For someone who
+has never heard of it, what is LIGO?
+
+20
+00:01:43,040 --> 00:01:47,560
+Dr. Zevin: So LIGO is a series, set of
+observatories that we have here in the US.
+
+21
+00:01:47,600 --> 00:01:50,440
+We also have, sister observatories
+that are operating in,
+
+22
+00:01:50,480 --> 00:01:52,360
+Italy and in Japan as well now.
+
+23
+00:01:52,400 --> 00:01:56,520
+But LIGO stands for the Laser
+Interferometer Gravitational-Wave
+
+24
+00:01:56,560 --> 00:02:01,960
+Observatory. Those are a lot of words, but
+essentially what these devices do is they
+
+25
+00:02:02,000 --> 00:02:06,440
+are very sensitive to perturbations
+in the fabric of space-time.
+
+26
+00:02:06,480 --> 00:02:11,000
+So extreme events in the universe actually
+cause ripples in the fabric of space-time
+
+27
+00:02:11,040 --> 00:02:16,360
+itself. This is something that was
+predicted by Einstein, in the early 1900s,
+
+28
+00:02:16,400 --> 00:02:19,960
+around 1915. And about a
+century after that prediction,
+
+29
+00:02:20,000 --> 00:02:24,120
+we finally had the technology to measure
+these disturbances in space-time.
+
+30
+00:02:24,160 --> 00:02:25,800
+So that's what these detectors do.
+
+31
+00:02:25,840 --> 00:02:29,320
+They're called observatories because
+they're actually observing events that are
+
+32
+00:02:29,360 --> 00:02:32,600
+happening out in the universe
+and teaching us about them.
+
+33
+00:02:32,640 --> 00:02:36,520
+Acadia: That is so cool,
+and we will definitely get into that.
+
+34
+00:02:36,560 --> 00:02:41,695
+But first, how would you describe what
+you do today to your student self?
+
+35
+00:02:42,160 --> 00:02:42,600
+Yeah.
+
+36
+00:02:42,640 --> 00:02:47,000
+Dr. Zevin: So what I do today,
+I guess I would say that I'm a stellar
+
+37
+00:02:47,040 --> 00:02:51,320
+paleontologist. So I was very into
+the idea of paleontology as a kid.
+
+38
+00:02:51,360 --> 00:02:57,160
+I loved dinosaurs, and in some senses, I'm
+doing a similar thing today because I'm
+
+39
+00:02:57,200 --> 00:03:01,000
+interested in learning about the
+fossils that stars leave behind,
+
+40
+00:03:01,040 --> 00:03:04,680
+things like black holes and neutron
+stars, which we can talk about more,
+
+41
+00:03:04,720 --> 00:03:08,360
+to try to get a better understanding
+of how those stars lived their lives,
+
+42
+00:03:08,400 --> 00:03:14,230
+where they, evolved in, what kind of,
+processes happened during their lifetime
+
+43
+00:03:14,270 --> 00:03:17,960
+to shape what they became,
+and then how their fossils, you know,
+
+44
+00:03:18,000 --> 00:03:23,460
+evolved over the cosmic eons to give
+us the collisions that we see today.
+
+45
+00:03:24,480 --> 00:03:29,380
+Acadia: Walk us through your path and
+how you ended up studying black holes.
+
+46
+00:03:30,120 --> 00:03:33,560
+Dr. Zevin: So I've always
+been interested in astronomy.
+
+47
+00:03:33,600 --> 00:03:38,520
+I love the idea of these questions that
+don't necessarily have a clear answer.
+
+48
+00:03:38,560 --> 00:03:42,200
+And one of the great things about the
+field of astrophysics is every time you
+
+49
+00:03:42,240 --> 00:03:46,600
+answer something new, you're opening
+up a whole new box of questions.
+
+50
+00:03:46,640 --> 00:03:50,280
+So there's really this kind of
+never-ending search for understanding of
+
+51
+00:03:50,320 --> 00:03:53,480
+how our universe came to be,
+what our place is in it,
+
+52
+00:03:53,520 --> 00:03:56,760
+and what are the kind of the cool things
+that are happening out there that helped
+
+53
+00:03:56,800 --> 00:04:03,160
+shape how humans are today.
+So I did my undergraduate studies in
+
+54
+00:04:03,200 --> 00:04:09,640
+physics and astronomy. And I pursued a
+PhD after working as a science educator
+
+55
+00:04:09,680 --> 00:04:11,680
+for a couple years at
+
+56
+00:04:13,240 --> 00:04:15,230
+Northwestern University in Chicago.
+
+57
+00:04:15,280 --> 00:04:19,480
+And the path to studying black
+holes in particular was kind of a,
+
+58
+00:04:19,520 --> 00:04:23,720
+kind of an odd one. I,
+as a beginning graduate student,
+
+59
+00:04:23,760 --> 00:04:28,200
+I started working a little bit in this
+field of gravitational waves, which,
+
+60
+00:04:28,240 --> 00:04:32,440
+is what LIGO detects when two
+black holes collide, for example.
+
+61
+00:04:32,480 --> 00:04:36,920
+And I didn't know much about it, but
+decided to give it a go because it sounded
+
+62
+00:04:36,960 --> 00:04:42,280
+interesting. And within the first, you
+know, year after I started grad school,
+
+63
+00:04:42,320 --> 00:04:45,720
+we found the first-ever
+gravitational wave event.
+
+64
+00:04:45,760 --> 00:04:48,520
+So this was a humongous
+discovery in the field.
+
+65
+00:04:48,560 --> 00:04:51,855
+It was awarded the Nobel Prize in 2017.
+
+66
+00:04:52,080 --> 00:04:56,600
+So I kind of just jumped in headfirst into
+this kind of new cutting-edge field in
+
+67
+00:04:56,640 --> 00:05:01,400
+astronomy, and now all I think about
+is black holes and how to form them.
+
+68
+00:05:01,440 --> 00:05:05,695
+Acadia: In plain terms,
+what is a gravitational wave?
+
+69
+00:05:06,000 --> 00:05:07,640
+Dr. Zevin: Yeah, a great question.
+
+70
+00:05:07,680 --> 00:05:13,560
+So Einstein, as I was mentioned, Einstein,
+re-described what our perception of
+
+71
+00:05:13,600 --> 00:05:16,600
+gravity is in the universe,
+what gravity really is,
+
+72
+00:05:16,640 --> 00:05:19,880
+and it differs from what's typically
+taught in these kind of, you know,
+
+73
+00:05:19,920 --> 00:05:23,400
+textbooks that we might be used to
+from middle school and high school.
+
+74
+00:05:23,440 --> 00:05:28,840
+And Einstein's description of gravity is
+that gravity is an aspect of the geometry
+
+75
+00:05:28,880 --> 00:05:32,680
+of space-time itself.
+So breaking that down a little bit,
+
+76
+00:05:32,720 --> 00:05:37,880
+space is this malleable fabric that can
+bend and distort in the presence of matter
+
+77
+00:05:37,920 --> 00:05:43,240
+and energy, and things moving through this
+kind of curved fabric of space will travel
+
+78
+00:05:43,280 --> 00:05:47,855
+on curved paths according to
+how space-time itself is bent.
+
+79
+00:05:48,000 --> 00:05:52,840
+One of the byproducts of this theory is
+that as things are moving through this
+
+80
+00:05:52,880 --> 00:05:56,840
+malleable spacetime fabric, they can
+create ripples that propagate away,
+
+81
+00:05:56,880 --> 00:05:59,800
+kind of like if you were dragging
+your hand through a pond of water,
+
+82
+00:05:59,840 --> 00:06:02,760
+it'll create ripples that
+move away from your finger.
+
+83
+00:06:02,800 --> 00:06:05,640
+These ripples are what are
+called gravitational waves,
+
+84
+00:06:05,680 --> 00:06:08,895
+and they've been predicted
+in theory since 1915.
+
+85
+00:06:09,680 --> 00:06:13,960
+But detecting them is a very, very
+difficult thing to do because what these
+
+86
+00:06:14,000 --> 00:06:19,080
+gravitational waves actually do is they
+cause space itself to expand and contract.
+
+87
+00:06:19,120 --> 00:06:23,080
+So anything sitting in space,
+like you or me or the planet Earth,
+
+88
+00:06:23,120 --> 00:06:27,285
+will stretch and squeeze a little bit
+as these gravitational waves pass by.
+
+89
+00:06:27,360 --> 00:06:30,360
+Amount that they stretch and
+squeeze is unbelievably minuscule.
+
+90
+00:06:30,400 --> 00:06:34,655
+From a typical gravitational wave event
+like the first one we discovered in 2015,
+
+91
+00:06:34,880 --> 00:06:39,720
+would cause the Earth to stretch and
+squeeze by about the width of a proton,
+
+92
+00:06:39,760 --> 00:06:43,160
+which is one
+thousand-trillionth of a meter.
+
+93
+00:06:43,200 --> 00:06:47,880
+So you need to build really, really
+sensitive devices that can measure these
+
+94
+00:06:47,920 --> 00:06:51,640
+tiny changes in distance and characterize
+them so that we can learn about the
+
+95
+00:06:51,680 --> 00:06:55,075
+objects that are creating
+them the universe.
+
+96
+00:06:55,920 --> 00:07:01,400
+Acadia: LIGO's arms are four kilometers
+long, and the change it measures is far
+
+97
+00:07:01,440 --> 00:07:04,200
+smaller than a proton, like you said.
+
+98
+00:07:04,240 --> 00:07:08,420
+So how can instruments
+detect something that small?
+
+99
+00:07:08,880 --> 00:07:12,440
+Dr. Zevin: These instruments, are really
+some of the most sensitive instruments
+
+100
+00:07:12,480 --> 00:07:14,600
+that we've ever built as humans.
+
+101
+00:07:14,640 --> 00:07:17,720
+And the technique that they use
+is something that's called laser
+
+102
+00:07:17,760 --> 00:07:22,040
+interferometry. So they are, you know,
+observatories kind of like telescopes
+
+103
+00:07:22,080 --> 00:07:24,920
+because they're looking at things out in
+the universe, but they operate in a very,
+
+104
+00:07:24,960 --> 00:07:31,000
+very different way. Essentially, they use
+very powerful lasers that are shot down
+
+105
+00:07:31,040 --> 00:07:35,000
+these long vacuum chambers. Like you said,
+each of the arms are about two and a half
+
+106
+00:07:35,040 --> 00:07:39,880
+miles long. Laser light has a
+property called interference.
+
+107
+00:07:39,920 --> 00:07:44,680
+When waves of light interact with each
+other, they can either constructively
+
+108
+00:07:44,720 --> 00:07:49,160
+interfere, amplify the signal, or
+destructively interfere and diminish the
+
+109
+00:07:49,200 --> 00:07:53,480
+signal. The same thing happens
+with sound waves, with ocean waves.
+
+110
+00:07:53,520 --> 00:07:57,240
+So it's using this property of
+interference of the wave-like nature of
+
+111
+00:07:57,280 --> 00:08:02,520
+light measure when these two arms of
+the detector change their length by
+
+112
+00:08:02,560 --> 00:08:05,310
+infinitesimally small amounts.
+
+113
+00:08:05,520 --> 00:08:09,960
+This is a very simplistic overview
+of how this works in theory.
+
+114
+00:08:10,000 --> 00:08:15,720
+In reality, these detectors have all sorts
+of different mechanisms to help isolate
+
+115
+00:08:15,760 --> 00:08:20,120
+them from external sources of noise,
+to amplify the power of the lasers,
+
+116
+00:08:20,160 --> 00:08:25,640
+even turning to quantum physics effects
+that can help improve the sensitivity to
+
+117
+00:08:25,680 --> 00:08:28,195
+the gravitational wave universe.
+
+118
+00:08:28,640 --> 00:08:33,400
+Acadia: When two black holes do collide,
+what can you learn about them from the
+
+119
+00:08:33,440 --> 00:08:34,585
+signal?
+
+120
+00:08:34,880 --> 00:08:38,600
+Dr. Zevin: So what happens when these two
+black holes collide is they emanate a lot
+
+121
+00:08:38,640 --> 00:08:40,520
+of these gravitational waves.
+
+122
+00:08:40,560 --> 00:08:44,120
+They're extremely powerful
+in gravitational waves.
+
+123
+00:08:44,160 --> 00:08:48,280
+It's something that, you know, doesn't
+emit any what we call electromagnetic
+
+124
+00:08:48,320 --> 00:08:52,920
+radiation, so light. We can't see these
+things happen with normal telescopes.
+
+125
+00:08:52,960 --> 00:08:57,480
+But with these LIGO detectors, as they
+emit a lot of these gravitational waves,
+
+126
+00:08:57,520 --> 00:09:01,640
+they cause the detectors to do something
+like this, to wiggle like that.
+
+127
+00:09:01,680 --> 00:09:05,240
+So one arm gets a little longer,
+the other one gets shorter,
+
+128
+00:09:05,280 --> 00:09:09,000
+and then they wiggle faster and faster
+until we get the waves from right when
+
+129
+00:09:09,040 --> 00:09:15,080
+they merge. So the behavior of the signal
+that we get can actually tell us a lot
+
+130
+00:09:15,120 --> 00:09:17,720
+about the system.
+Like you were mentioning before,
+
+131
+00:09:17,760 --> 00:09:20,360
+we can tell how far away these things are.
+
+132
+00:09:20,400 --> 00:09:25,080
+The first one, that we detected was
+merging about a billion light years away.
+
+133
+00:09:25,120 --> 00:09:30,520
+And it's just because these events are
+just so intrinsically rare in the universe
+
+134
+00:09:30,560 --> 00:09:33,880
+that we need to see very far
+out to catch enough of them.
+
+135
+00:09:33,920 --> 00:09:37,640
+But we're also able to tell things
+like how heavy the black holes were.
+
+136
+00:09:37,680 --> 00:09:41,720
+So the two in the first event that we
+detected were each about 30 times more
+
+137
+00:09:41,760 --> 00:09:47,000
+massive than the sun. And we can even
+tell things about how the black holes are
+
+138
+00:09:47,040 --> 00:09:51,320
+spinning. So black holes actually carry
+something that we call angular momentum,
+
+139
+00:09:51,360 --> 00:09:55,000
+and the spin of the black holes,
+the angular momentum,
+
+140
+00:09:55,040 --> 00:09:57,720
+imprints itself in the
+signal that we detect.
+
+141
+00:09:57,760 --> 00:10:02,600
+So with every one of these events, we're
+able to characterize how far away these
+
+142
+00:10:02,640 --> 00:10:05,640
+things were, how heavy they were,
+how fast they were spinning,
+
+143
+00:10:05,680 --> 00:10:08,280
+and even the orientations of their spins.
+
+144
+00:10:08,320 --> 00:10:11,400
+So we're able to tell a
+lot from the signal itself,
+
+145
+00:10:11,440 --> 00:10:16,360
+and then the difficult part is trying to
+take all that information to understand
+
+146
+00:10:16,400 --> 00:10:19,125
+how those black holes came to be.
+
+147
+00:10:19,840 --> 00:10:25,480
+Acadia: As space is mostly empty, how do
+two black holes end up close enough to
+
+148
+00:10:25,520 --> 00:10:26,580
+merge?
+
+149
+00:10:28,240 --> 00:10:33,320
+Dr. Zevin: This is a question that's, one
+I kind of the leading unanswered things
+
+150
+00:10:33,360 --> 00:10:39,000
+within my field right now. Getting black
+holes close enough so that they merge is a
+
+151
+00:10:39,040 --> 00:10:44,840
+pretty tricky business. So gravitational
+waves, once they get close enough,
+
+152
+00:10:44,880 --> 00:10:48,280
+the energy that they lose from these
+ripples in space-time will eventually
+
+153
+00:10:48,320 --> 00:10:50,835
+drive them to merge together.
+
+154
+00:10:50,880 --> 00:10:56,520
+But if they're too far apart, the energy
+that they lose is so inefficient that it
+
+155
+00:10:56,560 --> 00:10:59,960
+would take much longer than the age of
+the universe for these things to merge.
+
+156
+00:11:00,000 --> 00:11:05,160
+So you need these things to get to very
+close separations for gravitational waves
+
+157
+00:11:05,200 --> 00:11:07,360
+to kick in and cause them to merge.
+
+158
+00:11:07,400 --> 00:11:10,585
+There are a few ideas
+of how this can happen.
+
+159
+00:11:10,870 --> 00:11:15,640
+Kind of two of the leading ideas is,
+one is that two big stars are born in
+
+160
+00:11:15,680 --> 00:11:20,040
+isolation, so they're a binary star
+system orbiting around one another,
+
+161
+00:11:20,080 --> 00:11:24,120
+and throughout their lives, they go
+through many processes where one star is
+
+162
+00:11:24,160 --> 00:11:28,120
+gobbling up material from the other star
+is gobbling up material from the other
+
+163
+00:11:28,160 --> 00:11:32,920
+one. Sometimes one star can expand and
+envelop both of the stars in something
+
+164
+00:11:32,960 --> 00:11:36,040
+that we call a common envelope
+that can, through friction,
+
+165
+00:11:36,080 --> 00:11:40,680
+drive these cores closer together then
+lead to these black holes that are really
+
+166
+00:11:40,720 --> 00:11:46,040
+close separations. Another way that this
+can happen is in what we call dynamical
+
+167
+00:11:46,080 --> 00:11:50,360
+environments. There are things called
+globular clusters out in the universe,
+
+168
+00:11:50,400 --> 00:11:56,280
+which are kind of dense balls of stars,
+and black holes that form from those stars
+
+169
+00:11:56,320 --> 00:12:01,100
+will kind of sink towards the cores of
+these clusters and enter a black hole mosh
+
+170
+00:12:01,140 --> 00:12:06,040
+pit of sorts, where strong encounters
+between them can cause two of these black
+
+171
+00:12:06,080 --> 00:12:08,900
+holes to come together and possibly merge.
+
+172
+00:12:12,160 --> 00:12:17,535
+Acadia: How do you tell from the signal
+which path a pair of black holes took?
+
+173
+00:12:18,480 --> 00:12:22,360
+Dr. Zevin: So this is one of the things
+that I'm most interested in my particular
+
+174
+00:12:22,400 --> 00:12:27,000
+research, is how can we tell from one of
+these signals whether these black holes
+
+175
+00:12:27,040 --> 00:12:30,120
+formed in kind of the galactic
+suburbs like I was talking about,
+
+176
+00:12:30,160 --> 00:12:34,600
+just two stars evolving on their
+own or in one of these metropolises,
+
+177
+00:12:34,640 --> 00:12:37,150
+like inside of a globular cluster.
+
+178
+00:12:37,200 --> 00:12:41,720
+There are subtle hints within the
+signals that can help tell us about those
+
+179
+00:12:41,760 --> 00:12:43,080
+different formation pathways.
+
+180
+00:12:43,120 --> 00:12:47,240
+So tying it back to the stellar
+paleontology, it's trying to take the
+
+181
+00:12:47,280 --> 00:12:52,840
+information that we get from these black
+holes to learn about where these things
+
+182
+00:12:52,880 --> 00:12:58,880
+actually grew up. And the ways that
+we can do this are based on some
+
+183
+00:12:58,920 --> 00:13:01,240
+Aspects of how heavy the black holes.
+
+184
+00:13:01,280 --> 00:13:05,320
+The spins of how, of black holes can
+actually tell us quite a bit because in
+
+185
+00:13:05,360 --> 00:13:09,080
+one of these clusters, the spins are
+expected to be totally randomized,
+
+186
+00:13:09,120 --> 00:13:13,160
+whereas if these two stars are evolving
+together, the spins might be aligned with
+
+187
+00:13:13,200 --> 00:13:17,000
+one another. So the information of the
+spins from the black holes can tell us a
+
+188
+00:13:17,040 --> 00:13:20,440
+lot, even some things like how
+stretched out the orbit is,
+
+189
+00:13:20,480 --> 00:13:25,400
+how eccentric the orbit is when the two
+objects merge can help tell us whether it
+
+190
+00:13:25,440 --> 00:13:30,040
+formed in a cluster, or in the
+galactic suburbs, in isolation.
+
+191
+00:13:32,160 --> 00:13:36,280
+Acadia: What does knowing how a pair
+formed tell us about the stars and
+
+192
+00:13:36,320 --> 00:13:39,720
+galaxies they come from? Yeah.
+
+193
+00:13:39,760 --> 00:13:43,000
+Dr. Zevin: So as I was saying before, it
+can help tell us the environments within a
+
+194
+00:13:43,040 --> 00:13:45,880
+single galaxy in which they came from.
+
+195
+00:13:45,920 --> 00:13:51,240
+Another thing that they can help Teach us
+about is something called the metallicity
+
+196
+00:13:51,280 --> 00:13:56,360
+evolution of our universe. So when
+astronomers talk about metallicity,
+
+197
+00:13:56,400 --> 00:13:59,880
+since the universe is mostly
+made of hydrogen and helium,
+
+198
+00:13:59,920 --> 00:14:03,880
+we are talking about the abundance of
+everything in the periodic table higher
+
+199
+00:14:03,920 --> 00:14:08,040
+than hydrogen and helium. So everything
+above helium is a metal to us as,
+
+200
+00:14:08,080 --> 00:14:14,520
+in astronomy. And the amount of metals
+inside of, stars affects how they
+
+201
+00:14:14,560 --> 00:14:17,320
+live their lives very significantly.
+
+202
+00:14:17,360 --> 00:14:21,640
+So it can cause, you know, winds in these
+stars to be much stronger when they have
+
+203
+00:14:21,680 --> 00:14:26,440
+lots of metals in them. Not just the
+environments within a particular galaxy,
+
+204
+00:14:26,480 --> 00:14:31,560
+but masses of all these black holes that
+we're seeing and how that changes as a
+
+205
+00:14:31,600 --> 00:14:37,080
+function of time in the universe's history
+can help teach us about how metals were
+
+206
+00:14:37,120 --> 00:14:40,895
+synthesized and populated
+within our universe as well.
+
+207
+00:14:41,360 --> 00:14:46,200
+Acadia: Beyond black holes, what else has
+gravitational wave astronomy taught us
+
+208
+00:14:46,240 --> 00:14:48,115
+about the universe?
+
+209
+00:14:48,640 --> 00:14:52,360
+Dr. Zevin: There are lots of things that
+we can feasibly see with gravitational
+
+210
+00:14:52,400 --> 00:14:55,640
+waves. But the other thing
+that we've seen so far,
+
+211
+00:14:55,680 --> 00:14:59,480
+with these LIGO detectors is not
+the merging of two black holes,
+
+212
+00:14:59,520 --> 00:15:02,920
+but the merging of two
+objects called neutron stars.
+
+213
+00:15:02,960 --> 00:15:07,640
+Now, these neutron stars are like remnant
+cores that are left behind when a big star
+
+214
+00:15:07,680 --> 00:15:12,200
+ends its life. And if you piled a little
+more material onto these neutron stars,
+
+215
+00:15:12,240 --> 00:15:15,215
+they might collapse
+down into a black hole.
+
+216
+00:15:15,280 --> 00:15:20,920
+But in 2017, we saw a merger of two
+neutron stars, and these are really,
+
+217
+00:15:20,960 --> 00:15:25,480
+really extreme objects. They're about the
+size of a city, maybe 10 miles across,
+
+218
+00:15:25,520 --> 00:15:30,200
+which is tiny in astronomical terms,
+but way more than the sun.
+
+219
+00:15:30,240 --> 00:15:34,200
+So they're the densest objects
+that we know of in the universe.
+
+220
+00:15:34,240 --> 00:15:37,160
+When these things actually
+collide with one another,
+
+221
+00:15:37,200 --> 00:15:41,800
+they create effectively a thermonuclear
+explosion called a kilonova.
+
+222
+00:15:41,840 --> 00:15:44,200
+And this is something that
+we can see with telescopes,
+
+223
+00:15:44,240 --> 00:15:45,800
+something that we can see with light.
+
+224
+00:15:45,840 --> 00:15:50,200
+So this event in 2017 when we saw the
+gravitational waves from these two neutron
+
+225
+00:15:50,240 --> 00:15:55,480
+stars merging, telescopes around the world
+and in space also witnessed the explosion
+
+226
+00:15:55,520 --> 00:16:01,380
+that ensued in this distant galaxy
+that was associated with this event.
+
+227
+00:16:01,440 --> 00:16:07,720
+And this was actually the first direct
+evidence we had of heavy elements being
+
+228
+00:16:07,760 --> 00:16:09,240
+synthesized in the universe.
+
+229
+00:16:09,280 --> 00:16:14,920
+So it turns out that, elements like gold
+and silver and platinum and uranium are
+
+230
+00:16:14,960 --> 00:16:19,160
+actually formed in these kinds of
+cataclysmic collisions in the universe,
+
+231
+00:16:19,200 --> 00:16:22,200
+which was theorized before
+but never directly observed.
+
+232
+00:16:22,240 --> 00:16:27,400
+So, this particular event that we saw with
+the gravitational waves and with light was
+
+233
+00:16:27,440 --> 00:16:31,560
+able to help fill out the periodic table
+and tell us where some of the heavier
+
+234
+00:16:31,600 --> 00:16:36,200
+elements, that we know of are actually
+synthesized in our universe and how they
+
+235
+00:16:36,240 --> 00:16:37,960
+got here to Earth.
+
+236
+00:16:38,000 --> 00:16:40,920
+Acadia: Which creates
+stronger gravitational waves,
+
+237
+00:16:40,960 --> 00:16:44,740
+the collision of black
+holes or neutron stars?
+
+238
+00:16:45,360 --> 00:16:46,360
+Dr. Zevin: It's a great question.
+
+239
+00:16:46,400 --> 00:16:49,480
+So black holes do create
+stronger gravitational waves.
+
+240
+00:16:49,520 --> 00:16:53,720
+The heavier the objects are,
+the stronger the gravitational waves are.
+
+241
+00:16:53,760 --> 00:16:57,720
+So that means we can't see neutron stars
+colliding quite as far out as we can see
+
+242
+00:16:57,760 --> 00:17:01,960
+black holes colliding. But they contain a
+lot of extra science that we won't be able
+
+243
+00:17:02,000 --> 00:17:04,260
+to get with just black holes.
+
+244
+00:17:04,640 --> 00:17:11,000
+And to give you a little perspective,
+the, emitted from the two black holes that
+
+245
+00:17:11,040 --> 00:17:14,040
+we first saw, like I said,
+this is completely invisible.
+
+246
+00:17:14,080 --> 00:17:16,120
+We don't see any light from it.
+
+247
+00:17:16,160 --> 00:17:21,480
+But the energy emitted in gravitational
+waves from these black holes spiraling
+
+248
+00:17:21,520 --> 00:17:27,240
+towards each other, was more energy than
+all the stars in the observable universe
+
+249
+00:17:27,280 --> 00:17:30,035
+put out at a given second combined.
+
+250
+00:17:30,160 --> 00:17:34,200
+Humongous amounts of energy, but it's all
+locked into these ripples in the fabric of
+
+251
+00:17:34,240 --> 00:17:35,725
+space-time.
+
+252
+00:17:37,120 --> 00:17:42,200
+Acadia: Wow. LIGO is also sensitive
+enough to pick up things that aren't
+
+253
+00:17:42,240 --> 00:17:46,185
+gravitational waves. What is a glitch?
+
+254
+00:17:48,000 --> 00:17:51,800
+Dr. Zevin: So yeah, like you were saying,
+because of the sensitivity that we need to
+
+255
+00:17:51,840 --> 00:17:54,600
+make these detectors that
+can see things from space,
+
+256
+00:17:54,640 --> 00:17:57,960
+they're also susceptible to lots of noise.
+
+257
+00:17:58,000 --> 00:18:01,720
+And by noise we mean things that
+can be aspects of the instrument.
+
+258
+00:18:01,760 --> 00:18:05,160
+So, you know, a magnetic field that's
+coming out from one of the things in the
+
+259
+00:18:05,200 --> 00:18:08,520
+instrument causing some
+noise or environmental noise,
+
+260
+00:18:08,560 --> 00:18:12,920
+things like strong gusts of
+wind or cars driving nearby,
+
+261
+00:18:12,960 --> 00:18:15,640
+or even earthquakes on the
+other side of the world.
+
+262
+00:18:15,680 --> 00:18:18,920
+LIGO actually sees all
+of these things, too.
+
+263
+00:18:18,960 --> 00:18:24,600
+And, the ones that happen, that are
+transient, that happen randomly rather
+
+264
+00:18:24,640 --> 00:18:27,320
+than underlying noise that we
+know we have in the detector,
+
+265
+00:18:27,360 --> 00:18:29,555
+those are what we call glitches.
+
+266
+00:18:29,680 --> 00:18:34,680
+Understanding these glitches is really
+important because if we don't understand
+
+267
+00:18:34,720 --> 00:18:39,160
+the noise, we can't get rid of the noise,
+and it makes it much harder to see things
+
+268
+00:18:39,200 --> 00:18:42,360
+in the universe. Trying to understanding
+all the different kinds of glitches,
+
+269
+00:18:42,400 --> 00:18:46,040
+these noise artifacts that we have is
+pretty essential for us to be able to do
+
+270
+00:18:46,080 --> 00:18:48,405
+the science that we want to do.
+
+271
+00:18:49,520 --> 00:18:53,800
+Acadia: You helped start Gravity
+Spy as a graduate student.
+
+272
+00:18:53,840 --> 00:18:56,245
+Can you explain what it is?
+
+273
+00:18:56,720 --> 00:19:00,760
+Dr. Zevin: So Gravity Spy is a
+citizen science project, which means,
+
+274
+00:19:00,800 --> 00:19:05,400
+we're counting on volunteers from around
+the world to help us analyze data,
+
+275
+00:19:05,440 --> 00:19:08,600
+it's specifically looking at these
+glitches that I was talking about.
+
+276
+00:19:08,640 --> 00:19:13,720
+We get glitches in our LIGO detectors way
+more often than we get real astrophysical
+
+277
+00:19:13,760 --> 00:19:19,000
+signals, and characterizing and
+classifying these glitches is something
+
+278
+00:19:19,040 --> 00:19:23,480
+that is a difficult task for an individual
+researcher to do just because we have so
+
+279
+00:19:23,520 --> 00:19:27,480
+many of them. But we are able
+to project these glitches into,
+
+280
+00:19:27,520 --> 00:19:31,880
+an image that we can look at to see what
+this looks like in a map in time and
+
+281
+00:19:31,920 --> 00:19:37,080
+frequency. And, they could look like
+little teardrops or look like fish in some
+
+282
+00:19:37,120 --> 00:19:39,800
+cases, or look like wiggly lines.
+
+283
+00:19:39,840 --> 00:19:44,840
+So we have taken all of these glitches
+that we get within LIGO and given them to
+
+284
+00:19:44,880 --> 00:19:49,880
+the general public as a means to
+help better understand which ones are
+
+285
+00:19:49,920 --> 00:19:52,360
+important, which ones are
+affecting our detectors,
+
+286
+00:19:52,400 --> 00:19:57,320
+and possibly giving us the means to
+actually remove them from the instruments
+
+287
+00:19:57,360 --> 00:20:00,840
+themselves to better improve our
+sensitivity for the things that we really
+
+288
+00:20:00,880 --> 00:20:03,880
+want to see. So that's
+what Gravity Spy is.
+
+289
+00:20:03,920 --> 00:20:08,680
+It's this project that is taking, a lot of
+the data from LIGO and letting volunteers
+
+290
+00:20:08,720 --> 00:20:11,765
+from the general public
+help us understand it.
+
+291
+00:20:12,080 --> 00:20:16,440
+Acadia: Volunteers found glitch types
+the machine had never shown before,
+
+292
+00:20:16,480 --> 00:20:20,440
+like one thousand eighty Lines
+and fourteen hundred Ripples.
+
+293
+00:20:20,480 --> 00:20:25,850
+How does a person catch something a
+machine wasn't trained to look for?
+
+294
+00:20:26,080 --> 00:20:28,440
+Dr. Zevin: So as we'll talk
+about a little later, I think,
+
+295
+00:20:28,480 --> 00:20:31,400
+Gravity Spy does use AI techniques.
+
+296
+00:20:31,440 --> 00:20:36,680
+It uses, machine learning algorithms
+called neural networks to help it do a
+
+297
+00:20:36,720 --> 00:20:41,160
+very quick classification of all the
+glitches that are coming through it.
+
+298
+00:20:41,200 --> 00:20:47,045
+But machines are still not always
+the best at identifying new
+
+299
+00:20:47,200 --> 00:20:51,000
+types of objects or new types of
+glitches within the detectors,
+
+300
+00:20:51,040 --> 00:20:55,000
+whereas the human eye and the human
+intuition can be really good at seeing
+
+301
+00:20:55,040 --> 00:20:59,720
+these kind of pattern recognition
+or identifying anomalies,
+
+302
+00:20:59,760 --> 00:21:01,640
+that they're not used to seeing.
+
+303
+00:21:01,680 --> 00:21:07,160
+So volunteers have been really essential
+in helping to find new glitch types that
+
+304
+00:21:07,200 --> 00:21:10,840
+have appeared as the detectors have
+evolved and become more sensitive.
+
+305
+00:21:10,880 --> 00:21:14,015
+So it's really kind of a tandem of using
+
+306
+00:21:15,280 --> 00:21:19,800
+citizen science researchers as well as
+using machine learning and AI techniques
+
+307
+00:21:19,840 --> 00:21:25,320
+together that can help improve the, you
+know, the characterization of all of these
+
+308
+00:21:25,360 --> 00:21:27,160
+noise artifacts.
+
+309
+00:21:27,600 --> 00:21:32,360
+Acadia: Do you think algorithms or AI are
+getting better than people at catching the
+
+310
+00:21:32,400 --> 00:21:35,055
+unexpectedness in this data?
+
+311
+00:21:35,680 --> 00:21:38,520
+Dr. Zevin: I don't think that
+they're getting better than people,
+
+312
+00:21:38,560 --> 00:21:41,080
+they're getting better at different tasks.
+
+313
+00:21:41,120 --> 00:21:43,205
+So I still think there is,
+
+314
+00:21:45,280 --> 00:21:49,240
+a lot of room for both
+human classification and AI,
+
+315
+00:21:49,280 --> 00:21:52,895
+and they can work together
+in really magical ways.
+
+316
+00:21:53,120 --> 00:21:56,540
+But I think that AI has still,
+
+317
+00:21:58,480 --> 00:22:04,200
+able to really capture the human intuition
+and pattern recognition and anomaly
+
+318
+00:22:04,240 --> 00:22:07,400
+identification that human
+brains can right now.
+
+319
+00:22:07,440 --> 00:22:11,160
+So pairing them together is really the
+most powerful thing that we can do in
+
+320
+00:22:11,200 --> 00:22:16,660
+these kinds of projects because both
+have benefits that can help each other.
+
+321
+00:22:16,800 --> 00:22:20,520
+Acadia: Ten to twenty years
+from now, what, if anything,
+
+322
+00:22:20,560 --> 00:22:25,045
+will someone doing your job be
+doing differently because of AI?
+
+323
+00:22:26,240 --> 00:22:32,485
+Dr. Zevin: So, I mean, AI is something
+that is we've So we've been using AI,
+
+324
+00:22:33,200 --> 00:22:39,160
+in some capacity for a while in
+astrophysics, fifteen, twenty years maybe.
+
+325
+00:22:39,200 --> 00:22:42,600
+And AI has really become in
+the forefront of, you know,
+
+326
+00:22:42,640 --> 00:22:46,600
+the general public because of these
+things that we call large language models,
+
+327
+00:22:46,640 --> 00:22:51,480
+things like, ChatGPT and Gemini and
+Claude, which are helping our day-to-day
+
+328
+00:22:51,520 --> 00:22:53,560
+lives, become much more efficient.
+
+329
+00:22:53,600 --> 00:22:58,760
+And they also help with, making
+silly pictures and stuff like that.
+
+330
+00:22:58,800 --> 00:23:03,640
+So it's impossible to ignore AI as a tool.
+
+331
+00:23:03,680 --> 00:23:09,160
+And one of the things that AI can do
+to help us as researchers just in our
+
+332
+00:23:09,200 --> 00:23:13,000
+day-to-day lives,
+is helping with efficiency.
+
+333
+00:23:13,040 --> 00:23:17,720
+So one of the things that we do quite
+a bit in astrophysics is coding,
+
+334
+00:23:17,760 --> 00:23:22,440
+and because so much code is open
+source available to the public,
+
+335
+00:23:22,480 --> 00:23:26,280
+it can be adjusted by these
+large language model algorithms.
+
+336
+00:23:26,320 --> 00:23:31,080
+So the efficiency at which you
+can code, either, you know,
+
+337
+00:23:31,120 --> 00:23:36,840
+simulations or analyses has just
+skyrocketed because of the use of these AI
+
+338
+00:23:36,880 --> 00:23:42,520
+tools. But AI is also much broader than
+what we typically think about it as is
+
+339
+00:23:42,560 --> 00:23:43,720
+these large language models.
+
+340
+00:23:43,760 --> 00:23:47,920
+There are lots of different AI
+techniques that are essential for doing
+
+341
+00:23:47,960 --> 00:23:51,160
+identification, classification,
+characterization.
+
+342
+00:23:51,200 --> 00:23:56,120
+And with upcoming, observatories in
+astronomy, we're going to be getting so
+
+343
+00:23:56,160 --> 00:24:00,200
+much data that it would be impossible for
+humans themselves to look through all of
+
+344
+00:24:00,240 --> 00:24:06,440
+it. So using AI to help understand
+these large, expansive datasets of
+
+345
+00:24:06,480 --> 00:24:11,080
+tens of billions of galaxies
+and helping to identify the,
+
+346
+00:24:11,120 --> 00:24:15,320
+anomalies or the interesting things within
+these datasets is really going to be an
+
+347
+00:24:15,360 --> 00:24:19,955
+essential tool for us to be using
+to do astrophysics research.
+
+348
+00:24:21,440 --> 00:24:25,880
+Acadia: What is one concrete thing a
+student could do in the next year to move
+
+349
+00:24:25,920 --> 00:24:28,175
+towards this kind of work?
+
+350
+00:24:29,280 --> 00:24:33,480
+Dr. Zevin: So I think one thing
+that many people, including myself,
+
+351
+00:24:33,520 --> 00:24:38,440
+didn't realize before getting into, you
+know, being an astrophysicist is that a
+
+352
+00:24:38,480 --> 00:24:41,880
+lot of what you do is
+based in computers now.
+
+353
+00:24:41,920 --> 00:24:47,640
+So whether it's, you know, scheduling
+what a telescope is going to be looked at,
+
+354
+00:24:47,680 --> 00:24:50,520
+to taking the data that
+that telescope has received,
+
+355
+00:24:50,560 --> 00:24:56,760
+to doing the analysis of that data, to
+running simulations of galaxies merging,
+
+356
+00:24:56,800 --> 00:25:00,280
+this is all done through
+different coding mechanisms.
+
+357
+00:25:00,320 --> 00:25:06,760
+So you know, how to code and how to use
+these AI tools to help you code in a
+
+358
+00:25:06,800 --> 00:25:11,720
+more Efficient way, I think is really
+going to be essential for people that are
+
+359
+00:25:11,760 --> 00:25:15,150
+interested in going into
+the field moving forward.
+
+360
+00:25:15,840 --> 00:25:20,520
+Acadia: What is the biggest question in
+your field that no one can answer yet?
+
+361
+00:25:20,560 --> 00:25:23,845
+And is AI getting any closer to it?
+
+362
+00:25:24,080 --> 00:25:26,275
+Dr. Zevin: That's a good question.
+
+363
+00:25:30,880 --> 00:25:35,640
+There are, I, I'd say the biggest
+questions, so there are a few.
+
+364
+00:25:35,680 --> 00:25:37,960
+I mean, there are a lot of
+big questions in astronomy.
+
+365
+00:25:38,000 --> 00:25:43,000
+Some of the big ones that come to my
+mind are, is there life out there in the
+
+366
+00:25:43,040 --> 00:25:47,080
+universe? Is there intelligent
+life out there in the universe?
+
+367
+00:25:47,120 --> 00:25:49,320
+What happened before the Big Bang?
+
+368
+00:25:49,360 --> 00:25:52,840
+And what are all these kind of missing
+pieces of our universe that we don't
+
+369
+00:25:52,880 --> 00:25:55,160
+understand yet, like dark
+matter and dark energy?
+
+370
+00:25:55,200 --> 00:25:58,360
+These are all kind of essential
+questions about, you know,
+
+371
+00:25:58,400 --> 00:26:00,840
+answering some of the fundamental
+things that we think about as humans.
+
+372
+00:26:00,880 --> 00:26:04,280
+Like why are we here?
+Are we alone in the universe?
+
+373
+00:26:04,320 --> 00:26:09,780
+And as of right now, AI, like I was
+saying, can be used as a tool to help
+
+374
+00:26:09,820 --> 00:26:13,800
+better investigate these questions, but
+I don't think they're things that AI can
+
+375
+00:26:13,840 --> 00:26:18,760
+solve on its own. We really need the
+creativity of the human brain to be able
+
+376
+00:26:18,800 --> 00:26:21,880
+to start to probe these questions
+in more and more detail.
+
+377
+00:26:21,920 --> 00:26:26,520
+But what AI can do is it can take all this
+data that we're gaining from all of our,
+
+378
+00:26:26,560 --> 00:26:31,240
+observatories around the world and in
+space, help us process that data in a
+
+379
+00:26:31,280 --> 00:26:36,360
+more, in a way that might be more apparent
+what the answers to these questions.
+
+380
+00:26:36,400 --> 00:26:40,450
+Acadia: Are What a nice partnership.
+
+381
+00:26:40,640 --> 00:26:45,540
+What is something your work has required
+that most people would never guess?
+
+382
+00:26:46,960 --> 00:26:51,720
+Dr. Zevin: Ah, so being an
+astronomer at a planetarium,
+
+383
+00:26:51,760 --> 00:26:56,920
+one thing that I do quite a bit outside of
+my research is engaging with the public.
+
+384
+00:26:56,960 --> 00:27:02,840
+So, explaining hard science concepts,
+to people from all walks of life,
+
+385
+00:27:02,880 --> 00:27:07,960
+and doing a number of kind of partnerships
+and news interviews and things like that.
+
+386
+00:27:08,000 --> 00:27:13,710
+So some of the, you know, odd things
+I've done is work with, for example,
+
+387
+00:27:13,760 --> 00:27:18,040
+a chef at a Michelin-star restaurant
+to design a space-themed menu.
+
+388
+00:27:18,080 --> 00:27:21,000
+So I didn't think I would be
+doing these kinds of things.
+
+389
+00:27:21,040 --> 00:27:26,870
+But it's a lot of fun and, you know,
+upcoming I'm going to be working with a
+
+390
+00:27:26,960 --> 00:27:33,260
+Botanic Garden on helping to
+design a space-themed show so
+
+391
+00:27:34,240 --> 00:27:35,400
+collaborating with them then.
+
+392
+00:27:35,440 --> 00:27:37,800
+So there are a lot of fun things
+that I get dragged into that way.
+
+393
+00:27:37,840 --> 00:27:44,280
+As far as my research life goes,
+I think many people don't realize how much
+
+394
+00:27:44,320 --> 00:27:50,200
+coding and computing goes into what
+you do now, in most scientific fields.
+
+395
+00:27:50,240 --> 00:27:52,760
+So, I personally love doing that stuff.
+
+396
+00:27:52,800 --> 00:27:55,160
+It's like, fun problem solving.
+
+397
+00:27:55,200 --> 00:27:59,000
+But it's something that you should be, you
+know, aware of that you would need to have
+
+398
+00:27:59,040 --> 00:28:02,840
+some experience in outside of just kind
+of the math and the physics that goes into
+
+399
+00:28:02,880 --> 00:28:04,535
+astrophysics.
+
+400
+00:28:05,680 --> 00:28:08,760
+Acadia: Before you leave,
+are there any books, podcasts,
+
+401
+00:28:08,800 --> 00:28:13,160
+or other media you would recommend for a
+student who wants to learn more about this
+
+402
+00:28:13,200 --> 00:28:14,680
+field? Yeah.
+
+403
+00:28:14,720 --> 00:28:19,245
+Dr. Zevin: So there's a popular
+astronomy blog called Astrobites.
+
+404
+00:28:19,440 --> 00:28:22,885
+I used to write for it when I
+was a graduate student, but it,
+
+405
+00:28:23,920 --> 00:28:29,480
+every day takes a scientific research
+paper that was put out in astronomy and
+
+406
+00:28:29,520 --> 00:28:32,440
+distills it into a kind
+of more digestible level.
+
+407
+00:28:32,480 --> 00:28:36,040
+So it's a great way of, you know,
+outside of what's in the news,
+
+408
+00:28:36,080 --> 00:28:40,100
+hearing about some of the new discoveries
+that are happening in the field.
+
+409
+00:28:40,160 --> 00:28:45,400
+A book I recently read,
+which I really enjoyed, is,
+
+410
+00:28:45,440 --> 00:28:48,280
+"A Short History of Nearly
+Everything" by Bill Bryson.
+
+411
+00:28:48,320 --> 00:28:51,720
+It talks about some things that are
+astrophysics, but also things that are
+
+412
+00:28:51,760 --> 00:28:58,120
+related to evolution and, discoveries
+that we make about our own planet.
+
+413
+00:28:58,160 --> 00:29:03,000
+But I think, one of the nice things about
+it is it kind of tells the personal story
+
+414
+00:29:03,040 --> 00:29:04,600
+of how these discoveries are made.
+
+415
+00:29:04,640 --> 00:29:06,200
+These things aren't done in a vacuum.
+
+416
+00:29:06,240 --> 00:29:11,240
+Scientists are people, and learning
+about the kind of human side of how these
+
+417
+00:29:11,280 --> 00:29:15,320
+scientific discoveries are made,
+I think is, really interesting.
+
+418
+00:29:15,360 --> 00:29:18,440
+Acadia: Well, thank you so
+much for joining me today.
+
+419
+00:29:18,480 --> 00:29:19,960
+Dr. Zevin: Yeah, thanks for having me on.
+
+420
+00:29:20,000 --> 00:29:21,450
+This was fun.
+
+421
+00:29:25,840 --> 00:29:29,400
+Acadia: This has been Paths
+of Curiosity in an AI World,
+
+422
+00:29:29,440 --> 00:29:32,325
+exploring careers through the lens of AI.
+
+423
+00:29:32,720 --> 00:29:35,750
+Until then, stay curious.

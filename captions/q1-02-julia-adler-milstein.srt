@@ -1,0 +1,1367 @@
+1
+00:00:04,900 --> 00:00:09,860
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,900 --> 00:00:12,205
+careers through the lens of AI.
+
+3
+00:00:12,400 --> 00:00:17,360
+What if I told you that we're asking
+doctors to do something humans are
+
+4
+00:00:17,400 --> 00:00:23,860
+actually bad at? Dr. Julia Adler-Milstein
+studies how to build systems that catch
+
+5
+00:00:23,900 --> 00:00:27,360
+AI mistakes before people miss them.
+
+6
+00:00:27,400 --> 00:00:30,130
+Let's get curious.
+
+7
+00:00:34,400 --> 00:00:38,360
+Today we're continuing our AI
+and Healthcare mini-series,
+
+8
+00:00:38,400 --> 00:00:43,360
+and I'm excited to be joined
+by Dr. Julia Adler-Milstein.
+
+9
+00:00:43,400 --> 00:00:48,110
+Dr. Julia is the founding chief
+of the University of California,
+
+10
+00:00:48,150 --> 00:00:54,360
+San Francisco's Division of Clinical
+Informatics and Digital Transformation,
+
+11
+00:00:54,400 --> 00:00:57,360
+as well as a professor of medicine.
+
+12
+00:00:57,400 --> 00:01:02,860
+She's a national leader at the
+intersection of health policy and health
+
+13
+00:01:02,900 --> 00:01:08,860
+informatics with over 250 peer reviewed
+publications shaping federal and
+
+14
+00:01:08,900 --> 00:01:14,860
+state policy, especially
+around AI governance.
+
+15
+00:01:14,900 --> 00:01:20,610
+Her work is frequently cited by the
+New York Times, NPR and Politico,
+
+16
+00:01:20,650 --> 00:01:27,030
+and she was elected to the National
+Academy of Medicine in 2019 as one
+
+17
+00:01:27,070 --> 00:01:33,360
+of its youngest inductees. At UCSF,
+she's led major advances in
+
+18
+00:01:33,400 --> 00:01:39,630
+applied clinical informatics, securing
+more than $40 million in research funding,
+
+19
+00:01:39,900 --> 00:01:46,360
+launching new research centers,
+and partnering with UCSF Health to pioneer
+
+20
+00:01:46,400 --> 00:01:48,860
+approaches to AI monitoring.
+
+21
+00:01:48,900 --> 00:01:53,530
+Dr. Julia, thank you so
+much for joining us today.
+
+22
+00:01:53,570 --> 00:01:56,360
+Dr. Adler-Milstein:
+Thank you for having me.
+
+23
+00:01:56,400 --> 00:02:00,360
+Acadia: To start off, if your teenage
+self could shadow you for a week,
+
+24
+00:02:00,400 --> 00:02:04,860
+how would you explain what you do and
+what would surprise the most about your
+
+25
+00:02:04,900 --> 00:02:06,300
+day-to-day
+
+26
+00:02:07,900 --> 00:02:08,200
+work?
+
+27
+00:02:08,200 --> 00:02:09,530
+Dr. Adler-Milstein: Great question.
+
+28
+00:02:09,570 --> 00:02:15,460
+I mean, my teenage self definitely
+had no idea that my career
+
+29
+00:02:15,900 --> 00:02:19,860
+exists. Because I think it was,
+sort of, doctor, lawyer, those were the,
+
+30
+00:02:19,900 --> 00:02:22,110
+categories I thought of as a career.
+
+31
+00:02:22,150 --> 00:02:27,860
+And so, yeah, how I would describe
+it is that I get to do research.
+
+32
+00:02:27,900 --> 00:02:33,860
+Which is in and of itself, I think
+the best career because you get to,
+
+33
+00:02:33,900 --> 00:02:39,860
+ask big questions and then you have to
+figure out how to answer them using data.
+
+34
+00:02:39,900 --> 00:02:44,860
+And so it's fun because it's super
+creative and you always have to think
+
+35
+00:02:44,900 --> 00:02:49,860
+about what's coming next. And then at
+the same time you get to be really in the
+
+36
+00:02:49,900 --> 00:02:55,360
+weeds figuring out How do I answer this
+really hard question and where do I get to
+
+37
+00:02:55,400 --> 00:02:58,110
+collect data?
+Where does data already exist?
+
+38
+00:02:58,150 --> 00:03:02,030
+And so it's also for someone who,
+really loves math,
+
+39
+00:03:02,070 --> 00:03:05,360
+it's a great career because
+I get to use math every day,
+
+40
+00:03:05,400 --> 00:03:07,360
+but it's not just number crunching.
+
+41
+00:03:07,400 --> 00:03:10,110
+So that's why I feel like I love research.
+
+42
+00:03:10,150 --> 00:03:15,530
+And then for me, being able to do research
+in the world of healthcare technology,
+
+43
+00:03:15,570 --> 00:03:21,705
+is just endlessly fascinating because,
+healthcare is such a complex industry and
+
+44
+00:03:21,900 --> 00:03:26,360
+technology is so powerful. But when
+you put those two things together,
+
+45
+00:03:26,400 --> 00:03:28,360
+technology can do unexpected things.
+
+46
+00:03:28,400 --> 00:03:31,860
+So it's not always obvious the impact
+that technology has on healthcare.
+
+47
+00:03:31,900 --> 00:03:36,800
+And so for me, that's why it's been so
+fun to be a researcher in this particular
+
+48
+00:03:36,900 --> 00:03:37,360
+area.
+
+49
+00:03:37,400 --> 00:03:41,610
+Acadia: I know you mentioned, right at
+your younger age you would've had no idea
+
+50
+00:03:41,650 --> 00:03:47,110
+your career existed. What first drew
+you to health policy, technology,
+
+51
+00:03:47,150 --> 00:03:48,610
+and healthcare?
+
+52
+00:03:48,650 --> 00:03:51,610
+Dr. Adler-Milstein: I mean my career
+started in management consulting.
+
+53
+00:03:51,650 --> 00:03:55,110
+Again, partly because I just didn't
+really know what was out there.
+
+54
+00:03:55,150 --> 00:03:57,980
+I always sort of knew I was interested
+in healthcare and so I got to work with,
+
+55
+00:03:58,020 --> 00:04:01,860
+a lot of large healthcare clients and
+just understand who are the players in
+
+56
+00:04:01,900 --> 00:04:05,860
+healthcare, right? Who is CMS
+and who is UnitedHealthcare,
+
+57
+00:04:05,900 --> 00:04:08,530
+and what does it mean when we
+say a healthcare delivery system?
+
+58
+00:04:08,570 --> 00:04:12,610
+So I felt it was a really helpful way just
+to understand the players in healthcare
+
+59
+00:04:12,650 --> 00:04:17,860
+and also some of the complexity around how
+care is delivered and organized and paid
+
+60
+00:04:17,900 --> 00:04:22,110
+for. But I knew that like consulting was
+not going to be the career that I wanted.
+
+61
+00:04:22,150 --> 00:04:26,860
+And so from there I hopped to the provider
+side of things and went to work for a
+
+62
+00:04:26,900 --> 00:04:31,610
+large health system. And I really just got
+lucky that I ended up in a research group
+
+63
+00:04:31,650 --> 00:04:35,560
+and got exposed to research because I had
+no idea that I was interested in it and so
+
+64
+00:04:35,600 --> 00:04:38,980
+I was a research assistant as
+just an entry level, position.
+
+65
+00:04:39,020 --> 00:04:43,360
+But I was like, Oh, I really love
+research, and so that then was like, okay,
+
+66
+00:04:43,400 --> 00:04:47,360
+I love healthcare, I love technology,
+I love research, and then the pathway,
+
+67
+00:04:47,400 --> 00:04:48,610
+clearly opened up from there.
+
+68
+00:04:48,650 --> 00:04:52,030
+You go get a PhD, and get training
+and how to be a researcher.
+
+69
+00:04:52,070 --> 00:04:57,860
+But I did have to forge my own way in
+terms of studying my particular focus area
+
+70
+00:04:57,900 --> 00:05:00,860
+because at that point in time, there
+weren't programs that specialized in what
+
+71
+00:05:00,900 --> 00:05:05,110
+I was interested in. But again, in
+research there are ways to really pioneer
+
+72
+00:05:05,150 --> 00:05:09,860
+your own, pathway. And so I was
+lucky that I was able to do that.
+
+73
+00:05:09,900 --> 00:05:11,860
+Acadia: That's really inspiring!
+
+74
+00:05:11,900 --> 00:05:18,040
+Which parts of your training, do you
+think mattered more than you thought they
+
+75
+00:05:19,900 --> 00:05:20,860
+would?
+
+76
+00:05:20,900 --> 00:05:25,360
+Dr. Adler-Milstein: Yeah, I'd say probably
+the most important part was being a good
+
+77
+00:05:25,400 --> 00:05:29,860
+writer. I wouldn't have thought in a
+research career that your ability to write
+
+78
+00:05:29,900 --> 00:05:33,860
+clearly was so important, but,
+the ability to get grants,
+
+79
+00:05:33,900 --> 00:05:38,360
+is all about good writing and the ability
+to publish your papers in prestigious
+
+80
+00:05:38,400 --> 00:05:41,030
+venues similarly is
+all about good writing.
+
+81
+00:05:41,070 --> 00:05:45,860
+So I spent a lot of time in my doctoral
+program just learning how to be a good
+
+82
+00:05:45,900 --> 00:05:50,030
+writer, because that is, I think, the
+most essential but underappreciated skill,
+
+83
+00:05:50,070 --> 00:05:52,110
+in a research career.
+
+84
+00:05:52,150 --> 00:05:57,860
+Acadia: In previous podcasts you've talked
+about the limits of clinical vigilance.
+
+85
+00:05:57,900 --> 00:06:00,200
+What does that mean day to
+
+86
+00:06:01,400 --> 00:06:01,860
+day?
+
+87
+00:06:01,900 --> 00:06:04,110
+Dr. Adler-Milstein: Yeah,
+so that's an example of,
+
+88
+00:06:04,150 --> 00:06:09,860
+an emergent topic in my field that, we've
+been thinking about as something that
+
+89
+00:06:09,900 --> 00:06:11,860
+really is in need of research.
+
+90
+00:06:11,900 --> 00:06:17,530
+As clinicians increasingly use
+AI tools to support their work,
+
+91
+00:06:17,570 --> 00:06:19,980
+we know that these AI tools are imperfect.
+
+92
+00:06:20,020 --> 00:06:23,030
+And in the case of generative AI
+tools, they hallucinate, right?
+
+93
+00:06:23,070 --> 00:06:25,530
+They make things up that aren't truth.
+
+94
+00:06:25,570 --> 00:06:29,860
+What we expect is that our clinicians
+who are using these tools will be able to
+
+95
+00:06:29,900 --> 00:06:34,860
+identify when a hallucination has happened
+or when a tool is otherwise inaccurate or
+
+96
+00:06:34,900 --> 00:06:39,360
+imperfect. And that's actually something
+that's really hard for humans to do in
+
+97
+00:06:39,400 --> 00:06:43,860
+general, right? Is to look at something
+that's right most of the time and then
+
+98
+00:06:43,900 --> 00:06:46,360
+catch the few instances
+when it's not right.
+
+99
+00:06:46,400 --> 00:06:49,530
+And so I wrote that first
+piece as just a thought piece.
+
+100
+00:06:49,570 --> 00:06:53,190
+Are we setting our clinicians up for
+failure by basically expecting that
+
+101
+00:06:53,230 --> 00:06:55,110
+they'll be good at doing this?
+
+102
+00:06:55,150 --> 00:06:58,480
+But now have gone on to say
+how do we study this concept?
+
+103
+00:06:58,520 --> 00:07:01,860
+How do we measure whether a
+clinician is being vigilant?
+
+104
+00:07:01,900 --> 00:07:05,860
+How do we think about interventions that
+would help people be better at being
+
+105
+00:07:05,900 --> 00:07:08,860
+vigilant? Or should we just give
+up on this concept and just say,
+
+106
+00:07:08,900 --> 00:07:10,480
+this is not something a human can do.
+
+107
+00:07:10,520 --> 00:07:15,360
+And so we need to design other systems
+that will help catch when AI is making
+
+108
+00:07:15,400 --> 00:07:15,860
+mistakes.
+
+109
+00:07:15,900 --> 00:07:20,360
+Acadia: Could you give an example of what
+type of systems you would use to try to
+
+110
+00:07:20,400 --> 00:07:22,860
+catch these errors?
+
+111
+00:07:22,900 --> 00:07:25,190
+Dr. Adler-Milstein: Yeah, somewhat
+comically I think we are thinking about
+
+112
+00:07:25,230 --> 00:07:30,110
+how to use AI to catch
+another AI tool is error.
+
+113
+00:07:30,150 --> 00:07:34,360
+And so they're sort of models that are
+emerging referred to as like an LLM as a
+
+114
+00:07:34,400 --> 00:07:38,610
+judge or an LLM as a jury. So they can
+start to check each other's output.
+
+115
+00:07:38,650 --> 00:07:41,860
+That's like an example of a strategy
+that doesn't rely on human,.
+
+116
+00:07:41,900 --> 00:07:43,530
+But will still be error prone.
+
+117
+00:07:43,570 --> 00:07:48,360
+So it's not perfect. But again, neither
+are the humans in that case either.
+
+118
+00:07:48,400 --> 00:07:50,860
+Acadia: Yeah, it's an interesting thought.
+
+119
+00:07:50,900 --> 00:07:55,955
+Research and policy can sometimes
+sound abstract to students like me.
+
+120
+00:07:56,400 --> 00:08:02,860
+When have you seen your work
+change how doctors use AI or EHRs,
+
+121
+00:08:02,900 --> 00:08:04,210
+electronic health
+
+122
+00:08:05,400 --> 00:08:05,700
+records?
+
+123
+00:08:05,700 --> 00:08:11,360
+Dr. Adler-Milstein: I think in the policy
+world, we think about research having
+
+124
+00:08:11,400 --> 00:08:13,860
+impacts, on state or federal policymakers.
+
+125
+00:08:13,900 --> 00:08:19,360
+For. Some people who I think do policy
+research, their goal isn't really to
+
+126
+00:08:19,400 --> 00:08:21,360
+specifically shape policies.
+
+127
+00:08:21,400 --> 00:08:22,460
+Right?
+
+128
+00:08:23,400 --> 00:08:27,360
+Legislation. And then for other people, I
+think that really is the goal is for their
+
+129
+00:08:27,400 --> 00:08:31,030
+research to change the way
+that a policy is approached.
+
+130
+00:08:31,070 --> 00:08:34,530
+I've been a little bit more, I do,
+I'd say both kinds of research.
+
+131
+00:08:34,570 --> 00:08:37,860
+But for me, like the goal is not
+to change a doctor's behavior,
+
+132
+00:08:37,900 --> 00:08:40,860
+but is really to more
+change a policy decision.
+
+133
+00:08:40,900 --> 00:08:47,210
+Acadia: So then could you maybe give an
+example of one of the policies you helped
+
+134
+00:08:47,400 --> 00:08:47,700
+change?
+
+135
+00:08:47,700 --> 00:08:48,860
+Dr. Adler-Milstein: Yeah, absolutely.
+
+136
+00:08:48,900 --> 00:08:52,360
+So I do work not only in AI,
+but for most of my career,
+
+137
+00:08:52,400 --> 00:08:56,360
+a lot of my work has been around
+interoperability and how do we help health
+
+138
+00:08:56,400 --> 00:09:01,860
+data move, when and where it's needed to
+support patient care and other use cases.
+
+139
+00:09:01,900 --> 00:09:07,360
+The federal policy framework to promote
+that, at the start was pretty lightweight.
+
+140
+00:09:07,400 --> 00:09:11,360
+So some of the work that I did,
+was basically showing that there were like
+
+141
+00:09:11,400 --> 00:09:16,360
+economic incentives that were
+inhibiting this sharing of information,
+
+142
+00:09:16,400 --> 00:09:19,860
+particularly when two hospitals
+perceived each other as competitors.
+
+143
+00:09:19,900 --> 00:09:23,610
+They weren't that excited to share
+their data, with their competitor,
+
+144
+00:09:23,650 --> 00:09:28,360
+down the street. And so a lot of the work
+I did was showing that competition was a
+
+145
+00:09:28,400 --> 00:09:30,110
+barrier to this data sharing.
+
+146
+00:09:30,150 --> 00:09:33,110
+And then, I won't say that
+was the exclusive driver,
+
+147
+00:09:33,150 --> 00:09:38,360
+but there was a piece of legislation, that
+then came after that body of work that
+
+148
+00:09:38,400 --> 00:09:42,860
+basically, started to create penalties for
+health systems and EHR vendors that were
+
+149
+00:09:42,900 --> 00:09:47,110
+shown to basically be engaging in
+what was called information blocking,
+
+150
+00:09:47,150 --> 00:09:50,360
+like not sharing information
+when they otherwise could.
+
+151
+00:09:50,400 --> 00:09:54,360
+So that's an example of where I used data
+to show that there was a problem and then
+
+152
+00:09:54,400 --> 00:09:58,860
+there was a policy response that
+came about as a result of that.
+
+153
+00:09:58,900 --> 00:10:04,860
+Acadia: We hope that AI will ease burnout,
+but sometimes it accidentally does the
+
+154
+00:10:04,900 --> 00:10:09,610
+opposite. Where do you see AI helping
+clinicians and where do you think it might
+
+155
+00:10:09,650 --> 00:10:10,960
+make things
+
+156
+00:10:12,400 --> 00:10:12,860
+harder?
+
+157
+00:10:12,900 --> 00:10:14,360
+Dr. Adler-Milstein: Yeah,
+that's a great question.
+
+158
+00:10:14,400 --> 00:10:19,860
+I think what we're seeing with a lot of
+the first wave of AI tools that are being,
+
+159
+00:10:19,900 --> 00:10:23,360
+widely adopted, they're really
+focused on burden reduction.
+
+160
+00:10:23,400 --> 00:10:28,610
+And in particular, you know, we ask
+clinicians to do a lot of cognitive work,
+
+161
+00:10:28,650 --> 00:10:34,360
+like taking in information, remembering
+it, synthesizing it, summarizing it.
+
+162
+00:10:34,400 --> 00:10:38,860
+So I think the first wave of tools is
+really relieving a lot of the cognitive
+
+163
+00:10:38,900 --> 00:10:41,110
+burden associated with clinical work.
+
+164
+00:10:41,150 --> 00:10:45,610
+I think a lot of the studies that have
+come out, have shown that AI scribe tools,
+
+165
+00:10:45,650 --> 00:10:48,360
+for example, they don't
+save a huge amount of time,
+
+166
+00:10:48,400 --> 00:10:52,610
+but clinicians report that they
+really decrease cognitive burden.
+
+167
+00:10:52,650 --> 00:10:55,630
+And so I think that's a real benefit.
+
+168
+00:10:55,900 --> 00:11:00,360
+But where I think, you know, the flip
+side of that is that AI is also going to
+
+169
+00:11:00,400 --> 00:11:04,860
+produce a lot of new information that
+clinicians may need to factor into
+
+170
+00:11:04,900 --> 00:11:09,030
+decision making. So on the one hand, I
+think we'll have tools that reduce burden,
+
+171
+00:11:09,070 --> 00:11:12,360
+but I think AI could also then
+increase that cognitive burden.
+
+172
+00:11:12,400 --> 00:11:17,530
+As there's more and more predictions that
+a clinician has to look at that are coming
+
+173
+00:11:17,570 --> 00:11:21,190
+from an AI tool to say, Oh, your patient
+might be at risk of A or B or C. And then
+
+174
+00:11:21,230 --> 00:11:24,860
+they'll have to look at that output and
+try to figure out how that should factor
+
+175
+00:11:24,900 --> 00:11:30,860
+into their decision making. So I feel like
+sort of anything that adds information
+
+176
+00:11:30,900 --> 00:11:34,860
+could add burden, and anything that
+takes away the need to understand,
+
+177
+00:11:34,900 --> 00:11:39,530
+make sense of, and process and write
+down information will reduce burden.
+
+178
+00:11:39,570 --> 00:11:42,120
+AI I think is acting on both sides of that
+
+179
+00:11:46,900 --> 00:11:47,360
+equation.
+
+180
+00:11:47,400 --> 00:11:52,860
+Acadia: What kind of new roles or
+responsibilities are you seeing emerge now
+
+181
+00:11:52,900 --> 00:11:55,450
+that AI is part of
+
+182
+00:11:57,400 --> 00:11:58,360
+healthcare? Yeah.
+
+183
+00:11:58,400 --> 00:12:02,360
+Dr. Adler-Milstein: I definitely
+think that AI has, created,
+
+184
+00:12:02,400 --> 00:12:08,700
+a need for what we usually call AI
+governance, which is the oversight of
+
+185
+00:12:08,900 --> 00:12:15,360
+tools, AI tools. And some of that is
+deciding, what are the tools that any
+
+186
+00:12:15,400 --> 00:12:19,030
+given health system needs? What are
+the problems they're trying to solve,
+
+187
+00:12:19,070 --> 00:12:23,610
+and how do we find the right AI
+strategies to address those problems?
+
+188
+00:12:23,650 --> 00:12:25,860
+So that's a strategic piece of it.
+
+189
+00:12:25,900 --> 00:12:30,030
+And then there's the oversight piece,
+which is how do we ensure.
+
+190
+00:12:30,070 --> 00:12:32,360
+That this tool is safe and effective.
+
+191
+00:12:32,400 --> 00:12:37,860
+And so we're seeing, I think, a whole set
+of new roles around AI governance that are
+
+192
+00:12:37,900 --> 00:12:42,215
+doing that work that's again,
+both strategic and oversight
+
+193
+00:12:48,400 --> 00:12:48,860
+work.
+
+194
+00:12:48,900 --> 00:12:52,860
+Acadia: What advice would you
+give a student who loves data,
+
+195
+00:12:52,900 --> 00:12:58,610
+cares about patients, and is considering
+a research or policy path outside
+
+196
+00:12:58,650 --> 00:12:59,880
+clinical
+
+197
+00:13:02,400 --> 00:13:02,700
+practice?
+
+198
+00:13:02,700 --> 00:13:06,030
+Dr. Adler-Milstein: There are so many
+different kinds of opportunities,
+
+199
+00:13:06,070 --> 00:13:08,530
+at the intersection you just described.
+
+200
+00:13:08,570 --> 00:13:14,690
+And so I think, the advice is really
+figuring out what part of that world you
+
+201
+00:13:14,730 --> 00:13:18,860
+are passionate about.
+Not everyone loves to do research.
+
+202
+00:13:18,900 --> 00:13:23,360
+It's a lot of work to, apply for grants
+and, collect the data and write the
+
+203
+00:13:23,400 --> 00:13:27,360
+papers. And so, I really only recommend,
+investing in a research career if you
+
+204
+00:13:27,400 --> 00:13:29,030
+really think that you
+want to do the research.
+
+205
+00:13:29,070 --> 00:13:34,110
+But a lot of people are interested in
+adjacent, areas and so going to work for,
+
+206
+00:13:34,150 --> 00:13:38,530
+think tanks. I mean, even going to
+work for, state or federal government.
+
+207
+00:13:38,570 --> 00:13:43,860
+There are so many ways to be involved or,
+close to this work and world.
+
+208
+00:13:43,900 --> 00:13:48,360
+Health systems themselves, have policy,
+shops within them where you get to think
+
+209
+00:13:48,400 --> 00:13:50,110
+specifically about healthcare policy.
+
+210
+00:13:50,150 --> 00:13:54,360
+I think it's really about figuring out
+the skill sets and topics that you're
+
+211
+00:13:54,400 --> 00:13:58,860
+interested in and then, finding the match,
+to the types of job opportunities that
+
+212
+00:13:58,900 --> 00:14:02,610
+exist for that. But again, a lot of them
+I think are not obvious from the outside
+
+213
+00:14:02,650 --> 00:14:05,860
+that they exist. That's where
+I find talking to people,
+
+214
+00:14:05,900 --> 00:14:08,690
+informational interviews, like
+snowballing, where you talk to one person
+
+215
+00:14:08,730 --> 00:14:11,360
+who recommends the next two
+or three people to talk to.
+
+216
+00:14:11,400 --> 00:14:14,860
+I think I was always intrigued,
+if I didn't do my current job,
+
+217
+00:14:14,900 --> 00:14:18,030
+I might be really interested in working at
+a foundation that's trying to think about
+
+218
+00:14:18,070 --> 00:14:22,860
+how do you use philanthropic
+support to have change and impact.
+
+219
+00:14:22,900 --> 00:14:26,610
+Again, lots of different ways I think to
+either do the research or be in the world
+
+220
+00:14:26,650 --> 00:14:28,205
+of research and
+
+221
+00:14:29,400 --> 00:14:29,860
+policy.
+
+222
+00:14:29,900 --> 00:14:32,360
+Acadia: That's very insightful.
+
+223
+00:14:32,400 --> 00:14:38,215
+Sometimes it's hard to get the
+exposure to these different
+
+224
+00:14:39,400 --> 00:14:44,360
+careers. Is there anything we haven't
+talked about today that you think students
+
+225
+00:14:44,400 --> 00:14:48,710
+exploring, AI, healthcare
+or policy should really
+
+226
+00:14:49,900 --> 00:14:50,360
+hear?
+
+227
+00:14:50,400 --> 00:14:54,860
+Dr. Adler-Milstein: Yeah, I think what
+I've found is there are people who are
+
+228
+00:14:54,900 --> 00:14:58,110
+technology people. They're excited
+about the technology part of it, right?
+
+229
+00:14:58,150 --> 00:15:01,860
+And those people tend to be more excited
+about building the technology and
+
+230
+00:15:01,900 --> 00:15:04,360
+developing it,
+and that's where they're drawn.
+
+231
+00:15:04,400 --> 00:15:07,860
+And then there are people who I think
+are more interested in the humans,
+
+232
+00:15:07,900 --> 00:15:11,860
+for lack of a better word, the human side
+of things and are more interested in the
+
+233
+00:15:11,900 --> 00:15:16,860
+social science, the behavior and how the
+healthcare system is organized and what
+
+234
+00:15:16,900 --> 00:15:20,610
+levers do you use to change,
+behavior in a complex system.
+
+235
+00:15:20,650 --> 00:15:24,610
+So I think first and foremost is thinking
+about where you fall on that spectrum.
+
+236
+00:15:24,650 --> 00:15:27,610
+Are you someone who wants to
+build technologies and then,
+
+237
+00:15:27,650 --> 00:15:32,610
+as you try to get those technologies into
+the real world is when you start having to
+
+238
+00:15:32,650 --> 00:15:34,610
+encounter the messiness of
+how are things paid for?
+
+239
+00:15:34,650 --> 00:15:37,030
+And how do sell a technology
+to a health system.
+
+240
+00:15:37,070 --> 00:15:39,360
+So you decide how far
+in it you want to go.
+
+241
+00:15:39,400 --> 00:15:42,860
+And then there are people like me
+who are very technologically inept,
+
+242
+00:15:42,900 --> 00:15:46,110
+largely I couldn't program.
+I don't build AI tools,
+
+243
+00:15:46,150 --> 00:15:49,610
+but I'm fundamentally interested in this
+question of how will AI tools change the
+
+244
+00:15:49,650 --> 00:15:51,110
+way that humans do their work?
+
+245
+00:15:51,150 --> 00:15:55,690
+And that's again, just a totally different
+set of interests and skills and so even
+
+246
+00:15:55,730 --> 00:15:59,110
+though it all sounds like one thing,
+I actually think it's quite different.
+
+247
+00:15:59,150 --> 00:16:01,360
+There's space for everyone,
+to do their work.
+
+248
+00:16:01,400 --> 00:16:04,860
+But that I found is a fundamental
+difference in the way you will find your
+
+249
+00:16:04,900 --> 00:16:08,790
+place in this world based on
+which of those two camps you fall
+
+250
+00:16:11,400 --> 00:16:11,700
+in.
+
+251
+00:16:11,700 --> 00:16:15,610
+Acadia: One last question before
+we wrap this whole podcast up.
+
+252
+00:16:15,650 --> 00:16:22,030
+Over the next few years versus the
+next decade, how do you think AI
+
+253
+00:16:22,070 --> 00:16:23,290
+will change
+
+254
+00:16:25,900 --> 00:16:26,200
+healthcare?
+
+255
+00:16:26,200 --> 00:16:29,360
+Dr. Adler-Milstein: It's a great question
+and I think it's the big question.
+
+256
+00:16:29,400 --> 00:16:33,360
+I certainly don't feel like
+I know the answer to it.
+
+257
+00:16:33,400 --> 00:16:39,360
+The biggest way that I think about where
+AI could be transformative is who is
+
+258
+00:16:39,400 --> 00:16:42,360
+the gatekeeper of big decisions?
+
+259
+00:16:42,400 --> 00:16:45,530
+And by a large today,
+it is still humans, right?
+
+260
+00:16:45,570 --> 00:16:48,360
+That are the gatekeepers of big decisions.
+
+261
+00:16:48,400 --> 00:16:53,030
+AI is enabling them to do their job with
+more information or more efficiently.
+
+262
+00:16:53,070 --> 00:16:57,860
+But I think the question is, are we going
+to get to a point where AI is more the
+
+263
+00:16:57,900 --> 00:17:03,360
+decision maker and the humans are flipped,
+in terms of their role of more oversight
+
+264
+00:17:03,400 --> 00:17:07,860
+and approval. But that the thinking and
+decision making work really sits with AI.
+
+265
+00:17:07,900 --> 00:17:13,110
+Will AI learn how to run a health system
+and will it start to think about things
+
+266
+00:17:13,150 --> 00:17:18,110
+that are At much bigger units of scale
+than the tools that we're working with
+
+267
+00:17:18,150 --> 00:17:22,110
+right now that are largely
+focused on pretty narrow problems.
+
+268
+00:17:22,150 --> 00:17:26,860
+And so as I look around and think about
+how quickly will we move to a very
+
+269
+00:17:26,900 --> 00:17:32,360
+different future. That's what I look at
+is to what unit of problem is AI being
+
+270
+00:17:32,400 --> 00:17:35,860
+applied and who is the decision
+maker around those questions.
+
+271
+00:17:35,900 --> 00:17:39,610
+So I think in healthcare for good reason,
+we're conservative and slow moving.
+
+272
+00:17:39,650 --> 00:17:44,360
+I think it'll be a while before AI runs a
+health system, but that's transformative.
+
+273
+00:17:44,400 --> 00:17:48,460
+And if and when that day comes, that's
+when we will know the future has really
+
+274
+00:17:49,400 --> 00:17:49,860
+arrived.
+
+275
+00:17:49,900 --> 00:17:52,860
+Acadia: Yeah, it will be slow
+due to all the regulations,
+
+276
+00:17:52,900 --> 00:17:56,360
+but it is a fascinating idea.
+
+277
+00:17:56,400 --> 00:18:01,610
+Well, Dr. Julia, it has been
+wonderful having you with us.
+
+278
+00:18:01,650 --> 00:18:05,860
+Thank you so much for sharing
+your time and insights today.
+
+279
+00:18:05,900 --> 00:18:11,360
+You remind us that progress in AI
+and healthcare isn't just about new
+
+280
+00:18:11,400 --> 00:18:16,860
+technology, but about asking better
+questions, designing systems that actually
+
+281
+00:18:16,900 --> 00:18:19,950
+work and keeping people at the center of
+
+282
+00:18:21,900 --> 00:18:26,790
+innovation. And for our listeners,
+if today's conversation sparked your
+
+283
+00:18:26,900 --> 00:18:32,690
+curiosity, explore our and Healthcare
+Future Jobs map and other resources in the
+
+284
+00:18:32,730 --> 00:18:38,360
+show notes. This has been Paths of
+Curiosity in an AI World exploring
+
+285
+00:18:38,400 --> 00:18:41,705
+tomorrow's careers through the lens of AI.
+
+286
+00:18:41,900 --> 00:18:47,360
+Join us next time as we continue
+mapping the future one field at a time.
+
+287
+00:18:47,400 --> 00:18:50,330
+Until then, stay curious.

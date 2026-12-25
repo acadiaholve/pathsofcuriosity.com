@@ -1,0 +1,1738 @@
+1
+00:00:04,340 --> 00:00:09,640
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,680 --> 00:00:12,165
+careers through the lens of AI.
+
+3
+00:00:13,200 --> 00:00:16,680
+Technology is never the final solution.
+
+4
+00:00:16,720 --> 00:00:22,520
+It makes already positive situations
+better, while also making broken systems
+
+5
+00:00:22,560 --> 00:00:28,520
+even worse. Dr. Kentaro Toyama
+spent a decade at Microsoft
+
+6
+00:00:28,560 --> 00:00:34,600
+learning that the hard way, and he says
+AI is about to prove it all over again.
+
+7
+00:00:34,640 --> 00:00:36,665
+Let's get curious
+
+8
+00:00:42,400 --> 00:00:48,680
+Kentaro Toyama is the W.K. Kellogg
+Professor of Community Information at the
+
+9
+00:00:48,720 --> 00:00:53,880
+University of Michigan School of
+Information and a fellow of the Dalai Lama
+
+10
+00:00:53,920 --> 00:00:57,690
+Center for Ethics and
+Transformative Values at MIT.
+
+11
+00:00:58,720 --> 00:01:04,680
+He is the author of Geek Heresy: Rescuing
+Social Change from the Cult of Technology.
+
+12
+00:01:04,720 --> 00:01:10,360
+He co-founded Microsoft Research India,
+where he built and led the Technology for
+
+13
+00:01:10,400 --> 00:01:14,760
+Emerging Markets group, connecting
+research across rural and urban
+
+14
+00:01:14,800 --> 00:01:17,800
+communities in the developing world.
+
+15
+00:01:17,840 --> 00:01:23,480
+Before that, he researched computer vision
+and multimedia at Microsoft Research in
+
+16
+00:01:23,520 --> 00:01:29,640
+Redmond and Cambridge. He also taught
+mathematics at Ashesi University in
+
+17
+00:01:29,680 --> 00:01:32,805
+Ghana, was inducted into the ACM
+
+18
+00:01:34,110 --> 00:01:40,520
+SIGCHI Academy in 2025,
+and won an SIGCHI Societal
+
+19
+00:01:40,560 --> 00:01:45,640
+Impact Award the same year. He holds
+a Bachelor of Science in Physics from
+
+20
+00:01:45,680 --> 00:01:49,535
+Harvard and a PhD in
+Computer Science from Yale.
+
+21
+00:01:49,680 --> 00:01:52,495
+Thank you so much for joining us today
+
+22
+00:01:56,000 --> 00:02:00,280
+You spent years at Microsoft building
+technology meant to help some of the
+
+23
+00:02:00,320 --> 00:02:05,000
+world's most under-deserved communities,
+and you ended up writing a book called
+
+24
+00:02:05,040 --> 00:02:09,960
+Geek Heresy. What did you find that
+made you question everything you've been
+
+25
+00:02:10,000 --> 00:02:11,630
+working towards?
+
+26
+00:02:12,960 --> 00:02:16,520
+Dr. Toyama: Well, I'll tell you about
+one technology project that we tried.
+
+27
+00:02:16,560 --> 00:02:22,600
+We'd go to rural government schools in
+India and find that a few had computers,
+
+28
+00:02:22,640 --> 00:02:24,600
+but, they would only
+have a handful of them.
+
+29
+00:02:24,640 --> 00:02:27,960
+And so when a class of, say,
+30 students visited a computer lab,
+
+30
+00:02:28,000 --> 00:02:31,400
+anywhere from five to ten students
+would crowd around a single computer.
+
+31
+00:02:31,440 --> 00:02:33,960
+And of course, not all of them
+would be able to interact.
+
+32
+00:02:34,000 --> 00:02:36,600
+In fact, usually one dominant
+child would take over,
+
+33
+00:02:36,640 --> 00:02:39,400
+and everybody else would
+just be, looking on.
+
+34
+00:02:39,440 --> 00:02:43,720
+So we thought of a very simple solution to
+this, which was to plug in as many mice as
+
+35
+00:02:43,760 --> 00:02:47,640
+there were children, and then rewrite
+software so that there were multiple
+
+36
+00:02:47,680 --> 00:02:50,680
+differently colored cursors on the
+screen, and you could, you know,
+
+37
+00:02:50,720 --> 00:02:52,120
+design educational games for that.
+
+38
+00:02:52,160 --> 00:02:56,040
+And we found, in tests that for
+some kinds of learning tests,
+
+39
+00:02:56,080 --> 00:02:59,160
+you could have as many as
+five children, at a single PC,
+
+40
+00:02:59,200 --> 00:03:02,680
+and they could learn as much as if they
+had the whole computer to themselves.
+
+41
+00:03:02,720 --> 00:03:04,200
+So that was a great research project.
+
+42
+00:03:04,240 --> 00:03:08,280
+But then when, as soon as we tried
+to take this idea to other schools,
+
+43
+00:03:08,320 --> 00:03:11,560
+we kept running into a range of
+challenges that had nothing to do with the
+
+44
+00:03:11,600 --> 00:03:15,560
+technology. Some headmasters would keep
+their PCs locked up in a closet 'because
+
+45
+00:03:15,600 --> 00:03:17,320
+they were afraid they would break.
+
+46
+00:03:17,360 --> 00:03:20,760
+Some teachers, didn't want to teach
+anything with computers 'because they were
+
+47
+00:03:20,800 --> 00:03:23,160
+themselves insecure in
+their own understanding.
+
+48
+00:03:23,200 --> 00:03:26,600
+And most schools didn't have
+anything like IT support, it was,
+
+49
+00:03:26,640 --> 00:03:31,000
+unreliable as to whether,
+the PCs were for children.
+
+50
+00:03:31,040 --> 00:03:34,600
+So I saw this over and over again,
+not just in that project,
+
+51
+00:03:34,640 --> 00:03:40,440
+but in other contexts where research ideas
+with new technologies worked in the lab or
+
+52
+00:03:40,480 --> 00:03:45,225
+in a controlled setting, but not
+when we took them to other places.
+
+53
+00:03:45,280 --> 00:03:51,240
+And so over time, I basically came to
+the conclusion that technology by itself
+
+54
+00:03:51,280 --> 00:03:53,705
+doesn't make things better.
+
+55
+00:03:56,880 --> 00:04:01,055
+Acadia: How would you describe what
+you do today to your student self?
+
+56
+00:04:01,200 --> 00:04:03,960
+Dr. Toyama: I mean, For as
+long as I've been conscious,
+
+57
+00:04:04,000 --> 00:04:06,680
+I've thought that I wanted
+to be a research scientist,
+
+58
+00:04:06,720 --> 00:04:11,480
+so I think I would tell my younger self
+that I have successfully been able to do
+
+59
+00:04:11,520 --> 00:04:15,880
+that.yeah, these days, I study digital
+technology's impact on society,
+
+60
+00:04:15,920 --> 00:04:19,560
+especially on marginalized communities,
+and also how those communities use
+
+61
+00:04:19,600 --> 00:04:21,560
+technology for their own purposes.
+
+62
+00:04:21,600 --> 00:04:24,680
+I think my younger self
+started off as a technologist.
+
+63
+00:04:24,720 --> 00:04:29,640
+I used to do research and developing
+artificial intelligence and other digital
+
+64
+00:04:29,680 --> 00:04:33,320
+technologies. Probably my younger self
+would find it interesting that I made a
+
+65
+00:04:33,360 --> 00:04:34,420
+shift.
+
+66
+00:04:35,520 --> 00:04:40,520
+Acadia: You started as a physicist at
+Harvard, got a PhD in computer science
+
+67
+00:04:40,560 --> 00:04:46,040
+from Yale, went to Microsoft,
+and co-founded a research lab in India.
+
+68
+00:04:46,080 --> 00:04:51,480
+After decades building technology for
+humanitarian causes across that impressive
+
+69
+00:04:51,520 --> 00:04:57,160
+trajectory, you concluded that no
+technology could cause a social change on
+
+70
+00:04:57,200 --> 00:05:02,600
+its own. Looking back at that path, was
+there a specific moment or project where
+
+71
+00:05:02,640 --> 00:05:04,655
+you realized that?
+
+72
+00:05:04,960 --> 00:05:07,000
+Dr. Toyama: Yeah, I wouldn't
+say there was a specific moment,
+
+73
+00:05:07,040 --> 00:05:10,490
+but certainly there was a
+period of my life, when I was,
+
+74
+00:05:10,560 --> 00:05:15,240
+at this research lab in India that
+I helped found for, Microsoft,
+
+75
+00:05:15,280 --> 00:05:20,280
+where I was engaged in over 50
+different research projects,
+
+76
+00:05:20,320 --> 00:05:23,160
+just like the multiple mice
+project I talked about earlier,
+
+77
+00:05:23,200 --> 00:05:27,960
+but in different contexts for healthcare,
+for governance, for, financial,
+
+78
+00:05:28,000 --> 00:05:34,360
+purposes and so on. And, overall,
+over time, what I kept finding
+
+79
+00:05:34,400 --> 00:05:38,440
+was that, we could do research with
+new technologies that we designed for,
+
+80
+00:05:38,480 --> 00:05:41,400
+ourselves, for the purpose that
+we thought it would be good for.
+
+81
+00:05:41,440 --> 00:05:44,040
+And again, they would work
+in a controlled setting,
+
+82
+00:05:44,080 --> 00:05:46,440
+but when we took them to the
+real world, there were many,
+
+83
+00:05:46,480 --> 00:05:51,400
+many other challenges that often
+didn't even let the technology be used.
+
+84
+00:05:51,440 --> 00:05:54,920
+And even if the technology actually
+got to the point of being used,
+
+85
+00:05:54,960 --> 00:05:56,840
+there were other kinds of issues.
+
+86
+00:05:56,880 --> 00:05:59,560
+And after a few years of doing
+these kinds of, projects,
+
+87
+00:05:59,600 --> 00:06:03,400
+I looked back and the conclusion
+I came to was that in the end,
+
+88
+00:06:03,440 --> 00:06:08,760
+what technology does primarily is
+not necessarily to improve things,
+
+89
+00:06:08,800 --> 00:06:12,760
+but to amplify whatever underlying
+human forces there already are.
+
+90
+00:06:12,800 --> 00:06:16,840
+And so what that means is if the human
+forces are well-intentioned and capable,
+
+91
+00:06:16,880 --> 00:06:19,480
+that's great. Technology
+makes things better.
+
+92
+00:06:19,520 --> 00:06:22,200
+But in so many of the challenges
+that we were trying to address,
+
+93
+00:06:22,240 --> 00:06:28,040
+the underlying human forces were,
+indifferent or dysfunctional or sometimes
+
+94
+00:06:28,080 --> 00:06:33,320
+outright corrupt. And in those situations,
+even the best design technology doesn't,
+
+95
+00:06:33,360 --> 00:06:35,790
+fix the problem.
+
+96
+00:06:36,720 --> 00:06:40,120
+Acadia: So you talk about
+the law of amplification,
+
+97
+00:06:40,160 --> 00:06:45,160
+the idea that technology amplifies
+whatever human factors are already in
+
+98
+00:06:45,200 --> 00:06:51,160
+place. Could you give us one example
+where it played out in a way you didn't
+
+99
+00:06:51,200 --> 00:06:52,345
+expect?
+
+100
+00:06:53,840 --> 00:06:54,600
+Yeah.
+
+101
+00:06:54,640 --> 00:06:59,480
+Dr. Toyama: So, you know, again, I think
+the multiple mice example is one where,
+
+102
+00:06:59,520 --> 00:07:04,840
+we had a good technology, but the
+technology amplifies the underlying
+
+103
+00:07:04,880 --> 00:07:09,320
+pedagogical and organizational capacity
+of a school or a teacher, right?
+
+104
+00:07:09,360 --> 00:07:14,200
+So if those capacities aren't in place,
+the technology doesn't do too much.
+
+105
+00:07:14,240 --> 00:07:19,480
+An example that I see every day in the way
+that people use, let's say social media,
+
+106
+00:07:19,520 --> 00:07:23,640
+is that on the one hand it amplifies the
+positive things that people want to do,
+
+107
+00:07:23,680 --> 00:07:28,200
+connecting with their families, trying to
+organize for a cause that they believe in
+
+108
+00:07:28,240 --> 00:07:33,480
+and things like that, but it also
+amplifies the negative side of, people.
+
+109
+00:07:33,520 --> 00:07:38,120
+So you get online trolls who anonymously
+say terrible things to other people.
+
+110
+00:07:38,160 --> 00:07:43,320
+It spreads misinformation, because we, our
+collective ability to distinguish between
+
+111
+00:07:43,360 --> 00:07:46,840
+good and bad information might
+not be, up to par and so on.
+
+112
+00:07:46,880 --> 00:07:53,240
+And so all of these are examples where the
+technology amplifies the underlying human,
+
+113
+00:07:53,280 --> 00:07:57,075
+element, whether the human
+element is positive or negative.
+
+114
+00:07:57,840 --> 00:08:02,440
+Acadia: If the law of amplification
+is right, it cuts through a lot of the
+
+115
+00:08:02,480 --> 00:08:09,000
+utopian promises we've been hearing about
+AI in education, healthcare, and hiring.
+
+116
+00:08:09,040 --> 00:08:13,480
+For our listeners who are actively
+being sorted by these systems right now,
+
+117
+00:08:13,520 --> 00:08:19,000
+whether in college admissions, automated
+resume screening, or financial aid,
+
+118
+00:08:19,040 --> 00:08:24,175
+what determines whether that
+amplification helps them or hurts them?
+
+119
+00:08:25,280 --> 00:08:25,880
+Right.
+
+120
+00:08:25,920 --> 00:08:29,240
+Dr. Toyama: So, what the law of
+amplification says is that you have to
+
+121
+00:08:29,280 --> 00:08:34,680
+look at who has power over a
+technology to see, what gets amplified.
+
+122
+00:08:34,720 --> 00:08:39,365
+And with AI, at least for now,
+it's very clear that it is,
+
+123
+00:08:39,440 --> 00:08:43,960
+a handful of people and companies
+that have the ability to create it,
+
+124
+00:08:44,000 --> 00:08:47,800
+and then of course,
+the organizations that ultimately,
+
+125
+00:08:47,840 --> 00:08:51,640
+purchase the use of AI
+and how it will be used.
+
+126
+00:08:51,680 --> 00:08:56,520
+And unfortunately, those, the people who
+are trying to build out AI right now don't
+
+127
+00:08:56,560 --> 00:09:00,440
+seem to be leaving a great impression,
+at least not on me and a whole,
+
+128
+00:09:00,480 --> 00:09:04,440
+host of other people. It's people like
+Sam Altman or Elon Musk and companies like
+
+129
+00:09:04,480 --> 00:09:09,880
+Meta or Anthropic. They all claim that
+their goal is to help AI benefit the world
+
+130
+00:09:09,920 --> 00:09:14,440
+or be good for humanity. But meanwhile,
+they support legislation that would limit
+
+131
+00:09:14,480 --> 00:09:17,080
+liability in case something
+goes wrong with AI.
+
+132
+00:09:17,120 --> 00:09:20,600
+They sell systems that will take
+away jobs, and they build bunkers for
+
+133
+00:09:20,640 --> 00:09:23,960
+themselves to survive a
+potential AI apocalypse.
+
+134
+00:09:24,000 --> 00:09:28,920
+So if AI is going to amplify all of that,
+it doesn't seem too great for the rest of
+
+135
+00:09:28,960 --> 00:09:29,960
+us.
+
+136
+00:09:31,840 --> 00:09:35,480
+Acadia: In your book, you point
+out a striking double standard.
+
+137
+00:09:35,520 --> 00:09:40,600
+Silicon Valley executives who spent
+their careers evangelizing technology for
+
+138
+00:09:40,640 --> 00:09:45,720
+education often send their own
+children to electronic-free schools.
+
+139
+00:09:45,760 --> 00:09:49,800
+What should students and parents
+understand about that gap?
+
+140
+00:09:49,840 --> 00:09:52,440
+Dr. Toyama: I think we see that
+pattern over and over again.
+
+141
+00:09:52,480 --> 00:09:55,800
+Technologists say one thing
+about what their technology does,
+
+142
+00:09:55,840 --> 00:09:59,400
+but in their private lives,
+they do something very different.
+
+143
+00:09:59,440 --> 00:10:03,400
+The, that point that you made about,
+technologists sending their kids to
+
+144
+00:10:03,440 --> 00:10:06,040
+schools where there isn't a
+lot of electronics, actually,
+
+145
+00:10:06,080 --> 00:10:09,800
+there's a direct quote from Steve Jobs
+talking about what he would do with his
+
+146
+00:10:09,840 --> 00:10:12,920
+children in schools.
+But I don't think it's limited to him.
+
+147
+00:10:12,960 --> 00:10:15,800
+So many, people who work
+in the technology industry,
+
+148
+00:10:15,840 --> 00:10:19,560
+because of the wealth that they have,
+are able to send their kids to private
+
+149
+00:10:19,600 --> 00:10:22,840
+schools, and many of them, on the one
+hand, some of them want their children to
+
+150
+00:10:22,880 --> 00:10:26,360
+learn about programming and so on, but
+many of those private schools have very
+
+151
+00:10:26,400 --> 00:10:30,760
+strict policies about what kind of
+technology, a student can bring to school
+
+152
+00:10:30,800 --> 00:10:33,400
+or, have out in a classroom.
+
+153
+00:10:33,680 --> 00:10:37,640
+These days because technology
+is so cheap and, ubiquitous,
+
+154
+00:10:37,680 --> 00:10:42,040
+it's actually much harder to create an
+environment in which students don't have
+
+155
+00:10:42,080 --> 00:10:45,960
+access to that technology, and aren't
+using it in ways that make it hard to
+
+156
+00:10:46,000 --> 00:10:50,600
+teach, right? I'm at a university and
+many of my peers are now concerned that
+
+157
+00:10:50,640 --> 00:10:55,000
+anything that they give as a take-home
+assignment is no longer done primarily by
+
+158
+00:10:55,040 --> 00:11:01,045
+the student, but by the, immense,
+AI systems, that they now have access to.
+
+159
+00:11:02,080 --> 00:11:07,400
+Acadia: Our listeners are making decisions
+every day that AI systems are shaping.
+
+160
+00:11:07,440 --> 00:11:10,840
+What to apply for,
+what to study, who to follow.
+
+161
+00:11:10,880 --> 00:11:15,080
+What should a student understand about
+those systems they almost certainly don't
+
+162
+00:11:15,120 --> 00:11:16,330
+right now?
+
+163
+00:11:17,280 --> 00:11:20,200
+Dr. Toyama: Well, so there's
+a saying in Silicon Valley,
+
+164
+00:11:20,240 --> 00:11:24,920
+which is that if the service is free,
+you are the product, right?
+
+165
+00:11:24,960 --> 00:11:30,280
+So most social media platforms sell
+your attention as a user to advertisers.
+
+166
+00:11:30,320 --> 00:11:32,680
+You know, we all think we're
+getting something out of it,
+
+167
+00:11:32,720 --> 00:11:35,640
+and probably that's a,
+at least a little bit true.
+
+168
+00:11:35,680 --> 00:11:39,560
+But the people who are getting the most
+out of a social media platform are the
+
+169
+00:11:39,600 --> 00:11:43,960
+advertisers who are willing to pay a large
+amount of money to get things in front of
+
+170
+00:11:44,000 --> 00:11:47,080
+you, right? They're the
+real paying customers.
+
+171
+00:11:47,360 --> 00:11:53,800
+But your attention is your time,
+and your time is your life.
+
+172
+00:11:53,840 --> 00:11:55,800
+Most of us want to live
+a long life, right?
+
+173
+00:11:55,840 --> 00:12:00,040
+Well, if you think about it, every moment
+that you spend is a bit of that life.
+
+174
+00:12:00,080 --> 00:12:05,720
+And so every time you watch a TikTok
+video or read something on Facebook,
+
+175
+00:12:05,760 --> 00:12:10,920
+you've basically donated a portion of your
+life so that a giant corporation can make
+
+176
+00:12:10,960 --> 00:12:16,240
+more money. And I think with AI, it will
+do all of that on steroids and possibly,
+
+177
+00:12:16,280 --> 00:12:18,440
+it will make us all dumber in the process.
+
+178
+00:12:18,480 --> 00:12:23,160
+So I actually think there's an update to
+that saying where if the AI guidance is
+
+179
+00:12:23,200 --> 00:12:26,440
+free, your brain is the product.
+
+180
+00:12:26,480 --> 00:12:30,660
+And we're all being
+harvested in some sense.
+
+181
+00:12:31,440 --> 00:12:35,320
+Acadia: You've built a research
+reputation that spans computer science,
+
+182
+00:12:35,360 --> 00:12:39,945
+international development,
+education, and now AI ethics.
+
+183
+00:12:40,000 --> 00:12:45,960
+And your work has influenced everything
+from World Bank policy to Satya Nadella's
+
+184
+00:12:46,000 --> 00:12:51,400
+thinking on education. What does that
+career path that gets to work at that
+
+185
+00:12:51,440 --> 00:12:55,610
+scale actually require
+of someone starting out?
+
+186
+00:12:57,120 --> 00:13:00,600
+Dr. Toyama: I certainly didn't set out
+to do those things at the beginning.
+
+187
+00:13:00,640 --> 00:13:04,280
+I did always want to be a research
+scientist, and so I went in a direction
+
+188
+00:13:04,320 --> 00:13:07,000
+that I thought would, allow me to do that.
+
+189
+00:13:07,040 --> 00:13:12,600
+And, really, I think I've been fortunate
+enough to be able to do jobs that I
+
+190
+00:13:12,640 --> 00:13:15,000
+really, love and want to do.
+
+191
+00:13:15,040 --> 00:13:17,080
+And that's been true
+almost all of my life.
+
+192
+00:13:17,120 --> 00:13:21,080
+And I would say, the only
+other side of it is that,
+
+193
+00:13:21,120 --> 00:13:25,000
+if you take your work seriously
+and really put a lot into it,
+
+194
+00:13:25,040 --> 00:13:27,960
+then it also often opens up
+opportunities for you to,
+
+195
+00:13:28,000 --> 00:13:30,040
+further be able to do
+things that you want.
+
+196
+00:13:30,080 --> 00:13:34,440
+So although my, career has taken a number
+of twists and turns, at each point,
+
+197
+00:13:34,480 --> 00:13:38,600
+what I was doing was really passionately
+trying to do the thing that I love to do.
+
+198
+00:13:38,640 --> 00:13:42,440
+And that often opened up doors that,
+I couldn't have expected beforehand,
+
+199
+00:13:42,480 --> 00:13:46,805
+but which have turned out to be,
+really interesting and fun for me.
+
+200
+00:13:48,400 --> 00:13:53,400
+Acadia: You wrote Geek Heresy well before
+the widespread use of generative AI as we
+
+201
+00:13:53,440 --> 00:13:58,360
+know it today. Does the law of
+amplification still apply to this new era
+
+202
+00:13:58,400 --> 00:14:02,995
+of AI, or has the technology
+shifted your thinking?
+
+203
+00:14:03,760 --> 00:14:05,240
+Dr. Toyama: Yeah, that's a great question.
+
+204
+00:14:05,280 --> 00:14:07,800
+I, have kind of two, answers to that.
+
+205
+00:14:07,840 --> 00:14:12,760
+The first is that I think for the most
+part, the law of amplification will still
+
+206
+00:14:12,800 --> 00:14:17,960
+apply to AI. And in the same way that I've
+been talking about how if you follow who
+
+207
+00:14:18,000 --> 00:14:23,640
+has power over a technology, then it's
+those people's intentions and desires that
+
+208
+00:14:23,680 --> 00:14:26,440
+often get, enacted through the technology.
+
+209
+00:14:26,480 --> 00:14:32,840
+And I think a lot of that will still
+hold with AI is an incredibly powerful,
+
+210
+00:14:32,880 --> 00:14:36,760
+technology, and therefore its
+amplification power is great.
+
+211
+00:14:36,800 --> 00:14:41,640
+And it will amplify the desires and wants
+and needs of the people who ultimately
+
+212
+00:14:41,680 --> 00:14:44,600
+have control over it.
+So that will continue to happen.
+
+213
+00:14:44,640 --> 00:14:50,760
+On the other hand, I do think that AI is
+different from pretty much every previous
+
+214
+00:14:50,800 --> 00:14:57,240
+technology in that, we as human
+beings, begin to treat it like
+
+215
+00:14:57,280 --> 00:15:01,480
+other human beings. And once that
+starts to happen, it means that,
+
+216
+00:15:01,520 --> 00:15:04,920
+AI can do things that previous
+technologies really couldn't,
+
+217
+00:15:04,960 --> 00:15:07,160
+such as change our mind about things.
+
+218
+00:15:07,200 --> 00:15:09,560
+And increasingly, there's
+research that shows that,
+
+219
+00:15:09,600 --> 00:15:14,920
+AI appears to be even more persuasive than
+regular people at changing our minds about
+
+220
+00:15:14,960 --> 00:15:20,120
+some things. And once a technology changes
+people's minds and what they want to do,
+
+221
+00:15:20,160 --> 00:15:22,520
+I think that's no longer
+just amplification.
+
+222
+00:15:22,560 --> 00:15:27,960
+Something very, you know, at once
+intriguing but also scary is happening at
+
+223
+00:15:28,000 --> 00:15:29,615
+the same time.
+
+224
+00:15:30,160 --> 00:15:34,360
+Acadia: If we look closer at the
+mechanisms of implementation,
+
+225
+00:15:34,400 --> 00:15:39,400
+historically, social problems or
+packaged interventions fail because human
+
+226
+00:15:39,440 --> 00:15:45,960
+bureaucracies or your ordinary American
+agencies execute them inconsistently.
+
+227
+00:15:46,000 --> 00:15:50,600
+If generative AI could automate
+that delivery with a hundred percent
+
+228
+00:15:50,640 --> 00:15:56,040
+consistency every single time, doesn't
+that bypass the human bottleneck and break
+
+229
+00:15:56,080 --> 00:15:58,120
+the law of amplification?
+
+230
+00:15:58,160 --> 00:16:01,960
+Dr. Toyama: Yeah, that's a great question,
+and it kind of follows on to the previous
+
+231
+00:16:02,000 --> 00:16:08,085
+point. I do think that there are
+ways in which, AI could be used to,
+
+232
+00:16:08,240 --> 00:16:14,360
+improve the delivery of certain kinds
+of services, to enhance education,
+
+233
+00:16:14,400 --> 00:16:17,000
+to make things better for people.
+
+234
+00:16:17,040 --> 00:16:20,920
+At the same time, I think,
+again, the question is:
+
+235
+00:16:20,960 --> 00:16:24,760
+Who has power over these technologies,
+and what are their interests?
+
+236
+00:16:24,800 --> 00:16:29,080
+One of the great challenges, I think, of
+education is that, we've, at this point,
+
+237
+00:16:29,120 --> 00:16:33,400
+seen decades of digital
+technology in educational systems.
+
+238
+00:16:33,440 --> 00:16:38,200
+And what's really frightening actually
+is that, over the last, several years,
+
+239
+00:16:38,240 --> 00:16:42,040
+possibly up to a decade or so, we're
+actually beginning to see, as a society,
+
+240
+00:16:42,080 --> 00:16:45,640
+declines in educational
+achievement, in our children.
+
+241
+00:16:45,680 --> 00:16:49,160
+And that, as far as the modern history
+goes, has never happened before.
+
+242
+00:16:49,200 --> 00:16:54,760
+It's hard people can't necessarily,
+specify exactly why that's happening,
+
+243
+00:16:54,800 --> 00:16:58,520
+but I actually think digital technology
+is a significant contributor to that
+
+244
+00:16:58,560 --> 00:17:03,640
+phenomenon. AI definitely can be
+used in a way to help people learn,
+
+245
+00:17:03,680 --> 00:17:07,560
+and one of the really interesting things
+that, I'm finding in some of my research
+
+246
+00:17:07,600 --> 00:17:12,680
+is that, in some contexts, people are much
+happier to learn from AI than from human
+
+247
+00:17:12,720 --> 00:17:18,120
+teachers. We've seen situations where
+rural farmers in Ethiopia seem very happy
+
+248
+00:17:18,160 --> 00:17:23,480
+to learn by using an AI system to do
+things that they could easily have asked a
+
+249
+00:17:23,520 --> 00:17:28,120
+human expert about, but where they're
+either shy or embarrassed to ask,
+
+250
+00:17:28,160 --> 00:17:30,920
+and willing to, ask, an AI system.
+
+251
+00:17:30,960 --> 00:17:34,680
+Similarly, people seem to be willing
+to consult AI for, healthcare,
+
+252
+00:17:34,720 --> 00:17:39,400
+information and knowledge, that they might
+be too shy to ask a real person, right?
+
+253
+00:17:39,440 --> 00:17:41,800
+So a lot of these things
+are beginning to happen.
+
+254
+00:17:41,840 --> 00:17:45,960
+At the same time, if the AI
+isn't carefully monitored,
+
+255
+00:17:46,000 --> 00:17:49,720
+if its use isn't carefully,
+thought about in terms of pedagogy,
+
+256
+00:17:49,760 --> 00:17:52,600
+then I think it's also very
+possible that it will do what,
+
+257
+00:17:52,640 --> 00:17:56,600
+our students are beginning to do
+right now, which is use AI to do their
+
+258
+00:17:56,640 --> 00:18:01,000
+assignments. In which case, they're not
+learning, Assignments are just being
+
+259
+00:18:01,040 --> 00:18:05,535
+submitted based on,
+the computer doing most of the work.
+
+260
+00:18:07,280 --> 00:18:10,760
+Acadia: What do you think most
+students get wrong about working at the
+
+261
+00:18:10,800 --> 00:18:14,440
+intersection of technology
+and social change?
+
+262
+00:18:14,480 --> 00:18:17,320
+Dr. Toyama: I don't know about students
+in it, but I would say I think people in
+
+263
+00:18:17,360 --> 00:18:23,400
+general have a general belief that
+better technology makes things better.
+
+264
+00:18:23,440 --> 00:18:26,760
+And, a lot of us have seen
+that in our own lives, right?
+
+265
+00:18:26,800 --> 00:18:30,760
+There's a new, I don't know, dishwasher
+that ends up on the market, and suddenly,
+
+266
+00:18:30,800 --> 00:18:34,520
+your dishes are washed better
+or faster or whatever it is.
+
+267
+00:18:34,560 --> 00:18:36,760
+And similarly with a lot
+of digital technologies.
+
+268
+00:18:36,800 --> 00:18:41,240
+Most of us would not be willing to give
+up our smartphones or social media,
+
+269
+00:18:41,280 --> 00:18:44,520
+even if we're concerned about some of
+its negative impacts because we think the
+
+270
+00:18:44,560 --> 00:18:46,440
+positive outweighs the negative.
+
+271
+00:18:46,480 --> 00:18:51,520
+And that might be true, in, many contexts,
+but I actually think for the net, impact,
+
+272
+00:18:51,560 --> 00:18:56,600
+the jury is still out. If it's really true
+that educational achievement is going down
+
+273
+00:18:56,640 --> 00:19:00,760
+and is due to technology, is that really
+worth the trade-off we've been making?
+
+274
+00:19:00,800 --> 00:19:06,200
+If AI ends up making a small handful of
+people immensely rich and the rest of us
+
+275
+00:19:06,240 --> 00:19:11,080
+are put out of a job, is that really
+worth whatever the benefit might be?
+
+276
+00:19:11,120 --> 00:19:13,960
+So I think these are questions
+that we have to continue to ask,
+
+277
+00:19:14,000 --> 00:19:18,280
+and we have to think beyond our personal
+experience with technology and what we
+
+278
+00:19:18,320 --> 00:19:23,045
+want for ourselves and think about
+what its larger societal impact is.
+
+279
+00:19:24,800 --> 00:19:28,840
+Acadia: For a student who wants to pursue
+this kind of work, whether in research,
+
+280
+00:19:28,880 --> 00:19:33,880
+policy, or the technology sector itself,
+what's one concrete thing they can do in
+
+281
+00:19:33,920 --> 00:19:36,180
+the next year to start?
+
+282
+00:19:36,480 --> 00:19:39,880
+Dr. Toyama: First of all, I would say
+whatever it is that you find personally
+
+283
+00:19:39,920 --> 00:19:45,000
+interesting, it's really important to
+keep following that and developing it.
+
+284
+00:19:45,040 --> 00:19:48,440
+The world, rewards people
+who are experts at something,
+
+285
+00:19:48,480 --> 00:19:51,800
+and you might as well be an expert at
+something that you find super interesting.
+
+286
+00:19:51,840 --> 00:19:55,960
+Otherwise, it will be a steep uphill,
+educational process for you.
+
+287
+00:19:56,000 --> 00:19:59,320
+As with respect to kind of
+technology and policy and ethics,
+
+288
+00:19:59,360 --> 00:20:01,880
+increasingly that is a major concern.
+
+289
+00:20:01,920 --> 00:20:05,400
+I'm at a department that's
+called a School of Information,
+
+290
+00:20:05,440 --> 00:20:09,240
+where these concerns are the main thing or
+one of the main things that we teach our
+
+291
+00:20:09,280 --> 00:20:12,760
+students, where our PhD
+students do research on.
+
+292
+00:20:12,800 --> 00:20:17,480
+There are other schools such as,
+technology and policy or,
+
+293
+00:20:17,520 --> 00:20:22,600
+law and technology, or centers where they,
+study those kinds of phenomena.
+
+294
+00:20:22,640 --> 00:20:27,160
+And I think it's a reflection of where we
+are as a society that we're more and more
+
+295
+00:20:27,200 --> 00:20:31,800
+concerned about what the technology is
+doing and wanting to regulate it so it
+
+296
+00:20:31,840 --> 00:20:34,485
+minimizes the harm that it's causing us.
+
+297
+00:20:35,600 --> 00:20:39,480
+Acadia: What's one AI claim you keep
+hearing that you wish someone would
+
+298
+00:20:39,520 --> 00:20:41,955
+pressure test publicly?
+
+299
+00:20:44,960 --> 00:20:45,480
+Yeah.
+
+300
+00:20:45,520 --> 00:20:51,000
+Dr. Toyama: So there are many claims
+made about AI, in various directions.
+
+301
+00:20:51,040 --> 00:20:57,400
+So not so much pressure testing, but one
+of the challenges with AI is how easily
+
+302
+00:20:57,440 --> 00:21:03,005
+we tend to think of it as
+something that's human-like.
+
+303
+00:21:03,200 --> 00:21:05,880
+But it's really not, at least not yet.
+
+304
+00:21:05,920 --> 00:21:09,880
+It is, in fact, very human-like,
+but it's not actually human.
+
+305
+00:21:09,920 --> 00:21:12,200
+And I mean that in a
+almost a technical way.
+
+306
+00:21:12,240 --> 00:21:17,080
+So for example, most people,
+have goals and motivations and desires,
+
+307
+00:21:17,120 --> 00:21:22,520
+and most people have something like
+a reasonably coherent personality.
+
+308
+00:21:22,560 --> 00:21:26,360
+And we're used to experiencing
+that from each other.
+
+309
+00:21:26,400 --> 00:21:32,600
+AI seems like it has those things,
+and it responds in a way that sometimes
+
+310
+00:21:32,640 --> 00:21:35,800
+suggests that it has those things,
+but in reality, it's not, right?
+
+311
+00:21:35,840 --> 00:21:39,720
+You can have conversations with the AI
+where over the course of the conversation,
+
+312
+00:21:39,760 --> 00:21:43,720
+its personality and the way it
+responds to you fundamentally changes,
+
+313
+00:21:43,760 --> 00:21:48,120
+You can prompt AI to respond in a
+particular way, or to have a particular
+
+314
+00:21:48,160 --> 00:21:51,400
+attitude, which, usually with people,
+you really can't, right?
+
+315
+00:21:51,440 --> 00:21:54,040
+You can ask your friends
+to be more empathetic, but,
+
+316
+00:21:54,080 --> 00:21:56,760
+whether they do that or
+not is really up to them.
+
+317
+00:21:56,800 --> 00:22:01,400
+Meanwhile, AI systems, at least at this
+point, don't yet have their own clear
+
+318
+00:22:01,440 --> 00:22:04,200
+motivations and goals. Human beings do.
+
+319
+00:22:04,240 --> 00:22:08,360
+But it's, because human beings tend
+to anthropomorphize so readily,
+
+320
+00:22:08,400 --> 00:22:11,800
+we assume that an AI
+system has those things.
+
+321
+00:22:11,840 --> 00:22:14,200
+We assume that an AI
+chatbot has those things.
+
+322
+00:22:14,240 --> 00:22:19,800
+And I think that's super dangerous because
+our mental model for what the AI system is
+
+323
+00:22:19,840 --> 00:22:24,840
+and what it does and what it can do is,
+defined by our experience with human
+
+324
+00:22:24,880 --> 00:22:29,495
+beings, when actually it's a very
+different kind of intelligence.
+
+325
+00:22:30,640 --> 00:22:34,120
+Acadia: What's the hardest
+thing to get technologists,
+
+326
+00:22:34,160 --> 00:22:38,280
+people who build these systems for
+a living, to accept about what their
+
+327
+00:22:38,320 --> 00:22:40,405
+products actually do?
+
+328
+00:22:41,520 --> 00:22:41,960
+Yeah.
+
+329
+00:22:42,000 --> 00:22:44,520
+Dr. Toyama: In the early
+part of the 20th century,
+
+330
+00:22:44,560 --> 00:22:48,920
+there was a writer and journalist and kind
+of activist whose name was Upton Sinclair,
+
+331
+00:22:48,960 --> 00:22:53,240
+and he had this very, well-known saying
+that I think is particularly, appropriate,
+
+332
+00:22:53,280 --> 00:22:57,160
+and it goes something like,
+"It's difficult to get a man to,
+
+333
+00:22:57,200 --> 00:23:02,600
+understand something when his livelihood
+depends on him not understanding it."
+
+334
+00:23:02,640 --> 00:23:06,280
+And I think that's exactly the situation
+that, many people who work for the
+
+335
+00:23:06,320 --> 00:23:10,520
+technology industry are in, which is,
+I do think many of them are increasingly
+
+336
+00:23:10,560 --> 00:23:15,160
+concerned about the future of technology
+and AI and what it might do for,
+
+337
+00:23:15,200 --> 00:23:19,160
+human civilization.
+But this is how they earn money.
+
+338
+00:23:19,200 --> 00:23:22,680
+And it's not so easy for them to quit
+their jobs, which I can perfectly
+
+339
+00:23:22,720 --> 00:23:27,560
+understand. I think it would be great
+if people are in those positions,
+
+340
+00:23:27,600 --> 00:23:31,160
+amongst themselves and work a little bit
+harder to push back on what they see are
+
+341
+00:23:31,200 --> 00:23:36,140
+the worst, tendencies of their own,
+companies and organizations.
+
+342
+00:23:37,360 --> 00:23:41,640
+Acadia: Finally, are there any books or
+podcasts you'd recommend for a student who
+
+343
+00:23:41,680 --> 00:23:43,465
+wants to go deeper?
+
+344
+00:23:43,680 --> 00:23:44,840
+Dr. Toyama: That's a great question.
+
+345
+00:23:44,880 --> 00:23:51,320
+There are a series of books that I really
+like by, Evgeny Morozov, that go into,
+
+346
+00:23:51,360 --> 00:23:55,800
+you know, why technology
+doesn't save the world or,
+
+347
+00:23:55,840 --> 00:24:00,200
+what expectations we had with technology
+and democracy and how those didn't pan
+
+348
+00:24:00,240 --> 00:24:06,600
+out. Increasingly there are,
+books about, how technology ends
+
+349
+00:24:06,640 --> 00:24:11,320
+up causing problems, which I think, and
+all of those are generally worth reading.
+
+350
+00:24:11,360 --> 00:24:15,800
+I don't necessarily agree with, every
+detail, but I think the more we understand
+
+351
+00:24:15,840 --> 00:24:19,960
+about technology and how our individual
+experience of it is not necessarily the
+
+352
+00:24:20,000 --> 00:24:23,385
+sum total of its impact, the better.
+
+353
+00:24:23,840 --> 00:24:26,760
+Acadia: Well, thank you so
+much for joining us today.
+
+354
+00:24:26,800 --> 00:24:28,120
+Dr. Toyama: Absolutely. My pleasure.
+
+355
+00:24:28,160 --> 00:24:29,450
+Thank you.
+
+356
+00:24:34,480 --> 00:24:38,200
+Acadia: This has been Paths
+of Curiosity in an AI World,
+
+357
+00:24:38,240 --> 00:24:41,125
+exploring careers through the lens of AI.
+
+358
+00:24:41,440 --> 00:24:44,630
+Until then, stay curious.

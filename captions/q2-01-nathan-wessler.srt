@@ -1,0 +1,2940 @@
+1
+00:00:04,350 --> 00:00:09,640
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,680 --> 00:00:12,165
+careers through the lens of AI.
+
+3
+00:00:14,240 --> 00:00:19,080
+Many of you might not know that
+right now without a warrant.
+
+4
+00:00:19,120 --> 00:00:24,330
+The government could know everywhere
+you've been, everyone you've called and
+
+5
+00:00:24,370 --> 00:00:30,220
+everything you've searched Nathan,
+Wessler, went to the Supreme Court to
+
+6
+00:00:30,260 --> 00:00:32,610
+change that and won.
+
+7
+00:00:33,680 --> 00:00:35,790
+Let's get curious.
+
+8
+00:00:41,590 --> 00:00:47,410
+We're launching AI in Power, Law,
+and Civic Life, Money, Markets,
+
+9
+00:00:47,450 --> 00:00:52,430
+and Everyday Systems miniseries with
+someone who has spent his career fighting
+
+10
+00:00:52,470 --> 00:00:58,500
+to keep the government from watching
+you without permission Nathan Freed
+
+11
+00:00:58,540 --> 00:01:04,510
+Wessler is deputy director of the
+ACLU's Speech, Privacy and Technology
+
+12
+00:01:04,550 --> 00:01:08,380
+Project where he litigates
+and advocates on surveillance,
+
+13
+00:01:08,420 --> 00:01:13,830
+government searches of electronic devices,
+and the use of AI-powered tracking
+
+14
+00:01:13,870 --> 00:01:20,310
+technologies. In 2017, he argued
+Carpenter versus United States before the
+
+15
+00:01:20,350 --> 00:01:26,470
+U.S Supreme Court, and won, establishing
+that law enforcement must get a warrant
+
+16
+00:01:26,510 --> 00:01:30,200
+before accessing your cell
+phone location history.
+
+17
+00:01:30,240 --> 00:01:32,965
+Thank you so much for joining us.
+
+18
+00:01:33,920 --> 00:01:35,400
+Mr. Wessler: I'm really
+pleased to be talking to you.
+
+19
+00:01:35,440 --> 00:01:37,485
+Thanks for the invitation.
+
+20
+00:01:38,160 --> 00:01:41,880
+Acadia: Most of our listeners
+carry a phone everywhere,
+
+21
+00:01:41,920 --> 00:01:46,600
+and most of us have no idea that
+right now without a warrant.
+
+22
+00:01:46,640 --> 00:01:48,440
+Someone could potentially know.
+
+23
+00:01:48,480 --> 00:01:53,160
+Everywhere we've been, everyone
+we've called and what we've searched,
+
+24
+00:01:53,200 --> 00:01:57,610
+how close is that to the
+reality you deal with every day?
+
+25
+00:01:58,640 --> 00:02:02,600
+Mr. Wessler: Yeah, so I, my job here at
+the ACLU is to worry about exactly these
+
+26
+00:02:02,640 --> 00:02:05,240
+kinds of problems,
+privacy in the digital age.
+
+27
+00:02:05,280 --> 00:02:10,520
+And I focus mostly on, questions around
+the government trying to access our
+
+28
+00:02:10,560 --> 00:02:14,040
+personal sensitive and private
+information, whether it's tracking cell
+
+29
+00:02:14,080 --> 00:02:19,400
+phones, getting access to our
+online information, our emails,
+
+30
+00:02:19,440 --> 00:02:23,160
+our direct messages, to things like
+searching our electronic devices,
+
+31
+00:02:23,200 --> 00:02:27,400
+at the border or using facial recognition
+technology to identify people,
+
+32
+00:02:27,440 --> 00:02:29,650
+and potentially arrest them or track them.
+
+33
+00:02:29,690 --> 00:02:33,960
+And lots of other kind
+of related questions.
+
+34
+00:02:34,000 --> 00:02:40,280
+We're in an age now where There is a
+truly unprecedented amount of information
+
+35
+00:02:40,320 --> 00:02:43,320
+available to the government
+if they go looking.
+
+36
+00:02:43,360 --> 00:02:49,080
+There's a limited amount that any of us as
+individuals can do to protect ourselves if
+
+37
+00:02:49,120 --> 00:02:53,160
+we want to still be participants in,
+real life in the digital age.
+
+38
+00:02:53,200 --> 00:02:55,400
+There are some things and
+we can talk about those,
+
+39
+00:02:55,440 --> 00:03:01,160
+but really we rely on legal protections
+and a lot of my job is litigating in the
+
+40
+00:03:01,200 --> 00:03:07,480
+courts. To try to, move toward more robust
+interpretations of our Constitution and of
+
+41
+00:03:07,520 --> 00:03:13,240
+laws to put limits on law enforcement's
+ability to delve into some of the most
+
+42
+00:03:13,280 --> 00:03:17,615
+private and personal information about
+us that exists now in digital form.
+
+43
+00:03:18,320 --> 00:03:22,335
+Acadia: Could you share a little
+bit about what your day looks like?
+
+44
+00:03:22,960 --> 00:03:23,550
+Yeah.
+
+45
+00:03:23,590 --> 00:03:27,240
+Mr. Wessler: so I'm a litigator,
+I work mostly on cases in the courts,
+
+46
+00:03:27,280 --> 00:03:30,040
+although I do a lot of
+other kinds of advocacy too.
+
+47
+00:03:30,080 --> 00:03:34,760
+My job is a lot of sitting at my computer,
+corresponding over email, legal research,
+
+48
+00:03:34,800 --> 00:03:36,840
+writing briefs, reviewing briefs.
+
+49
+00:03:36,880 --> 00:03:41,720
+It varies a little day to day, but, the
+ACLU is what we sometimes call an impact
+
+50
+00:03:41,760 --> 00:03:45,850
+litigation organization. And so we
+take a relatively small number of,
+
+51
+00:03:45,890 --> 00:03:52,120
+high-impact cases to try to protect
+people's rights and move judicial
+
+52
+00:03:52,160 --> 00:03:56,200
+interpretation of the law forward
+to be more protective of our rights.
+
+53
+00:03:56,240 --> 00:04:00,680
+We're different from a direct legal
+services organization that's taking cases
+
+54
+00:04:00,720 --> 00:04:02,360
+of everyone who walks in the door, right?
+
+55
+00:04:02,400 --> 00:04:06,020
+A housing rights organization,
+a criminal defense group.
+
+56
+00:04:06,160 --> 00:04:11,400
+We're, set up for a smaller number
+of often more complex cases.
+
+57
+00:04:11,440 --> 00:04:16,200
+And some of my work is developing those
+cases, developing challenges to what we
+
+58
+00:04:16,240 --> 00:04:19,160
+think are unconstitutional or
+illegal government practices.
+
+59
+00:04:19,200 --> 00:04:22,520
+Some of my work is filing briefs,
+what are called amicus briefs or
+
+60
+00:04:22,560 --> 00:04:25,240
+friend-of-the-court briefs
+in other people's cases,
+
+61
+00:04:25,280 --> 00:04:31,480
+expressing the ACLU's view of how
+technology and the Constitution interact
+
+62
+00:04:31,520 --> 00:04:35,880
+and what the privacy implications are of
+current government practices and how the
+
+63
+00:04:35,920 --> 00:04:40,920
+court can, provide more protections to
+people against unjustified searches and
+
+64
+00:04:40,960 --> 00:04:43,400
+seizures of our personal information.
+
+65
+00:04:43,440 --> 00:04:48,200
+I do, a fair amount of work, under the
+Freedom Information Act and state laws
+
+66
+00:04:48,240 --> 00:04:52,520
+that are similar, that give just normal
+people the ability to ask the government
+
+67
+00:04:52,560 --> 00:04:54,040
+for records about certain topics.
+
+68
+00:04:54,080 --> 00:04:57,400
+And sometimes we have to actually go to
+court to try to force the government to
+
+69
+00:04:57,440 --> 00:05:01,640
+release information about what kinds of
+surveillance activities it's engaged in,
+
+70
+00:05:01,680 --> 00:05:06,680
+what its policies are, so that advocates
+and journalists and courts actually know
+
+71
+00:05:06,720 --> 00:05:08,120
+what we need to worry about.
+
+72
+00:05:08,160 --> 00:05:11,960
+And then I spend a fair amount of time
+also talking to reporters and writing and,
+
+73
+00:05:12,000 --> 00:05:15,290
+helping educate the public
+about what the threats are.
+
+74
+00:05:15,440 --> 00:05:19,800
+Acadia: Walk us from where you were as
+a student and what you thought you'd do.
+
+75
+00:05:19,840 --> 00:05:23,300
+All the way to arguing
+before the Supreme Court.
+
+76
+00:05:25,040 --> 00:05:25,720
+Yeah.
+
+77
+00:05:25,760 --> 00:05:29,400
+Mr. Wessler: When I graduated from
+college, I knew that law school was maybe
+
+78
+00:05:29,440 --> 00:05:34,520
+one option among many. It was interesting,
+but I did not know for sure at all that's
+
+79
+00:05:34,560 --> 00:05:38,520
+where I wanted to end up. And I graduated
+from college in a presidential election
+
+80
+00:05:38,560 --> 00:05:44,520
+year. I had a job doing election-related
+organizing, from the summer into November.
+
+81
+00:05:44,560 --> 00:05:47,160
+And then after that I got
+a job after the election,
+
+82
+00:05:47,200 --> 00:05:50,680
+got a job down in Washington D.C
+with the ACLU as a field organizer,
+
+83
+00:05:50,720 --> 00:05:55,000
+where I was working closely with our
+lobbying and advocacy staff on a set of
+
+84
+00:05:55,040 --> 00:05:57,880
+really pressing civil liberties
+issues coming up in Congress.
+
+85
+00:05:57,920 --> 00:06:01,880
+My job is to go out and
+organize people, normal people,
+
+86
+00:06:01,920 --> 00:06:07,080
+to contact their elected officials on
+these really key issues around free
+
+87
+00:06:07,120 --> 00:06:12,920
+speech, civil rights, civil liberties
+other kinds of violations of rights.
+
+88
+00:06:12,960 --> 00:06:16,520
+And it was really through my couple
+years at the ACLU as a field organizer,
+
+89
+00:06:16,560 --> 00:06:20,280
+seeing all these ACLU lawyers in
+the courts, that I realized Oh yeah,
+
+90
+00:06:20,320 --> 00:06:21,800
+actually I want to go to law school.
+
+91
+00:06:21,840 --> 00:06:25,320
+That's the set of skills that I really
+want, and that's the kind of impact I want
+
+92
+00:06:25,360 --> 00:06:30,200
+to want to have. So I went off to law
+school, and the set of issues that I was
+
+93
+00:06:30,240 --> 00:06:34,600
+really most focused on even before law
+school and then through law school was,
+
+94
+00:06:34,640 --> 00:06:39,240
+a whole constellation of really dire
+civil rights and civil liberties and human
+
+95
+00:06:39,280 --> 00:06:43,000
+rights violations that
+followed September 11th, 2001,
+
+96
+00:06:43,040 --> 00:06:46,600
+of Muslim American and Asian American and
+South Asian American communities in the
+
+97
+00:06:46,640 --> 00:06:50,040
+United States. The targeted
+killing and drone strike program,
+
+98
+00:06:50,080 --> 00:06:53,010
+that the U.S was running,
+outside the country.
+
+99
+00:06:53,050 --> 00:06:57,720
+Indefinite detention at Guantanamo,
+torture, extraordinary rendition, right?
+
+100
+00:06:57,760 --> 00:07:01,170
+Kidnapping people basically,
+and sending them to black site prisons.
+
+101
+00:07:01,360 --> 00:07:03,400
+And so the, I graduated from law school.
+
+102
+00:07:03,440 --> 00:07:06,840
+I clerked for a judge for a year,
+and then I came to the ACLU on a one-year
+
+103
+00:07:06,880 --> 00:07:09,960
+fellowship position working
+on exactly those issues.
+
+104
+00:07:10,000 --> 00:07:12,920
+And had there been a permanent
+job working on those issues,
+
+105
+00:07:12,960 --> 00:07:16,010
+after time limit of fellowship,
+I probably would've,
+
+106
+00:07:16,050 --> 00:07:17,480
+I certainly would have tried to get it.
+
+107
+00:07:17,520 --> 00:07:19,560
+But there wasn't one
+available at the time.
+
+108
+00:07:19,600 --> 00:07:23,720
+But there was this position in our
+Speech Privacy and Technology Project,
+
+109
+00:07:23,760 --> 00:07:27,240
+to work on issues of free speech
+and privacy in the digital age.
+
+110
+00:07:27,280 --> 00:07:29,800
+Something that I thought was both
+important and really interesting,
+
+111
+00:07:29,840 --> 00:07:31,960
+but didn't have particular
+experience with.
+
+112
+00:07:32,000 --> 00:07:36,120
+But the stars aligned for me and I
+got the job, and I just grew into it.
+
+113
+00:07:36,160 --> 00:07:38,280
+I don't have a technical
+background at all.
+
+114
+00:07:38,320 --> 00:07:40,520
+Not a, computer science
+degree or engineering.
+
+115
+00:07:40,560 --> 00:07:44,680
+I was a political science major, in
+college with a minor in peace and conflict
+
+116
+00:07:44,720 --> 00:07:48,520
+studies. So I've learned the technology
+side of the job as I've gone and
+
+117
+00:07:48,560 --> 00:07:51,160
+developed, an expertise around.
+
+118
+00:07:51,200 --> 00:07:55,080
+What are, I think, increasingly relevant
+and pressing questions about how to
+
+119
+00:07:55,120 --> 00:07:57,720
+interpret the Fourth
+Amendment to our Constitution,
+
+120
+00:07:57,760 --> 00:08:01,320
+the part of the Constitution that,
+regulates government searches and
+
+121
+00:08:01,360 --> 00:08:03,880
+seizures, right, that tries
+to protect our privacy,
+
+122
+00:08:03,920 --> 00:08:06,330
+how to apply that in the digital age.
+
+123
+00:08:06,720 --> 00:08:08,920
+Acadia: We'll get to some
+of your work in a moment.
+
+124
+00:08:08,960 --> 00:08:14,120
+But before that, looking back on your
+journey, what's one thing you wish someone
+
+125
+00:08:14,160 --> 00:08:17,480
+had told you before you
+committed to a path?
+
+126
+00:08:17,520 --> 00:08:21,880
+Mr. Wessler: I think one thing that I
+have, figured out on my own is that,
+
+127
+00:08:21,920 --> 00:08:26,520
+it's very hard to plan out the whole of
+your life and probably you're not going to
+
+128
+00:08:26,560 --> 00:08:28,120
+be successful in doing that.
+
+129
+00:08:28,160 --> 00:08:33,480
+And the best thing that has served me is
+to, make the best decision that I can when
+
+130
+00:08:33,520 --> 00:08:34,900
+that decision's in front of me.
+
+131
+00:08:34,940 --> 00:08:39,000
+Of course. Trying to plan, trying to build
+experiences that I think are relevant to
+
+132
+00:08:39,040 --> 00:08:43,080
+what I want to do. But, if this
+turn in kind of focus of my career,
+
+133
+00:08:43,120 --> 00:08:46,360
+taught me anything, it's that sometimes
+you can't plan it out and actually you end
+
+134
+00:08:46,400 --> 00:08:49,720
+up in a great place. And,
+you just have to make the,
+
+135
+00:08:49,760 --> 00:08:51,880
+next decision that's in front of you,
+and then see where that.
+
+136
+00:08:51,920 --> 00:08:52,980
+Leads.
+
+137
+00:08:55,440 --> 00:08:58,840
+Acadia: So before AI-powered
+surveillance tools existed,
+
+138
+00:08:58,880 --> 00:09:04,280
+how did law enforcement track people and
+what specifically changed when facial
+
+139
+00:09:04,320 --> 00:09:08,030
+recognition and algorithmic
+tracking arrived?
+
+140
+00:09:08,800 --> 00:09:09,400
+Yeah.
+
+141
+00:09:09,440 --> 00:09:12,760
+Mr. Wessler: This is really the crux
+of the work I do is thinking about,
+
+142
+00:09:12,800 --> 00:09:16,920
+what were the capabilities that police and
+the government had before the digital age,
+
+143
+00:09:16,960 --> 00:09:20,440
+and what are the new capabilities that
+these modern technologies provide,
+
+144
+00:09:20,480 --> 00:09:23,480
+and what impact does that have
+on our privacy and our really,
+
+145
+00:09:23,520 --> 00:09:26,110
+our ability to live in a free society.
+
+146
+00:09:26,240 --> 00:09:32,680
+And in really critical ways the government
+has always had a lot of power to do
+
+147
+00:09:32,720 --> 00:09:36,800
+certain kinds of things that the courts
+have said isn't even regulated by the
+
+148
+00:09:36,840 --> 00:09:39,310
+Constitution, the Fourth
+Amendment, for example.
+
+149
+00:09:39,350 --> 00:09:41,760
+Follow somebody, Put a tail on them.
+
+150
+00:09:41,800 --> 00:09:44,280
+You know, you see like
+old police movies, right?
+
+151
+00:09:44,320 --> 00:09:48,360
+Or crime shows? Where cops are
+staking at a house in their car and,
+
+152
+00:09:48,400 --> 00:09:51,960
+eating pizzas and donuts and sitting
+behind a newspaper for a long time,
+
+153
+00:09:52,000 --> 00:09:55,480
+and then someone comes out of the driveway
+and the cops are in an unmarked car and
+
+154
+00:09:55,520 --> 00:09:57,400
+they follow that person for a long time.
+
+155
+00:09:57,440 --> 00:10:00,440
+Police have always been able to do that
+without having to get a warrant or go to a
+
+156
+00:10:00,480 --> 00:10:04,280
+judge and they still can. And that of
+course, can be very invasive, right?
+
+157
+00:10:04,320 --> 00:10:06,760
+You learn a lot about a person
+from watching them for a long time.
+
+158
+00:10:06,800 --> 00:10:10,985
+Police can go through people's trash
+without a warrant in many states.
+
+159
+00:10:11,280 --> 00:10:15,240
+But the real protection has
+always been that labor intensive.
+
+160
+00:10:15,280 --> 00:10:17,960
+It takes time. You have
+to assign officers to it.
+
+161
+00:10:18,000 --> 00:10:20,920
+You have to make choices about which
+investigations are important enough to do
+
+162
+00:10:20,960 --> 00:10:24,120
+that. It happens in relatively
+small number of investigations,
+
+163
+00:10:24,160 --> 00:10:28,200
+and there's just practical impediments
+that meant it was very hard to violate
+
+164
+00:10:28,240 --> 00:10:30,440
+lots of people's privacy at scale.
+
+165
+00:10:30,480 --> 00:10:33,800
+Of course, there have been terrible abuses
+of police power throughout this country's
+
+166
+00:10:33,840 --> 00:10:37,960
+history, so I'm not trying to minimize
+that, but it was very hard to do it in a
+
+167
+00:10:38,000 --> 00:10:43,480
+kind of truly dragnet way. Now these
+digital-age technologies mean that police
+
+168
+00:10:43,520 --> 00:10:48,200
+can collect those kinds of details on a
+person's life and so much more literally
+
+169
+00:10:48,240 --> 00:10:53,775
+at the press of a button. And so the
+practical impediments and the costs
+
+170
+00:10:54,720 --> 00:10:58,440
+really invasive surveillance
+have just dropped precipitously,
+
+171
+00:10:58,480 --> 00:11:02,680
+which means that we now are at
+the mercy of privacy invasions,
+
+172
+00:11:02,720 --> 00:11:08,040
+unless the law catches up and does things
+like requiring a warrant from a judge
+
+173
+00:11:08,080 --> 00:11:11,880
+before police can say, get your historical
+cell phone location information.
+
+174
+00:11:11,920 --> 00:11:15,000
+That was the question at issue in the
+Supreme Court case that I argued that we
+
+175
+00:11:15,040 --> 00:11:19,960
+might talk more about or, questions
+around, what should be the threshold
+
+176
+00:11:20,000 --> 00:11:23,000
+before police can use face recognition
+technology if they can ever use it.
+
+177
+00:11:23,040 --> 00:11:27,400
+And we at the ACLU actually think that
+technology is fundamentally dangerous in a
+
+178
+00:11:27,440 --> 00:11:30,760
+way that it just shouldn't be
+played with By the government,
+
+179
+00:11:30,800 --> 00:11:33,960
+but in places where it still is, there are
+some safeguards that can make it a little
+
+180
+00:11:34,000 --> 00:11:36,760
+less dangerous, although
+not eliminate the risk.
+
+181
+00:11:36,800 --> 00:11:42,280
+But we're living in an age now where
+There's a volume of information about us
+
+182
+00:11:42,320 --> 00:11:45,080
+that exists online and tied
+to our electronic devices,
+
+183
+00:11:45,120 --> 00:11:48,600
+particularly our phones.
+That literally never existed before.
+
+184
+00:11:48,640 --> 00:11:54,280
+Never before. Was there a repository that
+police could get access to that charted
+
+185
+00:11:54,320 --> 00:11:55,960
+everywhere you've gone over time?
+
+186
+00:11:56,000 --> 00:11:58,590
+That's our cell phone location history.
+
+187
+00:11:58,880 --> 00:12:04,600
+Never before was there a way police
+could point a device at you and in a
+
+188
+00:12:04,640 --> 00:12:09,400
+microsecond, have it spit back
+information about who you purportedly are.
+
+189
+00:12:09,440 --> 00:12:11,880
+That information might be wrong
+and technology gets it wrong.
+
+190
+00:12:11,920 --> 00:12:15,320
+But face recognition technology is an
+incredible new power in the hands of
+
+191
+00:12:15,360 --> 00:12:17,800
+government. And there are
+lots more examples of that.
+
+192
+00:12:17,840 --> 00:12:22,960
+And it's really a fundamentally new set
+of challenges, not just a question of.
+
+193
+00:12:23,000 --> 00:12:26,520
+How Efficient are is the government, but
+really a question of how it's able to do
+
+194
+00:12:26,560 --> 00:12:29,865
+things that were categorically
+impossible before.
+
+195
+00:12:31,040 --> 00:12:35,720
+Acadia: So say I'm a student walking
+around town without knowing it,
+
+196
+00:12:35,760 --> 00:12:40,840
+what might be happening to my face,
+my phone, my location, data?
+
+197
+00:12:40,880 --> 00:12:41,480
+Yeah.
+
+198
+00:12:41,520 --> 00:12:45,000
+Mr. Wessler: Starting with our phones,
+there are a couple different places where
+
+199
+00:12:45,040 --> 00:12:47,880
+our location data, lives coming
+out of our phones, right?
+
+200
+00:12:47,920 --> 00:12:53,080
+So one. The cell phone company, the,
+Verizon or AT&T or one of the other
+
+201
+00:12:53,120 --> 00:12:55,880
+companies. Those, networks are always
+talking to the phone through the cell
+
+202
+00:12:55,920 --> 00:12:59,800
+towers, right? They have to know where the
+phone is to route calls and text messages.
+
+203
+00:12:59,840 --> 00:13:04,040
+Every time a phone makes, or receives a
+call or sends or receives a text message
+
+204
+00:13:04,080 --> 00:13:07,880
+or makes a data connection for internet
+browsing, there's a connection with a cell
+
+205
+00:13:07,920 --> 00:13:12,840
+tower the company recording
+information about which cell tower.
+
+206
+00:13:12,880 --> 00:13:16,200
+The phone's talking to and what
+direction from the tower the phone is,
+
+207
+00:13:16,240 --> 00:13:19,240
+and sometimes an estimate of how
+far the phone is from the tower.
+
+208
+00:13:19,280 --> 00:13:23,160
+And the companies keep that for their
+own reasons, for network diagnostics,
+
+209
+00:13:23,200 --> 00:13:25,320
+for billing, maybe for other reasons.
+
+210
+00:13:25,360 --> 00:13:29,290
+But it also is a ledger
+of where you go over time.
+
+211
+00:13:29,330 --> 00:13:34,920
+It's a location history. The Supreme Court
+in a case called Carpenter versus United
+
+212
+00:13:34,960 --> 00:13:38,520
+States that I argued in 2017, held that.
+
+213
+00:13:38,560 --> 00:13:42,320
+If the government wants access to that
+repository of cell phone location data,
+
+214
+00:13:42,360 --> 00:13:44,440
+they have to go to a
+judge and get a warrant.
+
+215
+00:13:44,480 --> 00:13:47,160
+Which was an important
+rule because prior to that,
+
+216
+00:13:47,200 --> 00:13:50,040
+the government did not believe
+they had to get a warrant.
+
+217
+00:13:50,080 --> 00:13:53,480
+That's not the only place that
+this location data exists.
+
+218
+00:13:53,520 --> 00:13:57,400
+Because we also of course, have apps
+on our smartphones, a lot of apps,
+
+219
+00:13:57,440 --> 00:14:03,320
+and if you have location services enabled
+and you haven't turned off app by app.
+
+220
+00:14:03,360 --> 00:14:06,920
+Access to the GPS chip to
+location services on the phone.
+
+221
+00:14:06,960 --> 00:14:11,560
+Many of those apps are collecting your
+location information many of them are
+
+222
+00:14:11,600 --> 00:14:14,040
+making money off of it.
+A lot of apps are free.
+
+223
+00:14:14,080 --> 00:14:16,520
+Other apps are like
+relatively inexpensive.
+
+224
+00:14:16,560 --> 00:14:18,360
+Those companies are for-profit companies.
+
+225
+00:14:18,400 --> 00:14:21,880
+They're making money somehow, and part of
+the way they make money is by monetizing
+
+226
+00:14:21,920 --> 00:14:26,200
+our personal private information,
+including location data that's very
+
+227
+00:14:26,240 --> 00:14:29,880
+accurate, right. Based on GPS
+location from the phone itself.
+
+228
+00:14:29,920 --> 00:14:34,040
+And that's often then sold into
+this huge data broker market.
+
+229
+00:14:34,080 --> 00:14:38,120
+And some of the buyers for that
+information are advertising companies,
+
+230
+00:14:38,160 --> 00:14:42,760
+that want to be able to send targeted ads
+based on where you are and where you go
+
+231
+00:14:42,800 --> 00:14:45,320
+over time and what supermarket
+you go to, et cetera.
+
+232
+00:14:45,360 --> 00:14:48,360
+There are other entities like say,
+insurance companies or others,
+
+233
+00:14:48,400 --> 00:14:52,360
+and then there's the government and law
+enforcement agencies have realized that in
+
+234
+00:14:52,400 --> 00:14:55,890
+the aftermath of the Carpenter decision,
+that makes them go to a judge if they want
+
+235
+00:14:55,930 --> 00:14:57,320
+to go to the cell phone company.
+
+236
+00:14:57,360 --> 00:15:01,000
+Maybe they can get around that by going
+and paying money instead of going to a
+
+237
+00:15:01,040 --> 00:15:03,560
+judge. And so that's a problem
+that we're now dealing with.
+
+238
+00:15:03,600 --> 00:15:06,680
+And in fact we've seen at the federal
+level, the Department of Homeland
+
+239
+00:15:06,720 --> 00:15:11,160
+Security, particularly ICE re-upping
+its purchase of access to that kind of
+
+240
+00:15:11,200 --> 00:15:13,240
+location information
+without getting warrants.
+
+241
+00:15:13,280 --> 00:15:17,160
+Just this week, the director of the
+FBI revealed that the FBI is again,
+
+242
+00:15:17,200 --> 00:15:18,840
+buying access to that information.
+
+243
+00:15:18,880 --> 00:15:21,440
+Something that had stopped
+doing a couple years ago.
+
+244
+00:15:21,920 --> 00:15:24,840
+And we've seen local law enforcement
+in places in the country also.
+
+245
+00:15:24,880 --> 00:15:27,330
+Trying to get that information.
+
+246
+00:15:28,650 --> 00:15:32,040
+So that's location data, but that's not
+the only kind of location data out there
+
+247
+00:15:32,080 --> 00:15:36,600
+either, right? There are automated license
+plate readers that are set up in most U.S
+
+248
+00:15:36,640 --> 00:15:41,000
+cities and along many highways that read
+every license plate that goes by and put
+
+249
+00:15:41,040 --> 00:15:46,520
+it into a huge database that allows police
+to dip in later and figure out where any
+
+250
+00:15:46,560 --> 00:15:48,440
+or every car went over time.
+
+251
+00:15:48,480 --> 00:15:52,600
+And of course, in many communities in the
+U.S. You need a car to get around, right?
+
+252
+00:15:52,640 --> 00:15:56,680
+People are not riding public transit, and
+so tracking where a car goes tells you a
+
+253
+00:15:56,720 --> 00:15:59,560
+tremendous amount about
+where a person goes, right?
+
+254
+00:15:59,600 --> 00:16:04,920
+Do you, after school, are you stopping
+off at your social work appointment,
+
+255
+00:16:04,960 --> 00:16:07,400
+or are you going to the ice cream parlor?
+
+256
+00:16:07,440 --> 00:16:09,400
+Or are you going to a gynecologist?
+
+257
+00:16:09,440 --> 00:16:13,080
+Are you going to a friend? Are you
+sneaking over to a boyfriend's house?
+
+258
+00:16:13,120 --> 00:16:17,160
+It's all kinds of things that we would
+rather probably not be in a government
+
+259
+00:16:17,200 --> 00:16:20,920
+database. Suddenly are accessible to
+the government in a way they never were
+
+260
+00:16:20,960 --> 00:16:26,040
+before. Then there's face recognition
+technology, which is dangerous in a number
+
+261
+00:16:26,080 --> 00:16:29,320
+of ways, we think dangerous both because
+it often gets it wrong when it's trying to
+
+262
+00:16:29,360 --> 00:16:32,760
+identify people and it gets it wrong
+more often for people of color,
+
+263
+00:16:32,800 --> 00:16:35,720
+darker skinned people,
+as well as young people and women.
+
+264
+00:16:35,760 --> 00:16:39,620
+But also to the extent that
+sometimes it gets it right.
+
+265
+00:16:39,730 --> 00:16:45,400
+It opens up a tremendously scary
+capability to track us as we go about our
+
+266
+00:16:45,440 --> 00:16:51,240
+daily lives. So we we're very concerned
+that the networks of surveillance cameras
+
+267
+00:16:51,280 --> 00:16:57,320
+that exist in lots of communities across
+the country could suddenly sort of wake up
+
+268
+00:16:57,360 --> 00:17:01,320
+when they're paired with face recognition
+technology and become not just a way to
+
+269
+00:17:01,360 --> 00:17:04,040
+record stuff that happens in
+case someone wants to look later,
+
+270
+00:17:04,080 --> 00:17:09,000
+but be like an active tracking mechanism
+to identify who we are, where we're going.
+
+271
+00:17:09,040 --> 00:17:12,040
+There are a number of retail
+chains that are already doing this.
+
+272
+00:17:12,080 --> 00:17:16,200
+I'm on the East Coast where Wegmans is
+an increasingly big chain and they've
+
+273
+00:17:16,240 --> 00:17:18,520
+revealed that they're using
+face recognition technology,
+
+274
+00:17:18,560 --> 00:17:20,660
+Macy's department stores are using it.
+
+275
+00:17:20,700 --> 00:17:24,440
+Rite Aid pharmacies were using it
+extensively until the federal government a
+
+276
+00:17:24,480 --> 00:17:27,465
+few years ago made them
+shut it down for abuses.
+
+277
+00:17:27,920 --> 00:17:30,200
+We've seen sports venues using it.
+
+278
+00:17:30,240 --> 00:17:34,040
+Places like Madison Square
+Garden sports and concert venues.
+
+279
+00:17:34,080 --> 00:17:38,760
+And we've started to see it in a broader
+way in places like New Orleans where we're
+
+280
+00:17:38,800 --> 00:17:42,520
+starting to see networks of cameras
+actually out on the streets being linked
+
+281
+00:17:42,560 --> 00:17:46,200
+together with face recognition, which is
+tremendously risky in what's supposed to
+
+282
+00:17:46,240 --> 00:17:47,950
+be a free society.
+
+283
+00:17:48,720 --> 00:17:52,920
+Acadia: So we've mentioned briefly how
+you've argued Carpenter the United States
+
+284
+00:17:52,960 --> 00:17:58,640
+at the Supreme Court and won what was
+actually at stake in that case and what
+
+285
+00:17:58,680 --> 00:18:03,455
+would have happened to every
+American's privacy if you had lost.
+
+286
+00:18:05,360 --> 00:18:05,660
+Yeah.
+
+287
+00:18:05,680 --> 00:18:09,080
+Mr. Wessler: So that, that case was
+a one sense about this, you know,
+
+288
+00:18:09,120 --> 00:18:13,080
+very particular question of whether
+the government has to go and police
+
+289
+00:18:13,120 --> 00:18:16,040
+particularly have to go to a judge
+first and get a search warrant.
+
+290
+00:18:16,080 --> 00:18:18,920
+Before getting access to your
+cell phone location history,
+
+291
+00:18:18,960 --> 00:18:22,680
+but the broader implications of what
+the argument was that the government was
+
+292
+00:18:22,720 --> 00:18:24,840
+making was even beyond that.
+
+293
+00:18:24,880 --> 00:18:30,760
+So the government's argument was that,
+anytime you interact with a
+
+294
+00:18:30,800 --> 00:18:35,240
+company your personal information
+ends up in company hands,
+
+295
+00:18:35,280 --> 00:18:37,880
+have just lost all of your constitutional
+protection for that information.
+
+296
+00:18:37,920 --> 00:18:40,920
+All of your Fourth Amendment rights,
+and the government can get it any time.
+
+297
+00:18:40,960 --> 00:18:45,135
+And in fact there's a pair of cases from
+the U.S Supreme Court from the 1970s
+
+298
+00:18:46,080 --> 00:18:48,760
+ruled along those lines
+for pre-digital records.
+
+299
+00:18:48,800 --> 00:18:51,960
+One of them was about
+banking information, right?
+
+300
+00:18:52,000 --> 00:18:54,840
+So if you write a paper check or
+do other things with your bank,
+
+301
+00:18:54,880 --> 00:18:58,280
+and the bank keeps a record of that, the
+Supreme Court said police can go to the
+
+302
+00:18:58,320 --> 00:19:02,040
+bank and get information about your
+account without going to a judge first and
+
+303
+00:19:02,080 --> 00:19:05,010
+getting a warrant because
+the Supreme Court reasons.
+
+304
+00:19:05,050 --> 00:19:08,600
+You chose to use the bank and you should
+know that they are keeping a record of the
+
+305
+00:19:08,640 --> 00:19:11,240
+stuff. And in fact, that's now
+the bank's business record, right?
+
+306
+00:19:11,280 --> 00:19:14,440
+They have to know how much you're
+depositing and withdrawing from your
+
+307
+00:19:14,480 --> 00:19:18,680
+account. And of course they have a record
+of it, and that's theirs now, not yours.
+
+308
+00:19:18,720 --> 00:19:22,920
+There was a similar ruling from the
+Supreme Court about phone numbers we dial
+
+309
+00:19:22,960 --> 00:19:26,840
+where police were trying to figure out
+if a particular person was making some
+
+310
+00:19:26,880 --> 00:19:31,240
+harassing phone calls. So they went to
+the phone company without a warrant from a
+
+311
+00:19:31,280 --> 00:19:36,120
+judge. And got a record of the phone calls
+that person had made and used it to try to
+
+312
+00:19:36,160 --> 00:19:38,760
+prosecute them. And the Supreme
+Court said, that's okay.
+
+313
+00:19:38,800 --> 00:19:41,960
+They didn't need a warrant because
+everyone should know if you use the phone,
+
+314
+00:19:42,000 --> 00:19:43,320
+you're dialing phone numbers.
+
+315
+00:19:43,360 --> 00:19:45,080
+It was on rotary phones
+at that point, right?
+
+316
+00:19:45,120 --> 00:19:48,120
+Those phone numbers have to go through
+the system at the phone company.
+
+317
+00:19:48,160 --> 00:19:50,440
+They have to keep a record
+of it to bill you later.
+
+318
+00:19:50,480 --> 00:19:52,920
+Should be no surprise that that's like
+the company's business record now.
+
+319
+00:19:52,960 --> 00:19:57,960
+records. The ACLU didn't think that was
+the right rule in the 1970s we thought.
+
+320
+00:19:58,000 --> 00:20:00,280
+It was under protective of privacy.
+
+321
+00:20:00,320 --> 00:20:03,560
+But regardless, that was the rule
+sort of through the pre-digital age.
+
+322
+00:20:03,600 --> 00:20:07,080
+Our argument to the Supreme Court, which
+a majority of the Court agreed with in the
+
+323
+00:20:07,120 --> 00:20:12,040
+Carpenter case, was that that just can't
+be the rule for certain kinds of highly
+
+324
+00:20:12,080 --> 00:20:16,120
+sensitive digital age information that
+we basically can't avoid creating.
+
+325
+00:20:16,160 --> 00:20:20,200
+And that paints a picture of our lives
+that is so much more revealing and
+
+326
+00:20:20,240 --> 00:20:21,960
+detailed than anything that came before.
+
+327
+00:20:22,000 --> 00:20:23,990
+And cell phone location information.
+
+328
+00:20:24,030 --> 00:20:27,480
+is really like the, in some ways,
+the paradigmatic example of that, right?
+
+329
+00:20:27,520 --> 00:20:30,280
+We're not really opting in
+any meaningful way, right?
+
+330
+00:20:30,320 --> 00:20:35,800
+Like in order to participate in American
+society in the 2020s and beyond,
+
+331
+00:20:35,840 --> 00:20:37,535
+you need a cell phone
+
+332
+00:20:38,560 --> 00:20:43,080
+for family life, for school,
+for emergencies, for work,
+
+333
+00:20:43,120 --> 00:20:46,120
+for any number of things.
+Once you have a cell phone,
+
+334
+00:20:46,160 --> 00:20:49,240
+unless you put it into airplane mode
+and make it just like an expensive
+
+335
+00:20:49,280 --> 00:20:51,480
+paperweight. The phone company
+is going to know where you are.
+
+336
+00:20:51,520 --> 00:20:54,360
+They're gathering that location
+information, so you can't avoid that.
+
+337
+00:20:54,400 --> 00:20:58,760
+And once that location information exists,
+it tells everything about you everywhere
+
+338
+00:20:58,800 --> 00:21:01,240
+you go over time, who you're near,
+who you're spending time with,
+
+339
+00:21:01,280 --> 00:21:04,360
+to by comparing different people's
+location information that,
+
+340
+00:21:04,400 --> 00:21:07,720
+and the Supreme Court reason
+that that's so sensitive,
+
+341
+00:21:07,760 --> 00:21:10,410
+that it needs the protection
+of a warrant requirement.
+
+342
+00:21:10,450 --> 00:21:12,600
+Police should have to go to a judge first.
+
+343
+00:21:12,640 --> 00:21:14,600
+So that's important for
+location information.
+
+344
+00:21:14,640 --> 00:21:18,280
+But it's also important because of course
+there are lots of other kinds of really
+
+345
+00:21:18,320 --> 00:21:21,960
+sensitive stuff that lives on
+the servers or companies now.
+
+346
+00:21:22,000 --> 00:21:24,520
+The contents of all of our
+emails or our text messages.
+
+347
+00:21:24,560 --> 00:21:27,880
+You know, in, ages past, right?
+
+348
+00:21:27,920 --> 00:21:33,240
+In previous generations, your
+correspondence like lived in your desk
+
+349
+00:21:33,280 --> 00:21:36,920
+drawer maybe, right? You would have copies
+of letters that you had like in your
+
+350
+00:21:36,960 --> 00:21:39,560
+house, and of course the government
+wants to come in your house,
+
+351
+00:21:39,600 --> 00:21:41,880
+We've always known that they
+have to go get a warrant.
+
+352
+00:21:41,920 --> 00:21:45,560
+But now we're in an age where all of your
+correspondence is actually sitting on a
+
+353
+00:21:45,600 --> 00:21:47,320
+server of a company you don't control.
+
+354
+00:21:47,360 --> 00:21:50,360
+And without legal protection,
+it's incredibly vulnerable.
+
+355
+00:21:50,400 --> 00:21:55,000
+Medical information from apps that we have
+that are measuring all kinds of things
+
+356
+00:21:55,040 --> 00:22:00,360
+about our bodies, heart rate fertility
+status, numbers of other things other
+
+357
+00:22:00,400 --> 00:22:02,500
+kinds of sensitive communications.
+
+358
+00:22:02,540 --> 00:22:06,280
+are photos that we store online,
+family photos, intimate photos, et cetera.
+
+359
+00:22:06,320 --> 00:22:09,080
+All of that stuff,
+if we had lost the Carpenter case,
+
+360
+00:22:09,120 --> 00:22:13,240
+would potentially have been open to the
+government demanding access without going
+
+361
+00:22:13,280 --> 00:22:16,670
+to a judge first, and that would
+have been very dangerous for privacy.
+
+362
+00:22:17,040 --> 00:22:21,000
+Acadia: So we've also mentioned a little
+bit about facial recognition and how it
+
+363
+00:22:21,040 --> 00:22:27,320
+can often get it wrong. There's also proof
+that it gets it wrong more often on faces
+
+364
+00:22:27,360 --> 00:22:33,080
+of color. What does that mean in practice
+when police are using these tools to make
+
+365
+00:22:33,120 --> 00:22:34,350
+arrests.
+
+366
+00:22:35,120 --> 00:22:39,080
+Mr. Wessler: Yeah, so this is technology
+that is now widely used in American
+
+367
+00:22:39,120 --> 00:22:43,560
+policing. So face recognition technology
+is, it's a form of an algorithm,
+
+368
+00:22:43,600 --> 00:22:46,840
+sometimes called an AI algorithm,
+although, hard to know what AI really
+
+369
+00:22:46,880 --> 00:22:48,360
+means in any of these contexts.
+
+370
+00:22:48,400 --> 00:22:52,520
+It is designed to be able to ingest
+a photo of somebody's face who the
+
+371
+00:22:52,560 --> 00:22:55,320
+government or the user
+doesn't know the identity of,
+
+372
+00:22:55,360 --> 00:22:57,970
+and try to find potential matches.
+
+373
+00:22:58,010 --> 00:23:01,000
+In some matching database.
+When police are using it,
+
+374
+00:23:01,040 --> 00:23:06,600
+often they are trying to compare the input
+photo of the suspect that they're trying
+
+375
+00:23:06,640 --> 00:23:09,560
+to identify to a database
+of mugshots, right?
+
+376
+00:23:09,600 --> 00:23:13,440
+Arrest photos or sometimes state
+driver's license and state ID photos,
+
+377
+00:23:13,480 --> 00:23:18,915
+or sometimes even bigger databases of
+photos that are taken from the internet.
+
+378
+00:23:19,780 --> 00:23:22,200
+Now these facial recognition
+algorithms don't.
+
+379
+00:23:22,240 --> 00:23:25,880
+The makers of them don't even purport
+that they can get it right all the time.
+
+380
+00:23:25,920 --> 00:23:29,640
+Right? They're sort of a best guess,
+an algorithmic, best guess,
+
+381
+00:23:29,680 --> 00:23:34,600
+about who in that database, which of the
+faces in that database seem most similar
+
+382
+00:23:34,640 --> 00:23:36,280
+to the face that's
+trying to be identified?
+
+383
+00:23:36,320 --> 00:23:41,400
+The input photo. So no matter what, this
+technology sometimes is going to get it
+
+384
+00:23:41,440 --> 00:23:44,280
+wrong for various reasons
+that I can talk about.
+
+385
+00:23:44,320 --> 00:23:47,720
+But what test,
+after test has shown is that.
+
+386
+00:23:47,760 --> 00:23:50,575
+It actually gets it wrong more often
+
+387
+00:23:51,840 --> 00:23:56,520
+darker skinned people of color as well
+as with women and younger people and much
+
+388
+00:23:56,560 --> 00:23:58,840
+older people.
+And that's for a few reasons.
+
+389
+00:23:58,880 --> 00:24:03,960
+It has some to do with the way the
+databases that train the algorithms are
+
+390
+00:24:04,000 --> 00:24:07,400
+structured. Like who, what faces are used
+to train these algorithms before they're
+
+391
+00:24:07,440 --> 00:24:12,360
+actually ready for use. It has something
+to do with the color contrast and
+
+392
+00:24:12,400 --> 00:24:14,600
+brightness settings of
+digital photography.
+
+393
+00:24:14,640 --> 00:24:18,200
+And the ways in which that represents
+lighter skin and darker skin faces.
+
+394
+00:24:18,240 --> 00:24:20,760
+And there may be other factors in
+the technology that we actually don't
+
+395
+00:24:20,800 --> 00:24:22,920
+understand yet can account for.
+
+396
+00:24:22,960 --> 00:24:29,320
+But what that means is in really
+high risk, high impacts uses like
+
+397
+00:24:29,360 --> 00:24:34,440
+policing. When the technology gets it
+wrong, you have this obvious risk that
+
+398
+00:24:34,480 --> 00:24:37,560
+police are going to take action
+against the wrong person.
+
+399
+00:24:37,600 --> 00:24:41,400
+We have now seen that at least a dozen
+times across the country where police
+
+400
+00:24:41,440 --> 00:24:45,400
+actually arrest somebody who had nothing
+to do with the crime under investigation,
+
+401
+00:24:45,440 --> 00:24:50,920
+a wrongful arrest of an innocent person
+Because police rely on an incorrect result
+
+402
+00:24:50,960 --> 00:24:55,080
+from this technology. But that terrible
+effect on someone's life, right?
+
+403
+00:24:55,120 --> 00:24:58,120
+People's lives are really turned upside
+down when they're arrested, right?
+
+404
+00:24:58,160 --> 00:25:02,200
+Taken away from family. Can't go
+to their job, lose livelihood.
+
+405
+00:25:02,240 --> 00:25:05,880
+There was recent reporting about a woman
+who was held in jail for six months on a
+
+406
+00:25:05,920 --> 00:25:09,320
+charge. She had nothing to do with,
+and literally lost her house and her job
+
+407
+00:25:09,360 --> 00:25:13,320
+because she was in jail. But those
+impacts don't fall equally, right?
+
+408
+00:25:13,360 --> 00:25:18,200
+Everybody is at risk, but the people who
+are at most risk are people of color,
+
+409
+00:25:18,240 --> 00:25:22,120
+Black people. And it's no surprise that
+the strong majority of the cases we know
+
+410
+00:25:22,160 --> 00:25:25,800
+about where this has happened, in fact,
+have involved wrongful arrest of Black
+
+411
+00:25:25,840 --> 00:25:29,400
+people. That's a disparity that
+should be intolerable in this country,
+
+412
+00:25:29,440 --> 00:25:34,440
+but it's also a disparity that builds
+on top of a long history of racism and
+
+413
+00:25:34,480 --> 00:25:36,440
+inequity in the policing system.
+
+414
+00:25:36,480 --> 00:25:42,600
+And so it's in some senses yet another
+thumb on the scale of inequity that
+
+415
+00:25:42,640 --> 00:25:47,135
+puts people from certain communities
+at much greater risk of harm.
+
+416
+00:25:49,200 --> 00:25:53,320
+Acadia: So what might be one of the
+biggest misconceptions people have about
+
+417
+00:25:53,360 --> 00:25:57,560
+surveillance? What do people get
+completely wrong about who is watching
+
+418
+00:25:57,600 --> 00:26:00,270
+them and why it actually matters?
+
+419
+00:26:01,440 --> 00:26:04,360
+Mr. Wessler: You know, something that I,
+and colleagues who do this work.
+
+420
+00:26:04,400 --> 00:26:08,040
+Hear a lot is people asking, well, you
+know, If I haven't done anything wrong,
+
+421
+00:26:08,080 --> 00:26:11,320
+what do I have to hide? You know,
+like, this is really surely,
+
+422
+00:26:11,360 --> 00:26:13,480
+this is just being used
+to find the bad guys.
+
+423
+00:26:13,520 --> 00:26:19,080
+What do I have to hide? And I think there
+are a couple ways to answer question.
+
+424
+00:26:19,120 --> 00:26:21,880
+One way is we all have something to hide.
+
+425
+00:26:21,920 --> 00:26:24,760
+Like the premise is just obviously silly.
+
+426
+00:26:24,800 --> 00:26:28,520
+That doesn't mean we've all committed a
+felony, Although many of us have broken
+
+427
+00:26:28,560 --> 00:26:31,000
+the law, right? There are so many laws.
+
+428
+00:26:31,040 --> 00:26:34,680
+That we can break, whether it's,
+you know, minor traffic infractions,
+
+429
+00:26:34,720 --> 00:26:38,840
+whether it's jaywalking, crossing the
+street, you know, with a red signal.
+
+430
+00:26:38,880 --> 00:26:43,560
+There are lots of, you know, financial
+regulations that are very easy to run
+
+431
+00:26:43,600 --> 00:26:48,040
+afoul of, even though you don't mean to,
+so sometimes you actually have broken the
+
+432
+00:26:48,080 --> 00:26:53,960
+law. But, beyond that, we all have parts
+of our lives that we want to be private.
+
+433
+00:26:54,000 --> 00:26:56,920
+And different people draw those
+lines in different places.
+
+434
+00:26:56,960 --> 00:27:01,880
+You know? Some people decide that they
+want to post a ton of stuff on social
+
+435
+00:27:01,920 --> 00:27:07,000
+media about some very intimate things,
+but I guarantee you they're not posting
+
+436
+00:27:07,040 --> 00:27:10,680
+everything. Even folks who have a
+huge social media presence are making
+
+437
+00:27:10,720 --> 00:27:14,840
+contextual decisions about what they
+actually want to keep private and what
+
+438
+00:27:14,880 --> 00:27:18,600
+they don't. Then there are many of us
+who are not posting everything online,
+
+439
+00:27:18,640 --> 00:27:22,120
+who are making really fine-grained
+decisions about what we want to share with
+
+440
+00:27:22,160 --> 00:27:27,080
+who. We should not really, I think,
+be very comfortable with the idea that a
+
+441
+00:27:27,120 --> 00:27:31,720
+government agent can get access to any
+and all of that at their whim on a mere
+
+442
+00:27:31,760 --> 00:27:36,600
+suspicion without good reason for no real
+suspicion at all, to harass, to just dig,
+
+443
+00:27:36,640 --> 00:27:41,800
+just in case, we in order to just kind
+of maintain basic human dignity and the
+
+444
+00:27:41,840 --> 00:27:45,000
+ability to interact with
+each other in a free society.
+
+445
+00:27:45,040 --> 00:27:48,920
+We all need to be able to retreat to a
+place of privacy for some details about
+
+446
+00:27:48,960 --> 00:27:51,240
+ourselves that we don't want to broadcast.
+
+447
+00:27:51,280 --> 00:27:56,040
+If that's not convincing, and for some
+people it isn't, I think there's just a,
+
+448
+00:27:56,080 --> 00:27:59,960
+there's an even more fundamental decision
+we as a society have to make about what
+
+449
+00:28:00,000 --> 00:28:02,885
+kind of society we want to live in.
+
+450
+00:28:03,520 --> 00:28:07,720
+And part of that is recognizing that the
+harms of surveillance and the focus of
+
+451
+00:28:07,760 --> 00:28:10,905
+surveillance also doesn't fall evenly.
+
+452
+00:28:10,960 --> 00:28:16,760
+And part of the reason that privacy
+protections are important strong legal
+
+453
+00:28:16,800 --> 00:28:21,400
+privacy protections is that they protect
+the most vulnerable members of society,
+
+454
+00:28:21,440 --> 00:28:25,880
+right? We have seen across American
+history, over and over that government
+
+455
+00:28:25,920 --> 00:28:30,120
+abuses run most quickly against
+some of the most vulnerable.
+
+456
+00:28:30,160 --> 00:28:33,320
+That could be political
+dissidents in a moment of,
+
+457
+00:28:33,360 --> 00:28:36,760
+great kind of political
+conflict and disagreement.
+
+458
+00:28:36,800 --> 00:28:40,920
+It can be certainly members of communities
+of color and other communities that don't
+
+459
+00:28:40,960 --> 00:28:44,600
+have as much political power or
+are subject to discrimination.
+
+460
+00:28:44,640 --> 00:28:50,440
+Whether that is sexual minorities,
+Black or Latinx communities certainly
+
+461
+00:28:50,480 --> 00:28:54,280
+immigrants, members of immigrant
+communities, intellectuals who are pushing
+
+462
+00:28:54,320 --> 00:28:58,280
+a new interpretation of something that
+someone in power thinks is dangerous.
+
+463
+00:28:58,320 --> 00:29:00,560
+Consumer advocates who
+are pushing against.
+
+464
+00:29:00,600 --> 00:29:03,160
+You know, corporate abuses, you name it.
+
+465
+00:29:03,200 --> 00:29:06,600
+Those are the kinds of folks who are going
+to be subject to the worst surveillance.
+
+466
+00:29:06,640 --> 00:29:10,680
+And even if somebody thinks
+they have nothing to hide,
+
+467
+00:29:10,720 --> 00:29:15,800
+I think we should be living in a society
+where the government can't just decide for
+
+468
+00:29:15,840 --> 00:29:21,800
+itself who it wants to dig into
+the most sensitive details of.
+
+469
+00:29:21,840 --> 00:29:26,040
+One of the most galling parts of
+government abuses during the civil rights
+
+470
+00:29:26,080 --> 00:29:30,120
+movement. Was the illegal
+surveillance of Martin Luther King Jr.
+
+471
+00:29:30,160 --> 00:29:33,800
+By the federal government, by the FBI, in
+order to try to be able to blackmail and
+
+472
+00:29:33,840 --> 00:29:39,080
+embarrass him, right? Finding embarrassing
+personal details of his life that,
+
+473
+00:29:39,120 --> 00:29:42,600
+the government had no business knowing,
+but that the government thought they could
+
+474
+00:29:42,640 --> 00:29:45,560
+leverage to make him shut
+up and stop his advocacy.
+
+475
+00:29:45,600 --> 00:29:48,440
+A really galling thing
+to have to contend with.
+
+476
+00:29:48,480 --> 00:29:50,680
+Acadia: Those are some hard truths.
+
+477
+00:29:50,720 --> 00:29:54,600
+So looking at the next 10
+to 20 years in the future,
+
+478
+00:29:54,640 --> 00:29:59,630
+what does the world look like for students
+just starting out, if nothing changes?
+
+479
+00:29:59,680 --> 00:30:03,540
+What could change if the
+right laws get built?
+
+480
+00:30:03,920 --> 00:30:04,440
+Yeah.
+
+481
+00:30:04,480 --> 00:30:08,040
+Mr. Wessler: So, you know, technology,
+it's sort of a truism to say technology is
+
+482
+00:30:08,080 --> 00:30:11,640
+always changing. The nature of the
+threats to privacy and the capabilities of
+
+483
+00:30:11,680 --> 00:30:15,640
+technology are going to
+keep evolving over time.
+
+484
+00:30:15,680 --> 00:30:19,400
+The nightmare scenario is that we as
+a society just let ourselves kind of
+
+485
+00:30:19,440 --> 00:30:24,920
+sleepwalk into a situation where every
+part of our lives is digitally registered
+
+486
+00:30:24,960 --> 00:30:31,400
+and tracked is available
+at kind of no, no cost and
+
+487
+00:30:31,440 --> 00:30:37,400
+with no safeguards. Every corporation and
+government agent who wants to tap into
+
+488
+00:30:37,440 --> 00:30:41,480
+it. That is not the future
+that we need to walk into.
+
+489
+00:30:41,520 --> 00:30:45,400
+And there's a lot of work going
+on now to avoid that, that future.
+
+490
+00:30:45,440 --> 00:30:49,560
+We can do a few, you know,
+a few things to avoid that future.
+
+491
+00:30:49,600 --> 00:30:54,920
+One of course is to make our voices
+heard to lawmakers and the people setting
+
+492
+00:30:54,960 --> 00:30:58,040
+policy, whether that's,
+sending emails and letters, right?
+
+493
+00:30:58,080 --> 00:31:03,080
+Showing up at forums, or even working,
+you know, building coalitions at the local
+
+494
+00:31:03,120 --> 00:31:05,640
+level or even in our in schools, right?
+
+495
+00:31:05,680 --> 00:31:08,680
+To advocate for policies
+that protect us, right?
+
+496
+00:31:08,720 --> 00:31:12,720
+For example, ban on use of face
+recognition technology in schools.
+
+497
+00:31:12,760 --> 00:31:16,120
+This is something we've started to see
+in school districts across the country as
+
+498
+00:31:16,160 --> 00:31:19,720
+these companies that make the technology,
+try to convince schools that this is the
+
+499
+00:31:19,760 --> 00:31:22,360
+newest, best way to keep us
+safe, quote unquote, safe.
+
+500
+00:31:22,400 --> 00:31:25,560
+Without really explaining,
+connecting the dots between, you know,
+
+501
+00:31:25,600 --> 00:31:29,480
+surveilling every student in the
+school and how that will keep us safe.
+
+502
+00:31:29,520 --> 00:31:34,040
+But there are now school districts that
+have decided after city councils or school
+
+503
+00:31:34,080 --> 00:31:37,480
+boards or state legislatures have
+considered it, that they're not going to
+
+504
+00:31:37,520 --> 00:31:38,840
+get into that business, right?
+
+505
+00:31:38,880 --> 00:31:42,920
+Because it's both unnecessary and it
+actually puts students at risk because in
+
+506
+00:31:42,960 --> 00:31:46,010
+part of the way this technology
+misidentifies people,
+
+507
+00:31:46,050 --> 00:31:49,000
+misidentifies Black and
+brown students particularly.
+
+508
+00:31:49,040 --> 00:31:53,960
+And it subjects people to just pervasive
+tracking that, that's really corrosive.
+
+509
+00:31:54,000 --> 00:31:55,440
+So we can make a difference.
+
+510
+00:31:55,480 --> 00:31:59,720
+We can also vote with our dollars,
+and sometimes there are choices to be made
+
+511
+00:31:59,760 --> 00:32:03,480
+between different companies out there
+that are offering similar technology,
+
+512
+00:32:03,520 --> 00:32:06,440
+some of which may have better
+privacy protections than others.
+
+513
+00:32:06,480 --> 00:32:11,560
+When I send text messages to people, I try
+to use an app called Signal as much as I
+
+514
+00:32:11,600 --> 00:32:16,680
+can. Signal is a, free messaging app
+that has really good privacy protections.
+
+515
+00:32:16,720 --> 00:32:20,280
+It's encrypted end to end, which means
+that anybody who's able to kind of
+
+516
+00:32:20,320 --> 00:32:23,960
+intercept that message in the middle
+isn't going to be able to read it.
+
+517
+00:32:24,000 --> 00:32:28,520
+And it's a nonprofit that is really
+committed to saving as little information
+
+518
+00:32:28,560 --> 00:32:32,040
+in its servers as possible about the
+people who are using it and what our
+
+519
+00:32:32,080 --> 00:32:33,880
+messages look like back and forth.
+
+520
+00:32:33,920 --> 00:32:37,640
+And so if the government goes
+to Signal, to seek information.
+
+521
+00:32:37,680 --> 00:32:40,520
+There's very little that they can turn
+over 'because they just don't have it by
+
+522
+00:32:40,560 --> 00:32:45,320
+design. So thinking about making as smart
+decision as we can about what technologies
+
+523
+00:32:45,360 --> 00:32:49,160
+we use is also important and that
+hopefully will kind of move the needle on
+
+524
+00:32:49,200 --> 00:32:51,880
+what protections companies build in.
+
+525
+00:32:51,920 --> 00:32:53,800
+Of course that's easier said than done.
+
+526
+00:32:53,840 --> 00:32:58,440
+Also, in an age when, a very small number
+of technology companies are offering the
+
+527
+00:32:58,480 --> 00:33:00,120
+products that we want to be on.
+
+528
+00:33:00,160 --> 00:33:03,800
+Right? The Facebooks and the Meta,
+Googles and X, et cetera.
+
+529
+00:33:03,840 --> 00:33:07,320
+They have these huge user bases,
+which makes it very hard to go to another
+
+530
+00:33:07,360 --> 00:33:11,610
+company. But we should be demanding
+better protections from them too.
+
+531
+00:33:12,560 --> 00:33:16,680
+Acadia: For our listeners who are
+deciding right now what to study?
+
+532
+00:33:16,720 --> 00:33:22,120
+What would you tell a student who wants
+to work on privacy and civil liberties?
+
+533
+00:33:22,160 --> 00:33:27,605
+What careers exist now that didn't
+exist 10 years ago because of AI?
+
+534
+00:33:28,080 --> 00:33:32,340
+What do you think will change
+in the next 10 to 20 years?
+
+535
+00:33:34,320 --> 00:33:40,040
+Mr. Wessler: Yeah, so, I obviously think
+that like the law is a fascinating field
+
+536
+00:33:40,080 --> 00:33:43,400
+and there are opportunities to,
+pursue a law degree,
+
+537
+00:33:43,440 --> 00:33:46,920
+and try to get involved that way as
+a litigator or a policy advocate.
+
+538
+00:33:46,960 --> 00:33:51,800
+There are other ways to, you know, be a,
+an organizer or a political activist
+
+539
+00:33:51,840 --> 00:33:55,400
+around these issues that don't require a
+law degree or even any advanced degree.
+
+540
+00:33:55,440 --> 00:33:59,720
+That's one path. There are also then
+technologists and computer scientists who
+
+541
+00:33:59,760 --> 00:34:03,930
+are working on these questions from a
+technical side, and also doing advocacy.
+
+542
+00:34:03,970 --> 00:34:09,000
+So sometimes there are technical ways to
+build in privacy protections that secure
+
+543
+00:34:09,040 --> 00:34:10,120
+us from a whole bunch of threats.
+
+544
+00:34:10,160 --> 00:34:14,120
+Right? So it's not just surveillance,
+but it's also things like hacking and data
+
+545
+00:34:14,160 --> 00:34:18,440
+breaches. And sometimes the same
+technological solutions can protect us
+
+546
+00:34:18,480 --> 00:34:22,280
+across the board. I was talking about
+Signal and end-to-end encrypted messages
+
+547
+00:34:22,320 --> 00:34:24,760
+before. That's useful to
+protect against surveillance,
+
+548
+00:34:24,800 --> 00:34:27,880
+whether it's from the U.S government or
+some other government around the world.
+
+549
+00:34:27,920 --> 00:34:33,720
+But it's also useful to help protect
+against, some extortionist or hacker or
+
+550
+00:34:33,760 --> 00:34:38,280
+someone else who's trying to steal message
+to impersonate you or to coerce you into
+
+551
+00:34:38,320 --> 00:34:40,920
+paying them in Bitcoin or whatever it is.
+
+552
+00:34:40,960 --> 00:34:46,360
+Those same protections protect security
+And there are many really smart people
+
+553
+00:34:46,400 --> 00:34:51,290
+with computer science degrees and
+engineering backgrounds who are working on
+
+554
+00:34:51,330 --> 00:34:53,960
+those protections at a technical level.
+
+555
+00:34:54,000 --> 00:34:57,880
+It's hard to know what the world of
+technology is going to look like in 20
+
+556
+00:34:57,920 --> 00:35:02,040
+years. We're in a moment now where
+everybody is talking about AI in very
+
+557
+00:35:02,080 --> 00:35:04,920
+serious and often very scary ways.
+
+558
+00:35:04,960 --> 00:35:10,460
+And it's hard to know whether all the
+things that people call AI are really
+
+559
+00:35:10,500 --> 00:35:14,120
+going to ever do the things
+that they are trumpeted to do.
+
+560
+00:35:14,160 --> 00:35:16,120
+Some of them may,
+and some of them may not.
+
+561
+00:35:16,160 --> 00:35:20,760
+How disruptive these technologies is going
+to be to our careers, to our, to privacy,
+
+562
+00:35:20,800 --> 00:35:25,560
+to our lives in general is I
+think very hard to predict.
+
+563
+00:35:25,600 --> 00:35:31,880
+And, I think it's critical that a lot
+of people, just us ordinary people
+
+564
+00:35:31,920 --> 00:35:36,200
+are making our voices heard on the urgency
+of being prepared for whatever those
+
+565
+00:35:36,240 --> 00:35:40,175
+futures look like now through
+stronger privacy laws.
+
+566
+00:35:40,240 --> 00:35:45,400
+Through, security requirements and other
+kinds of legal and policy protections that
+
+567
+00:35:45,440 --> 00:35:49,240
+can hopefully try to anticipate some of
+the things that might come to pass and
+
+568
+00:35:49,280 --> 00:35:52,510
+avoid the worst possible futures.
+
+569
+00:35:52,640 --> 00:35:57,115
+Acadia: What's an unexpected skill that's
+been crucial to your work at the ACLU,
+
+570
+00:35:57,280 --> 00:36:01,480
+Something that would genuinely surprise
+people who picture what a civil liberties
+
+571
+00:36:01,520 --> 00:36:03,215
+attorney does.
+
+572
+00:36:07,200 --> 00:36:11,270
+Mr. Wessler: You know, I, I'll say like
+the, I say I'm a litigator and I am.
+
+573
+00:36:11,310 --> 00:36:14,290
+But, I stand up in court
+very infrequently, right?
+
+574
+00:36:14,330 --> 00:36:17,480
+That most of my work is legal research.
+
+575
+00:36:17,520 --> 00:36:19,960
+It's writing, it's talking to people.
+
+576
+00:36:20,000 --> 00:36:24,760
+So for me, a good skill is that I can
+basically keep my butt in a chair for
+
+577
+00:36:24,800 --> 00:36:28,360
+hours at a time and just
+like keep reading, right?
+
+578
+00:36:28,400 --> 00:36:32,280
+Reading a lot. And sometimes more
+often than not, it's very interesting.
+
+579
+00:36:32,320 --> 00:36:34,840
+Sometimes it's really not very
+interesting, but you kind of have to get
+
+580
+00:36:34,880 --> 00:36:38,360
+through it, to do the work. It's
+interesting in the larger scope of things,
+
+581
+00:36:38,400 --> 00:36:40,920
+certainly, right, these technologies
+are always changing, but I think,
+
+582
+00:36:40,960 --> 00:36:44,040
+ability to try to filter
+out some of the distraction,
+
+583
+00:36:44,080 --> 00:36:47,160
+which is increasingly hard because of
+these technologies and be able to sort of
+
+584
+00:36:47,200 --> 00:36:53,080
+focus in for long periods of time Is
+pretty crucial in getting the work done.
+
+585
+00:36:53,120 --> 00:36:54,840
+Acadia: So before we wrap up.
+
+586
+00:36:54,880 --> 00:37:01,075
+Are there any books, podcasts, or other
+media you would suggest for students?
+
+587
+00:37:03,040 --> 00:37:03,480
+Yeah.
+
+588
+00:37:03,520 --> 00:37:07,000
+Mr. Wessler: So, one great resource
+is a blog on the ACLU's website,
+
+589
+00:37:07,040 --> 00:37:10,200
+that we call Free Future. That's
+maintained by a colleague of mine named
+
+590
+00:37:10,240 --> 00:37:16,120
+Jay Stanley that includes posts of weekly
+or more about a whole wide range of issues
+
+591
+00:37:16,160 --> 00:37:17,800
+of privacy in the digital age.
+
+592
+00:37:17,840 --> 00:37:19,640
+Policy questions, technology questions.
+
+593
+00:37:19,680 --> 00:37:23,640
+It's really fascinating reading and
+really, gets at some of the most pressing,
+
+594
+00:37:23,680 --> 00:37:26,760
+cutting edge questions that
+are coming down the pike.
+
+595
+00:37:26,800 --> 00:37:29,380
+So, I would encourage
+folks to start there.
+
+596
+00:37:30,400 --> 00:37:35,400
+Acadia: Well, thank you so much for
+joining us today on Paths of Curiosity.
+
+597
+00:37:35,840 --> 00:37:36,680
+Mr. Wessler: Thank you so much.
+
+598
+00:37:36,720 --> 00:37:38,810
+Really enjoyed talking to you.
+
+599
+00:37:40,080 --> 00:37:43,320
+So next time you walk out
+of the door with your phone,
+
+600
+00:37:43,360 --> 00:37:47,080
+think about what you shared
+today and ask yourself.
+
+601
+00:37:47,120 --> 00:37:51,685
+Who might be watching and whether
+they should need a warrant to do it.
+
+602
+00:37:52,320 --> 00:37:57,880
+Like always, you can find more
+episodes and free resources at
+
+603
+00:37:58,060 --> 00:38:00,360
+pathsofcuriosity.com. Everything is free.
+
+604
+00:38:00,400 --> 00:38:02,425
+No account needed.
+
+605
+00:38:03,040 --> 00:38:06,610
+Acadia: This has been Paths
+of Curiosity in an AI World,
+
+606
+00:38:06,650 --> 00:38:09,685
+exploring careers through the lens of AI.
+
+607
+00:38:09,920 --> 00:38:13,110
+Until then, stay curious.

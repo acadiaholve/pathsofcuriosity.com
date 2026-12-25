@@ -1,0 +1,2284 @@
+1
+00:00:04,420 --> 00:00:09,650
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,690 --> 00:00:12,170
+careers through the lens of AI.
+
+3
+00:00:12,210 --> 00:00:18,395
+Most of the elements heavier than helium
+were made inside stars and stellar
+
+4
+00:00:18,510 --> 00:00:24,200
+explosions. Dr. Artemis Spyrou makes the
+short-lived nuclei from those explosions
+
+5
+00:00:24,240 --> 00:00:27,240
+here on Earth so we can study them.
+
+6
+00:00:27,280 --> 00:00:29,230
+Let's get curious.
+
+7
+00:00:34,960 --> 00:00:40,040
+Dr. Artemis Spyrou is a professor of
+physics at Michigan State University and
+
+8
+00:00:40,080 --> 00:00:45,080
+at the Facility for Rare Isotope Beams,
+she is an experimental nuclear physicist
+
+9
+00:00:45,120 --> 00:00:50,680
+who studies the nuclear reactions that
+drive stars and stellar explosions using
+
+10
+00:00:50,720 --> 00:00:53,880
+accelerator facilities around the world.
+
+11
+00:00:53,920 --> 00:01:00,120
+She earned her PhD in physics from the
+National Technical University of Athens in
+
+12
+00:01:00,160 --> 00:01:04,520
+2007 and has been at
+Michigan State ever since.
+
+13
+00:01:04,560 --> 00:01:09,240
+She also has led education and
+outreach for the lab for several years,
+
+14
+00:01:09,280 --> 00:01:15,310
+and in 2021, she was elected a fellow
+of the American Physical Society.
+
+15
+00:01:15,360 --> 00:01:19,620
+Dr. Spyrou, thank you so
+much for joining us today.
+
+16
+00:01:19,680 --> 00:01:21,685
+Dr. Spyrou: Thank you for having me.
+
+17
+00:01:21,920 --> 00:01:27,040
+Acadia: Your experiments depend on the
+machine that makes atomic nuclei that
+
+18
+00:01:27,080 --> 00:01:31,480
+exist for only a moment.
+For someone who has never heard of it,
+
+19
+00:01:31,520 --> 00:01:34,840
+what is the Facility
+for Rare Isotope Beams?
+
+20
+00:01:34,880 --> 00:01:38,120
+Dr. Spyrou: Facility for
+Rare Isotope Beams, or FRIB,
+
+21
+00:01:38,160 --> 00:01:43,965
+it's a research lab located here
+at Michigan State University.
+
+22
+00:01:44,800 --> 00:01:50,930
+And it, it's at its heart,
+it's a large particle accelerator,
+
+23
+00:01:51,600 --> 00:01:56,280
+it produces isotopes,
+which are forms of elements,
+
+24
+00:01:56,320 --> 00:01:59,160
+that we cannot find naturally on Earth.
+
+25
+00:01:59,200 --> 00:02:02,520
+So we have to produce them in
+the lab in order to study them.
+
+26
+00:02:02,560 --> 00:02:07,400
+So those isotopes, they're rare
+isotopes, which means that Well,
+
+27
+00:02:07,440 --> 00:02:10,760
+they're rare because you cannot
+find them naturally on Earth,
+
+28
+00:02:10,800 --> 00:02:14,120
+and typically they live
+for short amounts of time.
+
+29
+00:02:14,160 --> 00:02:19,480
+It can be anything from less than
+a second to hundreds of years,
+
+30
+00:02:19,520 --> 00:02:24,600
+maybe even more than that. But still, we
+need to produce them if we want to study
+
+31
+00:02:24,640 --> 00:02:30,520
+them. So the reason we want to study this,
+nuclei, there are many different reasons.
+
+32
+00:02:30,560 --> 00:02:36,360
+Mostly what we do here at FRIB is
+basic research, which means curiosity,
+
+33
+00:02:36,400 --> 00:02:42,920
+answering questions about how the world
+works, about the structure of nuclei,
+
+34
+00:02:42,960 --> 00:02:49,060
+about where the elements or how the
+elements are formed inside stars.
+
+35
+00:02:49,120 --> 00:02:55,080
+But also in the end, when we produce
+and we study these rare isotopes,
+
+36
+00:02:55,120 --> 00:03:00,520
+we can also learn about the, their
+properties, which then means that we can
+
+37
+00:03:00,560 --> 00:03:04,920
+use, we the general we, not necessarily
+the scientists here at FRIB,
+
+38
+00:03:04,960 --> 00:03:08,440
+but in general as a society,
+we can find uses.
+
+39
+00:03:08,480 --> 00:03:12,760
+And so there are uses for these
+rare isotopes in medicine or in art,
+
+40
+00:03:12,800 --> 00:03:13,720
+or there are many.
+
+41
+00:03:13,760 --> 00:03:18,120
+Acadia: Different, uses I
+can't wait to get into that.
+
+42
+00:03:18,160 --> 00:03:23,295
+But first, how would you describe what
+you do today to your student self?
+
+43
+00:03:24,160 --> 00:03:29,880
+Dr. Spyrou: I love this question because
+as a student, when I was, in high school,
+
+44
+00:03:29,920 --> 00:03:33,790
+I didn't even know that
+this profession existed.
+
+45
+00:03:33,920 --> 00:03:40,175
+So, I would definitely have a lot
+to learn, from my current self.
+
+46
+00:03:41,520 --> 00:03:47,640
+I would say that all this information
+and all this knowledge that we,
+
+47
+00:03:47,680 --> 00:03:48,680
+that
+
+48
+00:03:49,600 --> 00:03:54,760
+study or students study in their
+textbooks, it came from somewhere,
+
+49
+00:03:54,800 --> 00:03:58,440
+that someone discovered
+all of these things.
+
+50
+00:03:58,480 --> 00:04:04,200
+And so what I do today is try to push that
+knowledge envelope a little bit further
+
+51
+00:04:04,240 --> 00:04:09,880
+out. So we go beyond what exists in,
+textbooks, even what exists in scientific
+
+52
+00:04:09,920 --> 00:04:14,200
+journals, and we go a little
+bit further out to discover,
+
+53
+00:04:14,240 --> 00:04:17,240
+to extend that knowledge.
+
+54
+00:04:17,440 --> 00:04:21,880
+Acadia: So what is it like to run
+experiments at accelerators around the
+
+55
+00:04:21,920 --> 00:04:22,980
+world?
+
+56
+00:04:23,840 --> 00:04:26,520
+Dr. Spyrou: It's, exciting for sure.
+
+57
+00:04:26,560 --> 00:04:30,990
+It's challenging, for many reasons.
+
+58
+00:04:31,280 --> 00:04:37,000
+In research, everything we do is new,
+which that's what makes it
+
+59
+00:04:37,040 --> 00:04:43,240
+exciting. Anything, or in our experiments,
+we are the first people to
+
+60
+00:04:43,280 --> 00:04:46,520
+see a new piece of information.
+
+61
+00:04:46,560 --> 00:04:49,720
+At the same time, because we
+are the first people to do that,
+
+62
+00:04:49,760 --> 00:04:55,130
+we no one has done it before,
+so we need to figure things out.
+
+63
+00:04:55,280 --> 00:04:59,560
+And so we try to be very
+prepared when we run experiments.
+
+64
+00:04:59,600 --> 00:05:03,960
+We prepare for months,
+sometimes years, plan for everything,
+
+65
+00:05:04,000 --> 00:05:06,680
+and if this doesn't work, what then?
+
+66
+00:05:06,720 --> 00:05:13,080
+So we are well prepared. It's,
+sometimes things will not work
+
+67
+00:05:13,120 --> 00:05:18,680
+as expected, and that actually sometimes
+it's exciting by itself because then if
+
+68
+00:05:18,720 --> 00:05:22,120
+you, are you're expecting something
+and you see something different,
+
+69
+00:05:22,160 --> 00:05:28,120
+then you have to change your way of
+thinking, in order to fit this new piece
+
+70
+00:05:28,160 --> 00:05:30,040
+of information in the big picture.
+
+71
+00:05:30,080 --> 00:05:32,040
+In physics, this is what we try to do.
+
+72
+00:05:32,080 --> 00:05:37,000
+We try to explain the observations,
+we try to explain how nature works.
+
+73
+00:05:37,040 --> 00:05:41,560
+So if now there's a new observable that
+doesn't fit in our previous models,
+
+74
+00:05:41,600 --> 00:05:46,760
+then we have to readjust all of the
+previous models so that the new piece
+
+75
+00:05:46,800 --> 00:05:52,920
+fits. So we do this here at
+Michigan State where I am,
+
+76
+00:05:52,960 --> 00:05:56,680
+but also sometimes there are other
+facilities around the world with
+
+77
+00:05:56,720 --> 00:06:03,160
+complementary, capabilities, and so we'll
+sometimes go to other labs to collaborate
+
+78
+00:06:03,200 --> 00:06:06,680
+with other scientists, maybe use
+different equipment or maybe use different
+
+79
+00:06:06,720 --> 00:06:10,040
+accelerators, to again,
+do our experiments.
+
+80
+00:06:10,080 --> 00:06:14,840
+Acadia: And collaborate in a complementary
+way Could you walk us through your path
+
+81
+00:06:14,880 --> 00:06:19,300
+and how you ended up studying
+the nuclear physics of stars?
+
+82
+00:06:22,160 --> 00:06:24,600
+Dr. Spyrou: As I mentioned already,
+when I was in high school,
+
+83
+00:06:24,640 --> 00:06:27,950
+I didn't even know this field existed.
+
+84
+00:06:28,400 --> 00:06:32,360
+I knew that I liked math and
+physics, and I was good at it,
+
+85
+00:06:32,400 --> 00:06:37,400
+and I also liked to explain things, and
+so I was thinking maybe I'll go to college
+
+86
+00:06:37,440 --> 00:06:42,750
+and, study either math or physics
+and become a high school teacher.
+
+87
+00:06:42,960 --> 00:06:49,085
+So that, that's what I That was
+my goal going to university.
+
+88
+00:06:49,680 --> 00:06:54,520
+I went to the University of Thessaloniki
+in Greece, for my undergrad.
+
+89
+00:06:54,560 --> 00:07:00,760
+And while there, first couple of years,
+we had to take every different type of
+
+90
+00:07:00,800 --> 00:07:06,680
+physics class available,
+and I started to like very much the atomic
+
+91
+00:07:06,720 --> 00:07:12,820
+physics, talking about the history of,
+these, discoveries in the early 1900s,
+
+92
+00:07:13,040 --> 00:07:16,840
+the nuclear physics, being in
+the lab and doing measurements.
+
+93
+00:07:16,880 --> 00:07:19,640
+So these were some of the
+things that I liked very much,
+
+94
+00:07:19,680 --> 00:07:22,360
+and I also liked astrophysics.
+
+95
+00:07:22,400 --> 00:07:25,560
+So then towards the end of
+my undergraduate career,
+
+96
+00:07:25,600 --> 00:07:30,280
+this is when I discovered that there's a
+field that combines all of the things that
+
+97
+00:07:30,320 --> 00:07:34,440
+I liked, which was the hands-on
+part, the nuclear physics part,
+
+98
+00:07:34,480 --> 00:07:38,120
+and the astrophysics part,
+so this nuclear astrophysics field.
+
+99
+00:07:38,160 --> 00:07:42,410
+And I thought, "Okay,
+this is where I want to be."
+
+100
+00:07:42,560 --> 00:07:46,600
+Also was interested in nuclear
+medicine, so medical applications,
+
+101
+00:07:46,640 --> 00:07:51,320
+and I took a class when I was in my,
+I think my fourth year of undergrad.
+
+102
+00:07:51,360 --> 00:07:57,560
+I took a class, and, they took us on a
+field trip to a hospital to just see what
+
+103
+00:07:57,600 --> 00:08:01,720
+the environment would look like if we
+would end up following that career,
+
+104
+00:08:01,760 --> 00:08:07,800
+and I almost passed out, so I discovered
+that this was not quite my field.
+
+105
+00:08:07,840 --> 00:08:13,000
+So yeah, that solidified my decision
+to go into astrophysics instead.
+
+106
+00:08:13,040 --> 00:08:16,360
+Acadia: For our listeners who may
+not have a background in this,
+
+107
+00:08:16,400 --> 00:08:18,735
+what makes up an atom?
+
+108
+00:08:19,920 --> 00:08:25,480
+Dr. Spyrou: So the picture that we have,
+and it's very No one has seen an atom in a
+
+109
+00:08:25,520 --> 00:08:30,760
+microscope, but, based on, experimental
+evidence and models and so on,
+
+110
+00:08:30,800 --> 00:08:36,360
+the atom has a very dense central
+core, which is the nucleus,
+
+111
+00:08:36,400 --> 00:08:40,360
+and then it has electrons kind
+of flying around the nucleus.
+
+112
+00:08:40,400 --> 00:08:43,880
+It's a relatively large distance.
+
+113
+00:08:43,920 --> 00:08:48,840
+So if we would put the atom to
+scale and say that the atom?
+
+114
+00:08:48,880 --> 00:08:54,120
+Is the size of a football field, for
+example, then the nucleus would be just a
+
+115
+00:08:54,160 --> 00:08:58,280
+tiny little golf ball sitting in
+the center of the football field.
+
+116
+00:08:58,320 --> 00:08:59,960
+This is how much empty space there is.
+
+117
+00:09:00,000 --> 00:09:02,200
+This is how far away those electrons are.
+
+118
+00:09:02,240 --> 00:09:06,520
+But now everything is scaled
+down into very tiny spaces.
+
+119
+00:09:06,560 --> 00:09:09,120
+The nucleus itself consists of
+
+120
+00:09:10,400 --> 00:09:13,880
+Protons and neutrons are also
+not elementary particles.
+
+121
+00:09:13,920 --> 00:09:15,960
+They also consist of smaller particles.
+
+122
+00:09:16,000 --> 00:09:19,160
+But for the world of nuclear
+physics, we kind of stay there,
+
+123
+00:09:19,200 --> 00:09:23,880
+and we deal with nuclei at the level
+of having protons and neutrons.
+
+124
+00:09:23,920 --> 00:09:29,800
+So the protons in the nucleus will define
+what kind of element we're talking about.
+
+125
+00:09:29,840 --> 00:09:34,920
+So carbon has six protons,
+and hydrogen has one proton.
+
+126
+00:09:34,960 --> 00:09:38,600
+And then the number of neutrons
+doesn't change the element,
+
+127
+00:09:38,640 --> 00:09:42,200
+but it changes the isotope.
+So carbon, for example,
+
+128
+00:09:42,240 --> 00:09:46,120
+with six protons and six neutrons,
+that makes carbon-12,
+
+129
+00:09:46,160 --> 00:09:48,520
+and it's one of the isotopes of carbon.
+
+130
+00:09:48,560 --> 00:09:52,120
+But you can have seven neutrons,
+eight neutrons, nine neutrons,
+
+131
+00:09:52,160 --> 00:09:56,360
+and it's still carbon, however,
+its nuclear properties will change.
+
+132
+00:09:56,400 --> 00:10:01,400
+So carbon-12 is stable.
+We find it everywhere.
+
+133
+00:10:01,440 --> 00:10:06,360
+But if you go, for example, to carbon-14,
+then that lives for a few thousand years.
+
+134
+00:10:06,400 --> 00:10:11,560
+If you go all the way to carbon-18
+or carbon-20, they still do exist,
+
+135
+00:10:11,600 --> 00:10:14,360
+but they live for a fraction of a second.
+
+136
+00:10:14,400 --> 00:10:17,310
+Acadia: So what is a rare isotope?
+
+137
+00:10:18,400 --> 00:10:21,800
+Dr. Spyrou: So rare just
+means that we can't find them.
+
+138
+00:10:21,840 --> 00:10:24,760
+Typically, it means we can't
+find them naturally on Earth.
+
+139
+00:10:24,800 --> 00:10:29,640
+So when you get a sample from Earth,
+in my example with carbon,
+
+140
+00:10:29,680 --> 00:10:34,725
+we would find carbon-12 and
+carbon-13, and that's it.
+
+141
+00:10:35,600 --> 00:10:41,400
+Every other isotope of carbon, if we want
+to study it, for, whatever application,
+
+142
+00:10:41,440 --> 00:10:45,850
+whatever reason we want to study it for,
+we would have to make in the lab.
+
+143
+00:10:46,080 --> 00:10:51,720
+And as I mentioned earlier, the, some of
+these isotopes live for hundreds of years
+
+144
+00:10:51,760 --> 00:10:57,800
+or thousands of years, and some of
+them live, for a fraction of a second.
+
+145
+00:10:57,840 --> 00:11:02,840
+However, our solar system is of
+the order of 5 billion years old,
+
+146
+00:11:02,880 --> 00:11:06,120
+and so anything that lives
+for less than that, it,
+
+147
+00:11:06,160 --> 00:11:08,980
+you cannot find it naturally on Earth.
+
+148
+00:11:09,280 --> 00:11:12,680
+Acadia: So that leads to
+one of the big questions:
+
+149
+00:11:12,720 --> 00:11:17,215
+Where do the elements in our
+periodic table come from?
+
+150
+00:11:19,360 --> 00:11:25,400
+Dr. Spyrou: It's a very complex and very,
+it can be a very long answer for this one,
+
+151
+00:11:25,440 --> 00:11:29,960
+so I'll keep it short. I'm teaching
+actually here at Michigan State the
+
+152
+00:11:30,000 --> 00:11:34,040
+graduate level course of nuclear
+astrophysics, which goes through the whole
+
+153
+00:11:34,080 --> 00:11:40,575
+thing in, a full semester. So we'll
+get the two-minute version of that.
+
+154
+00:11:42,480 --> 00:11:48,680
+After the Big Bang, what we,
+find the universe, to
+
+155
+00:11:48,720 --> 00:11:54,120
+consist only of hydrogen and helium,
+a little bit of lithium, and that's it.
+
+156
+00:11:54,160 --> 00:11:59,320
+So the hydrogen and the helium we see,
+in the universe is mostly coming from?
+
+157
+00:11:59,360 --> 00:12:03,800
+The Big Bang. And then this is the
+material available for the first stars to
+
+158
+00:12:03,840 --> 00:12:07,800
+form. So the first stars are all
+formed by hydrogen and helium.
+
+159
+00:12:07,840 --> 00:12:13,800
+However, as a star is formed and,
+from whatever cloud is
+
+160
+00:12:13,840 --> 00:12:19,320
+available in that, part of the universe,
+gravitational forces will pull the
+
+161
+00:12:19,360 --> 00:12:25,000
+particles closer and closer together, and
+that then as it gets closer and closer,
+
+162
+00:12:25,040 --> 00:12:28,440
+the central part of the
+star will start to warm up.
+
+163
+00:12:28,480 --> 00:12:32,920
+And if the temperature goes high enough,
+then that hydrogen that we have available
+
+164
+00:12:32,960 --> 00:12:35,240
+in the center of the
+star will start to fuse.
+
+165
+00:12:35,280 --> 00:12:38,025
+So hydrogen fuses into helium.
+
+166
+00:12:39,120 --> 00:12:43,240
+There are many different conditions
+and different stages in a star's life,
+
+167
+00:12:43,280 --> 00:12:47,480
+but during these various stages, we have
+different nuclear reactions happening at
+
+168
+00:12:47,520 --> 00:12:52,120
+the center of a star. And so
+from hydrogen fusing into helium,
+
+169
+00:12:52,160 --> 00:12:55,640
+then we would have helium
+fusing and producing carbon,
+
+170
+00:12:55,680 --> 00:13:01,220
+and we kind of keep going to heavier and
+heavier elements during this evolution of,
+
+171
+00:13:01,260 --> 00:13:07,120
+a star. Depending on How massive a star
+is, this whole process can stop earlier or
+
+172
+00:13:07,160 --> 00:13:13,160
+it can keep going. The most massive stars
+will go all the way to producing iron or
+
+173
+00:13:13,200 --> 00:13:19,775
+iron, area nuclei in their
+center before this process ends.
+
+174
+00:13:20,000 --> 00:13:24,840
+So to go and see the elements that are
+heavier or produce the elements heavier
+
+175
+00:13:24,880 --> 00:13:29,160
+than iron, this doesn't happen during
+kind of the normal evolution of a star.
+
+176
+00:13:29,200 --> 00:13:33,015
+It happens under different conditions
+and different environments.
+
+177
+00:13:33,840 --> 00:13:40,280
+And, again, it's an open field
+of research to figure out exactly
+
+178
+00:13:40,320 --> 00:13:42,200
+how these heavy elements are formed.
+
+179
+00:13:42,240 --> 00:13:46,920
+So this is what my group and many groups
+here at FRIB and around the world are
+
+180
+00:13:46,960 --> 00:13:51,240
+working on to understand how the heavy
+elements are formed in the universe.
+
+181
+00:13:51,280 --> 00:13:52,840
+But we have some basic idea.
+
+182
+00:13:52,880 --> 00:13:59,320
+They're formed mostly through neutron
+capture reactions, either in a slow way,
+
+183
+00:13:59,360 --> 00:14:02,840
+so it's a process called the
+s process, s is for slow,
+
+184
+00:14:02,880 --> 00:14:07,700
+or in a very fast way through
+the r process, r is for rapid.
+
+185
+00:14:08,000 --> 00:14:10,830
+There are other processes in between.
+
+186
+00:14:11,280 --> 00:14:16,680
+So is, kind of a more complicated
+mechanism and, as I said,
+
+187
+00:14:16,720 --> 00:14:18,995
+this is an open question.
+
+188
+00:14:20,000 --> 00:14:26,255
+Acadia: How can an experiment on Earth
+teach us about an explosion in a star?
+
+189
+00:14:27,520 --> 00:14:28,520
+Dr. Spyrou: So
+
+190
+00:14:29,920 --> 00:14:36,120
+when we want to study how stars
+work, then we need to have
+
+191
+00:14:36,160 --> 00:14:40,040
+some basic understanding of what
+conditions we want to study,
+
+192
+00:14:40,080 --> 00:14:43,400
+what kind of stellar environment,
+and what the conditions are in the stellar
+
+193
+00:14:43,440 --> 00:14:46,920
+environment. We don't necessarily
+know exactly what's going on,
+
+194
+00:14:46,960 --> 00:14:51,720
+but we have a rough idea based on
+observations, based on our models,
+
+195
+00:14:51,760 --> 00:14:56,200
+and based on the nuclear physics
+information we have already.
+
+196
+00:14:56,240 --> 00:15:02,120
+But based on all of this, then let's say
+we want to study a particular environment,
+
+197
+00:15:02,160 --> 00:15:06,440
+and there are models that say that a
+certain type of reaction is the important
+
+198
+00:15:06,480 --> 00:15:08,600
+reaction happening inside that star.
+
+199
+00:15:08,640 --> 00:15:13,795
+Then we need to design an experiment
+that will study that reaction,
+
+200
+00:15:14,080 --> 00:15:18,840
+at conditions that will match
+the conditions inside the star,
+
+201
+00:15:18,880 --> 00:15:21,240
+so namely the temperature of the star?
+
+202
+00:15:21,280 --> 00:15:25,400
+So what we have to do is get,
+okay, in this stellar environment,
+
+203
+00:15:25,440 --> 00:15:30,440
+this is the temperature that exists, and
+we need to translate that temperature into
+
+204
+00:15:30,480 --> 00:15:34,520
+a velocity for our particles so that when
+we have that nuclear reaction happening,
+
+205
+00:15:34,560 --> 00:15:37,080
+that it matches those same conditions.
+
+206
+00:15:37,120 --> 00:15:43,080
+So this is what we do. If you
+translate the temperatures in stars to
+
+207
+00:15:43,120 --> 00:15:48,840
+lab energies, it actually comes out
+that it's not a very high energy.
+
+208
+00:15:48,880 --> 00:15:54,650
+So for example, here at FRIB,
+we go to energies that are 150,
+
+209
+00:15:54,880 --> 00:16:00,250
+200 MeV per nucleon.
+Those are the units that we use.
+
+210
+00:16:00,480 --> 00:16:05,800
+However, the stellar environment,
+even the most hot environment,
+
+211
+00:16:05,840 --> 00:16:10,280
+the supernova explosion,
+for example, gigakelvin of energy,
+
+212
+00:16:10,320 --> 00:16:15,480
+when you translate that into the lab,
+it's more like a three MeV per nucleon,
+
+213
+00:16:15,520 --> 00:16:21,640
+so it's much smaller. However,
+we need the high energies here,
+
+214
+00:16:21,680 --> 00:16:27,640
+in the lab to produce the rare isotopes,
+and then we need to slow the particles
+
+215
+00:16:27,680 --> 00:16:30,760
+down so that they are right
+at the astrophysical energies.
+
+216
+00:16:30,800 --> 00:16:35,320
+And then we can measure the reactions
+at the right conditions that,
+
+217
+00:16:35,360 --> 00:16:38,680
+tell us something about
+the stellar environment.
+
+218
+00:16:38,720 --> 00:16:42,675
+Acadia: So briefly,
+how does FRIB make the isotopes?
+
+219
+00:16:43,520 --> 00:16:46,800
+Dr. Spyrou: We always have to start
+with something that exists on Earth.
+
+220
+00:16:46,840 --> 00:16:50,495
+This is, We can't start
+with anything else.
+
+221
+00:16:51,520 --> 00:16:57,960
+And, there's a particle accelerator that
+will get whatever it is that we start
+
+222
+00:16:58,000 --> 00:17:01,100
+with, and it will, make it go really fast.
+
+223
+00:17:01,140 --> 00:17:04,600
+We we're talking about
+50% the speed of light.
+
+224
+00:17:04,640 --> 00:17:09,225
+When the particles go this fast,
+then they hit a target,
+
+225
+00:17:09,520 --> 00:17:15,080
+when they do that, the dominant
+reaction at these energies is called
+
+226
+00:17:15,120 --> 00:17:19,640
+fragmentation. So your initial
+nucleus that is coming down the pipe,
+
+227
+00:17:19,680 --> 00:17:24,440
+it will break into pieces. And out of
+all the pieces that are coming out,
+
+228
+00:17:24,480 --> 00:17:28,200
+some of them will be stable
+nuclei that you can find on Earth,
+
+229
+00:17:28,240 --> 00:17:30,840
+and we have other ways of studying those.
+
+230
+00:17:30,880 --> 00:17:32,680
+We don't need to do it here.
+
+231
+00:17:32,720 --> 00:17:36,200
+However, some of them will
+be these rare isotopes?
+
+232
+00:17:36,240 --> 00:17:41,320
+That we're interested in. So then the next
+step is to have a very powerful filter.
+
+233
+00:17:41,360 --> 00:17:44,520
+It's called a fragment, separator.
+
+234
+00:17:44,560 --> 00:17:49,240
+So this filter will filter out all the
+things that you're not interested in and
+
+235
+00:17:49,280 --> 00:17:54,360
+isolate the one isotope, rare isotope that
+we want to study in our experiment and
+
+236
+00:17:54,400 --> 00:17:59,560
+then send it down into the experimental
+station where whatever experiment we want
+
+237
+00:17:59,600 --> 00:18:03,480
+to study, is sitting there waiting.
+
+238
+00:18:03,520 --> 00:18:08,120
+So it can either be implanted into
+a detector so we can watch for its,
+
+239
+00:18:08,160 --> 00:18:13,000
+decay to happen, or it can hit another
+target nucleus So we can look for those
+
+240
+00:18:13,040 --> 00:18:17,480
+reactions that are happening out, and then
+we have detectors around it to detect the
+
+241
+00:18:17,520 --> 00:18:20,600
+reaction products or the decay products.
+
+242
+00:18:20,640 --> 00:18:25,545
+Acadia: How do you measure a nucleus
+that lasts for only a moment.
+
+243
+00:18:27,600 --> 00:18:30,120
+Dr. Spyrou: It's the
+sensitivity of our detectors,
+
+244
+00:18:30,160 --> 00:18:33,000
+and it's the speed of these particles.
+
+245
+00:18:33,040 --> 00:18:36,360
+So when the facility
+produces these rare isotopes,
+
+246
+00:18:36,400 --> 00:18:42,680
+it takes some tens of nanoseconds for
+the particles from production to make
+
+247
+00:18:42,720 --> 00:18:48,840
+it into our detectors.
+So anything lives at least some tens of
+
+248
+00:18:48,880 --> 00:18:52,920
+nanoseconds, it will make it to
+our detector so we can detect it.
+
+249
+00:18:52,960 --> 00:18:57,640
+So this is How fast, And then our
+detectors themselves are even more
+
+250
+00:18:57,680 --> 00:18:59,320
+sensitive than the nanoseconds.
+
+251
+00:18:59,360 --> 00:19:03,240
+It's under nanosecond sensitivity
+for the detectors themselves.
+
+252
+00:19:03,280 --> 00:19:08,600
+And so, a nucleus that lives
+for a millisecond or a second,
+
+253
+00:19:08,640 --> 00:19:11,160
+this is a huge amount of time, right?
+
+254
+00:19:11,200 --> 00:19:16,200
+We can produce it, we can, implant it
+or have another reaction happen with it,
+
+255
+00:19:16,240 --> 00:19:22,050
+and we have kind of the time flexibility
+to do that because of the sensitivity.
+
+256
+00:19:22,480 --> 00:19:27,700
+Acadia: How do you trust a measurement
+when you can only get so few atoms?
+
+257
+00:19:29,120 --> 00:19:35,160
+Dr. Spyrou: When you only measure very
+few, then you better calibrate and
+
+258
+00:19:35,200 --> 00:19:40,120
+confirm and validate your
+experimental setup very well.
+
+259
+00:19:40,160 --> 00:19:44,200
+And this is what we do.
+So we will always, for an experiment,
+
+260
+00:19:44,240 --> 00:19:50,280
+especially a new discovery experiment
+where you expect maybe a handful of nuclei
+
+261
+00:19:50,320 --> 00:19:56,600
+in a week, then at the same time we
+will also measure a lot of other nuclei
+
+262
+00:19:56,640 --> 00:20:00,200
+that we know their properties and
+we know What to expect about them.
+
+263
+00:20:00,240 --> 00:20:02,520
+They have been seen before in experiments.
+
+264
+00:20:02,560 --> 00:20:08,280
+And so then you calibrate your detectors
+and your system and everything is,
+
+265
+00:20:08,320 --> 00:20:10,520
+you know, perfectly matched.
+
+266
+00:20:10,560 --> 00:20:16,760
+And then when you see something at a place
+or a location in your data where this is
+
+267
+00:20:16,800 --> 00:20:21,560
+where you would expect the new information
+to come in, then you know that, you know,
+
+268
+00:20:21,600 --> 00:20:25,080
+if everything else is calibrated,
+then you know this is a new discovery.
+
+269
+00:20:25,120 --> 00:20:26,600
+This is where you see the new thing.
+
+270
+00:20:26,640 --> 00:20:28,360
+But yes, you have to convince yourself.
+
+271
+00:20:28,400 --> 00:20:34,680
+You can't just jump from that I talked
+about before to carbon-20 with nothing in
+
+272
+00:20:34,720 --> 00:20:39,720
+between. So you kind of slowly get there
+and you know everything in between,
+
+273
+00:20:39,760 --> 00:20:43,460
+you understand your system,
+and then you can see the new thing.
+
+274
+00:20:43,600 --> 00:20:49,800
+Acadia: What did the 2017 neutron star
+merger show you about where gold and other
+
+275
+00:20:49,840 --> 00:20:52,255
+heavy elements come from?
+
+276
+00:20:52,720 --> 00:20:57,240
+Dr. Spyrou: Yeah, 2017 was a big year.
+
+277
+00:20:57,280 --> 00:21:03,480
+It was an important year because of
+the neutron star merger discovery.
+
+278
+00:21:03,520 --> 00:21:07,080
+Just to take a step back,
+just to give you the picture,
+
+279
+00:21:07,120 --> 00:21:11,800
+we talked a little bit about heavy element
+nucleosynthesis and How it's still an open
+
+280
+00:21:11,840 --> 00:21:16,680
+question. So about half of the heavy
+elements, we know that they are produced
+
+281
+00:21:16,720 --> 00:21:19,480
+through this r-process
+that I mentioned before.
+
+282
+00:21:19,520 --> 00:21:25,320
+However, we did not have,
+at the time, any, confirmed
+
+283
+00:21:25,360 --> 00:21:29,080
+astrophysical site where the
+r-process, could take place.
+
+284
+00:21:29,120 --> 00:21:32,840
+We have models, and the
+models have, Make predictions,
+
+285
+00:21:32,880 --> 00:21:35,880
+and we have a good idea of
+what conditions to expect,
+
+286
+00:21:35,920 --> 00:21:38,600
+but we did not have a confirmed site.
+
+287
+00:21:38,640 --> 00:21:45,000
+And this is a difficult thing to do
+because the way that these models work is
+
+288
+00:21:45,040 --> 00:21:50,760
+that you have your observations,
+and the observations come from stars,
+
+289
+00:21:50,800 --> 00:21:53,880
+and it's not The r-process
+is an explosive process,
+
+290
+00:21:53,920 --> 00:21:56,840
+so the whole thing is
+done in a couple seconds.
+
+291
+00:21:56,880 --> 00:22:02,360
+And then whatever was produced during
+this r-process kind of slowly decays,
+
+292
+00:22:02,400 --> 00:22:07,480
+all the produced isotopes decay slowly,
+and then they end up with some stable
+
+293
+00:22:07,520 --> 00:22:11,000
+isotopes. And then those stable
+isotopes are sitting there,
+
+294
+00:22:11,040 --> 00:22:15,640
+and billions of years later, we see
+a signature of these isotopes in our
+
+295
+00:22:15,680 --> 00:22:21,320
+telescopes. So what we see today as a
+signature of our process is something that
+
+296
+00:22:21,360 --> 00:22:23,640
+happened billions of years ago.
+
+297
+00:22:23,680 --> 00:22:29,960
+So there's a very long time lag
+there to get the information.
+
+298
+00:22:30,000 --> 00:22:34,360
+So the important thing about the 2017
+event was that it was something that we
+
+299
+00:22:34,400 --> 00:22:37,295
+could see the information coming live.
+
+300
+00:22:37,580 --> 00:22:41,800
+It was not live. Again, it happened a long
+time ago, but we had the time signature,
+
+301
+00:22:41,840 --> 00:22:46,840
+the time evolution. So it was all
+of a sudden this huge amount of new
+
+302
+00:22:46,880 --> 00:22:51,800
+information, new observations, that now
+our models had to we had to calibrate our
+
+303
+00:22:51,840 --> 00:22:56,920
+models against. It wasn't just these
+stellar abundances from billions of years
+
+304
+00:22:56,960 --> 00:22:59,160
+ago. There was a lot more information.
+
+305
+00:22:59,200 --> 00:23:03,720
+And so this allowed the
+models to be refined.
+
+306
+00:23:03,760 --> 00:23:09,160
+It gave us one site for the r-process that
+is now confirmed, neutron star mergers.
+
+307
+00:23:09,200 --> 00:23:12,380
+Yes, we know that this
+is where it's happening.
+
+308
+00:23:12,420 --> 00:23:17,450
+Still It created a lot more new
+questions compared to It answered a lot,
+
+309
+00:23:17,490 --> 00:23:19,960
+but it created also a
+lot of new questions.
+
+310
+00:23:20,000 --> 00:23:26,280
+So now we know neutron star mergers
+produce gold and other heavy elements,
+
+311
+00:23:26,320 --> 00:23:29,160
+but we don't know if it's the only source.
+
+312
+00:23:29,200 --> 00:23:32,040
+Most probably, now we know that it's not.
+
+313
+00:23:32,080 --> 00:23:35,000
+If there are other sources,
+how much do they contribute?
+
+314
+00:23:35,040 --> 00:23:38,520
+How much of these elements that are
+produced in the neutron star merger,
+
+315
+00:23:38,560 --> 00:23:42,520
+how much of that is ejected out
+into the interstellar medium?
+
+316
+00:23:42,560 --> 00:23:45,800
+There are still a lot of questions
+unanswered in this field,
+
+317
+00:23:45,840 --> 00:23:50,180
+but it was definitely a very
+exciting time, the 2017 event.
+
+318
+00:23:51,120 --> 00:23:55,150
+Acadia: How do you estimate
+a nucleus you cannot measure?
+
+319
+00:23:55,920 --> 00:24:01,560
+Dr. Spyrou: You measure a lot of the
+signatures and a lot of the information
+
+320
+00:24:01,600 --> 00:24:04,195
+around it. It's,
+
+321
+00:24:05,180 --> 00:24:09,800
+you have a nucleus that you want to study,
+maybe you can shoot other particles at it
+
+322
+00:24:09,840 --> 00:24:12,490
+and see how they scatter
+and where they go.
+
+323
+00:24:12,530 --> 00:24:18,130
+You can, study the, its decay
+properties, and from that,
+
+324
+00:24:18,170 --> 00:24:23,760
+then again, combined with theoretical
+models, you can try to understand what do
+
+325
+00:24:23,800 --> 00:24:28,505
+these decay properties, what do they
+tell you about the nucleus itself?
+
+326
+00:24:28,960 --> 00:24:35,160
+I'll give an example.
+So if let's say we have a wall
+
+327
+00:24:35,200 --> 00:24:41,560
+and it's a very soft wall,
+so we can actually put an imprint on it.
+
+328
+00:24:41,600 --> 00:24:46,360
+And if you get, I don't know,
+a football and you shoot it at the wall,
+
+329
+00:24:46,400 --> 00:24:51,640
+then it will leave an imprint and
+the football comes out of the wall.
+
+330
+00:24:51,680 --> 00:24:54,360
+It doesn't stay there,
+but you can see that there's a hole,
+
+331
+00:24:54,400 --> 00:24:59,560
+a football-shaped hole. So you don't need
+to see the football itself to know what it
+
+332
+00:24:59,600 --> 00:25:03,160
+looks like, how big it is,
+what its shape is.
+
+333
+00:25:03,200 --> 00:25:07,960
+You can infer that, information from
+looking at the signatures, in this case,
+
+334
+00:25:08,000 --> 00:25:10,600
+the imprint on the wall.
+So it's a similar thing.
+
+335
+00:25:10,640 --> 00:25:12,760
+We can shoot other
+particles at the nuclei.
+
+336
+00:25:12,800 --> 00:25:17,800
+We see what comes out, and then from that
+infer what nuclei, what shapes they are,
+
+337
+00:25:17,840 --> 00:25:20,655
+what sizes they are, what they look like.
+
+338
+00:25:20,880 --> 00:25:24,600
+Acadia: For those who are wondering
+how this relates to the real world,
+
+339
+00:25:24,640 --> 00:25:28,745
+why is it so important to
+understand these nuclei?
+
+340
+00:25:29,440 --> 00:25:34,280
+Dr. Spyrou: There are many reasons
+scientists study nuclei in general and
+
+341
+00:25:34,320 --> 00:25:36,600
+rare isotopes in particular.
+
+342
+00:25:36,640 --> 00:25:41,720
+And I think a big thing
+that drives us is curiosity.
+
+343
+00:25:41,760 --> 00:25:45,765
+It's basic This is what basic research is.
+
+344
+00:25:46,880 --> 00:25:51,210
+It's the simple thing that you,
+you're sitting and,
+
+345
+00:25:51,280 --> 00:25:56,920
+on your balcony in the evening and you
+look at the sky and you see the stars,
+
+346
+00:25:56,960 --> 00:26:01,480
+and you start to wonder, hmm, why do they
+look like that, and why do they shine,
+
+347
+00:26:01,520 --> 00:26:05,560
+and how far away are they,
+and what is going on in their center?"
+
+348
+00:26:05,600 --> 00:26:09,640
+And so these kind of questions
+are driving basic research,
+
+349
+00:26:09,680 --> 00:26:11,400
+and it's the same thing with nuclei.
+
+350
+00:26:11,440 --> 00:26:14,600
+How big are they? Do Can
+we get different shapes?
+
+351
+00:26:14,640 --> 00:26:18,440
+What happens if I smash
+two of them together?
+
+352
+00:26:18,480 --> 00:26:22,600
+What's going to come out? What happens if
+I smash them together but now at a higher
+
+353
+00:26:22,640 --> 00:26:27,800
+energy? So there are many different
+things, and this is what basic research
+
+354
+00:26:27,840 --> 00:26:32,740
+is, answering the curiosity
+about how the world works.
+
+355
+00:26:33,040 --> 00:26:39,080
+At the same time, this is also,
+many scientists are driven not by just the
+
+356
+00:26:39,120 --> 00:26:44,760
+curiosity of how things work, but also
+how can I use this new information to make
+
+357
+00:26:44,800 --> 00:26:51,160
+something useful? So the classic
+example is with rare isotopes
+
+358
+00:26:51,200 --> 00:26:56,280
+is that smart people saw the use
+of these rare isotopes in medicine,
+
+359
+00:26:56,320 --> 00:27:01,640
+and today a lot of rare isotopes are used,
+in different nuclear, experiments.
+
+360
+00:27:01,680 --> 00:27:07,160
+But rare isotopes specifically are
+used to diagnose and treat disease,
+
+361
+00:27:07,200 --> 00:27:11,800
+like cancer, for example.
+And this is, to do that,
+
+362
+00:27:11,840 --> 00:27:16,200
+you first have to really understand their
+properties, the properties of nuclei?
+
+363
+00:27:16,240 --> 00:27:21,080
+So that you can use them in a safe way,
+in whatever application.
+
+364
+00:27:21,120 --> 00:27:25,480
+Acadia: Are machines getting better than
+physicists at predicting the properties of
+
+365
+00:27:25,520 --> 00:27:28,435
+nuclei nobody has measured?
+
+366
+00:27:29,280 --> 00:27:31,365
+Dr. Spyrou: Right now I'll say no.
+
+367
+00:27:31,760 --> 00:27:36,570
+I don't know what's going to happen
+in 10, 20 years, but right now,
+
+368
+00:27:37,920 --> 00:27:44,120
+the machines,
+AI is giving us good tools, I
+
+369
+00:27:44,160 --> 00:27:49,880
+would say. But still, we need to
+be the ones to ask the questions.
+
+370
+00:27:49,920 --> 00:27:56,440
+We And what questions do we want
+answered, and then we can use AI
+
+371
+00:27:56,480 --> 00:27:59,400
+more as a tool to help us get there.
+
+372
+00:27:59,440 --> 00:28:02,105
+It will help us get there faster.
+
+373
+00:28:02,480 --> 00:28:08,840
+But, if we as scientists are not
+there to ask these questions and drive
+
+374
+00:28:08,880 --> 00:28:12,520
+the process, I don't know.
+Maybe in the future it will,
+
+375
+00:28:12,560 --> 00:28:16,575
+but right now I don't think
+that this is the case.
+
+376
+00:28:17,010 --> 00:28:20,600
+Acadia: Ten to 20 years from now,
+what do you think someone will be doing
+
+377
+00:28:20,640 --> 00:28:23,365
+differently in your job because of AI?
+
+378
+00:28:24,240 --> 00:28:27,400
+Dr. Spyrou: As I said, AI?
+Can be a very useful tool.
+
+379
+00:28:27,440 --> 00:28:31,120
+It can accelerate the process, a lot.
+
+380
+00:28:31,160 --> 00:28:35,520
+The one example I can
+give, is programming.
+
+381
+00:28:35,560 --> 00:28:40,360
+It's our students when they come
+here to learn, undergraduate,
+
+382
+00:28:40,400 --> 00:28:43,800
+graduate students when they come here to
+learn, they are training to be nuclear
+
+383
+00:28:43,840 --> 00:28:47,800
+physicists. They're not training to
+be computer scientists, for example.
+
+384
+00:28:47,840 --> 00:28:53,000
+However, in the process to get there,
+they need to have the skills to program
+
+385
+00:28:53,040 --> 00:28:58,920
+whatever it is that they need to program,
+from controlling our equipment to creating
+
+386
+00:28:58,960 --> 00:29:05,000
+models and so on. And so with AI they
+can They don't need to focus on the
+
+387
+00:29:05,040 --> 00:29:07,800
+programming so much,
+but they can focus on the physics.
+
+388
+00:29:07,840 --> 00:29:14,200
+They still we still cannot trust that
+what comes out of the AI machine will
+
+389
+00:29:14,240 --> 00:29:16,600
+be 100% correct on the first try.
+
+390
+00:29:16,640 --> 00:29:21,880
+We're still the physicists and we are
+still need to control and diagnose and
+
+391
+00:29:21,920 --> 00:29:23,960
+make sure that everything is correct.
+
+392
+00:29:24,000 --> 00:29:27,785
+However, it can make this
+process go much faster.
+
+393
+00:29:28,160 --> 00:29:32,360
+Acadia: What's one concrete thing a
+student can do in the next year to start
+
+394
+00:29:32,400 --> 00:29:35,055
+moving towards this kind of work?
+
+395
+00:29:35,840 --> 00:29:40,600
+Dr. Spyrou: So I think because we
+don't know where this is going,
+
+396
+00:29:40,640 --> 00:29:44,120
+I would say if you asked me
+this question five years ago,
+
+397
+00:29:44,160 --> 00:29:49,800
+I would definitely say you should, go You
+should, learn programming because this is
+
+398
+00:29:49,840 --> 00:29:53,880
+something that you don't know in advance,
+but this is something that you will need
+
+399
+00:29:53,920 --> 00:29:59,560
+every day, in your life as a researcher,
+and this is the part that maybe now gets
+
+400
+00:29:59,600 --> 00:30:05,160
+reduced. And I think the part that is hard
+to get from a machine and it really has to
+
+401
+00:30:05,200 --> 00:30:07,560
+come from you is the curiosity part.
+
+402
+00:30:07,600 --> 00:30:13,460
+So I would say, try to be more
+curious, learn, read books,
+
+403
+00:30:14,560 --> 00:30:18,840
+listen to podcasts, things,
+you know, that drive your curiosity,
+
+404
+00:30:18,880 --> 00:30:23,880
+and find the things that you're interested
+in because you will always be better at
+
+405
+00:30:23,920 --> 00:30:26,280
+the things that you like
+to spend your time on.
+
+406
+00:30:26,320 --> 00:30:30,280
+If you're forced to spend your time on
+something, then you will just do the
+
+407
+00:30:30,320 --> 00:30:32,280
+minimum, the least amount of work.
+
+408
+00:30:32,320 --> 00:30:35,960
+But if it's something that you
+want to do yourself, then this is,
+
+409
+00:30:36,000 --> 00:30:39,880
+something you'll spend more time and
+you'll get better and better at it.
+
+410
+00:30:39,920 --> 00:30:44,600
+Acadia: What skill do you think matters
+in your job more than most students would
+
+411
+00:30:44,640 --> 00:30:45,785
+expect?
+
+412
+00:30:46,480 --> 00:30:49,000
+Dr. Spyrou: Collaboration, I'll say.
+
+413
+00:30:49,040 --> 00:30:50,040
+It's,
+
+414
+00:30:52,240 --> 00:30:57,560
+I think the picture, we all grow up and we
+have the picture of the scientist isolated
+
+415
+00:30:57,600 --> 00:31:01,960
+in their office, and then they are,
+they just jump up and say, I found it.
+
+416
+00:31:02,000 --> 00:31:06,280
+I discovered something." And this is far,
+especially for an experimentalist,
+
+417
+00:31:06,320 --> 00:31:12,520
+this is far from the truth. I have never
+in my life run an experiment by myself or
+
+418
+00:31:12,560 --> 00:31:14,680
+even just with my own research group.
+
+419
+00:31:14,720 --> 00:31:18,360
+We always collaborate with
+different groups, and it's, it,
+
+420
+00:31:18,400 --> 00:31:21,160
+in our experiment it's
+not huge collaborations.
+
+421
+00:31:21,200 --> 00:31:23,480
+It's 10, 15 people collaborations.
+
+422
+00:31:23,520 --> 00:31:28,840
+There are other physics, research where
+they need thousands of collaborators,
+
+423
+00:31:28,880 --> 00:31:34,360
+but it's, I think it's almost impossible
+to find a case where a person will do
+
+424
+00:31:34,400 --> 00:31:36,120
+something just by themselves.
+
+425
+00:31:36,160 --> 00:31:40,760
+And so being able to talk to
+people and communicate well,
+
+426
+00:31:40,800 --> 00:31:44,520
+this is an important skill that
+people don't realize is needed.
+
+427
+00:31:44,560 --> 00:31:48,600
+Especially these days, we are all attached
+to our phones and on social media,
+
+428
+00:31:48,640 --> 00:31:54,440
+and we are texting, and we are not used
+to so much talking face to face and try to
+
+429
+00:31:54,480 --> 00:31:57,480
+communicate our ideas with each other.
+
+430
+00:31:57,520 --> 00:32:02,120
+And even disagreeing with each other,
+that's also a skill to learn that you can
+
+431
+00:32:02,160 --> 00:32:06,520
+disagree and it's still okay as long as
+you have the reasons and you can justify
+
+432
+00:32:06,560 --> 00:32:13,000
+and you can communicate. So yeah,
+people communication is important.
+
+433
+00:32:13,520 --> 00:32:16,840
+Acadia: Well, you can't run these
+big experiments on your own.
+
+434
+00:32:16,880 --> 00:32:20,360
+You just can't be an expert at everything.
+
+435
+00:32:20,400 --> 00:32:22,270
+Dr. Spyrou: Yeah, correct.
+
+436
+00:32:22,720 --> 00:32:27,240
+Acadia: So what is the biggest question
+you wish in your field that someone could
+
+437
+00:32:27,280 --> 00:32:31,205
+answer? And is AI
+getting any closer to it?
+
+438
+00:32:32,240 --> 00:32:35,320
+Dr. Spyrou: So in my field of research,
+we're still looking at heavy element
+
+439
+00:32:35,360 --> 00:32:39,560
+nucleosynthesis. It's a very specific
+question, but it's, still very important.
+
+440
+00:32:39,600 --> 00:32:43,320
+It's such a basic question
+because half of the elements,
+
+441
+00:32:43,360 --> 00:32:47,955
+more than half of the elements are in
+this category, these heavy elements.
+
+442
+00:32:48,080 --> 00:32:54,520
+And it's amazing to be in 2026 and we
+still don't have all the answers yet,
+
+443
+00:32:54,560 --> 00:32:59,700
+considering that the field of nuclear
+astrophysics started in the 1950s,
+
+444
+00:33:00,000 --> 00:33:05,240
+even before that. But in the 1950s, we
+already had like a comprehensive theory of
+
+445
+00:33:05,280 --> 00:33:07,560
+where all the elements are coming from.
+
+446
+00:33:07,600 --> 00:33:12,440
+And so, you know, you say, "Oh,
+Maybe it's small changes since then.
+
+447
+00:33:12,480 --> 00:33:15,700
+We have it all figured
+out," and we really don't.
+
+448
+00:33:16,480 --> 00:33:21,560
+AI, I don't think that it has any
+better answers than we do right now,
+
+449
+00:33:21,600 --> 00:33:28,040
+and it will also, it might help
+us combine information better.
+
+450
+00:33:28,080 --> 00:33:31,320
+Nuclear astrophysics is an
+interdisciplinary field,
+
+451
+00:33:31,360 --> 00:33:36,600
+so we need the astronomical observations,
+many different astronomical observations.
+
+452
+00:33:36,640 --> 00:33:41,320
+We're in this multi-messenger era
+where you can get different pieces of
+
+453
+00:33:41,360 --> 00:33:45,295
+information from astronomical
+observations all at once.
+
+454
+00:33:45,760 --> 00:33:51,640
+AI might help us, analyze that
+data faster and, it might help us
+
+455
+00:33:51,680 --> 00:33:56,805
+write or create bigger
+and better models for it?
+
+456
+00:33:56,880 --> 00:33:59,560
+Or design better,
+bigger and better experiments.
+
+457
+00:33:59,600 --> 00:34:05,880
+But still, you still need the researchers
+to work together and to get to
+
+458
+00:34:05,920 --> 00:34:07,390
+these answers.
+
+459
+00:34:07,920 --> 00:34:12,920
+Acadia: And finally, I know you mentioned
+that curiosity is such an important skill
+
+460
+00:34:12,960 --> 00:34:17,080
+and that you should be reading different
+literatures and figuring out if you like
+
+461
+00:34:17,120 --> 00:34:22,200
+this. Do you have any books, podcasts,
+or other media you would recommend for a
+
+462
+00:34:22,240 --> 00:34:24,735
+student who wants to learn more?
+
+463
+00:34:25,280 --> 00:34:28,970
+Dr. Spyrou: Yeah, and I don't know,
+maybe I can give you links to put,
+
+464
+00:34:29,760 --> 00:34:34,760
+to attach to this podcast.
+But again, it depends on what level.
+
+465
+00:34:34,800 --> 00:34:37,800
+There are textbooks. Typically,
+the textbooks are more?
+
+466
+00:34:37,840 --> 00:34:44,180
+For a graduate level, maybe a little bit
+advanced, undergraduate, physics level.
+
+467
+00:34:44,320 --> 00:34:48,840
+But there are, education material
+for students of all ages.
+
+468
+00:34:48,880 --> 00:34:52,120
+We have some at the FRIB website, for
+example, if someone wants to know about
+
+469
+00:34:52,160 --> 00:34:57,480
+FRIB itself. There are some videos
+out there that scientists recorder,
+
+470
+00:34:57,520 --> 00:35:00,510
+recorded exactly for this purpose.
+
+471
+00:35:00,640 --> 00:35:04,180
+So I'm happy to help to send some links.
+
+472
+00:35:04,480 --> 00:35:08,085
+Acadia: Thank you so much for
+joining us today Thank you
+
+473
+00:35:12,780 --> 00:35:18,240
+This has been Paths of Curiosity in an AI
+World, exploring careers through the lens
+
+474
+00:35:18,280 --> 00:35:21,670
+of AI. Until then, stay
+
+475
+00:35:26,780 --> 00:35:26,900
+curious.

@@ -1,0 +1,2735 @@
+1
+00:00:04,340 --> 00:00:09,720
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,760 --> 00:00:12,120
+careers through the lens of AI.
+
+3
+00:00:12,160 --> 00:00:17,480
+Right now, less than ten percent of
+Americans who need lawyers can actually
+
+4
+00:00:17,520 --> 00:00:21,320
+get one, and that number
+hasn't moved in years.
+
+5
+00:00:21,360 --> 00:00:25,560
+Leonard thinks AI might
+finally change that.
+
+6
+00:00:25,600 --> 00:00:27,625
+Let's get curious
+
+7
+00:00:31,030 --> 00:00:36,040
+Jen Leonard is the founder of Creative
+Lawyers, a consultancy helping law firms,
+
+8
+00:00:36,080 --> 00:00:41,600
+corporate legal departments, and courts
+modernize how they practice and serve
+
+9
+00:00:41,640 --> 00:00:46,150
+clients. Before launching her company, she
+was the first chief innovation officer and
+
+10
+00:00:46,190 --> 00:00:51,210
+executive director of the Future of
+Profession Initiative at Penn Carey Law
+
+11
+00:00:51,250 --> 00:00:57,270
+School, where she taught generative AI in
+law practice, design thinking for lawyers,
+
+12
+00:00:57,310 --> 00:01:00,810
+and modern law firm business
+and innovation strategies.
+
+13
+00:01:00,850 --> 00:01:05,870
+She has also taught design thinking to
+senior executives in Wharton's Executive
+
+14
+00:01:05,910 --> 00:01:10,920
+MBA program. She hosts several
+podcasts about the legal profession,
+
+15
+00:01:10,960 --> 00:01:16,990
+including 2030 Vision: AI and the
+Future of Law, As well as Fast Tracked:
+
+16
+00:01:17,030 --> 00:01:20,020
+Emergent Issues in the Legal Profession.
+
+17
+00:01:20,060 --> 00:01:24,570
+Before Penn, she practiced law for 10
+years, including serving as a chief of
+
+18
+00:01:24,610 --> 00:01:29,120
+staff to the City of Philadelphia Law
+Department, as well as a litigator at a
+
+19
+00:01:29,160 --> 00:01:34,010
+Center City law firm,
+And as a judicial law clerk.
+
+20
+00:01:34,210 --> 00:01:40,240
+She graduated from Penn State University
+with high honors in 2000 and from Penn
+
+21
+00:01:40,280 --> 00:01:46,550
+Carey Law in 2004. She was
+named to the ABA's 2024 Women
+
+22
+00:01:46,590 --> 00:01:52,370
+in Legal Tech list, is a fellow of the
+College of Law Practice Management,
+
+23
+00:01:52,410 --> 00:01:57,350
+and serves on the board
+of the Pro Bono Institute.
+
+24
+00:01:57,460 --> 00:02:00,960
+Ms. Leonard, thank you
+so much for joining us.
+
+25
+00:02:01,000 --> 00:02:03,150
+Ms. Leonard: Oh, it's such a
+pleasure to be here, Acadia.
+
+26
+00:02:03,190 --> 00:02:06,520
+I'm really excited for the conversation.
+
+27
+00:02:06,560 --> 00:02:10,360
+Acadia: Most of our listeners have never
+thought about what it means to be a lawyer
+
+28
+00:02:10,400 --> 00:02:15,320
+in an AI world, or that the legal
+profession itself is being completely
+
+29
+00:02:15,360 --> 00:02:20,490
+rebuilt right now. What does
+your work look like day to day?
+
+30
+00:02:21,840 --> 00:02:23,560
+Ms. Leonard: Yeah, I love this question.
+
+31
+00:02:23,600 --> 00:02:26,040
+And because I think about
+these things all the time,
+
+32
+00:02:26,080 --> 00:02:29,480
+maybe I sometimes assume that
+everybody's thinking about them.
+
+33
+00:02:29,520 --> 00:02:33,160
+My work day to day, I own a
+company called Creative Lawyers,
+
+34
+00:02:33,200 --> 00:02:37,080
+and we work with all different
+stakeholders in the legal profession,
+
+35
+00:02:37,120 --> 00:02:42,200
+including law firms, corporate legal
+departments, courts, law schools,
+
+36
+00:02:42,240 --> 00:02:45,960
+to think about how AI is
+impacting the profession,
+
+37
+00:02:46,000 --> 00:02:50,440
+what it means for the economic business
+models of law firms in particular,
+
+38
+00:02:50,480 --> 00:02:55,640
+but also. The educational models of law
+schools and what skills we need to be
+
+39
+00:02:55,680 --> 00:03:00,360
+teaching lawyers at all levels,
+particularly the junior levels in ways
+
+40
+00:03:00,400 --> 00:03:04,200
+that are different than we've
+approached legal education in the past.
+
+41
+00:03:04,240 --> 00:03:08,280
+So I spend all of my time thinking
+endlessly about these questions.
+
+42
+00:03:08,320 --> 00:03:13,240
+I have some answers for some of them and
+many of them don't have easy answers yet,
+
+43
+00:03:13,280 --> 00:03:16,500
+but, it's an exciting time
+to be working in legal.
+
+44
+00:03:17,840 --> 00:03:21,960
+Acadia: So could you maybe walk us through
+your path from where you were as a student
+
+45
+00:03:22,000 --> 00:03:23,930
+to where you are now?
+
+46
+00:03:25,200 --> 00:03:26,200
+Ms. Leonard: Yeah, absolutely.
+
+47
+00:03:26,240 --> 00:03:30,120
+It was a long and winding road and
+sometimes when you look at somebody's,
+
+48
+00:03:30,160 --> 00:03:33,480
+bio, it looks like it's really well
+thought out and they intended to be where
+
+49
+00:03:33,520 --> 00:03:36,840
+they are and nothing could
+be further from the truth.
+
+50
+00:03:36,880 --> 00:03:41,720
+In my case, I graduated. College
+right at the end of the nineties.
+
+51
+00:03:41,760 --> 00:03:44,840
+And at that time a lot of
+people were going to law school,
+
+52
+00:03:44,880 --> 00:03:47,800
+particularly liberal arts majors,
+which is what I was.
+
+53
+00:03:47,840 --> 00:03:51,960
+And the idea was you could do anything
+with a law degree, so if you like school,
+
+54
+00:03:52,000 --> 00:03:55,720
+you should continue going
+to school in law school.
+
+55
+00:03:55,760 --> 00:03:57,880
+And that's exactly what I did.
+
+56
+00:03:57,920 --> 00:04:03,320
+I found the law school education
+experience very challenging as compared
+
+57
+00:04:03,360 --> 00:04:08,040
+with. Educational experiences I'd had in
+college and high school in ways that I
+
+58
+00:04:08,080 --> 00:04:11,960
+think have changed for the better,
+for a lot of today's law students.
+
+59
+00:04:12,000 --> 00:04:15,640
+But I really didn't thrive
+in a law school environment.
+
+60
+00:04:15,680 --> 00:04:18,840
+I found it like very stressful,
+learning conditions.
+
+61
+00:04:18,880 --> 00:04:23,640
+And then I came out and worked at a law
+firm, which was very similar in the level
+
+62
+00:04:23,680 --> 00:04:26,280
+of stress and anxiety I felt.
+
+63
+00:04:26,320 --> 00:04:30,200
+And so I left the law firm pretty quickly
+and worked for the City of Philadelphia's
+
+64
+00:04:30,240 --> 00:04:35,160
+Law Department, which my husband
+calls the, emergency room for lawyers.
+
+65
+00:04:35,200 --> 00:04:40,920
+Any legal issue you can possibly imagine
+comes through our doors and you're really
+
+66
+00:04:40,960 --> 00:04:43,640
+tasked with figuring it out
+even when you're very junior,
+
+67
+00:04:43,680 --> 00:04:47,400
+which led to me learning a tremendous
+amount about being a lawyer,
+
+68
+00:04:47,440 --> 00:04:49,640
+and in all the positive ways.
+
+69
+00:04:49,680 --> 00:04:53,480
+And then I went back to my alma
+mater, which is Penn Law School,
+
+70
+00:04:53,520 --> 00:04:57,000
+and built their first law student
+professional development program.
+
+71
+00:04:57,040 --> 00:05:01,000
+So trying to teach law students the
+things we didn't learn in law school,
+
+72
+00:05:01,040 --> 00:05:03,960
+like how to build relationships,
+how to work in teams,
+
+73
+00:05:04,000 --> 00:05:07,400
+how to leverage technology in your
+practice, how to think about business
+
+74
+00:05:07,440 --> 00:05:09,640
+development even from day one.
+
+75
+00:05:09,680 --> 00:05:12,760
+And I loved doing that, that work.
+
+76
+00:05:12,800 --> 00:05:17,800
+But I was also teaching a class at
+the time on law firm business models,
+
+77
+00:05:17,840 --> 00:05:22,040
+and I found that they're very,
+very durable and they don't change a great
+
+78
+00:05:22,080 --> 00:05:27,640
+deal. And I was really curious as to why
+as a profession we're so slow to change.
+
+79
+00:05:27,680 --> 00:05:31,000
+So I eventually became the chief
+Innovation Officer at Penn.
+
+80
+00:05:31,040 --> 00:05:35,880
+And got to meet all these amazing thinkers
+from Wharton and the School of Engineering
+
+81
+00:05:35,920 --> 00:05:38,280
+and the School of Design
+and Penn Medicine.
+
+82
+00:05:38,320 --> 00:05:42,920
+That really opened my eyes to
+new frameworks around innovation.
+
+83
+00:05:42,960 --> 00:05:46,760
+And after COVID hit.
+I really had changed a lot.
+
+84
+00:05:46,800 --> 00:05:50,600
+I had little kids at the time and
+it was a really stressful period,
+
+85
+00:05:50,640 --> 00:05:55,240
+but also a period of growth,
+like trauma-induced growth.
+
+86
+00:05:55,280 --> 00:05:59,080
+And I decided I just couldn't go back
+to my life the way that it was before,
+
+87
+00:05:59,120 --> 00:06:01,720
+and I decided. To take the
+leap and start my own business,
+
+88
+00:06:01,760 --> 00:06:03,880
+which was something I always wanted to do.
+
+89
+00:06:03,920 --> 00:06:08,120
+And so we're now in our third full year,
+of being an independent company,
+
+90
+00:06:08,160 --> 00:06:11,560
+and it's been great. It's been really,
+really different from being a lawyer,
+
+91
+00:06:11,600 --> 00:06:16,280
+but also gives me a platform to help
+lawyers in ways that draw on my prior
+
+92
+00:06:16,320 --> 00:06:17,640
+experiences.
+
+93
+00:06:17,680 --> 00:06:20,440
+Acadia: Looking back at
+that incredible journey now,
+
+94
+00:06:20,480 --> 00:06:24,840
+what was one thing you wish someone had
+told you when you were a student's age
+
+95
+00:06:24,880 --> 00:06:27,935
+before you committed
+to any particular path?
+
+96
+00:06:29,120 --> 00:06:33,480
+Ms. Leonard: I thought a lot about it, and
+I thought about the time at which I was a
+
+97
+00:06:33,520 --> 00:06:38,200
+law student and the advice that I was
+getting, and I think for that time I
+
+98
+00:06:38,240 --> 00:06:43,800
+graduated in 2004. All the advice was
+pretty good advice for that time period.
+
+99
+00:06:43,840 --> 00:06:47,480
+Like if they had told me then what
+I would tell law students now,
+
+100
+00:06:47,520 --> 00:06:52,760
+it wouldn't have made a lot of sense
+because the world was very stable relative
+
+101
+00:06:52,800 --> 00:06:58,840
+to what it is today. If I were to give
+myself advice knowing like how the world
+
+102
+00:06:58,880 --> 00:07:05,080
+would unfold over the subsequent 20 years,
+what I would say is don't be so afraid
+
+103
+00:07:05,120 --> 00:07:07,790
+to take risks with your career.
+
+104
+00:07:07,830 --> 00:07:12,200
+Is a, big thing that a lot of my
+generation of lawyers struggled with,
+
+105
+00:07:12,240 --> 00:07:14,360
+which is I don't really
+like what I'm doing.
+
+106
+00:07:14,400 --> 00:07:18,440
+I wish I were doing something different,
+but it feels so risky to try anything
+
+107
+00:07:18,480 --> 00:07:21,720
+different. That I'm just going
+to keep doing what I'm doing.
+
+108
+00:07:21,760 --> 00:07:26,040
+And now we're in an era where
+that's less of a concern.
+
+109
+00:07:26,080 --> 00:07:29,880
+People are moving around,
+especially post-COVID, and because of AI,
+
+110
+00:07:29,920 --> 00:07:34,840
+people are taking on like really cool new
+jobs, but at the time that was not really
+
+111
+00:07:34,880 --> 00:07:40,760
+the case. So, never be afraid to take a
+risk, as long as it's a thoughtful risk
+
+112
+00:07:40,800 --> 00:07:45,000
+and know that whatever happens
+as a result of you changing.
+
+113
+00:07:45,040 --> 00:07:49,320
+If you're changing what you're doing, it's
+probably because you're not doing what you
+
+114
+00:07:49,360 --> 00:07:52,200
+love to do and want to be
+doing with your degree.
+
+115
+00:07:52,240 --> 00:07:55,400
+And so if you make a change,
+that was a good thing,
+
+116
+00:07:55,440 --> 00:07:57,160
+it got you out of that environment.
+
+117
+00:07:57,200 --> 00:08:01,000
+It may or may not work out.
+If it works out, that's incredible.
+
+118
+00:08:01,040 --> 00:08:04,600
+If it doesn't work out, you've learned
+something else about what you don't like
+
+119
+00:08:04,640 --> 00:08:06,600
+to do, and I actually think it's.
+
+120
+00:08:06,640 --> 00:08:11,400
+As important to know what you don't want
+to do as to know what you do want to do.
+
+121
+00:08:11,440 --> 00:08:15,640
+So that's, and also the other piece of
+advice I wish somebody had given me is
+
+122
+00:08:15,680 --> 00:08:19,080
+spend more time talking to
+people who are not lawyers.
+
+123
+00:08:19,120 --> 00:08:23,960
+Because if you spend too much time in any
+bubble, you develop a warped sense of the
+
+124
+00:08:24,000 --> 00:08:27,320
+world. And that's certainly
+true with lawyers.
+
+125
+00:08:27,360 --> 00:08:30,825
+So I wish that somebody
+had told me those things.
+
+126
+00:08:32,480 --> 00:08:35,225
+Acadia: That is some great advice.
+
+127
+00:08:35,280 --> 00:08:40,200
+Before AI arrived in legal practice,
+how did lawyers do their work,
+
+128
+00:08:40,240 --> 00:08:43,310
+and what changed when AI entered?
+
+129
+00:08:46,160 --> 00:08:48,120
+Ms. Leonard: That's an amazing question.
+
+130
+00:08:48,160 --> 00:08:54,600
+So when I was a new lawyer, I was a
+litigation associate as an associate,
+
+131
+00:08:54,640 --> 00:08:57,720
+I also realized like. I'm conflict averse.
+
+132
+00:08:57,760 --> 00:09:01,960
+So the idea that I became a litigator
+is tells you how much I understood about
+
+133
+00:09:02,000 --> 00:09:04,120
+myself and different career paths.
+
+134
+00:09:04,160 --> 00:09:08,440
+But as a junior associate in
+litigation in a large law firm,
+
+135
+00:09:08,480 --> 00:09:13,240
+what we were doing a lot of the
+times involved processing discovery.
+
+136
+00:09:13,280 --> 00:09:16,920
+For those who aren't familiar,
+if somebody sues somebody else,
+
+137
+00:09:16,960 --> 00:09:19,080
+and we were always on the defense side.
+
+138
+00:09:19,120 --> 00:09:23,080
+You engage in discovery, so you try to
+find out everything you possibly can about
+
+139
+00:09:23,120 --> 00:09:28,120
+the case on both sides and both sides
+exchange voluminous amounts of documents
+
+140
+00:09:28,160 --> 00:09:32,760
+and other things that the lawyers sift
+through and then try to build their case
+
+141
+00:09:32,800 --> 00:09:37,240
+around. And in 2006 when I
+was working in this space,
+
+142
+00:09:37,280 --> 00:09:42,360
+what that entailed was me in a conference
+room with like potentially hundreds of
+
+143
+00:09:42,400 --> 00:09:45,880
+bankers, boxes of documents,
+and sitting at a table.
+
+144
+00:09:45,920 --> 00:09:48,680
+I kid you not Acadia, sitting at a table.
+
+145
+00:09:48,720 --> 00:09:54,120
+My lonely self just like flipping through
+document after document, saying relevant,
+
+146
+00:09:54,160 --> 00:09:56,520
+irrelevant "privileged," not privileged.
+
+147
+00:09:56,560 --> 00:10:02,280
+And then creating Excel spreadsheets
+of all of those documents
+
+148
+00:10:02,320 --> 00:10:06,200
+manually and saying These are
+the most important documents.
+
+149
+00:10:06,240 --> 00:10:11,050
+These ones are irrelevant. These ones,
+should go on our privilege log.
+
+150
+00:10:11,200 --> 00:10:13,400
+Doing that over and over again.
+
+151
+00:10:13,440 --> 00:10:19,480
+It's mind-numbingly boring. And as a
+junior, you really don't understand at all
+
+152
+00:10:19,520 --> 00:10:21,800
+how this connects to a real case.
+
+153
+00:10:21,840 --> 00:10:28,280
+It's just such a micro part of the
+representation that it's not a great way
+
+154
+00:10:28,320 --> 00:10:32,040
+to think about developing
+a holistic approach to law.
+
+155
+00:10:32,080 --> 00:10:38,280
+Now, this is how lawyers have always been
+trained, especially in law firm contexts.
+
+156
+00:10:38,320 --> 00:10:41,880
+Public interest is different,
+for reasons I'm happy to describe, but.
+
+157
+00:10:41,920 --> 00:10:45,480
+The idea has always been that
+it's an apprenticeship model,
+
+158
+00:10:45,520 --> 00:10:50,840
+meaning that you spend a lot of time at
+the side of a partner learning the ropes
+
+159
+00:10:50,880 --> 00:10:56,840
+by doing these rote tasks that have
+relatively low levels of risk and no
+
+160
+00:10:56,880 --> 00:11:02,520
+client contact. Now that AI is here,
+and even before AI was here, I mean,
+
+161
+00:11:02,560 --> 00:11:08,040
+even when I left the law firm in 2008,
+we already were starting to see a lot more
+
+162
+00:11:08,080 --> 00:11:10,200
+movement toward e-discovery.
+
+163
+00:11:10,240 --> 00:11:14,040
+And using technology to do
+a first pass of documents.
+
+164
+00:11:14,080 --> 00:11:17,560
+A lot of the work was offshore
+and different things happened,
+
+165
+00:11:17,600 --> 00:11:23,800
+especially post financial crisis in 2008
+that made the profession a little bit
+
+166
+00:11:23,840 --> 00:11:29,000
+more tech infused, but AI
+completely changes the game.
+
+167
+00:11:29,040 --> 00:11:33,880
+This is a technology that doesn't
+just automate something isn't a,
+
+168
+00:11:33,920 --> 00:11:36,200
+an algorithmically designed.
+
+169
+00:11:36,240 --> 00:11:41,080
+Deterministic output, as those prior
+waves of technology were controlled by the
+
+170
+00:11:41,120 --> 00:11:44,840
+lawyers. They were relatively easy to
+understand and they really just made an
+
+171
+00:11:44,880 --> 00:11:49,960
+analog process digitized.
+AI, totally different animal,
+
+172
+00:11:50,000 --> 00:11:55,220
+probabilistic in nature,
+capable increasingly of being a co
+
+173
+00:11:55,260 --> 00:12:00,200
+intelligence to help them think
+better, to develop new ideas,
+
+174
+00:12:00,240 --> 00:12:05,400
+to go through all those bankers boxes that
+took me weeks and weeks to go through in
+
+175
+00:12:05,440 --> 00:12:08,280
+minutes, and surface insights from them.
+
+176
+00:12:08,320 --> 00:12:12,440
+And so the biggest question that the
+profession is facing right now there,
+
+177
+00:12:12,480 --> 00:12:18,440
+it's sort of twofold. One is how
+do lawyers continue to make money,
+
+178
+00:12:18,480 --> 00:12:21,880
+delivering their services in a world
+where they used to bill by the hour,
+
+179
+00:12:21,920 --> 00:12:25,080
+still bill by the hour,
+but things now could take minutes.
+
+180
+00:12:25,120 --> 00:12:30,120
+And secondly, and more importantly, how
+do we teach new lawyers the skills that we
+
+181
+00:12:30,160 --> 00:12:34,960
+all learned in a changed world where
+we're not going to have the luxury,
+
+182
+00:12:35,000 --> 00:12:39,560
+if you wanted to define it that way,
+of sitting in a room for years.
+
+183
+00:12:39,600 --> 00:12:43,640
+I don't think that's luxurious at all,
+but, we're not going to have the time and
+
+184
+00:12:43,680 --> 00:12:48,280
+the runway to help new lawyers develop
+an understanding of the building blocks.
+
+185
+00:12:48,320 --> 00:12:52,520
+Like, they are going to have to add
+value much earlier and in different ways.
+
+186
+00:12:52,560 --> 00:12:57,140
+And nobody yet has come up with a really
+good solution for what that means.
+
+187
+00:12:59,040 --> 00:13:03,880
+Acadia: Some of our listeners might be
+hearing that AI will replace lawyers,
+
+188
+00:13:03,920 --> 00:13:06,040
+so don't bother going into law.
+
+189
+00:13:06,080 --> 00:13:08,820
+What is your take on that issue?
+
+190
+00:13:10,240 --> 00:13:14,760
+Ms. Leonard: Yeah, so I think
+AI will replace some lawyers,
+
+191
+00:13:14,800 --> 00:13:20,120
+but I actually think that the number
+of lawyers could stay the same or grow,
+
+192
+00:13:20,160 --> 00:13:21,560
+for a few different reasons.
+
+193
+00:13:21,600 --> 00:13:27,960
+One is our system of justice
+and system of laws is so
+
+194
+00:13:28,000 --> 00:13:34,360
+badly constructed that right now lawyers
+are only addressing a little under 10% of
+
+195
+00:13:34,400 --> 00:13:37,400
+the total civil legal needs
+of the American population.
+
+196
+00:13:37,440 --> 00:13:41,160
+10% like that is. Atrocious.
+
+197
+00:13:41,200 --> 00:13:43,160
+And that's a market failure.
+
+198
+00:13:43,200 --> 00:13:47,960
+And it's not only an access to
+justice gap for low-income Americans,
+
+199
+00:13:48,000 --> 00:13:52,040
+which is problematic already,
+but it's essentially everyone.
+
+200
+00:13:52,080 --> 00:13:55,240
+I make a decent living,
+but if I had a legal issue,
+
+201
+00:13:55,280 --> 00:13:58,680
+I would find it very difficult to
+come up with a money to hire a lawyer.
+
+202
+00:13:58,720 --> 00:14:04,600
+And that's the case for virtually everyone
+and small and medium-sized businesses as
+
+203
+00:14:04,640 --> 00:14:10,040
+well. So we have an enormous
+amount of blue space to grow into,
+
+204
+00:14:10,080 --> 00:14:15,890
+and no shortage of problems facing
+those organizations and individuals.
+
+205
+00:14:16,480 --> 00:14:22,520
+I think the whole model is likely
+to shift as a result of the
+
+206
+00:14:22,560 --> 00:14:26,840
+democratization of knowledge
+and access to intelligence.
+
+207
+00:14:26,880 --> 00:14:33,320
+So I don't know that the world of people
+making millions of dollars being a
+
+208
+00:14:33,360 --> 00:14:39,560
+lawyer. Will be a path that
+is super viable in the future.
+
+209
+00:14:39,600 --> 00:14:42,440
+And I don't think that's
+a bad thing actually.
+
+210
+00:14:42,480 --> 00:14:47,400
+I think it's great to be able to make a
+decent living and engage your mind and
+
+211
+00:14:47,440 --> 00:14:53,000
+help your clients solve problems in ways
+where you're not expecting eventually to
+
+212
+00:14:53,040 --> 00:14:56,280
+be a master of the universe
+in some way, shape or form.
+
+213
+00:14:56,320 --> 00:15:01,480
+And I have a colleague, who is
+older than I am, who would say.
+
+214
+00:15:01,520 --> 00:15:06,440
+That when he went to law school, nobody
+expected to be making tons of money.
+
+215
+00:15:06,480 --> 00:15:08,520
+And they were like delighted if they did.
+
+216
+00:15:08,560 --> 00:15:14,600
+But now that situation has inverted where
+people expect to be making big money out
+
+217
+00:15:14,640 --> 00:15:17,640
+of graduation and are
+disappointed if they don't.
+
+218
+00:15:17,680 --> 00:15:22,280
+Now, that's also true for a tranche of
+schools, not every school, but Yeah,
+
+219
+00:15:22,320 --> 00:15:25,560
+I don't think that we'll run
+out of a need for lawyers.
+
+220
+00:15:25,600 --> 00:15:30,600
+And I also think it's the most exciting
+time I can imagine going to law school.
+
+221
+00:15:30,640 --> 00:15:33,800
+If you think back to that question
+you asked me about when I was younger,
+
+222
+00:15:33,840 --> 00:15:36,440
+nobody would have told me to be
+entrepreneurial because that would have
+
+223
+00:15:36,480 --> 00:15:41,320
+been stupid advice. Like legal profession
+did not welcome entrepreneurial thinking.
+
+224
+00:15:41,360 --> 00:15:45,060
+But now because of all that blue space.
+
+225
+00:15:45,280 --> 00:15:50,440
+Your generation and people going to law
+school now have the ability to make moves
+
+226
+00:15:50,480 --> 00:15:54,280
+and build their careers around new
+technologies in ways that were not
+
+227
+00:15:54,320 --> 00:15:57,320
+possible before, and that's
+really, really exciting.
+
+228
+00:15:57,360 --> 00:16:01,720
+Acadia: So your opinion is not that
+AI will completely replace lawyers,
+
+229
+00:16:01,760 --> 00:16:07,060
+but can enhance them to address much
+more of the population's legal needs.
+
+230
+00:16:08,000 --> 00:16:12,440
+Ms. Leonard: Absolutely. And I also think
+it will change the way lawyers work.
+
+231
+00:16:12,480 --> 00:16:18,040
+In a lot of ways that will be more
+of a parallel to the changes in
+
+232
+00:16:18,080 --> 00:16:22,680
+healthcare. Doctors and, all sorts of
+healthcare professionals have been using
+
+233
+00:16:22,720 --> 00:16:26,520
+technology. For some time to
+augment what they're doing.
+
+234
+00:16:26,560 --> 00:16:32,040
+They're getting all sorts of AI-infused
+readouts of mammograms, of X-rays,
+
+235
+00:16:32,080 --> 00:16:36,840
+of all sorts of things. And it's very
+rare to meet a doctor who would say,
+
+236
+00:16:36,880 --> 00:16:38,360
+I don't think we should be using this.
+
+237
+00:16:38,400 --> 00:16:41,720
+Like, I think we should go back to the
+time when I just use my little brain to
+
+238
+00:16:41,760 --> 00:16:46,500
+figure out what the scan said, in legal.
+
+239
+00:16:47,120 --> 00:16:49,400
+The same thing should be happening.
+
+240
+00:16:49,440 --> 00:16:53,160
+Like we should be embracing these
+technologies to figure out how to augment
+
+241
+00:16:53,200 --> 00:16:56,040
+what we're doing and develop
+new ways of doing it.
+
+242
+00:16:56,080 --> 00:17:01,640
+The challenge is that for many seasoned
+lawyers, the mindset shift necessary to
+
+243
+00:17:01,680 --> 00:17:06,280
+think that way is difficult after a career
+of being conditioned as a lawyer in the
+
+244
+00:17:06,320 --> 00:17:11,720
+old world. But I think for those who are
+leveraging it to do really bold things,
+
+245
+00:17:11,760 --> 00:17:15,960
+and for those who are thinking simply
+about how to make them better at client
+
+246
+00:17:16,000 --> 00:17:20,360
+service and delivering value,
+it creates enormous opportunities.
+
+247
+00:17:20,400 --> 00:17:24,600
+I do think for those in the profession
+now who are above a certain level,
+
+248
+00:17:24,640 --> 00:17:29,240
+if they are not going to figure out
+how AI amplifies their performance,
+
+249
+00:17:29,280 --> 00:17:32,360
+they will increasingly find
+their phone not ringing,
+
+250
+00:17:32,400 --> 00:17:35,765
+from clients who've
+moved on to those who do.
+
+251
+00:17:36,240 --> 00:17:41,160
+Acadia: AI can be scary, but you
+hold a slightly more optimistic view.
+
+252
+00:17:41,200 --> 00:17:46,520
+You've mentioned how it can be a leveler
+for small firms and solo practitioners.
+
+253
+00:17:46,560 --> 00:17:50,040
+Say I'm a student who wants
+to practice on my own someday.
+
+254
+00:17:50,080 --> 00:17:54,830
+How does AI help someone
+without a massive team compete?
+
+255
+00:17:56,160 --> 00:17:59,880
+Ms. Leonard: This is another example of
+something that has changed in my lifetime
+
+256
+00:17:59,920 --> 00:18:05,480
+as a lawyer. I remember, sitting at lunch
+with my associates at a firm and like many
+
+257
+00:18:05,520 --> 00:18:09,320
+of us were frustrated by the kinds of work
+that we were doing and wondering why we
+
+258
+00:18:09,360 --> 00:18:11,240
+went to law school in the first place.
+
+259
+00:18:11,280 --> 00:18:14,440
+And our answer was always like,
+We should start our own law firm,
+
+260
+00:18:14,480 --> 00:18:16,200
+like the four of us or the five of us.
+
+261
+00:18:16,240 --> 00:18:21,320
+We should get together and launch our own
+practice I think it was just like wishful
+
+262
+00:18:21,360 --> 00:18:24,840
+thinking at the time. It was like a dream,
+like when all of your friends in college
+
+263
+00:18:24,880 --> 00:18:28,280
+get together and say we should run
+a bar or a restaurant together.
+
+264
+00:18:28,320 --> 00:18:32,680
+It's not really ever going to happen
+because of a variety of reasons,
+
+265
+00:18:32,720 --> 00:18:38,440
+but mainly the capital needed the people
+that you need and your lack of funding to
+
+266
+00:18:38,480 --> 00:18:43,960
+support that. There's also an element of
+the knowledge that you need to do that.
+
+267
+00:18:44,000 --> 00:18:46,600
+But now I'm a small business owner.
+
+268
+00:18:46,640 --> 00:18:50,440
+I'm on a team of two with
+a few part-time colleagues,
+
+269
+00:18:50,480 --> 00:18:56,360
+and we have been able to 10x the number
+of things that we can do as an AI-native
+
+270
+00:18:56,400 --> 00:19:01,480
+company. We run all sorts
+of projects through Claude.
+
+271
+00:19:01,520 --> 00:19:05,640
+We ask Claude for first passes at
+different programming that we're thinking
+
+272
+00:19:05,680 --> 00:19:10,760
+of developing. Ask it to pressure,
+test it, use it for administrative tasks.
+
+273
+00:19:10,800 --> 00:19:16,920
+And so I think the sky's the limit for
+solo practitioners who want to market
+
+274
+00:19:16,960 --> 00:19:18,920
+their business in a more efficient way.
+
+275
+00:19:18,960 --> 00:19:21,720
+Figure out where the business
+might be in the first place.
+
+276
+00:19:21,760 --> 00:19:26,200
+Think through my different service lines
+and how I could augment my revenue,
+
+277
+00:19:26,240 --> 00:19:31,960
+how many clients I could grow, imagine
+the world as it exists today as a solo
+
+278
+00:19:32,000 --> 00:19:37,720
+practitioner. Trying to serve a handful of
+clients and doing all the admin yourself
+
+279
+00:19:37,760 --> 00:19:43,320
+or having some admin help, like that is
+a world that I hope goes away for those
+
+280
+00:19:43,360 --> 00:19:48,120
+practitioners because they're
+as talented as Big Law lawyers.
+
+281
+00:19:48,160 --> 00:19:52,200
+But they're digging out of a hole every
+day to some extent to make it through the
+
+282
+00:19:52,240 --> 00:19:56,600
+day. So I think it has huge
+capacity for small firms and also.
+
+283
+00:19:56,640 --> 00:20:00,760
+For plaintiff side firms
+that are suing big companies,
+
+284
+00:20:00,800 --> 00:20:06,920
+and those companies hire large defense
+firms and they have tons of associates to
+
+285
+00:20:06,960 --> 00:20:10,600
+throw on a case on the defense side
+and the plaintiff side doesn't.
+
+286
+00:20:10,640 --> 00:20:16,280
+If you're able to leverage AI to level the
+playing field with those gigantic firms,
+
+287
+00:20:16,320 --> 00:20:22,440
+I think you'll get better, more just
+outcomes, and happier practitioners on the
+
+288
+00:20:22,480 --> 00:20:24,095
+plaintiff side.
+
+289
+00:20:24,830 --> 00:20:29,960
+Acadia: So you think AI can make
+law practice more equitable?
+
+290
+00:20:31,440 --> 00:20:33,080
+Ms. Leonard: If we shape it correctly?
+
+291
+00:20:33,120 --> 00:20:34,120
+Yeah.
+
+292
+00:20:35,200 --> 00:20:38,680
+Acadia: From one of our
+previous guests, Maura Grossman,
+
+293
+00:20:38,720 --> 00:20:42,440
+we talked about how judges
+are starting to use AI tools.
+
+294
+00:20:42,480 --> 00:20:45,455
+Should a student be worried about that?
+
+295
+00:20:47,200 --> 00:20:49,320
+Ms. Leonard: Tell me more
+about why they should be,
+
+296
+00:20:49,360 --> 00:20:51,790
+why you think they might be worried.
+
+297
+00:20:52,720 --> 00:20:57,560
+Acadia: AI can often get things wrong and
+can maybe lose some of the humanity in
+
+298
+00:20:57,600 --> 00:21:02,600
+law. So should someone who's a lawyer be
+worried that some of the reasons that they
+
+299
+00:21:02,640 --> 00:21:08,840
+would like to bring up may not be as
+effective, or maybe the right judgment
+
+300
+00:21:08,880 --> 00:21:15,240
+might not be made because the AI doesn't
+take into account the human aspects of
+
+301
+00:21:15,280 --> 00:21:16,660
+the trial?
+
+302
+00:21:19,520 --> 00:21:20,680
+Ms. Leonard: That's a great question.
+
+303
+00:21:20,720 --> 00:21:24,200
+And actually there's a really interesting
+study that just came out of the University
+
+304
+00:21:24,240 --> 00:21:30,280
+of Chicago Law School and maybe you've
+seen it already, but, it compares,
+
+305
+00:21:30,320 --> 00:21:36,890
+it created a, an intentionally
+sympathetic defendant in a criminal case
+
+306
+00:21:38,080 --> 00:21:42,680
+had the defense counsel
+argue to human judges.
+
+307
+00:21:42,720 --> 00:21:48,600
+AI judges and law students, and this is
+an older version of ChatGPT, so you know,
+
+308
+00:21:48,640 --> 00:21:51,800
+query whether it would change
+with more advanced models.
+
+309
+00:21:51,840 --> 00:21:58,280
+But what the study showed was
+that the AI was less inclined to
+
+310
+00:21:58,320 --> 00:22:02,680
+give a lighter sentence even in
+the face of sympathetic facts.
+
+311
+00:22:02,720 --> 00:22:07,480
+And that the law students were less likely
+to give a lighter sentence in light of
+
+312
+00:22:07,520 --> 00:22:12,280
+those facts, but the human judges with
+experience on the bench were more likely
+
+313
+00:22:12,320 --> 00:22:17,800
+to be swayed by the sympathetic facts
+and reduce the sentence accordingly.
+
+314
+00:22:17,840 --> 00:22:22,280
+And so I think you're highlighting a
+really interesting conversation happening
+
+315
+00:22:22,320 --> 00:22:28,260
+in the judicial arena, which is
+to what extent do we want human.
+
+316
+00:22:28,960 --> 00:22:33,240
+In our outcomes, and I could see
+both sides of this case frankly.
+
+317
+00:22:33,280 --> 00:22:38,920
+One is you absolutely want human input
+because if you hear the stories of the
+
+318
+00:22:38,960 --> 00:22:45,000
+litigants, you're in a better position as
+a human being to really contextualize and
+
+319
+00:22:45,040 --> 00:22:48,965
+rule accordingly. The counterargument is.
+
+320
+00:22:49,360 --> 00:22:55,160
+Do we really want people who are able to
+be swayed emotionally making the decisions
+
+321
+00:22:55,200 --> 00:23:01,640
+or do we want a strict interpretation
+of the law meted out evenly across
+
+322
+00:23:01,680 --> 00:23:07,960
+all situations by an AI? I would say
+your colleagues and your listeners do
+
+323
+00:23:08,000 --> 00:23:13,000
+not need to be worried about this for
+the short and probably medium term,
+
+324
+00:23:13,040 --> 00:23:17,400
+and that is because the judiciary
+is relatively slow to change.
+
+325
+00:23:17,440 --> 00:23:21,560
+I think. There are a lot of slow-changing
+actors in the legal ecosystem,
+
+326
+00:23:21,600 --> 00:23:25,215
+but I think it would go law firms
+
+327
+00:23:26,240 --> 00:23:29,720
+judiciary to some extent,
+and then law schools.
+
+328
+00:23:29,760 --> 00:23:35,080
+I think the judiciary
+really depends on the judge.
+
+329
+00:23:35,120 --> 00:23:41,000
+And many judges for the reasons that you
+cite are not yet comfortable leveraging AI
+
+330
+00:23:41,040 --> 00:23:44,760
+in their work. And I think
+that will be true for a while.
+
+331
+00:23:44,800 --> 00:23:51,080
+I do think too that the human
+skills that may be evident in
+
+332
+00:23:51,120 --> 00:23:56,580
+things like, oral advocacy or
+brief writing, before a court,
+
+333
+00:23:56,720 --> 00:24:01,560
+whether that changes in the way that we,
+with the court system or not.
+
+334
+00:24:01,600 --> 00:24:06,040
+Those elements are still going to be
+the human superpowers in an age of AI.
+
+335
+00:24:06,080 --> 00:24:10,840
+The ability to take complex facts
+and tell stories about them,
+
+336
+00:24:10,880 --> 00:24:15,320
+the ability to empathize with different
+actors, including your clients,
+
+337
+00:24:15,360 --> 00:24:20,360
+the ability to persuade they're all
+going to be really valuable and even more
+
+338
+00:24:20,400 --> 00:24:25,560
+valuable skills, even if the way that
+we meet out justice is different.
+
+339
+00:24:25,920 --> 00:24:29,720
+Acadia: So if a student is seriously
+considering law school right now,
+
+340
+00:24:29,760 --> 00:24:34,175
+what's the one thing nobody tells
+them that they most need to know?
+
+341
+00:24:34,880 --> 00:24:37,475
+Ms. Leonard: That is such a good question.
+
+342
+00:24:38,160 --> 00:24:44,120
+Would say one is just.
+How significantly changed the way that you
+
+343
+00:24:44,160 --> 00:24:49,400
+think can become in law
+school for good and for ill.
+
+344
+00:24:49,440 --> 00:24:55,800
+So as a sort of aspiring lawyer,
+you're learning to think critically at
+
+345
+00:24:55,840 --> 00:25:00,090
+a level that even really strong,
+critical thinkers have not thought at.
+
+346
+00:25:00,130 --> 00:25:04,600
+They are going to throw all sorts
+of questions your way that make you.
+
+347
+00:25:04,640 --> 00:25:09,640
+Curious about the way that you think
+in the first place and receptive to all
+
+348
+00:25:09,680 --> 00:25:12,520
+different possibilities of thought.
+
+349
+00:25:12,560 --> 00:25:17,720
+I think that the challenge for some
+lawyers, myself included, not all lawyers,
+
+350
+00:25:17,760 --> 00:25:24,200
+is that. If you take that new skill set
+and that new way of thinking and apply
+
+351
+00:25:24,240 --> 00:25:30,520
+it internally and use it as a mirror on
+yourself, that can become damaging to
+
+352
+00:25:30,560 --> 00:25:36,040
+you. So in my case, for example,
+was learning to critically think I was
+
+353
+00:25:36,080 --> 00:25:39,560
+learning to look at a situation and see
+all the risks and the flaws and all of
+
+354
+00:25:39,600 --> 00:25:45,080
+those things. But I was also doing that to
+myself unwittingly, where I used to have.
+
+355
+00:25:45,120 --> 00:25:48,920
+Really high self-esteem and
+felt really good about myself.
+
+356
+00:25:48,960 --> 00:25:52,040
+I was reflecting that way
+of thinking on myself of oh,
+
+357
+00:25:52,080 --> 00:25:53,880
+I got that question wrong in class.
+
+358
+00:25:53,920 --> 00:25:56,280
+That must mean like
+I'm not a good student.
+
+359
+00:25:56,320 --> 00:25:59,400
+Here are the flaws with
+everything I did today.
+
+360
+00:25:59,440 --> 00:26:05,000
+And it can lead to anxiety.
+So I think what I would say is,
+
+361
+00:26:05,040 --> 00:26:09,400
+as you go into this exercise, recognize
+that this skillset that you're developing
+
+362
+00:26:09,440 --> 00:26:13,880
+is essential for you to be a lawyer, but
+it's also essential for you to be able to
+
+363
+00:26:13,920 --> 00:26:20,280
+separate your analysis of a case
+or a matter or a transaction and
+
+364
+00:26:20,320 --> 00:26:24,020
+your talent and worthiness, and value.
+
+365
+00:26:25,280 --> 00:26:28,850
+Acadia: That is such an
+interesting perspective.
+
+366
+00:26:28,960 --> 00:26:32,735
+I think that is something
+students really need to hear.
+
+367
+00:26:33,760 --> 00:26:39,000
+Looking into the future of law, what
+does the legal profession look like for a
+
+368
+00:26:39,040 --> 00:26:42,520
+student just starting out
+today if nothing changes?
+
+369
+00:26:42,560 --> 00:26:46,900
+And what could change if the
+right guardrails get built?
+
+370
+00:26:48,720 --> 00:26:52,040
+Ms. Leonard: I think the future
+of law, if nothing changes,
+
+371
+00:26:52,080 --> 00:26:56,200
+will look very similar to the
+last a hundred years of law.
+
+372
+00:26:56,240 --> 00:26:57,800
+Actually, let me amend that.
+
+373
+00:26:57,840 --> 00:27:04,120
+I'm going to say like the last 50 years
+of law because there was a huge migration
+
+374
+00:27:04,160 --> 00:27:10,440
+upward in legal services toward corporate
+clients starting in the seventies.
+
+375
+00:27:10,480 --> 00:27:16,280
+And that has continued to be the case
+until now where corporations have the most
+
+376
+00:27:16,320 --> 00:27:20,520
+power to use the legal system to their
+advantage because they can afford lawyers
+
+377
+00:27:20,560 --> 00:27:22,745
+and many, many cannot.
+
+378
+00:27:23,760 --> 00:27:29,800
+It also strikes me that.
+There's like this curve, this U-shaped
+
+379
+00:27:29,840 --> 00:27:35,320
+curve in career opportunities for new
+lawyers, where you've got the Big Law firm
+
+380
+00:27:35,360 --> 00:27:40,200
+associates making, hundreds of thousands
+of dollars and then very little,
+
+381
+00:27:40,240 --> 00:27:46,520
+and then public interest lawyers making
+much less money, than Big Law associates.
+
+382
+00:27:46,560 --> 00:27:50,085
+And I think that Gulf in between is.
+
+383
+00:27:50,720 --> 00:27:55,640
+The biggest shame for our profession,
+and I think if nothing changes,
+
+384
+00:27:55,680 --> 00:28:00,520
+that Gulf will remain. I think if
+something were to change for the positive
+
+385
+00:28:00,560 --> 00:28:06,840
+and we shape AI responsibly, and by the
+way, there's no group that I trust more to
+
+386
+00:28:06,880 --> 00:28:11,960
+shape something responsibly than lawyers
+like we are the responsible nerds in the
+
+387
+00:28:12,000 --> 00:28:16,040
+room in a lot of cases.
+As people are barreling forward,
+
+388
+00:28:16,080 --> 00:28:19,080
+we're the ones to say Let's
+shape this with deliberation.
+
+389
+00:28:19,120 --> 00:28:20,600
+Let's shape it with thought.
+
+390
+00:28:20,640 --> 00:28:25,320
+Let's make sure that we are avoiding the
+worst risks and maximizing the opportunity
+
+391
+00:28:25,360 --> 00:28:31,240
+for the best outcomes. So I think if those
+things happen we're able to expand the
+
+392
+00:28:31,280 --> 00:28:37,000
+clients that we serve, I would like to
+see that U-shaped dip get much smaller.
+
+393
+00:28:37,040 --> 00:28:41,480
+So that there are lots of different
+opportunities for lawyers to start their
+
+394
+00:28:41,520 --> 00:28:46,520
+career doing things that you and I can't
+even think of on this podcast today.
+
+395
+00:28:46,560 --> 00:28:51,240
+With job titles that don't exist today,
+but will become incredibly relevant.
+
+396
+00:28:51,280 --> 00:28:54,880
+And by the way, don't require you
+to be practicing law necessarily.
+
+397
+00:28:54,920 --> 00:29:01,240
+You Could be an AI engineer,
+you could be a strategist.
+
+398
+00:29:01,280 --> 00:29:04,760
+There are so many different things that
+you could be where we've traditionally
+
+399
+00:29:04,800 --> 00:29:07,850
+thought Go to law school
+must practice law.
+
+400
+00:29:08,240 --> 00:29:11,640
+Acadia: Looking in the next
+10 to 20 years in the future,
+
+401
+00:29:11,680 --> 00:29:16,005
+what types of new jobs do you
+think will emerge because of AI?
+
+402
+00:29:17,280 --> 00:29:21,560
+Ms. Leonard: Yeah, I think that, there's a
+great article from The New York Times that
+
+403
+00:29:21,600 --> 00:29:26,510
+was like 22 new jobs that are created
+because of AI and it's not a legal
+
+404
+00:29:26,550 --> 00:29:30,200
+specific. Writing, so there's
+nothing in there about lawyers,
+
+405
+00:29:30,240 --> 00:29:34,760
+but I have looked at it and
+adapted the thought to legal.
+
+406
+00:29:34,800 --> 00:29:41,000
+There are so many different skills
+and roles required to leverage AI.
+
+407
+00:29:41,040 --> 00:29:45,000
+Well, and I remember just a couple years
+ago having a conversation with somebody
+
+408
+00:29:45,040 --> 00:29:50,760
+who was taking a job in AI in a law firm,
+and she was worried about having the word
+
+409
+00:29:50,800 --> 00:29:53,720
+AI in the title because it was so early.
+
+410
+00:29:53,760 --> 00:29:57,640
+And she was Is this going to just be
+viewed as trendy in a couple years?
+
+411
+00:29:57,680 --> 00:30:01,320
+And like it seems goofy when
+people look at my resume,
+
+412
+00:30:01,360 --> 00:30:05,240
+but now I don't hear
+anybody having that concern.
+
+413
+00:30:05,280 --> 00:30:10,440
+Like being the head of AI strategy for
+a law firm is a very big deal today.
+
+414
+00:30:10,480 --> 00:30:16,520
+And that's at the very top, of course, but
+I think people who are systems designers,
+
+415
+00:30:16,560 --> 00:30:22,680
+people who are AI auditors,
+so going in and verifying the outputs of
+
+416
+00:30:22,720 --> 00:30:25,160
+AI, almost like a fact checker.
+
+417
+00:30:25,200 --> 00:30:31,400
+Editors of AI output, like learning the
+voice of wherever you're working and a,
+
+418
+00:30:31,440 --> 00:30:34,840
+applying that voice to
+what AI has produced.
+
+419
+00:30:34,880 --> 00:30:40,280
+Who span different, departments or
+practice areas and are able to help
+
+420
+00:30:40,320 --> 00:30:41,700
+translate from one practice?
+
+421
+00:30:41,740 --> 00:30:47,880
+like if your, IP practice is like
+really barreling ahead with AI,
+
+422
+00:30:47,920 --> 00:30:50,260
+which I've seen to be a trend.
+
+423
+00:30:50,320 --> 00:30:55,720
+Are further ahead than say your litigators
+might be Somebody who can learn from the
+
+424
+00:30:55,760 --> 00:30:59,160
+IP team what they're doing and
+exactly how they're doing it,
+
+425
+00:30:59,200 --> 00:31:01,720
+and help translate that for litigation.
+
+426
+00:31:01,760 --> 00:31:06,600
+Practitioners I think will be incredibly
+valuable because right now people are
+
+427
+00:31:06,640 --> 00:31:10,520
+finding insights in their practice,
+but they don't have the bandwidth to go
+
+428
+00:31:10,560 --> 00:31:14,120
+explain that to the other practice areas.
+
+429
+00:31:14,160 --> 00:31:17,920
+So I think a lot of roles will
+be created where it's both.
+
+430
+00:31:17,960 --> 00:31:20,440
+Understanding the technology,
+but more importantly,
+
+431
+00:31:20,480 --> 00:31:25,640
+being part of change management efforts
+and translation across different parts of
+
+432
+00:31:25,680 --> 00:31:30,600
+the organization. And then of course, like
+these chief AI strategists roles are being
+
+433
+00:31:30,640 --> 00:31:33,875
+paid now, like Rainmaker Partners.
+
+434
+00:31:34,640 --> 00:31:38,600
+Acadia: What type of skills do you think
+will matter most for the next generation
+
+435
+00:31:38,640 --> 00:31:42,045
+at the intersection of law and technology?
+
+436
+00:31:42,800 --> 00:31:47,960
+Ms. Leonard: I think, being able to think
+like a systems designer and understanding
+
+437
+00:31:48,000 --> 00:31:53,080
+from a macro point of view how everything
+connects together and where technology can
+
+438
+00:31:53,120 --> 00:31:57,080
+be infused to make the process better.
+
+439
+00:31:57,120 --> 00:32:01,000
+I also think metacognition will
+be a really important skill,
+
+440
+00:32:01,040 --> 00:32:07,080
+really understanding how you learn
+best, because I think the AI era.
+
+441
+00:32:07,120 --> 00:32:12,100
+For better or for worse is going to be an
+era where there's a lot of self-education
+
+442
+00:32:12,140 --> 00:32:16,280
+happening. It's very hard for
+organizations to keep pace and to deliver
+
+443
+00:32:16,320 --> 00:32:18,520
+customized training for people.
+
+444
+00:32:18,560 --> 00:32:24,520
+And so understanding from the start,
+I use NotebookLM to upload case law and
+
+445
+00:32:24,560 --> 00:32:28,200
+statutes, and I understand
+them well in a podcast form.
+
+446
+00:32:28,240 --> 00:32:33,560
+And then I understand how it's appropriate
+to use that as like a way to get up to
+
+447
+00:32:33,600 --> 00:32:36,250
+speed on something and when it's not.
+
+448
+00:32:36,720 --> 00:32:43,000
+But I don't work well in the traditional
+way of learning where I enroll in a
+
+449
+00:32:43,040 --> 00:32:47,880
+class and it takes me six months to
+complete it, or I need that kind of
+
+450
+00:32:47,920 --> 00:32:50,200
+commitment. Like I know for me.
+
+451
+00:32:50,240 --> 00:32:53,640
+I have to sign up for a certificate
+program or else I'm just going to let it
+
+452
+00:32:53,680 --> 00:32:57,560
+fall by the wayside. So I think
+metacognition is really important.
+
+453
+00:32:57,600 --> 00:32:59,240
+Systems and design thinking.
+
+454
+00:32:59,280 --> 00:33:03,240
+Also empathizing with the users that
+you're trying to serve and designing
+
+455
+00:33:03,280 --> 00:33:06,520
+solutions accordingly
+will be really important.
+
+456
+00:33:06,560 --> 00:33:09,000
+And how to collaborate better.
+
+457
+00:33:09,040 --> 00:33:13,400
+Collaboration is not really something that
+is emphasized in law school the way that
+
+458
+00:33:13,440 --> 00:33:18,920
+it is in business school. But this is an
+era that really demands collaboration,
+
+459
+00:33:18,960 --> 00:33:21,000
+which are a whole host of human skills.
+
+460
+00:33:21,040 --> 00:33:24,520
+So in a lot of ways, my answer is not that
+different than it would have been 10 years
+
+461
+00:33:24,560 --> 00:33:28,565
+ago. It just has more
+urgency because of AI.
+
+462
+00:33:29,520 --> 00:33:32,040
+Acadia: I really like that perspective.
+
+463
+00:33:32,080 --> 00:33:36,920
+What's an unexpected skill that's been
+crucial to your work that people might not
+
+464
+00:33:36,960 --> 00:33:38,570
+typically see?
+
+465
+00:33:39,120 --> 00:33:41,540
+Ms. Leonard: An unexpected skill.
+
+466
+00:33:42,160 --> 00:33:44,680
+I don't know whether
+this is a skill or not.
+
+467
+00:33:44,720 --> 00:33:50,760
+You could tell me. I think the ability
+to be authentically humble about things
+
+468
+00:33:50,800 --> 00:33:56,840
+and open to sharing things.
+Like I'm not a huge fan of sharing on
+
+469
+00:33:56,880 --> 00:34:02,010
+LinkedIn, like really personal
+stories or things that are like TMI.
+
+470
+00:34:02,960 --> 00:34:07,640
+But I do think that by getting more
+comfortable at saying like, oh,
+
+471
+00:34:07,680 --> 00:34:11,800
+Law school helped me develop anxiety or.
+
+472
+00:34:11,840 --> 00:34:16,840
+I am not suited to be a lawyer in
+this practice because I'm not good at,
+
+473
+00:34:16,880 --> 00:34:19,800
+spending hours and hours on one task.
+
+474
+00:34:19,840 --> 00:34:25,400
+Like I need to be busy all the time and
+different things all day has allowed me to
+
+475
+00:34:25,440 --> 00:34:30,600
+attract people who feel similarly,
+but didn't really have an outlet for it.
+
+476
+00:34:30,640 --> 00:34:37,000
+And so I think not trying to,
+it goes along with the advice question.
+
+477
+00:34:37,040 --> 00:34:41,880
+Not trying to be somebody that you aren't,
+which I did for a very, very long time.
+
+478
+00:34:41,920 --> 00:34:46,200
+And once I decided like I was just too
+tired to do probably when I had kids,
+
+479
+00:34:46,240 --> 00:34:48,280
+I was just like, I can't. I'm too tired.
+
+480
+00:34:48,320 --> 00:34:50,280
+And then I started being myself more.
+
+481
+00:34:50,320 --> 00:34:54,840
+And the more I was myself, the more
+success in the way that I define.
+
+482
+00:34:54,880 --> 00:34:59,880
+It came my way because it was authentic
+and it wasn't like a square peg trying to
+
+483
+00:34:59,920 --> 00:35:01,855
+fit into a round hole.
+
+484
+00:35:03,680 --> 00:35:09,730
+Acadia: It's such a simple idea
+and yet somehow so challenging.
+
+485
+00:35:10,720 --> 00:35:12,200
+Ms. Leonard: It's really, really hard.
+
+486
+00:35:12,240 --> 00:35:15,400
+The profession, and I think
+that AI will change this.
+
+487
+00:35:15,440 --> 00:35:21,880
+I think the profession is changing, but
+like the tendency to compare yourself to
+
+488
+00:35:21,920 --> 00:35:28,405
+everybody else because the
+career paths were so linear and
+
+489
+00:35:28,560 --> 00:35:33,960
+not diverse. Was very, very easy to
+be like, I work at this law firm,
+
+490
+00:35:34,000 --> 00:35:37,400
+but my classmate just got a
+job at this amazing law firm.
+
+491
+00:35:37,440 --> 00:35:41,720
+Or My classmate got a clerkship with a
+federal judge and I could never get a
+
+492
+00:35:41,760 --> 00:35:44,415
+clerkship like that. Therefore I suck.
+
+493
+00:35:45,120 --> 00:35:50,520
+That, that kept me back for a long
+time because basically what it does is.
+
+494
+00:35:50,560 --> 00:35:54,920
+You're like a bunny who's trying to become
+a cat and you're always going to be a
+
+495
+00:35:54,960 --> 00:35:57,960
+bunny. Trying to be a
+cat is not going to work.
+
+496
+00:35:58,000 --> 00:36:01,080
+But I tried to be a cat for
+a very long time and then,
+
+497
+00:36:01,120 --> 00:36:03,000
+eventually it just got exhausting.
+
+498
+00:36:03,040 --> 00:36:08,040
+And it doesn't help you get further
+by trying to be other people.
+
+499
+00:36:08,080 --> 00:36:12,520
+But it's very hard to get away
+from in a profession that is,
+
+500
+00:36:12,560 --> 00:36:15,790
+insistent on having hallmarks of success.
+
+501
+00:36:17,760 --> 00:36:22,360
+Acadia: You co-host a weekly podcast
+tracking this space in real time.
+
+502
+00:36:22,400 --> 00:36:27,080
+What's the most surprising or relevant
+thing you and your co-host have covered
+
+503
+00:36:27,120 --> 00:36:28,435
+recently?
+
+504
+00:36:29,920 --> 00:36:33,000
+Ms. Leonard: Oh my gosh. So yesterday,
+you're catching me at a good time because
+
+505
+00:36:33,040 --> 00:36:37,000
+we recorded two episodes in person, which
+we never get to do 'because we're always
+
+506
+00:36:37,040 --> 00:36:41,640
+all over the place. And so
+yesterday's conversation was with,
+
+507
+00:36:41,680 --> 00:36:44,280
+a really fascinating
+thought leader in legal.
+
+508
+00:36:44,320 --> 00:36:48,040
+If you don't know about him,
+I encourage you to follow him on LinkedIn.
+
+509
+00:36:48,080 --> 00:36:52,540
+His name's Jason Barnwell and he's the
+Chief legal Officer at a company called
+
+510
+00:36:52,580 --> 00:36:58,120
+Agiloft, which is. Dedicated to
+AI-infused contract lifecycle management,
+
+511
+00:36:58,160 --> 00:37:02,680
+which may sound really dry until
+you listen to Jason talk about it.
+
+512
+00:37:02,720 --> 00:37:07,160
+Jason was an MIT-educated engineer
+before he went to law school.
+
+513
+00:37:07,200 --> 00:37:11,560
+So he sees the world differently
+than most lawyers do,
+
+514
+00:37:11,600 --> 00:37:14,280
+and I love listening to him talk.
+
+515
+00:37:14,320 --> 00:37:18,920
+He basically talks in frameworks like,
+here's how to think about something,
+
+516
+00:37:18,960 --> 00:37:21,800
+and I find it so much more helpful.
+
+517
+00:37:21,840 --> 00:37:26,040
+To have somebody explain the world in
+frameworks, than Here's one thing we're
+
+518
+00:37:26,080 --> 00:37:29,880
+doing in our legal team that
+matters, like big picture.
+
+519
+00:37:29,920 --> 00:37:32,920
+What is happening in our
+individual practice lives?
+
+520
+00:37:32,960 --> 00:37:34,280
+What's happening to the profession?
+
+521
+00:37:34,320 --> 00:37:36,440
+What's happening to our companies?
+
+522
+00:37:36,480 --> 00:37:40,520
+So talking to Jason was a really,
+really cool episode,
+
+523
+00:37:40,560 --> 00:37:44,915
+and we talked to him about his
+experiments with, OpenClaw,
+
+524
+00:37:45,040 --> 00:37:50,745
+creating all of these agents and the wins
+and losses he experienced as a result.
+
+525
+00:37:51,040 --> 00:37:54,680
+Acadia: So say a listener is
+interested in the legal profession,
+
+526
+00:37:54,720 --> 00:37:59,845
+what's one concrete thing they can do
+right now to start finding their way in?
+
+527
+00:38:02,320 --> 00:38:03,560
+Ms. Leonard: Great question.
+
+528
+00:38:03,600 --> 00:38:08,360
+So in terms of finding jobs
+that can be really challenging,
+
+529
+00:38:08,400 --> 00:38:12,440
+I think that it is becoming
+less challenging by the minute.
+
+530
+00:38:12,480 --> 00:38:17,080
+Like I'm on LinkedIn all the time, I see
+constant job postings for every level.
+
+531
+00:38:17,120 --> 00:38:23,400
+Of AI support. Again,
+networking outside of your legal
+
+532
+00:38:23,440 --> 00:38:27,960
+community is essential.
+If you want to do something.
+
+533
+00:38:28,000 --> 00:38:32,200
+Unorthodox. And unorthodox is the
+name of the game going forward.
+
+534
+00:38:32,240 --> 00:38:36,840
+Go through your LinkedIn or your high
+school yearbook or college friends and
+
+535
+00:38:36,880 --> 00:38:40,680
+find somebody that you think is doing
+something really interesting and very
+
+536
+00:38:40,720 --> 00:38:44,440
+different from legal.
+Set up a Zoom or coffee with them.
+
+537
+00:38:44,480 --> 00:38:48,840
+Talk to them about what you want to do,
+and be equally generous to them.
+
+538
+00:38:48,880 --> 00:38:52,200
+Ask how they're doing,
+if you can help them in any way.
+
+539
+00:38:52,240 --> 00:38:56,440
+But I think the combination of
+that networking, diversification,
+
+540
+00:38:56,480 --> 00:39:00,280
+and the emerging roles that are
+coming out, are really helpful.
+
+541
+00:39:00,320 --> 00:39:06,520
+I would not rely alone on your career
+services office to be able to point you to
+
+542
+00:39:06,560 --> 00:39:09,320
+all of these emerging
+opportunities for lots of reasons,
+
+543
+00:39:09,360 --> 00:39:15,160
+but mainly because they're just emerging
+so quickly and it's an unknown landscape
+
+544
+00:39:15,200 --> 00:39:19,640
+that many, and I say this as somebody who
+was a career counselor for law students.
+
+545
+00:39:19,680 --> 00:39:24,120
+Many career counselors are not
+yet connected with those networks.
+
+546
+00:39:24,160 --> 00:39:27,785
+So you really need to be a
+self-starter in that regard.
+
+547
+00:39:27,840 --> 00:39:32,360
+Acadia: So before we wrap up, I know we
+mentioned one of your episodes already.
+
+548
+00:39:32,400 --> 00:39:38,200
+Are there any books, podcasts,
+or other media you would suggest Yeah.
+
+549
+00:39:38,240 --> 00:39:41,480
+Ms. Leonard: The book that I love
+is Co-Intelligence by Ethan Mollick.
+
+550
+00:39:41,520 --> 00:39:45,560
+I think it's a great way to think
+about AI that's not tool specific.
+
+551
+00:39:45,600 --> 00:39:49,480
+In terms of podcasts, I would recommend
+two that I listen to all the time.
+
+552
+00:39:49,520 --> 00:39:54,520
+One is called The Artificial Intelligence
+Show, and that airs every, or drops,
+
+553
+00:39:54,560 --> 00:39:57,400
+I guess every Tuesday morning.
+
+554
+00:39:57,440 --> 00:40:01,000
+And those guys are from marketing
+backgrounds, but they're really great
+
+555
+00:40:01,040 --> 00:40:04,920
+about updating you about the state of the
+art of the technology and what it means
+
+556
+00:40:04,960 --> 00:40:09,800
+for work and careers. The other
+one I love because I think it's.
+
+557
+00:40:09,840 --> 00:40:14,120
+But also very entertaining. The hosts
+are very funny, is the Hard Fork Podcast,
+
+558
+00:40:14,160 --> 00:40:16,680
+which is The New York Times Tech podcast.
+
+559
+00:40:16,720 --> 00:40:20,600
+It's not only about AI, but technology
+generally, and I think they're really,
+
+560
+00:40:20,640 --> 00:40:25,875
+really Engaging to listen to and I
+learn a lot from both of those podcasts.
+
+561
+00:40:28,880 --> 00:40:33,400
+Acadia: Well, thank you so much for
+joining us today on Paths of Curiosity and
+
+562
+00:40:33,440 --> 00:40:39,485
+bringing a more optimistic view on how
+AI is changing the legal profession.
+
+563
+00:40:40,000 --> 00:40:41,320
+Ms. Leonard: Thank you, Acadia.
+
+564
+00:40:41,360 --> 00:40:44,840
+This has been so much fun,
+and I hope it's helpful to your listeners.
+
+565
+00:40:45,120 --> 00:40:48,760
+Acadia: This has been Paths
+of Curiosity in an AI World,
+
+566
+00:40:48,800 --> 00:40:51,685
+exploring careers through the lens of AI.
+
+567
+00:40:51,920 --> 00:40:55,190
+Until then, stay curious.

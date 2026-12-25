@@ -1,0 +1,2314 @@
+1
+00:00:04,320 --> 00:00:09,720
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,760 --> 00:00:12,085
+careers through the lens of AI.
+
+3
+00:00:13,680 --> 00:00:18,600
+By the time that sepsis is obvious,
+it can already be too late.
+
+4
+00:00:18,640 --> 00:00:23,720
+Dr. Gabriel Wardi is using AI to
+detect hidden dangers earlier,
+
+5
+00:00:23,760 --> 00:00:28,590
+turning life-threatening emergencies
+into life-saving moments.
+
+6
+00:00:34,000 --> 00:00:37,880
+Today we're continuing our AI
+and Healthcare mini-series,
+
+7
+00:00:37,920 --> 00:00:40,400
+and I'm excited to be joined by
+
+8
+00:00:42,480 --> 00:00:46,840
+Dr. Gabriel Wardi is an emergency
+and critical care physician.
+
+9
+00:00:46,880 --> 00:00:52,520
+At UC San Diego Health, where he is an
+associate professor and the founding chief
+
+10
+00:00:52,560 --> 00:00:58,200
+of the Division of Critical Care within
+the Department of Emergency Medicine.
+
+11
+00:00:58,240 --> 00:01:03,000
+He completed his emergency
+medicine training at UC San Diego,
+
+12
+00:01:03,040 --> 00:01:09,160
+serving as chief resident, and went on
+to complete the institution's first joint
+
+13
+00:01:09,200 --> 00:01:12,240
+fellowship in critical care medicine.
+
+14
+00:01:12,280 --> 00:01:18,640
+His research focuses on sepsis,
+resuscitation, and the interface between
+
+15
+00:01:18,680 --> 00:01:24,240
+the emergency department and intensive
+care units with an emphasis on using
+
+16
+00:01:24,280 --> 00:01:28,800
+machine learning to improve
+patient centered outcomes.
+
+17
+00:01:28,840 --> 00:01:34,480
+He led the clinical implementation of a
+deep learning sepsis prediction model at
+
+18
+00:01:34,520 --> 00:01:40,650
+UC San Diego Health that reduced
+sepsis related Mortality by 17%.
+
+19
+00:01:41,920 --> 00:01:45,960
+Dr. Wardi, thank you so
+much for joining us today.
+
+20
+00:01:46,000 --> 00:01:48,760
+Dr. Wardi: Of course. Well,
+thank you for the invitation.
+
+21
+00:01:48,800 --> 00:01:53,720
+Acadia: Yeah, so to start off, if your
+student self followed you around for a
+
+22
+00:01:53,760 --> 00:01:58,975
+week, what would they see you doing
+And what might surprise them the most?
+
+23
+00:01:59,760 --> 00:02:05,960
+Dr. Wardi: Oh, yikes. So I think,
+you know, the way that my
+
+24
+00:02:06,000 --> 00:02:10,200
+career is set up right now is there's
+a lot of things that I kind of juggle.
+
+25
+00:02:10,240 --> 00:02:12,680
+There's clinical time in
+the emergency department.
+
+26
+00:02:12,720 --> 00:02:14,970
+There's clinical time in the ICU.
+
+27
+00:02:15,200 --> 00:02:20,280
+There's a pretty heavy component of
+research that focuses both on clinical
+
+28
+00:02:20,320 --> 00:02:25,800
+trials as well as some more
+retrospective investigations.
+
+29
+00:02:25,840 --> 00:02:27,720
+And there's also some administration.
+
+30
+00:02:27,760 --> 00:02:32,680
+So, like most people at an academic
+medical center, I wear quite a few hats.
+
+31
+00:02:32,720 --> 00:02:37,080
+And on top of that, I have three young
+children at home that always keep me on my
+
+32
+00:02:37,120 --> 00:02:43,320
+toes throughout the day. So I think
+probably one thing that if I was a student
+
+33
+00:02:43,360 --> 00:02:46,200
+following myself around, I'd say, Wow.
+
+34
+00:02:46,240 --> 00:02:51,080
+On the clinical side, I think what I
+would probably comment on is the emergency
+
+35
+00:02:51,120 --> 00:02:54,575
+department is really busy.
+It's really fast.
+
+36
+00:02:54,640 --> 00:02:58,200
+And there's a chaos to it
+that sometimes makes sense,
+
+37
+00:02:58,240 --> 00:03:01,080
+but only after people see
+it for quite some time.
+
+38
+00:03:01,120 --> 00:03:05,400
+If I were to walk in the ICU, I'd be like,
+"There are a lot of cool machines right
+
+39
+00:03:05,440 --> 00:03:10,120
+now. And oh my gosh, I didn't know about
+some of the technology that's made its way
+
+40
+00:03:10,160 --> 00:03:14,360
+into medicine right now. And if I were to
+see some of the research that I'm doing
+
+41
+00:03:14,400 --> 00:03:18,520
+right now, I might actually feel the most
+comfortable with that because when I was a
+
+42
+00:03:18,560 --> 00:03:22,360
+student back in college, I was a
+biomedical engineer and did a lot of
+
+43
+00:03:22,400 --> 00:03:27,000
+signal processing. So at least that makes
+a lot of sense to me about the ins and
+
+44
+00:03:27,040 --> 00:03:30,840
+outs about how that works. And the
+administration and leadership side,
+
+45
+00:03:30,880 --> 00:03:35,000
+I'd probably think is incredibly boring,
+and why would anyone spend their time
+
+46
+00:03:35,040 --> 00:03:36,360
+doing this?
+
+47
+00:03:36,400 --> 00:03:41,960
+Acadia: I appreciate you taking the time
+out of your very busy schedule to do this
+
+48
+00:03:42,000 --> 00:03:48,440
+podcast. So I wonder what first pulled you
+towards emergency medicine and when did
+
+49
+00:03:48,480 --> 00:03:52,280
+data or AI start showing up in your work?
+
+50
+00:03:52,320 --> 00:03:57,480
+Dr. Wardi: I got interested in medicine
+when I was probably a sophomore in
+
+51
+00:03:57,520 --> 00:04:00,680
+college. I wasn't one of these people
+that when they were five years old,
+
+52
+00:04:00,720 --> 00:04:04,680
+they knew they wanted to be a doctor, and
+their entire life's quest was to kind of
+
+53
+00:04:04,720 --> 00:04:08,600
+achieve that goal. And like I said,
+I was a biomedical engineer.
+
+54
+00:04:08,640 --> 00:04:12,825
+I was at Georgia Tech,
+great undergraduate school.
+
+55
+00:04:12,960 --> 00:04:16,600
+But I felt that engineering
+really wasn't my calling.
+
+56
+00:04:16,640 --> 00:04:19,000
+And I was working in a lab
+with someone, and they said,
+
+57
+00:04:19,040 --> 00:04:22,840
+You should maybe take a look at medicine,
+see if it's something that fits your
+
+58
+00:04:22,880 --> 00:04:28,040
+talents better. And the reason I got into
+emergency medicine is that was the first
+
+59
+00:04:28,080 --> 00:04:31,710
+place I volunteered,
+was a local hospital in Atlanta.
+
+60
+00:04:32,400 --> 00:04:34,360
+People there were extremely kind.
+
+61
+00:04:34,400 --> 00:04:37,400
+I was, you know, one of the little
+volunteers giving people blankets,
+
+62
+00:04:37,440 --> 00:04:39,240
+fielding questions and things like that.
+
+63
+00:04:39,280 --> 00:04:43,690
+But that kind of set in
+my mind what medicine was.
+
+64
+00:04:44,080 --> 00:04:48,120
+And I kind of continued, you know,
+and throughout medical school,
+
+65
+00:04:48,160 --> 00:04:49,320
+there was all kinds of things.
+
+66
+00:04:49,360 --> 00:04:54,200
+I got tons of exposure to things
+like surgery, pediatrics, neurology,
+
+67
+00:04:54,240 --> 00:04:58,680
+psychiatry. But to me,
+medicine always meant that, you know,
+
+68
+00:04:58,720 --> 00:05:02,360
+kind of that busyness and that
+hustle of the emergency department.
+
+69
+00:05:02,400 --> 00:05:06,030
+And I think that's what kind
+of pushed me down that pathway.
+
+70
+00:05:06,560 --> 00:05:11,160
+Acadia: So building on to what you're
+saying, how did working in the emergency
+
+71
+00:05:11,200 --> 00:05:16,760
+department change the way you think about
+problems beyond individual patients as
+
+72
+00:05:16,800 --> 00:05:17,800
+well?
+
+73
+00:05:19,360 --> 00:05:19,960
+Yeah.
+
+74
+00:05:20,000 --> 00:05:24,280
+Dr. Wardi: I think the emergency
+department is in some ways a litmus test
+
+75
+00:05:24,320 --> 00:05:26,200
+of what's going on in the community.
+
+76
+00:05:26,240 --> 00:05:30,120
+And I think that's one of the things that
+I really enjoy about emergency medicine is
+
+77
+00:05:30,160 --> 00:05:35,240
+you know, we'll take care of anyone at any
+time, regardless of their ability to pay.
+
+78
+00:05:35,280 --> 00:05:38,040
+And I think there's a very
+strong component of, you know,
+
+79
+00:05:38,080 --> 00:05:40,600
+for people that are in emergency
+medicine, that almost, you know,
+
+80
+00:05:40,640 --> 00:05:43,800
+that social justice, right,
+that we take care of everyone.
+
+81
+00:05:43,840 --> 00:05:49,400
+And so, you know, you have a good sense of
+kind of what's going on in your community,
+
+82
+00:05:49,440 --> 00:05:54,760
+and you start to say, Hey, you know, maybe
+there's ways that we can keep people out
+
+83
+00:05:54,800 --> 00:05:57,960
+of the emergency department by getting
+them taken care of in a, you know,
+
+84
+00:05:58,000 --> 00:06:02,360
+an alternative strategy. Or if we
+get them in our emergency department,
+
+85
+00:06:02,400 --> 00:06:07,800
+how can we make sure they get very
+efficient, very meaningful care,
+
+86
+00:06:07,840 --> 00:06:10,040
+seeing kind of what we're dealing with.
+
+87
+00:06:10,080 --> 00:06:15,480
+And I think that's been kind of a guiding,
+it's been a guiding light for me
+
+88
+00:06:15,520 --> 00:06:18,440
+throughout my career in medicine
+is kind of seeing what's come in.
+
+89
+00:06:18,480 --> 00:06:21,240
+And that's how I got interested in sepsis.
+
+90
+00:06:21,280 --> 00:06:24,360
+You know, just a few background
+stats for those of, you know,
+
+91
+00:06:24,400 --> 00:06:27,240
+for those of you listening
+who don't know what sepsis is,
+
+92
+00:06:27,280 --> 00:06:32,600
+but probably the simplest way to describe
+it is if the body has an infection,
+
+93
+00:06:32,640 --> 00:06:38,120
+the response of the body to that infection
+causes damage to the internal organs,
+
+94
+00:06:38,160 --> 00:06:41,080
+things like the heart,
+the lungs, the kidneys.
+
+95
+00:06:41,120 --> 00:06:43,400
+And it's more common than people think.
+
+96
+00:06:43,440 --> 00:06:48,280
+It's estimated there's about 1.7 million
+cases a year in the United States.
+
+97
+00:06:48,320 --> 00:06:52,280
+And of that, about 350,000 people die.
+
+98
+00:06:52,320 --> 00:06:55,000
+So you can see in a country
+like the United States,
+
+99
+00:06:55,040 --> 00:07:00,520
+that's a big public health interest to
+see how we can take care of patients with
+
+100
+00:07:00,560 --> 00:07:04,760
+sepsis. And then if you take a step back
+and you think about internationally,
+
+101
+00:07:04,800 --> 00:07:08,120
+there's about 50 million
+cases a year worldwide.
+
+102
+00:07:08,160 --> 00:07:11,320
+And of those, about 10 million people die.
+
+103
+00:07:11,360 --> 00:07:16,840
+So it's a huge issue. And it hasn't gotten
+the same recognition that something like,
+
+104
+00:07:16,880 --> 00:07:20,840
+let's say, a heart attack or a stroke,
+where if you don't know much of anything
+
+105
+00:07:20,880 --> 00:07:23,480
+about medicine, you know that if someone's
+saying they're having a heart attack,
+
+106
+00:07:23,520 --> 00:07:26,440
+they're probably clutching their
+chest with chest pain, right?
+
+107
+00:07:26,480 --> 00:07:28,600
+And if you hear someone's having
+a stroke, you're like, Oh,
+
+108
+00:07:28,640 --> 00:07:32,120
+they're probably not moving their arm or
+their leg or they're having difficulty
+
+109
+00:07:32,160 --> 00:07:35,545
+speaking. But if someone
+says they might have sepsis,
+
+110
+00:07:35,600 --> 00:07:39,400
+a lot of times in the general public,
+they're like, Ooh, what is that?
+
+111
+00:07:39,440 --> 00:07:43,560
+And even amongst healthcare workers,
+there's tremendous variability in what
+
+112
+00:07:43,600 --> 00:07:45,640
+people think about what sepsis is.
+
+113
+00:07:45,680 --> 00:07:50,520
+And it's a very, it can oftentimes be a
+very, very sneaky diagnosis that comes
+
+114
+00:07:50,560 --> 00:07:55,320
+through. And so that's how I got
+interested in the AI side is coming up
+
+115
+00:07:55,360 --> 00:08:00,600
+with ways that we could use data to
+identify these patients in the emergency
+
+116
+00:08:00,640 --> 00:08:04,600
+department to see how we could catch
+them before their sepsis became very,
+
+117
+00:08:04,640 --> 00:08:09,160
+very severe and led to have them end up in
+the ICU where I spend a good amount of my
+
+118
+00:08:09,200 --> 00:08:10,815
+clinical time.
+
+119
+00:08:11,200 --> 00:08:14,900
+Acadia: Yeah, you don't hear
+about sepsis that often.
+
+120
+00:08:16,400 --> 00:08:22,200
+You mentioned how AI can
+maybe help this huge problem.
+
+121
+00:08:22,240 --> 00:08:27,320
+In a fast-moving emergency department,
+where can AI genuinely help clinicians
+
+122
+00:08:27,360 --> 00:08:28,840
+today? Yeah.
+
+123
+00:08:28,880 --> 00:08:33,160
+Dr. Wardi: Well, I think, you know, AI,
+like anything in medicine, is a tool,
+
+124
+00:08:33,200 --> 00:08:38,360
+right? You have to have a clear problem
+and see how the tool can fix it.
+
+125
+00:08:38,400 --> 00:08:41,960
+Because there's an old saying for a
+biomarker that we used to investigate that
+
+126
+00:08:42,000 --> 00:08:45,080
+a fool with a tool is still a fool, right?
+
+127
+00:08:45,120 --> 00:08:48,520
+So you want to put something out there
+that people are excited about that you
+
+128
+00:08:48,560 --> 00:08:53,800
+know can improve something. And if you
+think about how emergency departments
+
+129
+00:08:53,840 --> 00:08:58,840
+work, you take a huge net of people that
+come in and we try to rapidly determine
+
+130
+00:08:58,880 --> 00:09:03,640
+where they need to go. And that flow is
+the magic word of emergency medicine.
+
+131
+00:09:03,680 --> 00:09:08,040
+So anything that can help with flow
+is going to be an automatic plus.
+
+132
+00:09:08,080 --> 00:09:14,520
+How can the job be done faster and just
+as safe scores you huge bonus points.
+
+133
+00:09:14,560 --> 00:09:18,840
+And then you also want to make sure that
+you're getting the appropriate diagnosis.
+
+134
+00:09:18,880 --> 00:09:21,960
+Diagnostic uncertainty is
+a big problem in medicine,
+
+135
+00:09:22,000 --> 00:09:26,840
+and obviously for cases that are very
+clear-cut, it's not a problem there.
+
+136
+00:09:26,880 --> 00:09:30,760
+But a lot of times, patients come
+in with somewhat vague symptoms.
+
+137
+00:09:30,800 --> 00:09:34,840
+And for time-sensitive conditions like
+sepsis, or let's say stroke or heart
+
+138
+00:09:34,880 --> 00:09:38,760
+attacks, the sooner it's identified,
+the sooner the appropriate treatment can
+
+139
+00:09:38,800 --> 00:09:42,680
+start, and that minimizes the
+damage that patients experience.
+
+140
+00:09:42,720 --> 00:09:45,560
+Heart attacks and stroke
+we do great with, right?
+
+141
+00:09:45,600 --> 00:09:49,960
+Misses for those exceedingly
+small, don't happen much.
+
+142
+00:09:50,000 --> 00:09:53,560
+But we know time and time again that
+sepsis continues to sneak through.
+
+143
+00:09:53,600 --> 00:09:57,400
+You know, I'll give you two examples right
+now of how you know AI can be used very
+
+144
+00:09:57,440 --> 00:09:59,480
+elegantly in emergency medicine.
+
+145
+00:09:59,520 --> 00:10:02,680
+The first is through the
+early detection of sepsis.
+
+146
+00:10:02,720 --> 00:10:08,680
+And that's what we did at UCSD is that we
+put out a machine learning model that fed
+
+147
+00:10:08,720 --> 00:10:14,680
+in patient data, demographics,
+like how old they are, gender,
+
+148
+00:10:14,720 --> 00:10:18,440
+what medical problems they have, vital
+signs that they were coming through that
+
+149
+00:10:18,480 --> 00:10:23,000
+were put into our electronic health
+record, the lab results that were coming
+
+150
+00:10:23,040 --> 00:10:27,960
+back. And what we were able to do is give
+the providers a four to six hour lead time
+
+151
+00:10:28,000 --> 00:10:32,120
+of when we when the model thought someone
+was going to develop sepsis that would
+
+152
+00:10:32,160 --> 00:10:35,640
+then let them start the therapies
+we know that improve outcomes.
+
+153
+00:10:35,680 --> 00:10:38,600
+And that's why we got really,
+really excited because,
+
+154
+00:10:38,640 --> 00:10:42,440
+like most things in medicine right now,
+there's a ton of interest in AI.
+
+155
+00:10:42,480 --> 00:10:47,160
+Everyone talks about how great AI is in
+medicine, but only a handful of folks have
+
+156
+00:10:47,200 --> 00:10:52,120
+actually taken an AI application and said,
+we put this into clinical practice and it
+
+157
+00:10:52,160 --> 00:10:55,880
+actually changed something.
+And that's what we were able to do.
+
+158
+00:10:55,920 --> 00:11:00,440
+And like you mentioned earlier, you know,
+when we went live with our AI model,
+
+159
+00:11:00,480 --> 00:11:06,200
+what we found is that after we went there,
+we had about a 17% relative reduction in
+
+160
+00:11:06,240 --> 00:11:10,280
+sepsis mortality. Now, to put
+that in terms of lives saved,
+
+161
+00:11:10,320 --> 00:11:14,280
+that's about five lives a month that come
+through the emergency department at UCSD
+
+162
+00:11:14,320 --> 00:11:18,920
+between both our EDs. And that to me is
+very, very significant because that's five
+
+163
+00:11:18,960 --> 00:11:22,440
+people that have made it out of
+the hospital, whereas before this,
+
+164
+00:11:22,480 --> 00:11:27,400
+for whatever reason, they would pass away
+in the hospital or shortly around that
+
+165
+00:11:27,440 --> 00:11:31,000
+time. So that's one example, and again,
+that's what I put a lot of work in,
+
+166
+00:11:31,040 --> 00:11:33,480
+and we can talk about some more
+applications and some of the, you know,
+
+167
+00:11:33,520 --> 00:11:36,120
+the spin-offs and ways that we can use it.
+
+168
+00:11:36,160 --> 00:11:39,960
+I think the other thing that we're seeing
+a lot of interest in emergency medicine
+
+169
+00:11:40,000 --> 00:11:42,840
+right now comes with efficiency.
+
+170
+00:11:42,880 --> 00:11:46,200
+And remember, emergency
+departments are busy places.
+
+171
+00:11:46,240 --> 00:11:50,280
+You know, there are pressures to see lots
+and lots of patients in a somewhat short
+
+172
+00:11:50,320 --> 00:11:54,040
+time period. And I think one thing
+that almost, and I'm willing to,
+
+173
+00:11:54,080 --> 00:11:57,640
+I will say almost, and I'm going to say
+everyone, I will say every emergency
+
+174
+00:11:57,680 --> 00:12:00,440
+department provider hates writing notes.
+
+175
+00:12:00,480 --> 00:12:05,000
+And the more time you spend writing notes
+means more time you spend in the hospital,
+
+176
+00:12:05,040 --> 00:12:08,600
+more time you're away from your family,
+and it's just frustrating.
+
+177
+00:12:08,640 --> 00:12:11,880
+And I think one of the great
+advances that we've seen very,
+
+178
+00:12:11,920 --> 00:12:18,435
+very recently are these ambient AI tools
+that can listen to it a patient encounter
+
+179
+00:12:18,480 --> 00:12:23,560
+and then have an intelligent note that is
+then put into the electronic health record
+
+180
+00:12:23,600 --> 00:12:28,760
+that the provider can then review for your
+accuracy and use that to kind of document.
+
+181
+00:12:28,800 --> 00:12:31,960
+And I think to me, that's something
+that's very, very exciting.
+
+182
+00:12:32,000 --> 00:12:34,120
+All my friends that have done it love it.
+
+183
+00:12:34,160 --> 00:12:38,360
+And it lets you get back to a lot of why
+you went into medicine to sit down with
+
+184
+00:12:38,400 --> 00:12:41,080
+patients, not rushing around as much.
+
+185
+00:12:41,120 --> 00:12:44,600
+And from what I've seen at least,
+these notes are really good.
+
+186
+00:12:44,640 --> 00:12:49,160
+They fix all the things that I am guilty
+of, like forgetting to put something in
+
+187
+00:12:49,200 --> 00:12:53,000
+there, typos that are ubiquitous
+through every note that I write,
+
+188
+00:12:53,040 --> 00:12:57,080
+because I try to go fast. So I think
+for me that's a wonderful application of
+
+189
+00:12:57,120 --> 00:13:00,600
+artificial intelligence because, again,
+there's a clear problem and there's a
+
+190
+00:13:00,640 --> 00:13:06,040
+clear solution that can be used with the
+AI as a tool that is helping us achieve
+
+191
+00:13:06,080 --> 00:13:08,680
+that goal. So that's how I think about it.
+
+192
+00:13:08,720 --> 00:13:13,060
+And again, I think it's a wonderful way
+to kind of build up what you're doing.
+
+193
+00:13:13,840 --> 00:13:17,245
+Acadia: Five lives a month.
+That's incredible.
+
+194
+00:13:18,240 --> 00:13:23,240
+However, of course, there are
+places that AI could fall short.
+
+195
+00:13:23,280 --> 00:13:29,000
+So, where do you think AI is least
+helpful or even risky in emergency care?
+
+196
+00:13:29,040 --> 00:13:33,000
+Dr. Wardi: Yikes. So, yeah, I think
+that's a wonderful question, right?
+
+197
+00:13:33,040 --> 00:13:36,680
+And again, it goes back to what's
+the application that we're using it.
+
+198
+00:13:36,720 --> 00:13:42,120
+And I think where I see people get in
+trouble, and it's not just with AI,
+
+199
+00:13:42,160 --> 00:13:45,560
+but it's with really any kind
+of clinical decision support,
+
+200
+00:13:45,600 --> 00:13:50,520
+that people fail to realize that
+it's a tool, it's not perfect.
+
+201
+00:13:50,560 --> 00:13:56,200
+And blindly following a tool that says,
+Hey, do this outside of that clinical
+
+202
+00:13:56,240 --> 00:13:58,840
+context can get you in a lot of trouble.
+
+203
+00:13:58,880 --> 00:14:01,560
+So using sepsis as an example, right?
+
+204
+00:14:01,600 --> 00:14:05,880
+At UCSD, we have this wonderful sepsis
+predictive model, but it's not perfect,
+
+205
+00:14:05,920 --> 00:14:08,920
+right? It's going to flag some
+patients that are not septic,
+
+206
+00:14:08,960 --> 00:14:11,880
+nor will they be septic
+during their hospitalization.
+
+207
+00:14:11,920 --> 00:14:15,400
+If the provider blindly
+follows that and says, Okay,
+
+208
+00:14:15,440 --> 00:14:19,640
+the tool says it could be sepsis, I'm
+going to start down some therapies that
+
+209
+00:14:19,680 --> 00:14:23,720
+the patient doesn't need. That's a pretty
+clear example to me of, you know, again,
+
+210
+00:14:23,760 --> 00:14:26,680
+the provider not using the
+AI application as a tool,
+
+211
+00:14:26,720 --> 00:14:29,080
+but rather as a mandate about what to do.
+
+212
+00:14:29,120 --> 00:14:31,800
+And I think that can get
+us in a lot of trouble.
+
+213
+00:14:31,840 --> 00:14:35,160
+I think other things that I
+think are very fair to, you know,
+
+214
+00:14:35,200 --> 00:14:39,160
+to point out is a lot of
+medicine is clinical reasoning.
+
+215
+00:14:39,200 --> 00:14:42,760
+And it kind of goes back to
+what I was just talking about.
+
+216
+00:14:42,800 --> 00:14:49,000
+But if you fail to maintain your clinical
+reasoning skills because you're reliant on
+
+217
+00:14:49,040 --> 00:14:54,840
+an AI approach to diagnosis or treatment,
+you get yourself in a lot of trouble.
+
+218
+00:14:54,880 --> 00:14:58,840
+Effectively, right? You're taking a step
+back and you're no longer a physician
+
+219
+00:14:58,880 --> 00:15:04,040
+that's been trained to use
+probability of what's going on,
+
+220
+00:15:04,080 --> 00:15:07,880
+diagnostic reasoning, and you're taking
+a step back and you're doing, you know,
+
+221
+00:15:07,920 --> 00:15:11,960
+you're avoiding doing that. And I think
+that's probably more of an issue with the
+
+222
+00:15:12,000 --> 00:15:14,840
+younger generation that's
+in medical school right now,
+
+223
+00:15:14,880 --> 00:15:19,320
+is to kind of rely on that heavily when
+they're developing clinical reasoning to
+
+224
+00:15:19,360 --> 00:15:22,840
+fall back on something else that's
+making the decisions for them.
+
+225
+00:15:22,880 --> 00:15:27,160
+Very similar, right? You could say,
+Hey, ChatGPT, write me a paper, right?
+
+226
+00:15:27,200 --> 00:15:30,360
+Or Do my homework, right? And you're
+losing the, even though you might get a
+
+227
+00:15:30,400 --> 00:15:32,280
+perfect score or a near
+perfect score, right?
+
+228
+00:15:32,320 --> 00:15:36,840
+You're losing that ability to
+develop your brain to maintain that.
+
+229
+00:15:36,880 --> 00:15:40,440
+So I think that's something that
+certainly can get us in trouble.
+
+230
+00:15:40,480 --> 00:15:44,200
+Other things, you know, there is always a
+medical legal risk of using these tools,
+
+231
+00:15:44,240 --> 00:15:48,840
+and this is a big domain right now of, you
+know, kind of what does that look like?
+
+232
+00:15:48,880 --> 00:15:52,440
+I know there have been some surrounding
+institutions in San Diego that have had
+
+233
+00:15:52,480 --> 00:15:57,720
+big lawsuits filed because patients say,
+Hey, I wasn't aware that AI was going to
+
+234
+00:15:57,760 --> 00:16:00,760
+be used. I did not give
+consent for this to happen.
+
+235
+00:16:00,800 --> 00:16:04,760
+And that creates huge issues for health
+systems, particularly those that are
+
+236
+00:16:04,800 --> 00:16:09,880
+starting to incorporate AI tools
+into routine clinical care.
+
+237
+00:16:09,920 --> 00:16:11,640
+So there certainly are risks.
+
+238
+00:16:11,680 --> 00:16:15,480
+There certainly are, you know, many
+examples of times where it can get you in
+
+239
+00:16:15,520 --> 00:16:19,000
+trouble. But again, I think as the
+path starts to move forward with very
+
+240
+00:16:19,040 --> 00:16:24,040
+intelligent use, that it certainly
+can improve outcomes for patients.
+
+241
+00:16:24,080 --> 00:16:28,600
+Get back to you know, helping physicians
+be physicians and kind of leave away some
+
+242
+00:16:28,640 --> 00:16:34,095
+of the routine documentation and things
+like that that really drive people nuts.
+
+243
+00:16:34,720 --> 00:16:40,200
+Acadia: So what you mentioned flows
+into my next question perfectly.
+
+244
+00:16:40,240 --> 00:16:45,080
+In high-stakes moments, how should
+clinicians use AI without leaning on it
+
+245
+00:16:45,120 --> 00:16:47,055
+too much? Yeah.
+
+246
+00:16:47,280 --> 00:16:49,960
+Dr. Wardi: I think, you know,
+it depends on the situation, right?
+
+247
+00:16:50,000 --> 00:16:51,720
+So I'll give you a few examples, right?
+
+248
+00:16:51,760 --> 00:16:55,160
+So let's say that there's a person that
+shows up to the emergency department,
+
+249
+00:16:55,200 --> 00:16:57,000
+they're in cardiac arrest, right?
+
+250
+00:16:57,040 --> 00:16:58,840
+They're getting chest
+compressions that are going on,
+
+251
+00:16:58,880 --> 00:17:00,920
+it's an extremely hectic environment.
+
+252
+00:17:00,960 --> 00:17:04,600
+I don't think there's much of a role for
+AI during that initial resuscitation,
+
+253
+00:17:04,640 --> 00:17:09,640
+right? When someone is doing life-saving
+procedures at the bedside, right?
+
+254
+00:17:09,680 --> 00:17:13,400
+Very, very, you know, high stakes,
+very, very time sensitive,
+
+255
+00:17:13,440 --> 00:17:15,640
+just because we don't have
+time to get that back.
+
+256
+00:17:15,680 --> 00:17:19,160
+All right. But where I do think
+there's a role is again for, you know,
+
+257
+00:17:19,200 --> 00:17:24,120
+things that might not be that critical,
+that we can then kind of use it to kind of
+
+258
+00:17:24,160 --> 00:17:27,480
+push people in the right
+direction early on in the care.
+
+259
+00:17:27,520 --> 00:17:30,440
+And I think again, you know,
+sepsis is a clear-cut example.
+
+260
+00:17:30,480 --> 00:17:35,400
+There's examples too of using this in the
+interpretation of the EKGs that we get for
+
+261
+00:17:35,440 --> 00:17:38,565
+patients to kind of help improve how
+
+262
+00:17:40,080 --> 00:17:43,960
+providers interpret these. I think
+that's a very, very good use right there.
+
+263
+00:17:44,000 --> 00:17:48,040
+That again, it's a symbiotic relationship,
+that it's building, you know,
+
+264
+00:17:48,080 --> 00:17:51,560
+it's one plus one is not two,
+but one plus one is three.
+
+265
+00:17:51,600 --> 00:17:55,640
+And again, it's interpreting it within
+the appropriate clinical context.
+
+266
+00:17:55,680 --> 00:17:59,560
+It's recognizing that the tools are not
+perfect, much like physicians are not
+
+267
+00:17:59,600 --> 00:18:04,920
+perfect. But together, there's going to
+be that added benefit of making sure that
+
+268
+00:18:04,960 --> 00:18:10,200
+either nothing gets missed, that an
+esoteric diagnosis is not overlooked,
+
+269
+00:18:10,240 --> 00:18:13,560
+or that there's some improvement in the
+efficiency that's going on for someone in
+
+270
+00:18:13,600 --> 00:18:17,320
+the emergency department. And again,
+I think smart tools, right,
+
+271
+00:18:17,360 --> 00:18:20,840
+that are built certainly are
+going to be very, very helpful.
+
+272
+00:18:20,880 --> 00:18:24,120
+But there always are going to be those
+that are kind of put out there that just
+
+273
+00:18:24,160 --> 00:18:26,760
+don't really click, right?
+If the provider doesn't want to use it,
+
+274
+00:18:26,800 --> 00:18:29,560
+if it's a laborious procedure
+to kind of go through,
+
+275
+00:18:29,600 --> 00:18:33,400
+and if it's not adding value and
+improving what's going on for the patient,
+
+276
+00:18:33,440 --> 00:18:37,560
+then you got to sit back and be
+like, Okay, like, not really.
+
+277
+00:18:37,600 --> 00:18:41,160
+You know, it's not something that's
+going to get incorporated widespread.
+
+278
+00:18:41,200 --> 00:18:42,840
+So hopefully that answers your question.
+
+279
+00:18:42,880 --> 00:18:44,360
+I know it's a little bit long-winded.
+
+280
+00:18:44,400 --> 00:18:50,440
+Acadia: But yeah,
+so expanding a little, what
+
+281
+00:18:50,480 --> 00:18:55,720
+separates the alerts that clinicians would
+trust from these AI models from the ones
+
+282
+00:18:55,760 --> 00:18:57,705
+that they would ignore?
+
+283
+00:18:58,000 --> 00:19:04,645
+Dr. Wardi: I think one thing that's
+critical is if physicians work in the
+
+284
+00:19:04,720 --> 00:19:08,120
+development and the
+validation of the AI models.
+
+285
+00:19:08,160 --> 00:19:12,120
+And I think that's something we've
+worked with at UCSD quite heavily,
+
+286
+00:19:12,160 --> 00:19:16,120
+is that if we're going to build something,
+it's not just engineers in a black box
+
+287
+00:19:16,160 --> 00:19:18,120
+that are saying, Hey, do this, right?
+
+288
+00:19:18,160 --> 00:19:19,960
+Providers are working with them.
+
+289
+00:19:20,000 --> 00:19:22,680
+This works for me,
+this doesn't work for me.
+
+290
+00:19:22,720 --> 00:19:24,895
+I think this is a great idea.
+
+291
+00:19:25,840 --> 00:19:30,280
+Other things that I think become quite
+useful with this is there's an entire
+
+292
+00:19:30,320 --> 00:19:33,400
+field called implementation
+science where taking an idea,
+
+293
+00:19:33,440 --> 00:19:35,320
+making sure that people actually use it.
+
+294
+00:19:35,360 --> 00:19:41,640
+This is not just an AI, but rather this
+is something that is across, you know,
+
+295
+00:19:41,680 --> 00:19:43,800
+for any number of therapies
+in medicine, right?
+
+296
+00:19:43,840 --> 00:19:47,560
+You have a therapy that makes an
+answer that that improves outcomes,
+
+297
+00:19:47,600 --> 00:19:49,400
+but people choose not to use it.
+
+298
+00:19:49,440 --> 00:19:54,730
+You can think of any number of
+medications, any number of therapies that
+
+299
+00:19:56,080 --> 00:19:58,280
+people are given and they don't use it.
+
+300
+00:19:58,320 --> 00:20:01,560
+So why is that, right? That study
+of how to get people to use it,
+
+301
+00:20:01,600 --> 00:20:06,680
+I think adds a lot of value into getting
+AI tools that actually people like to use.
+
+302
+00:20:06,720 --> 00:20:10,840
+They even might get excited, and at least
+there's an understanding of kind of where
+
+303
+00:20:10,880 --> 00:20:12,810
+it kind of goes out.
+
+304
+00:20:13,040 --> 00:20:18,505
+Acadia: Yeah, so you've worked with
+implementing one of these models.
+
+305
+00:20:18,960 --> 00:20:25,160
+What might tend to break when an IAI model
+moves into the real emergency department?
+
+306
+00:20:25,200 --> 00:20:27,240
+Dr. Wardi: Ooh, that is a great question.
+
+307
+00:20:27,280 --> 00:20:31,540
+So, in terms of what, you know,
+kind of things that can break,
+
+308
+00:20:32,080 --> 00:20:36,840
+I think there's obviously going to be the
+initial pushback from certain providers.
+
+309
+00:20:36,880 --> 00:20:40,040
+And in my experience, usually these
+providers are going to be the older ones
+
+310
+00:20:40,080 --> 00:20:41,640
+that have been around for longer, right?
+
+311
+00:20:41,680 --> 00:20:45,800
+That are maybe not as tech savvy, maybe
+they trust their clinical judgment and
+
+312
+00:20:45,840 --> 00:20:47,720
+they don't quite see the benefit.
+
+313
+00:20:47,760 --> 00:20:51,365
+That can be something that
+maybe not break per se,
+
+314
+00:20:51,440 --> 00:20:56,255
+but certainly there is you know
+significant barriers that come with that.
+
+315
+00:20:56,720 --> 00:21:00,760
+Other things, you know, there is always
+going to be that odd kind of interaction
+
+316
+00:21:00,800 --> 00:21:05,320
+sometimes between, again, people that
+like an AI tool and people that don't.
+
+317
+00:21:05,360 --> 00:21:09,320
+And that's something that's very, it's
+almost, it's a very interesting phenomenon
+
+318
+00:21:09,360 --> 00:21:13,000
+to kind of watch how people, you know,
+approach this about what they take from it
+
+319
+00:21:13,040 --> 00:21:16,440
+and what they don't.
+There are financial concerns.
+
+320
+00:21:16,480 --> 00:21:18,280
+Obviously, you know, AI is not cheap.
+
+321
+00:21:18,320 --> 00:21:22,520
+Large language models in particular
+have a tremendous energy footprint.
+
+322
+00:21:22,560 --> 00:21:25,480
+So in terms of things
+that break, so to speak.
+
+323
+00:21:25,520 --> 00:21:30,360
+Certainly the piggy bank is something to
+be worried about with some kind of damage
+
+324
+00:21:30,400 --> 00:21:35,640
+there. So that's you know,
+I think that is a fair concern with it.
+
+325
+00:21:35,680 --> 00:21:38,520
+And there's sometimes, you know,
+honestly, depending on the situation,
+
+326
+00:21:38,560 --> 00:21:44,760
+there can be the patient physician
+interactions and connection
+
+327
+00:21:44,800 --> 00:21:49,480
+that if the AI tool is not seamlessly
+integrated, certainly can create some
+
+328
+00:21:49,520 --> 00:21:53,800
+friction there. Either that patients
+really want some kind of AI approach to
+
+329
+00:21:53,840 --> 00:21:57,000
+what's going on, if it's like, ah,
+it's not needed, or vice versa,
+
+330
+00:21:57,040 --> 00:22:01,525
+that if you were told that, Well,
+the AI model thinks that this Is going on.
+
+331
+00:22:01,600 --> 00:22:03,400
+But I'm not quite sure about it, right?
+
+332
+00:22:03,440 --> 00:22:08,280
+There can almost be a shattering of that
+patient-physician relationship that's
+
+333
+00:22:08,320 --> 00:22:12,520
+going on. So again, it all depends on the
+situation about what's going on, about,
+
+334
+00:22:12,560 --> 00:22:14,840
+you know, kind of what can get in trouble.
+
+335
+00:22:14,880 --> 00:22:18,040
+Obviously, with dependence, too,
+like we talked about earlier, right?
+
+336
+00:22:18,080 --> 00:22:22,520
+You know, some of the, you know, some of
+the thought process in medicine certainly
+
+337
+00:22:22,560 --> 00:22:26,200
+can be impacted by what's going on.
+
+338
+00:22:26,240 --> 00:22:31,080
+But again, I think the hope is that
+with intelligent implementation and
+
+339
+00:22:31,120 --> 00:22:37,125
+well-thought out uses of AI,
+that everyone's happy with it.
+
+340
+00:22:37,440 --> 00:22:42,840
+Acadia: Yeah, so once you take
+this tool and it's implemented,
+
+341
+00:22:42,880 --> 00:22:48,440
+how would you know if it's actually
+improving the care versus just adding to
+
+342
+00:22:48,480 --> 00:22:50,680
+the complexity? Yeah.
+
+343
+00:22:50,720 --> 00:22:55,240
+Dr. Wardi: So I think that, you know,
+with most health systems right now,
+
+344
+00:22:55,280 --> 00:22:57,560
+there's a push to measure, right?
+
+345
+00:22:57,600 --> 00:23:00,680
+You want to measure patient outcomes,
+you want to measure your throughput,
+
+346
+00:23:00,720 --> 00:23:04,600
+you want to measure, you know, how,
+you know, for a specific diagnosis,
+
+347
+00:23:04,640 --> 00:23:09,480
+how people do. And it's no different
+with any AI application, right?
+
+348
+00:23:09,520 --> 00:23:13,560
+If there's an intervention that we do,
+we want to measure it and see what's going
+
+349
+00:23:13,600 --> 00:23:17,960
+on, what are the key outcomes that we're
+seeking to change and how that's impacting
+
+350
+00:23:18,000 --> 00:23:23,320
+it. Now, this gets tricky because
+oftentimes, if it's just a simple before
+
+351
+00:23:23,360 --> 00:23:28,280
+and after, you can imagine that if you
+put a tool into place and everyone starts
+
+352
+00:23:28,320 --> 00:23:32,680
+staring at it and says, ah, We're going
+to start focusing so heavily on sepsis,
+
+353
+00:23:32,720 --> 00:23:35,240
+here's a new tool, but we're
+going to watch everything you do.
+
+354
+00:23:35,280 --> 00:23:38,840
+You can probably imagine it might not
+be the tool that's actually doing it,
+
+355
+00:23:38,880 --> 00:23:42,280
+but rather what we call the Hawthorne
+effect, that the close observation is
+
+356
+00:23:42,320 --> 00:23:44,755
+actually what's driving the outcomes.
+
+357
+00:23:44,960 --> 00:23:49,320
+So measurement is key, and the more
+sophisticated the tools that can really
+
+358
+00:23:49,360 --> 00:23:53,800
+kind of get to see is there a causal
+impact, meaning that the intervention in
+
+359
+00:23:53,840 --> 00:23:57,960
+place is actually doing the desired
+effect, and there's not a confounder
+
+360
+00:23:58,000 --> 00:24:00,520
+that's also kind of
+driving what's going on.
+
+361
+00:24:00,560 --> 00:24:04,200
+And again, that can be a challenge,
+particularly for institutions that don't
+
+362
+00:24:04,240 --> 00:24:08,040
+have as many resources. I'm fortunate
+to work at a place that has, you know,
+
+363
+00:24:08,080 --> 00:24:11,800
+some world-class individuals
+and is very well resourced,
+
+364
+00:24:11,840 --> 00:24:16,280
+that we can actually study how what
+we're doing and what's impacting what.
+
+365
+00:24:16,320 --> 00:24:20,520
+But that is, you know, usually going to be
+something that ideally we'd have some kind
+
+366
+00:24:20,560 --> 00:24:23,480
+of randomization where we can
+see does the tool, if you know,
+
+367
+00:24:23,520 --> 00:24:26,600
+if that's the intervention, that if you're
+randomized to getting the tool versus
+
+368
+00:24:26,640 --> 00:24:28,840
+someone that's not, that we can
+actually measure that over time,
+
+369
+00:24:28,880 --> 00:24:31,475
+that there's an improvement in outcomes.
+
+370
+00:24:31,760 --> 00:24:34,610
+Acadia: Yeah, that's very interesting.
+
+371
+00:24:34,720 --> 00:24:39,925
+For students who want the real patient
+impact and are curious about AI,
+
+372
+00:24:40,000 --> 00:24:42,280
+how might they explore those paths?
+
+373
+00:24:42,320 --> 00:24:42,840
+Yeah.
+
+374
+00:24:42,880 --> 00:24:46,040
+Dr. Wardi: Well, I think there's,
+you know, there's any number of ways to do
+
+375
+00:24:46,080 --> 00:24:49,320
+this. And we've certainly had a lot
+of students that have come through.
+
+376
+00:24:49,360 --> 00:24:55,000
+I think probably one of the big things
+is you know, obviously connections help,
+
+377
+00:24:55,040 --> 00:24:58,360
+right? If you're friends with someone
+that that works in healthcare,
+
+378
+00:24:58,400 --> 00:25:01,640
+that oftentimes helps.
+But it's certainly not a requirement.
+
+379
+00:25:01,680 --> 00:25:04,520
+And in fact, like me, right, I didn't
+know anyone that worked in a hospital.
+
+380
+00:25:04,560 --> 00:25:06,440
+I just asked to go volunteer there.
+
+381
+00:25:06,480 --> 00:25:08,520
+And it worked out quite well.
+
+382
+00:25:08,560 --> 00:25:13,960
+If you have a specific thing, certainly
+reaching out to someone about, you know,
+
+383
+00:25:14,000 --> 00:25:17,960
+kind of working with them, I think is
+a great way to kind of get started.
+
+384
+00:25:18,000 --> 00:25:23,720
+There's any number of programs, too, that
+also kind of connect interested students
+
+385
+00:25:23,760 --> 00:25:27,320
+with researchers. And usually
+people love to have, you know,
+
+386
+00:25:27,360 --> 00:25:29,960
+kind of particularly
+motivated people, right?
+
+387
+00:25:30,000 --> 00:25:31,240
+I think that's a key, right?
+
+388
+00:25:31,280 --> 00:25:33,800
+If you want to do this, right,
+you've got to show motivation,
+
+389
+00:25:33,840 --> 00:25:35,320
+you've got to bring the goods.
+
+390
+00:25:35,360 --> 00:25:40,680
+But kind of jumping in and kind of
+offering to help with whatever's needed.
+
+391
+00:25:40,720 --> 00:25:45,160
+And it might not be the, and it probably
+will not be the high-level stuff to start,
+
+392
+00:25:45,200 --> 00:25:48,920
+but it gets your footprint in there, show
+up to the lab meetings, show up to the,
+
+393
+00:25:48,960 --> 00:25:53,160
+you know, kind of the sessions, see what
+you can do to get involved with it and
+
+394
+00:25:53,200 --> 00:25:55,000
+kind of build that footprint up.
+
+395
+00:25:55,040 --> 00:25:59,240
+There's both, you know, academic medical
+centers have opportunities for this,
+
+396
+00:25:59,280 --> 00:26:02,200
+community medical centers
+have opportunities for this,
+
+397
+00:26:02,240 --> 00:26:05,320
+universities have opportunities
+for this, even some, you know,
+
+398
+00:26:05,360 --> 00:26:08,920
+some nice high schools certainly can, you
+know, kind of plug people into the right
+
+399
+00:26:08,960 --> 00:26:13,640
+area. So I think that curiosity and
+reaching out and kind of seeing what's
+
+400
+00:26:13,680 --> 00:26:18,040
+available, and not to get discouraged if
+someone's not available for you, right?
+
+401
+00:26:18,080 --> 00:26:20,040
+Because I think that's one
+of the key things, right?
+
+402
+00:26:20,080 --> 00:26:23,080
+Is you got to realize that
+everyone in medicine is busy.
+
+403
+00:26:23,120 --> 00:26:27,280
+And just because someone doesn't respond
+to you doesn't mean they don't like you or
+
+404
+00:26:27,320 --> 00:26:31,400
+don't think you're good enough for It
+might just be that they've also got 200
+
+405
+00:26:31,440 --> 00:26:35,560
+emails from the day, and they're caught
+up with any number of other things.
+
+406
+00:26:35,600 --> 00:26:40,090
+So keeping that, you know, that
+persistence, I think, can go a long way.
+
+407
+00:26:41,120 --> 00:26:44,840
+Acadia: All right.
+Now we're to the big question.
+
+408
+00:26:44,880 --> 00:26:51,160
+Over the next 10 years, where do you think
+AI will change emergency care and why?
+
+409
+00:26:51,200 --> 00:26:53,160
+Dr. Wardi: All right.
+So this is a tricky one, right?
+
+410
+00:26:53,200 --> 00:26:58,760
+I think this is I think what we
+will probably see is and again,
+
+411
+00:26:58,800 --> 00:27:02,680
+with we talked about kind of the magic
+word in emergency medicine is flow,
+
+412
+00:27:02,720 --> 00:27:07,320
+is AI tools that are designed to really
+expand on what we're doing right now to
+
+413
+00:27:07,360 --> 00:27:10,920
+optimize patient flow,
+as well as earlier diagnosis.
+
+414
+00:27:10,960 --> 00:27:12,600
+So some very tangible things.
+
+415
+00:27:12,640 --> 00:27:16,120
+Like I mentioned, these ambient
+AI scribes are in their infancy.
+
+416
+00:27:16,160 --> 00:27:21,000
+I also think there's probably a lot of
+former undergraduates in college that are
+
+417
+00:27:21,040 --> 00:27:23,960
+now in medical school that are
+very sad because they scribed,
+
+418
+00:27:24,000 --> 00:27:28,680
+they were human scribes in the emergency
+department and are now no longer able to
+
+419
+00:27:28,720 --> 00:27:31,400
+do that with the ambient AI systems.
+
+420
+00:27:31,440 --> 00:27:34,280
+But I think that's going
+to be a huge component.
+
+421
+00:27:34,320 --> 00:27:38,360
+I think we're probably going to start to
+see chatbots that are powered by large
+
+422
+00:27:38,400 --> 00:27:42,760
+language models kind of being
+used to help triage people,
+
+423
+00:27:42,800 --> 00:27:45,960
+even potentially before they show
+up to the emergency department,
+
+424
+00:27:46,000 --> 00:27:50,200
+to kind of get an assessment of what's
+going on and to see if there's any early
+
+425
+00:27:50,240 --> 00:27:54,360
+diagnostics or, Hey, you don't need to
+show up to the emergency department based
+
+426
+00:27:54,400 --> 00:27:55,800
+on what you're saying right now.
+
+427
+00:27:55,840 --> 00:27:59,640
+You're perfect for an urgent care
+or seeing your regular, you know,
+
+428
+00:27:59,680 --> 00:28:04,200
+your family provider, and you can avoid
+the chaos of the emergency department.
+
+429
+00:28:04,240 --> 00:28:10,200
+I think we'll also get much more rapid
+diagnostic tools that use AI applications,
+
+430
+00:28:10,240 --> 00:28:15,400
+either in through kind of analyzing
+patterns in blood or analyzing clinical
+
+431
+00:28:15,440 --> 00:28:18,520
+data to help kind of guide
+treatments a little bit sooner.
+
+432
+00:28:18,560 --> 00:28:23,800
+And I think what we'll probably see is the
+push for much more personalized care for
+
+433
+00:28:23,840 --> 00:28:27,480
+some pretty complex
+syndromes that we don't have.
+
+434
+00:28:27,520 --> 00:28:30,840
+We kind of use a one-size-fits-all
+approach right now,
+
+435
+00:28:30,880 --> 00:28:36,120
+using some AI tools to kind of help parse
+down and give very specific goals about
+
+436
+00:28:36,160 --> 00:28:37,640
+what we're doing.
+
+437
+00:28:37,680 --> 00:28:42,840
+Acadia: So what I'm hearing is essentially
+anything that can improve organization and
+
+438
+00:28:42,880 --> 00:28:44,360
+save time.
+
+439
+00:28:44,400 --> 00:28:48,330
+Dr. Wardi: Yes. That is a huge
+thing in emergency medicine, yes.
+
+440
+00:28:48,800 --> 00:28:54,200
+Acadia: So to close out, is there anything
+students interested in AI or emergency
+
+441
+00:28:54,240 --> 00:28:57,690
+health care should hear
+that we haven't covered yet?
+
+442
+00:28:59,280 --> 00:29:02,680
+Dr. Wardi: I think what you know, there's
+a lot that's going on right now in this
+
+443
+00:29:02,720 --> 00:29:06,360
+field, right? Kind of, you know,
+and if you're interested in it,
+
+444
+00:29:06,400 --> 00:29:12,760
+I think at least recognizing that
+what was a hot topic today might
+
+445
+00:29:12,800 --> 00:29:17,080
+not be a hot topic in six months, just
+with the trajectory that we're seeing.
+
+446
+00:29:17,120 --> 00:29:23,240
+I think it's also, you know, for people
+interested is to really try to jump in.
+
+447
+00:29:23,280 --> 00:29:28,040
+And, you know, there's a lot of tremendous
+articles that have been put out in the
+
+448
+00:29:28,080 --> 00:29:33,640
+medical literature that really kind of
+help people bring them up to speed about
+
+449
+00:29:33,680 --> 00:29:35,480
+how AI can be used in healthcare.
+
+450
+00:29:35,520 --> 00:29:39,560
+And that interest, I think,
+becomes very, very, or you know,
+
+451
+00:29:39,600 --> 00:29:43,800
+those papers help really kind of make
+things much more digestible because one of
+
+452
+00:29:43,840 --> 00:29:47,720
+the barriers to entry that I see,
+regardless of your level of training,
+
+453
+00:29:47,760 --> 00:29:51,320
+is that a lot of times the words that
+people throw around become almost, Well,
+
+454
+00:29:51,360 --> 00:29:53,960
+if I don't know what that means,
+I can't really do it.
+
+455
+00:29:54,000 --> 00:29:55,960
+And so kind of jumping in there.
+
+456
+00:29:56,000 --> 00:29:59,640
+If you're interested in emergency
+medicine, right, asking to volunteer,
+
+457
+00:29:59,680 --> 00:30:01,480
+I think is probably
+the easiest way, right?
+
+458
+00:30:01,520 --> 00:30:03,000
+You'll really get a good sense.
+
+459
+00:30:03,040 --> 00:30:07,160
+Is the emergency department something
+that I'm interested in doing?
+
+460
+00:30:07,200 --> 00:30:11,960
+And I think usually there's any number
+of programs that that connect people with
+
+461
+00:30:12,000 --> 00:30:14,760
+that to give them a good
+opportunity to get a good sense.
+
+462
+00:30:14,800 --> 00:30:18,280
+And I know at UCSD there's a wonderful
+program, it brings in volunteers,
+
+463
+00:30:18,320 --> 00:30:20,680
+sets them up with some research
+questions and stuff like that,
+
+464
+00:30:20,720 --> 00:30:22,920
+and it's usually very, very well received.
+
+465
+00:30:22,960 --> 00:30:27,080
+So I think that's probably what I'd say
+is stay interested, accept the change.
+
+466
+00:30:27,120 --> 00:30:30,200
+You know, and again, don't get discouraged
+if you reach out to someone you really
+
+467
+00:30:30,240 --> 00:30:32,120
+want to work with and
+they don't respond to you.
+
+468
+00:30:32,160 --> 00:30:37,000
+Acadia: Dr. Wardi, thank you so much for
+helping me better understand how AI fits
+
+469
+00:30:37,040 --> 00:30:40,335
+into real high-stakes clinical care.
+
+470
+00:30:41,760 --> 00:30:47,960
+And for the students listening, remember
+the goal isn't to predict one perfect job,
+
+471
+00:30:48,000 --> 00:30:54,360
+it's to build judgment, skills,
+and curiosity that grow as AI continues to
+
+472
+00:30:54,400 --> 00:30:59,160
+evolve. If Today's conversation
+sparked your interest,
+
+473
+00:30:59,200 --> 00:31:04,440
+explore the other episodes in our
+AI and Healthcare mini-series,
+
+474
+00:31:04,480 --> 00:31:08,040
+and to help you visualize how
+these careers are changing.
+
+475
+00:31:08,080 --> 00:31:13,080
+Check out our AI and Healthcare Future
+Jobs map and the resources linked in the
+
+476
+00:31:13,120 --> 00:31:18,840
+show notes. This has been Paths of
+Curiosity in an AI World exploring
+
+477
+00:31:18,880 --> 00:31:21,925
+tomorrow's careers through the lens of AI.
+
+478
+00:31:22,160 --> 00:31:27,480
+Join us next time as we continue
+mapping the future one field at a time.
+
+479
+00:31:27,520 --> 00:31:30,630
+Until then, stay curious.

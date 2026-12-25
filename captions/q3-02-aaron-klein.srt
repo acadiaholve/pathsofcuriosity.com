@@ -1,0 +1,3541 @@
+1
+00:00:04,340 --> 00:00:09,640
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,680 --> 00:00:12,165
+careers through the lens of AI.
+
+3
+00:00:13,120 --> 00:00:17,530
+For decades, banks discriminated
+against borrowers in person.
+
+4
+00:00:17,570 --> 00:00:23,160
+Then algorithms inherited those
+same biases and made them invisible.
+
+5
+00:00:23,200 --> 00:00:29,540
+Aaron Klein says AI could finally
+fix that or make it far worse.
+
+6
+00:00:29,600 --> 00:00:31,625
+Let's get curious
+
+7
+00:00:36,560 --> 00:00:41,880
+Aaron Klein is the Miriam K. Carliner
+Chair and Senior Fellow in Economic
+
+8
+00:00:41,920 --> 00:00:47,240
+Studies at the Brookings Institution,
+where he focused on financial technology,
+
+9
+00:00:47,280 --> 00:00:49,880
+regulations, and the future of payments.
+
+10
+00:00:49,920 --> 00:00:55,240
+Before Brookings, he served as deputy
+assistant secretary for economic policy at
+
+11
+00:00:55,280 --> 00:01:00,440
+the US Treasury Department, where he
+helped craft the Dodd-Frank Wall Street
+
+12
+00:01:00,480 --> 00:01:05,000
+Reform Act after the
+2008 financial crisis.
+
+13
+00:01:05,040 --> 00:01:09,400
+Before that, he was the chief economist
+of the Senate Banking Committee.
+
+14
+00:01:09,440 --> 00:01:15,080
+He holds a BA from Dartmouth and an MPA
+in economics and public finance from
+
+15
+00:01:15,120 --> 00:01:18,910
+Princeton School of Public
+and International Affairs.
+
+16
+00:01:18,960 --> 00:01:22,405
+Mr. Klein, thank you
+so much for joining us.
+
+17
+00:01:22,740 --> 00:01:26,085
+Mr. Klein: It's a pleasure.
+Thanks for having me.
+
+18
+00:01:27,120 --> 00:01:31,320
+Acadia: So most of our listeners are
+starting their financial lives right now.
+
+19
+00:01:31,360 --> 00:01:35,240
+First credit card, first bank
+account, maybe their first loan.
+
+20
+00:01:35,280 --> 00:01:40,760
+An AI algorithm will likely make the
+first call on whether they get approved.
+
+21
+00:01:40,800 --> 00:01:43,935
+What's happening when
+that decision gets made?
+
+22
+00:01:44,960 --> 00:01:46,680
+Mr. Klein: So it's a very good question.
+
+23
+00:01:46,720 --> 00:01:52,680
+The name of the AI is called FICO,
+which stands for Fair Isaac Corporation.
+
+24
+00:01:52,720 --> 00:01:58,440
+FAIR Isaac has been around for a very long
+time, and what it does is it takes a bunch
+
+25
+00:01:58,480 --> 00:02:02,800
+of information mostly from things
+called credit reporting agencies.
+
+26
+00:02:02,840 --> 00:02:07,160
+These are three major companies,
+national companies,
+
+27
+00:02:07,200 --> 00:02:12,120
+that collect information on types
+of transactions people have.
+
+28
+00:02:12,160 --> 00:02:17,480
+They then, this FICO algorithm
+in a big, mysterious black box,
+
+29
+00:02:17,520 --> 00:02:22,010
+puts it all together and
+spits out a number if it can.
+
+30
+00:02:22,400 --> 00:02:28,200
+That number is kind of made to look
+like an SAT score, not entirely 800.
+
+31
+00:02:28,240 --> 00:02:29,800
+You can do a little bit better than that.
+
+32
+00:02:29,840 --> 00:02:34,920
+It's not perfection. But it,
+it's closer to 850 as a perfect,
+
+33
+00:02:34,960 --> 00:02:37,000
+which is an odd number to
+have as a perfect, right?
+
+34
+00:02:37,040 --> 00:02:41,610
+How many tests do you have that are
+out of something other than the SAT?
+
+35
+00:02:42,000 --> 00:02:46,200
+And like the SAT, it's not terribly
+accurate, but it's very important in your
+
+36
+00:02:46,240 --> 00:02:47,240
+life.
+
+37
+00:02:48,160 --> 00:02:50,185
+With this number,
+
+38
+00:02:51,120 --> 00:02:54,920
+decide whether to give you credit,
+and if so, at what rate?
+
+39
+00:02:54,960 --> 00:02:57,240
+Generally the higher number is better.
+
+40
+00:02:57,280 --> 00:03:01,960
+Some of the big factors that go into
+this include how long you've been in the
+
+41
+00:03:02,000 --> 00:03:04,600
+system. That is how many years.
+
+42
+00:03:04,640 --> 00:03:06,920
+So that's not really
+good for younger people.
+
+43
+00:03:06,960 --> 00:03:11,240
+Kind of younger people start
+out at a bit of a disadvantage.
+
+44
+00:03:11,280 --> 00:03:16,730
+Other factors include how much credit you
+have, how much of that credit you use.
+
+45
+00:03:17,440 --> 00:03:22,190
+Hint, if you're using everything you got,
+maybe you're a little bit riskier.
+
+46
+00:03:22,640 --> 00:03:27,860
+So it's very good for younger people
+to start a credit history early,
+
+47
+00:03:28,000 --> 00:03:31,080
+to use it responsibly, and to pay on time.
+
+48
+00:03:31,120 --> 00:03:34,680
+One other big factor is have
+you ever been late in a payment?
+
+49
+00:03:34,720 --> 00:03:37,160
+So you say, "Oh, Oops, I forgot something.
+
+50
+00:03:37,200 --> 00:03:39,480
+I was a little bit late.
+I missed a deadline.
+
+51
+00:03:39,520 --> 00:03:42,360
+I know when you're you ask your teacher,
+oh, Can I turn this in late?"
+
+52
+00:03:42,400 --> 00:03:45,240
+And sometimes there's a,
+money penalty on a credit card,
+
+53
+00:03:45,280 --> 00:03:50,520
+but in this world there can be a credit
+penalty, a person who's constantly late or
+
+54
+00:03:50,560 --> 00:03:53,960
+even late a couple times,
+particularly when you're younger,
+
+55
+00:03:54,000 --> 00:03:56,600
+you're going to hurt your credit history
+and then things are going to be more
+
+56
+00:03:56,640 --> 00:04:00,600
+expensive and difficult. Importantly,
+a large number of people,
+
+57
+00:04:00,640 --> 00:04:05,080
+particularly young people, don't get a
+score because there's just not enough
+
+58
+00:04:05,120 --> 00:04:08,360
+information. So you're kind
+of considered unscored,
+
+59
+00:04:08,400 --> 00:04:12,280
+and that can be very difficult
+then for getting other credit.
+
+60
+00:04:12,320 --> 00:04:17,080
+So having something like a bank account
+early on in life gets you into the system
+
+61
+00:04:17,120 --> 00:04:21,780
+and that can be, helpful as you get older.
+
+62
+00:04:26,800 --> 00:04:32,500
+Acadia: So you're suggesting that
+people start their credit history early?
+
+63
+00:04:33,200 --> 00:04:33,880
+Yeah.
+
+64
+00:04:33,920 --> 00:04:37,135
+Mr. Klein: You want to be,
+you want to have something in the file.
+
+65
+00:04:37,200 --> 00:04:40,280
+Particularly, it doesn't mean that you
+have to borrow to start your credit
+
+66
+00:04:40,320 --> 00:04:43,880
+history. You can have a bank
+account or a credit union account.
+
+67
+00:04:43,920 --> 00:04:47,800
+If you're lucky enough to have a parent
+that can add you to a credit product as a
+
+68
+00:04:47,840 --> 00:04:51,160
+co-signer, that can also be very helpful.
+
+69
+00:04:51,200 --> 00:04:53,000
+Your parent uses that responsibly.
+
+70
+00:04:53,040 --> 00:04:57,880
+I should say a lot of people inherit
+problematic credit histories because their
+
+71
+00:04:57,920 --> 00:05:02,840
+parents needed to put somebody's name
+on to be able to get something and,
+
+72
+00:05:02,880 --> 00:05:08,200
+that's part of the, historic inequities
+and inequality in our existing system.
+
+73
+00:05:08,240 --> 00:05:11,880
+So, you know, like many things in life,
+you can't control your parents,
+
+74
+00:05:11,920 --> 00:05:14,895
+but life's a lot better
+when you have good ones.
+
+75
+00:05:16,640 --> 00:05:21,800
+Acadia: Before AI, how did banks decide
+who got a loan and what fundamentally
+
+76
+00:05:21,840 --> 00:05:25,215
+changed when the algorithms took over?
+
+77
+00:05:25,360 --> 00:05:26,120
+Yeah.
+
+78
+00:05:26,160 --> 00:05:31,240
+Mr. Klein: So the beginning of who
+got a loan is something called desktop
+
+79
+00:05:31,280 --> 00:05:35,380
+underwriting, which kind of
+happens around the 1980s.
+
+80
+00:05:35,600 --> 00:05:41,320
+So we can debate when this algorithm
+becomes artificially intelligent or not.
+
+81
+00:05:41,360 --> 00:05:46,200
+It's a little more complicated of a
+question, but it's a simpler question to
+
+82
+00:05:46,240 --> 00:05:48,840
+say, "What happened
+before we had computers?"
+
+83
+00:05:48,880 --> 00:05:52,200
+So before we had computers,
+there were kind of two things.
+
+84
+00:05:52,240 --> 00:05:54,920
+One is there were regional credit reports.
+
+85
+00:05:54,960 --> 00:05:58,440
+So these big three credit
+reporting agencies still existed.
+
+86
+00:05:58,480 --> 00:06:01,960
+In fact, there were more than them
+and people didn't move around as much.
+
+87
+00:06:02,000 --> 00:06:05,240
+Information was harder and
+more expensive to gather.
+
+88
+00:06:05,280 --> 00:06:10,680
+There were sometimes a query of
+the local area, and get some,
+
+89
+00:06:10,720 --> 00:06:14,360
+a file that the bank would
+then make a judgment on.
+
+90
+00:06:14,400 --> 00:06:18,520
+The banks had, loan officers
+and credit qualities.
+
+91
+00:06:18,560 --> 00:06:22,680
+A lot of this was done in person,
+so when you wanted a loan,
+
+92
+00:06:22,720 --> 00:06:26,040
+you had to go down to the bank,
+you had to meet the banker looked at you,
+
+93
+00:06:26,080 --> 00:06:28,200
+they decided whether
+they liked you or not.
+
+94
+00:06:28,240 --> 00:06:30,600
+They decided whether they knew you.
+
+95
+00:06:30,640 --> 00:06:34,440
+Back in this time, there were
+no banks in multiple states.
+
+96
+00:06:34,480 --> 00:06:38,360
+It's difficult for young people to think
+that Bank of America wasn't everywhere in
+
+97
+00:06:38,400 --> 00:06:44,360
+America, do you know when they allowed
+banks to have branches in more than one
+
+98
+00:06:44,400 --> 00:06:45,460
+state?
+
+99
+00:06:46,080 --> 00:06:47,800
+Acadia: No. No No.
+
+100
+00:06:47,840 --> 00:06:52,280
+Mr. Klein: It's not until the mid-1990s,
+with a passage of a law called the
+
+101
+00:06:52,320 --> 00:06:57,880
+Riegle-Neal Act. In fact, before that,
+several states like Illinois had what was
+
+102
+00:06:57,920 --> 00:07:01,480
+called unit banking where a
+bank could only have one branch.
+
+103
+00:07:01,520 --> 00:07:05,160
+So most states banks could exist,
+like Bank of America was in California,
+
+104
+00:07:05,200 --> 00:07:07,320
+up and down the state,
+but in some states like Illinois,
+
+105
+00:07:07,360 --> 00:07:09,545
+you could only have one branch.
+
+106
+00:07:10,240 --> 00:07:14,680
+So in 1980, we had about
+16,000 community banks.
+
+107
+00:07:14,720 --> 00:07:17,400
+Part of the bank's job was to
+know the people in the community.
+
+108
+00:07:17,440 --> 00:07:20,680
+And so the bank's job
+was to kind of know you.
+
+109
+00:07:20,720 --> 00:07:23,550
+Often they'd also know your parents.
+
+110
+00:07:23,600 --> 00:07:27,220
+And so those judgments,
+and they were judgment calls.
+
+111
+00:07:28,800 --> 00:07:34,445
+This led to a lot of biases
+in the system, not surprising.
+
+112
+00:07:34,720 --> 00:07:37,125
+You know, and so,
+
+113
+00:07:38,240 --> 00:07:44,440
+Congress in the 1970s passed some laws
+making it illegal to extend credit
+
+114
+00:07:44,480 --> 00:07:49,320
+on certain functions, we'd call
+them protected class, race, gender.
+
+115
+00:07:49,360 --> 00:07:53,320
+It included marital status. Unmarried
+women were having a hard time getting
+
+116
+00:07:53,360 --> 00:07:56,440
+credit. Bankers would say, "Well,
+you seem like a good credit risk,
+
+117
+00:07:56,480 --> 00:07:58,600
+but tell me about your husband."
+
+118
+00:07:58,640 --> 00:08:00,680
+And, they said, "Well, We're not married."
+
+119
+00:08:00,720 --> 00:08:02,600
+"Oh, I don't know about that.
+
+120
+00:08:02,640 --> 00:08:06,760
+I mean, that's very difficult for your
+generation to believe, but trust me,
+
+121
+00:08:06,800 --> 00:08:10,760
+that was such a widespread problem
+that, that Congress passed a law,
+
+122
+00:08:10,800 --> 00:08:14,120
+called the Equal Credit
+Opportunity Act or ECOA.
+
+123
+00:08:14,160 --> 00:08:18,920
+But before computers, it was done very
+much on a person to person basis with some
+
+124
+00:08:18,960 --> 00:08:23,080
+information from these regional credit
+reporting agencies and a lot was based on
+
+125
+00:08:23,120 --> 00:08:27,720
+reputation. Starting in the 1980s,
+computers could kind of plug this system
+
+126
+00:08:27,760 --> 00:08:30,280
+in and it became more automated.
+
+127
+00:08:30,320 --> 00:08:35,320
+And then computer algorithm started
+and this FICO number started,
+
+128
+00:08:35,360 --> 00:08:37,640
+as what's called a credit score.
+
+129
+00:08:37,680 --> 00:08:41,160
+So you have a credit report
+which has the information.
+
+130
+00:08:41,200 --> 00:08:43,960
+By the way, everybody can
+get a free credit report.
+
+131
+00:08:44,000 --> 00:08:47,880
+We wrote that into a law I helped
+write on called the FACT Act,
+
+132
+00:08:47,920 --> 00:08:49,880
+so you can ask for a free report.
+
+133
+00:08:49,920 --> 00:08:54,280
+They'll try to sell you the score,
+which is the quantified number.
+
+134
+00:08:54,320 --> 00:08:56,200
+But a lot of these reports have errors.
+
+135
+00:08:56,240 --> 00:09:01,400
+So I do recommend, you know, find out what
+these credit bureaus know about you or
+
+136
+00:09:01,440 --> 00:09:05,800
+think they know about you. And as
+a hint, the more common your name,
+
+137
+00:09:05,840 --> 00:09:07,960
+the more likely you are to have an error.
+
+138
+00:09:08,000 --> 00:09:11,605
+There's an Aaron Klein in
+New Jersey who messed me up.
+
+139
+00:09:13,040 --> 00:09:16,440
+Acadia: You've been chief economist
+of the Senate Banking Committee,
+
+140
+00:09:16,480 --> 00:09:21,870
+a senior official at the Treasury,
+and now a senior fellow at Brookings.
+
+141
+00:09:21,910 --> 00:09:26,840
+Walk us from where you were as a student
+to how someone ends up doing those careers
+
+142
+00:09:26,880 --> 00:09:29,290
+and what the common thread was.
+
+143
+00:09:40,800 --> 00:09:43,955
+Mr. Klein: So it's a very,
+very good question.
+
+144
+00:09:44,320 --> 00:09:50,680
+I was a high school student in Silver
+Spring, Maryland at Montgomery Blair
+
+145
+00:09:50,720 --> 00:09:55,160
+High School. Shout out, Blair Blazers,
+my eldest daughter is a sophomore at Blair
+
+146
+00:09:55,200 --> 00:09:59,800
+herself. The building she goes into is
+a different building than the one that I
+
+147
+00:09:59,840 --> 00:10:00,840
+went,
+
+148
+00:10:02,160 --> 00:10:05,080
+this is where my journey
+in public service started.
+
+149
+00:10:05,120 --> 00:10:10,990
+Up until that moment, I was interested
+in making money, corporate America,
+
+150
+00:10:12,720 --> 00:10:17,240
+different, you know, my dreams of
+being a pro athlete had dissipated,
+
+151
+00:10:17,280 --> 00:10:20,440
+when I realized I was,
+my athletic ability was limited.
+
+152
+00:10:20,480 --> 00:10:22,280
+But I was pretty good at math.
+
+153
+00:10:22,320 --> 00:10:25,800
+And so my math ability I thought
+could take me pretty far,
+
+154
+00:10:25,840 --> 00:10:29,550
+certainly further than
+my athletic ability.
+
+155
+00:10:29,680 --> 00:10:35,640
+And, but I noticed something which was the
+high school I went to was really run down.
+
+156
+00:10:35,680 --> 00:10:37,320
+The building was from the 1930s.
+
+157
+00:10:37,360 --> 00:10:38,430
+We had a
+
+158
+00:10:39,600 --> 00:10:44,280
+holes in the walls, rain when
+it rained, the hallway was wet,
+
+159
+00:10:44,320 --> 00:10:47,000
+it was super overcrowded.
+We didn't have a parking lot.
+
+160
+00:10:47,040 --> 00:10:49,160
+We didn't even have a
+single athletic field.
+
+161
+00:10:49,200 --> 00:10:53,720
+But I lived in a very rich county,
+and my school was the,
+
+162
+00:10:53,760 --> 00:10:58,600
+highest share minority in the county,
+and incredibly run-down.
+
+163
+00:10:58,640 --> 00:11:02,840
+And the school where my sister had
+gone was sparkling really nice,
+
+164
+00:11:02,880 --> 00:11:06,120
+had a domed basketball
+gym and really rich.
+
+165
+00:11:06,160 --> 00:11:11,240
+And there was a recession in the early
+1990s when I was, in high school,
+
+166
+00:11:11,280 --> 00:11:16,920
+and the county could only afford one new
+school, so they choose to rebuild the rich
+
+167
+00:11:16,960 --> 00:11:21,240
+school and let our school
+continue to suffer.
+
+168
+00:11:21,280 --> 00:11:25,640
+That struck a deep chord in
+me as being morally wrong.
+
+169
+00:11:25,680 --> 00:11:29,960
+And from the experience of organizing,
+I became high school class president,
+
+170
+00:11:30,000 --> 00:11:33,320
+I became vice president of our
+countywide student government,
+
+171
+00:11:33,360 --> 00:11:35,640
+and organizing with other
+people in the community,
+
+172
+00:11:35,680 --> 00:11:41,320
+we let a community rally put pressure
+on our elected officials to change their
+
+173
+00:11:41,360 --> 00:11:43,080
+vote. And in point of fact, we did.
+
+174
+00:11:43,120 --> 00:11:47,160
+They voted from five to four not to
+rebuild our school to six to three to
+
+175
+00:11:47,200 --> 00:11:51,640
+rebuild our school. They built our new
+school, which opened well after I'd gone,
+
+176
+00:11:51,680 --> 00:11:53,800
+but my daughter goes there now.
+
+177
+00:11:53,840 --> 00:11:59,080
+And that experience was so deeply
+meaningful and moving in my life,
+
+178
+00:11:59,120 --> 00:12:01,000
+I felt a call to public service.
+
+179
+00:12:01,040 --> 00:12:04,520
+I said, "I've been given
+some ability in life.
+
+180
+00:12:04,560 --> 00:12:08,505
+I was born into a, you know,
+with a wonderful mother,
+
+181
+00:12:09,040 --> 00:12:13,945
+and I want to use this to make the world
+a better place, not just to make myself,
+
+182
+00:12:14,640 --> 00:12:21,000
+rich and happy." And so I went off
+to College, with a desire for public
+
+183
+00:12:21,040 --> 00:12:23,560
+service and I wasn't
+entirely sure how to do that.
+
+184
+00:12:23,600 --> 00:12:27,960
+And I went to Dartmouth College,
+wasn't quite sure what I wanted to do.
+
+185
+00:12:28,000 --> 00:12:29,800
+I'd gotten, won these elections.
+
+186
+00:12:29,840 --> 00:12:31,400
+I thought elected office was cool.
+
+187
+00:12:31,440 --> 00:12:35,000
+I did some internships and I got a
+wonderful opportunity to intern in the
+
+188
+00:12:35,040 --> 00:12:40,040
+United States Senate for then a somewhat
+middle of the road seniority senator named
+
+189
+00:12:40,080 --> 00:12:42,680
+John Kerry of Massachusetts.
+
+190
+00:12:42,720 --> 00:12:47,960
+And John Kerry's office in the Senate
+showed me that the legislature was where
+
+191
+00:12:48,000 --> 00:12:50,280
+it was at, and that's what
+I really wanted to do.
+
+192
+00:12:50,320 --> 00:12:56,360
+I wanted to work in the Senate and my time
+in college showed me that my mathematical
+
+193
+00:12:56,400 --> 00:13:02,600
+skills would be best used with this tool
+and framework of economics as a way to see
+
+194
+00:13:02,640 --> 00:13:08,920
+the world to advance the public cause,
+to advocate for people who are not as
+
+195
+00:13:08,960 --> 00:13:14,360
+fortunate, as blessed as me, who didn't
+have the ability to dedicate their life
+
+196
+00:13:14,400 --> 00:13:19,720
+for public service for whatever reason,
+but to speak for those who couldn't.
+
+197
+00:13:19,760 --> 00:13:23,560
+I also saw that to get a good job in the
+Senate, the kind of job where I thought I
+
+198
+00:13:23,600 --> 00:13:26,665
+could make a difference,
+I needed a graduate degree,
+
+199
+00:13:26,960 --> 00:13:29,880
+or to work a very long
+time and work my way up.
+
+200
+00:13:29,920 --> 00:13:35,060
+And, when I finished college,
+the economy was booming in the late 1990s,
+
+201
+00:13:35,440 --> 00:13:38,040
+and it was a little bit easier
+to get into grad school.
+
+202
+00:13:38,080 --> 00:13:43,480
+For those of you, who don't know, it's
+easier to get in grad school during a good
+
+203
+00:13:43,520 --> 00:13:48,120
+economy because other people work, when
+the economy is weak, people are like, "Oh,
+
+204
+00:13:48,160 --> 00:13:52,760
+My options are, aren't as good in the
+office, so I'll go back and pick up a grad
+
+205
+00:13:52,800 --> 00:13:58,520
+degree." And so I was very fortunate to
+go straight through and get accepted to
+
+206
+00:13:58,560 --> 00:14:02,840
+Princeton's, School of Public and
+International Affairs where I focused on
+
+207
+00:14:02,880 --> 00:14:06,520
+economics even further.
+And then when I graduated,
+
+208
+00:14:06,560 --> 00:14:09,800
+it was really hard to get a job because
+I had all these fancy degrees and very
+
+209
+00:14:09,840 --> 00:14:14,600
+little work experience. But eventually,
+good fortune struck me one time again
+
+210
+00:14:14,640 --> 00:14:19,480
+where the senior senator from my state,
+the great Senator Paul S. Sarbanes,
+
+211
+00:14:19,520 --> 00:14:22,440
+was looking for a young economist,
+
+212
+00:14:23,440 --> 00:14:29,160
+and, I was a young economist from
+Maryland, he was the senior senator from
+
+213
+00:14:29,200 --> 00:14:31,800
+Maryland who had, who ran the
+staff of the Senate Banking,
+
+214
+00:14:31,840 --> 00:14:33,560
+Housing and Urban Affairs Committee.
+
+215
+00:14:33,600 --> 00:14:38,040
+And so lo and behold,
+slightly before my 25th birthday,
+
+216
+00:14:38,080 --> 00:14:42,280
+I got hired to be the professional
+staff economist on the committee,
+
+217
+00:14:42,320 --> 00:14:44,760
+where I rose to become chief economist.
+
+218
+00:14:44,800 --> 00:14:48,040
+And I'll tell you, I,
+I've had these four jobs.
+
+219
+00:14:48,080 --> 00:14:51,160
+You mentioned the,
+chief economist on Senate Banking,
+
+220
+00:14:51,200 --> 00:14:54,920
+Deputy Assistant Secretary of Treasury,
+which I got lucky enough to get an
+
+221
+00:14:54,960 --> 00:14:59,335
+appointment when President
+Obama was elected in 2008,
+
+222
+00:14:59,680 --> 00:15:01,925
+and I got my appointment in early 09.
+
+223
+00:15:02,160 --> 00:15:08,420
+And then after my career in government
+ended, I got several jobs at think tanks,
+
+224
+00:15:09,360 --> 00:15:14,040
+and, you know, Acadia, I like to joke that
+I've been unqualified for all of the four
+
+225
+00:15:14,080 --> 00:15:18,280
+jobs I've had, but I think I've done
+a pretty good job in each of them,
+
+226
+00:15:18,320 --> 00:15:23,525
+so does that mean I was unqualified
+or not if I did a good job doing it?
+
+227
+00:15:23,680 --> 00:15:28,040
+Each of the times some of the people
+who've had those jobs pre and before me,
+
+228
+00:15:28,080 --> 00:15:32,200
+have been incredibly, successful
+and qualified people, but, you know,
+
+229
+00:15:32,240 --> 00:15:36,445
+I was very fortunate to
+have a stint in government.
+
+230
+00:15:36,880 --> 00:15:41,640
+What I will say is after 12 and a half
+years in government on the Senate Banking
+
+231
+00:15:41,680 --> 00:15:44,920
+Committee and then in the Treasury
+Department working through the financial
+
+232
+00:15:44,960 --> 00:15:48,585
+crisis, I came to realize a couple things.
+
+233
+00:15:48,640 --> 00:15:54,520
+One was I was tired.
+Financial crisis took a
+
+234
+00:15:54,560 --> 00:16:01,215
+lot. Once worked 30 straight days and
+30 straight nights, in the fall of 2008,
+
+235
+00:16:01,680 --> 00:16:08,360
+helping pass what's best known as the TARP
+program and then going to implement it.
+
+236
+00:16:08,400 --> 00:16:12,920
+Also believe one of the strengths of
+American democracy is that people take
+
+237
+00:16:12,960 --> 00:16:17,480
+turns. If you go back to the ancient
+Greek and Roman republics upon which this
+
+238
+00:16:17,520 --> 00:16:22,515
+country was founded, they often
+stressed the need for temporary
+
+239
+00:16:24,640 --> 00:16:28,825
+government service is best
+done when it's shared.
+
+240
+00:16:28,960 --> 00:16:34,120
+Nobody has a right to a career in
+government, there was a line of people out
+
+241
+00:16:34,160 --> 00:16:37,050
+the door that wanted my job.
+
+242
+00:16:37,200 --> 00:16:39,240
+Those jobs are very competitive.
+
+243
+00:16:39,280 --> 00:16:41,880
+I'd had four years as
+deputy assistant secretary.
+
+244
+00:16:41,920 --> 00:16:46,120
+I'd done a lot. I'm very proud of my
+record, but I also believed other people
+
+245
+00:16:46,160 --> 00:16:52,200
+take a turn. I had my second daughter
+on her way, and I was also realizing,
+
+246
+00:16:52,240 --> 00:16:56,815
+you know, I need to think and reflect
+a little bit about what I've done,
+
+247
+00:16:57,440 --> 00:16:59,560
+and give someone else a turn.
+
+248
+00:16:59,600 --> 00:17:04,360
+So I left my appointment. I joined the
+think tank world where I continue to write
+
+249
+00:17:04,400 --> 00:17:09,560
+research and, promote ideas
+to try to impact the world.
+
+250
+00:17:09,600 --> 00:17:14,040
+So I've not left public service,
+I've just taken a different,
+
+251
+00:17:14,080 --> 00:17:20,280
+path into influencing that,
+and one in which, has
+
+252
+00:17:20,320 --> 00:17:24,360
+given me some other opportunities in life
+and given other people opportunities in
+
+253
+00:17:24,400 --> 00:17:29,080
+life in government. I kind of wish that
+some of the older generation would realize
+
+254
+00:17:29,120 --> 00:17:35,560
+that they've had their turn, and give make
+a little room for new thoughts and new
+
+255
+00:17:35,600 --> 00:17:39,160
+people. And look, maybe the person
+who took my job after me was worse.
+
+256
+00:17:39,200 --> 00:17:42,585
+It's possible, but it's also
+possible they were better.
+
+257
+00:17:42,960 --> 00:17:46,600
+And, you know, I think we all
+need a little humility, you know,
+
+258
+00:17:46,640 --> 00:17:51,000
+rarely are you the greatest in
+the world at doing something.
+
+259
+00:17:51,440 --> 00:17:54,275
+Acadia: There can only be one greatest.
+
+260
+00:17:54,960 --> 00:17:56,730
+Mr. Klein: There's only one GOAT
+
+261
+00:17:57,760 --> 00:18:02,680
+and that's fine, you know, but by
+the way, it's, that, that's fine.
+
+262
+00:18:02,720 --> 00:18:07,560
+You don't have to be the greatest to
+make a massive impact in the world.
+
+263
+00:18:07,600 --> 00:18:11,845
+Acadia: I love how the need for
+public service is what drove you
+
+264
+00:18:12,880 --> 00:18:13,480
+Yeah.
+
+265
+00:18:13,520 --> 00:18:16,840
+Mr. Klein: Look, there are only two
+professions that people talk about having
+
+266
+00:18:16,880 --> 00:18:21,800
+a calling for, the priesthood
+and public service, Divinity,
+
+267
+00:18:21,840 --> 00:18:25,000
+there's a calling and public service,
+people say, "I've never met anyone who
+
+268
+00:18:25,040 --> 00:18:27,320
+said I had a calling to
+be an investment banker."
+
+269
+00:18:27,360 --> 00:18:29,000
+Like, look, those are great jobs.
+
+270
+00:18:29,040 --> 00:18:30,920
+I'm not putting anything down.
+
+271
+00:18:30,960 --> 00:18:35,160
+And again, public service has a lot of
+sacrifices and not everybody's in the same
+
+272
+00:18:35,200 --> 00:18:37,480
+position to make those sacrifices,
+and that's great.
+
+273
+00:18:37,520 --> 00:18:43,640
+You've got to do you. But for me,
+it, there's a fulfillment.
+
+274
+00:18:43,680 --> 00:18:47,445
+There's a very good article Written by,
+
+275
+00:18:48,480 --> 00:18:51,640
+the Dalai Lama Arthur Brooks.
+
+276
+00:18:51,680 --> 00:18:54,680
+Arthur is a professor at Harvard and
+previously was the president of the
+
+277
+00:18:54,720 --> 00:18:58,760
+American Enterprise Institute, which is
+the kind of more conservative version of
+
+278
+00:18:58,800 --> 00:19:03,160
+the Brookings Institution,
+located next door to us in Washington.
+
+279
+00:19:03,200 --> 00:19:09,480
+And they talked about the value
+of work in fulfilling purpose in
+
+280
+00:19:09,520 --> 00:19:14,680
+life. What they said, I think is very
+true, which is that to be happy as a human
+
+281
+00:19:14,720 --> 00:19:20,120
+being, you need purpose.
+And purpose can come from many things.
+
+282
+00:19:20,160 --> 00:19:21,800
+It doesn't have to come from work.
+
+283
+00:19:21,840 --> 00:19:23,480
+Purpose can come from being a parent.
+
+284
+00:19:23,520 --> 00:19:25,800
+Purpose can come from being a good child.
+
+285
+00:19:25,840 --> 00:19:28,840
+Purpose can come from
+taking care of an animal.
+
+286
+00:19:28,880 --> 00:19:35,320
+There are lots of paths to purpose in
+life, but work is one way in which people
+
+287
+00:19:35,360 --> 00:19:40,200
+get purpose, and which
+people make a contribution.
+
+288
+00:19:40,240 --> 00:19:45,880
+So I encourage every young person to
+think about what gives them purpose,
+
+289
+00:19:45,920 --> 00:19:52,040
+and then fulfill that, because that's how
+you receive a higher level of fulfillment
+
+290
+00:19:52,080 --> 00:19:57,720
+in life. You will not find your purpose
+and happiness just from, you know,
+
+291
+00:19:57,760 --> 00:19:59,880
+eating Doritos and playing video games.
+
+292
+00:19:59,920 --> 00:20:04,920
+That can be fun. That can be a period and
+a moment where you do a little bit every
+
+293
+00:20:04,960 --> 00:20:08,680
+day, but that's not going to Both those
+things are going to leave you empty inside
+
+294
+00:20:08,720 --> 00:20:11,000
+even if they taste good in the moment.
+
+295
+00:20:11,040 --> 00:20:12,815
+Acadia: Well, that's deep.
+
+296
+00:20:14,640 --> 00:20:18,920
+Mr. Klein: Well, yeah, it is, When I first
+started reading some of this stuff about
+
+297
+00:20:18,960 --> 00:20:22,120
+work, I thought, "Well, you know,
+This is a little bit of the mass,
+
+298
+00:20:22,160 --> 00:20:26,520
+owners of capital telling the
+masses of society, do stuff for me.
+
+299
+00:20:26,560 --> 00:20:30,920
+But when you read the Dalai Lama,
+and he talks about it's very true.
+
+300
+00:20:30,960 --> 00:20:34,440
+Everybody gets purpose from a
+different thing, and that's fine.
+
+301
+00:20:34,480 --> 00:20:38,680
+The people I know in life who are happiest
+are the people who found their purpose.
+
+302
+00:20:38,720 --> 00:20:44,020
+And for me, public service is a core part
+of that, being a parent is the other.
+
+303
+00:20:44,080 --> 00:20:48,760
+Acadia: So now to talk a little about
+your work, your research shows AI credit
+
+304
+00:20:48,800 --> 00:20:53,080
+systems can analyze what device
+you use to apply, where you shop,
+
+305
+00:20:53,120 --> 00:20:55,080
+even your browsing behavior.
+
+306
+00:20:55,120 --> 00:20:59,720
+What might that system already know about
+a person who just applied for their first
+
+307
+00:20:59,760 --> 00:21:01,000
+credit card?
+
+308
+00:21:01,040 --> 00:21:02,760
+Mr. Klein: It could know quite a bit.
+
+309
+00:21:02,800 --> 00:21:05,880
+It could know where you go to school,
+it could know where you live,
+
+310
+00:21:05,920 --> 00:21:09,240
+it could have a rough guess as
+to how much your parents make.
+
+311
+00:21:09,280 --> 00:21:13,695
+The amount of information that's
+out there about people is wild,
+
+312
+00:21:13,840 --> 00:21:16,920
+and it's a little bit of a black box.
+
+313
+00:21:16,960 --> 00:21:21,870
+What can and can't be used in
+terms of your history is unclear.
+
+314
+00:21:22,560 --> 00:21:26,840
+What my research has led me to
+believe is established banks,
+
+315
+00:21:26,880 --> 00:21:30,760
+tend to be a little more
+conservative in the data they put in,
+
+316
+00:21:30,800 --> 00:21:34,680
+and newer upstart fintechs and other
+lenders tend to be a little more
+
+317
+00:21:34,720 --> 00:21:40,360
+aggressive. Non-traditional data can be a
+lot more accurate in terms of predicting
+
+318
+00:21:40,400 --> 00:21:44,520
+what will happen. It can
+also be a lot more biased.
+
+319
+00:21:44,560 --> 00:21:50,920
+There's a paper I'm quite fond of from
+a professor at Duke where she looked at
+
+320
+00:21:50,960 --> 00:21:57,400
+people who were, applying for credit while
+they were shopping in Germany and she
+
+321
+00:21:57,440 --> 00:22:02,920
+said, "Well, the, credit was decided on
+the basis of essentially German FICO."
+
+322
+00:22:02,960 --> 00:22:05,960
+She said, "But Instead, I'm going to take
+something called your digital footprint,
+
+323
+00:22:06,000 --> 00:22:11,845
+which Acadia has five things,
+time of day, Mac or PC,
+
+324
+00:22:12,080 --> 00:22:17,940
+desktop phone or tablet,
+domain name of your email,
+
+325
+00:22:18,320 --> 00:22:21,080
+and whether your name is in your email."
+
+326
+00:22:21,120 --> 00:22:25,960
+And then she ran a computer optimization
+program and found that if you weighted
+
+327
+00:22:26,000 --> 00:22:31,560
+those things the right way, you would be
+more accurate than German FICO, right?
+
+328
+00:22:31,600 --> 00:22:36,570
+A couple hints on this, shopping at
+two in the morning is probably bad,
+
+329
+00:22:39,680 --> 00:22:42,430
+is a better credit risk than Hotmail,
+
+330
+00:22:46,000 --> 00:22:50,575
+shopping on your phone isn't
+necessarily a great sign.
+
+331
+00:22:50,880 --> 00:22:56,520
+That being said, in the US, most,
+if not all of those five things could be
+
+332
+00:22:56,560 --> 00:23:00,255
+considered illegal under creating bias,
+
+333
+00:23:01,200 --> 00:23:02,200
+Hint,
+
+334
+00:23:04,160 --> 00:23:08,360
+minorities are more likely to be able to
+access their internet only through their
+
+335
+00:23:08,400 --> 00:23:09,460
+phone.
+
+336
+00:23:10,480 --> 00:23:16,100
+Apple users skew far whiter than PC users.
+
+337
+00:23:17,040 --> 00:23:20,120
+And people who have their name
+in their email tend to have more,
+
+338
+00:23:20,160 --> 00:23:22,820
+what I'd call traditional names.
+
+339
+00:23:23,040 --> 00:23:26,120
+There's a very good paper by an
+economist from the University of Chicago,
+
+340
+00:23:26,160 --> 00:23:32,520
+Marianne Bertrand, who took two identical
+resumes and gave one a very white sounding
+
+341
+00:23:32,560 --> 00:23:37,640
+name and one a very African
+American-sounding name and sent them out
+
+342
+00:23:37,680 --> 00:23:41,320
+online and just tracked responses.
+
+343
+00:23:41,360 --> 00:23:45,960
+And the responses were so more heavily
+white that it took the African American
+
+344
+00:23:46,000 --> 00:23:50,680
+having, like, another level of education,
+so a college degree versus high school or
+
+345
+00:23:50,720 --> 00:23:55,775
+a master's degree versus college
+to overcome the bias from name.
+
+346
+00:23:56,160 --> 00:23:59,800
+So on the one hand, you may say, "Wait,
+if your name's in your email or not,
+
+347
+00:23:59,840 --> 00:24:03,640
+that shouldn't be biased.
+People can control their own email."
+
+348
+00:24:03,680 --> 00:24:09,080
+The other point says people are lived
+experience and the lived experience of
+
+349
+00:24:09,120 --> 00:24:15,480
+having a very, common or white name is
+very different than having a commonly
+
+350
+00:24:15,520 --> 00:24:21,080
+identified minority name, and those people
+then respond differently to kind of hide
+
+351
+00:24:21,120 --> 00:24:24,760
+their name a little bit because they've
+had this experience applying for jobs,
+
+352
+00:24:24,800 --> 00:24:27,225
+applying for credit, other things.
+
+353
+00:24:27,360 --> 00:24:33,480
+So it's unclear in the US context
+what is and isn't allowable under the
+
+354
+00:24:33,520 --> 00:24:37,960
+law. Right now, I would guess
+during the Trump administration,
+
+355
+00:24:38,000 --> 00:24:41,000
+whether it's allowable or not, there's,
+you're not going to find too much
+
+356
+00:24:41,040 --> 00:24:43,560
+enforcement on some of
+these discriminatory issues.
+
+357
+00:24:43,600 --> 00:24:47,560
+The Trump administration has objected
+to the major tool of enforcement of
+
+358
+00:24:47,600 --> 00:24:52,520
+anti-discrimination, known as disparate
+impact, a theory that the Supreme Court
+
+359
+00:24:52,560 --> 00:24:57,160
+has said is okay, but that doesn't mean
+much if the current administration isn't
+
+360
+00:24:57,200 --> 00:25:01,640
+going to enforce it. But, you know, the
+answer to your question is people could
+
+361
+00:25:01,680 --> 00:25:05,880
+use a lot of information, some of which is
+probably allowable, some of which isn't,
+
+362
+00:25:05,920 --> 00:25:10,690
+and different providers of credit
+are using different information.
+
+363
+00:25:11,120 --> 00:25:15,320
+Acadia: So then, right, how is your credit
+score consistent if these companies are
+
+364
+00:25:15,360 --> 00:25:18,095
+not even using the same type of data?
+
+365
+00:25:22,480 --> 00:25:27,640
+Mr. Klein: Right. So your score,
+your FICO score is your score from FICO,
+
+366
+00:25:27,680 --> 00:25:31,320
+but what most, many lenders will do is
+they'll take that as one input and then
+
+367
+00:25:31,360 --> 00:25:34,260
+they'll add their own special sauce.
+
+368
+00:25:34,400 --> 00:25:39,880
+And that's part of the magic of
+capitalism, which is we all have the,
+
+369
+00:25:39,920 --> 00:25:43,400
+we pay for some level of common data and
+then we all think we can do it a little
+
+370
+00:25:43,440 --> 00:25:45,320
+better than our competitor, right?
+
+371
+00:25:45,360 --> 00:25:50,040
+By better, meaning I can give you a
+little bit of a better rate because I've
+
+372
+00:25:50,080 --> 00:25:54,270
+determined that you're less risky
+than people who look similar,
+
+373
+00:25:54,320 --> 00:25:56,980
+to you by the same credit score.
+
+374
+00:25:57,520 --> 00:26:01,160
+From a consumer's point of view, it's very
+hard to know how to make yourself look
+
+375
+00:26:01,200 --> 00:26:03,560
+less risky, and that's by design, right?
+
+376
+00:26:03,600 --> 00:26:07,160
+If they, if you knew how
+to improve your appearance,
+
+377
+00:26:07,200 --> 00:26:09,770
+people would look better even
+when they really aren't, right?
+
+378
+00:26:09,810 --> 00:26:12,360
+You, you'd kind of fake it a little bit.
+
+379
+00:26:12,400 --> 00:26:17,080
+If you knew that your email
+address changed your credit score,
+
+380
+00:26:17,120 --> 00:26:21,480
+people would create a new email
+address just for that purpose.
+
+381
+00:26:21,520 --> 00:26:24,825
+So it's confusing by design.
+
+382
+00:26:25,520 --> 00:26:29,160
+Acadia: You've written about inferring
+from someone's bank records that they
+
+383
+00:26:29,200 --> 00:26:32,680
+might be going through a divorce
+and using that to deny credit.
+
+384
+00:26:32,720 --> 00:26:35,055
+What is the problem with that?
+
+385
+00:26:40,240 --> 00:26:42,990
+Mr. Klein: So the problem
+with that is it's illegal.
+
+386
+00:26:43,120 --> 00:26:48,520
+So as we talked about a little bit
+earlier, way back before computers,
+
+387
+00:26:48,560 --> 00:26:53,000
+when there was a lot more gender
+discrimination in society and there's
+
+388
+00:26:53,040 --> 00:26:56,825
+still a bunch of issues, but that
+doesn't mean it hasn't gotten better.
+
+389
+00:26:58,000 --> 00:27:03,240
+People were not giving credit to working
+women way they were to married women.
+
+390
+00:27:03,280 --> 00:27:08,760
+So Congress wrote into law your marital
+status is illegal to use in allocating
+
+391
+00:27:08,800 --> 00:27:11,320
+credit. Period, end of story.
+
+392
+00:27:11,360 --> 00:27:14,360
+Now, how you figure that out
+is actually more complicated,
+
+393
+00:27:14,400 --> 00:27:16,920
+particularly when you apply
+for credit individually.
+
+394
+00:27:16,960 --> 00:27:20,120
+There's a famous case where
+the Apple Card, right,
+
+395
+00:27:20,160 --> 00:27:24,120
+Apple's attempt to get into credit card
+lending with Goldman Sachs ran into
+
+396
+00:27:24,160 --> 00:27:28,815
+trouble, pretty high profile
+because some, very rich,
+
+397
+00:27:29,280 --> 00:27:34,840
+influencers on, social media were getting
+denied because the credit card was
+
+398
+00:27:34,880 --> 00:27:38,440
+underwriting based on their income,
+not their joint income.
+
+399
+00:27:38,480 --> 00:27:42,760
+And you may be famous doesn't mean
+that you're necessarily wealthy,
+
+400
+00:27:42,800 --> 00:27:45,480
+but these people were married to rich
+people and they were saying, "Well,
+
+401
+00:27:45,520 --> 00:27:48,280
+Wait a second, how am I getting denied?"
+
+402
+00:27:48,320 --> 00:27:50,840
+So there's an interesting
+question whether you should use,
+
+403
+00:27:50,880 --> 00:27:52,600
+how you should do all of that.
+
+404
+00:27:52,640 --> 00:27:57,120
+But the very simple point is your marital
+status is just point blank not allowed.
+
+405
+00:27:57,160 --> 00:28:03,320
+End of story. That being said, the two
+highest predictors of whether or not
+
+406
+00:28:03,360 --> 00:28:09,625
+you're going to go bankrupt are getting
+divorced and a healthcare crisis.
+
+407
+00:28:10,000 --> 00:28:12,840
+Those are the top two drivers
+of bankruptcy in America.
+
+408
+00:28:12,880 --> 00:28:15,800
+It is not people who are like, "Oh, I'm
+going to borrow a bunch of money and not
+
+409
+00:28:15,840 --> 00:28:20,120
+repay and have a party."
+That's not the common you know,
+
+410
+00:28:20,160 --> 00:28:23,960
+bankruptcies are usually
+caused by those two reasons.
+
+411
+00:28:24,000 --> 00:28:27,480
+Healthcare things we generally think
+of as being out of your control, right?
+
+412
+00:28:27,520 --> 00:28:30,680
+I mean, you know, you skateboard
+a lot, you may break your leg,
+
+413
+00:28:30,720 --> 00:28:33,960
+but generally speaking, those are
+considered out of your control.
+
+414
+00:28:34,000 --> 00:28:37,530
+Divorce, less so, but,
+
+415
+00:28:38,640 --> 00:28:40,840
+so it's an interesting economic question.
+
+416
+00:28:40,880 --> 00:28:42,760
+Some people would say,
+"Well, wait a second, If we,
+
+417
+00:28:42,800 --> 00:28:46,760
+if you're more likely to get a divorce,
+you are a riskier borrower."
+
+418
+00:28:46,800 --> 00:28:50,520
+And Acadia, this is the kind
+of core threshold question,
+
+419
+00:28:50,560 --> 00:28:55,720
+which is that all allocation of credit,
+people tend to support risk-based
+
+420
+00:28:55,760 --> 00:28:59,640
+underwriting, riskier people should
+pay more, But they also don't like
+
+421
+00:28:59,680 --> 00:29:05,800
+discrimination. If it's a risk factor
+beyond your control, then that's unfair,
+
+422
+00:29:05,840 --> 00:29:10,070
+and so you shouldn't pay more, which then
+means that there's going to be a cross
+
+423
+00:29:10,110 --> 00:29:14,520
+subsidy. That is, the people who don't
+have that riskier thing beyond their
+
+424
+00:29:14,560 --> 00:29:17,640
+control are going to pay more and the
+people who have it beyond their control
+
+425
+00:29:17,680 --> 00:29:22,200
+are going to pay less. And there's a big
+tension in society that's never been well
+
+426
+00:29:22,240 --> 00:29:25,320
+resolved between those two things.
+
+427
+00:29:25,360 --> 00:29:29,480
+The situation about marital status
+and divorce is an example of that,
+
+428
+00:29:29,520 --> 00:29:34,840
+and it's just an example where society
+ended up in one place, not another,
+
+429
+00:29:34,880 --> 00:29:37,400
+and that's because of the
+history that we discussed.
+
+430
+00:29:37,440 --> 00:29:39,400
+A different example would be driving.
+
+431
+00:29:39,440 --> 00:29:42,490
+I don't know if you've gotten
+your driver's license yet.
+
+432
+00:29:43,040 --> 00:29:44,040
+Acadia: No.
+
+433
+00:29:46,960 --> 00:29:51,955
+Mr. Klein: So I'm taking my eldest
+daughter for her permit, tomorrow,
+
+434
+00:29:52,080 --> 00:29:58,040
+and what I can tell you that when she
+does start driving and I start paying
+
+435
+00:29:58,080 --> 00:30:01,720
+insurance, I will be paying less than my
+neighbor across the street who has a son
+
+436
+00:30:01,760 --> 00:30:07,450
+her age. Why? Because boys are
+riskier drivers, particularly
+
+437
+00:30:07,490 --> 00:30:13,640
+16-year-old boys. And in car insurance,
+which is regulated at the state
+
+438
+00:30:13,680 --> 00:30:19,400
+level, not the federal level, society has
+allowed gender to be one of the larger
+
+439
+00:30:19,440 --> 00:30:23,080
+factors for underwriting,
+particularly for young drivers.
+
+440
+00:30:23,120 --> 00:30:27,000
+By the time you're my age, you have a
+driving record and the insurance company
+
+441
+00:30:27,040 --> 00:30:29,830
+can see how many accidents
+you've gotten in and, you know,
+
+442
+00:30:29,870 --> 00:30:33,055
+make a prediction based on that.
+
+443
+00:30:33,200 --> 00:30:36,120
+But when you're 16,
+your first time behind the wheel,
+
+444
+00:30:36,160 --> 00:30:37,560
+they try to do a couple factors.
+
+445
+00:30:37,600 --> 00:30:41,240
+If you're an honors student, you'll get a
+little bit of a discount because, right,
+
+446
+00:30:41,280 --> 00:30:44,760
+people who drive, people get higher
+grades tend to drive a little more safe,
+
+447
+00:30:44,800 --> 00:30:47,240
+but the number one factor is your gender.
+
+448
+00:30:47,280 --> 00:30:49,320
+Totally legal in car insurance.
+
+449
+00:30:49,360 --> 00:30:53,950
+In fact, big deal, beyond your control.
+
+450
+00:30:54,240 --> 00:30:57,720
+In credit card borrowing,
+men default More than women,
+
+451
+00:30:57,760 --> 00:31:02,520
+even when you control for income and other
+factors, men are more likely to default.
+
+452
+00:31:02,560 --> 00:31:05,480
+But totally illegal to use
+gender in your credit card.
+
+453
+00:31:05,520 --> 00:31:09,210
+Why? 'Because federal
+government wrote that into law.
+
+454
+00:31:09,600 --> 00:31:16,120
+And again, so this is an example I use
+about how the same characteristic gender
+
+455
+00:31:16,160 --> 00:31:20,280
+is not allowed in lending,
+but is allowed in insurance,
+
+456
+00:31:20,320 --> 00:31:22,200
+two different financial transactions.
+
+457
+00:31:22,240 --> 00:31:25,000
+That's just the way the
+world is at the moment.
+
+458
+00:31:25,040 --> 00:31:29,480
+Whether you should have it in both
+or neither, interesting intellectual
+
+459
+00:31:29,520 --> 00:31:33,960
+conversation, I find it difficult to
+understand why it's in one and not the
+
+460
+00:31:34,000 --> 00:31:38,840
+other than the history,
+the legal status, and other factors.
+
+461
+00:31:38,880 --> 00:31:42,920
+Abstractly, it's hard to justify using
+gender for one financial product,
+
+462
+00:31:42,960 --> 00:31:44,670
+but not another.
+
+463
+00:31:45,280 --> 00:31:49,400
+Acadia: So with the use of these
+black box AI and algorithms,
+
+464
+00:31:49,440 --> 00:31:54,330
+how do we know whether these companies
+are using this illegal data or not?
+
+465
+00:31:57,440 --> 00:31:58,360
+Mr. Klein: Very good question.
+
+466
+00:31:58,400 --> 00:32:02,810
+So the companies, when they turn you
+down, are required to tell you why.
+
+467
+00:32:03,280 --> 00:32:07,320
+And this was put in there in
+order to try to catch folks,
+
+468
+00:32:07,360 --> 00:32:11,240
+because if they were turning down
+a lot of people who shared the same
+
+469
+00:32:11,280 --> 00:32:14,200
+characteristics,
+you could catch discrimination.
+
+470
+00:32:14,240 --> 00:32:18,760
+I tend to think that's not terribly
+effective in a modern society because they
+
+471
+00:32:18,800 --> 00:32:22,600
+can turn you down for 10 different
+reasons, and they can pick one.
+
+472
+00:32:22,640 --> 00:32:25,240
+And it's, you know, not clear
+you can do anything about it.
+
+473
+00:32:25,280 --> 00:32:27,400
+Not a long enough credit history.
+
+474
+00:32:27,440 --> 00:32:32,190
+Well, I'm 18. How can I have
+a longer credit history?
+
+475
+00:32:33,040 --> 00:32:35,855
+we all age at the same rate.
+
+476
+00:32:36,240 --> 00:32:42,915
+So I don't think Often there are scandals,
+things come out, there are lawsuits,
+
+477
+00:32:43,200 --> 00:32:49,430
+banks are regulated. We set up a Consumer
+Financial Protection Bureau in the.
+
+478
+00:32:49,470 --> 00:32:54,520
+Dodd-Frank Act of 2010 to regulate
+non-banks providing financial services so
+
+479
+00:32:54,560 --> 00:32:58,440
+that there'd be a cop on the beat
+who would look through folks lending.
+
+480
+00:32:58,480 --> 00:33:04,760
+In fact, the CFPB sued and, for returned
+billions of dollars to consumers who'd
+
+481
+00:33:04,800 --> 00:33:08,760
+been harmed. Unfortunately, that agency
+has largely been shuttered by the Trump
+
+482
+00:33:08,800 --> 00:33:14,600
+administration that ideologically doesn't
+believe in a consumer financial regulator.
+
+483
+00:33:16,000 --> 00:33:18,600
+So, you know, it can be difficult.
+
+484
+00:33:18,640 --> 00:33:24,040
+We have a system where lawyers are able
+to make a lot of money if they find,
+
+485
+00:33:24,080 --> 00:33:27,960
+problems in this, some of which is
+sent back to the people who are harmed,
+
+486
+00:33:28,000 --> 00:33:30,680
+meant to be a bit of a check on industry.
+
+487
+00:33:30,720 --> 00:33:37,160
+Bank regulators and others are able to
+go through the banks who are providing
+
+488
+00:33:37,200 --> 00:33:41,720
+this to enforce the rules, and the
+non-banks were supposed to be being
+
+489
+00:33:41,760 --> 00:33:45,160
+enforced by the Consumer
+Financial Protection Agency.
+
+490
+00:33:45,200 --> 00:33:48,415
+That, that's how the
+system is supposed to work.
+
+491
+00:33:48,880 --> 00:33:53,160
+Acadia: If a listener gets denied a loan
+today, can you walk them through briefly
+
+492
+00:33:53,200 --> 00:33:55,290
+what their options are?
+
+493
+00:33:55,520 --> 00:33:58,680
+Mr. Klein: Well, they should be
+told why they're denied the loan,
+
+494
+00:33:58,720 --> 00:34:03,215
+so then they should get an
+answer from the lender on that.
+
+495
+00:34:03,280 --> 00:34:06,880
+And then the option is to try to
+get a loan from a different person,
+
+496
+00:34:06,920 --> 00:34:09,800
+or try to get a different type of loan.
+
+497
+00:34:09,840 --> 00:34:13,320
+So there are loans that
+are secured and unsecured.
+
+498
+00:34:13,360 --> 00:34:16,600
+So unsecured is just, you borrowed
+me money and I give you a promise.
+
+499
+00:34:16,640 --> 00:34:18,120
+That's kind of a credit card.
+
+500
+00:34:18,160 --> 00:34:22,200
+Then there's secured loans.
+A car loan is secured by the car.
+
+501
+00:34:22,240 --> 00:34:26,600
+There are secured credit card loans where
+I've sent you a bit of money ahead of time
+
+502
+00:34:26,640 --> 00:34:30,360
+before. And so there are
+different types of loans.
+
+503
+00:34:30,400 --> 00:34:34,920
+Then you can also have a co-signer that
+is a parent or guardian who says, "Well,
+
+504
+00:34:34,960 --> 00:34:37,000
+If you don't pay back, I'll pay."
+
+505
+00:34:37,040 --> 00:34:39,400
+And so that person adds more security.
+
+506
+00:34:39,440 --> 00:34:42,830
+So those are the common
+kind of alternative options.
+
+507
+00:34:47,120 --> 00:34:51,000
+Acadia: What's one risk AI in
+the financial system you think is
+
+508
+00:34:51,040 --> 00:34:55,445
+underestimated, and what should
+young people do to prepare for it?
+
+509
+00:34:57,680 --> 00:35:01,960
+Mr. Klein: So when you ask a question
+about the financial system, it's kind of,
+
+510
+00:35:02,000 --> 00:35:04,120
+I think of things like the whole system.
+
+511
+00:35:04,160 --> 00:35:08,600
+Having lived through a financial crisis,
+what could make the whole system go up or
+
+512
+00:35:08,640 --> 00:35:13,640
+go down or collapse? I don't think young
+people can prepare themselves for that
+
+513
+00:35:13,680 --> 00:35:15,960
+type of systemic risk, right?
+
+514
+00:35:16,000 --> 00:35:20,040
+Like, you can't prepare yourself for
+COVID coming and shutting down schools.
+
+515
+00:35:20,080 --> 00:35:23,240
+You can deal with the consequences,
+you can mitigate it,
+
+516
+00:35:23,280 --> 00:35:25,560
+but that's kind of beyond your control.
+
+517
+00:35:25,600 --> 00:35:29,800
+In fact, financial crises are
+beyond the control of most people.
+
+518
+00:35:29,840 --> 00:35:32,680
+That's why government is
+supposed to set up special,
+
+519
+00:35:32,720 --> 00:35:36,360
+dedicated things to stop
+them from happening.
+
+520
+00:35:37,360 --> 00:35:43,000
+One of the biggest risks of AI is
+some sort of system that can crack
+
+521
+00:35:43,040 --> 00:35:44,355
+security.
+
+522
+00:35:45,600 --> 00:35:48,360
+Our financial system is built on trust.
+
+523
+00:35:48,400 --> 00:35:51,560
+You give the bank money,
+you trust the bank keeps it.
+
+524
+00:35:51,600 --> 00:35:55,160
+You get an insurance contract,
+you trust that when there's an accident,
+
+525
+00:35:55,200 --> 00:36:01,320
+the insurer pays you back. That trust
+involves some level of security,
+
+526
+00:36:01,360 --> 00:36:04,360
+right? I have an account, I am me.
+
+527
+00:36:04,400 --> 00:36:05,960
+There's not going to be fraud.
+
+528
+00:36:06,000 --> 00:36:11,560
+One of the bigger risks in AI is
+the ability to crack security,
+
+529
+00:36:11,600 --> 00:36:13,720
+and that's not something people can do.
+
+530
+00:36:13,760 --> 00:36:18,200
+You can try to have a little bit better
+security, have stronger passwords,
+
+531
+00:36:18,240 --> 00:36:20,040
+keep your information private.
+
+532
+00:36:20,080 --> 00:36:24,280
+I think a lot of younger people are often
+a little loosey-goosey with some of their
+
+533
+00:36:24,320 --> 00:36:29,560
+privacy things, but ultimately, if
+there's some quantum hacked breakthrough,
+
+534
+00:36:29,600 --> 00:36:33,880
+it is what it is. And I,
+I'm not sure you can do much,
+
+535
+00:36:33,920 --> 00:36:38,120
+but I do spend a little bit of time
+worrying about what we'd call cyber risk
+
+536
+00:36:38,160 --> 00:36:43,800
+or cyber threats, that an artificial
+intelligence can hack a system.
+
+537
+00:36:43,840 --> 00:36:47,080
+And, I think that's a big deal.
+
+538
+00:36:47,120 --> 00:36:51,400
+I don't think many people can
+do too much to protect yourself,
+
+539
+00:36:51,440 --> 00:36:55,070
+other than having what they
+call good cyber hygiene.
+
+540
+00:36:57,040 --> 00:37:01,480
+Acadia: If you're speaking directly to a
+student right now about the single most
+
+541
+00:37:01,520 --> 00:37:04,920
+important financial decision
+they'll make in the near future,
+
+542
+00:37:04,960 --> 00:37:08,415
+what do you think it is and
+what do they need to know?
+
+543
+00:37:14,240 --> 00:37:15,720
+Mr. Klein: It's a very good question.
+
+544
+00:37:15,760 --> 00:37:18,760
+I'm an economist, not an
+investor, so I hesitate.
+
+545
+00:37:18,800 --> 00:37:22,410
+Let me give a little
+disclaimer like, you know, the,
+
+546
+00:37:23,600 --> 00:37:27,080
+not sure I'm the best financial advice
+giver for a person in their life.
+
+547
+00:37:27,120 --> 00:37:29,400
+But I think I would say the
+following things to them.
+
+548
+00:37:29,440 --> 00:37:32,840
+Number one, make sure you have
+a bank or credit union account.
+
+549
+00:37:32,880 --> 00:37:35,080
+Those are the safest
+places to store your money.
+
+550
+00:37:35,120 --> 00:37:39,075
+The federal government Will
+insure you for the first $250,000.
+
+551
+00:37:39,760 --> 00:37:43,720
+Banks and credit unions are part of this
+financial system where you can grow and
+
+552
+00:37:43,760 --> 00:37:47,000
+establish your credit history,
+your credit report.
+
+553
+00:37:47,040 --> 00:37:50,585
+They will help you provide credit.
+
+554
+00:37:51,360 --> 00:37:53,680
+And so please have an account.
+
+555
+00:37:53,720 --> 00:37:58,200
+If you need a parent to have one, please
+make sure your parent gives you your own
+
+556
+00:37:58,240 --> 00:38:01,800
+account. If you're in an unfortunate
+situation where you can't trust your
+
+557
+00:38:01,840 --> 00:38:05,560
+parent, see if there's another legal
+guardian or somebody else who can help you
+
+558
+00:38:05,600 --> 00:38:11,240
+who you can trust. I think is the
+most important thing you can do there.
+
+559
+00:38:11,280 --> 00:38:12,810
+Number two,
+
+560
+00:38:13,760 --> 00:38:18,680
+try to save a little bit. Even if it's
+only one or two percent of everything you
+
+561
+00:38:18,720 --> 00:38:23,400
+earn, a culture and history of
+savings is incredibly important,
+
+562
+00:38:23,440 --> 00:38:25,320
+particularly when you're young.
+
+563
+00:38:25,360 --> 00:38:29,240
+Life is a lot easier when you always
+have a little bit of money in your bank.
+
+564
+00:38:29,280 --> 00:38:34,440
+We have a financial system
+where if you run out of money,
+
+565
+00:38:34,480 --> 00:38:38,040
+it's very expensive to get a little
+bit of money, and if you have money,
+
+566
+00:38:38,080 --> 00:38:41,480
+it's much cheaper to get a little
+borrow a little bit of money.
+
+567
+00:38:41,520 --> 00:38:45,135
+So always building a
+little cushion in life.
+
+568
+00:38:45,680 --> 00:38:48,200
+Even if you don't use it,
+you say, "Well, wait a second.
+
+569
+00:38:48,240 --> 00:38:50,920
+Why do I always have this
+$100 in my bank account?
+
+570
+00:38:50,960 --> 00:38:54,600
+There's a concert I could go to,
+you know, there's this or that,
+
+571
+00:38:54,640 --> 00:38:58,520
+and then I'll rebuild it. Well, it takes
+a lot of work to get that first $100 saved
+
+572
+00:38:58,560 --> 00:39:03,560
+in your bank account. Try to leave
+life with a little bit of a cushion.
+
+573
+00:39:03,600 --> 00:39:08,965
+When there's a true emergency, you'll
+know, and you'll know when to use it.
+
+574
+00:39:09,040 --> 00:39:14,105
+But having that little culture that says,
+"Hey, wait a second, I got this money."
+
+575
+00:39:14,160 --> 00:39:18,680
+To the extent these new bank accounts are,
+they're called, you know, savings,
+
+576
+00:39:18,720 --> 00:39:23,240
+investment accounts are coming out for
+people under the age of 18 and are getting
+
+577
+00:39:23,280 --> 00:39:26,680
+funded a little bit, trying
+to invest when you're young.
+
+578
+00:39:26,720 --> 00:39:29,720
+It's a lot easier to
+invest when you're young.
+
+579
+00:39:29,760 --> 00:39:34,735
+Interest, compounding interest is
+one of the great phenomenon of life,
+
+580
+00:39:35,120 --> 00:39:38,920
+so saving a little bit when you're young
+will make a huge difference as you get
+
+581
+00:39:38,960 --> 00:39:43,190
+older and want to buy that first car,
+want to buy that first house,
+
+582
+00:39:43,230 --> 00:39:47,800
+want to have that first child, all of
+which are important milestones that can
+
+583
+00:39:47,840 --> 00:39:51,455
+give you a lot of,
+purpose and fulfillment in life.
+
+584
+00:39:52,960 --> 00:39:57,160
+Acadia: Are there any ways that AI could
+help those who've been historically locked
+
+585
+00:39:57,200 --> 00:39:58,200
+out?
+
+586
+00:39:59,920 --> 00:40:06,040
+Mr. Klein: Absolutely. AI is a huge
+Just like computers helped end a lot of
+
+587
+00:40:06,080 --> 00:40:09,080
+discrimination that was
+going on at the bank branch.
+
+588
+00:40:09,120 --> 00:40:14,200
+AI can help end a lot of discrimination
+that's going on through these algorithms,
+
+589
+00:40:14,240 --> 00:40:19,640
+particularly for kids whose parents
+left them not an inheritance of money,
+
+590
+00:40:19,680 --> 00:40:23,710
+but an inheritance of debt
+and bad credit reports.
+
+591
+00:40:23,840 --> 00:40:28,600
+I think AI could be tremendously
+transformative because the current system
+
+592
+00:40:28,640 --> 00:40:32,040
+we have is not terribly
+accurate and not terribly fair.
+
+593
+00:40:32,080 --> 00:40:38,200
+And I hold a lot of promise that AI
+and advanced algorithms and frankly,
+
+594
+00:40:38,240 --> 00:40:42,410
+other types of data.
+Whether or not you were
+
+595
+00:40:43,920 --> 00:40:49,880
+Excuse me. Whether or not you were on time
+with a credit card payment five years ago
+
+596
+00:40:49,920 --> 00:40:54,440
+is not nearly as important as whether or
+not you've been able to keep a few hundred
+
+597
+00:40:54,480 --> 00:40:57,480
+bucks in your bank account
+every day for the last year,
+
+598
+00:40:57,520 --> 00:41:00,840
+but that's just not how the
+current reporting system works.
+
+599
+00:41:00,880 --> 00:41:06,280
+So there's a tremendous amount
+of opportunity to use new data,
+
+600
+00:41:06,320 --> 00:41:09,800
+to advance a lot of these problems that
+the current system is not going to solve.
+
+601
+00:41:09,840 --> 00:41:14,120
+The current system is not trying to create
+the most accurate credit report possible.
+
+602
+00:41:14,160 --> 00:41:18,280
+The current system is trying to create the
+cheapest credit report that it can sell to
+
+603
+00:41:18,320 --> 00:41:22,905
+as many people as possible
+and make as big a profit.
+
+604
+00:41:22,960 --> 00:41:27,310
+Acadia: So what might be standing
+in the way of that positive version?
+
+605
+00:41:30,800 --> 00:41:32,440
+Mr. Klein: So there's a lot.
+
+606
+00:41:32,480 --> 00:41:36,200
+I don't know, Acadia, did you ever
+play an instrument in the orchestra?
+
+607
+00:41:36,640 --> 00:41:37,640
+Acadia: No.
+
+608
+00:41:37,840 --> 00:41:43,640
+Mr. Klein: Yeah, I did. And, in fact, I
+played, the second least common instrument
+
+609
+00:41:43,680 --> 00:41:49,375
+in the orchestra called the oboe,
+which, is a double-reed instrument.
+
+610
+00:41:49,520 --> 00:41:54,840
+And the oboe, if you ever go to an
+orchestra, and you'll hear that the
+
+611
+00:41:54,880 --> 00:41:58,160
+orchestra starts tuning
+up right before they play,
+
+612
+00:41:58,200 --> 00:42:04,880
+they tune to the oboe's A. And do you
+know why they tune to the oboe's A?
+
+613
+00:42:05,360 --> 00:42:06,360
+Acadia: No.
+
+614
+00:42:06,640 --> 00:42:10,960
+Mr. Klein: So it's not because the
+oboe's A is the most accurate A.
+
+615
+00:42:12,240 --> 00:42:16,520
+The most accurate A is going to
+be the concert master violinist.
+
+616
+00:42:16,560 --> 00:42:20,655
+Reason they tune to the oboe is
+the hardest instrument to tune.
+
+617
+00:42:20,720 --> 00:42:24,495
+And so if the oboe is just
+going to be a touch flat,
+
+618
+00:42:24,560 --> 00:42:29,400
+whole rest of the orchestra is going to
+be just a touch flat because then they'll
+
+619
+00:42:29,440 --> 00:42:33,880
+sound really good. Because, Unless you
+have the goal of the orchestra is not
+
+620
+00:42:33,920 --> 00:42:37,720
+individuals each seeking to
+replicate the perfect sound.
+
+621
+00:42:37,760 --> 00:42:41,720
+Goal of the orchestra is that
+everybody makes the same sound.
+
+622
+00:42:41,760 --> 00:42:46,000
+It's that conformity. That's the
+goal of the financial system.
+
+623
+00:42:46,040 --> 00:42:51,465
+The goal of the financial system is
+to maximize profits for the system,
+
+624
+00:42:51,520 --> 00:42:56,280
+which is best done when everybody
+individually maximizes profits in a way
+
+625
+00:42:56,320 --> 00:43:00,040
+that works systematically with
+the other players in the system.
+
+626
+00:43:00,080 --> 00:43:05,960
+It is not accuracy. It is to be in tune
+with each other so this giant financial
+
+627
+00:43:06,000 --> 00:43:11,480
+system of credit bureaus, credit reporting
+agencies, investors, savers, borrowers,
+
+628
+00:43:11,520 --> 00:43:13,320
+blah, blah, blah, blah,
+blah, can all work together.
+
+629
+00:43:13,360 --> 00:43:19,400
+So I've often said that the entire
+financial system is tuned to FICO these
+
+630
+00:43:19,440 --> 00:43:24,205
+credit scores, which are
+like an out-of-tune oboe.
+
+631
+00:43:25,040 --> 00:43:28,920
+So, you know, what's standing in the way
+is it's very difficult to get everybody to
+
+632
+00:43:28,960 --> 00:43:33,400
+retune. If a few people start doing
+things a little more accurately,
+
+633
+00:43:33,440 --> 00:43:38,040
+the rest of the system isn't going to
+incorporate that and it's going to become
+
+634
+00:43:38,080 --> 00:43:42,040
+difficult, they're not going to
+be able to go ahead and do that.
+
+635
+00:43:42,080 --> 00:43:47,080
+And so the first is the whole leap of
+the system is standing in their way,
+
+636
+00:43:47,120 --> 00:43:52,885
+which is very difficult. I built a better
+system, but nobody can plug in and use it.
+
+637
+00:43:53,600 --> 00:43:59,680
+The second point that we have some
+difficult laws and regulations that,
+
+638
+00:43:59,720 --> 00:44:05,960
+as I described before, have good purposes,
+but are difficult to square with
+
+639
+00:44:06,000 --> 00:44:12,360
+new data. So is it discriminatory to use,
+whether or not you're going to
+
+640
+00:44:12,400 --> 00:44:15,320
+get a divorce? What things
+are and aren't allowed?
+
+641
+00:44:15,360 --> 00:44:18,760
+What things are proxies for things
+that are and aren't allowed?
+
+642
+00:44:18,800 --> 00:44:21,560
+Racial discrimination,
+bad, shouldn't have it.
+
+643
+00:44:21,600 --> 00:44:23,880
+What's a proxy for it? What isn't?
+
+644
+00:44:23,920 --> 00:44:28,840
+Very difficult. Think if FICO were a new
+technology today, it would be outlawed.
+
+645
+00:44:28,880 --> 00:44:32,600
+It would fail all these discriminatory
+tests, but because it's been built up over
+
+646
+00:44:32,640 --> 00:44:36,680
+so many years, it's been
+grandfathered in, it's been allowed,
+
+647
+00:44:36,720 --> 00:44:40,440
+just like how much money you have is
+allowed, even though there's a massive
+
+648
+00:44:40,480 --> 00:44:45,630
+correlation between wealth and race,
+but it's considered allowed.
+
+649
+00:44:45,760 --> 00:44:50,720
+So new information is held to a higher
+standard than existing information,
+
+650
+00:44:50,760 --> 00:44:53,640
+Which perpetuates the existing system.
+
+651
+00:44:53,680 --> 00:44:56,840
+So there's laws, there's
+regulations, there's rules,
+
+652
+00:44:56,880 --> 00:44:59,320
+there's the system itself operating.
+
+653
+00:44:59,360 --> 00:45:02,520
+And then lastly, as if that's
+not enough to overcome,
+
+654
+00:45:02,560 --> 00:45:06,920
+there's been a growing disagreement in
+society about what should and shouldn't be
+
+655
+00:45:06,960 --> 00:45:11,560
+allowed. And we have a very
+schizophrenic position on that,
+
+656
+00:45:11,600 --> 00:45:17,065
+as I illustrated with a point about
+gender and car insurance versus credit.
+
+657
+00:45:17,280 --> 00:45:22,200
+And so we need to have a moment
+where they say calmer heads prevail.
+
+658
+00:45:22,240 --> 00:45:26,760
+We need to have a moment where we can have
+a more honest conversation across society
+
+659
+00:45:26,800 --> 00:45:29,160
+and say, "Okay, look,
+we have to build a system.
+
+660
+00:45:29,200 --> 00:45:32,840
+The system's inherited. What we
+inherited wasn't great, wasn't fair,
+
+661
+00:45:32,880 --> 00:45:37,160
+wasn't equitable. We have a
+tension between risk-based pricing,
+
+662
+00:45:37,200 --> 00:45:40,760
+cross-subsidization,
+immutable characteristics choices,
+
+663
+00:45:40,800 --> 00:45:42,440
+and you have to make some tough choices.
+
+664
+00:45:42,480 --> 00:45:44,280
+Nothing's going to be perfect.
+
+665
+00:45:44,320 --> 00:45:50,680
+Something's going to be led to either
+too much cross-subsidization or too much
+
+666
+00:45:50,720 --> 00:45:55,160
+reliance on Immutable characteristics,
+and we have to make,
+
+667
+00:45:55,200 --> 00:45:58,200
+we have to kind of hold hands and make
+some agreements about what is and isn't
+
+668
+00:45:58,240 --> 00:46:01,530
+allowed. Should you be
+able to use Mac versus PC?"
+
+669
+00:46:01,680 --> 00:46:03,960
+On the one hand, that's
+very correlated with race.
+
+670
+00:46:04,000 --> 00:46:07,160
+On the other hand, I don't feel
+like Macs is going out, you know,
+
+671
+00:46:07,200 --> 00:46:09,640
+trying to get just white people.
+
+672
+00:46:09,680 --> 00:46:12,440
+I don't think their advertising
+campaign is dedicated.
+
+673
+00:46:12,480 --> 00:46:15,320
+I don't think it's a product with
+a legacy and history that way.
+
+674
+00:46:15,360 --> 00:46:18,200
+I could be wrong, other people can
+disagree, but we need to be able to have
+
+675
+00:46:18,240 --> 00:46:19,400
+those kinds of conversations.
+
+676
+00:46:19,440 --> 00:46:22,890
+Why are Mac users better
+credit risks than PCs?
+
+677
+00:46:23,200 --> 00:46:27,365
+That a, is that, you know,
+what is that really telling us?
+
+678
+00:46:30,160 --> 00:46:34,600
+Acadia: For a student who wants to work on
+how these financial systems are governed,
+
+679
+00:46:34,640 --> 00:46:37,940
+what might be an optimal
+path to get there?
+
+680
+00:46:42,000 --> 00:46:45,410
+Mr. Klein: That's a very
+
+681
+00:46:46,430 --> 00:46:47,430
+good
+
+682
+00:46:48,340 --> 00:46:49,655
+question.
+
+683
+00:46:52,160 --> 00:46:55,065
+The first thing is work hard in school.
+
+684
+00:46:55,440 --> 00:46:59,645
+People judge based on your
+educational attainment,
+
+685
+00:46:59,920 --> 00:47:03,440
+and whatever schools you go
+to do the best that you can.
+
+686
+00:47:03,480 --> 00:47:05,720
+Second thing is meet people.
+
+687
+00:47:05,760 --> 00:47:09,160
+When you're young, you have
+an opportunity to meet people,
+
+688
+00:47:09,200 --> 00:47:15,415
+whether it's at public events,
+lectures, forum, you know, particularly,
+
+689
+00:47:15,760 --> 00:47:20,520
+at book signings. You would be shocked,
+and Acadia, you wouldn't be shocked,
+
+690
+00:47:20,560 --> 00:47:24,360
+but many of your listeners might be,
+Just reach out to People will respond.
+
+691
+00:47:24,400 --> 00:47:29,160
+"You reached out to me, I didn't know you
+know, I said," This is an opportunity,
+
+692
+00:47:29,200 --> 00:47:32,645
+and I was impressed by the fact
+that you reached out to me.
+
+693
+00:47:32,800 --> 00:47:38,335
+"And so people and networks make
+a massive difference in your life.
+
+694
+00:47:38,560 --> 00:47:42,360
+And so if you want to get
+into this world, you got,
+
+695
+00:47:42,400 --> 00:47:48,965
+there's an old story of a
+Chicago politician who, ran
+
+696
+00:47:49,010 --> 00:47:53,880
+a political machine and a person came to
+him and said," I want to be part of the
+
+697
+00:47:53,920 --> 00:47:56,520
+machine. "And he said," Who sent you?
+
+698
+00:47:56,560 --> 00:47:58,440
+"And the person said," No one sent me.
+
+699
+00:47:58,480 --> 00:48:03,765
+I want in. "And he said," I don't
+want no one that no one sent me.
+
+700
+00:48:04,560 --> 00:48:08,360
+"And so, just getting to
+know people and networking.
+
+701
+00:48:08,400 --> 00:48:12,200
+Some people have a little natural
+advantage because of where they were,
+
+702
+00:48:12,240 --> 00:48:17,560
+came from, but, you know, everybody can
+pick up an online profile and send a cold
+
+703
+00:48:17,600 --> 00:48:21,880
+email or you see somebody who's written a
+book that you thought was fascinating and
+
+704
+00:48:21,920 --> 00:48:23,935
+is coming through your town.
+
+705
+00:48:24,800 --> 00:48:28,600
+Acadia: What does this field look like
+for someone entering it in the next five
+
+706
+00:48:28,640 --> 00:48:33,720
+years, and how is AI changing what
+financial policy and regulation careers
+
+707
+00:48:33,760 --> 00:48:34,990
+require?
+
+708
+00:48:38,880 --> 00:48:43,080
+Mr. Klein: So I think AI is changing it
+in the sense that the more you know AI and
+
+709
+00:48:43,120 --> 00:48:46,120
+the more you know how to use
+it will be very valuable.
+
+710
+00:48:46,160 --> 00:48:48,200
+People used to want somebody
+who could write computer code,
+
+711
+00:48:48,240 --> 00:48:52,440
+now somebody wants somebody who
+can instruct an AI to write it.
+
+712
+00:48:52,480 --> 00:48:57,800
+So being able to be more proficient in AI,
+I think will be a massive benefit.
+
+713
+00:48:57,840 --> 00:49:00,840
+Also being able to understand
+the limitations of AI.
+
+714
+00:49:00,880 --> 00:49:04,120
+I think a lot of older people are like,
+This is good, but it's not perfect,
+
+715
+00:49:04,160 --> 00:49:07,880
+so I'm a little scared and nervous and
+I'm not quite sure how to incorporate it.
+
+716
+00:49:07,920 --> 00:49:12,445
+"So I think being involved in
+it will make a big difference.
+
+717
+00:49:13,120 --> 00:49:17,080
+I think the field will be
+using AI more for research.
+
+718
+00:49:17,120 --> 00:49:18,840
+I think in some ways it will be harder.
+
+719
+00:49:18,880 --> 00:49:25,000
+The traditional place to break in academia
+was as a research assistant and I think AI
+
+720
+00:49:25,040 --> 00:49:31,240
+is doing the jobs of research assistants
+in ways that will make senior people like
+
+721
+00:49:31,280 --> 00:49:34,095
+me need research assistants less.
+
+722
+00:49:34,240 --> 00:49:38,885
+So I think you'll have to it'll
+make it a little harder to break in.
+
+723
+00:49:39,760 --> 00:49:44,120
+Acadia: So before you leave, are there any
+books or podcasts you would recommend to a
+
+724
+00:49:44,160 --> 00:49:46,655
+student who wants to learn more?
+
+725
+00:49:47,440 --> 00:49:48,680
+Mr. Klein: It's a very good question.
+
+726
+00:49:48,720 --> 00:49:54,920
+I listen to,
+Peter Conti-Brown's Substack, is a
+
+727
+00:49:54,960 --> 00:49:57,400
+Wharton professor on financial regulation.
+
+728
+00:49:57,440 --> 00:50:01,550
+I listen to Rob Blackwell's
+Banking With Interest podcast.
+
+729
+00:50:01,600 --> 00:50:06,415
+Those are two that, that,
+that are frequently high on my list.
+
+730
+00:50:08,400 --> 00:50:12,680
+There are a bunch of good books,
+often in financial regulation,
+
+731
+00:50:12,720 --> 00:50:17,055
+the books are a little different
+depending on what subtopic you want.
+
+732
+00:50:17,600 --> 00:50:22,980
+But I think those, that podcast and that
+Substack would be where I would start.
+
+733
+00:50:23,600 --> 00:50:26,820
+Acadia: Well, thank you so
+much for joining us today.
+
+734
+00:50:27,280 --> 00:50:31,720
+Mr. Klein: Thank you so much for having me
+and congratulations for focusing on this.
+
+735
+00:50:31,760 --> 00:50:36,200
+It's a wonderful thing that you're doing
+and I hope your listeners enjoy it very
+
+736
+00:50:36,240 --> 00:50:37,240
+much.
+
+737
+00:50:42,400 --> 00:50:46,040
+Acadia: This has been Paths
+of Curiosity in an AI World,
+
+738
+00:50:46,080 --> 00:50:48,965
+exploring careers through the lens of AI.
+
+739
+00:50:49,280 --> 00:50:52,390
+Until then, stay curious.

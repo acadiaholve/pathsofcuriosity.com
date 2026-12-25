@@ -1,0 +1,2164 @@
+1
+00:00:04,900 --> 00:00:09,860
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,900 --> 00:00:12,205
+careers through the lens of AI.
+
+3
+00:00:12,400 --> 00:00:16,860
+The choices we make for kids
+today echo for a lifetime.
+
+4
+00:00:16,900 --> 00:00:21,860
+Dr. Natalie Pageler uses AI to help
+doctors notice the moments that could
+
+5
+00:00:21,900 --> 00:00:25,860
+change a child's life for better or worse.
+
+6
+00:00:25,900 --> 00:00:29,130
+Let's get curious.
+
+7
+00:00:32,900 --> 00:00:37,360
+Today we're continuing our AI and
+Healthcare mini-series with a guest who
+
+8
+00:00:37,400 --> 00:00:43,860
+works at the intersection of pediatrics,
+technology and systems-level thinking.
+
+9
+00:00:43,900 --> 00:00:49,110
+Dr. Natalie Pageler is a board certified
+pediatrician, pediatric intensivist,
+
+10
+00:00:49,150 --> 00:00:52,860
+and clinical informaticist
+at Stanford Medicine.
+
+11
+00:00:52,900 --> 00:00:56,610
+She serves as the inaugural Division
+Chief of Clinical Informatics,
+
+12
+00:00:56,650 --> 00:01:01,860
+a clinical professor of pediatrics, and
+the Associate Dean for Maternal and Child
+
+13
+00:01:01,900 --> 00:01:06,860
+Health. Her work focuses
+on designing safe, ethical,
+
+14
+00:01:06,900 --> 00:01:11,360
+and meaningful uses of AI
+for children and families.
+
+15
+00:01:11,400 --> 00:01:15,860
+A challenge that looks very different
+when your patients are growing, changing,
+
+16
+00:01:15,900 --> 00:01:19,360
+and often unable to speak for themselves.
+
+17
+00:01:19,400 --> 00:01:22,360
+Before stepping into her
+current leadership roles,
+
+18
+00:01:22,400 --> 00:01:26,860
+Dr. Pageler spent more than a decade
+transforming how Stanford Medicine
+
+19
+00:01:26,900 --> 00:01:32,110
+Children's Health uses digital systems,
+earning national recognition for improving
+
+20
+00:01:32,150 --> 00:01:37,360
+care delivery. She also helped launch
+one of the country's earliest clinical
+
+21
+00:01:37,400 --> 00:01:42,360
+informatics training programs, helping
+define a career path that didn't really
+
+22
+00:01:42,400 --> 00:01:48,610
+exist a generation ago. Dr. Natalie,
+thank you so much for joining us.
+
+23
+00:01:48,650 --> 00:01:50,110
+Dr. Pageler: My pleasure.
+
+24
+00:01:50,150 --> 00:01:53,860
+Acadia: To start off, if your teenage
+self could follow you around for a week,
+
+25
+00:01:53,900 --> 00:01:57,860
+what would they see you doing and what
+might surprise them the most about your
+
+26
+00:01:57,900 --> 00:02:00,110
+job today? Yeah.
+
+27
+00:02:00,150 --> 00:02:00,860
+Dr. Pageler: Thank you so much.
+
+28
+00:02:00,900 --> 00:02:07,030
+It's a great question and I definitely,
+did not foresee myself having this role
+
+29
+00:02:07,070 --> 00:02:09,740
+when I was a teenager. And my
+role has changed quite a bit.
+
+30
+00:02:09,780 --> 00:02:14,860
+I've been very lucky. So I had considered
+going into medicine even as a teenager,
+
+31
+00:02:14,900 --> 00:02:19,360
+but didn't realize how many different
+opportunities there were within medicine.
+
+32
+00:02:19,400 --> 00:02:23,360
+I envisioned it as being
+purely the clinical practice.
+
+33
+00:02:23,400 --> 00:02:29,860
+And so I think I would be surprised to
+see how much of my time has been more
+
+34
+00:02:29,900 --> 00:02:34,360
+about shaping systems, about, helping to
+influence how healthcare is practiced and
+
+35
+00:02:34,400 --> 00:02:38,860
+that a lot of my time is spent
+in meetings and conversations,
+
+36
+00:02:38,900 --> 00:02:42,360
+in addition to my clinical practice.
+
+37
+00:02:42,400 --> 00:02:46,110
+Acadia: Interesting, especially that shift
+from one patient at a time to reshaping
+
+38
+00:02:46,150 --> 00:02:52,110
+the whole system. What was the moment
+that helped you make that leap?
+
+39
+00:02:52,150 --> 00:02:53,860
+Dr. Pageler: Another
+really great question.
+
+40
+00:02:53,900 --> 00:02:59,360
+I, love being a clinician, and, I am,
+as you said, I'm a pediatrician.
+
+41
+00:02:59,400 --> 00:03:02,360
+I've worked in pediatric
+critical care for many years,
+
+42
+00:03:02,400 --> 00:03:06,860
+and am also now working
+in pediatric primary care.
+
+43
+00:03:06,900 --> 00:03:10,110
+So different kind of ends of
+the spectrum of pediatrics,
+
+44
+00:03:10,150 --> 00:03:15,860
+and in both worlds what you see is
+that a lot of what you can do with an
+
+45
+00:03:15,900 --> 00:03:20,360
+individual patient and family is
+influenced by the system that we're
+
+46
+00:03:20,400 --> 00:03:26,860
+working in. So back when I was doing my
+training in pediatric intensive care,
+
+47
+00:03:26,900 --> 00:03:32,860
+pediatric critical care, we were also
+simultaneously rolling out our electronic
+
+48
+00:03:32,900 --> 00:03:34,860
+health record and new technologies.
+
+49
+00:03:34,900 --> 00:03:40,860
+And I could see how much that
+technology was shaping my ability to
+
+50
+00:03:40,900 --> 00:03:43,610
+provide safe pediatric care.
+
+51
+00:03:43,650 --> 00:03:49,360
+And so, our chief Medical Information
+Officer at the time, Dr. Longhurst,
+
+52
+00:03:49,400 --> 00:03:55,860
+was talking with me about the potential
+to improve how we ordered our laboratory
+
+53
+00:03:55,900 --> 00:04:02,200
+tests in the pediatric ICU. And so
+that got me into a project to try to
+
+54
+00:04:02,400 --> 00:04:07,360
+improve general ordering, which got me
+really interested in the idea that in
+
+55
+00:04:07,400 --> 00:04:11,360
+direct pediatric care, I can affect
+one patient and family at a time.
+
+56
+00:04:11,400 --> 00:04:16,360
+But if I try to make it easier
+for clinicians to practice,
+
+57
+00:04:16,400 --> 00:04:20,110
+I can affect multiple patients
+and families at a time.
+
+58
+00:04:20,150 --> 00:04:24,860
+And I really found that I love that
+balance between doing direct patient care
+
+59
+00:04:24,900 --> 00:04:28,360
+and really having that meaningful
+engagement with children and families,
+
+60
+00:04:28,400 --> 00:04:33,860
+and then going to the bigger system
+level and trying to improve how all
+
+61
+00:04:33,900 --> 00:04:35,545
+pediatricians could provide
+
+62
+00:04:36,900 --> 00:04:37,200
+care.
+
+63
+00:04:37,200 --> 00:04:41,360
+Acadia: How do you decide which problems
+are worth solving at the system level,
+
+64
+00:04:41,400 --> 00:04:44,860
+rather than one patient at a time?
+
+65
+00:04:44,900 --> 00:04:46,530
+Dr. Pageler: It is challenging.
+
+66
+00:04:46,570 --> 00:04:52,860
+And I think part of what,
+we look for are, general trends.
+
+67
+00:04:52,900 --> 00:04:59,360
+So again, in my career, I love
+pediatric care and it's very important
+
+68
+00:04:59,400 --> 00:05:01,860
+for me to continue that piece.
+
+69
+00:05:01,900 --> 00:05:08,360
+In my practice, I will notice that
+sometimes I run into the same issues over.
+
+70
+00:05:08,400 --> 00:05:14,110
+And that's where you begin to
+realize that if I address that issue,
+
+71
+00:05:14,150 --> 00:05:18,860
+it decreases the burden for me to focus
+on the individual child and family and
+
+72
+00:05:18,900 --> 00:05:21,110
+address their specific medical issues.
+
+73
+00:05:21,150 --> 00:05:25,360
+I am one perspective, but having that
+experience helped me understand that we
+
+74
+00:05:25,400 --> 00:05:29,110
+really need to gain the perspectives of
+all of our caregivers our pediatricians,
+
+75
+00:05:29,150 --> 00:05:34,860
+our nurses, our respiratory therapists
+across the health system to understand
+
+76
+00:05:34,900 --> 00:05:37,360
+which issues are coming up over.
+
+77
+00:05:37,400 --> 00:05:41,860
+And some of that we can do by talking
+with them, by rounding, by having,
+
+78
+00:05:41,900 --> 00:05:45,860
+advisory groups. And some of that we can
+do by looking at the data critically and
+
+79
+00:05:45,900 --> 00:05:49,360
+saying, "Hey, we're hearing or
+seeing this particular issue.
+
+80
+00:05:49,400 --> 00:05:52,610
+Can we look into the system and
+see how often this is happening?"
+
+81
+00:05:52,650 --> 00:05:57,360
+And sometimes that seems like it's common
+when you look at the data, may not be,
+
+82
+00:05:57,400 --> 00:06:02,360
+and vice versa. And so really trying
+to get both that understanding from our
+
+83
+00:06:02,400 --> 00:06:07,360
+clinicians where are the real pain points,
+where are the potential danger zones?
+
+84
+00:06:07,400 --> 00:06:13,360
+And also looking at the data to
+understand where is there truly high value
+
+85
+00:06:13,400 --> 00:06:17,970
+intervention and then
+prioritizing accordingly.
+
+86
+00:06:18,400 --> 00:06:21,610
+Acadia: I love that balance between
+both listening to clinicians,
+
+87
+00:06:21,650 --> 00:06:27,360
+but also checking the data. Now, kids
+are obviously very different from adults.
+
+88
+00:06:27,400 --> 00:06:30,860
+They're growing and can't
+always speak up for themselves.
+
+89
+00:06:30,900 --> 00:06:36,610
+How does that change the way
+you design AI in pediatric care?
+
+90
+00:06:36,650 --> 00:06:41,860
+Dr. Pageler: It is, challenging to
+think about how AI should play a role in
+
+91
+00:06:41,900 --> 00:06:47,110
+children's care. And there are many
+differences between children and adults as
+
+92
+00:06:47,150 --> 00:06:52,860
+most people know. So when I am thinking
+about how do we deploy AI in pediatric
+
+93
+00:06:52,900 --> 00:06:57,860
+care, there's kind of four different
+categories of issues that I think about.
+
+94
+00:06:57,900 --> 00:07:04,360
+So, first is just that their children and
+their families may have different needs
+
+95
+00:07:04,400 --> 00:07:10,360
+than our adult patients. And so as we're
+thinking about which issues to tackle in
+
+96
+00:07:10,400 --> 00:07:14,110
+pediatrics, we need to make sure that we
+have the right stakeholders at the table.
+
+97
+00:07:14,150 --> 00:07:16,860
+So we need to have
+pediatric care providers.
+
+98
+00:07:16,900 --> 00:07:20,860
+We need to have pediatric
+patients and their families.
+
+99
+00:07:20,900 --> 00:07:25,530
+Again, in pediatric care, we are always,
+thinking about the child and the family.
+
+100
+00:07:25,570 --> 00:07:30,860
+And we need to make sure that we've got, a
+whole range of health system leaders that
+
+101
+00:07:30,900 --> 00:07:34,360
+specifically focus on kids to help us
+shape the right questions and make sure
+
+102
+00:07:34,400 --> 00:07:36,860
+that we are prioritizing appropriately.
+
+103
+00:07:36,900 --> 00:07:40,480
+So that's category one is getting the
+right people at the table to prioritize
+
+104
+00:07:40,520 --> 00:07:44,360
+what we're going to tackle.
+Category two is thinking about:
+
+105
+00:07:44,400 --> 00:07:50,290
+do we have the right data? So for many
+reasons, we tend to have less data
+
+106
+00:07:50,400 --> 00:07:56,030
+available for kids. In general, kids
+are healthier than adults, thankfully.
+
+107
+00:07:56,070 --> 00:07:59,360
+When you're looking at any one
+pediatric medical condition,
+
+108
+00:07:59,400 --> 00:08:02,625
+you may have a lot less data around that.
+
+109
+00:08:02,900 --> 00:08:07,530
+Children make up about 25% of our
+population, depending on exactly what age
+
+110
+00:08:07,570 --> 00:08:10,530
+groups you look at. But you
+know, again, they're alone.
+
+111
+00:08:10,570 --> 00:08:14,860
+It's a smaller portion of our population
+than what we have in the adult space.
+
+112
+00:08:14,900 --> 00:08:19,530
+And then also children are very
+different across the age spectrum.
+
+113
+00:08:19,570 --> 00:08:22,360
+So a baby is very
+different from a teenager.
+
+114
+00:08:22,400 --> 00:08:26,110
+And so when you start thinking about how
+can I get data around each one of those
+
+115
+00:08:26,150 --> 00:08:29,360
+age groups, the data becomes even smaller.
+
+116
+00:08:29,400 --> 00:08:33,360
+And you add on some of the ethical
+considerations about wanting to make sure
+
+117
+00:08:33,400 --> 00:08:38,110
+that we are getting pediatric data
+and protecting it appropriately.
+
+118
+00:08:38,150 --> 00:08:42,610
+And so sometimes there are some extra
+barriers to getting that data or perceived
+
+119
+00:08:42,650 --> 00:08:47,860
+extra barriers that make some people
+just say, I'm just going to cut out kids
+
+120
+00:08:47,900 --> 00:08:52,960
+altogether. So for all those reasons, we
+would need to be really thoughtful about,
+
+121
+00:08:53,400 --> 00:08:58,860
+how we, get enough pediatric
+data to feed the AI models.
+
+122
+00:08:58,900 --> 00:09:04,110
+And then we needed to think about testing
+those models in pediatrics and across a
+
+123
+00:09:04,150 --> 00:09:09,030
+different age spectrum. So again,
+a lot of models are created on for adults.
+
+124
+00:09:09,070 --> 00:09:11,610
+So a classic example, the Apple Watch.
+
+125
+00:09:11,650 --> 00:09:15,860
+It can detect an abnormal heart rates
+and heart rhythms in the people that are
+
+126
+00:09:15,900 --> 00:09:19,360
+wearing it. But it wasn't designed
+or tested on children initially.
+
+127
+00:09:19,400 --> 00:09:24,110
+And so, we have had teen patients
+walk into clinic and say, "Hey look,
+
+128
+00:09:24,150 --> 00:09:26,860
+I've got this arrhythmia
+alert on my Apple Watch."
+
+129
+00:09:26,900 --> 00:09:31,360
+And we're realizing maybe
+there is some value for teens,
+
+130
+00:09:31,400 --> 00:09:32,610
+even though it wasn't tested there.
+
+131
+00:09:32,650 --> 00:09:38,360
+So we need to do that testing of models,
+specifically in the pediatric age groups
+
+132
+00:09:38,400 --> 00:09:41,860
+and in different pediatric age
+groups because something may work.
+
+133
+00:09:41,900 --> 00:09:44,860
+For a teenager,
+but wouldn't work for an infant.
+
+134
+00:09:44,900 --> 00:09:48,860
+And then finally thinking about the
+interventions that we do with that,
+
+135
+00:09:48,900 --> 00:09:53,610
+and again, often in pediatrics we're
+thinking about children and families.
+
+136
+00:09:53,650 --> 00:09:57,030
+So really deciding are we
+choosing the right intervention?
+
+137
+00:09:57,070 --> 00:10:01,610
+And are we understanding both the positive
+and negative impact on both the child and
+
+138
+00:10:01,650 --> 00:10:02,650
+the
+
+139
+00:10:03,400 --> 00:10:03,700
+family?
+
+140
+00:10:03,700 --> 00:10:07,705
+Acadia: That's a really helpful
+way of framing the impact of AI.
+
+141
+00:10:07,900 --> 00:10:12,360
+In pediatrics the cost of
+mistakes can echo for decades.
+
+142
+00:10:12,400 --> 00:10:18,040
+How does that long-term horizon affect
+how cautious or ambitious you are with
+
+143
+00:10:19,400 --> 00:10:19,860
+AI?
+
+144
+00:10:19,900 --> 00:10:21,860
+Dr. Pageler: Yeah,
+and that's such an important point.
+
+145
+00:10:21,900 --> 00:10:26,360
+And even though children are a
+smaller part of our population,
+
+146
+00:10:26,400 --> 00:10:29,860
+the point that you're getting to is
+interventions that we make in childhood
+
+147
+00:10:29,900 --> 00:10:33,860
+can last a lifetime.
+And so that can be, you know,
+
+148
+00:10:33,900 --> 00:10:37,860
+you have to think about it cautiously
+because it could potentially negatively
+
+149
+00:10:37,900 --> 00:10:41,860
+affect a lifetime.
+But also it's a huge opportunity.
+
+150
+00:10:41,900 --> 00:10:47,860
+So if we make interventions in childhood
+that could lead to years of healthier and
+
+151
+00:10:47,900 --> 00:10:52,860
+more productive lives. And so I really
+advocate, and a lot of my colleagues
+
+152
+00:10:52,900 --> 00:10:56,360
+really advocate for more thought,
+more interventions,
+
+153
+00:10:56,400 --> 00:11:02,360
+more preventative care going into that
+pediatric space so that we can really
+
+154
+00:11:02,400 --> 00:11:08,110
+help shape, health and happiness
+and productivity for a lifetime.
+
+155
+00:11:08,150 --> 00:11:10,190
+So I think that's what we want to look at.
+
+156
+00:11:10,230 --> 00:11:15,360
+We know that there are certain behaviors,
+there are certain interventions that we
+
+157
+00:11:15,400 --> 00:11:21,610
+can do in early childhood that will
+help shape healthier, practices.
+
+158
+00:11:21,650 --> 00:11:26,690
+And so trying to focus on those where
+we know what the right thing to do is,
+
+159
+00:11:26,730 --> 00:11:32,360
+and can we use some of those AI
+interventions to help, support that path.
+
+160
+00:11:32,400 --> 00:11:33,860
+So yes, we need to think about it.
+
+161
+00:11:33,900 --> 00:11:38,360
+Yes, we need to understand that it affects
+the lifetime and I think that's where the
+
+162
+00:11:38,400 --> 00:11:40,360
+opportunity is.
+
+163
+00:11:40,400 --> 00:11:43,360
+Acadia: We've talked about
+children, as the patients.
+
+164
+00:11:43,400 --> 00:11:48,360
+But for the students who may often imagine
+AI as something that appears overnight,
+
+165
+00:11:48,400 --> 00:11:53,360
+what kind of invisible work determines
+whether an AI tool will succeed?
+
+166
+00:11:53,400 --> 00:11:54,610
+Dr. Pageler: Great question.
+
+167
+00:11:54,650 --> 00:11:59,030
+And you know, I think we're thinking and
+talking a lot about AI and especially this
+
+168
+00:11:59,070 --> 00:12:03,360
+kind of latest version of AI
+because it is very exciting.
+
+169
+00:12:03,400 --> 00:12:06,860
+And I think it's important to recognize,
+and I know you know this, that.
+
+170
+00:12:06,900 --> 00:12:11,530
+AI in different forms has
+existed for many decades now.
+
+171
+00:12:11,570 --> 00:12:14,360
+And we're really now into
+this age of generative AI,
+
+172
+00:12:14,400 --> 00:12:16,715
+which is incredibly exciting.
+
+173
+00:12:16,900 --> 00:12:21,860
+But a lot of the considerations that
+we think about in AI are the same
+
+174
+00:12:21,900 --> 00:12:26,130
+considerations we think about
+in technology in general.
+
+175
+00:12:26,400 --> 00:12:32,360
+And so the way that I often think about
+putting technology into the health system
+
+176
+00:12:32,400 --> 00:12:35,860
+is based on my training
+in clinical informatics.
+
+177
+00:12:35,900 --> 00:12:40,030
+So in clinical informatics, for those
+of you who haven't heard that term,
+
+178
+00:12:40,070 --> 00:12:46,360
+the way I define it is the implementation,
+evaluation and optimization of
+
+179
+00:12:46,400 --> 00:12:51,860
+our health information systems within
+healthcare to improve quality of care,
+
+180
+00:12:51,900 --> 00:12:56,360
+patient safety, patient and
+family and provider experience,
+
+181
+00:12:56,400 --> 00:13:02,860
+and ultimately outcomes. What we're
+often thinking about as we're trying to
+
+182
+00:13:02,900 --> 00:13:08,625
+optimize our health information systems
+is not only the technology, and in fact,
+
+183
+00:13:08,900 --> 00:13:11,360
+oftentimes the technology
+can be the smallest piece.
+
+184
+00:13:11,400 --> 00:13:16,860
+What we're thinking about more often
+is people, process, and technology.
+
+185
+00:13:16,900 --> 00:13:23,030
+And so really thinking about, how can
+I take a technology, a new technology,
+
+186
+00:13:23,070 --> 00:13:26,110
+and in this case,
+generative AI, so exciting.
+
+187
+00:13:26,150 --> 00:13:30,860
+How can I take that and train the people
+that need to use it appropriately and put
+
+188
+00:13:30,900 --> 00:13:36,110
+it into the process, into the workflow
+in the right place so that it can enhance
+
+189
+00:13:36,150 --> 00:13:39,860
+what we are doing? So,
+when we're thinking about it, yes,
+
+190
+00:13:39,900 --> 00:13:42,360
+it seems there's lots of technology,
+it's super exciting.
+
+191
+00:13:42,400 --> 00:13:48,110
+But we are being really thoughtful about
+how and where we use it and how we test
+
+192
+00:13:48,150 --> 00:13:52,360
+it. So even though it seems like
+it's coming in kind of overnight,
+
+193
+00:13:52,400 --> 00:13:57,360
+what you're seeing in clinical practice
+is the result of many years of both
+
+194
+00:13:57,400 --> 00:14:01,610
+developing it, thinking about the
+workflows, and then doing tests,
+
+195
+00:14:01,650 --> 00:14:07,610
+doing trials in clinical practice to
+understand which technology is helpful and
+
+196
+00:14:07,650 --> 00:14:12,860
+what some of the unintended negative
+consequences might be so that we can
+
+197
+00:14:12,900 --> 00:14:17,290
+safely, meaningfully effectively,
+and ethically put it into
+
+198
+00:14:18,400 --> 00:14:18,860
+practice.
+
+199
+00:14:18,900 --> 00:14:22,860
+Acadia: Keeping that in mind, can you
+share an example of where a digital or
+
+200
+00:14:22,900 --> 00:14:28,860
+AI-driven system didn't work as expected
+and what that might have taught you about
+
+201
+00:14:28,900 --> 00:14:32,360
+designing technology for healthcare?
+
+202
+00:14:32,400 --> 00:14:33,360
+Yeah.
+
+203
+00:14:33,400 --> 00:14:36,360
+Dr. Pageler: Unfortunately there
+are way too many examples of that.
+
+204
+00:14:36,400 --> 00:14:40,360
+And again, that's why it's so important to
+be thoughtful about how you put it in and
+
+205
+00:14:40,400 --> 00:14:43,860
+study it and then take it
+back out if it's not working.
+
+206
+00:14:43,900 --> 00:14:49,545
+So, Kind of stepping away from the AI
+into kind of a little bit more mundane
+
+207
+00:14:49,900 --> 00:14:53,360
+interventions. As the electronic
+health record was being put in,
+
+208
+00:14:53,400 --> 00:14:59,360
+we suddenly had a lot more opportunity
+to document and capture information,
+
+209
+00:14:59,400 --> 00:15:01,530
+which is helpful 'because
+it helps us track things.
+
+210
+00:15:01,570 --> 00:15:05,860
+It does help us study. But what we
+often found is that in order to get that
+
+211
+00:15:05,900 --> 00:15:09,530
+information in, it required
+people to enter information,
+
+212
+00:15:09,570 --> 00:15:13,360
+to become kind of data clerks,
+and so, there were,
+
+213
+00:15:13,400 --> 00:15:18,860
+there have been several examples over the
+years where we've tried an intervention to
+
+214
+00:15:18,900 --> 00:15:21,610
+help theoretically improve patient safety.
+
+215
+00:15:21,650 --> 00:15:26,360
+Like we'll have people document this extra
+step to make sure they're all doing it.
+
+216
+00:15:26,400 --> 00:15:30,860
+But then when you add all that
+documentation, that sometimes means that
+
+217
+00:15:30,900 --> 00:15:35,360
+nurse or that physician is stepping away
+from the bedside and spending their time
+
+218
+00:15:35,400 --> 00:15:41,360
+entering into the computer. And so
+we've had examples where we added a
+
+219
+00:15:41,400 --> 00:15:45,110
+documentation step to improve patient
+safety because there was some concern.
+
+220
+00:15:45,150 --> 00:15:50,860
+And then later on down the line,
+the same thing happened over again,
+
+221
+00:15:50,900 --> 00:15:54,860
+and we realized that adding that
+documentation step didn't happen at the
+
+222
+00:15:54,900 --> 00:15:57,110
+right time. So, back to that
+process question, right?
+
+223
+00:15:57,150 --> 00:16:02,110
+It happened afterwards, so it didn't help
+them to make the right decision and do it
+
+224
+00:16:02,150 --> 00:16:07,530
+at the right time. And so thinking
+about both, how can we make sure, again,
+
+225
+00:16:07,570 --> 00:16:11,530
+that we've put that intervention into the
+right place in the workflow so that the
+
+226
+00:16:11,570 --> 00:16:15,860
+person is getting the information,
+getting the reminder at the right time.
+
+227
+00:16:15,900 --> 00:16:20,360
+And then also, how can we automate
+some of that documentation.
+
+228
+00:16:20,400 --> 00:16:25,860
+So whether it's through computer vision,
+whether it's through integrating another
+
+229
+00:16:25,900 --> 00:16:29,360
+system, so we're automatically getting the
+information instead of somebody having to
+
+230
+00:16:29,400 --> 00:16:31,860
+type the information.
+The more we can automate that,
+
+231
+00:16:31,900 --> 00:16:37,110
+the more accurate it is and the less it
+takes away from the clinician's time at
+
+232
+00:16:37,150 --> 00:16:40,960
+the bedside. So that's been
+kind of a common theme,
+
+233
+00:16:41,400 --> 00:16:44,360
+throughout and there's been several
+interventions that we've redesigned to,
+
+234
+00:16:44,400 --> 00:16:48,360
+again, make them, put them in the right
+place in the workflow so you get the right
+
+235
+00:16:48,400 --> 00:16:52,860
+response. And then also thinking about
+how can we automate capturing some of this
+
+236
+00:16:52,900 --> 00:16:57,360
+data so that we're not putting so
+much documentation burden on people.
+
+237
+00:16:57,400 --> 00:17:02,450
+Acadia: Honestly, that theme of reducing
+burden keeps coming up a lot over my
+
+238
+00:17:03,900 --> 00:17:05,360
+conversations.
+
+239
+00:17:05,400 --> 00:17:05,860
+Dr. Pageler: Absolutely.
+
+240
+00:17:05,900 --> 00:17:10,360
+Acadia: Given the real consequences
+you face in healthcare when you train
+
+241
+00:17:10,400 --> 00:17:15,860
+clinicians or trainees. How do you teach
+judgment around AI rather than just how to
+
+242
+00:17:15,900 --> 00:17:19,360
+use a specific tool?
+
+243
+00:17:19,400 --> 00:17:23,860
+Dr. Pageler: Yes, and super important
+point, and I think the tools are evolving
+
+244
+00:17:23,900 --> 00:17:29,860
+so quickly it's important. Not only do
+we teach people about the newest tools,
+
+245
+00:17:29,900 --> 00:17:33,110
+but teach people how to constantly learn.
+
+246
+00:17:33,150 --> 00:17:35,610
+And that's going to be a theme.
+
+247
+00:17:35,650 --> 00:17:39,860
+It has been a theme for a long time,
+and now it's becoming even more important
+
+248
+00:17:39,900 --> 00:17:42,860
+because everything is changing so quickly.
+
+249
+00:17:42,900 --> 00:17:48,860
+So I think again, teaching people about
+some of the fundamental principles
+
+250
+00:17:48,900 --> 00:17:54,360
+around technology, and how
+people interact with technology,
+
+251
+00:17:54,400 --> 00:18:00,360
+can be really helpful. So, for example,
+one of the kind of concepts that I often
+
+252
+00:18:00,400 --> 00:18:06,450
+like to talk about is this
+concept of automation bias or
+
+253
+00:18:06,900 --> 00:18:12,110
+complacency and automation neglect is a
+kind of a new term, and this goes again,
+
+254
+00:18:12,150 --> 00:18:16,860
+back to back a long time to other
+more basic forms of technology.
+
+255
+00:18:16,900 --> 00:18:22,360
+But that as we are introducing new
+technologies and getting used to them,
+
+256
+00:18:22,400 --> 00:18:28,030
+different people may change the way they
+think about their form of processes and
+
+257
+00:18:28,070 --> 00:18:30,610
+they may say, Oh,
+the machine's telling me to do this.
+
+258
+00:18:30,650 --> 00:18:32,360
+The computer's telling me to do this.
+
+259
+00:18:32,400 --> 00:18:37,360
+It may be right. So even though I think
+that even though I would've done something
+
+260
+00:18:37,400 --> 00:18:39,200
+else, the computer must be
+
+261
+00:18:41,400 --> 00:18:45,360
+right. Conversely, sometimes with
+our more experienced physicians,
+
+262
+00:18:45,400 --> 00:18:49,860
+especially with this age of AI, we're
+seeing this concept of automation neglect,
+
+263
+00:18:49,900 --> 00:18:52,530
+where somebody's like,
+Oh, I know how to do this.
+
+264
+00:18:52,570 --> 00:18:57,545
+The computer must be wrong,
+and I'm going to ignore what it's saying,
+
+265
+00:18:57,900 --> 00:19:02,860
+inappropriately. And so even teaching
+these principles about how humans
+
+266
+00:19:02,900 --> 00:19:09,360
+naturally interact with automation
+and technology can be really important
+
+267
+00:19:09,400 --> 00:19:12,360
+in helping them evaluate going forward.
+
+268
+00:19:12,400 --> 00:19:14,360
+Oh, where might the pitfalls be?
+
+269
+00:19:14,400 --> 00:19:17,360
+How do I make sure that I
+am appropriately monitoring?
+
+270
+00:19:17,400 --> 00:19:22,360
+And how do I make sure that I am thinking
+about some of my own internal biases and
+
+271
+00:19:22,400 --> 00:19:26,715
+whether or not I accept this,
+advice from the computer.
+
+272
+00:19:27,400 --> 00:19:31,610
+Similarly, again, continuing to teach
+people how these technologies work,
+
+273
+00:19:31,650 --> 00:19:36,205
+can help them understand where
+their limitations may be.
+
+274
+00:19:36,400 --> 00:19:38,110
+This is changing rapidly, right?
+
+275
+00:19:38,150 --> 00:19:41,110
+So again, if you think about
+generative AI right now,
+
+276
+00:19:41,150 --> 00:19:46,110
+we know there are things like bias being
+integrated into large language models.
+
+277
+00:19:46,150 --> 00:19:50,360
+It's important that people understand that
+and understand where that bias may seep
+
+278
+00:19:50,400 --> 00:19:56,610
+in. We know about hallucinations and that,
+the system sometimes make up facts,
+
+279
+00:19:56,650 --> 00:20:00,360
+and again, that's based on the
+technology that underlies those systems.
+
+280
+00:20:00,400 --> 00:20:05,360
+But people need to be very aware of that
+and recognize that they are responsible
+
+281
+00:20:05,400 --> 00:20:08,360
+for checking every piece of data.
+
+282
+00:20:08,400 --> 00:20:11,610
+So that's how we think about
+the large language models.
+
+283
+00:20:11,650 --> 00:20:16,860
+But again, each technology is going to
+have new limitations, new advantages,
+
+284
+00:20:16,900 --> 00:20:23,360
+and so we need to train people how and
+where do you go to learn about each new
+
+285
+00:20:23,400 --> 00:20:27,190
+technology and how do you learn about what
+the limitations are and what you need to
+
+286
+00:20:27,230 --> 00:20:29,360
+be watching for and bringing to the table.
+
+287
+00:20:29,400 --> 00:20:33,360
+So a lot of it is about teaching people
+to learn and to teach themselves as the
+
+288
+00:20:33,400 --> 00:20:35,610
+technologies evolve.
+
+289
+00:20:35,650 --> 00:20:38,860
+Acadia: You gave a great
+example of ethical tension.
+
+290
+00:20:38,900 --> 00:20:43,860
+Could you give a specific example of
+where, one of these ethical issues
+
+291
+00:20:43,900 --> 00:20:47,360
+appeared in day-to-day decisions?
+
+292
+00:20:47,400 --> 00:20:49,610
+Dr. Pageler: Yeah,
+there's a lot of examples.
+
+293
+00:20:49,650 --> 00:20:54,110
+One of the examples I, like to cite
+'because I think it's kind of so clear.
+
+294
+00:20:54,150 --> 00:21:00,610
+As we're thinking about AI is the examples
+of using AI to predict who may not show up
+
+295
+00:21:00,650 --> 00:21:05,860
+at the, at clinic. So one of the common
+examples we think about is using a
+
+296
+00:21:05,900 --> 00:21:10,690
+predictive model, an AI model to decide
+who may be at risk for not showing up to
+
+297
+00:21:10,730 --> 00:21:14,240
+their clinic visit.
+And so I talked about, you know,
+
+298
+00:21:14,280 --> 00:21:16,480
+kind of all of the different
+considerations in pediatrics,
+
+299
+00:21:16,520 --> 00:21:21,360
+and you'd want to make sure that you have
+a model that's specific for children and
+
+300
+00:21:21,400 --> 00:21:25,360
+families and some of the concerns that
+might create barriers to them arriving in
+
+301
+00:21:25,400 --> 00:21:28,860
+clinic. But as a health system,
+when you've got this model,
+
+302
+00:21:28,900 --> 00:21:31,860
+there's a couple different ways
+that you could use this model.
+
+303
+00:21:31,900 --> 00:21:36,360
+So in some health systems, initially when
+these models were created, they said,
+
+304
+00:21:36,400 --> 00:21:41,030
+Okay, I know that some people aren't
+going to show to their clinic visit,
+
+305
+00:21:41,070 --> 00:21:44,545
+and I want to make sure that
+I'm being efficient in clinic,
+
+306
+00:21:44,900 --> 00:21:46,610
+so I'm going to overbook my clinic.
+
+307
+00:21:46,650 --> 00:21:51,360
+I'm going to book more people then I would
+actually think could fit because I know
+
+308
+00:21:51,400 --> 00:21:54,360
+there's a high likelihood that a certain
+portion of people aren't going to show,
+
+309
+00:21:54,400 --> 00:21:58,360
+and I want to make sure that we're
+using all that time efficiently.
+
+310
+00:21:58,400 --> 00:22:03,360
+Challenge with that is then if a person
+who had a challenge getting to their
+
+311
+00:22:03,400 --> 00:22:05,360
+clinic did actually make it.
+
+312
+00:22:05,400 --> 00:22:07,360
+Getting to an overpacked clinic.
+
+313
+00:22:07,400 --> 00:22:12,610
+So you can imagine in pediatrics where you
+might have a mom or dad who is very busy
+
+314
+00:22:12,650 --> 00:22:17,860
+and has multiple children and has
+challenges with transportation or
+
+315
+00:22:17,900 --> 00:22:22,360
+challenges getting childcare to
+bring their sick child to the clinic.
+
+316
+00:22:22,400 --> 00:22:26,030
+If they show up to the clinic and
+it's over busy and over packed,
+
+317
+00:22:26,070 --> 00:22:28,360
+and the waiting room is,
+you know, filled to the rim.
+
+318
+00:22:28,400 --> 00:22:32,860
+That makes their experience worse and
+decreases how much time they can get for
+
+319
+00:22:32,900 --> 00:22:38,360
+their healthcare. So instead at
+Stanford Children's and at a few other
+
+320
+00:22:38,400 --> 00:22:42,860
+organizations that I know of, what
+we're doing is we are looking at those
+
+321
+00:22:42,900 --> 00:22:47,610
+algorithms and thinking, Okay,
+why are they not likely to show?
+
+322
+00:22:47,650 --> 00:22:51,030
+And then calling those patients
+and families and asking them,
+
+323
+00:22:51,070 --> 00:22:53,860
+Are there barriers that
+we can help you overcome?
+
+324
+00:22:53,900 --> 00:22:56,860
+Can we change your visit
+to a telehealth visit?
+
+325
+00:22:56,900 --> 00:22:59,360
+Is there a way that we can
+help with transportation?
+
+326
+00:22:59,400 --> 00:23:02,860
+So that's one of the very subtle
+kind of ethical questions.
+
+327
+00:23:02,900 --> 00:23:06,360
+When we have AI, how do we use it?
+
+328
+00:23:06,400 --> 00:23:07,860
+What intervention do we pair it with?
+
+329
+00:23:07,900 --> 00:23:12,360
+And depending on what intervention we use,
+we can have an is we can have a
+
+330
+00:23:12,400 --> 00:23:17,110
+intervention that makes things worse for a
+family or that helps improve health equity
+
+331
+00:23:17,150 --> 00:23:21,860
+and makes things more fair and gets some
+of our families with the highest burdens,
+
+332
+00:23:21,900 --> 00:23:23,460
+gets them better
+
+333
+00:23:24,400 --> 00:23:24,860
+care.
+
+334
+00:23:24,900 --> 00:23:30,360
+Acadia: That's such a powerful example of
+how AI tools can either worsen inequality
+
+335
+00:23:30,400 --> 00:23:34,860
+or help reduce it depending
+on the way we shape them.
+
+336
+00:23:34,900 --> 00:23:40,110
+As someone shaping training programs, what
+skills do you think future pediatricians
+
+337
+00:23:40,150 --> 00:23:43,580
+will need that weren't
+emphasized when you were a
+
+338
+00:23:44,900 --> 00:23:45,200
+student?
+
+339
+00:23:45,200 --> 00:23:49,360
+Dr. Pageler: I think some of
+this has been in existence,
+
+340
+00:23:49,400 --> 00:23:53,360
+but it's just becoming more
+important and so again,
+
+341
+00:23:53,400 --> 00:23:57,630
+kind of re-emphasizing the points
+I was making a little bit earlier,
+
+342
+00:23:57,900 --> 00:24:00,360
+everything is changing so quickly.
+
+343
+00:24:00,400 --> 00:24:03,360
+Technology is changing so quickly.
+
+344
+00:24:03,400 --> 00:24:08,860
+So more than ever before,
+we need people to be lifelong learners.
+
+345
+00:24:08,900 --> 00:24:12,360
+And we talked about that.
+Like I said, for a while,
+
+346
+00:24:12,400 --> 00:24:15,860
+it used to be kind of in
+the medical knowledge realm.
+
+347
+00:24:15,900 --> 00:24:17,360
+We knew medicine was advancing.
+
+348
+00:24:17,400 --> 00:24:21,860
+We knew medical care was going to change
+and we, so we talked about training
+
+349
+00:24:21,900 --> 00:24:25,610
+physicians to be lifelong learners
+so that as medical advances.
+
+350
+00:24:25,650 --> 00:24:28,860
+Came into existence,
+we were learning about those,
+
+351
+00:24:28,900 --> 00:24:31,860
+knowing that we needed to keep studying,
+knowing that we needed to keep reading the
+
+352
+00:24:31,900 --> 00:24:34,860
+journal articles to understand
+the latest advances.
+
+353
+00:24:34,900 --> 00:24:39,360
+Now it's not just about the healthcare
+advances, but the technology that's
+
+354
+00:24:39,400 --> 00:24:43,110
+shaping our systems and that we need to
+integrate into our practices in order to
+
+355
+00:24:43,150 --> 00:24:47,860
+provide the best care. So I think it is
+really important so that some of these
+
+356
+00:24:47,900 --> 00:24:52,360
+fundamental concepts of clinical
+informatics are trained to all of our
+
+357
+00:24:52,400 --> 00:24:55,360
+medical students, all of
+our residents and fellows.
+
+358
+00:24:55,400 --> 00:25:01,360
+So that they understand where, again, the
+potential is, where the limitations are,
+
+359
+00:25:01,400 --> 00:25:06,190
+how to optimize the use of these
+technologies, so that they can provide the
+
+360
+00:25:06,230 --> 00:25:11,360
+best care and how they can continue
+to learn and stay on top of the newest
+
+361
+00:25:11,400 --> 00:25:15,375
+technologies, so that they're
+incorporating them safely into their
+
+362
+00:25:16,400 --> 00:25:16,700
+practice.
+
+363
+00:25:16,700 --> 00:25:18,450
+Acadia: So you're saying the key is
+
+364
+00:25:19,400 --> 00:25:20,360
+adaptability.
+
+365
+00:25:20,400 --> 00:25:21,610
+Dr. Pageler: Absolutely. Absolutely.
+
+366
+00:25:21,650 --> 00:25:24,360
+Which is challenging, but so important.
+
+367
+00:25:24,400 --> 00:25:26,955
+And I think can be really exciting and
+
+368
+00:25:27,900 --> 00:25:28,860
+engaging.
+
+369
+00:25:28,900 --> 00:25:33,360
+Acadia: Similarly, clinical informatics
+wasn't even a recognized field a
+
+370
+00:25:33,400 --> 00:25:38,110
+generation ago. How should students think
+about building careers around topics that
+
+371
+00:25:38,150 --> 00:25:40,460
+don't have clear job titles
+
+372
+00:25:41,400 --> 00:25:41,860
+yet?
+
+373
+00:25:41,900 --> 00:25:42,960
+Dr. Pageler: Right.
+
+374
+00:25:43,900 --> 00:25:49,110
+So, clinical informatics as a physician
+subspecialty, didn't come into existence,
+
+375
+00:25:49,150 --> 00:25:54,030
+the first board exams for it were offered
+in 2013 in the first class of physicians
+
+376
+00:25:54,070 --> 00:25:58,860
+who were certified board certified
+in clinical informatics was in 2014.
+
+377
+00:25:58,900 --> 00:26:02,860
+So you're right, it is a very new field
+and nothing that I had ever heard of when
+
+378
+00:26:02,900 --> 00:26:05,480
+I was thinking about medicine.
+
+379
+00:26:05,520 --> 00:26:06,860
+And that will continue to happen.
+
+380
+00:26:06,900 --> 00:26:10,360
+If we're going to continue to have new
+technologies and new ways to practice.
+
+381
+00:26:10,400 --> 00:26:15,360
+I think again, on that point of the most
+important thing is to know that you're
+
+382
+00:26:15,400 --> 00:26:18,360
+going to have to continue to learn
+throughout your practice and throughout
+
+383
+00:26:18,400 --> 00:26:23,360
+your lifetime and preparing to become
+that lifelong learner and then being
+
+384
+00:26:23,400 --> 00:26:26,860
+open-minded. I had an engineering
+background in undergraduate,
+
+385
+00:26:26,900 --> 00:26:30,360
+so I had a little bit of a technology
+background, but didn't know what clinical
+
+386
+00:26:30,400 --> 00:26:33,360
+informatics was. 'Because it didn't exist.
+
+387
+00:26:33,400 --> 00:26:38,360
+And when I was going through my training,
+my residency and my fellowship,
+
+388
+00:26:38,400 --> 00:26:41,860
+started to see some of these exciting
+questions and started to see, you know,
+
+389
+00:26:41,900 --> 00:26:46,610
+this new technology, the electronic health
+records at the time, and got excited,
+
+390
+00:26:46,650 --> 00:26:50,610
+got interested in. Like I said, ended up
+working with Dr. Longhurst doing a study
+
+391
+00:26:50,650 --> 00:26:53,860
+in it. Both learning the
+results of my particular study,
+
+392
+00:26:53,900 --> 00:26:59,110
+but also learning about the broader field
+and then got to help shape the field
+
+393
+00:26:59,150 --> 00:27:01,860
+because we were some of the
+earliest people practicing it.
+
+394
+00:27:01,900 --> 00:27:05,860
+And so I think that's the
+trick is be open-minded.
+
+395
+00:27:05,900 --> 00:27:07,360
+Know that you're going to be learning.
+
+396
+00:27:07,400 --> 00:27:12,110
+Jump in, get curious, and then think about
+as you're getting excited about something,
+
+397
+00:27:12,150 --> 00:27:14,860
+how can you help shape
+the next generation?
+
+398
+00:27:14,900 --> 00:27:17,610
+How can you help shape the field?
+
+399
+00:27:17,650 --> 00:27:21,610
+It's one way to have a really
+great and rewarding career.
+
+400
+00:27:21,650 --> 00:27:26,860
+Acadia: So looking ahead, if we get
+AI right in pediatric healthcare,
+
+401
+00:27:26,900 --> 00:27:31,540
+what do you hope changes for today's
+kids when they're patients decades from
+
+402
+00:27:32,900 --> 00:27:33,200
+now?
+
+403
+00:27:33,200 --> 00:27:35,860
+Dr. Pageler: Yeah, I think
+the potential is huge here.
+
+404
+00:27:35,900 --> 00:27:40,110
+We, again, as we've talked about, we know
+that interventions that we do in childhood
+
+405
+00:27:40,150 --> 00:27:43,610
+can affect a lifetime and can
+affect our entire world, right?
+
+406
+00:27:43,650 --> 00:27:45,030
+Everybody starts off as a child.
+
+407
+00:27:45,070 --> 00:27:48,860
+So it gives you an opportunity
+to intervene in everybody's life.
+
+408
+00:27:48,900 --> 00:27:53,360
+And I think what we are hoping is
+that as we capture the power of AI,
+
+409
+00:27:53,400 --> 00:27:58,030
+that we can become more
+precise in our care.
+
+410
+00:27:58,070 --> 00:28:04,360
+We can understand the individual child and
+what they specifically need to be healthy,
+
+411
+00:28:04,400 --> 00:28:06,860
+happy, and productive
+throughout their life.
+
+412
+00:28:06,900 --> 00:28:12,360
+And we can switch from this kind of
+intermittent reactive care where we're
+
+413
+00:28:12,400 --> 00:28:17,360
+only jumping in and doing something when
+something's gone wrong to a continuous,
+
+414
+00:28:17,400 --> 00:28:18,610
+supportive, proactive approach.
+
+415
+00:28:18,650 --> 00:28:23,860
+We can predict, "Hey, if we do this now,
+this will prevent you from having
+
+416
+00:28:23,900 --> 00:28:30,030
+problems". So that's the real potential
+that we see with AI in pediatrics.
+
+417
+00:28:30,070 --> 00:28:35,360
+And I'm excited there are so many people
+working on this to make that a reality.
+
+418
+00:28:35,400 --> 00:28:40,110
+Acadia: What a beautiful vision and
+I can't wait to see how it plays out.
+
+419
+00:28:40,150 --> 00:28:41,150
+Dr. Pageler: Me
+
+420
+00:28:41,900 --> 00:28:42,200
+too.
+
+421
+00:28:42,200 --> 00:28:46,860
+Acadia: One last question. For students
+who care deeply about kids systems and
+
+422
+00:28:46,900 --> 00:28:50,360
+impact, but worry,
+they may need to choose just one.
+
+423
+00:28:50,400 --> 00:28:53,110
+What would you want them to hear?
+
+424
+00:28:53,150 --> 00:28:56,860
+Dr. Pageler: I want them to hear that
+there is so much opportunity and I think
+
+425
+00:28:56,900 --> 00:29:01,360
+there is so much potential at the
+intersection of different fields.
+
+426
+00:29:01,400 --> 00:29:06,360
+So, love that there are people that are
+interested in pediatrics and technology
+
+427
+00:29:06,400 --> 00:29:08,610
+and computer science and systems.
+
+428
+00:29:08,650 --> 00:29:12,860
+The more we can bring together the
+knowledge from those different fields and
+
+429
+00:29:12,900 --> 00:29:15,610
+really think about the
+opportunity at this intersection,
+
+430
+00:29:15,650 --> 00:29:17,360
+the better off that we will be.
+
+431
+00:29:17,400 --> 00:29:21,860
+I, again, have had a background in
+engineering, went to medical school.
+
+432
+00:29:21,900 --> 00:29:25,610
+Didn't think that those two aligned
+and have found so many places where my
+
+433
+00:29:25,650 --> 00:29:29,360
+knowledge in different fields has really
+helped me to see a clear path forward.
+
+434
+00:29:29,400 --> 00:29:32,290
+So, bring it on! There's so much
+
+435
+00:29:33,400 --> 00:29:33,700
+opportunity.
+
+436
+00:29:33,700 --> 00:29:38,700
+Acadia: Well, Dr. Natalie, thank you so
+much for sharing your perspective on AI
+
+437
+00:29:38,900 --> 00:29:44,360
+education systems and what
+safe care looks like for kids.
+
+438
+00:29:44,400 --> 00:29:45,360
+Dr. Pageler: Thank you for having me.
+
+439
+00:29:45,400 --> 00:29:49,860
+I love this podcast and,
+it's been my pleasure to talk with you.
+
+440
+00:29:49,900 --> 00:29:54,110
+Acadia: Thank you again, and for
+our students listening, remember,
+
+441
+00:29:54,150 --> 00:29:57,360
+the goal isn't to predict
+that one perfect job.
+
+442
+00:29:57,400 --> 00:30:01,860
+It's to build judgment,
+adaptability, and curiosity;
+
+443
+00:30:01,900 --> 00:30:06,295
+skills that grow as AI and
+healthcare continue to evolve.
+
+444
+00:30:06,400 --> 00:30:11,110
+If today's conversation sparked your
+interest, explore our other episodes in
+
+445
+00:30:11,150 --> 00:30:13,360
+our AI and Healthcare mini series.
+
+446
+00:30:13,400 --> 00:30:16,860
+And to help you visualize
+how these roles are changing,
+
+447
+00:30:16,900 --> 00:30:22,290
+check out our AI and Healthcare Future
+Jobs map and resources linked in the show
+
+448
+00:30:23,400 --> 00:30:28,860
+notes. This has been Paths of Curiosity
+in an AI World where we explore tomorrow's
+
+449
+00:30:28,900 --> 00:30:31,205
+careers through the lens of AI.
+
+450
+00:30:31,900 --> 00:30:34,290
+Until then, stay
+
+451
+00:30:36,400 --> 00:30:37,830
+curious.

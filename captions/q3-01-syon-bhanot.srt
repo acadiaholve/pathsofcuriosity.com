@@ -1,0 +1,3870 @@
+1
+00:00:04,410 --> 00:00:09,640
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,680 --> 00:00:12,305
+careers through the lens of AI.
+
+3
+00:00:12,780 --> 00:00:18,030
+Every cafeteria, every app, and every
+website you use today was designed to push
+
+4
+00:00:18,070 --> 00:00:22,760
+you towards a decision before you
+even knew you were making one.
+
+5
+00:00:22,880 --> 00:00:28,480
+Dr. Syon Bhanot studies the science of
+those nudges and how they can be used to
+
+6
+00:00:28,520 --> 00:00:32,860
+help you or exploit you.
+Let's get curious.
+
+7
+00:00:36,770 --> 00:00:42,550
+Syon Bhanot is the associate professor
+of economics at Swarthmore College and an
+
+8
+00:00:42,590 --> 00:00:48,100
+adjunct associate professor at the Wharton
+School at the University of Pennsylvania.
+
+9
+00:00:48,140 --> 00:00:51,450
+He runs real-world field experiments
+with governments, cities,
+
+10
+00:00:51,490 --> 00:00:54,890
+and international organizations,
+Including the World Bank,
+
+11
+00:00:54,930 --> 00:01:00,440
+the U.S Federal Government, and the U.S
+Agency for International Development.
+
+12
+00:01:00,890 --> 00:01:05,400
+He co-founded the Philadelphia Behavioral
+Science Initiative and is a senior
+
+13
+00:01:05,440 --> 00:01:08,895
+researcher at MIT's
+Applied Cooperation Team.
+
+14
+00:01:09,280 --> 00:01:12,400
+His work has been published in The
+New England Journal of Medicine,
+
+15
+00:01:12,440 --> 00:01:18,280
+featured in The New York Times and NPR,
+and he has received the 2024 Exeter Prize
+
+16
+00:01:18,320 --> 00:01:21,640
+for his research on attention
+and decision-making.
+
+17
+00:01:21,680 --> 00:01:27,870
+He holds a BA from Princeton and both a
+MPP and PhD in public policy from Harvard
+
+18
+00:01:27,910 --> 00:01:32,980
+Kennedy School. Dr. Bhanot,
+thank you so much for joining us.
+
+19
+00:01:33,020 --> 00:01:34,665
+Dr. Bhanot: Oh, thank you for having me.
+
+20
+00:01:35,970 --> 00:01:40,570
+Acadia: You ran an experiment in Kenya
+where a text message and wristband made
+
+21
+00:01:40,610 --> 00:01:44,480
+people more likely to finish
+their tuberculosis treatment.
+
+22
+00:01:44,520 --> 00:01:48,950
+How does something seemingly simple
+change something that serious?
+
+23
+00:01:49,000 --> 00:01:49,300
+Yeah.
+
+24
+00:01:49,320 --> 00:01:52,880
+Dr. Bhanot: So it's a great question,
+because it gets at the core of economics,
+
+25
+00:01:52,920 --> 00:01:56,160
+right? So we think that
+people respond to incentives.
+
+26
+00:01:56,200 --> 00:02:00,560
+And so if things are really important,
+like taking your medication or,
+
+27
+00:02:00,600 --> 00:02:03,680
+saving for retirement or getting
+your exercise when you're,
+
+28
+00:02:03,720 --> 00:02:07,120
+not at your healthiest, we would think
+that those things would be prioritized
+
+29
+00:02:07,160 --> 00:02:09,840
+because they matter so much at
+that moment in that person's life.
+
+30
+00:02:09,880 --> 00:02:13,200
+But, I'm a behavioral economist, so
+behavioral economists take the view that
+
+31
+00:02:13,240 --> 00:02:16,880
+people struggle to be rational
+optimizers all the time.
+
+32
+00:02:16,920 --> 00:02:20,480
+We struggle with self-control,
+and, we're forgetful,
+
+33
+00:02:20,520 --> 00:02:24,160
+and we are affected by our peers and
+all those sorts of things, right?
+
+34
+00:02:24,200 --> 00:02:27,120
+When you kind of think about
+people as a bit less rational,
+
+35
+00:02:27,160 --> 00:02:31,280
+then you might have behaviors like
+taking your medication that, you know,
+
+36
+00:02:31,320 --> 00:02:35,040
+should matter more than anything else,
+but that people just forget to do, right?
+
+37
+00:02:35,080 --> 00:02:37,200
+How could you forget to
+do something so important?
+
+38
+00:02:37,240 --> 00:02:39,360
+We forget to do important
+stuff all the time.
+
+39
+00:02:39,400 --> 00:02:42,800
+And so a lot of my work involves,
+like you said, interventions that,
+
+40
+00:02:42,840 --> 00:02:48,000
+are geared towards helping not very
+rational people do better for themselves,
+
+41
+00:02:48,040 --> 00:02:49,600
+and get outcomes that they prefer.
+
+42
+00:02:49,640 --> 00:02:53,520
+And in your example, that paper we found
+just essentially reminding them at the
+
+43
+00:02:53,560 --> 00:02:57,040
+right time and following up with them,
+is really what people need to do this very
+
+44
+00:02:57,080 --> 00:03:01,040
+important activity. And so we should
+think about people more as human beings,
+
+45
+00:03:01,080 --> 00:03:04,560
+flawed human beings rather than
+these perfect rational robots,
+
+46
+00:03:04,600 --> 00:03:09,280
+which economics sometimes makes it sound
+like everyone is out there just doing a
+
+47
+00:03:09,320 --> 00:03:11,680
+bunch of math at the grocery
+store to figure out what to buy.
+
+48
+00:03:11,720 --> 00:03:16,070
+But really, people are people, and,
+our irrationalities shine through.
+
+49
+00:03:16,520 --> 00:03:20,455
+Acadia: How would you describe what
+you do today to your student self?
+
+50
+00:03:21,800 --> 00:03:22,440
+Yeah.
+
+51
+00:03:22,480 --> 00:03:23,760
+Dr. Bhanot: That's a great question.
+
+52
+00:03:23,800 --> 00:03:26,960
+When I was a student, I probably wouldn't
+have guessed that I would've ended up as,
+
+53
+00:03:27,000 --> 00:03:29,280
+an economist, let alone
+a behavioral economist.
+
+54
+00:03:29,320 --> 00:03:33,520
+But, I'd probably say that, I'm curious,
+about how people make decisions and about
+
+55
+00:03:33,560 --> 00:03:38,160
+who we are as a species, what we're doing,
+going through our lives, in our time here.
+
+56
+00:03:38,200 --> 00:03:44,240
+And so I try to think about it as I do
+research to try to understand the human
+
+57
+00:03:44,280 --> 00:03:45,920
+experience through life, right?
+
+58
+00:03:45,960 --> 00:03:49,920
+And that means how we make choices,
+how we allocate our time,
+
+59
+00:03:49,960 --> 00:03:52,880
+how we allocate our money,
+how we allocate our energy,
+
+60
+00:03:52,920 --> 00:03:55,600
+and thinking about exploring that
+and coming up with insights that are
+
+61
+00:03:55,640 --> 00:04:00,240
+generalizable, so we can learn something
+about the human experience through just
+
+62
+00:04:00,280 --> 00:04:03,920
+understanding what it is that we do
+and why we do what we do and what we're
+
+63
+00:04:03,960 --> 00:04:07,520
+motivated by, and hopefully get a
+little lesson through that work,
+
+64
+00:04:07,560 --> 00:04:11,120
+about who we are as a species, so to
+speak, by just kind of exploring those
+
+65
+00:04:11,160 --> 00:04:14,220
+little, individual moments
+of decision-making.
+
+66
+00:04:14,360 --> 00:04:17,760
+Acadia: Can you walk us from where
+you were as a student to running field
+
+67
+00:04:17,800 --> 00:04:21,440
+experiments for governments and
+international organizations?
+
+68
+00:04:21,480 --> 00:04:21,780
+Yeah.
+
+69
+00:04:21,800 --> 00:04:24,480
+Dr. Bhanot: So probably my main
+lesson in terms of path is,
+
+70
+00:04:24,520 --> 00:04:29,120
+it's a lot more winding of a road than
+most everybody would want you to believe.
+
+71
+00:04:29,160 --> 00:04:34,880
+So if you look at people's CVs and things,
+you see this wonderful order in which they
+
+72
+00:04:34,920 --> 00:04:38,160
+must have planned to do things in that
+order, and it's really not how it works,
+
+73
+00:04:38,200 --> 00:04:40,320
+especially after you get past college.
+
+74
+00:04:40,360 --> 00:04:42,880
+It's a lot more of, I don't know
+what the right analogy might be.
+
+75
+00:04:42,920 --> 00:04:46,320
+It's almost like surfing or something,
+where you are in control of the board,
+
+76
+00:04:46,360 --> 00:04:50,480
+but the waves and the forces of
+nature are pretty powerful too,
+
+77
+00:04:50,520 --> 00:04:54,400
+and they will ultimately determine
+where you're going to go on this,
+
+78
+00:04:54,440 --> 00:04:57,840
+on the surfboard, right? So I kind
+of view the world as a bit like that.
+
+79
+00:04:57,880 --> 00:05:02,320
+Like, we have some control over our board,
+but really the forces underneath us are
+
+80
+00:05:02,360 --> 00:05:05,760
+much more powerful. So for example, I was
+really interested in foreign policy and
+
+81
+00:05:05,800 --> 00:05:10,320
+diplomacy, more in college. And then it
+just happened to be when I was in graduate
+
+82
+00:05:10,360 --> 00:05:16,080
+school, it was, the early 2000s, 2007,
+2008, in that window, and this was, like,
+
+83
+00:05:16,120 --> 00:05:19,600
+after the war in Afghanistan and Iraq,
+and everyone was talking about national
+
+84
+00:05:19,640 --> 00:05:21,840
+security, and I wasn't
+really interested in that.
+
+85
+00:05:21,880 --> 00:05:23,360
+But I was interested in foreign affairs.
+
+86
+00:05:23,400 --> 00:05:27,680
+So I found myself in grad school thinking,
+"Well, I thought I was going to be doing
+
+87
+00:05:27,720 --> 00:05:31,760
+X," but everybody tells me, "Oh, you're
+interested in X. Why don't you do Y for
+
+88
+00:05:31,800 --> 00:05:33,120
+now because we're in these wars?"
+
+89
+00:05:33,160 --> 00:05:35,280
+And I just wasn't interested in that.
+
+90
+00:05:35,320 --> 00:05:40,160
+And so took some other classes and kind
+of, I wouldn't say quite stumbled into,
+
+91
+00:05:40,200 --> 00:05:45,170
+but sort of, stumbled into a,
+an enjoyment of microeconomics and,
+
+92
+00:05:45,240 --> 00:05:49,200
+study of decision-making, thinking about
+people in a more sophisticated way than
+
+93
+00:05:49,240 --> 00:05:54,320
+economists do as, more than just
+rational automatons, but truly complex,
+
+94
+00:05:54,360 --> 00:05:59,920
+emotional kind of, beings and people
+that don't always maximize our utility,
+
+95
+00:05:59,960 --> 00:06:02,080
+spoke to me at that time, right?
+
+96
+00:06:02,120 --> 00:06:06,640
+And so, you know, that sort of led me down
+my PhD towards more studying behavioral
+
+97
+00:06:06,680 --> 00:06:09,360
+econ and then just meeting the
+right people in grad school.
+
+98
+00:06:09,400 --> 00:06:12,160
+So John List in particular
+at UChicago was a notable,
+
+99
+00:06:12,200 --> 00:06:14,785
+influence on me early in grad school.
+
+100
+00:06:14,960 --> 00:06:20,720
+A storied economist, at Chicago and helped
+me see that somebody with my interests and
+
+101
+00:06:20,760 --> 00:06:22,960
+skill sets, right?
+I like working with people.
+
+102
+00:06:23,000 --> 00:06:27,520
+I like making projects happen, more so
+than sitting at a desk for many hours.
+
+103
+00:06:27,560 --> 00:06:30,480
+So it kind of felt like it
+was my skill set to, like,
+
+104
+00:06:30,520 --> 00:06:34,480
+work with governments and work with
+practitioners and policymakers who want
+
+105
+00:06:34,520 --> 00:06:38,720
+to, use research to explore
+behavior in the real world.
+
+106
+00:06:38,760 --> 00:06:40,720
+It just felt like my
+comparative advantage.
+
+107
+00:06:40,760 --> 00:06:43,280
+Economists talk about what are, what is
+your, what are you relatively better at
+
+108
+00:06:43,320 --> 00:06:45,840
+than other people? And it felt
+like for me, talking to others,
+
+109
+00:06:45,880 --> 00:06:49,520
+talking them through the value of doing
+these kind of projects was just something,
+
+110
+00:06:49,560 --> 00:06:52,925
+was a skill set I had.
+And so I enjoy doing it.
+
+111
+00:06:53,080 --> 00:06:56,320
+Combined with the fact that I could
+do it pretty well, ultimately,
+
+112
+00:06:56,360 --> 00:06:58,845
+led me to the kind of work that I do.
+
+113
+00:06:59,000 --> 00:07:02,640
+Acadia: What was the moment that you
+realized that this was the path you wanted
+
+114
+00:07:02,680 --> 00:07:04,065
+to pursue?
+
+115
+00:07:05,160 --> 00:07:07,440
+Dr. Bhanot: I wouldn't say
+there was a particular moment.
+
+116
+00:07:07,480 --> 00:07:10,865
+I think there were just a
+series of moments, really.
+
+117
+00:07:11,320 --> 00:07:15,280
+It was, partly like I mentioned, these
+moments in grad school being redirected
+
+118
+00:07:15,320 --> 00:07:17,520
+away from something that I
+thought I was interested in.
+
+119
+00:07:17,560 --> 00:07:21,440
+I guess one moment was, after college,
+I worked for a year in Kenya,
+
+120
+00:07:21,480 --> 00:07:24,160
+including at a refugee camp in
+the northern part of the country,
+
+121
+00:07:24,200 --> 00:07:28,240
+and it was a, good experience to see that,
+that side of the world and to really
+
+122
+00:07:28,280 --> 00:07:31,600
+understand, how different people, the
+different ways people live all over the
+
+123
+00:07:31,640 --> 00:07:35,440
+world. It was very helpful for context,
+somebody growing up in America,
+
+124
+00:07:35,480 --> 00:07:38,640
+to really see that. But it was also
+useful to learn what like I said,
+
+125
+00:07:38,680 --> 00:07:40,000
+your comparative advantages.
+
+126
+00:07:40,040 --> 00:07:43,520
+So for me, that was a key moment where
+I thought, "I'm doing good work here,
+
+127
+00:07:43,560 --> 00:07:46,000
+but I don't think it's the work
+that I'm the best at necessarily,
+
+128
+00:07:46,040 --> 00:07:50,720
+and it'd be nice to do something where I
+felt like I really could be the best at
+
+129
+00:07:50,760 --> 00:07:54,560
+it," right? And so that was an important,
+moment for me, and then various,
+
+130
+00:07:54,600 --> 00:07:58,240
+things in grad school.
+So courses I took, professors I met,
+
+131
+00:07:58,280 --> 00:08:00,640
+more so grad school
+than undergrad, for me.
+
+132
+00:08:00,680 --> 00:08:05,040
+Undergrad was nice, but I felt like I was
+just learning how to become an adult more
+
+133
+00:08:05,080 --> 00:08:09,840
+as a college student, not really
+ready to absorb as much information,
+
+134
+00:08:09,880 --> 00:08:14,240
+in a weird way. I learned a lot, but it
+was almost like as I was going through it,
+
+135
+00:08:14,280 --> 00:08:18,640
+I learned. I didn't feel like I was
+actively learning as much, by choice,
+
+136
+00:08:18,680 --> 00:08:22,240
+if that makes sense. It was more like,
+"I have to take these classes now, and,
+
+137
+00:08:22,280 --> 00:08:24,000
+I have to finish my college degree."
+
+138
+00:08:24,040 --> 00:08:28,640
+Whereas in my 20s, maybe from 23 to 30,
+that was a window where I felt like,
+
+139
+00:08:28,680 --> 00:08:33,040
+"Okay, now I'm selecting what I want to
+learn based on my interests a little bit
+
+140
+00:08:33,080 --> 00:08:35,120
+more, and based on my
+understanding of the world."
+
+141
+00:08:35,160 --> 00:08:37,600
+And so for me, I think that would be
+a kind of a big lesson I would say,
+
+142
+00:08:37,640 --> 00:08:41,040
+is that a lot of these moments, I know,
+a lot of, young people might be thinking,
+
+143
+00:08:41,080 --> 00:08:44,000
+"Oh, It's going to happen for me
+in high school and college, and,
+
+144
+00:08:44,040 --> 00:08:46,800
+like later is when,
+I'll be a professional."
+
+145
+00:08:46,840 --> 00:08:50,320
+But actually, those moments of getting you
+on a path and developing and figuring out
+
+146
+00:08:50,360 --> 00:08:52,400
+what you want to do can
+happen well after college,
+
+147
+00:08:52,440 --> 00:08:55,200
+in some cases into your
+30s and sometimes even 40s.
+
+148
+00:08:55,240 --> 00:08:58,000
+That's totally normal too. So,
+that's certainly what happened to me.
+
+149
+00:08:58,040 --> 00:09:01,680
+A lot of those key moments more came in
+grad school through the people I met.
+
+150
+00:09:01,720 --> 00:09:06,000
+Acadia: So what is a nudge? And what's
+maybe one real example where a tiny
+
+151
+00:09:06,040 --> 00:09:09,280
+difference changed what
+thousands of people did?
+
+152
+00:09:09,320 --> 00:09:09,680
+Yeah.
+
+153
+00:09:09,720 --> 00:09:15,920
+Dr. Bhanot: So a nudge is, a concept in
+behavioral economics, behavioral science,
+
+154
+00:09:15,960 --> 00:09:21,520
+often described using an analogy to,
+human behavior and how it's,
+
+155
+00:09:21,560 --> 00:09:25,440
+shaped by the sort of choice
+environment around a given decision.
+
+156
+00:09:25,480 --> 00:09:29,120
+Long story short, the basic definition
+of a nudge is manipulating the choice
+
+157
+00:09:29,160 --> 00:09:31,360
+environment. So imagine
+you're at the grocery store,
+
+158
+00:09:31,400 --> 00:09:33,760
+and you're trying to pick what
+you want to have for lunch, right?
+
+159
+00:09:33,800 --> 00:09:35,440
+You're faced with a
+choice environment, right?
+
+160
+00:09:35,480 --> 00:09:37,120
+There's different options
+are right in front of you.
+
+161
+00:09:37,160 --> 00:09:38,960
+There's a menu.
+There's stuff at eye level.
+
+162
+00:09:39,000 --> 00:09:42,640
+There's stuff under the counter,
+down below, at, checkout.
+
+163
+00:09:42,680 --> 00:09:45,840
+And this choice environment
+shapes your choice, right?
+
+164
+00:09:45,880 --> 00:09:49,280
+So behavioral economics says that it's
+not just about what's on the menu,
+
+165
+00:09:49,320 --> 00:09:52,320
+but how the menu might be laid out and
+what has a box around it and what's in
+
+166
+00:09:52,360 --> 00:09:55,200
+bold and what's not. Those things
+might actually impact your choice,
+
+167
+00:09:55,240 --> 00:09:58,080
+even though they don't actually
+impact the food itself, right?
+
+168
+00:09:58,120 --> 00:10:00,640
+It kind of manipulates you
+in the moment of choice.
+
+169
+00:10:00,680 --> 00:10:04,560
+And nudging is the notion that we can
+manipulate that choice environment to help
+
+170
+00:10:04,600 --> 00:10:08,560
+you make a decision that you yourself
+would acknowledge is best for you.
+
+171
+00:10:08,600 --> 00:10:10,640
+So think about, again, going to lunch.
+
+172
+00:10:10,680 --> 00:10:12,720
+You go to the same cafe every time.
+
+173
+00:10:12,760 --> 00:10:16,560
+Research suggests that people pick what's
+at eye level with higher probability.
+
+174
+00:10:16,600 --> 00:10:19,680
+So if you are at the grocery store,
+whatever food is, like,
+
+175
+00:10:19,720 --> 00:10:23,280
+at eye height is more
+likely to be selected.
+
+176
+00:10:23,320 --> 00:10:26,240
+Why? Well, because people don't
+like bending down, basically.
+
+177
+00:10:26,280 --> 00:10:28,720
+Even if their favorite food in the
+world is on the lower shelf, like,
+
+178
+00:10:28,760 --> 00:10:31,040
+they're much more likely to just say, "Eh,
+I'm just going to grab what's right in
+
+179
+00:10:31,080 --> 00:10:35,280
+front of my eyes," right? So now
+that I know that fact, what do I,
+
+180
+00:10:35,320 --> 00:10:37,680
+the shop owner or,
+maybe the government or something,
+
+181
+00:10:37,720 --> 00:10:39,600
+what would I want to be at eye level?
+
+182
+00:10:39,640 --> 00:10:43,040
+Well, maybe the stuff that people
+wish they ate more of, right?
+
+183
+00:10:43,080 --> 00:10:45,520
+So if you survey people,
+most people aren't thinking,
+
+184
+00:10:45,560 --> 00:10:47,360
+"I wish I had more fries and burgers."
+
+185
+00:10:47,400 --> 00:10:49,760
+Most people think When they
+answer these surveys, they say,
+
+186
+00:10:49,800 --> 00:10:51,920
+"I wish I ate a little
+more healthy lunch."
+
+187
+00:10:51,960 --> 00:10:55,280
+Right? So if you, let's say,
+run a school cafeteria,
+
+188
+00:10:55,320 --> 00:10:57,760
+and you know that children
+pick what's at eye level,
+
+189
+00:10:57,800 --> 00:11:00,880
+maybe you should put the
+fruit at eye level, right?
+
+190
+00:11:00,920 --> 00:11:04,560
+Because it's healthier and probably
+what is better for the students.
+
+191
+00:11:04,600 --> 00:11:07,040
+Now, of course, they can still bend down
+and get the chocolate from the lower
+
+192
+00:11:07,080 --> 00:11:10,080
+shelf, but you're making it a little bit
+harder for them to do the thing that's
+
+193
+00:11:10,120 --> 00:11:13,120
+less good for them, right? So nudging
+is all about manipulating that choice
+
+194
+00:11:13,160 --> 00:11:17,040
+environment, but crucially doing it in a
+way that we think is actually better for
+
+195
+00:11:17,080 --> 00:11:19,500
+the person themselves, and they
+themselves would acknowledge that.
+
+196
+00:11:19,540 --> 00:11:22,160
+They'd say, "Thank goodness, you know, the
+fruit was always at eye level 'because I
+
+197
+00:11:22,200 --> 00:11:24,400
+could grab it so easily.
+And man, I ate so much fruit,
+
+198
+00:11:24,440 --> 00:11:26,000
+and I'm so happy about that," right?
+
+199
+00:11:26,040 --> 00:11:29,350
+Whereas if we had the chocolate at eye
+level, people would be at home saying,
+
+200
+00:11:29,390 --> 00:11:31,920
+I ate chocolate again.
+And honestly, it was great,
+
+201
+00:11:31,960 --> 00:11:33,760
+but I'm eating too much chocolate.
+
+202
+00:11:33,800 --> 00:11:36,080
+I'm not, as fit as I would like to be."
+
+203
+00:11:36,120 --> 00:11:39,360
+So if we, the school,
+could manipulate that choice environment,
+
+204
+00:11:39,400 --> 00:11:40,880
+we could potentially make you better off.
+
+205
+00:11:40,920 --> 00:11:43,340
+So that's maybe one example of a nudge.
+
+206
+00:11:43,560 --> 00:11:48,160
+Acadia: A lot of our listeners are on
+TikTok, Instagram, and LinkedIn every day.
+
+207
+00:11:48,200 --> 00:11:52,080
+What do the behavioral scientists
+building those platforms know about human
+
+208
+00:11:52,120 --> 00:11:55,100
+psychology that most users don't?
+
+209
+00:11:55,240 --> 00:11:55,680
+Yeah.
+
+210
+00:11:55,720 --> 00:11:58,720
+Dr. Bhanot: So, maybe it's kind of
+inherent to your question a little bit.
+
+211
+00:11:58,760 --> 00:12:02,465
+A cynical view would be,
+they call you users for a reason,
+
+212
+00:12:02,520 --> 00:12:04,640
+because you're hooked basically, right?
+
+213
+00:12:04,680 --> 00:12:07,760
+To this, product, where We say there are
+drug users and there are social media
+
+214
+00:12:07,800 --> 00:12:10,960
+users, and that's pretty much the main two
+industries that refer to the people who
+
+215
+00:12:11,000 --> 00:12:12,560
+use their products as users.
+
+216
+00:12:12,600 --> 00:12:14,560
+So not a great company to be in.
+
+217
+00:12:14,600 --> 00:12:17,520
+So my view is that,
+there's well documented, that,
+
+218
+00:12:17,560 --> 00:12:21,680
+a lot of the folks in these tech spaces
+were, well trained in behavioral science,
+
+219
+00:12:21,720 --> 00:12:26,080
+and so they develop these
+platforms in a way that hooks you.
+
+220
+00:12:26,120 --> 00:12:28,960
+In the case of TikTok, it's literally
+built into the algorithm, right?
+
+221
+00:12:29,000 --> 00:12:31,760
+It's, it shows you what
+historically you've liked before,
+
+222
+00:12:31,800 --> 00:12:34,960
+and it just keeps feeding you
+what you seem to like to look at,
+
+223
+00:12:35,000 --> 00:12:37,440
+with the aim of keeping you on the
+platform as long as possible, right?
+
+224
+00:12:37,480 --> 00:12:40,560
+That's their main goal. On all
+these platforms, when you log off,
+
+225
+00:12:40,600 --> 00:12:43,200
+it's a failure for them.
+They want to keep your eyeballs there.
+
+226
+00:12:43,240 --> 00:12:48,000
+And so what do? They use tricks and tools,
+on the platform to manipulate you to keep
+
+227
+00:12:48,040 --> 00:12:51,680
+you there, right? They want to show you an
+infinite stream of entertaining content.
+
+228
+00:12:51,720 --> 00:12:55,520
+Why? Because they want to sell
+your attention to an advertiser.
+
+229
+00:12:55,560 --> 00:12:59,120
+And they can't sell attention if you're
+not on the platform anymore, right?
+
+230
+00:12:59,160 --> 00:13:01,760
+I think once you view a
+lot of these social media,
+
+231
+00:13:01,800 --> 00:13:05,920
+platforms through that channel, like
+they're a business and they get money from
+
+232
+00:13:05,960 --> 00:13:10,480
+keeping you on, maybe you can be a more
+informed user to think, "Well, Okay,
+
+233
+00:13:10,520 --> 00:13:13,040
+you know, I am on here.
+I'm seeing stuff that's entertaining,
+
+234
+00:13:13,080 --> 00:13:15,680
+but I'm sort of being manipulated
+to be on here," right?
+
+235
+00:13:15,720 --> 00:13:19,280
+Like the platforms are developed to keep
+me on here because then they can sell more
+
+236
+00:13:19,320 --> 00:13:20,800
+ads, and that's how they make money.
+
+237
+00:13:20,840 --> 00:13:22,240
+They're making money somewhere, right?
+
+238
+00:13:22,280 --> 00:13:24,000
+And that's really,
+where the money's coming in.
+
+239
+00:13:24,040 --> 00:13:27,360
+So I think if people were just
+a little bit more aware of that,
+
+240
+00:13:27,400 --> 00:13:31,520
+which kind of underlies the business
+model, they might be a little bit more,
+
+241
+00:13:31,560 --> 00:13:34,560
+resistant to using it
+quite as much as they do.
+
+242
+00:13:34,600 --> 00:13:38,240
+Acadia: For a student being steered by
+those platforms towards certain careers or
+
+243
+00:13:38,280 --> 00:13:43,760
+colleges, how do you know when a nudge has
+crossed into something more manipulative?
+
+244
+00:13:43,800 --> 00:13:44,100
+Yeah.
+
+245
+00:13:44,120 --> 00:13:45,920
+Dr. Bhanot: So that's a
+crucial question, right?
+
+246
+00:13:45,960 --> 00:13:50,080
+Because if you are, sort of
+nudging someone's behavior, right?
+
+247
+00:13:50,120 --> 00:13:52,320
+Let's say you're a school
+principal, and you're putting,
+
+248
+00:13:52,360 --> 00:13:54,800
+certain food at eye
+level or whatever, right?
+
+249
+00:13:54,840 --> 00:13:57,120
+You can do that with various motivations.
+
+250
+00:13:57,160 --> 00:14:00,480
+One motivation could be, "Hey,
+I want to make as much money as I can.
+
+251
+00:14:00,520 --> 00:14:02,000
+You know, we're here at the school.
+
+252
+00:14:02,040 --> 00:14:06,080
+I'm the principal. I want the
+cafeteria to make a lot of money today.
+
+253
+00:14:06,120 --> 00:14:09,120
+So let's put all the stuff that makes
+us the most money at eye level."
+
+254
+00:14:09,160 --> 00:14:12,080
+Right? We would worry about that because
+we would say, "Hey, Wait a minute.
+
+255
+00:14:12,120 --> 00:14:15,040
+That's kind of manipulating
+me to get at my wallet.
+
+256
+00:14:15,080 --> 00:14:16,720
+You're trying to, like, get my money."
+
+257
+00:14:16,760 --> 00:14:18,880
+But stores do that all the time, right?
+
+258
+00:14:18,920 --> 00:14:23,040
+So, grocery stores, are laid
+out in a very manipulative way.
+
+259
+00:14:23,080 --> 00:14:25,840
+Restaurants put a box around
+an item they want you to buy.
+
+260
+00:14:25,880 --> 00:14:28,640
+They make it prominent and, you know,
+they make the font of it bigger.
+
+261
+00:14:28,680 --> 00:14:31,680
+Why? Not because it's special, because
+they want you to buy that thing, right?
+
+262
+00:14:31,720 --> 00:14:34,520
+So we're often being
+manipulated, in that way.
+
+263
+00:14:34,560 --> 00:14:36,880
+But really, for nudging,
+the idea behind nudging was:
+
+264
+00:14:36,920 --> 00:14:39,200
+I'm not going to manipulate
+you to do what I want.
+
+265
+00:14:39,240 --> 00:14:42,960
+I'm going to try to affect your choice
+environment to help you choose what you
+
+266
+00:14:43,000 --> 00:14:47,360
+probably want, right? So it's a bit more,
+maybe you could say, paternalistic.
+
+267
+00:14:47,400 --> 00:14:50,000
+But the idea being that,
+I want to manipulate your behavior,
+
+268
+00:14:50,040 --> 00:14:53,120
+but I'd like to move you in a direction
+that you yourself will acknowledge is
+
+269
+00:14:53,160 --> 00:14:56,080
+better, right? But it is still
+manipulation to some extent, right?
+
+270
+00:14:56,120 --> 00:14:57,360
+Because you're using these tools.
+
+271
+00:14:57,400 --> 00:15:01,920
+So I always ask the question: Once you
+know that, what's at eye level is more
+
+272
+00:15:01,960 --> 00:15:08,400
+likely to be, purchased by five-year-olds
+in, at the dining hall in their school,
+
+273
+00:15:08,440 --> 00:15:12,560
+or six-year-olds or, whatever, what are
+you supposed to do about that information?
+
+274
+00:15:12,600 --> 00:15:16,160
+Like, once you know it,
+you can't, neutrally display food.
+
+275
+00:15:16,200 --> 00:15:18,240
+Like, you have to put
+stuff on the shelf, right?
+
+276
+00:15:18,280 --> 00:15:22,640
+So the fact that you know about nudging,
+you can either just ignore that and just
+
+277
+00:15:22,680 --> 00:15:26,640
+put stuff out at random or choose
+to put something where, right?
+
+278
+00:15:26,680 --> 00:15:31,040
+So I view it as, yeah, it's manipulation,
+but it's unavoidable manipulation.
+
+279
+00:15:31,080 --> 00:15:35,520
+I mean, like, whatever you choose to do,
+once you're aware of that fact about where
+
+280
+00:15:35,560 --> 00:15:39,760
+placement mattering is a choice, and so
+we might as well try to choose the thing
+
+281
+00:15:39,800 --> 00:15:42,720
+that's best for people.
+So my kind of counterargument is, well,
+
+282
+00:15:42,760 --> 00:15:46,480
+there's no such thing as not nudging,
+not manipulating choice.
+
+283
+00:15:46,520 --> 00:15:49,120
+Once you know that it can
+be so easily manipulated,
+
+284
+00:15:49,160 --> 00:15:52,320
+you have to just commit
+to something, right?
+
+285
+00:15:52,360 --> 00:15:55,600
+And I think it's better to commit to,
+"Hey, Let's try to help people make the
+
+286
+00:15:55,640 --> 00:15:59,440
+right decisions for themselves," over,
+"Let's try to make the most money
+
+287
+00:15:59,480 --> 00:16:02,000
+possible," which to me seems,
+like, truly manipulative.
+
+288
+00:16:02,040 --> 00:16:07,440
+Acadia: Potentially A listener is about
+to pick a major or choose between two job
+
+289
+00:16:07,480 --> 00:16:12,640
+offers. What should they know about how
+that decision is probably being framed for
+
+290
+00:16:12,680 --> 00:16:13,520
+them?
+
+291
+00:16:13,560 --> 00:16:15,440
+Dr. Bhanot: We have to make a
+lot of these important decisions,
+
+292
+00:16:15,480 --> 00:16:18,240
+where to go to college,
+which minor or major to choose,
+
+293
+00:16:18,280 --> 00:16:20,160
+what to do after graduation, cetera.
+
+294
+00:16:20,200 --> 00:16:24,480
+My main advice is maybe boring economics
+advice, but it's really maximize your own
+
+295
+00:16:24,520 --> 00:16:26,880
+utility, right?
+Economists talk about utility.
+
+296
+00:16:26,920 --> 00:16:30,640
+It's like a kind of a, not quite, but kind
+of a placeholder for happiness, right?
+
+297
+00:16:30,680 --> 00:16:33,440
+So you're trying to maximize
+your well-being and your life,
+
+298
+00:16:33,480 --> 00:16:38,045
+how good your objective,
+to you, subjective life is.
+
+299
+00:16:38,200 --> 00:16:41,840
+I think what a lot of people
+miss is actually that point,
+
+300
+00:16:41,880 --> 00:16:45,360
+is like you should be choosing whatever's
+going to make you the happiest in the long
+
+301
+00:16:45,400 --> 00:16:48,000
+run, right? But I think
+especially when you're younger,
+
+302
+00:16:48,040 --> 00:16:49,920
+you don't have a lot of
+experience of the world.
+
+303
+00:16:49,960 --> 00:16:55,810
+You don't really know which choices are
+minors or majors or even colleges or jobs
+
+304
+00:16:56,120 --> 00:16:57,360
+are going to be right for you.
+
+305
+00:16:57,400 --> 00:17:00,220
+You're still in development, right?
+
+306
+00:17:00,360 --> 00:17:04,000
+So what do most people do?
+They use cues from other people.
+
+307
+00:17:04,040 --> 00:17:06,480
+So what will my parents say?
+
+308
+00:17:06,520 --> 00:17:10,400
+What will my roommates say, will my
+classmates think it's impressive that I
+
+309
+00:17:10,440 --> 00:17:13,280
+have that internship or that job, right?
+
+310
+00:17:13,320 --> 00:17:16,800
+Will my high school classmates think it's
+impressive that I got into that college or
+
+311
+00:17:16,840 --> 00:17:21,600
+that college, right? So you're making
+decisions not based on your own subjective
+
+312
+00:17:21,640 --> 00:17:27,675
+experience, but based on what others
+will think of your choices and outcomes.
+
+313
+00:17:27,960 --> 00:17:29,680
+And I understand the reason for that.
+
+314
+00:17:29,720 --> 00:17:31,520
+It's a very human thing to do.
+
+315
+00:17:31,560 --> 00:17:35,840
+But it can lead to really bad decisions,
+basically, is my kind of view, right?
+
+316
+00:17:35,880 --> 00:17:39,280
+So if you're thinking about a minor,
+a major, these big life decisions,
+
+317
+00:17:39,320 --> 00:17:45,680
+where to live, what job to take, my advice
+is try as hard as you can to ignore the
+
+318
+00:17:45,720 --> 00:17:48,640
+opinions and views and
+preferences of everybody else,
+
+319
+00:17:48,680 --> 00:17:50,800
+and I would include
+parents in that, right?
+
+320
+00:17:50,840 --> 00:17:55,200
+Your parents have a bias too when
+they're thinking about you, and,
+
+321
+00:17:55,240 --> 00:17:59,770
+they want you to live nearby and have a
+nice paying job that's near them, right?
+
+322
+00:17:59,810 --> 00:18:02,560
+In many cases. But that might not
+be the right choice for you, right?
+
+323
+00:18:02,600 --> 00:18:06,560
+I think the advice is Try not
+to be swayed by other people.
+
+324
+00:18:06,600 --> 00:18:08,640
+They don't have to live
+with your choices, right?
+
+325
+00:18:08,680 --> 00:18:12,080
+If you choose the wrong job for the wrong
+reasons to impress other people and you go
+
+326
+00:18:12,120 --> 00:18:13,920
+there and you hate it was the wrong job.
+
+327
+00:18:13,960 --> 00:18:17,200
+The right job is the one that you really
+enjoy, that makes you feel good every day
+
+328
+00:18:17,240 --> 00:18:20,320
+and makes you feel happy to be
+alive and enjoying your life, right?
+
+329
+00:18:20,360 --> 00:18:22,720
+So, that might not be
+the most prestigious one.
+
+330
+00:18:22,760 --> 00:18:25,600
+Similarly, the best school to go to
+might not be the one that's the most
+
+331
+00:18:25,640 --> 00:18:29,575
+prestigious. It might be the one
+that's best for you, for your life.
+
+332
+00:18:29,720 --> 00:18:32,720
+So I kind of tell people, really think
+about like, what is it that I want?
+
+333
+00:18:32,760 --> 00:18:37,440
+What is it that I like? And am I choosing
+something because others told me to?
+
+334
+00:18:37,480 --> 00:18:41,600
+If that's the case, then, interrogate that
+choice a little bit more and really ask
+
+335
+00:18:41,640 --> 00:18:45,370
+like, Is this truly my choice or
+am I doing this for other people?
+
+336
+00:18:45,410 --> 00:18:50,800
+'Because the sad reality is most of the
+people you know as a young person won't be
+
+337
+00:18:50,840 --> 00:18:52,240
+majorly important in your life.
+
+338
+00:18:52,280 --> 00:18:56,400
+It's kind of depressing. But if you're in
+high school or college, all your friends,
+
+339
+00:18:56,440 --> 00:19:00,640
+some of them might stick around and,
+you know, they'll be at your 50th birthday
+
+340
+00:19:00,680 --> 00:19:03,840
+party, but most almost all of them won't.
+
+341
+00:19:03,880 --> 00:19:06,240
+They won't even be anywhere
+near you when you're 50.
+
+342
+00:19:06,280 --> 00:19:09,440
+So why would you make
+choices for those people?
+
+343
+00:19:09,480 --> 00:19:13,330
+You should make choices for you
+and the people closest to you.
+
+344
+00:19:13,400 --> 00:19:15,680
+So yeah, my general advice,
+maximize your utility.
+
+345
+00:19:15,720 --> 00:19:18,960
+It sounds easy, but it's actually pretty
+hard to do given that we're social
+
+346
+00:19:19,000 --> 00:19:21,495
+creatures and we look around us for cues.
+
+347
+00:19:22,280 --> 00:19:26,000
+Acadia: You ran a water conservation
+experiment where telling people how they
+
+348
+00:19:26,040 --> 00:19:31,120
+ranked against neighbors made some
+people use more water, not less.
+
+349
+00:19:31,160 --> 00:19:36,080
+What happened, and what does that tell
+us about when competition backfires?
+
+350
+00:19:36,120 --> 00:19:36,420
+Yeah.
+
+351
+00:19:36,440 --> 00:19:40,400
+Dr. Bhanot: So this is a very, nuanced set
+of results on sharing social information,
+
+352
+00:19:40,440 --> 00:19:44,080
+right? So we were just talking about
+how peers affect your choices, right?
+
+353
+00:19:44,120 --> 00:19:50,000
+One way that that manifests is also,
+wanting to do less bad things when it's
+
+354
+00:19:50,040 --> 00:19:52,560
+revealed to me that other people
+are doing something good, right?
+
+355
+00:19:52,600 --> 00:19:57,120
+You can almost think about it as the
+sort of a double-edged sword of social
+
+356
+00:19:57,160 --> 00:19:59,440
+information. When I tell you
+what other people are doing,
+
+357
+00:19:59,480 --> 00:20:02,480
+people tend to want to get in line with
+what other people are doing, right?
+
+358
+00:20:02,520 --> 00:20:05,520
+They want to say like, "Oh, Other people
+are doing X, maybe I should do X too."
+
+359
+00:20:05,560 --> 00:20:10,160
+So we follow the crowd. And that's great
+if the crowd is doing something noble or
+
+360
+00:20:10,200 --> 00:20:14,480
+good, right? So, if it's like the
+crowd is not cheating on a test,
+
+361
+00:20:14,520 --> 00:20:18,880
+and you say "Nobody cheats on this test,"
+historically, then you might say, "Well,
+
+362
+00:20:18,920 --> 00:20:21,920
+I shouldn't cheat either because I want
+to be just like everyone else," right?
+
+363
+00:20:21,960 --> 00:20:26,720
+But when the behavior is not so good, like
+everybody's cheating on a test using AI to
+
+364
+00:20:26,760 --> 00:20:30,960
+do their homework or whatever, then,
+you probably need to know that too, right?
+
+365
+00:20:31,000 --> 00:20:34,720
+So if I were to communicate
+that to you, right, "Hey,
+
+366
+00:20:34,760 --> 00:20:38,080
+AI is being used by students to do
+all their homework," you'd say, "Well,
+
+367
+00:20:38,120 --> 00:20:39,680
+what's the harm? Maybe I'll do it too."
+
+368
+00:20:39,720 --> 00:20:41,680
+People tend to want to follow a crowd.
+
+369
+00:20:41,720 --> 00:20:45,200
+And that's what we found in some of these
+different water use experiments, right?
+
+370
+00:20:45,240 --> 00:20:49,360
+That, it's, it can be effective to
+tell people what others are doing,
+
+371
+00:20:49,400 --> 00:20:52,480
+but you have to frame the
+messaging in an appropriate way,
+
+372
+00:20:52,520 --> 00:20:57,280
+because what you don't want is the people
+who use very little to sort of hear, "Hey,
+
+373
+00:20:57,320 --> 00:20:59,040
+you're using very little
+water in your house."
+
+374
+00:20:59,080 --> 00:21:02,000
+And they think, "Oh, I can just
+use more because I, you know,
+
+375
+00:21:02,040 --> 00:21:05,040
+I'm the outlier basically in,
+the, in a good direction."
+
+376
+00:21:05,080 --> 00:21:08,240
+But that might actually cause a
+negative kind of behavioral response.
+
+377
+00:21:08,280 --> 00:21:11,595
+So you also want to be really
+careful with these kind of messages.
+
+378
+00:21:11,640 --> 00:21:15,040
+And in the study you're referencing,
+we also were thinking about how people
+
+379
+00:21:15,080 --> 00:21:18,000
+compare to the more direct peers.
+
+380
+00:21:18,040 --> 00:21:21,680
+And one concern there is if you tell
+people they're in a competition,
+
+381
+00:21:21,720 --> 00:21:24,880
+which is how we sort of framed it
+there, and you're in last place,
+
+382
+00:21:24,920 --> 00:21:26,470
+it was it's demoralizing, right?
+
+383
+00:21:26,510 --> 00:21:28,400
+'Because you don't see
+any hope of catching up.
+
+384
+00:21:28,440 --> 00:21:31,760
+So what we found was, in that case, it
+was really a demoralizing effect of being
+
+385
+00:21:31,800 --> 00:21:34,560
+told, "You're in a contest to
+use the least water, and man,
+
+386
+00:21:34,600 --> 00:21:37,200
+you are so far behind.
+You're awful at this."
+
+387
+00:21:37,240 --> 00:21:39,600
+People just said, This is not
+a competition I'm going to win,
+
+388
+00:21:39,640 --> 00:21:42,880
+so I'm just going to ignore this message,
+and I'm going to just keep using the water
+
+389
+00:21:42,920 --> 00:21:46,705
+I'm using, and I'll look
+somewhere else for my ego boost."
+
+390
+00:21:46,920 --> 00:21:50,080
+But maybe there is a message that's more
+effective for folks who use a lot of
+
+391
+00:21:50,120 --> 00:21:53,120
+water, and it shouldn't be,
+"You're terrible at this."
+
+392
+00:21:53,160 --> 00:21:56,160
+But maybe we need to find better
+ways to help them improve, right?
+
+393
+00:21:56,200 --> 00:21:58,800
+Rather than try to motivate them through a
+competition that they're not going to win
+
+394
+00:21:58,840 --> 00:22:00,590
+is our result there.
+
+395
+00:22:01,000 --> 00:22:04,880
+Acadia: Your research finds that money
+is often a weaker motivator than social
+
+396
+00:22:04,920 --> 00:22:10,375
+visibility. What drives people to
+help others, and what shuts that down?
+
+397
+00:22:10,760 --> 00:22:13,120
+Dr. Bhanot: Yeah, it's a
+great, question as well.
+
+398
+00:22:13,160 --> 00:22:15,200
+I mean, I can give you a
+really concrete analogy.
+
+399
+00:22:15,240 --> 00:22:19,040
+So suppose your friend is moving into a
+new apartment or a new dorm or something,
+
+400
+00:22:19,080 --> 00:22:22,960
+and they say, "Hey,
+could you help me move?"
+
+401
+00:22:23,000 --> 00:22:25,440
+Right? And you say, yeah.
+When are you moving?"
+
+402
+00:22:25,480 --> 00:22:27,280
+"Yeah, maybe at ten a.m on Saturday."
+
+403
+00:22:27,320 --> 00:22:28,480
+"Yeah, sure. I'll be there."
+
+404
+00:22:28,520 --> 00:22:31,120
+You know, you'll be very excited
+to go help your friend, right?
+
+405
+00:22:31,160 --> 00:22:33,360
+You're a good friend and
+that's what friends do, right?
+
+406
+00:22:33,400 --> 00:22:35,040
+They help each other when they're in need.
+
+407
+00:22:35,080 --> 00:22:38,325
+But then suppose your friend says,
+"Oh, by the way, I'll give you $11."
+
+408
+00:22:39,400 --> 00:22:41,280
+And you say, "Wait,
+what did you just say?"
+
+409
+00:22:41,320 --> 00:22:45,600
+Like, I'm going to pay
+you $11 for helping me."
+
+410
+00:22:45,640 --> 00:22:51,760
+Now suddenly people would say, "Oh,
+something has My motivation has changed."
+
+411
+00:22:51,800 --> 00:22:56,170
+It's like you're incentivizing me more to
+help you, but now it feels weird, right?
+
+412
+00:22:56,210 --> 00:22:58,800
+'Because now it's like
+my friend is paying me.
+
+413
+00:22:58,840 --> 00:23:02,560
+This friendly thing I was doing has now
+turned into a financial transaction.
+
+414
+00:23:02,600 --> 00:23:04,800
+And you might actually say, "$11?
+
+415
+00:23:04,840 --> 00:23:08,480
+That's not enough." "If you're going to
+hire me, you need to give me a higher pay
+
+416
+00:23:08,520 --> 00:23:12,800
+than that." And now suddenly this is like
+a market transaction when before it was a
+
+417
+00:23:12,840 --> 00:23:16,240
+social, personal friend-to-friend
+transaction, right?
+
+418
+00:23:16,280 --> 00:23:19,840
+The reason I'm kind of using this example
+here is we've introduced the idea of money
+
+419
+00:23:19,880 --> 00:23:25,280
+as an incentive, but adding it into this
+picture has weirdly reduced your incentive
+
+420
+00:23:25,320 --> 00:23:30,160
+to actually help because it's turned what
+was already a pretty big social incentive
+
+421
+00:23:30,200 --> 00:23:34,640
+into a monetary one. And as soon as it's
+monetary, it becomes I'm being hired.
+
+422
+00:23:34,680 --> 00:23:38,160
+What's my hourly wage? And now you're
+thinking about it in very different ways.
+
+423
+00:23:38,200 --> 00:23:40,800
+Before you were willing to
+do it for $0 an hour, right?
+
+424
+00:23:40,840 --> 00:23:43,920
+But now suddenly, you're thinking
+about whether it's worth your time.
+
+425
+00:23:43,960 --> 00:23:48,640
+And so, you know, my big picture takeaway
+there is that oftentimes we're motivated
+
+426
+00:23:48,680 --> 00:23:53,920
+by, taking a certain action that's
+really driven by our social norms or,
+
+427
+00:23:53,960 --> 00:23:58,000
+being good to a friend or some motivation
+that's nothing to do with money,
+
+428
+00:23:58,040 --> 00:24:02,720
+and sometimes introducing money into those
+environments can degrade our underlying
+
+429
+00:24:02,760 --> 00:24:05,360
+motivation, right? So we call
+that intrinsic motivation,
+
+430
+00:24:05,400 --> 00:24:07,120
+that we sometimes have
+this intrinsic motivation.
+
+431
+00:24:07,160 --> 00:24:11,280
+It's not outside incentives that
+are motivating me to help my friend.
+
+432
+00:24:11,320 --> 00:24:15,200
+It's this innate desire to help
+people I'm close with, right?
+
+433
+00:24:15,240 --> 00:24:19,120
+And so the worry is that when you bring
+financial markets into too many spaces,
+
+434
+00:24:19,160 --> 00:24:22,480
+you might actually be degrading some of
+those other things that motivate us as
+
+435
+00:24:22,520 --> 00:24:25,600
+people, which include those social
+incentives like you mentioned.
+
+436
+00:24:25,640 --> 00:24:31,280
+Acadia: So then how would this knowledge,
+for instance, play out in the real world?
+
+437
+00:24:31,320 --> 00:24:31,680
+Yeah.
+
+438
+00:24:31,720 --> 00:24:33,360
+Dr. Bhanot: So, it's a great question.
+
+439
+00:24:33,400 --> 00:24:36,320
+If you think about, for example,
+like charitable giving, right?
+
+440
+00:24:36,360 --> 00:24:37,920
+A lot of people give
+lots of money to charity.
+
+441
+00:24:37,960 --> 00:24:42,160
+They're clearly not motivated
+necessarily by financial incentives.
+
+442
+00:24:42,200 --> 00:24:44,320
+If they were, they wouldn't be
+giving their money away, right?
+
+443
+00:24:44,360 --> 00:24:48,320
+And they're in fact choosing to give a
+large amount of their money away in some
+
+444
+00:24:48,360 --> 00:24:52,320
+cases, specifically to
+get less money, right?
+
+445
+00:24:52,360 --> 00:24:54,320
+They're intentionally
+giving away their resources.
+
+446
+00:24:54,360 --> 00:24:55,600
+So what are they doing that for?
+
+447
+00:24:55,640 --> 00:24:58,320
+Well, you look at,
+the research or just anecdotally,
+
+448
+00:24:58,360 --> 00:25:00,880
+people often have the a
+building named after them,
+
+449
+00:25:00,920 --> 00:25:05,920
+or they have some ceremony where they kind
+of have a dinner to celebrate this donor
+
+450
+00:25:05,960 --> 00:25:07,680
+to this hospital wing, right?
+
+451
+00:25:07,720 --> 00:25:11,040
+And they have the person stands up, and
+they have a nice speech read about them to
+
+452
+00:25:11,080 --> 00:25:12,480
+all these people in the room, right?
+
+453
+00:25:12,520 --> 00:25:16,160
+They have this like, this ceremony, which
+is basically you can think of it as partly
+
+454
+00:25:16,200 --> 00:25:17,920
+what they paid for, with their donation.
+
+455
+00:25:17,960 --> 00:25:20,320
+They said, "Here's a million
+dollars for this hospital,
+
+456
+00:25:20,360 --> 00:25:24,080
+and you're going to have this dinner, and
+it's going to be celebrating me socially
+
+457
+00:25:24,120 --> 00:25:27,520
+in front of all these people, and I get
+all these kudos and all these likes on
+
+458
+00:25:27,560 --> 00:25:29,360
+this LinkedIn post or whatever."
+
+459
+00:25:29,400 --> 00:25:33,280
+Like, that's what they're paying for,
+is that social recognition of them doing a
+
+460
+00:25:33,320 --> 00:25:35,680
+good thing. Now, you might
+say that feels icky, right?
+
+461
+00:25:35,720 --> 00:25:38,640
+They gave money because of they
+wanted the social recognition,
+
+462
+00:25:38,680 --> 00:25:40,800
+and the answer is like, yeah, kind of.
+
+463
+00:25:40,840 --> 00:25:43,440
+And that feels wrong,
+but to me, it's that's great.
+
+464
+00:25:43,480 --> 00:25:47,920
+Like if Bill Gates gives lots of money and
+wants social recognition for being a good
+
+465
+00:25:47,960 --> 00:25:52,640
+person, I'd say, "Great. Thank you, Bill
+Gates, for all this money you've given,"
+
+466
+00:25:52,680 --> 00:25:55,440
+right? You're saving lots of lives, by
+giving this money to charity through the
+
+467
+00:25:55,480 --> 00:26:00,725
+Gates Foundation. In a way, we want to
+harness those non-monetary incentives,
+
+468
+00:26:01,400 --> 00:26:05,600
+most effectively to make sure we get
+the most good, going to the most people,
+
+469
+00:26:05,640 --> 00:26:08,480
+and that requires us to really think
+about what motivates people to give.
+
+470
+00:26:08,520 --> 00:26:11,840
+So that's just one example
+where you can't say, "Well,
+
+471
+00:26:11,880 --> 00:26:13,440
+I want people to give more to charity.
+
+472
+00:26:13,480 --> 00:26:14,720
+We need to pay them to do it."
+
+473
+00:26:14,760 --> 00:26:18,000
+It's not even an option.
+Or even pay their taxes, right?
+
+474
+00:26:18,040 --> 00:26:21,920
+Paying your taxes involves you
+paying your money, to the government.
+
+475
+00:26:21,960 --> 00:26:24,880
+I can't really financially
+incentivize you to do that.
+
+476
+00:26:24,920 --> 00:26:26,640
+We need to use other motivators.
+
+477
+00:26:26,680 --> 00:26:29,760
+So actually, a lot of the behaviors we
+actually want people to do more are things
+
+478
+00:26:29,800 --> 00:26:33,040
+we can't really use financial incentives
+for, so we better understand sort of the
+
+479
+00:26:33,080 --> 00:26:35,600
+other incentives, that, that exist there.
+
+480
+00:26:35,640 --> 00:26:39,520
+Acadia: You published a study on whether
+administrative burden, paperwork,
+
+481
+00:26:39,560 --> 00:26:45,280
+extra steps, confusing forms deters young
+people from programs they qualify for.
+
+482
+00:26:45,320 --> 00:26:46,960
+What did you find? Yeah.
+
+483
+00:26:47,000 --> 00:26:49,840
+Dr. Bhanot: So, broadly, administrative
+burden is this idea of just like
+
+484
+00:26:49,880 --> 00:26:53,840
+paperwork, right? You probably even
+young people, have probably done way more
+
+485
+00:26:53,880 --> 00:26:56,480
+paperwork in their life
+than they intended to do.
+
+486
+00:26:56,520 --> 00:26:58,160
+Filling out forms for this and that.
+
+487
+00:26:58,200 --> 00:27:01,280
+It starts early, and then
+you just keep doing it more.
+
+488
+00:27:01,320 --> 00:27:04,800
+And researchers have started to point
+out that these administrative burdens,
+
+489
+00:27:04,840 --> 00:27:09,760
+these paperwork, burdens can actually
+prevent people from doing things that they
+
+490
+00:27:09,800 --> 00:27:12,800
+really should be doing that they
+otherwise would choose to do.
+
+491
+00:27:12,840 --> 00:27:16,960
+So we found in the study with young
+people a very similar pattern where,
+
+492
+00:27:17,000 --> 00:27:21,600
+people were quite forgetful in filling out
+their applications for summer jobs program
+
+493
+00:27:21,640 --> 00:27:26,480
+in Philly. So regularly reminding people
+to fill out their forms got more people
+
+494
+00:27:26,520 --> 00:27:30,880
+through the process, as did sort
+of one-on-one personalized support.
+
+495
+00:27:30,920 --> 00:27:32,560
+This is in the city of
+Philadelphia, right?
+
+496
+00:27:32,600 --> 00:27:35,120
+What we're finding is very consistent
+with what the literature shows,
+
+497
+00:27:35,160 --> 00:27:38,560
+which is if you just think about it
+as Here's this really great program,
+
+498
+00:27:38,600 --> 00:27:41,760
+people will of course they'll apply
+'because there's a wonderful program
+
+499
+00:27:41,800 --> 00:27:44,960
+available for them,
+it'll make them better off.
+
+500
+00:27:45,000 --> 00:27:49,760
+That sort of ignores the fact that these
+small burdens of paperwork and hassle can
+
+501
+00:27:49,800 --> 00:27:52,560
+be enough to prevent people from doing
+things that they really actually want to
+
+502
+00:27:52,600 --> 00:27:57,840
+do quite badly, right? So you can view
+this as, I'm offering you this great
+
+503
+00:27:57,880 --> 00:28:02,320
+reward, but you just have to fill out half
+a page of a form and it takes you five
+
+504
+00:28:02,360 --> 00:28:06,560
+minutes. But that five-minute burden
+feels heavier than that, right?
+
+505
+00:28:06,600 --> 00:28:10,800
+For busy people who are running around
+and forgetful and sometimes don't make the
+
+506
+00:28:10,840 --> 00:28:14,960
+best choices, and aren't rational all the
+time, they might forget that paperwork or
+
+507
+00:28:15,000 --> 00:28:17,680
+it might, accidentally get recycled,
+and then they forgot about it,
+
+508
+00:28:17,720 --> 00:28:19,840
+and then now they're not
+signed up for the program.
+
+509
+00:28:19,880 --> 00:28:21,040
+They weren't being rational.
+
+510
+00:28:21,080 --> 00:28:22,400
+Like, They should have
+filled it out immediately.
+
+511
+00:28:22,440 --> 00:28:24,960
+It doesn't take that long,
+and it could see this great benefit.
+
+512
+00:28:25,000 --> 00:28:29,600
+But people are people, and so they fail
+to do things that are optimal for them.
+
+513
+00:28:29,640 --> 00:28:33,440
+And what we need to do is really make sure
+that when you're signing up for a social
+
+514
+00:28:33,480 --> 00:28:38,000
+program or for a summer jobs program or
+whatever, the form is just as short as it
+
+515
+00:28:38,040 --> 00:28:41,040
+needs to be, right? It If you have
+information about people already,
+
+516
+00:28:41,080 --> 00:28:44,800
+pre-fill it in, right? So you can click
+the link, and we already the information
+
+517
+00:28:44,840 --> 00:28:46,480
+we have about you is
+already in the application.
+
+518
+00:28:46,520 --> 00:28:50,000
+You just have to enter one or two things
+rather than filling out the same tedious
+
+519
+00:28:50,040 --> 00:28:54,060
+form a million times. We should maybe make
+these processes a bit smoother for people,
+
+520
+00:28:54,100 --> 00:28:56,880
+'because then they're more likely to, make
+the choices and do the things that are
+
+521
+00:28:56,920 --> 00:28:58,160
+better for them.
+
+522
+00:28:58,200 --> 00:29:01,760
+Acadia: What's the one thing you wish
+every student understood about how their
+
+523
+00:29:01,800 --> 00:29:05,645
+decisions are being framed
+before they even realize it?
+
+524
+00:29:05,880 --> 00:29:11,120
+Dr. Bhanot: So, I think the way you put
+it is in and of itself a crucial lesson,
+
+525
+00:29:11,160 --> 00:29:16,320
+right? The notion that you aren't making
+decisions entirely based on your own
+
+526
+00:29:16,360 --> 00:29:19,360
+preferences is a really
+valuable lesson to have, right?
+
+527
+00:29:19,400 --> 00:29:22,480
+So realizing the forces
+that shape your behavior.
+
+528
+00:29:22,520 --> 00:29:24,640
+We talked about some, right?
+
+529
+00:29:24,680 --> 00:29:28,480
+Social pressure, parental pressure,
+peer pressure, right?
+
+530
+00:29:28,520 --> 00:29:33,680
+Those are important areas where you aren't
+making a choice, entirely of your own,
+
+531
+00:29:33,720 --> 00:29:37,920
+right? You're making a choice, affected
+by other people in your environment.
+
+532
+00:29:37,960 --> 00:29:41,520
+And I think that alone is a
+lesson is really powerful, right?
+
+533
+00:29:41,560 --> 00:29:44,720
+And then, also it's
+difficult to optimize, right?
+
+534
+00:29:44,760 --> 00:29:48,000
+So, I think a lot of young people these
+days really have this sort of optimizer
+
+535
+00:29:48,040 --> 00:29:51,760
+mentality. They're trying to, get the
+maximum out of all the resources that they
+
+536
+00:29:51,800 --> 00:29:54,380
+have available to them.
+And that's nice, right?
+
+537
+00:29:54,420 --> 00:29:56,240
+It can seem like a good
+way to live your life.
+
+538
+00:29:56,280 --> 00:29:59,920
+Like, let's be as efficient and maximally,
+enjoy life as much as we can.
+
+539
+00:29:59,960 --> 00:30:02,320
+But it can also be
+paralyzing in a sense, right?
+
+540
+00:30:02,360 --> 00:30:05,360
+So there's this interesting research that,
+that shows that some of the happiest
+
+541
+00:30:05,400 --> 00:30:06,880
+people aren't people that are optimizers.
+
+542
+00:30:06,920 --> 00:30:10,720
+They're called satisficers. They're people
+who choose things that are satisfactory,
+
+543
+00:30:10,760 --> 00:30:12,640
+right? They're like,
+"What college should I go to?
+
+544
+00:30:12,680 --> 00:30:14,600
+I don't know." How can
+you possibly optimize?
+
+545
+00:30:14,640 --> 00:30:17,200
+I think of that decision
+of picking between, what,
+
+546
+00:30:17,240 --> 00:30:21,120
+hundreds of colleges around the world,
+and you have to apply to, ten,
+
+547
+00:30:21,160 --> 00:30:24,720
+and then you have to hopefully
+get into at least one and go.
+
+548
+00:30:24,760 --> 00:30:27,120
+What are the odds that you're going
+to go to the optimal school for you?
+
+549
+00:30:27,160 --> 00:30:29,200
+I mean, it's impossible to even
+know what that's going to be.
+
+550
+00:30:29,240 --> 00:30:31,200
+Your interests are just forming now.
+
+551
+00:30:31,240 --> 00:30:34,880
+A lot of times you apply to schools that
+you haven't even visited yet, right?
+
+552
+00:30:34,920 --> 00:30:37,600
+Let alone seen,
+even maybe even online, right?
+
+553
+00:30:37,640 --> 00:30:40,960
+You just apply to them because they're
+famous, and then you hope that you'll get
+
+554
+00:30:41,000 --> 00:30:43,040
+into one that you'd be happy to go to.
+
+555
+00:30:43,080 --> 00:30:45,920
+It's not a decision that can
+really be optimized, right?
+
+556
+00:30:45,960 --> 00:30:49,040
+But if you just take the view of "I'm
+going to apply to a bunch of schools and
+
+557
+00:30:49,080 --> 00:30:51,920
+all of which that I think
+are satisfactory choices,
+
+558
+00:30:51,960 --> 00:30:53,840
+and wherever I get in is where I get in.
+
+559
+00:30:53,880 --> 00:30:58,240
+I mean, no big deal," you tend to be much
+happier if you just have that view of,
+
+560
+00:30:58,280 --> 00:30:59,680
+"I'm not trying to pick the best.
+
+561
+00:30:59,720 --> 00:31:02,960
+I'm just trying to pick something
+that's fine," and so I think,
+
+562
+00:31:03,000 --> 00:31:07,020
+taking that view for anybody making
+decisions I think can be really valuable,
+
+563
+00:31:07,060 --> 00:31:09,040
+'because it frees you up.
+The stress is off.
+
+564
+00:31:09,080 --> 00:31:10,720
+You don't have to pick the best choice.
+
+565
+00:31:10,760 --> 00:31:13,440
+You just have to make a reasonable
+choice and kind of move on from there.
+
+566
+00:31:13,480 --> 00:31:16,240
+Those would be a couple of examples,
+right, of ways in which your choices
+
+567
+00:31:16,280 --> 00:31:20,480
+aren't your own, and just knowing that can
+help you be a little more satisfied with
+
+568
+00:31:20,520 --> 00:31:22,935
+the choices that you ultimately make.
+
+569
+00:31:24,440 --> 00:31:28,560
+Acadia: How do you predict AI will change
+what these careers look like over the next
+
+570
+00:31:28,600 --> 00:31:33,840
+ten to twenty years? And what happens
+when AI starts nudging people better than
+
+571
+00:31:33,880 --> 00:31:36,640
+humans can? Yeah.
+
+572
+00:31:36,680 --> 00:31:38,480
+Dr. Bhanot: So it's hard
+to know where AI is going.
+
+573
+00:31:38,520 --> 00:31:41,760
+I spend a lot of my time thinking or
+worrying about thinking about or worrying
+
+574
+00:31:41,800 --> 00:31:46,320
+about that. The more I, see how
+the tools play out in practice,
+
+575
+00:31:46,360 --> 00:31:50,065
+the more I get concerned,
+especially about younger people,
+
+576
+00:31:50,680 --> 00:31:53,380
+who can almost be bypassed, right?
+
+577
+00:31:53,420 --> 00:31:57,680
+'Because a lot of the skills that can
+replace first are the kind of skills you
+
+578
+00:31:57,720 --> 00:32:00,480
+would hire an entry-level
+young person to do.
+
+579
+00:32:00,520 --> 00:32:03,760
+And increasingly it's creeping
+up the skills ladder as well.
+
+580
+00:32:03,800 --> 00:32:07,840
+So I think nobody's really potentially
+immune, except maybe the plumbers and
+
+581
+00:32:07,880 --> 00:32:12,000
+things like that. But, so I, like I do
+think it will reshape even if it doesn't
+
+582
+00:32:12,040 --> 00:32:17,040
+What I would say is most people are
+familiar with an AI, set of tools that is,
+
+583
+00:32:17,080 --> 00:32:20,640
+like the chat, making pictures and
+videos and things like that, right?
+
+584
+00:32:20,680 --> 00:32:23,840
+That's especially what the data shows
+mostly what's happening in Western
+
+585
+00:32:23,880 --> 00:32:26,880
+countries in particular. They're more
+disproportionately using it for almost
+
+586
+00:32:26,920 --> 00:32:31,360
+things like that, or planning a meal and,
+making a recipe at home or something like
+
+587
+00:32:31,400 --> 00:32:36,560
+that. But myself having used it more for
+work purposes and the kind of tools that
+
+588
+00:32:36,600 --> 00:32:40,960
+economists use for data science, et
+cetera, I'm seeing the sort of the ways at
+
+589
+00:32:41,000 --> 00:32:45,760
+which it can replace like pretty
+high-level coding essentially, for,
+
+590
+00:32:45,800 --> 00:32:48,480
+data analysis. And that is
+more where I think, "Oh,
+
+591
+00:32:48,520 --> 00:32:53,040
+This actually will impact even if it
+doesn't develop any more than it already
+
+592
+00:32:53,080 --> 00:32:55,760
+has." I can already see this
+is going to impact society,
+
+593
+00:32:55,800 --> 00:33:00,000
+and jobs and what people do and
+don't do, beyond the entry level.
+
+594
+00:33:00,040 --> 00:33:03,280
+Not maybe in every industry, it's not
+going to like necessarily replace all of
+
+595
+00:33:03,320 --> 00:33:07,440
+our jobs, but it will reshuffle where
+firms will allocate their money, right?
+
+596
+00:33:07,480 --> 00:33:09,840
+So you think about firms as optimizers.
+
+597
+00:33:09,880 --> 00:33:14,080
+They pick between the inputs that are
+providing the most bang for their buck,
+
+598
+00:33:14,120 --> 00:33:19,600
+so to speak, and AI is not expensive,
+and it can do the same job as a handful of
+
+599
+00:33:19,640 --> 00:33:22,640
+workers on some basic data analysis tools.
+
+600
+00:33:22,680 --> 00:33:26,960
+Of course, they're going to use an AI tool
+for $5,000 instead of hiring five people
+
+601
+00:33:27,000 --> 00:33:32,080
+for, half a million.
+So that I think is inevitable.
+
+602
+00:33:32,120 --> 00:33:34,960
+Those jobs are going to reshape, and I
+think young people really want to think
+
+603
+00:33:35,000 --> 00:33:38,240
+about being as adaptable as they
+can to the circumstance, right?
+
+604
+00:33:38,280 --> 00:33:40,880
+Rather than think about
+it in a dread kind of way,
+
+605
+00:33:40,920 --> 00:33:43,360
+think about it as like you
+want to build various skills,
+
+606
+00:33:43,400 --> 00:33:45,840
+and just adapt to like
+back to my surfing analogy.
+
+607
+00:33:45,880 --> 00:33:49,920
+Like you want to just get through, and
+adapt to the what nature's going to throw
+
+608
+00:33:49,960 --> 00:33:53,680
+at you. And I almost view now AI
+development as something that's happening
+
+609
+00:33:53,720 --> 00:33:55,760
+to us all, whether we like it or not.
+
+610
+00:33:55,800 --> 00:33:57,680
+And we have to be able to adapt to that.
+
+611
+00:33:57,720 --> 00:34:02,160
+So that's my general perspective
+on maybe on AI at a high level.
+
+612
+00:34:02,200 --> 00:34:06,720
+Acadia: What do most students get wrong
+about behavioral economics as a career?
+
+613
+00:34:06,760 --> 00:34:10,055
+What surprises people once
+they're doing this work?
+
+614
+00:34:10,200 --> 00:34:12,060
+Dr. Bhanot: Yeah, I think,
+
+615
+00:34:13,800 --> 00:34:17,840
+Probably the main thing I would say
+this maybe it's true with any career,
+
+616
+00:34:17,880 --> 00:34:22,160
+any econ-related career is, people have
+this view of what it's going to be like,
+
+617
+00:34:22,200 --> 00:34:26,000
+which is not necessarily the same I mean,
+what you learn in class and what you
+
+618
+00:34:26,040 --> 00:34:27,840
+actually do in practice
+are very different, right?
+
+619
+00:34:27,880 --> 00:34:31,680
+So if you're thinking about it
+from like a research perspective,
+
+620
+00:34:31,720 --> 00:34:36,240
+a lot of the times what researchers do
+or even applied behavioral scientists do,
+
+621
+00:34:36,280 --> 00:34:38,400
+it's not always exciting, right?
+
+622
+00:34:38,440 --> 00:34:39,840
+You see the TED Talk or whatever.
+
+623
+00:34:39,880 --> 00:34:42,880
+Same thing with, if you think about a
+different career like architecture or
+
+624
+00:34:42,920 --> 00:34:47,440
+something, you see the great unveiling of
+this piece of, architecture and it's "Oh,
+
+625
+00:34:47,480 --> 00:34:49,680
+it's amazing and this have
+been so cool to work on."
+
+626
+00:34:49,720 --> 00:34:54,080
+But probably a lot of those meetings were
+about like which nails to use and what
+
+627
+00:34:54,120 --> 00:34:56,400
+material should be drilled in here, right?
+
+628
+00:34:56,440 --> 00:34:59,120
+So that's actually boring at times, right?
+
+629
+00:34:59,160 --> 00:35:02,900
+It's just like the nitty-gritty
+parts are kind of boring.
+
+630
+00:35:02,940 --> 00:35:04,400
+So, the same thing with research.
+
+631
+00:35:04,440 --> 00:35:07,280
+You think, "Oh, We're going to produce
+this cool study where we, you know,
+
+632
+00:35:07,320 --> 00:35:10,480
+it's in Kenya and we're doing this great
+like data collection and whatever."
+
+633
+00:35:10,520 --> 00:35:12,640
+But the vast majority of time
+you're working on the project,
+
+634
+00:35:12,680 --> 00:35:16,720
+it's you've got a data set open,
+you're running some analysis,
+
+635
+00:35:16,760 --> 00:35:18,480
+you're trying to make
+the table look right.
+
+636
+00:35:18,520 --> 00:35:22,320
+It's a lot more, it's a lot more
+of that kind of work, right?
+
+637
+00:35:22,360 --> 00:35:28,160
+Rather than, the sort of exciting
+constant like, tons of energy, positive,
+
+638
+00:35:28,200 --> 00:35:29,840
+super fun all the time, right?
+
+639
+00:35:29,880 --> 00:35:34,320
+So I would say most people I think
+underappreciate the sort of monotony,
+
+640
+00:35:34,360 --> 00:35:36,400
+of a lot of research work, right?
+
+641
+00:35:36,440 --> 00:35:39,120
+And that's probably, again,
+I think it's true of any industry.
+
+642
+00:35:39,160 --> 00:35:42,080
+The vast majority of what you're
+doing is not that exciting,
+
+643
+00:35:42,120 --> 00:35:44,560
+but then the exciting
+moments can be really great.
+
+644
+00:35:44,600 --> 00:35:47,680
+So I think people do that for behavioral
+econ because it's so kind of cool.
+
+645
+00:35:47,720 --> 00:35:51,440
+All the studies are kind of cool
+and interesting and funny sometimes.
+
+646
+00:35:51,480 --> 00:35:56,160
+But the work itself is a bit more, you
+learn a technical set of skills and you
+
+647
+00:35:56,200 --> 00:36:01,120
+apply those over and, you spend a lot of
+your time doing these kind of tedious but
+
+648
+00:36:01,160 --> 00:36:04,240
+important tasks and
+just to get that payoff.
+
+649
+00:36:04,280 --> 00:36:06,720
+But the payoff is relatively short-lived.
+
+650
+00:36:06,760 --> 00:36:09,840
+The fun is finding joy in
+some of that tedious work,
+
+651
+00:36:09,880 --> 00:36:13,585
+that you need to build and you have to
+go through to get to the final output.
+
+652
+00:36:14,280 --> 00:36:18,080
+Acadia: For a student who thinks this work
+sounds like exactly what they want to do,
+
+653
+00:36:18,120 --> 00:36:22,925
+what's one concrete thing they can do in
+the next year to start moving towards it?
+
+654
+00:36:23,080 --> 00:36:23,440
+Yeah.
+
+655
+00:36:23,480 --> 00:36:26,800
+Dr. Bhanot: So, the great thing, that
+you do have around you is not just AI,
+
+656
+00:36:26,840 --> 00:36:28,560
+but the internet in general, right?
+
+657
+00:36:28,600 --> 00:36:33,760
+So you can learn a lot, online about a lot
+of stuff without really needing a teacher,
+
+658
+00:36:33,800 --> 00:36:36,800
+right? One thing that, you know,
+I think intimidates a lot of,
+
+659
+00:36:36,840 --> 00:36:39,520
+folks who are just starting out is,
+there's all these papers,
+
+660
+00:36:39,560 --> 00:36:42,000
+and I don't have any of the
+technical skills to, like,
+
+661
+00:36:42,040 --> 00:36:44,080
+actually read a lot of these papers.
+
+662
+00:36:44,120 --> 00:36:48,240
+But the truth is, certainly in
+behavioral econ and behavioral science,
+
+663
+00:36:48,280 --> 00:36:50,720
+a lot of the papers are
+pretty easy to understand,
+
+664
+00:36:50,760 --> 00:36:55,040
+and you probably can mostly just read
+the abstract of the paper and get a,
+
+665
+00:36:55,080 --> 00:36:57,280
+decent understanding of what's
+in the paper itself, right?
+
+666
+00:36:57,320 --> 00:36:59,920
+Now, there's of course AI
+tools that will help you, like,
+
+667
+00:36:59,960 --> 00:37:03,360
+process lots of different papers that
+interest you and kind of understand them
+
+668
+00:37:03,400 --> 00:37:06,960
+much more intuitively. So I would say
+the first thing I would do if I was a,
+
+669
+00:37:07,000 --> 00:37:11,360
+young person who was interested in this
+or wanted to do this is start looking at
+
+670
+00:37:11,400 --> 00:37:16,240
+papers, like looking at the abstracts of
+papers that seem cool in the top journals.
+
+671
+00:37:16,280 --> 00:37:20,160
+It might sound boring, but, any abstract
+that you read the first sentence or two
+
+672
+00:37:20,200 --> 00:37:22,320
+and you think, "Eh, I don't
+know where this is about," like,
+
+673
+00:37:22,360 --> 00:37:24,160
+just move to the next one, you know?
+
+674
+00:37:24,200 --> 00:37:27,360
+It's pretty easy to read a bunch of
+abstracts and find what grabs you, right?
+
+675
+00:37:27,400 --> 00:37:31,760
+Within five minutes. So I think anybody
+listening here could go to the American
+
+676
+00:37:31,800 --> 00:37:38,080
+Economic Review For the last two
+years of issues, read every abstract.
+
+677
+00:37:38,120 --> 00:37:42,960
+It'll probably take you 20 minutes, and
+I'm sure that several of them will jump
+
+678
+00:37:43,000 --> 00:37:45,120
+out to you as like, "Ooh,
+that's kind of cool.
+
+679
+00:37:45,160 --> 00:37:48,400
+I want to read that more." So I would
+encourage anyone in the audience to do
+
+680
+00:37:48,440 --> 00:37:51,840
+that, and you'll probably find quite a
+few papers that grab you as exciting.
+
+681
+00:37:51,880 --> 00:37:54,480
+I would also recommend to people the,
+There's a journal called the Journal of
+
+682
+00:37:54,520 --> 00:37:58,560
+Economic Perspectives, which has a lot
+of different articles about different
+
+683
+00:37:58,600 --> 00:38:01,440
+economics topics, and it's
+not I wouldn't say it's,
+
+684
+00:38:01,480 --> 00:38:04,640
+at the level of a 12-year-old
+or anything like that,
+
+685
+00:38:04,680 --> 00:38:08,880
+but it's a more it's kind of more
+written for a general audience, right?
+
+686
+00:38:08,920 --> 00:38:11,760
+So it's not just written
+for people with an econ PhD.
+
+687
+00:38:11,800 --> 00:38:16,240
+So a lot of their articles in there are,
+accessible, I think, for a younger person.
+
+688
+00:38:16,280 --> 00:38:19,360
+I think like a first-year college student
+or something would be very comfortable,
+
+689
+00:38:19,400 --> 00:38:21,040
+I think, reading a lot of those articles.
+
+690
+00:38:21,080 --> 00:38:24,480
+It might get a little more complex
+than you're used to, but that's okay.
+
+691
+00:38:24,520 --> 00:38:26,960
+So I, point people to the Journal
+of Economic Perspectives a lot.
+
+692
+00:38:27,000 --> 00:38:30,560
+And it can be any issue in the last
+20 years because it'll have issues on
+
+693
+00:38:30,600 --> 00:38:32,560
+different policy topics and
+things that interest you.
+
+694
+00:38:32,600 --> 00:38:35,200
+So if you're interested in AI, for
+example, like there'll be a recent issue
+
+695
+00:38:35,240 --> 00:38:37,600
+on that. If you're interested in housing,
+there'll be an issue on that.
+
+696
+00:38:37,640 --> 00:38:40,080
+If you're interested in conflict,
+there might be an issue on that.
+
+697
+00:38:40,120 --> 00:38:45,120
+And it'll have these kind of more easily
+digestible articles that kind of summarize
+
+698
+00:38:45,160 --> 00:38:50,080
+the research in economics to date on that
+topic, which I think is a nice place to
+
+699
+00:38:50,120 --> 00:38:54,000
+start, without feeling like overwhelmed
+by all the math or, you know,
+
+700
+00:38:54,040 --> 00:38:58,140
+the data analysis stuff. But you can
+kind of just focus on the core ideas.
+
+701
+00:38:58,680 --> 00:39:03,120
+Acadia: What's a skill your career has
+needed that would genuinely surprise most
+
+702
+00:39:03,160 --> 00:39:04,080
+people?
+
+703
+00:39:04,120 --> 00:39:08,320
+Dr. Bhanot: Yeah, I, honestly,
+I'm not saying I'm charming, but,
+
+704
+00:39:08,360 --> 00:39:13,040
+definitely charm is, like, something
+that you have to cultivate, right?
+
+705
+00:39:13,080 --> 00:39:17,120
+You're on the phone with someone, they're
+nervous about doing some project because
+
+706
+00:39:17,160 --> 00:39:20,240
+they're worried about the data or
+whatever, and you have to have some degree
+
+707
+00:39:20,280 --> 00:39:23,680
+of ability to see where they're
+coming from, talk them through it,
+
+708
+00:39:23,720 --> 00:39:27,040
+make them feel comfortable,
+with a given decision.
+
+709
+00:39:27,080 --> 00:39:30,720
+And a lot of that does come down to,
+I mean, partly it's confidence and
+
+710
+00:39:30,760 --> 00:39:33,360
+competence, but it's also just,
+being a human being.
+
+711
+00:39:33,400 --> 00:39:37,200
+I'm charm, I'm saying in a very, general
+I'm using it in a very general sense.
+
+712
+00:39:37,240 --> 00:39:40,080
+It's really just being able to see, like,
+"Oh, I hear where you're coming from," I
+
+713
+00:39:40,120 --> 00:39:43,200
+relate to that," instead of kind
+of this top-down "I'm the expert.
+
+714
+00:39:43,240 --> 00:39:46,000
+You What do you know?" I
+found it really important,
+
+715
+00:39:46,040 --> 00:39:49,760
+especially with a lot of these field
+studies, it's people who are responsible
+
+716
+00:39:49,800 --> 00:39:54,480
+for some pro government program or
+something, and really feel responsible to
+
+717
+00:39:54,520 --> 00:39:58,240
+make sure that it's safe for the
+people who use the program, right?
+
+718
+00:39:58,280 --> 00:40:03,840
+So, I try to be really, maybe,
+I don't know if humble is the right word,
+
+719
+00:40:03,880 --> 00:40:08,560
+but I'm I don't know better than somebody
+whose career it is to administer some
+
+720
+00:40:08,600 --> 00:40:12,480
+program, right? I can come along and say,
+"Your application process is too onerous,
+
+721
+00:40:12,520 --> 00:40:16,400
+and you have too many forms, and we have
+to simplify and streamline and use all the
+
+722
+00:40:16,440 --> 00:40:19,200
+behavioral science tools to nudge
+people to make the right decision."
+
+723
+00:40:19,240 --> 00:40:23,760
+That's fine, but it still doesn't make me
+more I don't know more about this program
+
+724
+00:40:23,800 --> 00:40:26,880
+than the person who's, like,
+the director of the program or whatever.
+
+725
+00:40:26,920 --> 00:40:28,400
+They know more about it than me.
+
+726
+00:40:28,440 --> 00:40:32,160
+I know more about behavior change and so,
+like, we're it's a partnership, right?
+
+727
+00:40:32,200 --> 00:40:36,790
+We're trying to work together to
+solve this problem for this partner.
+
+728
+00:40:37,000 --> 00:40:42,000
+But that requires you to be pretty
+understanding of where they're coming
+
+729
+00:40:42,040 --> 00:40:45,840
+from, right? And so I like I think that
+would be what I would broadly classify as
+
+730
+00:40:45,880 --> 00:40:50,800
+the sort of charm, but humanity of just,
+like, not thinking that you know better.
+
+731
+00:40:50,840 --> 00:40:54,720
+Even in an environment where you
+are really the expert, so to speak,
+
+732
+00:40:54,760 --> 00:40:59,440
+on the topic, you have to be willing to
+learn from other people and sometimes do
+
+733
+00:40:59,480 --> 00:41:03,680
+things that maybe don't make total sense
+to you, but defer to them as the expert.
+
+734
+00:41:03,720 --> 00:41:07,680
+And I think that's a skill that,
+I don't know so many people have.
+
+735
+00:41:07,720 --> 00:41:11,120
+And certainly the more education
+you get, it tends to, like,
+
+736
+00:41:11,160 --> 00:41:14,880
+actually reduce people's strength of that
+skill, 'because they're just like, "Well,
+
+737
+00:41:14,920 --> 00:41:18,080
+I'm really smart, so And I
+have a PhD, so like, of course,
+
+738
+00:41:18,120 --> 00:41:19,600
+I know better than other people."
+
+739
+00:41:19,640 --> 00:41:22,720
+I think you actually have to kind of go
+the other way at some point and say Maybe
+
+740
+00:41:22,760 --> 00:41:24,320
+I actually don't know
+what I'm talking about.
+
+741
+00:41:24,360 --> 00:41:27,280
+Let me learn from this other person,
+in a practical setting."
+
+742
+00:41:27,320 --> 00:41:31,040
+And you often learn more than,
+you realize you might.
+
+743
+00:41:31,080 --> 00:41:35,565
+So I guess that kind of intellectual
+humil-humility, is another way to put it.
+
+744
+00:41:35,720 --> 00:41:39,920
+Acadia: Are there any books or podcasts
+you would suggest to a student who wants
+
+745
+00:41:39,960 --> 00:41:41,840
+to learn more? Yeah.
+
+746
+00:41:41,880 --> 00:41:43,200
+Dr. Bhanot: It's a really great question.
+
+747
+00:41:43,240 --> 00:41:47,760
+There's no perfect answer. In terms of
+podcasts, there's no one specific one that
+
+748
+00:41:47,800 --> 00:41:51,360
+I think is always great, and frankly, most
+of the podcasts I listen to are not really
+
+749
+00:41:51,400 --> 00:41:54,080
+about behavioral econ per se, right?
+
+750
+00:41:54,120 --> 00:41:57,840
+I spend a lot more time listening to
+podcasts about politics and about,
+
+751
+00:41:57,880 --> 00:42:00,560
+social issues and even sports
+and other things, right?
+
+752
+00:42:00,600 --> 00:42:04,560
+So I think that diverse array of
+podcasts can be pretty useful.
+
+753
+00:42:04,600 --> 00:42:08,320
+In terms of books though, again, I could
+tell you lots of books that would feel
+
+754
+00:42:08,360 --> 00:42:11,440
+like eating your vegetables,
+which maybe nobody wants to do.
+
+755
+00:42:11,480 --> 00:42:13,600
+So I would try to have
+some fun with it, right?
+
+756
+00:42:13,640 --> 00:42:15,600
+You should be really,
+especially when you're younger,
+
+757
+00:42:15,640 --> 00:42:17,120
+reading books that you enjoy reading.
+
+758
+00:42:17,160 --> 00:42:21,120
+It's more important to enjoy the actual
+thing you're going through and not feel
+
+759
+00:42:21,160 --> 00:42:24,640
+like it's work. It feels like it's too
+much work, you won't really cultivate that
+
+760
+00:42:24,680 --> 00:42:26,000
+love of reading, so to speak.
+
+761
+00:42:26,040 --> 00:42:29,520
+That said, there are several books that I
+think are actually pretty fun to read that
+
+762
+00:42:29,560 --> 00:42:31,760
+are in this space.
+I'll name a several of them.
+
+763
+00:42:31,800 --> 00:42:36,080
+So one is a book called Scarcity that
+I think is really great, on sort of,
+
+764
+00:42:36,120 --> 00:42:38,960
+the impact of scarcity on our decisions.
+
+765
+00:42:39,320 --> 00:42:43,840
+This is not really an econ book, but this
+book Sapiens by Yuval Noah Harari is an
+
+766
+00:42:43,880 --> 00:42:48,880
+amazingly, interesting book about the
+history of our species and sort of how a
+
+767
+00:42:48,920 --> 00:42:53,120
+lot of our institutions and attitudes
+and views have been shaped over time.
+
+768
+00:42:53,160 --> 00:42:57,655
+So it's a real high level,
+and very popular book.
+
+769
+00:42:57,960 --> 00:43:02,800
+In more a behavioral econ space, I think,
+Misbehaving by Nobel Prize winner Richard
+
+770
+00:43:02,840 --> 00:43:06,080
+Thaler is a really entertaining
+read about his career.
+
+771
+00:43:06,120 --> 00:43:09,200
+It's a bit more personal than some
+of the other books, which I of like.
+
+772
+00:43:09,240 --> 00:43:11,840
+And then one of my favorite
+books is called The Big Short.
+
+773
+00:43:11,880 --> 00:43:15,760
+They also made it into a movie a few years
+ago, that won some Oscars and things,
+
+774
+00:43:15,800 --> 00:43:18,685
+and I think Brad Pitt and
+some other people were in it.
+
+775
+00:43:19,320 --> 00:43:23,520
+So I highly recommend,
+that movie, but also the book,
+
+776
+00:43:23,560 --> 00:43:26,640
+which is really about the financial
+crisis, 2008, and trying to understand
+
+777
+00:43:26,680 --> 00:43:30,480
+what happened there. But Michael
+Lewis is one of my favorite writers.
+
+778
+00:43:30,520 --> 00:43:34,620
+he's an amazingly,
+entertaining person to read.
+
+779
+00:43:34,660 --> 00:43:38,240
+His stuff also always reads like a
+thriller even though it's kind of
+
+780
+00:43:38,280 --> 00:43:41,760
+nonfiction. So yeah, anything
+by Michael Lewis I recommend,
+
+781
+00:43:41,800 --> 00:43:44,720
+but The Big Short is the most directly,
+like, behavioral econ adjacent,
+
+782
+00:43:44,760 --> 00:43:46,000
+I would say, of the options.
+
+783
+00:43:46,040 --> 00:43:48,560
+But really diversify.
+Read all kinds of fun stuff.
+
+784
+00:43:48,600 --> 00:43:49,840
+Listen to all kinds of podcasts.
+
+785
+00:43:49,880 --> 00:43:52,240
+There's no wrong choice,
+especially when you're younger,
+
+786
+00:43:52,280 --> 00:43:55,280
+to cultivate all the different parts of
+your personality so you really understand
+
+787
+00:43:55,320 --> 00:43:59,200
+the human experience rather than feeling
+like I'm always viewing it through an econ
+
+788
+00:43:59,240 --> 00:44:02,880
+lens or a psych lens. It's nice to
+just read some fiction too and really,
+
+789
+00:44:02,920 --> 00:44:06,880
+think about it in a literary way and read
+some philosophy and see what's going on in
+
+790
+00:44:06,920 --> 00:44:10,720
+the world. So current events and things
+like that too I think all feed the mind,
+
+791
+00:44:10,760 --> 00:44:12,960
+in a way that's, is really helpful.
+
+792
+00:44:13,000 --> 00:44:18,795
+Acadia: Dr. Bhanot, thank you so much for
+joining us today on Paths of Curiosity
+
+793
+00:44:19,000 --> 00:44:19,300
+Yeah.
+
+794
+00:44:19,320 --> 00:44:20,160
+Dr. Bhanot: Thank you for having me.
+
+795
+00:44:20,200 --> 00:44:23,760
+It's, great to talk to you and really
+excited to see what comes next for,
+
+796
+00:44:23,800 --> 00:44:25,175
+all your work.
+
+797
+00:44:30,590 --> 00:44:34,060
+Acadia: This has been Paths
+of Curiosity in an AI World,
+
+798
+00:44:34,100 --> 00:44:37,205
+exploring careers through the lens of AI.
+
+799
+00:44:37,400 --> 00:44:40,360
+Until then, stay curious.

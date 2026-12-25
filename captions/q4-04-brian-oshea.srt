@@ -1,0 +1,2196 @@
+1
+00:00:04,320 --> 00:00:09,640
+Acadia: Welcome to Paths of Curiosity in
+an AI World where we explore tomorrow's
+
+2
+00:00:09,680 --> 00:00:12,085
+careers through the lens of AI.
+
+3
+00:00:12,480 --> 00:00:17,160
+No one can watch a single galaxy
+form from start to finish.
+
+4
+00:00:17,200 --> 00:00:23,000
+It takes a billion years. Dr.
+Brian O'Shea watches it happen inside a
+
+5
+00:00:23,040 --> 00:00:27,400
+supercomputer, then compares
+it to what telescopes see.
+
+6
+00:00:27,440 --> 00:00:29,465
+Let's get curious
+
+7
+00:00:35,280 --> 00:00:41,240
+Dr. Brian O'Shea is a professor at
+Michigan State University with a joint
+
+8
+00:00:41,280 --> 00:00:46,040
+appointment in computational mathematics,
+science and engineering,
+
+9
+00:00:46,080 --> 00:00:51,160
+physics and astronomy, and the
+Facility for Rare Isotope Beams.
+
+10
+00:00:51,200 --> 00:00:57,560
+He is a computational astrophysicist who
+uses supercomputers to simulate how stars,
+
+11
+00:00:57,600 --> 00:01:03,720
+galaxies, and galaxy clusters form,
+and he is the co-author of several
+
+12
+00:01:03,760 --> 00:01:09,480
+open source tools used to simulate
+astrophysical environments and plasma
+
+13
+00:01:09,520 --> 00:01:15,160
+physics. He also directs the
+university's Institute for Cyber-Enabled
+
+14
+00:01:15,200 --> 00:01:21,180
+Research. He earned his PhD in physics
+from the University of Illinois in
+
+15
+00:01:21,220 --> 00:01:26,760
+2005, worked as a postdoctoral
+fellow at Los Alamos National
+
+16
+00:01:26,800 --> 00:01:32,975
+Laboratory, and was elected a fellow of
+the American Physical Society in 2016.
+
+17
+00:01:34,320 --> 00:01:38,500
+Dr. O'Shea, thank you so
+much for joining us today.
+
+18
+00:01:38,720 --> 00:01:41,125
+Dr. O'Shea: My pleasure.
+Thanks for having me.
+
+19
+00:01:41,520 --> 00:01:45,000
+Acadia: You build universes
+inside a supercomputer.
+
+20
+00:01:45,040 --> 00:01:50,115
+For someone new to this, what does
+it mean to simulate a universe?
+
+21
+00:01:50,800 --> 00:01:54,360
+Dr. O'Shea: Sure. So when we do
+computational structure formation or
+
+22
+00:01:54,400 --> 00:02:00,680
+computational cosmology, what we're doing
+is we're taking mathematical models of the
+
+23
+00:02:00,720 --> 00:02:05,720
+universe, so how the universe
+evolves on very large scales.
+
+24
+00:02:05,760 --> 00:02:10,280
+And we're, starting from a time
+shortly after the Big Bang,
+
+25
+00:02:10,320 --> 00:02:12,600
+and we're integrating it forward in time.
+
+26
+00:02:12,640 --> 00:02:16,280
+So taking our, you know, sets of
+differential equations and integrating
+
+27
+00:02:16,320 --> 00:02:20,920
+them forward in time, using initial
+conditions that we get from,
+
+28
+00:02:20,960 --> 00:02:24,840
+analytic theory and a lot of
+observations of the universe.
+
+29
+00:02:24,880 --> 00:02:30,200
+And then, simulating how populations
+of galaxies and cosmological structure
+
+30
+00:02:30,240 --> 00:02:35,560
+overall evolve, until, you know, you get
+to, some time in the universe where it's
+
+31
+00:02:35,600 --> 00:02:38,500
+observable from, Earth.
+
+32
+00:02:39,040 --> 00:02:41,240
+Acadia: And I can't
+wait to dive into that.
+
+33
+00:02:41,280 --> 00:02:46,175
+But first, how would you describe what
+you do today to your student self?
+
+34
+00:02:46,560 --> 00:02:51,880
+Dr. O'Shea: Oh, sure. So the,
+on the research side, I would say that,
+
+35
+00:02:51,920 --> 00:02:57,960
+I'm using supercomputers and all of
+the math that I learned as a student
+
+36
+00:02:58,000 --> 00:03:01,480
+to, understand how the world
+works, and in particular,
+
+37
+00:03:01,520 --> 00:03:07,635
+understand how fluids and plasmas behave
+and how that impacts the universe.
+
+38
+00:03:08,240 --> 00:03:12,600
+Acadia: Could you walk us through your
+path and how an engineering physics degree
+
+39
+00:03:12,640 --> 00:03:16,280
+led you to building
+universes inside a computer?
+
+40
+00:03:16,320 --> 00:03:23,040
+Dr. O'Shea: Sure. So I actually, I started
+college as an electrical engineer and I,
+
+41
+00:03:23,200 --> 00:03:29,080
+really enjoyed that, but I happened to
+take a physics class with a professor at
+
+42
+00:03:29,120 --> 00:03:32,760
+the University of Illinois where I
+was an undergraduate, that I really,
+
+43
+00:03:32,800 --> 00:03:37,320
+really loved. And so, his name was Mats
+Selen, and he was incredibly inspiring.
+
+44
+00:03:37,360 --> 00:03:41,560
+And so I moved from electrical
+engineering into engineering physics,
+
+45
+00:03:41,600 --> 00:03:45,240
+which is sort of an electrical eng like
+halfway between an electrical engineering
+
+46
+00:03:45,280 --> 00:03:47,240
+degree and a physics degree.
+
+47
+00:03:47,280 --> 00:03:52,360
+While I was an undergraduate,
+I got involved in a research experience,
+
+48
+00:03:52,400 --> 00:03:55,720
+at the National Center for
+Supercomputing Applications,
+
+49
+00:03:55,760 --> 00:03:59,560
+which is a big supercomputing center
+at the University of Illinois.
+
+50
+00:03:59,600 --> 00:04:04,680
+And it just I had taken some programming
+classes and went to a talk where there was
+
+51
+00:04:04,720 --> 00:04:07,400
+a professor that was doing something
+that I thought was really neat.
+
+52
+00:04:07,440 --> 00:04:10,760
+So after that class,
+or after the talk, I'm sorry,
+
+53
+00:04:10,800 --> 00:04:13,240
+I just like went and talked
+to that professor and said,
+
+54
+00:04:13,280 --> 00:04:16,120
+"I'd be happy to work for you,
+happy to do it for free."
+
+55
+00:04:16,160 --> 00:04:19,720
+And then I ended up,
+doing research with that professor,
+
+56
+00:04:19,760 --> 00:04:24,360
+for a couple years as an
+undergraduate and that was like,
+
+57
+00:04:24,400 --> 00:04:26,600
+it was just the coolest
+thing I had ever done.
+
+58
+00:04:26,640 --> 00:04:30,760
+I was simulating how galaxies and
+how the cosmic web worked and I just,
+
+59
+00:04:30,800 --> 00:04:31,800
+I thought it was really fun.
+
+60
+00:04:31,840 --> 00:04:36,040
+And so that But you know, the math and
+physics that I was learning in engineering
+
+61
+00:04:36,080 --> 00:04:37,800
+physics prepared me really well for that.
+
+62
+00:04:37,840 --> 00:04:41,640
+Acadia: And the programming So
+when you simulate these models,
+
+63
+00:04:41,680 --> 00:04:45,080
+no computer can track
+every star in the universe.
+
+64
+00:04:45,120 --> 00:04:48,350
+How do you decide what to include?
+
+65
+00:04:48,400 --> 00:04:53,805
+Dr. O'Shea: Sure. So, you know, so when
+you simulate any physical phenomenon,
+
+66
+00:04:54,560 --> 00:04:58,920
+it's almost always impossible to include
+absolutely everything that you need.
+
+67
+00:04:58,960 --> 00:05:03,080
+And so Or if you were going to do
+it down to, like, the atomic level,
+
+68
+00:05:03,120 --> 00:05:08,040
+it's virtually impossible. And I mean,
+galaxies and the universe are enormous,
+
+69
+00:05:08,080 --> 00:05:10,040
+and so you definitely can't do that.
+
+70
+00:05:10,080 --> 00:05:16,440
+And so, what you have to do is
+figure out what physics is important
+
+71
+00:05:16,480 --> 00:05:20,840
+and what you can either
+ignore or approximate.
+
+72
+00:05:20,880 --> 00:05:24,120
+And so in the simulations that
+we do, we know that, you know,
+
+73
+00:05:24,160 --> 00:05:27,800
+the universe is expanding. We know what
+the initial conditions look like from the
+
+74
+00:05:27,840 --> 00:05:30,280
+Big Bang based on a ton of observations.
+
+75
+00:05:30,320 --> 00:05:35,800
+And so we have the mathematics that
+describes, how matter behaves in an
+
+76
+00:05:35,840 --> 00:05:40,600
+expanding universe that we solve, and that
+includes the properties of dark matter.
+
+77
+00:05:40,640 --> 00:05:44,040
+And we don't know what dark matter is,
+but we know how it evolves.
+
+78
+00:05:44,080 --> 00:05:48,280
+And so then we have to study how
+the baryons in the universe behave.
+
+79
+00:05:48,320 --> 00:05:53,400
+And so those are the all the stuff that's
+on the periodic table, so hydrogen on up.
+
+80
+00:05:53,440 --> 00:05:55,640
+And so you treat that as a fluid.
+
+81
+00:05:55,680 --> 00:06:00,200
+So you use actually, the same equations
+that you would use to model, like,
+
+82
+00:06:00,240 --> 00:06:06,200
+coffee in a cup or the, you know, the
+water in the ocean, to model that, though,
+
+83
+00:06:06,240 --> 00:06:11,720
+in an expanding universe. And then,
+some additional physics or some additional
+
+84
+00:06:11,760 --> 00:06:14,840
+physics because really what you're
+doing is you're modeling a plasma,
+
+85
+00:06:14,880 --> 00:06:19,400
+so you have to include radiation, you
+know, how radiation behaves and magnetic
+
+86
+00:06:19,440 --> 00:06:21,320
+fields and things like that.
+
+87
+00:06:21,360 --> 00:06:27,080
+But then when it gets to smaller scale
+things like molecular clouds and stars,
+
+88
+00:06:27,120 --> 00:06:32,500
+you have to make a, you know, you have
+to approximate those at some level.
+
+89
+00:06:33,360 --> 00:06:38,490
+Acadia: How do you check that a
+simulated universe matches the real one?
+
+90
+00:06:38,640 --> 00:06:41,240
+Dr. O'Shea: Ah, that's a great question.
+
+91
+00:06:41,280 --> 00:06:44,885
+So we have tons of wonderful
+observations that we can compare to.
+
+92
+00:06:45,120 --> 00:06:51,560
+When, I think about telescopes,
+there are, a lot of different observations
+
+93
+00:06:51,600 --> 00:06:54,600
+that come from telescopes like
+the Hubble Space Telescope,
+
+94
+00:06:54,640 --> 00:07:00,520
+the James Webb Space Telescope, and then,
+a lot of ground-based telescopes that look
+
+95
+00:07:00,560 --> 00:07:05,640
+in, optical wavelengths, so what
+our eyes see, infrared wavelengths,
+
+96
+00:07:05,680 --> 00:07:11,640
+at radio wavelengths. And so
+what you're doing is comparing to
+
+97
+00:07:11,680 --> 00:07:14,760
+observations from all these
+different kinds of telescopes.
+
+98
+00:07:14,800 --> 00:07:20,360
+And in some of those observations, you're
+using one or more telescopes to look at
+
+99
+00:07:20,400 --> 00:07:23,800
+specific galaxies in tremendous detail.
+
+100
+00:07:23,840 --> 00:07:27,720
+And so when I'm comparing
+simulated galaxies to, you know,
+
+101
+00:07:27,760 --> 00:07:32,600
+sort of very well-resolved galaxies,
+very well-observed galaxies,
+
+102
+00:07:32,640 --> 00:07:37,320
+what I'm trying to do is match sort of all
+of the properties simultaneously for one
+
+103
+00:07:37,360 --> 00:07:41,320
+galaxy, and that could be things
+like the stellar populations,
+
+104
+00:07:41,360 --> 00:07:45,720
+the interstellar medium, the kind of,
+the technical term is morphology,
+
+105
+00:07:45,760 --> 00:07:49,560
+but essentially, like, how the galaxies
+look when you look at them in a particular
+
+106
+00:07:49,600 --> 00:07:52,175
+wavelength, things like that.
+
+107
+00:07:52,320 --> 00:07:58,600
+But it's much more useful in many ways to
+look at populations of galaxies because,
+
+108
+00:07:58,640 --> 00:08:05,080
+the population is capturing what
+galaxies look like as a whole because any
+
+109
+00:08:05,120 --> 00:08:10,200
+one galaxy from the Big Bang to
+the present day has grown by,
+
+110
+00:08:10,240 --> 00:08:12,280
+what's called hierarchical
+structure formation.
+
+111
+00:08:12,320 --> 00:08:17,160
+So little galaxies form first, they merge
+into bigger galaxies, and those merge,
+
+112
+00:08:17,200 --> 00:08:22,120
+and they grow, and then you end up with
+galaxies like the Milky Way and all of the
+
+113
+00:08:22,160 --> 00:08:23,960
+satellite galaxies around it.
+
+114
+00:08:24,000 --> 00:08:30,120
+And so the sort of most, statistically
+useful thing to do is find lots of
+
+115
+00:08:30,160 --> 00:08:35,640
+galaxies, where you have sampled them
+in some way that you can understand in a
+
+116
+00:08:35,680 --> 00:08:39,400
+statistical sense, and then
+compare that to simulations.
+
+117
+00:08:39,440 --> 00:08:45,305
+Because it's relatively easy to
+match the behavior of one galaxy,
+
+118
+00:08:45,440 --> 00:08:50,920
+but matching a simulation of a population
+of galaxies to observations of a
+
+119
+00:08:50,960 --> 00:08:55,160
+population of galaxies,
+is a much more challenging thing,
+
+120
+00:08:55,200 --> 00:08:58,600
+and so it gives you a lot more confidence
+that you're doing things correctly if you
+
+121
+00:08:58,640 --> 00:09:01,000
+do, if you manage to do that.
+
+122
+00:09:01,040 --> 00:09:06,360
+Acadia: How did Enzo, your simulation
+program, become something scientists
+
+123
+00:09:06,400 --> 00:09:08,490
+around the world use?
+
+124
+00:09:09,360 --> 00:09:15,720
+Dr. O'Shea: Sure. So Enzo is a code that,
+I wrote as part of my research group
+
+125
+00:09:15,760 --> 00:09:17,640
+when I was a graduate student.
+
+126
+00:09:17,680 --> 00:09:21,640
+A whole bunch of people contributed to it,
+so I can't take credit for it.
+
+127
+00:09:21,680 --> 00:09:24,520
+The primary author was some
+someone named Greg Bryan,
+
+128
+00:09:24,560 --> 00:09:27,480
+who is now a professor
+at Columbia University.
+
+129
+00:09:27,520 --> 00:09:31,960
+But what we did was, we released
+it as open source software.
+
+130
+00:09:32,000 --> 00:09:36,120
+And, you know, when it comes to
+cosmology and structure formation,
+
+131
+00:09:36,160 --> 00:09:41,960
+so galaxy formation, it's not the
+kind of software where people are
+
+132
+00:09:42,000 --> 00:09:46,280
+necessarily interested in paying for it,
+because people are, you know,
+
+133
+00:09:46,320 --> 00:09:48,760
+professors or graduate students
+and funded by, you know,
+
+134
+00:09:48,800 --> 00:09:51,240
+funded by their universities
+and by research grants.
+
+135
+00:09:51,280 --> 00:09:57,720
+And, we believe that when you
+produce software and make it open
+
+136
+00:09:57,760 --> 00:10:04,040
+source, the benefit of it is that people
+can look at what you did and understand it
+
+137
+00:10:04,080 --> 00:10:07,800
+and be able to replicate the results
+that you've made in the past.
+
+138
+00:10:07,840 --> 00:10:13,000
+And so that, improves sort of
+confidence in science that you've done.
+
+139
+00:10:13,040 --> 00:10:18,840
+And then they can also make their own
+modifications to your software to improve
+
+140
+00:10:18,880 --> 00:10:21,800
+it so that they can do
+the things that they want.
+
+141
+00:10:21,840 --> 00:10:27,960
+And so in terms of giving it away, to
+people to use, partially it was because,
+
+142
+00:10:28,000 --> 00:10:30,520
+you know, it takes a lot of
+time to write these things,
+
+143
+00:10:30,560 --> 00:10:35,640
+and it's a very difficult process to
+write this kind of scientific software and
+
+144
+00:10:35,680 --> 00:10:38,280
+validate it to make sure
+it's behaving correctly.
+
+145
+00:10:38,320 --> 00:10:42,680
+And so, you know, we wanted to give it to
+the community so that other people didn't
+
+146
+00:10:42,720 --> 00:10:47,320
+have to also go through this,
+like, very labor-intensive process.
+
+147
+00:10:47,360 --> 00:10:51,800
+But we also wanted to do it, so that
+people would have confidence in the
+
+148
+00:10:51,840 --> 00:10:53,800
+scientific results that we produced.
+
+149
+00:10:53,840 --> 00:11:00,280
+And, in astrophysics, a lot of
+people release their software as open
+
+150
+00:11:00,320 --> 00:11:04,280
+source software and hope that it turns
+into, like, a community resource.
+
+151
+00:11:04,320 --> 00:11:10,485
+And we were very fortunate in that,
+when we wrote that software and shared it,
+
+152
+00:11:10,640 --> 00:11:15,050
+people found it really useful and
+have continued to use it to this day.
+
+153
+00:11:15,280 --> 00:11:19,080
+Acadia: You run a supercomputing
+center for a university.
+
+154
+00:11:19,120 --> 00:11:23,365
+What are researchers asking
+you to do now because of AI?
+
+155
+00:11:23,760 --> 00:11:28,680
+Dr. O'Shea: Oh, boy. Well, so there's a
+few different kinds of AI that we can talk
+
+156
+00:11:28,720 --> 00:11:32,760
+about. And so one of those, right,
+because, 'because artificial intelligence
+
+157
+00:11:32,800 --> 00:11:37,240
+is a sort of generic term that
+covers a lot of different technology.
+
+158
+00:11:37,280 --> 00:11:42,280
+And so, one of the techniques is deep
+learning, and there are deep neural
+
+159
+00:11:42,320 --> 00:11:48,120
+networks, and people use that for
+all sorts of things relating to,
+
+160
+00:11:48,160 --> 00:11:53,800
+like textual information or
+numerical information, images.
+
+161
+00:11:53,840 --> 00:11:56,200
+You know, that's very,
+very popular thing for people to do,
+
+162
+00:11:56,240 --> 00:11:59,240
+where they're doing some kinds
+of processing of image data,
+
+163
+00:11:59,280 --> 00:12:03,695
+whether that's of galaxies
+or animals or something else.
+
+164
+00:12:03,980 --> 00:12:07,080
+And so people want the
+capabilities to work with that.
+
+165
+00:12:07,120 --> 00:12:12,600
+And then more recently, there's
+the large language models which,
+
+166
+00:12:12,640 --> 00:12:18,760
+use a technology under the hood that's
+called a transformer, and that is,
+
+167
+00:12:18,800 --> 00:12:22,760
+that has been a much more
+sort of rapidly rising thing.
+
+168
+00:12:22,800 --> 00:12:28,360
+And people are using the large language
+models, to do all sorts of really
+
+169
+00:12:28,400 --> 00:12:33,880
+interesting stuff, including agentic AI,
+where they're trying to develop sort of
+
+170
+00:12:33,920 --> 00:12:39,320
+independent, you know, essentially
+software agents to do research tasks for
+
+171
+00:12:39,360 --> 00:12:45,480
+them. And, generally,
+people want us to install lots of,
+
+172
+00:12:45,520 --> 00:12:51,880
+large language models and agentic AI tools
+at the supercomputing center and then
+
+173
+00:12:51,920 --> 00:12:54,680
+provide them with the
+computing resources for that.
+
+174
+00:12:54,720 --> 00:13:00,840
+And, because so many big companies
+like OpenAI and Anthropic
+
+175
+00:13:00,880 --> 00:13:05,480
+are, also buying that hardware, it's
+actually a very challenging endeavor to
+
+176
+00:13:05,520 --> 00:13:08,580
+make the resources available
+that everybody needs.
+
+177
+00:13:08,960 --> 00:13:13,160
+Acadia: Which parts of your research
+would you let AI do on its own,
+
+178
+00:13:13,200 --> 00:13:15,460
+and which would you never?
+
+179
+00:13:16,560 --> 00:13:17,560
+Dr. O'Shea: So
+
+180
+00:13:19,440 --> 00:13:25,720
+When it comes to AI, at this
+point in time, I would not let
+
+181
+00:13:25,760 --> 00:13:29,720
+AI do anything on its own
+without supervision, right?
+
+182
+00:13:29,760 --> 00:13:34,360
+And to be sort of precise here, I think
+you're talking about like agentic AI,
+
+183
+00:13:34,400 --> 00:13:35,080
+right?
+
+184
+00:13:35,120 --> 00:13:35,960
+Acadia: Yeah.
+
+185
+00:13:36,000 --> 00:13:40,740
+Dr. O'Shea: Sure. Well, so let's talk
+about coding for a second, right?
+
+186
+00:13:40,800 --> 00:13:47,000
+So the kinds of software development
+that we do, in my experience so
+
+187
+00:13:47,040 --> 00:13:48,040
+far,
+
+188
+00:13:49,840 --> 00:13:56,280
+software agents are pretty good at
+writing code, but they're not great at
+
+189
+00:13:56,320 --> 00:14:02,040
+writing code. And so, we've done quite a
+bit of work inside of my research group,
+
+190
+00:14:02,080 --> 00:14:07,400
+using those tools, and we've found we
+have to give, like, very clear directions.
+
+191
+00:14:07,440 --> 00:14:13,400
+You have to, provide a lot of
+constraints for it, for the agents,
+
+192
+00:14:13,440 --> 00:14:19,000
+and then you have to, do a tremendous
+amount of testing to have confidence in
+
+193
+00:14:19,040 --> 00:14:24,440
+it. And the software that's written is not
+really the kind of software that humans,
+
+194
+00:14:24,480 --> 00:14:28,280
+like PhD students and postdoctoral
+researchers, like the people who are
+
+195
+00:14:28,320 --> 00:14:34,200
+mostly doing that work in my research
+group, it's not the kind of software that
+
+196
+00:14:34,240 --> 00:14:37,160
+we would write or not in the
+style that we would write.
+
+197
+00:14:37,200 --> 00:14:41,345
+And so it turns out it's
+fairly labor-intensive
+
+198
+00:14:42,640 --> 00:14:47,400
+to monitor what the agents are going on
+and what are doing and make sure that
+
+199
+00:14:47,440 --> 00:14:53,160
+they're doing it correctly. And so it has
+been a sort of net positive in terms of
+
+200
+00:14:53,200 --> 00:14:56,920
+productivity, but you have to be
+really, really careful about it.
+
+201
+00:14:56,960 --> 00:15:02,840
+And the kinds of things, you know,
+other kinds of things that I would let AI
+
+202
+00:15:02,880 --> 00:15:08,280
+agents do would be like automating
+parts of the generation of
+
+203
+00:15:08,320 --> 00:15:14,280
+simulations, sort of generating initial
+conditions for simulations and actually
+
+204
+00:15:14,320 --> 00:15:20,760
+like running and monitoring simulations,
+doing some analysis under
+
+205
+00:15:20,800 --> 00:15:26,840
+very close supervision. But things that
+I would never let AI do are formulate
+
+206
+00:15:26,880 --> 00:15:31,160
+actual research questions
+and interpret results.
+
+207
+00:15:31,200 --> 00:15:37,160
+And, you know, that's the, that's sort of
+the crucial part of the research process
+
+208
+00:15:37,200 --> 00:15:43,160
+that I have thus far none
+of the large language
+
+209
+00:15:43,200 --> 00:15:48,840
+models that I've interacted with can
+do anything approaching what a, like,
+
+210
+00:15:48,880 --> 00:15:53,080
+research scientist can do in terms of
+figuring out what the interesting and
+
+211
+00:15:53,120 --> 00:15:57,000
+important questions are and then
+deciding that you've actually, like,
+
+212
+00:15:57,040 --> 00:15:59,495
+answered them conclusively.
+
+213
+00:15:59,840 --> 00:16:05,160
+Acadia: In 10 to 20 years, what will
+someone doing your job now likely be doing
+
+214
+00:16:05,200 --> 00:16:07,365
+differently because of AI?
+
+215
+00:16:11,040 --> 00:16:14,680
+Dr. O'Shea: It's so hard to know what
+this is going to look like that far out.
+
+216
+00:16:14,720 --> 00:16:15,935
+I mean,
+
+217
+00:16:17,360 --> 00:16:23,400
+when I look at where the field was
+one and a half or two years ago and
+
+218
+00:16:23,440 --> 00:16:25,690
+compare it to right now,
+
+219
+00:16:26,880 --> 00:16:32,680
+the, speed with which the agentic
+AI and large language model
+
+220
+00:16:32,720 --> 00:16:35,960
+capabilities have advanced is,
+astonishing.
+
+221
+00:16:36,000 --> 00:16:39,560
+I mean, like I, I've been a
+professor for almost 20 years,
+
+222
+00:16:39,600 --> 00:16:45,440
+and I've never seen a piece of technology
+evolve this rapidly, and I think that's a,
+
+223
+00:16:45,520 --> 00:16:51,480
+is a sentiment that You know,
+my colleagues that are paying
+
+224
+00:16:51,520 --> 00:16:54,040
+attention to this tend to share.
+
+225
+00:16:54,080 --> 00:17:00,880
+And I think the question is really,
+you know, most technologies have a sort of
+
+226
+00:17:01,600 --> 00:17:06,840
+they go through a phase where their
+capabilities sort of rapidly grow,
+
+227
+00:17:06,880 --> 00:17:10,680
+and the question And then
+they sort of taper off.
+
+228
+00:17:10,720 --> 00:17:15,560
+You find the sort of the natural limit
+of the capabilities of that technology.
+
+229
+00:17:15,600 --> 00:17:21,880
+And so the question with regards to
+large language models and agentic AI
+
+230
+00:17:21,920 --> 00:17:26,440
+is like, when will we reach the
+limits of what they're capable of?
+
+231
+00:17:26,480 --> 00:17:27,960
+And we don't know yet, right?
+
+232
+00:17:28,000 --> 00:17:31,960
+Like you almost never know.
+It's hard to predict that kind of thing.
+
+233
+00:17:32,000 --> 00:17:35,880
+You only figure it out in retrospect
+when it comes to, you know, historically,
+
+234
+00:17:35,920 --> 00:17:37,560
+at least when it comes to technology.
+
+235
+00:17:37,600 --> 00:17:38,725
+And so,
+
+236
+00:17:39,760 --> 00:17:45,295
+from a sort of purely
+algorithmic standpoint, you know,
+
+237
+00:17:45,680 --> 00:17:51,560
+these tools use the information that they
+can find on the internet and, you know,
+
+238
+00:17:51,600 --> 00:17:58,400
+you build on top of that. And so I do
+think we're sort of reaching the limits of
+
+239
+00:17:58,960 --> 00:18:05,610
+what the current models can do based on
+training on the data that's available now.
+
+240
+00:18:06,240 --> 00:18:11,640
+But then a tremendous amount of refinement
+might be possible just based on like
+
+241
+00:18:11,680 --> 00:18:15,320
+engineering them to address the problems
+that I was already talking about, right?
+
+242
+00:18:15,360 --> 00:18:20,175
+Like they're, to make them,
+more robust, to make them more,
+
+243
+00:18:20,880 --> 00:18:26,120
+to make it so that they hallucinate less
+when answering questions that are asked
+
+244
+00:18:26,160 --> 00:18:32,280
+to, you know, require them to back up, you
+know, to back up answers with more factual
+
+245
+00:18:32,320 --> 00:18:36,120
+data as opposed to just, you know, when
+you ask a question, giving you an answer.
+
+246
+00:18:36,160 --> 00:18:38,360
+The, you know And those
+are engineering questions.
+
+247
+00:18:38,400 --> 00:18:41,960
+Those are not sort of fundamental
+algorithmic questions.
+
+248
+00:18:42,000 --> 00:18:47,960
+And so, you know, so in 10 or 20 years
+with the technology that we currently
+
+249
+00:18:48,000 --> 00:18:53,160
+have, like I think if it sort of tapers
+off in terms of improvements, right?
+
+250
+00:18:53,200 --> 00:18:56,920
+Like if it becomes something that's like,
+you know, like an iPhone, right?
+
+251
+00:18:56,960 --> 00:19:01,640
+Where the first couple generations of them
+were this like tremendous leap beyond what
+
+252
+00:19:01,680 --> 00:19:07,480
+was there before, and then over time
+they've gotten like steadily nicer,
+
+253
+00:19:07,520 --> 00:19:11,080
+but not, I mean, despite what like
+Apple's marketing hype would say,
+
+254
+00:19:11,120 --> 00:19:14,895
+like not revolutionary,
+just better over time.
+
+255
+00:19:16,240 --> 00:19:20,600
+That's the case, right? Assuming we
+don't achieve like artificial general
+
+256
+00:19:20,640 --> 00:19:25,000
+intelligence and these things sort of take
+over the world, which I mean, who knows,
+
+257
+00:19:25,040 --> 00:19:29,080
+right? That's, that is, it is unknowable
+what would happen in that circumstance,
+
+258
+00:19:29,120 --> 00:19:31,640
+and quite frankly,
+I don't think it's likely.
+
+259
+00:19:31,680 --> 00:19:35,400
+But like let's just say there's kind
+of a general improvement from now,
+
+260
+00:19:35,440 --> 00:19:41,840
+then What I could envision
+is using these tools to
+
+261
+00:19:41,880 --> 00:19:47,365
+essentially accelerate the research
+that we do by making it easier to,
+
+262
+00:19:47,520 --> 00:19:51,880
+synthesize information. So essentially
+take information from the research
+
+263
+00:19:51,920 --> 00:19:57,960
+literature and sift through it and give
+us the stuff that we need to know more
+
+264
+00:19:58,000 --> 00:20:03,640
+efficiently. Because knowing, there's sort
+of an ever-growing amount of literature
+
+265
+00:20:03,680 --> 00:20:08,015
+out there, like journal articles,
+and so keeping on top of it is hard.
+
+266
+00:20:08,320 --> 00:20:15,000
+I think that accelerating the writing of
+code is something that would be fantastic.
+
+267
+00:20:15,040 --> 00:20:21,320
+You're never going to sort of replace the
+human expertise of sort of knowing what it
+
+268
+00:20:21,360 --> 00:20:25,560
+is that we need and, you know,
+sort of the algorithms themselves,
+
+269
+00:20:25,600 --> 00:20:27,320
+like the mathematical algorithms.
+
+270
+00:20:27,360 --> 00:20:29,320
+Well, I shouldn't say never.
+
+271
+00:20:29,360 --> 00:20:34,885
+It seems relatively unlikely that that's
+going to be completely replaced by AI.
+
+272
+00:20:36,240 --> 00:20:40,920
+But I, you know, I think accelerating
+how we write code because, you know,
+
+273
+00:20:40,960 --> 00:20:44,590
+when you are doing something
+like theoretical physics,
+
+274
+00:20:44,960 --> 00:20:49,080
+supercomputers are your primary
+tool for doing that kind of work,
+
+275
+00:20:49,120 --> 00:20:55,080
+and the thing that we spend most of our
+time doing in the present day is writing
+
+276
+00:20:55,120 --> 00:21:00,200
+and debugging software and making sure
+that it's validated against the problems
+
+277
+00:21:00,240 --> 00:21:02,920
+you care about and producing
+correct answers and so on.
+
+278
+00:21:02,960 --> 00:21:09,240
+And so, know, so I think that that's
+sort of the obvious place for agentic
+
+279
+00:21:09,280 --> 00:21:15,320
+AI to help out with. And so,
+you know, so I would love to see in a
+
+280
+00:21:15,360 --> 00:21:21,480
+decade that, like, could, you know,
+essentially describe in, you know,
+
+281
+00:21:21,520 --> 00:21:27,000
+English to a computer what
+I need in terms of software,
+
+282
+00:21:27,040 --> 00:21:31,320
+and it would write it and test it and
+make sure that it behaves correctly,
+
+283
+00:21:31,360 --> 00:21:35,320
+and then I could then, you know,
+essentially tell it to run the
+
+284
+00:21:35,360 --> 00:21:37,720
+simulations, and my grad
+students could do that.
+
+285
+00:21:37,760 --> 00:21:43,880
+And then we could spend our time
+thinking about the science part of it,
+
+286
+00:21:43,920 --> 00:21:49,080
+thinking about galaxies and plasma physics
+and fluid dynamics and stars and all that
+
+287
+00:21:49,120 --> 00:21:53,640
+good stuff, as opposed to trying to
+just, like, spend most of our time
+
+288
+00:21:53,680 --> 00:21:56,360
+understanding, like, bugs in our software.
+
+289
+00:21:56,400 --> 00:21:58,440
+That's my hope. We'll see.
+
+290
+00:21:58,480 --> 00:22:02,280
+Acadia: So in regards to coding,
+now that AI can code,
+
+291
+00:22:02,320 --> 00:22:07,160
+even though you say it's messy, what
+would you tell a student about learning to
+
+292
+00:22:07,200 --> 00:22:08,360
+program?
+
+293
+00:22:08,400 --> 00:22:13,240
+Dr. O'Shea: Well, I think learning
+to program is absolutely essential,
+
+294
+00:22:13,280 --> 00:22:17,960
+and I say that for a couple reasons.
+
+295
+00:22:18,000 --> 00:22:23,160
+And so one of them is, like,
+if you're going to work in this field,
+
+296
+00:22:23,200 --> 00:22:28,100
+you have to have some understanding
+of what the computer's doing.
+
+297
+00:22:28,240 --> 00:22:34,680
+And so the basic skills
+of programming are in
+
+298
+00:22:34,720 --> 00:22:38,280
+many ways like the basic
+skills of mathematics, right?
+
+299
+00:22:38,320 --> 00:22:43,960
+Where I have a calculator, I don't
+calculate compound interest by hand,
+
+300
+00:22:44,000 --> 00:22:48,440
+right? I have spreadsheets and I have
+all these tools for doing arithmetic.
+
+301
+00:22:48,480 --> 00:22:53,160
+I, you know, I can write down and
+solve differential equations by hand,
+
+302
+00:22:53,200 --> 00:22:57,880
+but I use MATLAB or Mathematica instead
+when I need to do something complicated
+
+303
+00:22:57,920 --> 00:23:00,120
+because it's, accelerates it.
+
+304
+00:23:00,160 --> 00:23:06,600
+But I also need to have
+intuition about how these things
+
+305
+00:23:06,640 --> 00:23:12,760
+work because, and learning to program,
+regardless of what programming language
+
+306
+00:23:12,800 --> 00:23:16,440
+you use, is a way to
+develop that intuition.
+
+307
+00:23:16,480 --> 00:23:20,840
+And it's like the only way in terms
+of understanding how computers work.
+
+308
+00:23:20,880 --> 00:23:27,080
+And so, I have seen a lot of
+software written by people
+
+309
+00:23:27,120 --> 00:23:33,240
+who, are not programmers and do not really
+understand what computers can and can't
+
+310
+00:23:33,280 --> 00:23:39,400
+do. And fundamentally,
+what happens when that is done is the
+
+311
+00:23:39,440 --> 00:23:44,360
+AI agent writes something that sort of
+is superficially plausible for a little
+
+312
+00:23:44,400 --> 00:23:50,280
+while, but you don't know how to extend it
+when it produces the wrong results or when
+
+313
+00:23:50,320 --> 00:23:55,720
+it doesn't work at all. You as the human
+being who are telling the agent what to do
+
+314
+00:23:55,760 --> 00:23:59,720
+have no sort of intellectual
+tools for managing that.
+
+315
+00:23:59,760 --> 00:24:03,080
+So it's just like, it just doesn't work
+and you don't know why and you don't know
+
+316
+00:24:03,120 --> 00:24:09,560
+how to fix it. And so it's really
+important to know how to program so that
+
+317
+00:24:09,600 --> 00:24:14,010
+when the tools don't work correctly,
+you have some idea of why.
+
+318
+00:24:14,400 --> 00:24:17,960
+Acadia: So AI will speed
+up the process of coding,
+
+319
+00:24:18,000 --> 00:24:21,370
+but it doesn't replace
+the need to know how.
+
+320
+00:24:21,680 --> 00:24:23,295
+Dr. O'Shea: I think that's fair.
+
+321
+00:24:23,600 --> 00:24:29,360
+And I think specifically if
+you're using these tools to do
+
+322
+00:24:29,520 --> 00:24:35,560
+research, you need to understand
+what your tools are doing because the
+
+323
+00:24:35,600 --> 00:24:40,760
+limitations of your tools fundamentally
+inform sort of the limitations of what you
+
+324
+00:24:40,800 --> 00:24:45,845
+can and can't know. You know,
+so in other words, like if I'm
+
+325
+00:24:46,800 --> 00:24:51,960
+trying to understand something about
+galaxies, I need to understand what my
+
+326
+00:24:52,000 --> 00:24:57,320
+simulation code that simulates galaxies is
+capable of and what it's not capable of,
+
+327
+00:24:57,360 --> 00:25:02,920
+so that when I see the results from it, I
+have some intuition for which parts I can
+
+328
+00:25:02,960 --> 00:25:04,760
+trust and which parts I can't trust.
+
+329
+00:25:04,800 --> 00:25:08,200
+And then when I communicate
+that to other scientists,
+
+330
+00:25:08,240 --> 00:25:11,800
+I need to be able to say those
+things with some confidence.
+
+331
+00:25:11,840 --> 00:25:16,755
+And, you know, that might not be true
+if I'm not, if I wasn't doing research,
+
+332
+00:25:16,880 --> 00:25:19,400
+but it absolutely is if
+you want to be a scientist.
+
+333
+00:25:19,440 --> 00:25:21,560
+Like you have to understand
+what the tools are doing.
+
+334
+00:25:21,600 --> 00:25:24,760
+And that's true of physical
+tools as well as software.
+
+335
+00:25:24,800 --> 00:25:28,440
+Acadia: Yeah, and you still need to
+be able to interpret your results.
+
+336
+00:25:28,480 --> 00:25:30,350
+Dr. O'Shea: That's right. Exactly.
+
+337
+00:25:30,560 --> 00:25:35,720
+Acadia: So what is one concrete thing a
+student can do in the next year to move
+
+338
+00:25:35,760 --> 00:25:38,095
+towards this kind of work?
+
+339
+00:25:38,240 --> 00:25:44,200
+Dr. O'Shea: Oh, boy.
+So the things that are the
+
+340
+00:25:44,240 --> 00:25:50,200
+most useful, And when you say student,
+like what grade level are you thinking?
+
+341
+00:25:50,240 --> 00:25:52,520
+Like High school.
+
+342
+00:25:52,560 --> 00:25:54,280
+Acadia: To early college.
+
+343
+00:25:54,320 --> 00:25:55,380
+Dr. O'Shea: Right.
+
+344
+00:25:56,470 --> 00:26:00,680
+So if you're interested in doing
+theoretical physics research,
+
+345
+00:26:00,720 --> 00:26:04,200
+and this could be theoretical
+astrophysics, which I do,
+
+346
+00:26:04,240 --> 00:26:08,680
+or any other kind of
+theoretical physics, you know,
+
+347
+00:26:08,720 --> 00:26:14,040
+getting as much sort of math and physics
+and programming into your brain as you
+
+348
+00:26:14,080 --> 00:26:19,640
+possibly can is, I think,
+the most important thing to do, like,
+
+349
+00:26:19,680 --> 00:26:25,610
+at that stage. Because,
+everything we do is built on that
+
+350
+00:26:27,840 --> 00:26:32,680
+foundation of physics, and physics
+depends on, you know, calculus,
+
+351
+00:26:32,720 --> 00:26:36,680
+differential equations,
+linear algebra, statistics.
+
+352
+00:26:36,720 --> 00:26:39,240
+Those things are all very, very important.
+
+353
+00:26:39,280 --> 00:26:43,320
+And, you know, getting You know,
+so if you're in high school,
+
+354
+00:26:43,360 --> 00:26:48,280
+sort of getting to the point where you
+can take like AP level calculus is a great
+
+355
+00:26:48,320 --> 00:26:53,400
+thing to aim for. Taking, a programming
+class, whether that's through your high
+
+356
+00:26:53,440 --> 00:26:59,280
+school or online through something
+like Coursera, like those are sort of
+
+357
+00:27:00,560 --> 00:27:02,760
+the really important
+things to move forward.
+
+358
+00:27:02,800 --> 00:27:06,440
+And then, you know, if you
+are early in undergraduate,
+
+359
+00:27:06,480 --> 00:27:10,360
+like in your bachelor's degree,
+you know, carrying on with those things,
+
+360
+00:27:10,400 --> 00:27:15,160
+taking astronomy and astrophysics
+classes specifically for astrophysics.
+
+361
+00:27:15,200 --> 00:27:20,200
+But then getting involved in undergraduate
+research is also just really,
+
+362
+00:27:20,240 --> 00:27:24,040
+really important because
+those kinds of experiences,
+
+363
+00:27:24,080 --> 00:27:28,600
+whether you're doing research just
+individually with a professor or some
+
+364
+00:27:28,640 --> 00:27:34,680
+universities offer, like courses where you
+do like cohort-based research where you
+
+365
+00:27:34,720 --> 00:27:38,760
+and a few other people are,
+like working on a project together.
+
+366
+00:27:38,800 --> 00:27:43,800
+Those are just really important
+experiences because it makes you
+
+367
+00:27:43,840 --> 00:27:49,320
+synthesize a lot of different pieces of
+stuff that you've learned in the past and
+
+368
+00:27:49,360 --> 00:27:54,280
+apply it to a project, like a problem
+that, doesn't have an answer yet.
+
+369
+00:27:54,320 --> 00:27:58,120
+You know, like that's fundamentally the
+difference between classroom work and
+
+370
+00:27:58,160 --> 00:28:01,240
+research is like anything
+you do in a physics class,
+
+371
+00:28:01,280 --> 00:28:06,040
+like you know what the answer is,
+and anything you're doing for research,
+
+372
+00:28:06,080 --> 00:28:11,880
+it's fundamentally unknown. And so
+working on something where you're,
+
+373
+00:28:11,920 --> 00:28:16,120
+the answer is fundamentally
+unknown requires, you know,
+
+374
+00:28:16,160 --> 00:28:21,160
+not just sort of a synthesis of skills,
+but also like additional skills on top of
+
+375
+00:28:21,200 --> 00:28:24,760
+that that you have to develop to
+sort of manage approach, you know,
+
+376
+00:28:24,800 --> 00:28:28,040
+manage how you approach like answering
+something that no one knows the answer to
+
+377
+00:28:28,080 --> 00:28:31,560
+yet. And so I cannot
+emphasize how important it is,
+
+378
+00:28:31,600 --> 00:28:35,715
+like especially early in college,
+to get involved in research.
+
+379
+00:28:35,840 --> 00:28:40,120
+Acadia: What is something your work has
+required that most people would never
+
+380
+00:28:40,160 --> 00:28:41,220
+guess?
+
+381
+00:28:45,280 --> 00:28:50,430
+Dr. O'Shea: I mean, as a physicist,
+I do a shocking amount of writing.
+
+382
+00:28:50,480 --> 00:28:53,855
+And so this is something that I think
+
+383
+00:28:55,280 --> 00:29:01,400
+is surprising to many
+students in physics, and in
+
+384
+00:29:01,440 --> 00:29:04,415
+general, many PhD students in STEM.
+
+385
+00:29:05,200 --> 00:29:11,320
+I've always loved to write,
+and I write journal articles,
+
+386
+00:29:11,360 --> 00:29:15,470
+you know, which people read,
+and that's how we communicate science.
+
+387
+00:29:15,680 --> 00:29:21,560
+I But I write a lot of grant proposals,
+and I do a lot of, you know,
+
+388
+00:29:21,600 --> 00:29:27,480
+write other kinds of documents that
+are consumed by my peers, you know,
+
+389
+00:29:27,520 --> 00:29:33,400
+other scientists. And it's persuasive
+writing, and it's technical writing,
+
+390
+00:29:33,440 --> 00:29:36,520
+and it's, a very important skill.
+
+391
+00:29:36,560 --> 00:29:41,960
+And in general, presentation
+skills are incredibly important.
+
+392
+00:29:42,000 --> 00:29:46,440
+And so, you know, learning to give an
+effective talk and learning to think about
+
+393
+00:29:46,480 --> 00:29:51,880
+your audience and what they're looking for
+and how to communicate your results at a
+
+394
+00:29:51,920 --> 00:29:57,720
+level that they're, you know, that we're
+at the level that your audience is at,
+
+395
+00:29:57,760 --> 00:30:00,040
+is also a really important skill.
+
+396
+00:30:00,080 --> 00:30:06,200
+And both the sort of written and oral
+communication around science is something
+
+397
+00:30:06,240 --> 00:30:12,120
+that, people don't get a lot of practice
+in typically and is just so crucial to
+
+398
+00:30:12,160 --> 00:30:15,080
+success in our field because,
+you know, science is, like,
+
+399
+00:30:15,120 --> 00:30:17,360
+fundamentally a social endeavor.
+
+400
+00:30:17,400 --> 00:30:21,080
+And you know, your, all the
+work that we do is, you know,
+
+401
+00:30:21,120 --> 00:30:23,800
+if you're not directly
+collaborating with somebody,
+
+402
+00:30:23,840 --> 00:30:26,520
+you're building on work
+that other people have done,
+
+403
+00:30:26,560 --> 00:30:30,280
+and then you're communicating your work
+back to other people so that they can in
+
+404
+00:30:30,320 --> 00:30:31,880
+turn build on what you're doing.
+
+405
+00:30:31,920 --> 00:30:36,120
+And so being able to do that
+effectively is just, is so crucial,
+
+406
+00:30:36,160 --> 00:30:39,240
+and I think that's, you know, that's
+definitely something that has surprised my
+
+407
+00:30:39,280 --> 00:30:43,370
+graduate students in the past,
+like how important those skills are.
+
+408
+00:30:43,600 --> 00:30:45,695
+Acadia: It's not just math.
+
+409
+00:30:45,840 --> 00:30:47,080
+Dr. O'Shea: Right, not just math.
+
+410
+00:30:47,120 --> 00:30:51,400
+And I mean, we get into it, or many of us
+get into it because we like the math and
+
+411
+00:30:51,440 --> 00:30:54,520
+the physics, and then it's like, Oh,
+actually this is like a public speaking
+
+412
+00:30:54,560 --> 00:30:58,745
+career at some level.
+You know, or a writing career.
+
+413
+00:30:59,120 --> 00:31:03,880
+Acadia: Finally, what books, podcasts,
+or other media would you recommend for a
+
+414
+00:31:03,920 --> 00:31:06,575
+student who wants to learn more?
+
+415
+00:31:07,440 --> 00:31:11,640
+Dr. O'Shea: Sure. So, you know,
+so in astrophysics or astronomy and
+
+416
+00:31:11,680 --> 00:31:18,120
+astrophysics, there are
+a ton of wonderful public
+
+417
+00:31:18,160 --> 00:31:20,245
+resources. And
+
+418
+00:31:21,200 --> 00:31:27,560
+I, you know, the sort of the classics are,
+things like Carl Sagan, who, you know,
+
+419
+00:31:27,600 --> 00:31:30,110
+he was writing about science.
+
+420
+00:31:30,880 --> 00:31:35,560
+The science that he is writing about, that
+he was writing about is pretty outdated
+
+421
+00:31:35,600 --> 00:31:38,920
+because it was all in like
+the '70s and '80s and '90s.
+
+422
+00:31:38,960 --> 00:31:44,760
+But the way he, thinks
+about science is incredibly
+
+423
+00:31:44,800 --> 00:31:51,080
+relevant. You know, I think more recently,
+like Brian Greene has written
+
+424
+00:31:51,120 --> 00:31:53,540
+some really good popular books.
+
+425
+00:31:54,960 --> 00:31:59,400
+there's just a ton of really
+good pop books about science,
+
+426
+00:31:59,440 --> 00:32:05,300
+and think those are good things to read,
+just to understand what's out there.
+
+427
+00:32:07,600 --> 00:32:13,605
+Other than that, I mean, there is There's,
+like, a lot of active researchers are
+
+428
+00:32:13,760 --> 00:32:17,640
+working in astronomy and
+astrophysics and writing about it.
+
+429
+00:32:17,680 --> 00:32:22,520
+People are You know, so there's blogs,
+but, like, a lot of people post on Bluesky
+
+430
+00:32:22,560 --> 00:32:26,280
+or have YouTube channels, and I'm
+honestly, like, struggling to find to
+
+431
+00:32:26,320 --> 00:32:31,080
+think of specific things because,
+I don't consume a lot of, like,
+
+432
+00:32:31,120 --> 00:32:35,160
+public media for my field just
+because it's what I work in,
+
+433
+00:32:35,200 --> 00:32:38,120
+and so it's not I'm not the
+intended target audience.
+
+434
+00:32:38,160 --> 00:32:40,360
+But it's honestly very easy to find.
+
+435
+00:32:40,400 --> 00:32:46,040
+And so, you know, I would say, like, going
+to YouTube and finding, you know, like,
+
+436
+00:32:46,080 --> 00:32:49,950
+people who are popular on YouTube
+who are talking about science.
+
+437
+00:32:50,080 --> 00:32:56,440
+TikTok, you know. And then a lot of people
+write, like, blog posts or contribute to,
+
+438
+00:32:56,480 --> 00:33:00,200
+like, online you know, magazines
+and things like that, or, you know,
+
+439
+00:33:00,240 --> 00:33:03,240
+websites like space.com or astronomy.com.
+
+440
+00:33:03,280 --> 00:33:05,880
+There's a lot of really good
+writing at those places.
+
+441
+00:33:05,920 --> 00:33:10,520
+I'm being kind of vague, but, you know,
+there's just so many different people in
+
+442
+00:33:10,560 --> 00:33:13,880
+astronomy and astrophysics
+who write about those things.
+
+443
+00:33:13,920 --> 00:33:19,880
+And then in terms of AI, a lot of the
+most thoughtful writing about that is on
+
+444
+00:33:19,920 --> 00:33:26,040
+Substack. And depending on sort of
+exactly what you're interested in,
+
+445
+00:33:26,080 --> 00:33:31,525
+whether it's sort of the technology
+behind it or the cultural impact of it,
+
+446
+00:33:31,600 --> 00:33:34,995
+those are You know, you can
+find most of that on Substack.
+
+447
+00:33:35,520 --> 00:33:41,320
+Acadia: Once again, we're back to having
+to be able to articulate science Well,
+
+448
+00:33:41,360 --> 00:33:44,040
+thank you so much for joining us today.
+
+449
+00:33:44,080 --> 00:33:45,080
+Dr. O'Shea: It was my pleasure.
+
+450
+00:33:45,120 --> 00:33:46,885
+Thank you for having me.
+
+451
+00:33:51,840 --> 00:33:55,930
+Acadia: This has been Paths
+of Curiosity in an AI World,
+
+452
+00:33:55,970 --> 00:33:58,405
+exploring careers through the lens of AI.
+
+453
+00:33:58,800 --> 00:34:01,830
+Until then, stay curious.
