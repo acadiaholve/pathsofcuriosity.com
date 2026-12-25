@@ -137,7 +137,7 @@
     hits = hits.filter(function (h) { return h.s >= hits[0].s * 0.4; });
     // When the search is one of our own questions, or close to it, the answers we picked come first
     if (questions.length && questions[0].close) {
-      var picked = questions[0].x.quotes.map(function (k) { return { doc: docs.filter(function (x) { return x.g === k[0] && x.id === k[1]; })[0], text: k[2] }; });
+      var picked = questions[0].x.quotes.map(function (k) { return { doc: docs.filter(function (x) { return x.g === k[0] && x.id === k[1]; })[0], text: k[2], about: k[3] }; });
       hits = picked.concat(hits.filter(function (h) { return !picked.some(function (k) { return k.doc.g === h.doc.g; }); }));
     }
     hits = hits.slice(0, MAX_GUESTS);
@@ -160,6 +160,7 @@
       var list = el('ul', 'tf-list'), family = false;
       hits.forEach(function (h) {
         var g = d.guests[h.doc.g], li = el('li'), bq = el('blockquote'), who = el('p', 'tf-who'), go = el('p', 'tf-go');
+        if (h.about) li.appendChild(el('p', 'tf-about', h.about));
         bq.appendChild(marked(h.text || part(h.doc.text, look), look)); li.appendChild(bq);
         who.appendChild(link('guests/' + g.slug + '.html', g.name));
         if (g.family) { family = true; var f = link('#family-note', '*'); f.className = 'fn'; f.setAttribute('aria-label', 'Family member, see note below'); who.appendChild(f); }

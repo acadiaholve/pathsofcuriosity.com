@@ -8,7 +8,8 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import teach_this, link_previews, start_here, clip_guide, transcripts, topic_finder
+import teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, topic_finder
+from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
 
@@ -251,7 +252,7 @@ def footer(up):
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
     <p>{FOOT_LICENSE}</p>
   </div>
-  <div class="footer-links"><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}teach-this.html">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
+  <div class="footer-links"><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}teach-this.html">Teach This</a><a href="{up}counselors.html">Counselors</a><a href="{up}families.html">Families</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -293,6 +294,13 @@ def role_of(ep):
     t = ep["title"] or ""
     return strip_tags(t.split('<span class="ep-now">')[0]).replace(" (at recording)", "")
 
+CLIPS = {(c["q"], c["ep"]): c for c in clip_guide.clips()}
+
+def mins(ep):
+    """ \u00b7 32 min, or nothing when the length isn't listed in teach_this.MINUTES yet."""
+    m = teach_this.length(ep)
+    return f" \u00b7&nbsp;{m}&nbsp;min" if m else ""
+
 # ---------- guest page ----------
 def guest_page(g, all_guests):
     up = "../"
@@ -310,18 +318,28 @@ def guest_page(g, all_guests):
         photo = f'<img class="guest-photo guest-cover" src="../img/guests/{g["cover"]["file"]}" width="{cw}" height="{ch}" alt="{e(g["cover"]["alt"])}">'
     fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
     transcript = f'<p class="t-link"><a href="{transcripts.href(g, up)}">Read the transcript</a></p>' if transcripts.has(g) else ""
+    # The short clip (with its own heads-up) and what to know before the full episode
+    clip = CLIPS.get((q, g["ep"])); clip_line = ""
+    if clip:
+        # The clip's own heads-up shows only when the full-episode note doesn't already prepare the listener
+        heads = f' Heads-up: {e(clip["heads_up"][0].lower() + clip["heads_up"][1:])}' if clip["heads_up"] and (q, g["ep"]) not in BEFORE else ""
+        end = "" if clip["title"][-1] in ".?!" else "."
+        clip_line = f'''<p class="t-link clip-link"><a href="{e(clip_guide.video(ep, clip["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Short on time? Play a {clip_guide.minutes(clip)}-minute clip<span class="sr-only"> on YouTube</span></a><span>{e(clip["title"])}{end} Stop at {clip_guide.clock(clip["stop"])}.{heads}</span></p>'''
+    before = f'<p class="before"><strong>Before you listen:</strong> {e(BEFORE[(q, g["ep"])])}</p>' if (q, g["ep"]) in BEFORE else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
                 f"{g['name']} on Paths of Curiosity in an AI World: path from college to today, episode links and picks for students.",
                 up, f"Guest {g['name']}"), header(up, "guest")]
     out.append(f'''<main id="main">
 <div class="hero{' has-photo' if photo else ''}"><div class="wrap">{photo}<div class="hero-text">
-  <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}</p>
+  <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}{mins(ep)}</p>
   <h1>{e(g['name'])}{fn} <span class="creds">{e(g['creds'])}</span></h1>
   <p class="role">{e(role_of(ep))}<small>Role when we recorded</small></p>
   {now}
   <p class="lede" style="margin-top:18px">{e(hook)}</p>
   {fam}
   <div class="btns" aria-label="Listen to the episode">{listen_btns(ep)}</div>
+  {before}
+  {clip_line}
   {transcript}
 </div></div></div>''')
     if g.get("key_quote"):
@@ -398,7 +416,7 @@ def ep_card(ep, g, up, show_series=False):
     if ep.get("release") and not ep["listen"]: label += f" \u00b7 Out {out_date(ep)}"
     more = f'<a class="more" href="{guest_href(g, up)}">Guest page{" and Path Finder" if g["has_pf"] else ""}</a>' if g else ""
     tag = f'<span class="tag">{e(strip_tags(ep["tag"]))}</span>' if ep["tag"] else ""
-    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}{tag}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep)}</div></li>'''
+    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}{mins(ep)}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}{tag}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep)}</div></li>'''
 
 def series_page(q, eps, gs):
     up = "../"; s = SERIES[q]
@@ -606,6 +624,14 @@ def teach_page(gs):
     return "".join([head("Teach This: free classroom guides \u00b7 Paths of Curiosity in an AI World", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
         header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href), footer("")])
 
+def families_page(gs):
+    return "".join([head("Families: listen together \u00b7 Paths of Curiosity in an AI World", "For parents and families: a first episode to try, three questions to ask, and what to know about cost, ads, privacy and heavier topics.", "", "Families page"),
+        header("", "families"), families.body(SERIES, gs, guest_href), footer("")])
+
+def counselors_page(eps, gs):
+    return "".join([head("Counselors: career conversations about AI \u00b7 Paths of Curiosity in an AI World", "For school counselors: a 15-minute one-on-one, a 25-minute group lesson, the ASCA standards they support and a note for families.", "", "Counselors page"),
+        header("", "counselors"), counselors.body(SERIES, eps, gs, guest_href), footer("")])
+
 def clip_page(eps, gs):
     return "".join([head("Clip guide for teachers \u00b7 Paths of Curiosity in an AI World", "Short parts of our interviews to play in class, each with a start time and one question to ask.", "", "Clip guide"),
         header("", "teach"), clip_guide.body(SERIES, eps, gs, q_icon, guest_href), footer("")])
@@ -689,7 +715,7 @@ def home_season_block(eps, gs, nxt):
   <div class="section-inner">
     <div class="section-label" style="color:var(--cobalt);">Listen now</div>
     <h2>Year 1: the <em>{YEAR} season</em></h2>
-    <p class="explore-desc">Four series and {len(gs)} guests, from hospitals and courtrooms to particle colliders. Pick a series, or start with the newest episode.</p>
+    <p class="explore-desc">Four series and {len(gs)} guests, from hospitals and courtrooms to particle colliders. Pick a series, or start with the newest episode. Not sure? Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
     <div class="series-grid">{cards}
     </div>
     {home_card(last, by.get((last["q"], last["ep"])), "latest", f"{tag} \u00b7 Q{last['q']} {YEAR}")}
@@ -730,6 +756,8 @@ if __name__ == "__main__":
     (OUT / "year-1.html").write_text(year1_page(gs), encoding="utf-8")
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
     (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
+    (OUT / "families.html").write_text(families_page(gs), encoding="utf-8")
+    (OUT / "counselors.html").write_text(counselors_page(eps, gs), encoding="utf-8")
     (OUT / "clip-guide.html").write_text(clip_page(eps, gs), encoding="utf-8")
     (OUT / "transcripts.html").write_text(transcripts_page(gs), encoding="utf-8")
     questions = topic_finder.load(gs)

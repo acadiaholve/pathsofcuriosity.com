@@ -50,6 +50,7 @@ def body(series, q_icon):
 <section aria-labelledby="steps"><div class="wrap">
   <h2 id="steps">Four steps</h2>
   <ol class="student-steps">{steps}</ol>
+  <p class="alt-plan"><strong>Not sure where to start?</strong> Try <a href="guests/mayank-goel.html">Mayank Goel</a>. In 20 minutes, you\u2019ll hear what your earbuds could one day tell your doctor.</p>
   <p class="alt-plan"><strong>Finished listening?</strong> Use the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to note what surprised you, a job to look into and your next step. Type in it or print it. It\u2019s yours, and nothing you write is sent to us.</p>
   <p class="alt-plan"><strong>Want to share it?</strong> <a href="teach-this.html#lead">Lead a session</a> for a club or study group with our 40-minute plan.</p>
 </div></section>

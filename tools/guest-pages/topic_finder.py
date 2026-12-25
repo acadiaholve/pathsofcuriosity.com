@@ -3,6 +3,7 @@
 Questions and quotes live in topic_questions.json. The questions, introductions and "talk about it" lines are ours.
 Every quote must match the guest's transcript word for word: the build stops if one does not, so when a transcript
 is corrected, correct the quote too. "words" are extra search words that should bring up the question.
+"about" is a short line of ours above a quote that is hard to follow without knowing the subject.
 Searching happens in the visitor's browser. What someone types is never sent anywhere or counted.
 """
 import html, json, pathlib, sys
@@ -39,7 +40,7 @@ def index(gs, questions):
     gs = [g for g in gs if transcripts.has(g)]
     at = {g["slug"]: i for i, g in enumerate(gs)}
     out = {"guests": [], "questions": [{"url": href(q), "q": q["question"], "words": q["words"],
-                                         "quotes": [[at[x["guest"]], x["pid"], _dots(x["quote"])] for x in q["quotes"]]} for q in questions]}
+                                         "quotes": [[at[x["guest"]], x["pid"], _dots(x["quote"]), x.get("about", "")] for x in q["quotes"]]} for q in questions]}
     for g in gs:
         rows = [[pid, _seconds(at), text, asked] for pid, at, text, asked in _answers(g)]
         out["guests"].append({"slug": g["slug"], "name": g["name"], "role": g["role_short"], "tag": f"Q{g['q']} \u00b7 Episode {g['ep']}",
@@ -93,7 +94,8 @@ def question_body(q, questions, gs):
     items = ""; family = False
     for x in q["quotes"]:
         g = by[x["guest"]]; name = e(g["name"]); family = family or bool(g["family"])
-        items += f'''<li><blockquote><p>{e(_dots(x["quote"]))}</p></blockquote>
+        about = f'<p class="tf-about">{e(x["about"])}</p>' if x.get("about") else ""
+        items += f'''<li>{about}<blockquote><p>{e(_dots(x["quote"]))}</p></blockquote>
 <p class="tf-who"><a href="../guests/{g["slug"]}.html">{name}</a>{clip_guide._fn(g)} <span>{e(g["role_short"])} \u00b7 Q{g["q"]} \u00b7 Episode {g["ep"]}</span></p>
 <p class="tf-go"><a href="{transcripts.href(g, "../")}#{x["pid"]}" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: {name}</span></a><a href="{e(clip_guide.video(g["episode"], _seconds(x["at"])))}" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: {name}</span> <span>(starts at {x["at"]})</span></a></p></li>
 '''

@@ -9,19 +9,22 @@
   "quotes": [
    {
     "guest": "clarence-okoh",
-    "quote": "But the problem with that reasoning is that humans design these systems, and humans use and deploy these technologies. You can't take the social context out of the machine, either on the front end or the back end."
+    "quote": "Often, when we implement these systems, we do it because we believe they're a race-neutral alternative to human decision-making. But the problem with that reasoning is that humans design these systems, and humans use and deploy these technologies. You can't take the social context out of the machine, either on the front end or the back end."
    },
    {
     "guest": "nathan-wessler",
-    "quote": "But what test after test has shown is that it actually gets it wrong more often with darker-skinned people and people of color, as well as with women, younger people, and much older people."
+    "quote": "But what test after test has shown is that it actually gets it wrong more often with darker-skinned people and people of color, as well as with women, younger people, and much older people.",
+    "about": "On face recognition"
    },
    {
     "guest": "aaron-klein",
-    "quote": "Just like computers helped end a lot of the discrimination going on at the bank branch, AI can help end a lot of the discrimination going on in these algorithms, particularly for kids whose parents left them not an inheritance of money, but an inheritance of debt and bad credit reports."
+    "quote": "Just like computers helped end a lot of the discrimination going on at the bank branch, AI can help end a lot of the discrimination going on in these algorithms, particularly for kids whose parents left them not an inheritance of money, but an inheritance of debt and bad credit reports.",
+    "about": "On credit scores and loans"
    },
    {
     "guest": "natalie-pageler",
-    "quote": "Depending on the intervention, we can have one that makes things worse for a family, or one that helps improve health equity, makes things more fair, and gets some of our families with the highest burdens better care."
+    "quote": "Depending on the intervention, we can have one that makes things worse for a family, or one that helps improve health equity, makes things more fair, and gets some of our families with the highest burdens better care.",
+    "about": "On what a hospital does when AI predicts a family may miss a visit"
    },
    {
     "guest": "veena-dubal",
@@ -113,7 +116,8 @@
    },
    {
     "guest": "jennifer-leonard",
-    "quote": "On one side, you absolutely want human input, because if you hear the litigants' stories, you're in a better position as a human being to really contextualize and rule accordingly. The counterargument is: do we really want people who can be swayed emotionally making these decisions, or do we want a strict interpretation of the law meted out evenly across all situations by an AI?"
+    "quote": "On one side, you absolutely want human input, because if you hear the litigants' stories, you're in a better position as a human being to really contextualize and rule accordingly. The counterargument is: do we really want people who can be swayed emotionally making these decisions, or do we want a strict interpretation of the law meted out evenly across all situations by an AI?",
+    "about": "On whether AI should ever decide court cases"
    },
    {
     "guest": "julia-adler-milstein",
@@ -147,7 +151,8 @@
    },
    {
     "guest": "veena-dubal",
-    "quote": "But I see a lot of state-level efforts to regulate this practice, because there's some bipartisan support for the idea that if you work really hard, you should be able to earn enough to support yourself. That's a basic idea of fairness under capitalism."
+    "quote": "But I see a lot of state-level efforts to regulate this practice, because there's some bipartisan support for the idea that if you work really hard, you should be able to earn enough to support yourself. That's a basic idea of fairness under capitalism.",
+    "about": "On algorithms that set workers’ pay"
    },
    {
     "guest": "jathan-sadowski",
@@ -159,7 +164,8 @@
    },
    {
     "guest": "aaron-klein",
-    "quote": "Nothing's going to be perfect. Something will lean toward either too much cross-subsidization or too much reliance on immutable characteristics, and we have to hold hands and make some agreements about what is and isn't allowed."
+    "quote": "Nothing's going to be perfect. Something will lean toward either too much cross-subsidization or too much reliance on immutable characteristics, and we have to hold hands and make some agreements about what is and isn't allowed.",
+    "about": "On fair rules for insurance and credit"
    },
    {
     "guest": "christopher-longhurst",
@@ -181,7 +187,8 @@
    },
    {
     "guest": "alex-rosenblat",
-    "quote": "It can be as simple as a form saying you have three choices about how your data can be used, and when you scroll to the bottom to make your choice, there's one button, and it says \"I accept.\" To do anything other than accept, you'd have to send a bunch of emails back and forth with the vendor and verify it later."
+    "quote": "It can be as simple as a form saying you have three choices about how your data can be used, and when you scroll to the bottom to make your choice, there's one button, and it says \"I accept.\" To do anything other than accept, you'd have to send a bunch of emails back and forth with the vendor and verify it later.",
+    "about": "On forms that ask to share your health data"
    },
    {
     "guest": "jathan-sadowski",
@@ -193,7 +200,8 @@
    },
    {
     "guest": "aaron-klein",
-    "quote": "It could know quite a bit. It could know where you go to school, where you live, and have a rough guess of how much your parents make. The amount of information out there about people is wild, and it's a bit of a black box."
+    "quote": "It could know quite a bit. It could know where you go to school, where you live, and have a rough guess of how much your parents make. The amount of information out there about people is wild, and it's a bit of a black box.",
+    "about": "On what an AI credit system could know about you"
    },
    {
     "guest": "ramesh-srinivasan",
@@ -201,7 +209,8 @@
    },
    {
     "guest": "mayank-goel",
-    "quote": "Can I provide the doctor a window into the child's behavior in that math class and see what is really happening, but without putting in cameras, because I do not want to invade the privacy of everyone involved?"
+    "quote": "Can I provide the doctor a window into the child's behavior in that math class and see what is really happening, but without putting in cameras, because I do not want to invade the privacy of everyone involved?",
+    "about": "On using technology to help children with hyperactivity"
    }
   ]
  },
@@ -253,11 +262,13 @@
    },
    {
     "guest": "veena-dubal",
-    "quote": "It's not just matching supply and demand. It's fundamentally creating a labor market, creating a ride-hail market or a food delivery market, and manipulating both through algorithmic decision-making in ways that ensure you pay as much as you might be willing to pay and I earn as little as I might be willing to earn."
+    "quote": "It's not just matching supply and demand. It's fundamentally creating a labor market, creating a ride-hail market or a food delivery market, and manipulating both through algorithmic decision-making in ways that ensure you pay as much as you might be willing to pay and I earn as little as I might be willing to earn.",
+    "about": "On ride-hail and food delivery apps"
    },
    {
     "guest": "jennifer-leonard",
-    "quote": "Those companies hire large defense firms with tons of associates to throw at a case, and the plaintiff side doesn't have that. If plaintiff-side firms can leverage AI to level the playing field with those gigantic firms, I think you'll get better, more just outcomes and happier practitioners on the plaintiff side."
+    "quote": "Those companies hire large defense firms with tons of associates to throw at a case, and the plaintiff side doesn't have that. If plaintiff-side firms can leverage AI to level the playing field with those gigantic firms, I think you'll get better, more just outcomes and happier practitioners on the plaintiff side.",
+    "about": "On companies being sued, and the small firms on the other side"
    },
    {
     "guest": "ramesh-srinivasan",
@@ -665,7 +676,8 @@
   "quotes": [
    {
     "guest": "gabriel-wardi",
-    "quote": "It's very similar to saying, \"Hey, ChatGPT, write me a paper,\" or \"Do my homework.\" Even though you might get a perfect or near-perfect score, you're losing the ability to develop your brain and maintain those skills."
+    "quote": "It's very similar to saying, \"Hey, ChatGPT, write me a paper,\" or \"Do my homework.\" Even though you might get a perfect or near-perfect score, you're losing the ability to develop your brain and maintain those skills.",
+    "about": "On medical students who lean too much on AI"
    },
    {
     "guest": "maura-grossman",
@@ -731,7 +743,8 @@
    },
    {
     "guest": "gabriel-wardi",
-    "quote": "It's not one plus one equals two; it's one plus one equals three. It's interpreting the output within the appropriate clinical context, and recognizing that the tools are not perfect, much like physicians are not perfect."
+    "quote": "It's not one plus one equals two; it's one plus one equals three. It's interpreting the output within the appropriate clinical context, and recognizing that the tools are not perfect, much like physicians are not perfect.",
+    "about": "On doctors and AI working together"
    }
   ]
  },
@@ -753,7 +766,8 @@
    },
    {
     "guest": "natalie-pageler",
-    "quote": "And we can switch from intermittent, reactive care, where we only jump in and do something when something's gone wrong, to a continuous, supportive, proactive approach."
+    "quote": "And we can switch from intermittent, reactive care, where we only jump in and do something when something's gone wrong, to a continuous, supportive, proactive approach.",
+    "about": "On what AI could do for children’s care"
    },
    {
     "guest": "julia-adler-milstein",

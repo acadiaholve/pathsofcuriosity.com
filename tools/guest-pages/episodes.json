@@ -16,7 +16,7 @@
     "apple"
    ],
    [
-    "https://www.youtube.com/watch?v=_1wQL3Dj3Vs&t=7s",
+    "https://www.youtube.com/watch?v=_1wQL3Dj3Vs",
     "youtube"
    ]
   ],
@@ -50,7 +50,7 @@
   "ep": 3,
   "guest": "Gabriel Wardi, MD",
   "title": "Critical Care Physician &amp; AI Researcher, UC San Diego",
-  "focus": "Sepsis is common, deadly and easy to miss. Dr. Wardi’s team built a deep learning model that warns emergency doctors early, and it cut sepsis deaths at UC San Diego Health by 17%.",
+  "focus": "Sepsis is common, deadly and easy to miss. Dr. Wardi’s team built a deep learning model that warns emergency doctors early. After it went live, sepsis deaths at UC San Diego Health fell by about 17%.",
   "tag": "Emergency &amp; Critical Care",
   "links": [
    [
@@ -131,7 +131,7 @@
     "apple"
    ],
    [
-    "https://www.youtube.com/watch?v=7bLzwAqb2RY&t=4s",
+    "https://www.youtube.com/watch?v=7bLzwAqb2RY",
     "youtube"
    ]
   ],
@@ -161,7 +161,7 @@
   "links": [
    "https://open.spotify.com/episode/7F7awnK1NZCQZ2XDpBW8oi",
    "https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world-q2-power-law/id1867335577?i=1000759987698",
-   "https://www.youtube.com/watch?v=Dl4CVZDItg8&t=198s"
+   "https://www.youtube.com/watch?v=Dl4CVZDItg8"
   ],
   "data_ep": null
  },
@@ -391,7 +391,7 @@
   "ep": 5,
   "guest": "Kentaro Toyama, AB, PhD",
   "title": "W.K. Kellogg Professor of Community Information, University of Michigan",
-  "focus": "He co-founded Microsoft Research India and spent a decade trying to use technology to fight poverty — then changed his mind. Prof. Toyama argues that tech amplifies the capacity already present in people and institutions, for better and for worse.",
+  "focus": "He co-founded Microsoft Research India and spent years trying to use technology to fight poverty — then changed his mind. Prof. Toyama argues that tech amplifies the capacity already present in people and institutions, for better and for worse.",
   "tag": "Technology &amp; Society",
   "links": [
    [
@@ -449,7 +449,7 @@
     "apple"
    ],
    [
-    "https://www.youtube.com/watch?v=AlaANu-T2GU&t=4s",
+    "https://www.youtube.com/watch?v=AlaANu-T2GU",
     "youtube"
    ]
   ],
@@ -483,7 +483,7 @@
   "ep": 2,
   "guest": "Artemis Spyrou, PhD",
   "title": "Professor of Physics, Michigan State University &amp; Facility for Rare Isotope Beams",
-  "focus": "Every atom of oxygen, iron, and gold was forged inside a star or a stellar explosion. Prof. Spyrou runs experiments at the Facility for Rare Isotope Beams to recreate the nuclear reactions that built the elements.",
+  "focus": "Every atom of oxygen, iron, and gold was made in stars, or when stars exploded or collided. Prof. Spyrou runs experiments at the Facility for Rare Isotope Beams to recreate the nuclear reactions that built the elements.",
   "tag": "Nuclear Astrophysics",
   "links": [
    [

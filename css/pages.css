@@ -445,6 +445,21 @@ main p a, .know-list a { text-underline-offset: 3px; }
 .clip-play span:not(.sr-only) { display: block; font-size: 14px; margin-top: 8px; color: var(--text); }
 @media (max-width: 720px) { .clip { grid-template-columns: 1fr; } }
 @media print { .clip-q, .clip-q strong, .clip-heads strong, .clip-who a:first-child { color: #000; } }
+/* Clip and heads-up lines on guest pages; Teach This starter box; Families and Counselors pages */
+.before { margin-top: 18px; font-size: 16px; }
+.before strong { color: var(--gold); }
+.clip-link span:not(.sr-only) { display: block; margin-top: -8px; }
+.stop-at { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: var(--text); }
+.try-q { font-size: 19px; color: var(--white); border-left: 3px solid var(--gold); padding-left: 16px; margin-top: 16px; }
+.talk { margin: 14px 0 0 24px; }
+.talk li { font-size: 19px; color: var(--white); padding: 8px 0 8px 6px; max-width: 60ch; }
+.talk li::marker { color: var(--gold); font-weight: 700; }
+.know-list a { color: #8fb0ff; }
+.plan.four-up { grid-template-columns: 1fr 1fr 1.4fr 1.4fr; }
+@media (max-width: 760px) { .plan.four-up { grid-template-columns: 1fr; } }
+.ways strong { color: var(--white); }
+blockquote.paste { margin-top: 16px; font-family: 'DM Sans', Arial, sans-serif; font-size: 17px; line-height: 1.65; max-width: 70ch; }
+@media print { .try-q, .talk li, .before strong, .ways strong { color: #000; } }
 /* Topic finder */
 .transcript p[id], .tf-list li, #tf-results { scroll-margin-top: 84px; }
 .transcript p:target { background: rgba(232,184,75,0.14); box-shadow: 0 0 0 10px rgba(232,184,75,0.14); border-radius: 4px; }
@@ -460,10 +475,11 @@ main p a, .know-list a { text-underline-offset: 3px; }
 .tf-list { list-style: none; padding: 0; margin-top: 24px; display: grid; gap: 32px; }
 .tf-list blockquote { font-family: inherit; font-size: 18px; line-height: 1.6; border-left-width: 3px; max-width: 72ch; }
 .tf-list mark { background: rgba(232,184,75,0.28); color: #fff; border-radius: 3px; padding: 0 2px; }
+.tf-about { font-size: 15px; font-weight: 600; color: var(--gold); margin: 0 0 6px 23px; }
 .tf-who { margin-top: 10px; padding-left: 23px; }
 .tf-who a:not(.fn) { font-weight: 700; color: #fff; display: inline-block; padding: 4px 0; }
 .tf-who span { font-size: 15px; color: var(--gray); }
 .tf-go { padding-left: 23px; display: flex; flex-wrap: wrap; column-gap: 22px; }
 .tf-go a { font-size: 15px; font-weight: 600; color: #cdd8ff; display: inline-block; padding: 10px 0; }
 .tf-go a span:not(.sr-only) { font-weight: 400; }
-@media print { .tf-form, .tf-go { display: none; } .tf-list li { break-inside: avoid; } .tf-who a:not(.fn), .tf-list mark { color: #000; background: none; } .tf-who span { color: #333; } .transcript p:target { background: none; box-shadow: none; } }
+@media print { .fine { color: #333; } .tf-about { color: #000; } .tf-form, .tf-go { display: none; } .tf-list li { break-inside: avoid; } .tf-who a:not(.fn), .tf-list mark { color: #000; background: none; } .tf-who span { color: #333; } .transcript p:target { background: none; box-shadow: none; } }

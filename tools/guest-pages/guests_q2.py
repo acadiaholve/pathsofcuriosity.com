@@ -6,7 +6,7 @@ G = [
  "role_short": "Deputy Director, ACLU Speech, Privacy & Technology Project",
  "bio": [
   "Nathan Wessler is a deputy director of the ACLU\u2019s Speech, Privacy, and Technology Project, where he works on free speech and privacy in the digital age.",
-  "He argued Carpenter v. United States before the Supreme Court and won, establishing that law enforcement must get a warrant to access your cell phone location history. He studied political science in college, with a minor in peace and conflict studies, and learned the technology side of his job as he went.",
+  "He argued Carpenter v. United States before the Supreme Court and won, establishing that law enforcement must generally get a warrant to access your cell phone location history. He studied political science in college, with a minor in peace and conflict studies, and learned the technology side of his job as he went.",
  ],
  "key_quote": "Sometimes you can\u2019t plan it out, and you actually end up in a great place. You just have to make the next decision in front of you and see where it leads.",
  "stops": [
@@ -47,7 +47,7 @@ G = [
   ("Today", "today", "Law professor at UC Irvine studying gig workers and the algorithms that manage them.", None),
  ],
  "advice_label": "Her advice to you",
- "advice": "Go look for information about the things you care about. Look for syllabi online on labor law and political economy, and start reading the things on the syllabus.",
+ "advice": "Go look for information about the things you care about. … Look for syllabi online on labor law and political economy, and start reading the things on the syllabus.",
  "advice_card": None,
  "big_idea": ("When the boss is an app", "Gig apps decide when people work and what they earn. Labor law is racing to catch up."),
  "try_this": "Find a free college syllabus online on labor law and read the first reading on it.",
@@ -116,7 +116,7 @@ G = [
 },
 {
  "slug": "clarence-okoh", "q": 2, "ep": 5, "name": "Clarence Okoh", "short": "Mr. Okoh", "he": "he",
- "role_short": "Civil Rights Attorney and AI Policy Advocate",
+ "role_short": "National Director of Civil Rights and Technology, TechTonic Justice",
  "now": "National Director of Civil Rights and Technology, TechTonic Justice",
  "bio": [
   "Clarence Okoh is a civil rights attorney who works with communities facing injustice from AI and other new technologies. When we recorded, he was senior attorney for civil rights and technology at TechTonic Justice, a national organization focused on how AI affects low-income communities.",
@@ -134,7 +134,7 @@ G = [
  "advice_label": "What he wishes he\u2019d known",
  "advice": "Life can be a little more forgiving than you think, and there\u2019s a lot of opportunity for experimentation.",
  "advice_card": None,
- "big_idea": ("Follow the need", "\u201cIf you follow the need, follow where the harm and the hurt are happening \u2026 you\u2019ll never be without work.\u201d"),
+ "big_idea": ("Follow the need", "\u201cIf you follow the need, follow where the harm and the hurt are happening \u2026 you\u2019ll never be without work.\u201d He credits civil rights leader Marian Wright Edelman."),
  "try_this": "Find a local fight over tech, like a data center or school software, and volunteer.",
  "books_by": [],
  "recommended_note": "Mr. Okoh called Race After Technology \u201cabsolutely fantastic.\u201d He also suggested exploring Afrofuturism, such as reading Octavia Butler or N.K. Jemisin: \u201cAnything that allows you to reclaim your imagination and expand the way you think about the future is what you want.\u201d",
