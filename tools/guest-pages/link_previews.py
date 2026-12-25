@@ -65,6 +65,7 @@ def cards():
     # Transcripts share the guest's picture, and their list shares the home picture
     for g in guests():
         if transcripts.has(g): c[transcripts.href(g)] = dict(c[f"guests/{g['slug']}.html"], desc=None)
+    for r in transcripts.recaps([dict(q=q, ep=7) for q in SERIES], SERIES): c[transcripts.href(r)] = dict(c[f"series/{YEAR}-q{r['q']}.html"], desc=None)
     c["transcripts.html"] = c["index.html"]
     # Policy pages share the home picture
     for p in ("privacy.html", "accessibility.html"): c[p] = c["index.html"]

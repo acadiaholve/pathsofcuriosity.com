@@ -5,6 +5,11 @@ which is lightly edited, so this lines the two up word by word."""
 import difflib, json, pathlib, re, sys
 from lib import HERE, LESSONS, norm, turns, words_of
 
+# Clip edges set by hand after a check against the podcast's word-by-word times (Dec 25, 2026), where the caption
+# lines alone cut off a word: (guest, clip number, 0 start or 1 stop) -> second.
+EDGES = {("christopher-longhurst", 3, 0): 1128, ("gabriel-wardi", 1, 1): 688, ("veena-dubal", 1, 1): 1414,
+         ("syon-bhanot", 1, 1): 1321, ("kentaro-toyama", 3, 1): 929, ("brian-oshea", 2, 1): 541}
+
 def srt_words(path):
     out = []
     for block in re.split(r"\n\s*\n", path.read_text(encoding="utf-8-sig")):
@@ -42,6 +47,8 @@ def main(folder):
             s, off1 = near(i, 1); t, off2 = near(j, -1)
             if off1 > 3 or off2 > 3: print(L["slug"], "check clip edge", first, off1, last, off2)
             clips.append([int(spoken[s][1]), int(spoken[t][2])+1])
+        for (slug, n, side), second in EDGES.items():
+            if slug == L["slug"]: clips[n-1][side] = second
         quotes = [int(spoken[near(find(q[1].split("…")[0].strip().strip("[]"))[0], 1)[0]][1]) for q in L["talk"]]
         result[L["slug"]] = {"clips": clips, "quotes": quotes}
     (HERE/"times.json").write_text(json.dumps(result, indent=1)+"\n")

@@ -1,0 +1,384 @@
+Paths of Curiosity in an AI World
+Episode Transcript: Data, Behavior, and Human Systems Recap
+
+[Recap]
+
+Acadia [0:04]: Welcome to Paths of Curiosity in an AI World where we explore tomorrow's careers through the lens of AI.
+
+Alora [0:22]: Okay, you get to pick. You can make a set of predictions yourself or you can hand the job to an algorithm. Whoever you pick, you get paid for how accurate they are.
+
+Acadia [0:33]: And before you choose, you get to watch the algorithm practice.
+
+Alora [0:39]: Say you watch it, and it's wrong. A lot. It barely gets any of them right.
+
+Acadia [0:46]: But it is still better than you. It would earn you more money than you would earn yourself.
+
+Alora [0:53]: So you picked the algorithm.
+
+Acadia [0:55]: But most people didn't. The people who never saw it work trusted it. The people who watched it make mistakes fired it, bet on themselves, and made less money doing it.
+
+Alora [1:08]: They picked being wrong their own way over being less wrong the algorithm's way.
+
+Acadia [1:13]: That is the question this whole quarter. When you make a choice, how much of it is really yours? The feed you scroll, the ride a driver accepts, the score that decides your first credit card, the algorithm you trust or refuse. All of them look like free choices.
+
+Alora [1:33]: Six guests told us why they usually are not.
+
+Acadia [1:37]: Over the last several months, I sat down with six people working where AI meets behavior and decision making. A behavioral economist who got tuberculosis patients in Kenya to finish their treatments using a text message. A financial policy expert who worked as the Deputy Assistant Secretary for Economic Policy at the United States Treasury and knows exactly who your credit score is quietly punishing. A sociologist who rode 5,000 miles with gig drivers, then went and worked inside Uber and came back out again. A political economist who wants to bring back the Luddites, but not the way you are picturing. A Microsoft researcher who spent 10 years building technology for the developing world and came home with a law about what technology cannot do. And a business school professor who figured out why you do not trust the algorithm, even when it is right.
+
+Alora [2:36]: I'm Alora.
+
+Acadia [2:38]: And I'm Acadia. And this is the Data, Behavior, and Human Systems mini-series recap.
+
+Alora [2:45]: Before we meet the guests, set it up for me. What ties these six conversations together?
+
+Acadia [2:51]: One question, six angles. How much of your life is a choice you made and how much is a choice someone else made for you, and then dressed up to look like yours?
+
+Alora [3:03]: That's a lot heavier than AI and behavior sounds.
+
+Acadia [3:07]: None of these six people think you are puppets. The setup is real, but once you can see it, you are not stuck. You just have to know where to look.
+
+Alora [3:17]: So, where do we start looking?
+
+Acadia [3:19]: Dr. Syon Bhanot, behavioral economist at Swarthmore and Wharton.
+
+Alora [3:25]: And he started with something I did not expect: tuberculosis.
+
+Acadia [3:29]: Which sounds like a strange place to start a conversation about choices. But a text message and a wristband made patients in Kenya two-thirds more likely to finish their treatment. Not a new drug, a reminder.
+
+Dr. Bhanot [3:43]: Just essentially reminding them at the right time and following up with them is really what people need to do this very important activity. And so we should think about people more as human beings, flawed human beings, rather than these perfect rational robots, which economics sometimes makes it sound like everyone is out there just doing a bunch of math at the grocery store to figure out what to buy, but really people are people and our irrationalities shine through.
+
+Alora [4:07]: This conversation starts by admitting people are bad at doing the obviously good thing.
+
+Acadia [4:13]: Can any of you name one person who has never put off something that takes four minutes? But once you accept that about people, nudging makes sense. His example is the cafeteria shelf. Put fruit at eye level and kids eat more fruit. Nobody took the chocolate away. It's still down there. You just made the fruit the easy grab.
+
+Alora [4:36]: That's a sneaky little thought.
+
+Acadia [4:40]: He agrees. He says flat out that is manipulation. His argument is that there is no version where you are not doing it. Somebody has to put the food somewhere. Once you know eye level wins, you cannot unknow it. So you might as well pick the option that is good for the person.
+
+Alora [5:01]: Okay, now do the version that isn't in a cafeteria.
+
+Acadia [5:05]: So, what about your phone?
+
+Dr. Bhanot [5:08]: They call you users for a reason: because you're hooked, basically, to this product. We say there are drug users and there are social media users. And that's pretty much the main two industries that refer to the people who use their products as users. So not a great company to be in.
+
+Acadia [5:23]: Same exact mechanism as the fruit shelf, different intention. That is the thread for the whole quarter.
+
+Episode 2: from nudges to numbers. Aaron Klein from Brookings, who used to be the chief economist of the Senate Banking Committee and helped write Dodd-Frank at the Treasury Department. Your credit score: the AI making the first call on your financial life has a name. It's FICO. It is a black box, and one of the biggest things it weighs is how long you have been in the system.
+
+Alora [6:00]: Which, for a 17-year-old, is zero.
+
+Acadia [6:04]: Zero. You start behind for the crime of being new. And a lot of young people do not get a score at all. They come back unscored, which is its own problem. He compared the whole thing to an SAT score that is not very accurate, but somehow matters enormously.
+
+Alora [6:23]: Great, and then there's the part that got me.
+
+Acadia [6:26]: There is a list of things a lender is flatly barred from using: race, religion, national origin, sex, and marital status. Congress wrote those into the Equal Credit Opportunity Act in the 1970s.
+
+Alora [6:41]: Okay, so that is handled.
+
+Acadia [6:44]: Except here's the study Klein pointed us to. Four researchers, one of them Manju Puri at Duke, got data on about 250,000 online purchases at a German furniture retailer. People were buying on invoice, so the company had to guess who would pay. And the researchers asked a simple question. How much can you predict from the things the website picks up for free, just because you showed up? Such as whether the phone is an iPhone or an Android, what time you checked out, what your email provider is, whether your own name is in your email address.
+
+Alora [7:24]: That is not financial information.
+
+Acadia [7:27]: None of it is, and it predicted default about as well as the actual credit score did. Slightly better in their data. Orders placed between midnight and 6 in the morning defaulted about twice as often as the average. People whose own name was in the email address defaulted less.
+
+Mr. Klein [7:52]: On the other hand, I don't feel like Macs are going out trying to get just white people. I don't think it's a product with a legacy and history that way. I could be wrong. Other people can disagree. But we need to be able to have those kinds of conversations. Why are Mac users better credit risks than PCs? What is that really telling us?
+
+Alora [8:10]: And nobody tells you which one you failed.
+
+Acadia [8:14]: He said it is confusing by design. If you knew your email address moved your score, you would go and make a new email address and then it would stop telling anyone anything. Meanwhile, it is illegal to use your gender to price your credit card. However, in most states it is perfectly [legal] to use it to price car insurance for that same 16-year-old.
+
+Alora [8:35]: Same kid, same day, two answers. So somebody should build a better one and swap it in.
+
+Acadia [8:43]: That is what I said, and he answers with an oboe.
+
+Alora [8:47]: With a what?
+
+Acadia [8:49]: An orchestra tunes to an oboe's A. Not because the oboe is most accurate, the violin is. They tune to the oboe because the oboe is the hardest thing in the room to tune. So if the oboe is a little flat, the whole orchestra goes a little flat on purpose.
+
+Alora [9:06]: Because the goal isn't being right. The goal is matching.
+
+Mr. Klein [9:10]: And so I've often said that the entire financial system is tuned to FICO, these credit scores, which are like an out-of-tune oboe. And so what's standing in the way is it's very difficult to get everybody to retune. And if a few people start doing things a little more accurately, the rest of the system isn't going to incorporate that.
+
+Alora [9:34]: So a better algorithm loses to a worse one everybody already uses.
+
+Acadia [9:40]: And here's the kicker. He thinks if FICO were invented today, it would fail every fairness test we have and never get approved. It only survives because it is old, baked into the system. New information gets held to a higher standard than the biased information it would replace.
+
+Alora [9:59]: Which quietly guarantees the old thing wins forever.
+
+Acadia [10:03]: Which is exactly the kind of problem that needs people to understand tech and the policy.
+
+Episode 3: from your bank to your car. Alex Rosenblat, who wrote Uberland. 5,000 miles riding with gig workers across 25 cities, then three years working inside Uber, then back out to investigate again.
+
+Alora [10:24]: So start with what she actually found.
+
+Acadia [10:27]: She found that the app is the boss, not a metaphor. The app assigns your work, rates your work, and decides whether you keep working. She has a name for that.
+
+Dr. Rosenblat [10:36]: Instead of having direct control over how people do their jobs, you have a system of algorithmic management that becomes an intermediary for how to control the labor process people subscribe to, without necessarily telling them exactly or precisely what they have to do to achieve their performance metrics. That has real implications for how workers are classified. If you can achieve control without that direct relationship, employers can elide some of the rules designed to protect workers.
+
+Alora [11:11]: Say the last part again in normal words.
+
+Acadia [11:14]: If you control a worker through a person, you are an employer, and a hundred years of law comes with that. Minimum wage, unemployment, the right to organize. However, if you control the workers through an app instead, you are just the platform they choose to use.
+
+Alora [11:33]: Same control, none of the obligations.
+
+Acadia [11:37]: That's the whole move, and it is not that the control is loose. It is tighter in some ways because it never sleeps.
+
+Alora [11:45]: Okay, so how does that actually reach the driver?
+
+Acadia [11:48]: Through what they are not told.
+
+Dr. Rosenblat [11:51]: Well, drivers never received, and it's not just Uber, drivers from Lyft, from others, don't receive an employee handbook saying, "These are what the rules are, and this is what your expectation is." They generally have some community guidelines, and they have instead performance metrics that are very changeable.
+
+Alora [12:11]: So, what do you do if you want to keep your job?
+
+Acadia [12:14]: You guess. That is her word. Drivers have to guess at what the right behavior is to please the algorithm. And the right behavior changes, and it changes by city. She watched drivers in Seattle opt out of carpool rides, while drivers in a Northeast city could not. Same company, same week.
+
+Alora [12:34]: So you're being graded on a rubric nobody will show you, and the rubric is different in the next town over.
+
+Acadia [12:42]: And you learn the rules from other drivers, in forums, from rumors, from watching who disappears.
+
+Alora [12:49]: Crowdsourcing your own handbook.
+
+Acadia [12:52]: Here's the sharpest version of it. For years, you could not see where a trip was going before you accepted it. So you did not know how far it is. You do not know what it pays and you do not know if it strands you somewhere with no ride back.
+
+Alora [13:08]: So it's a choice with the information removed.
+
+Acadia [13:12]: And the information is not missing by accident. The company has it. And if you decline, your acceptance rate moves. And if it moves too far, you can be deactivated. And nobody will tell you where that line is. She said drivers never have clear insight into how often deactivation actually happens. That is information only the platform holds.
+
+Alora [13:36]: And if it happens to you?
+
+Acadia [13:38]: That's the part she said mattered most. Some of these drivers have taken out a lease on their car. They have to put real money and real time into learning the platform. And then one day the account is off.
+
+Dr. Rosenblat [13:50]: But where the rubber really hit the road centered on accountability. If you're a driver who's taken out a lease or you've invested significant capital or time in learning these platforms and you're suddenly deactivated one day, what's your recourse? What do you do when things go wrong?
+
+Acadia [14:07]: The answer is that there is no manager to appeal to because the company's position is that it was never your manager.
+
+Alora [14:14]: I want to ask the obvious thing. Do drivers hate this?
+
+Acadia [14:18]: No, and I think that is important because it would be easy to tell this as a story about miserable people. A lot of the drivers she rode with genuinely valued the flexibility. She interviewed a woman in New Orleans whose son had bipolar disorder, who needed to be able to drop a shift when something happened. And she said some drivers actually prefer being told what to do by a computer over being told by a human supervisor.
+
+Alora [14:44]: So the flexibility is real.
+
+Acadia [14:47]: The word that is doing the damage is a different one.
+
+Dr. Rosenblat [14:50]: But the difference is these drivers were being valorized through corporate rhetoric about how they were entrepreneurs. And an entrepreneur or even just an independent contractor is supposed to be able to make informed choices about their decisions. And they really couldn't make those decisions in their own best interest under those limited and constrained circumstances.
+
+Alora [15:12]: That is the trick. You get called the boss of your own business, and then you get handed a job where you cannot see the pay before you take it.
+
+Dr. Rosenblat [15:21]: So, the sum of it, I would say, after all of these years, is that they have a lot of freedom to make really constrained choices. And they operate in that space, I think, to this day.
+
+Alora [15:33]: And she's finding the same shape in hospitals now.
+
+Acadia [15:36]: Same shape. She is auditing the forms you fill out at the registration desk. And what she keeps finding is a page that tells you that you have three choices about your data and then one button at the bottom.
+
+Alora [15:50]: Let me guess what it says: "I accept."
+
+Dr. Rosenblat [15:54]: If you have the ability or the right to say no, can you? And the answer is kind of shocking because often it's basically impossible.
+
+Alora [16:02]: So the illusion of free choice is not that somebody took the choice away.
+
+Acadia [16:07]: They left it right there in front of you. They just took away everything you would need to use it.
+
+Episode 4. Jathan Sadowski, political economist at Monash in Australia. He wrote Too Smart and The Mechanic and the Luddite, and hosts a podcast called This Machine Kills.
+
+Alora [16:26]: And he wants the word Luddite back.
+
+Acadia [16:28]: Here's what I did not know. When the Luddites broke into a workshop, they did not wreck everything in it. Some machines got destroyed, some got left alone. Same room.
+
+Alora [16:39]: How did they pick?
+
+Acadia [16:40]: By who owned it and how that owner treated people.
+
+Alora [16:44]: So they were aiming at something other than the machine.
+
+Acadia [16:47]: So this is a sentence I keep coming back to.
+
+Dr. Sadowski [16:50]: Smashing the machines, again, not because they were afraid of technology, but because they saw the technologies, the machines, as tools of larger political, economic, and social systems that were oppressing them, exploiting them, extracting their labor and value in various ways.
+
+Acadia [17:07]: The machine is not the thing doing it to you, that is the system. The machine is part of the thing you can reach. Somebody decided to cut the rate. Somebody decided the cheap goods were good enough. You cannot get at a decision. You can get at a frame.
+
+Alora [17:24]: So the hammer is aimed past the machine at whoever put it there.
+
+Acadia [17:28]: And once you see it that way, the label everyone uses is backwards.
+
+Dr. Sadowski [17:33]: You know, the Luddites, I always say, was a labor movement, right? It was not an anti-technology movement, it was a pro-labor movement.
+
+Acadia [17:40]: And they tried everything else first. They negotiated, they petitioned, they protested. And they were dismissed every single time. He gave an example of that today, in schools. Districts were sending laptops home with monitoring software on them. Keystrokes, microphone, camera. There were cases where families went into the settings, turned off recordings, and the laptop recorded them at home anyways.
+
+Alora [18:09]: And the laptop is the frame.
+
+Acadia [18:11]: Nobody is being surveilled by a laptop. Somebody signed that contract.
+
+Alora [18:16]: Which is the part everyone skips.
+
+Acadia [18:19]: And that is his sharpest point in the whole conversation.
+
+Dr. Sadowski [18:22]: And so, "I didn't deny your job application, an algorithm did," right? Or, "I didn't deny your promotion, an algorithm did." Or, "I didn't do this to you or that to you, an algorithm did," right? But that's deception, right? That is lying. It's cynical, because at the end of the day, the algorithm is never going to tap you on the shoulder and tell you to pack up, "This is my office now," right? There's always a boss behind the algorithm or behind the robot who has made a decision to use that technology to downsize, to reduce headcount, to lower wages, to degrade the quality of working conditions, right? There's always a boss, a consultant, a company behind those decisions. The technology just becomes used as a shield for it, right?
+
+Alora [19:13]: 200 years apart, and it's the same sentence. The machine is standing in front. So, what is the question?
+
+Dr. Sadowski [19:21]: We should hold up the technology and say, not "Does this thing spark joy?" but "Does this thing make my life better? Does it make you a better person? Does it contribute to social welfare in some way, right, making a better society?" And once we hold up and compare technologies to that very simple criteria, I think you'd be surprised at how many of them fail to pass that simple test.
+
+Acadia [19:48]: Instead of "Does this spark joy?" "Does this make my life better?" And it is the same question those workers were asking in a workshop. Not "Is this a good machine?" "Who is it good for?"
+
+Episode 5 zooms all the way out. Kentaro Toyama, 10 years at Microsoft Research, co-founded their research lab in India, now at the University of Michigan, wrote Geek Heresy.
+
+Alora [20:14]: And he is the one who says technology does not fix broken things.
+
+Dr. Toyama [20:19]: In the end, what technology does primarily is not necessarily to improve things, but to amplify whatever underlying human forces there already are. And so what that means is if the human forces are well-intentioned and capable, that's great. Technology makes things better. But in so many of the challenges that we were trying to address, the underlying human forces were indifferent or dysfunctional or sometimes outright corrupt. And in those situations, even the best-designed technology doesn't fix the problem.
+
+Alora [20:52]: And he learned that from a project that worked.
+
+Acadia [20:56]: His case study is this. There were rural schools in India, 30 kids, a handful of computers. So five or 10 kids crowded one machine and one confident kid takes the mouse and everybody else watches. So the fix seems simple and fruitful. His team plugs in a mouse for every kid and rewrites the software so everyone gets their own colored cursor. Five kids on one computer learn as much as five kids with five computers.
+
+Alora [21:24]: And then it leaves the lab.
+
+Acadia [21:26]: Principals locked the computers in closets because they were scared they would break. Teachers would not touch them because they felt insecure about their own skills. Almost no school had anyone to fix anything.
+
+Alora [21:39]: None of which is a technology problem.
+
+Acadia [21:42]: None of it. So his rule is this: follow the power. Look at who controls the technology and that tells you what it is going to amplify. Which right now, for AI, is a very small number of companies.
+
+Alora [21:56]: And then there is the detail.
+
+Acadia [21:58]: If the service is free, you are the product. And his version goes even further. If the AI guidance is free, your brain is the product. And his reason for this is kind of devastating. Your attention is your time, and your time is literally your life. Every video or ad is a piece of your life you donated so a company could sell it.
+
+Alora [22:23]: And he thinks AI mostly follows the law of amplification more than ever. But with a slight caveat.
+
+Acadia [22:31]: AI is the first technology we treat like a person. And research is starting to show it can be better than humans at changing your mind. Once a technology changes what you want, that is not just amplifying anymore.
+
+Episode 6, the most personal question of the quarter: why do we not trust algorithms even when they are better than us? Berkeley Dietvorst at Chicago Booth, who coined the term algorithm aversion.
+
+Alora [23:00]: And his own experiment surprised him.
+
+Acadia [23:03]: Completely. People made predictions for real money. Some watched an algorithm work first, some did not. He expected the people who saw it perform well would use it, and those who did not would opt not to. But the opposite thing happened. The people who never saw it just assumed it was great and used it. The people who watched it work saw it miss a bunch, decided it looked bad, and trusted themselves instead, even when the algorithm was still more accurate than the human.
+
+Dr. Dietvorst [23:36]: Even though the algorithm was better than people, it still made tons of mistakes all the time. And another handful would be close to right, and all the rest would be way off. And it turns out that's way better than the participants did themselves, and that would earn more money than they would, but it just didn't look very good. And so, people, once they saw that's how well the algorithm performed, they just decided, "I don't want to use that. That doesn't look good enough."
+
+Alora [24:10]: They gave up money to avoid watching something be imperfect.
+
+Acadia [24:15]: Real money. And the fix was not making it more accurate. The fix was letting people tweak it a little.
+
+Dr. Dietvorst [24:22]: People have learned that the algorithm makes a lot of mistakes and it's far from perfect. Just adopting it wholesale, without having any ability to do anything, makes you feel like you're adopting a system that's inevitably going to be wrong a lot. So you're kind of almost giving in and saying, "All right, I'm okay with being wrong a lot." And people don't like that. People don't like adopting a system where they know a lot of the time it's going to be wrong and I have to be okay with that. And so when you have just a little bit of your own judgment and you can change the predictions, it kind of gives you this feeling of, "I'm not accepting that I'm going to be wrong every time."
+
+Alora [25:05]: Then he separated the two things everybody smooshes together.
+
+Acadia [25:10]: This is the part that ties the whole quarter in a bow. Weather apps say 20% chance of rain during a concert you want to go to. That prediction can be flawless and still not tell you what to do.
+
+Alora [25:24]: Because it does not know how much I hate being rained on.
+
+Acadia [25:27]: Or how much you want to see that band. Only you know that.
+
+Dr. Dietvorst [25:31]: Algorithms are the predictions, and humans are the decisions. So those predictions are just part of the decision. Then I need to integrate that prediction with how I feel about different outcomes.
+
+Alora [25:40]: The machine can be better than you at predicting, but it's still your responsibility to decide what to do with that.
+
+Careers. Because everyone assumes there is one obvious way into this field.
+
+Acadia [25:53]: There is not. Not one of these six people started where they ended up. A chemist, a physicist, a finance major, a historian, an activist teenager, and a woman who followed drivers into the app company. Zero of them planned this.
+
+Alora [26:09]: So what do you do with that if you're fifteen and everyone is asking what your thing is?
+
+Acadia [26:14]: That is the thing I want people to sit with. This field does not reward picking the right lane at sixteen. It rewards being curious about two things at once until they crash into each other. Dr. Bhanot wanted to do foreign policy and diplomacy. He got to grad school right after the Iraq and Afghanistan wars started. Everybody kept pushing him towards national security, which he did not really care about. So he took other classes and fell into microeconomics. A year working in Kenya after college, partly at a refugee camp, is what showed him what he was best at. He describes the whole path as surfing. You steer the board, the ocean is stronger than you.
+
+Alora [26:57]: Aaron Klein?
+
+Acadia [26:59]: He was a high school kid at a beat-up school in a rich county. Holes in the wall, no athletic field, no parking lot. The county could only afford to rebuild one school that year and they picked the wealthier one.
+
+Alora [27:12]: And he organized.
+
+Acadia [27:14]: Class president, countywide school government, community rally, pressure on the officials. The vote flipped from five to four against to six to three in favor. The new building opened years after he graduated. His daughter goes there now. That whole fight is why he went into public service. And he was on the Senate Banking Committee before he turned twenty-five.
+
+Alora [27:39]: Alex Rosenblat?
+
+Acadia [27:41]: History and sociology degrees. Seven years of field work with drivers. Then she went and worked inside the company she had spent seven years studying from the outside. She left and went back to investigating.
+
+Dr. Rosenblat [27:54]: So, having experienced all of that and having written broadly about what it was like for drivers to have an algorithmic boss, a couple of years later, I was looking at what else I could know or learn or do to try to improve the outcomes or experiences for drivers.
+
+Alora [28:11]: And Jathan Sadowski.
+
+Acadia [28:13]: He was halfway through a polymer chemistry degree at a tech school working in a lab. Fully on the scientist track since childhood. He just needed to fill an elective.
+
+Alora [28:24]: One elective.
+
+Dr. Sadowski [28:26]: That one class really put me down this slippery slope for taking more and more philosophy courses, filling up my electives until eventually I was like, if I want to take more philosophy classes, I just have to change my major. And so I did.
+
+Alora [28:41]: He calls those sliding door moments.
+
+Acadia [28:44]: And he is honest that without that one class he would probably be in the lab right now living an entirely different life.
+
+Alora [28:52]: Kentaro Toyama?
+
+Acadia [28:54]: Physicist at Harvard, then a computer science PhD at Yale, then Microsoft. He only stopped building AI and started studying its effects after a decade of watching his own well-built projects die for reasons that had nothing to do with the code.
+
+Alora [29:10]: And Berkeley Dietvorst?
+
+Acadia [29:12]: Started as a finance major who thought predicting which stocks go up sounded amazing. Took a couple classes on human decision making by accident and realized what he loved was not making the predictions. It was figuring out how people make them at all.
+
+Alora [29:28]: There's something that connects all six.
+
+Acadia [29:31]: They all found the crossing point between two things.
+
+Alora [29:35]: Bhanot is a would-be diplomat who became a field experimentalist. Klein is a teenage organizer who became a financial economist. Rosenblat is a historian who became a technology investigator. Sadowski is a chemist who became a political economist. Toyama is a physicist who became a critic of his own industry. Dietvorst is a finance major who became a decision scientist.
+
+Acadia [30:03]: None of them are just one thing, and the reason they are valuable is exactly because they are not.
+
+Alora [30:09]: Do not prune your interests too early. The combination that feels random right now may be the thing that makes you irreplaceable later.
+
+Concrete skills. What do you actually need to build?
+
+Acadia [30:21]: Dr. Bhanot's answer is to go read real abstracts.
+
+Dr. Bhanot [30:25]: I think anybody listening here could go to the American Economic Review for the last two years of issues, read every abstract, it'll probably take you 20 minutes, and I'm sure that several of them will jump out to you as, like, "Ooh, that's kind of cool."
+
+Alora [30:42]: And his surprise skill?
+
+Acadia [30:44]: Charm. He was careful about the word. What he meant is not being insufferable. He walks into a government office to tell someone their forms are too complicated. But at the end of the day, he knows less about that program than the person who runs it every day. And he said the more education people have, the worse they usually are at remembering that.
+
+Alora [31:07]: Aaron Klein said networking, in the least glamorous sense.
+
+Acadia [31:11]: Cold email people.
+
+Mr. Klein [31:13]: Just reach out to people. People will respond. You reached out to me. I didn't know you. But I said, "This is an opportunity." And I was impressed by the fact that you reached out to me. And so people and networks make a massive difference in your life.
+
+Alora [31:30]: Which is a little funny given how this episode happened.
+
+Acadia [31:33]: It is the whole proof of the concept. I simply reached out. Alex Rosenblat said ethnography. Go sit with people a system happens to instead of only measuring them from a spreadsheet.
+
+Dr. Rosenblat [31:46]: It's the fact of doing qualitative research that gives you a grounding for how big promises are actually landing on people affected by them, the distribution of harms amongst people who are affected by those same technologies, as well as the benefits.
+
+Acadia [32:00]: Jathan Sadowski said critical reasoning straight up. What does this do? How does it work? Who does it work for? Why does it exist? And his point was that the products asking for the most trust are specifically designed so you never ask. And Kentaro Toyama's answer cuts against everything else in this quarter. Do not assume the technology is the fix. Ask who has power over it and what they want. And he explained why that is so hard to hear from inside the industry: "It is difficult to get a man to understand something when his livelihood depends on him not understanding it." And Berkeley Dietvorst said read the actual research instead of someone's summary of it.
+
+Alora [32:44]: And his surprise skill was the least cool one on this list.
+
+Acadia [32:48]: Time management. He said once you are a PhD student and then a professor, literally no one tells you what to do on any given day. The skill is taking something enormous and breaking it into things you can do this afternoon.
+
+Alora [33:03]: Read it carefully. Talk to real people. Ask who benefits before you believe the story.
+
+Acadia [33:09]: Aaron Klein said request your own free credit report and read it, because the more common your name is, the more likely it is carrying someone else's mistake. He has an Aaron Klein in New Jersey who messed up his. He said, open a bank or credit union account early and save something, even 1 or 2%, because the habit matters more than the amount.
+
+Alora [33:31]: That one is unusually actionable for a 17-year-old. Most career advice is not a thing you can do on the weekend.
+
+Acadia [33:38]: And Jathan Sadowski's test is the other one you can run today. Pick one app on your phone. Does it make my life better? Does it make society better off? That is the whole exercise.
+
+Alora [33:50]: And now for what type of media our guests suggest if people want to learn more.
+
+Acadia [33:55]: Dr. Bhanot said start with the Journal of Economic Perspectives, any issue in the last 20 years. It is written for normal humans so you can follow the ideas without drowning in math. Find the topic that grabs you.
+
+Alora [34:09]: Alex Rosenblat said email her. She will send reading recommendations based on what you actually care about. And Uberland is the full story behind episode 3.
+
+Acadia [34:20]: Jathan Sadowski pointed to his podcast, This Machine Kills, and both his books, which he said he wrote specifically so that people brand new to this stuff could get into it.
+
+Alora [34:31]: Kentaro Toyama pointed to Evgeny Morozov's books for anyone who wants to go deeper on why technology alone does not save the world. And he says to chase whatever you find genuinely interesting, because the world rewards experts and you may as well be an expert in something you like.
+
+Acadia [34:51]: And Berkeley Dietvorst said read research papers. He suggested "Accepting Error to Make Less Error" and "The Robust Beauty of Improper Linear Models in Decision Making."
+
+Bhanot said if the choice environment is designed, you get to ask who designed it and why. Klein said a person decides to weight the algorithm that way and a decision can be challenged. Rosenblat said a constrained choice is still a choice, and writing down what is happening is how it will eventually change. Sadowski said the "Does this make my life better?" test is something you can run right now, today, on anything in your pocket. Toyama says amplification only pushes in the direction of the underlying systems, which means changing who holds power changes what gets amplified. And Dietvorst said the machine can outpredict you and still will never make the decision for you. That part is yours.
+
+So the illusion is not that the choice is fake. The choice was never fully free and was never fully taken. There is a real decision buried in there somewhere and finding it is the key.
+
+Alora [36:05]: And that work is wide open.
+
+Acadia [36:08]: This has been Paths of Curiosity in an AI World. I'm Acadia,
+
+Alora [36:14]: and I'm Alora. Until next time, stay curious.

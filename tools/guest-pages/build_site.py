@@ -418,6 +418,8 @@ def ep_card(ep, g, up, show_series=False):
     label = f"Q{ep['q']} \u00b7 Episode {ep['ep']}" if show_series else f"Episode {ep['ep']}"
     if ep.get("release") and not ep["listen"]: label += f" \u00b7 Out {out_date(ep)}"
     more = f'<a class="more" href="{guest_href(g, up)}">Guest page{" and Path Finder" if g["has_pf"] else ""}</a>' if g else ""
+    for r in transcripts.recaps([ep], SERIES) if not g and ep.get("key") is None else []:
+        more = f'<a class="more" href="{transcripts.href(r, up)}">Read the transcript<span class="sr-only"> of the {e(SERIES[r["q"]]["title"])} recap</span></a>'
     tag = f'<span class="tag">{e(strip_tags(ep["tag"]))}</span>' if ep["tag"] else ""
     return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}{mins(ep)}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}{tag}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep)}</div></li>'''
 
@@ -666,12 +668,12 @@ def lessons_page(gs):
 
 def transcript_page(g):
     up = "../"
-    return "".join([head(f"Transcript: {g['name']} \u00b7 Paths of Curiosity in an AI World", f"Read the full interview with {g['name']} from Paths of Curiosity in an AI World.", up, f"Transcript {g['name']}"),
+    return "".join([head(f"Transcript: {g['name']} \u00b7 Paths of Curiosity in an AI World", f"Read the full {'recap of ' + SERIES[g['q']]['title'] if g.get('recap') else 'interview with ' + g['name']} from Paths of Curiosity in an AI World.", up, f"Transcript {g['name']}"),
         header(up, "episodes"), transcripts.page_body(g, SERIES, listen_btns(g["episode"])), footer(up)])
 
-def transcripts_page(gs):
-    return "".join([head("Transcripts \u00b7 Paths of Curiosity in an AI World", "Full transcripts of every Year 1 interview from Paths of Curiosity in an AI World.", "", "Transcripts"),
-        header("", "episodes"), transcripts.list_body(gs, SERIES, q_icon), footer("")])
+def transcripts_page(gs, eps):
+    return "".join([head("Transcripts \u00b7 Paths of Curiosity in an AI World", "Full transcripts of the Year 1 interviews and recaps from Paths of Curiosity in an AI World.", "", "Transcripts"),
+        header("", "episodes"), transcripts.list_body(gs + transcripts.recaps(eps, SERIES), SERIES, q_icon), footer("")])
 
 def topic_finder_page(questions):
     return "".join([head("Topic finder \u00b7 Paths of Curiosity in an AI World", "Search a question about AI, like \u201cCan AI be fair?\u201d, and read what each of our guests said about it, linked to the transcripts.", "", "Topic finder"),
@@ -775,6 +777,9 @@ if __name__ == "__main__":
         if g["has_pf"]:
             (OUT / "path-finder" / f"{pf_stem(g)}.html").write_text(card_html(g, False), encoding="utf-8")
             (OUT / "path-finder" / f"{pf_stem(g)}_low-ink.html").write_text(card_html(g, True), encoding="utf-8")
+    recaps = transcripts.recaps(eps, SERIES)
+    for r in recaps:
+        (OUT / transcripts.href(r)).write_text(transcript_page(r), encoding="utf-8")
     for q in SERIES:
         (OUT / "series" / f"{YEAR}-q{q}.html").write_text(series_page(q, eps, gs), encoding="utf-8")
         (OUT / "topics" / f"{SERIES[q]['topic']}.html").write_text(topic_page(q, eps, gs), encoding="utf-8")
@@ -788,7 +793,7 @@ if __name__ == "__main__":
     (OUT / "counselors.html").write_text(counselors_page(eps, gs), encoding="utf-8")
     (OUT / "clip-guide.html").write_text(clip_page(eps, gs), encoding="utf-8")
     (OUT / "lessons.html").write_text(lessons_page(gs), encoding="utf-8")
-    (OUT / "transcripts.html").write_text(transcripts_page(gs), encoding="utf-8")
+    (OUT / "transcripts.html").write_text(transcripts_page(gs, eps), encoding="utf-8")
     questions = topic_finder.load(gs)
     (OUT / topic_finder.INDEX).write_text(topic_finder.index(gs, questions), encoding="utf-8")
     (OUT / "topic-finder.html").write_text(topic_finder_page(questions), encoding="utf-8")
@@ -801,7 +806,7 @@ if __name__ == "__main__":
     pages = career_pages(gs)
     for rel, page in pages.items():
         (OUT / rel).write_text(page, encoding="utf-8")
-    update_sitemap(["lessons.html", *pages])
+    update_sitemap(["lessons.html", *(transcripts.href(r) for r in recaps), *pages])
     update_home(eps, gs, nxt)
     link_previews.add_tags(OUT, ver)
     print(len(gs), "guests,", sum(g["has_pf"] for g in gs), "Path Finders")
