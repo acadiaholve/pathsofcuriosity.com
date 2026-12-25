@@ -2,11 +2,13 @@
 :root { --navy: #081e6a; --panel: #0d1545; --cobalt: #255ff1; --cobalt-light: #5b87f5; --white: #e8f0fa; --text: #c6cfe6; --gray: #a8b4cc; --dark: #07090f; --gold: #e8b84b; --line: rgba(91,135,245,0.3); }
 * { margin: 0; padding: 0; box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 24px; }
-body { font-family: 'DM Sans', Arial, sans-serif; background: #0d1545; color: var(--white); line-height: 1.65; overflow-x: clip; }
-.skip-link { position: absolute; left: 12px; top: -60px; background: var(--gold); color: #07090f; padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; z-index: 10; }
+body { font-family: 'DM Sans', Arial, sans-serif; background: #0d1545; color: var(--white); line-height: 1.65; overflow-x: clip; overflow-wrap: break-word; }
+.skip-link { position: absolute; left: 12px; top: -60px; background: var(--gold); color: #07090f; padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; z-index: 100; }
 .skip-link:focus { top: 12px; }
 a { color: var(--cobalt-light); }
-a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--focus, var(--gold)); outline-offset: 2px; }
+/* Gold is too faint on white, so light panels use a blue focus outline */
+.feedback { --focus: #0f38a0; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 .hero { background: var(--navy); padding: 52px 0 44px; }
 .eyebrow { font-size: 15px; color: var(--gold); font-weight: 600; }
@@ -125,7 +127,7 @@ footer.site a { display: inline-block; padding: 6px 2px; }
   .pf-trail svg.pf-line path { stroke: #000; }
   a { color: #000; }
 }
-.fn { color: var(--gold); text-decoration: none; font-weight: 400; font-size: 0.7em; vertical-align: 0.4em; line-height: 1; padding: 6px 9px; margin: -6px -7px -6px -1px; }
+.fn { color: var(--gold); text-decoration: none; font-weight: 400; font-size: 0.7em; vertical-align: 0.4em; line-height: 1; padding: 6px 10px; margin: -6px -8px -6px -2px; }
 .fn:hover, .fn:focus-visible { text-decoration: underline; }
 
 .q-tile { width: 52px; height: 52px; border-radius: 12px; background: var(--navy, #081e6a); border: 1px solid rgba(91,135,245,0.35); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
@@ -294,7 +296,8 @@ footer.site .footer-links a:hover { color: var(--cobalt-light); }
 .feedback > p { font-size: 15px; color: #4a5578; line-height: 1.7; margin-bottom: 20px; }
 .feedback form { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px 20px; }
 .feedback label { display: block; font-size: 13px; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
-.feedback input[type=text], .feedback input[type=email], .feedback select, .feedback textarea { width: 100%; padding: 11px 13px; border: 1px solid rgba(37,95,241,0.25); border-radius: 8px; font: inherit; font-size: 15px; background: white; color: #07090f; }
+.feedback input[type=text], .feedback input[type=email], .feedback select, .feedback textarea { width: 100%; padding: 11px 13px; border: 1px solid #66749c; border-radius: 8px; font: inherit; font-size: 15px; background: white; color: #07090f; }
+.feedback ::placeholder { color: #5c6683; opacity: 1; }
 .feedback textarea { min-height: 96px; resize: vertical; }
 .feedback .full { grid-column: 1 / -1; }
 .feedback .check-row { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; color: #33405f; }
