@@ -1,0 +1,858 @@
+[
+ {
+  "slug": "fair",
+  "group": "AI and fairness",
+  "question": "Can AI be fair?",
+  "intro": "Guests who work in law, finance, medicine and research explain where unfairness gets in, and what could make AI fairer.",
+  "talk": "When a computer makes an unfair decision, who should have to fix it?",
+  "words": "fair fairness bias biased unbiased racist racism discrimination discriminate neutral equity equal justice unfair prejudice",
+  "quotes": [
+   {
+    "guest": "clarence-okoh",
+    "quote": "Often, when we implement these systems, we do it because we believe they're a race-neutral alternative to human decision-making. But the problem with that reasoning is that humans design these systems, and humans use and deploy these technologies. You can't take the social context out of the machine, either on the front end or the back end."
+   },
+   {
+    "guest": "nathan-wessler",
+    "quote": "But what test after test has shown is that it actually gets it wrong more often with darker-skinned people and people of color, as well as with women, younger people, and much older people.",
+    "about": "On face recognition"
+   },
+   {
+    "guest": "aaron-klein",
+    "quote": "Just like computers helped end a lot of the discrimination going on at the bank branch, AI can help end a lot of the discrimination going on in these algorithms, particularly for kids whose parents left them not an inheritance of money, but an inheritance of debt and bad credit reports.",
+    "about": "On credit scores and loans"
+   },
+   {
+    "guest": "natalie-pageler",
+    "quote": "Depending on the intervention, we can have one that makes things worse for a family, or one that helps improve health equity, makes things more fair, and gets some of our families with the highest burdens better care.",
+    "about": "On what a hospital does when AI predicts a family may miss a visit"
+   },
+   {
+    "guest": "veena-dubal",
+    "quote": "Algorithmic wage discrimination is the idea that different people can get different wages for the exact same work, based on an algorithmic determination of how much they should earn."
+   },
+   {
+    "guest": "ramesh-srinivasan",
+    "quote": "Anything and everything is conditioned by how we choose to see the world, or how a technology \"chooses,\" or how its designer, or the engineer who builds a learning algorithm, chooses to order information."
+   },
+   {
+    "guest": "berkeley-dietvorst",
+    "quote": "For example, no matter how good an algorithm is at predicting whether someone will commit a crime in the future, my belief is that you could never punish someone for a crime they haven't committed yet. Maybe that's just my morals and what I think is right. But just because an algorithm would be really good at predicting that doesn't mean we have to use it, and it doesn't mean it's right to take that prediction and act on it."
+   }
+  ]
+ },
+ {
+  "slug": "trust",
+  "group": "AI and fairness",
+  "question": "Can you trust what AI tells you?",
+  "intro": "AI can sound sure and still be wrong. Guests describe the mistakes they have seen and how they check.",
+  "talk": "How would you check an answer that sounds right but might be wrong?",
+  "words": "trust believe wrong mistake mistakes error errors hallucinate hallucination hallucinations accurate accuracy reliable true truth check verify fact facts correct lie lies lying chatgpt misinformation deepfake deepfakes fake fakes real",
+  "quotes": [
+   {
+    "guest": "julia-adler-milstein",
+    "quote": "And that's actually something that's really hard for humans to do in general: to look at something that's right most of the time and catch the few instances when it's not right."
+   },
+   {
+    "guest": "noah-kurinsky",
+    "quote": "I recently asked it a question about a model, and it returned something that I know from experience violates energy conservation. It had a great explanation, and that would have been a pretty hard thing to catch if you didn't have as much experience."
+   },
+   {
+    "guest": "natalie-pageler",
+    "quote": "We know about hallucinations, where the systems sometimes make up facts, and again, that's based on the technology underlying those systems. People need to be very aware of that and recognize that they are responsible for checking every piece of data."
+   },
+   {
+    "guest": "gabriel-wardi",
+    "quote": "Where I see people get in trouble, and it's not just with AI but with really any kind of clinical decision support, is when they fail to realize that it's a tool and it's not perfect. Blindly following a tool that says, \"Hey, do this,\" outside of the clinical context can get you in a lot of trouble."
+   },
+   {
+    "guest": "maura-grossman",
+    "quote": "When I give talks, I do a test called \"Real Maura, Fake Maura.\" I show my audiences ten pictures, five real and five fake, and most of the time nobody does better than chance: 50-50."
+   },
+   {
+    "guest": "nathan-wessler",
+    "quote": "The makers of face recognition algorithms don't even claim they can get it right all the time. It's an algorithmic best guess about which faces in the database seem most similar to the face being identified in the input photo."
+   },
+   {
+    "guest": "berkeley-dietvorst",
+    "quote": "In a lot of cases, the algorithm is just going to be better than us at making predictions. But we shouldn't take that for granted. We should tell the system, \"Prove it.\" Let's take its data and make sure it actually is good"
+   },
+   {
+    "guest": "artemis-spyrou",
+    "quote": "We still cannot trust that what comes out of the AI machine will be 100% correct on the first try. We're still the physicists, and we still need to control, diagnose, and make sure everything is correct."
+   },
+   {
+    "guest": "brian-oshea",
+    "quote": "if I'm trying to understand something about galaxies, I need to understand what my galaxy simulation code is and isn't capable of, so that when I see results from it, I have some intuition for which parts I can trust and which parts I can't."
+   }
+  ]
+ },
+ {
+  "slug": "decide",
+  "group": "AI and fairness",
+  "question": "Which decisions should people make, not AI?",
+  "intro": "From hospitals to courtrooms, guests draw the line between help from AI and handing it the choice.",
+  "talk": "Name a decision you would never want a computer to make for you. Why?",
+  "words": "decide decision decisions decisionmaker choose choice human humans judge judges judgment judgement jury court control oversight supervise person people responsible responsibility accountable blame",
+  "quotes": [
+   {
+    "guest": "berkeley-dietvorst",
+    "quote": "But the decision still rests with us, because we're the only ones who know how good the different outcomes are and how happy or sad we'd be in different cases."
+   },
+   {
+    "guest": "maura-grossman",
+    "quote": "because a human can use their empathy. A human can look at the whole circumstances and understand the difference between somebody stealing to feed their children, stealing to support a drug habit, and stealing just because they can."
+   },
+   {
+    "guest": "erin-holve",
+    "quote": "human judgment is absolutely critical when you're making decisions that are potentially going to affect the lives of millions of people."
+   },
+   {
+    "guest": "jathan-sadowski",
+    "quote": "There's always a boss behind the algorithm or the robot who has decided to use that technology to downsize, reduce head count, lower wages, or degrade working conditions."
+   },
+   {
+    "guest": "clarence-okoh",
+    "quote": "Whether you were going to have access to health insurance, or whether your kid was going to be able to enroll in a school, those decisions were always left to people. That's because we understood the gravity and sensitivity of those decisions. You're talking about choices that could fundamentally alter the trajectory of a person's life."
+   },
+   {
+    "guest": "jennifer-leonard",
+    "quote": "On one side, you absolutely want human input, because if you hear the litigants' stories, you're in a better position as a human being to really contextualize and rule accordingly. The counterargument is: do we really want people who can be swayed emotionally making these decisions, or do we want a strict interpretation of the law meted out evenly across all situations by an AI?",
+    "about": "On whether AI should ever decide court cases"
+   },
+   {
+    "guest": "julia-adler-milstein",
+    "quote": "are we going to get to a point where AI is more the decision-maker, and the humans are flipped into a role of more oversight and approval, while the thinking and decision-making work really sits with AI?"
+   },
+   {
+    "guest": "brian-oshea",
+    "quote": "But things I would never let AI do are formulate actual research questions and interpret results. That's the crucial part of the research process."
+   }
+  ]
+ },
+ {
+  "slug": "rules",
+  "group": "AI and fairness",
+  "question": "Who should make the rules for AI?",
+  "intro": "Lawyers, researchers and people who have worked in government on laws, rights and what the rest of us can do.",
+  "talk": "If you could write one rule for AI at your school, what would it be?",
+  "words": "rule rules law laws legal regulate regulation regulations government policy policies congress politics illegal ban governance rights",
+  "quotes": [
+   {
+    "guest": "nathan-wessler",
+    "quote": "One, of course, is to make our voices heard to lawmakers and the people setting policy, whether that's sending emails and letters, showing up at forums, or building coalitions at the local level, or even in our schools, to advocate for policies that protect us."
+   },
+   {
+    "guest": "clarence-okoh",
+    "quote": "But when that decision-making shifts from a human being to a machine, it becomes much more difficult to hold anyone accountable, because we don't really have comprehensive legal frameworks in the United States that specifically address the harms and consequences of artificial intelligence and automation."
+   },
+   {
+    "guest": "ramesh-srinivasan",
+    "quote": "And third, governance. We, the stakeholders, should have power over designing these technologies in lots of ways, and we should be able to audit them."
+   },
+   {
+    "guest": "veena-dubal",
+    "quote": "But I see a lot of state-level efforts to regulate this practice, because there's some bipartisan support for the idea that if you work really hard, you should be able to earn enough to support yourself. That's a basic idea of fairness under capitalism.",
+    "about": "On algorithms that set workers’ pay"
+   },
+   {
+    "guest": "jathan-sadowski",
+    "quote": "We can formalize these principles in policy or in our communities: what technologies we use, how we assess and evaluate them, and how we get rid of technologies that already exist but maybe shouldn't."
+   },
+   {
+    "guest": "alex-rosenblat",
+    "quote": "What are the real nodes of resistance or adoption that people are experiencing, and so what frameworks can we use to govern these technologies?"
+   },
+   {
+    "guest": "aaron-klein",
+    "quote": "Nothing's going to be perfect. Something will lean toward either too much cross-subsidization or too much reliance on immutable characteristics, and we have to hold hands and make some agreements about what is and isn't allowed.",
+    "about": "On fair rules for insurance and credit"
+   },
+   {
+    "guest": "christopher-longhurst",
+    "quote": "For us to dramatically change the way we deliver healthcare, we're going to have to change the way we pay for healthcare and the way we regulate healthcare."
+   }
+  ]
+ },
+ {
+  "slug": "personal-information",
+  "group": "AI and you",
+  "question": "What happens to your personal information?",
+  "intro": "Your phone, your car, your doctor's office and your apps all collect information. Guests explain where it goes.",
+  "talk": "Which app on your phone knows the most about you, and how could you find out?",
+  "words": "privacy private personal information data tracking track location phone surveillance spying watching watch camera cameras facial recognition consent record records sell sold collect hipaa",
+  "quotes": [
+   {
+    "guest": "nathan-wessler",
+    "quote": "Once you have a cell phone, unless you put it into airplane mode and make it an expensive paperweight, the phone company is going to know where you are. They're gathering that location information, and you can't avoid it. Once that location information exists, it tells everything about you: everywhere you go over time, and, by comparing different people's location information, who you're near and who you're spending time with."
+   },
+   {
+    "guest": "alex-rosenblat",
+    "quote": "It can be as simple as a form saying you have three choices about how your data can be used, and when you scroll to the bottom to make your choice, there's one button, and it says \"I accept.\" To do anything other than accept, you'd have to send a bunch of emails back and forth with the vendor and verify it later.",
+    "about": "On forms that ask to share your health data"
+   },
+   {
+    "guest": "jathan-sadowski",
+    "quote": "You're not paying money to use Instagram, but you are paying by giving Instagram an incredible amount of data, which is then used for targeted advertising and sold on to other companies for other purposes."
+   },
+   {
+    "guest": "erin-holve",
+    "quote": "But when an individual uploads a lot of their personal health information to a commercial product, like a large language model or a chatbot, some of that information is not necessarily protected by HIPAA, because you have decided to put your own information into a commercial product."
+   },
+   {
+    "guest": "aaron-klein",
+    "quote": "It could know quite a bit. It could know where you go to school, where you live, and have a rough guess of how much your parents make. The amount of information out there about people is wild, and it's a bit of a black box.",
+    "about": "On what an AI credit system could know about you"
+   },
+   {
+    "guest": "ramesh-srinivasan",
+    "quote": "We should know what's being collected about us, by whom, and how it's being used. We should have the right to opt out of surveillance and data collection as the default, rather than the converse, which is what's happening."
+   },
+   {
+    "guest": "mayank-goel",
+    "quote": "Can I provide the doctor a window into the child's behavior in that math class and see what is really happening, but without putting in cameras, because I do not want to invade the privacy of everyone involved?",
+    "about": "On using technology to help children with hyperactivity"
+   }
+  ]
+ },
+ {
+  "slug": "apps",
+  "group": "AI and you",
+  "question": "How do apps keep you scrolling?",
+  "intro": "Researchers who study choices and technology explain what your feed is built to do.",
+  "talk": "Look at the last app you opened. What does it want you to do next?",
+  "words": "app apps scroll scrolling feed feeds algorithm algorithms social media tiktok instagram youtube addicted addiction addictive attention screen phone nudge manipulate",
+  "quotes": [
+   {
+    "guest": "syon-bhanot",
+    "quote": "When you log off, it's a failure for them. They want to keep your eyeballs there. So what do they do? They use tricks and tools on the platform to manipulate you into staying. They want to show you an infinite stream of entertaining content. Why? Because they want to sell your attention to an advertiser, and they can't sell your attention if you're not on the platform anymore."
+   },
+   {
+    "guest": "kentaro-toyama",
+    "quote": "Most social media platforms sell your attention as a user to advertisers. We all think we're getting something out of it, and that's probably at least a little bit true. But the people getting the most out of a social media platform are the advertisers who are willing to pay a large amount of money to get things in front of you."
+   },
+   {
+    "guest": "ramesh-srinivasan",
+    "quote": "So I would caution us not to assume that we like something and TikTok fills that need, rather than TikTok creating what we like. Maybe it's more the latter."
+   },
+   {
+    "guest": "jathan-sadowski",
+    "quote": "You use ChatGPT, you use Claude, you use one of these large language models, and the way they're designed to interact with users is to make you forget that you're interacting with a technology owned by a massive company, and to make you forget that the company has an imperative around engagement. It wants you to keep using the technology."
+   },
+   {
+    "guest": "alex-rosenblat",
+    "quote": "You could talk all day about how someone could be exploited by a data-centric system, whether it's Meta or anything else, but they also gain some affective benefits, some joy, every time someone clicks a like button on their post."
+   }
+  ]
+ },
+ {
+  "slug": "power",
+  "group": "AI and fairness",
+  "question": "Who gains from AI, and who gets left out?",
+  "intro": "New tools do not help everyone equally. Guests ask who they are built for.",
+  "talk": "Pick one piece of technology you use. Who does it help most?",
+  "words": "power powerful benefit benefits rich poor money companies company tech big wealth workers inequality left out gain profit business corporations access",
+  "quotes": [
+   {
+    "guest": "kentaro-toyama",
+    "quote": "What the law of amplification says is that you have to look at who has power over a technology to see what gets amplified. With AI, at least for now, it's very clear that it's a handful of people and companies who have the ability to create it, and then, of course, the organizations that ultimately purchase AI and decide how it will be used."
+   },
+   {
+    "guest": "jathan-sadowski",
+    "quote": "Whose power is materialized in the technologies? Whose power is exercised, increased, or enhanced through the technologies? And on the other side of that, who is disempowered through technologies in various ways?"
+   },
+   {
+    "guest": "veena-dubal",
+    "quote": "It's not just matching supply and demand. It's fundamentally creating a labor market, creating a ride-hail market or a food delivery market, and manipulating both through algorithmic decision-making in ways that ensure you pay as much as you might be willing to pay and I earn as little as I might be willing to earn.",
+    "about": "On ride-hail and food delivery apps"
+   },
+   {
+    "guest": "jennifer-leonard",
+    "quote": "Those companies hire large defense firms with tons of associates to throw at a case, and the plaintiff side doesn't have that. If plaintiff-side firms can leverage AI to level the playing field with those gigantic firms, I think you'll get better, more just outcomes and happier practitioners on the plaintiff side.",
+    "about": "On companies being sued, and the small firms on the other side"
+   },
+   {
+    "guest": "ramesh-srinivasan",
+    "quote": "But if those algorithms are written by and for a few folks, with the goal of constantly trapping us, gathering our data, or influencing our desires and beliefs, you can imagine the devastating consequences for democracy or for any sort of basic economic dignity."
+   },
+   {
+    "guest": "alex-rosenblat",
+    "quote": "If you're a driver who's taken out a lease, or invested significant capital or time in learning these platforms, and you're suddenly deactivated one day, what's your recourse? What do you do when things go wrong?"
+   },
+   {
+    "guest": "natalie-pageler",
+    "quote": "For many reasons, we tend to have less data available for kids. In general, kids are healthier than adults, thankfully, so when you're looking at any one pediatric medical condition, you may have a lot less data around it."
+   }
+  ]
+ },
+ {
+  "slug": "jobs",
+  "group": "Jobs and finding your path",
+  "question": "Will AI take people's jobs?",
+  "intro": "Our guests do not all agree. Some expect fewer beginner jobs, and others expect new kinds of work.",
+  "talk": "Which parts of a job you want could AI do, and which parts would still need you?",
+  "words": "job jobs work working worker workers career careers replace replaced replacing employment unemployment unemployed hire hiring hired fired automation taking lose",
+  "quotes": [
+   {
+    "guest": "christopher-longhurst",
+    "quote": "First of all, I don't think humans are going anywhere in healthcare, both on the patient side and the caring side. And that's not just our bedside clinicians. That's lots of managers and leaders, the people who are figuring out how we can deliver the highest-quality care. It's the researchers. All those people are going to continue to be needed."
+   },
+   {
+    "guest": "syon-bhanot",
+    "quote": "A lot of the skills AI can replace first are the kinds of skills you would hire an entry-level young person for, and increasingly it's creeping up the skills ladder as well."
+   },
+   {
+    "guest": "veena-dubal",
+    "quote": "I think initially we're going to see a lot of labor displacement. We're already seeing computer scientists not getting hired right out of college. But the reality is that in a few years, these same companies are going to realize that if they don't train computer scientists, they won't have the next generation of computer scientists."
+   },
+   {
+    "guest": "jennifer-leonard",
+    "quote": "I think AI will replace some lawyers, but I actually think the number of lawyers could stay the same or grow, for a few different reasons. One is that our system of justice and system of laws is so badly constructed that right now lawyers are only addressing a little under 10% of the total civil legal needs of the American population."
+   },
+   {
+    "guest": "clarence-okoh",
+    "quote": "The idea that 90% of jobs are going to be replaced by AI is very much industry propaganda with no basis in reality."
+   },
+   {
+    "guest": "maura-grossman",
+    "quote": "To be really honest with you, it's the first time I can't really give a good answer to that question, because none of us know where this is going, how good it's going to get, what jobs it's going to take over, and whether there will be new jobs. I can guarantee you that things are not going to look the same in five or ten years as they look now."
+   },
+   {
+    "guest": "daniel-whiteson",
+    "quote": "I'm not worried about AI taking my job. We're always going to be doing physics. We're always going to have questions about the universe, no matter what AI can do, and no matter what aliens share with us. We're always going to be curious. We just have to keep following that curiosity and asking questions."
+   },
+   {
+    "guest": "aaron-klein",
+    "quote": "The traditional way to break into academia was as a research assistant, and AI is doing research assistants' jobs in ways that will make senior people like me need research assistants less. So I think it will be a little harder to break in."
+   },
+   {
+    "guest": "mayank-goel",
+    "quote": "For example, a lot of people say that AI will take a lot of the jobs humans do. There are reasons to believe that might happen, but I think one thing we're forgetting is that we will also have automated ways for everyone's problems to get solved at an individual level."
+   }
+  ]
+ },
+ {
+  "slug": "new-jobs",
+  "group": "Jobs and finding your path",
+  "question": "What new jobs could AI create?",
+  "intro": "Guests describe jobs that barely existed when they were in school, and ones that are starting now.",
+  "talk": "What problem has AI caused that someone could be paid to solve?",
+  "words": "new job jobs future create created emerging careers opportunities opportunity exist auditor governance",
+  "quotes": [
+   {
+    "guest": "jennifer-leonard",
+    "quote": "But I think there will be people who are systems designers; AI auditors, who go in and verify the outputs of AI, almost like fact-checkers; and editors of AI output, who learn the voice of wherever they're working and apply that voice to what AI has produced."
+   },
+   {
+    "guest": "julia-adler-milstein",
+    "quote": "I definitely think AI has created a need for what we usually call AI governance, which is the oversight of AI tools. Some of that is deciding what tools a given health system needs. What problems are they trying to solve, and how do we find the right AI strategies to address those problems? That's the strategic piece. Then there's the oversight piece: how do we ensure that a tool is safe and effective?"
+   },
+   {
+    "guest": "clarence-okoh",
+    "quote": "One thing that's really striking to me is that a lot of the jobs I've done didn't actually exist when I was a kid. In 2005, the idea of being a civil rights attorney focused on AI would have been, \"Whoa, what are you talking about?\" So being open to change and to experimenting with different possibilities in your career, especially when you're younger, is so important."
+   },
+   {
+    "guest": "shohini-ghose",
+    "quote": "Similarly, the quantum industry will involve a lot of different skill sets, like project management. If you're more interested in the hardware side, building a quantum computer also needs things like electrical work and plumbing, which don't seem like they'd be quantum, but if those are trades you have experience in, they are absolutely useful."
+   },
+   {
+    "guest": "natalie-pageler",
+    "quote": "I had an engineering background in undergrad, so I had a little bit of a technology background, but I didn't know what clinical informatics was, because it didn't exist."
+   },
+   {
+    "guest": "aaron-klein",
+    "quote": "I think AI is changing it in the sense that the more you know about AI and how to use it, the more valuable you'll be. People used to want somebody who could write computer code. Now they want somebody who can instruct an AI to write it."
+   }
+  ]
+ },
+ {
+  "slug": "not-sure",
+  "group": "Jobs and finding your path",
+  "question": "What if you don't know what you want to do yet?",
+  "intro": "Many of our guests did not know either. Here is how they found their way.",
+  "talk": "What is one thing you could try this month to learn what you like?",
+  "words": "unsure undecided decide know dont lost confused path major career passion choose choosing future find figure grow up change mind direction",
+  "quotes": [
+   {
+    "guest": "maura-grossman",
+    "quote": "When I was at Brown University, I had no idea what I wanted to be when I grew up."
+   },
+   {
+    "guest": "daniel-whiteson",
+    "quote": "So try a bunch of different things. Try different kinds of research. Try computational work, try spending time in the lab, try theoretical work, try different fields. See how you react, and pay close attention to the voice inside you that tells you whether you're having fun. Don't just do the things you think you're supposed to like. Do the things you actually enjoy."
+   },
+   {
+    "guest": "nathan-wessler",
+    "quote": "What has served me best is to make the best decision I can when that decision is in front of me."
+   },
+   {
+    "guest": "clarence-okoh",
+    "quote": "Don't feel like you have to make one decision and stick with it. I find that the people who enjoy their work the most are those who give themselves license to experiment with a whole bunch of different things, things that make sense and are intuitive, and sometimes things that don't."
+   },
+   {
+    "guest": "gabriel-wardi",
+    "quote": "I wasn't one of those people who knew at five years old that they wanted to be a doctor, and whose entire life's quest was to achieve that goal."
+   },
+   {
+    "guest": "artemis-spyrou",
+    "quote": "As I mentioned, when I was in high school, I didn't even know this field existed. I knew that I liked math and physics and was good at them, and I also liked to explain things. So I was thinking maybe I'd go to college, study either math or physics, and become a high school teacher."
+   },
+   {
+    "guest": "veena-dubal",
+    "quote": "As a student, I didn't have a clear vision of what I wanted to do. I remember thinking, even in college, \"Gosh, I want to have purpose in life. I want to make sure that whatever I do has an impact on other people. I want to make the world a more just and equal place.\" But I didn't really know how that was going to happen."
+   },
+   {
+    "guest": "syon-bhanot",
+    "quote": "But those moments that get you on a path, and help you develop and figure out what you want to do, can happen well after college, in some cases into your 30s and sometimes even your 40s."
+   },
+   {
+    "guest": "jennifer-leonard",
+    "quote": "I actually think it's as important to know what you don't want to do as it is to know what you do want to do."
+   },
+   {
+    "guest": "jathan-sadowski",
+    "quote": "It's very rare to set your mind, when you're a student or a young person, on \"This is the thing I'm going to do in my life,\" then go step by step in a linear way and achieve it, and say, \"Okay, I did exactly what I said I was going to do when I was 15, or 18, or 25.\""
+   }
+  ]
+ },
+ {
+  "slug": "study",
+  "group": "Jobs and finding your path",
+  "question": "What should you study in a world with AI?",
+  "intro": "Guests share the subjects that turned out to matter, including some they never expected.",
+  "talk": "Which of your classes do you think will still matter in twenty years?",
+  "words": "study studying college major majors subject subjects class classes school degree university science math humanities art arts physics biology philosophy economics learn law medical",
+  "quotes": [
+   {
+    "guest": "mayank-goel",
+    "quote": "But basic sciences are definitely the most important thing, because those are the things that don't change; those are the principles of our being here."
+   },
+   {
+    "guest": "brian-oshea",
+    "quote": "getting as much math, physics, and programming into your brain as you possibly can is, I think, the most important thing to do at that stage."
+   },
+   {
+    "guest": "natalie-pageler",
+    "quote": "Again, I had a background in engineering and went to medical school. I didn't think those two aligned, and I've found so many places where my knowledge in different fields has really helped me see a clear path forward."
+   },
+   {
+    "guest": "jathan-sadowski",
+    "quote": "That one class put me on a slippery slope to taking more and more philosophy courses and filling up my electives, until eventually I realized, \"If I want to take more philosophy classes, I just have to change my major.\""
+   },
+   {
+    "guest": "ramesh-srinivasan",
+    "quote": "But I was also taking classes in comparative literature, anthropology, sociology, geography, and economics, almost anything and everything, and all of that influenced me."
+   },
+   {
+    "guest": "berkeley-dietvorst",
+    "quote": "If you just do what's interesting and what you're really excited about, in a lot of cases you'll keep going down that path and learn the things you need to learn to do what you find exciting."
+   },
+   {
+    "guest": "kentaro-toyama",
+    "quote": "The world rewards people who are experts at something, and you might as well be an expert at something you find super interesting."
+   },
+   {
+    "guest": "christopher-longhurst",
+    "quote": "You can go into engineering and software, and you can help with healthcare. You can go into medical school, veterinary school, or nursing school and help with healthcare. But you could also go into health policy. You can help from a public policy and legislative standpoint, at the state or federal level."
+   }
+  ]
+ },
+ {
+  "slug": "coding",
+  "group": "Jobs and finding your path",
+  "question": "Do you still need to learn to code?",
+  "intro": "AI can write code now. These guests still see good reasons to understand it, and some never needed it.",
+  "talk": "What is something you can do with a tool but could not do without it? Does that matter?",
+  "words": "code coding programming program programmer computer science software developer python learn math technical engineer",
+  "quotes": [
+   {
+    "guest": "brian-oshea",
+    "quote": "So it's really important to know how to program, so that when the tools don't work correctly, you have some idea of why."
+   },
+   {
+    "guest": "noah-kurinsky",
+    "quote": "I think the days when people need to understand computing languages are over, and I think some people are upset about that. I'm not particularly upset. Like I said, I always thought of it as a foreign language, and in much the same way, I think a universal translator would be good for humanity."
+   },
+   {
+    "guest": "shohini-ghose",
+    "quote": "Even though AI can write the code, humans should be able to write some basic level of code. We may not need to do it in our everyday coding life or career, but when we need it, we should be able to go back and say, \"Yep, I can identify that issue.\""
+   },
+   {
+    "guest": "michael-zevin",
+    "quote": "So learning how to code, and how to use these AI tools to help you code more efficiently, is going to be essential for people who want to go into the field moving forward."
+   },
+   {
+    "guest": "artemis-spyrou",
+    "quote": "If you had asked me this question five years ago, I would definitely have said you should learn programming, because it's something you don't know about in advance, but you'll need it every day of your life as a researcher. That's the part that may now get reduced."
+   },
+   {
+    "guest": "julia-adler-milstein",
+    "quote": "And then there are people like me, who are very technologically inept. I couldn't program. I don't build AI tools. But I'm fundamentally interested in the question of how AI tools will change the way humans do their work."
+   },
+   {
+    "guest": "nathan-wessler",
+    "quote": "I don't have a technical background at all, not a computer science or engineering degree. I was a political science major in college with a minor in peace and conflict studies. So I've learned the technology side of the job as I've gone"
+   },
+   {
+    "guest": "maura-grossman",
+    "quote": "I thought you'd have to be really, really good at math, but I've been able to do what I do without a very strong math background. So even if math scares you, I wouldn't run off and say this isn't a field you could go into."
+   },
+   {
+    "guest": "berkeley-dietvorst",
+    "quote": "If you didn't have programming skills and you were using some survey software, you could only do the things you knew how to program or that the software allowed. Now, with AI, people can do all kinds of new things, because AI can help them build whatever study they can imagine."
+   }
+  ]
+ },
+ {
+  "slug": "skills",
+  "group": "Jobs and finding your path",
+  "question": "What skills will matter most?",
+  "intro": "Writing, asking good questions and working with people come up again and again.",
+  "talk": "Which of these skills do you already have, and which would you like to build?",
+  "words": "skill skills important matter writing write reading read communication communicate critical thinking curiosity teamwork collaboration creativity creative listening ability talent future need",
+  "quotes": [
+   {
+    "guest": "veena-dubal",
+    "quote": "Writing is not just output. It's not just that you need to write an essay, so you ask ChatGPT to write an essay, and then you have an essay. Writing is itself a process that helps you think critically in a way that's quite useful for policy, for teaching, and for organizing."
+   },
+   {
+    "guest": "artemis-spyrou",
+    "quote": "I have never in my life run an experiment by myself, or even with just my own research group."
+   },
+   {
+    "guest": "jathan-sadowski",
+    "quote": "I think the single most important skill is critical reasoning: being able to ask hard questions. What does this thing do? How does it work? Who does it work for? Why does it exist? What is it doing in my life and in society?"
+   },
+   {
+    "guest": "christopher-longhurst",
+    "quote": "But increasingly, I think systems thinking, systems design, or systems engineering is a critical skill. We need to think about how we care for populations, and how we get the outcomes we want by setting up the processes, policies, and technology that drive those outcomes. So the more systems thinkers we produce, the better."
+   },
+   {
+    "guest": "natalie-pageler",
+    "quote": "The tools are evolving so quickly that it's important not only to teach people about the newest tools, but to teach people how to constantly learn."
+   },
+   {
+    "guest": "clarence-okoh",
+    "quote": "Art has this really powerful ability to bridge the reality of injustice and the advocacy to respond to it."
+   },
+   {
+    "guest": "jennifer-leonard",
+    "quote": "The ability to take complex facts and tell stories about them, the ability to empathize with different actors, including your clients, and the ability to persuade are all going to be really valuable, even more valuable skills"
+   },
+   {
+    "guest": "brian-oshea",
+    "quote": "As a physicist, I do a shocking amount of writing. This is something I think surprises many students in physics, and many PhD students in STEM in general. I've always loved to write. I write journal articles, which people read, and that's how we communicate science."
+   },
+   {
+    "guest": "maura-grossman",
+    "quote": "There will always be a place for people who are analytical, who can solve problems, and who are flexible. Most people are not flexible. Most people are rigid and have a really hard time dealing with change."
+   },
+   {
+    "guest": "noah-kurinsky",
+    "quote": "But especially for problems where there are a million different approaches, having the insight to know which five out of those million are worth pursuing is what really matters."
+   }
+  ]
+ },
+ {
+  "slug": "start",
+  "group": "Jobs and finding your path",
+  "question": "How can you start now, while you are still in school?",
+  "intro": "Small first steps that guests took themselves or suggest to students.",
+  "talk": "Which of these steps could you take before the end of the month?",
+  "words": "start started begin beginning high school student students teen teenager now internship volunteer volunteering research experience club email mentor network networking opportunity job shadow",
+  "quotes": [
+   {
+    "guest": "gabriel-wardi",
+    "quote": "I didn't know anyone who worked in a hospital. I just asked to volunteer there, and it worked out quite well. If you have a specific interest, reaching out to someone about working with them is a great way to get started."
+   },
+   {
+    "guest": "aaron-klein",
+    "quote": "just reach out to people. People will respond. You reached out to me, and I didn't know you. I saw it as an opportunity, and I was impressed that you reached out. People and networks make a massive difference in your life."
+   },
+   {
+    "guest": "berkeley-dietvorst",
+    "quote": "pick a couple of academic papers that sound interesting and challenge yourself to actually read them."
+   },
+   {
+    "guest": "clarence-okoh",
+    "quote": "So whatever piques your interest, reach out, connect with people, and learn more about their work and their career paths."
+   },
+   {
+    "guest": "syon-bhanot",
+    "quote": "It's pretty easy to read a bunch of abstracts and find what grabs you within five minutes."
+   },
+   {
+    "guest": "shohini-ghose",
+    "quote": "if you go to IBM Quantum, IBM's quantum website, they have a lot of introductory materials you can learn from and start playing with. You can even try out a quantum computer for yourself."
+   },
+   {
+    "guest": "veena-dubal",
+    "quote": "I would say go look for information about the things you care about. Sometimes it's an uphill battle; you have to learn some basic things before you understand what people are talking about. But read books too. Look for syllabi online on labor law and political economy, and start reading the things on the syllabus. Engage your curiosity in a way that helps you feel you can be a part of these worlds and movements."
+   },
+   {
+    "guest": "noah-kurinsky",
+    "quote": "Ask good questions, and then follow up with, \"What is a good book or article I could read to learn more about this?\" That's a really productive way to both learn about the science and learn how to use AI tools productively."
+   },
+   {
+    "guest": "erin-holve",
+    "quote": "As I mentioned, you don't have to be in graduate school, and you don't have to be working in AI, to start thinking about how to ask good questions, or to consider things like: How could my school promote healthy behavior? How could my neighborhood promote health? How could my interactions online, and the resources I use, be healthier?"
+   }
+  ]
+ },
+ {
+  "slug": "setbacks",
+  "group": "Jobs and finding your path",
+  "question": "What if it doesn't work out?",
+  "intro": "Quiet inboxes, failed experiments and wrong turns, from people who kept going.",
+  "talk": "Think of something that did not work the first time. What did you learn from it?",
+  "words": "fail failure failing failed setback setbacks stuck quit quitting give rejected rejection wrong mistake scared afraid risk hard discouraged persistence keep trying nothing",
+  "quotes": [
+   {
+    "guest": "daniel-whiteson",
+    "quote": "I spent two summers working in plasma physics labs before I realized I didn't like it at all. It just wasn't my thing. It was all vacuum tubes or magnetohydrodynamics calculations, and no shade on the people doing it. It's great for them. But research is very personal. Do you find it fun or not? It's not a judgment on the subject. It's just a reflection of who you are."
+   },
+   {
+    "guest": "mayank-goel",
+    "quote": "And if people don't believe in your idea right now, keep trying. At some point, you'll be able to convince others of the value of your idea. And on a similar note, one more thing that comes to mind is something my advisor told me: if you ask someone and they say no, go ask someone else."
+   },
+   {
+    "guest": "gabriel-wardi",
+    "quote": "Just because someone doesn't respond to you doesn't mean they don't like you or don't think you're good enough. It might just be that they've got 200 emails from that day and are caught up with any number of other things. So that persistence, I think, can go a long way."
+   },
+   {
+    "guest": "jennifer-leonard",
+    "quote": "If it works out, that's incredible. If it doesn't, you've learned something else about what you don't like to do."
+   },
+   {
+    "guest": "artemis-spyrou",
+    "quote": "Sometimes things will not work as expected, and sometimes that's exciting by itself. If you're expecting something and you see something different, then you have to change your way of thinking to fit this new piece of information into the big picture."
+   },
+   {
+    "guest": "veena-dubal",
+    "quote": "When I went back to the academy, I really wasn't sure if I would succeed, if it was possible, if I could make it. So along the road, there's been a lot of self-doubt, a lot of questioning, and a lot of uncertainty about what the future holds."
+   },
+   {
+    "guest": "kentaro-toyama",
+    "quote": "Although my career has taken a number of twists and turns, at each point I was passionately trying to do the thing I love, and that often opened doors I couldn't have expected beforehand, but which have turned out to be really interesting and fun for me."
+   }
+  ]
+ },
+ {
+  "slug": "belong",
+  "group": "Jobs and finding your path",
+  "question": "What if you feel like you don't belong?",
+  "intro": "Guests on being the only one in the room, comparing yourself with others and finding your people.",
+  "talk": "What helps you feel welcome in a new group, and how could you do that for someone else?",
+  "words": "belong belonging alone lonely different girl girls woman women minority confidence confident imposter impostor doubt fit fitting compare comparing pressure parents shy anxiety anxious welcome",
+  "quotes": [
+   {
+    "guest": "shohini-ghose",
+    "quote": "Not belonging is the group we all belong to. Isn't that funny? That helps me manage that sense of isolation. We're not alone. If we feel like we don't belong, others have probably felt the same."
+   },
+   {
+    "guest": "jennifer-leonard",
+    "quote": "basically you're like a bunny trying to become a cat, and you're always going to be a bunny. Trying to be a cat isn't going to work, but I tried to be a cat for a very long time, and eventually it just got exhausting."
+   },
+   {
+    "guest": "veena-dubal",
+    "quote": "But it's also possible to pave your own path, and to have the self-confidence and fire to know that it's possible and to fight for it."
+   },
+   {
+    "guest": "syon-bhanot",
+    "quote": "my advice is to try as hard as you can to ignore the opinions, views, and preferences of everybody else."
+   },
+   {
+    "guest": "aaron-klein",
+    "quote": "You don't have to be the greatest to make a massive impact in the world."
+   }
+  ]
+ },
+ {
+  "slug": "thinking",
+  "group": "AI and you",
+  "question": "Will AI make us worse at thinking?",
+  "intro": "Using AI for homework is easy. Guests talk about what you can lose, and how to use it and still learn.",
+  "talk": "When does AI help you learn, and when does it do the learning for you?",
+  "words": "think thinking learn learning school homework cheat cheating chatgpt essay write writing brain smart smarter dumber lazy student students teacher teachers education assignment tutor critical rely dependent",
+  "quotes": [
+   {
+    "guest": "gabriel-wardi",
+    "quote": "It's very similar to saying, \"Hey, ChatGPT, write me a paper,\" or \"Do my homework.\" Even though you might get a perfect or near-perfect score, you're losing the ability to develop your brain and maintain those skills.",
+    "about": "On medical students who lean too much on AI"
+   },
+   {
+    "guest": "maura-grossman",
+    "quote": "But also don't give yourself over to it so completely that you stop thinking. I see lots of my students using AI to answer the questions, and they stop learning themselves. That you can't do. You've got to learn enough to know how it can help you and where you can use it."
+   },
+   {
+    "guest": "kentaro-toyama",
+    "quote": "if the AI isn't carefully monitored, and if its use isn't carefully thought through in terms of pedagogy, it's also very possible it will do what our students are beginning to do right now: use AI to do their assignments, in which case they're not learning. Assignments are just being submitted with the computer doing most of the work."
+   },
+   {
+    "guest": "veena-dubal",
+    "quote": "It's not just that you need to write an essay, so you ask ChatGPT to write an essay, and then you have an essay. Writing is itself a process that helps you think critically in a way that's quite useful for policy, for teaching, and for organizing."
+   },
+   {
+    "guest": "berkeley-dietvorst",
+    "quote": "AI can be a really good tutor, talking back and forth with you so you understand something and build those skills."
+   },
+   {
+    "guest": "erin-holve",
+    "quote": "There's just no substitute for reading. I know you've joked about the fact that I'm a big reader. You see those books I bring with me everywhere, digital books, right? If you read primary sources, and if you are really engaged in what you're hearing and learning about, it's a lot easier to discern or understand some of the things that might come out of an AI summary."
+   },
+   {
+    "guest": "natalie-pageler",
+    "quote": "As we introduce new technologies and get used to them, people may change the way they think through their processes. They may say, \"Oh, the machine's telling me to do this. The computer's telling me to do this. It may be right. So even though I would've done something else, the computer must be right.\""
+   },
+   {
+    "guest": "jathan-sadowski",
+    "quote": "So right now, I think it's more important than ever to be able to think critically about the thing in front of us that's asking us not to think critically about it"
+   },
+   {
+    "guest": "jennifer-leonard",
+    "quote": "I also think metacognition will be a really important skill, really understanding how you learn best, because I think the AI era, for better or for worse, is going to be an era with a lot of self-educating."
+   }
+  ]
+ },
+ {
+  "slug": "like-a-person",
+  "group": "AI and you",
+  "question": "How is AI different from a person?",
+  "intro": "It can talk like us. Guests explain what is missing, and what each side does best.",
+  "talk": "What could you ask to find out if you were talking with a person or an AI?",
+  "words": "person human humans people think feel feelings emotions conscious intelligence intelligent creative creativity curious curiosity empathy friend alive robot robots brain mind better",
+  "quotes": [
+   {
+    "guest": "kentaro-toyama",
+    "quote": "Meanwhile, AI systems, at least at this point, don't yet have their own clear motivations and goals. Human beings do. But because human beings anthropomorphize so readily, we assume an AI system, an AI chatbot, has those things. I think that's super dangerous, because our mental model of what the AI system is, what it does, and what it can do is defined by our experience with human beings"
+   },
+   {
+    "guest": "daniel-whiteson",
+    "quote": "Machines think differently, and they're good at different kinds of things. A machine isn't hesitant to build really big, complicated structures with lots and lots of parameters, because it has a perfect memory. It doesn't struggle to remember the seventy-seventh coefficient of something, so it doesn't need the same kind of simplicity."
+   },
+   {
+    "guest": "michael-zevin",
+    "quote": "I don't think they're getting better than people. They're getting better at different tasks. I still think there's a lot of room for both human classification and AI, and they can work together in really magical ways. But I think AI still isn't able to capture the human intuition, pattern recognition, and anomaly identification that human brains can right now."
+   },
+   {
+    "guest": "artemis-spyrou",
+    "quote": "I think the part that's hard to get from a machine, and that really has to come from you, is curiosity. So I would say try to be more curious."
+   },
+   {
+    "guest": "shohini-ghose",
+    "quote": "But we'll still have the role of evaluating, imagining, and creating new directions, and we'll allow ourselves the freedom to imagine things we as individual humans may not have been able to address before."
+   },
+   {
+    "guest": "gabriel-wardi",
+    "quote": "It's not one plus one equals two; it's one plus one equals three. It's interpreting the output within the appropriate clinical context, and recognizing that the tools are not perfect, much like physicians are not perfect.",
+    "about": "On doctors and AI working together"
+   }
+  ]
+ },
+ {
+  "slug": "health-care",
+  "group": "AI at work",
+  "question": "How is AI changing health care?",
+  "intro": "Doctors and researchers on what AI already does in hospitals, and what they hope comes next.",
+  "talk": "What would you want your doctor to tell you about the AI they use?",
+  "words": "health healthcare medicine medical doctor doctors hospital hospitals nurse nurses patient patients diagnosis diagnose disease sick cancer wearable watch sepsis",
+  "quotes": [
+   {
+    "guest": "christopher-longhurst",
+    "quote": "The ability to take an AI recording and have it smartly transcribe, not just word for word, but actually put together an intelligent clinician note, saves the doctor that time at the keyboard."
+   },
+   {
+    "guest": "gabriel-wardi",
+    "quote": "What we were able to do is give providers a four- to six-hour lead time on when the model thought someone was going to develop sepsis, which then let them start the therapies we know improve outcomes."
+   },
+   {
+    "guest": "natalie-pageler",
+    "quote": "And we can switch from intermittent, reactive care, where we only jump in and do something when something's gone wrong, to a continuous, supportive, proactive approach.",
+    "about": "On what AI could do for children’s care"
+   },
+   {
+    "guest": "julia-adler-milstein",
+    "quote": "So I feel like anything that adds information could add burden, and anything that takes away the need to understand, make sense of, process, and write down information will reduce burden. AI, I think, is acting on both sides of that equation."
+   },
+   {
+    "guest": "mayank-goel",
+    "quote": "Companies like Apple, Google, Samsung, and Microsoft are not necessarily going to build solutions for one person; they'll build solutions that help billions of people. But for that one person, I think that's where the modern advances will end up proving much more useful."
+   },
+   {
+    "guest": "erin-holve",
+    "quote": "You could ask a chatbot, \"Please explain the following research study design,\" or \"Please explain the treatment option my doctor's suggesting to me, in terms that somebody who loves chess would understand.\""
+   },
+   {
+    "guest": "kentaro-toyama",
+    "quote": "Similarly, people seem willing to consult AI for health care information they might be too shy to ask a real person about."
+   }
+  ]
+ },
+ {
+  "slug": "science",
+  "group": "AI at work",
+  "question": "Can AI make scientific discoveries?",
+  "intro": "Six scientists who study space, stars and particles, on what AI does well and what still takes a person.",
+  "talk": "If AI found an answer no person could explain, would you call it a discovery?",
+  "words": "science scientist scientists scientific discover discovery discoveries research physics space universe star stars galaxy galaxies black hole holes dark matter quantum particle experiment nasa astronomy",
+  "quotes": [
+   {
+    "guest": "daniel-whiteson",
+    "quote": "The crucial thing is that humans are still the ones asking the questions and driving the study. That's where the understanding comes from."
+   },
+   {
+    "guest": "shohini-ghose",
+    "quote": "Physics is more than being able to find a pattern or build an equation. It's about the model behind it."
+   },
+   {
+    "guest": "brian-oshea",
+    "quote": "Thus far, none of the large language models I've interacted with can do anything approaching what a research scientist can do in figuring out what the interesting and important questions are, and then deciding that you've actually answered them conclusively."
+   },
+   {
+    "guest": "michael-zevin",
+    "quote": "With upcoming observatories in astronomy, we're going to be getting so much data that it would be impossible for humans to look through all of it ourselves. So using AI to help understand these large, expansive datasets of tens of billions of galaxies, and to identify the anomalies or interesting things within them"
+   },
+   {
+    "guest": "artemis-spyrou",
+    "quote": "Still, we need to be the ones asking the questions and deciding what we want answered. Then we can use AI as a tool to help us get there, and it will help us get there faster."
+   },
+   {
+    "guest": "noah-kurinsky",
+    "quote": "But most of the big advances come from building a new experiment, observing something unexpected, and interpreting it. The interpretation step will be faster. Maybe building experiments will be faster and more cost-effective. But we'll still be data-limited."
+   }
+  ]
+ },
+ {
+  "slug": "future",
+  "group": "AI at work",
+  "question": "Can anyone predict where AI is going?",
+  "intro": "Guests look ahead, and most of them are honest about how hard that is.",
+  "talk": "What do you think will be different about AI when you are 30?",
+  "words": "future predict prediction next years decade tomorrow happen going world end takeover take over danger dangerous scary afraid worry worried hope 2030 2035 limit",
+  "quotes": [
+   {
+    "guest": "daniel-whiteson",
+    "quote": "Oh man, I don't think I could predict that one year out, let alone 10 to 20 years. Everything is changing in how our jobs work, because things that used to be technically hard are now easy."
+   },
+   {
+    "guest": "brian-oshea",
+    "quote": "So the question with large language models and agentic AI is when we'll reach the limits of what they're capable of, and we don't know yet. You almost never know. It's hard to predict that kind of thing. Historically, at least with technology, you only figure it out in retrospect."
+   },
+   {
+    "guest": "christopher-longhurst",
+    "quote": "when you think about the arc of your entire career, which will be 30 or 40 years, it's really impossible to predict where things are going."
+   },
+   {
+    "guest": "syon-bhanot",
+    "quote": "I now view AI development as something that's happening to all of us, whether we like it or not, and we have to be able to adapt to it."
+   },
+   {
+    "guest": "shohini-ghose",
+    "quote": "But I think the future means we must move toward what I call a collaborative sphere for science, where we use our own human abilities but also leverage AI's abilities."
+   },
+   {
+    "guest": "clarence-okoh",
+    "quote": "AI is not going to define the future. Our communities will."
+   }
+  ]
+ }
+]
