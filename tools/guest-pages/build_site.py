@@ -428,6 +428,7 @@ def series_page(q, eps, gs):
     qnav = "".join(f'<a class="btn" href="{YEAR}-q{n}.html"{" aria-current=\"page\"" if n == q else ""}>Q{n} \u00b7 {e(SERIES[n]["short"])}</a>' for n in SERIES)
     qnav += f'<a class="btn" href="{NEXT_YEAR}-q{NEXT["q"]}.html">{NEXT_YEAR} \u00b7 {e(NEXT["title"])}</a>'
     res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in s["res"])
+    res += f'<li><a class="btn" href="../teach-this.html#q{q}">Lessons, activity kit, slides and clips</a></li>'
     pf = [g for g in gs if g["q"] == q and g["has_pf"]]
     pfl = "".join(f'<li><a class="btn" href="../path-finder/{pf_stem(g)}.pdf" data-track="Path Finder {num(g)}|download-color">Episode {g['ep']}: {e(g["name"])}</a></li>' for g in pf)
     pfl_low = "".join(f'<a href="../path-finder/{pf_stem(g)}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink" aria-label="Low-ink Path Finder, Episode {g['ep']}: {e(g['name'])}">Episode {g['ep']}</a>{" \u00b7 " if i < len(pf) - 1 else ""}' for i, g in enumerate(pf))
@@ -504,6 +505,7 @@ def topic_page(q, eps, gs):
         ss = SERIES[qq]
         cards = "".join(ep_card(ep, by.get((qq, ep["ep"])), up) for ep in eps if ep["q"] == qq)
         res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in ss["res"])
+        res += f'<li><a class="btn" href="../teach-this.html#q{qq}">Lessons, activity kit, slides and clips</a></li>'
         sections += f'''<section aria-labelledby="run-{yr}-q{qq}"><div class="wrap">
   <p class="eyebrow">{yr} \u00b7 Q{qq} \u00b7 {e(ss['status'])}</p>
   <h2 id="run-{yr}-q{qq}">{e(ss['sub'])}</h2>
