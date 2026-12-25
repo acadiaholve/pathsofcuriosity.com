@@ -111,8 +111,9 @@ def body(series, gs, q_icon, guest_href):
     <dt>20 minutes</dt><dd>Take a Spark quiz, then read one Path Finder and share your result with a partner. Both are with <a href="#guides">each series</a>.</dd>
     <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>. All {len(by)} interviews have one, with a teacher pack, a student worksheet and the clips in print. Prefer something hands-on? Try an <a href="#guides">activity kit</a>. Want the whole interview? Use the <a href="#plan">full-episode plan</a>.</dd>
     <dt>Two weeks or more</dt><dd>Assign one episode at a time as homework, talk about it in class, and finish with the <a href="#guides">guide\u2019s</a> final reflection.</dd>
+    <dt>A semester</dt><dd>Follow the <a href="course.html">18-week course</a>. It puts the lessons and kits in order and adds four projects, a student interview and scoring guides.</dd>
   </dl>
-  <p class="alt-plan"><strong>The lessons and kits are new.</strong> No class has tried them yet, so the timings are our best guess. If you use one, <a href="feedback.html">tell us how it went</a>.</p>
+  <p class="alt-plan"><strong>The lessons, kits and course are new.</strong> No class has tried them yet, so the timings are our best guess. If you use one, <a href="feedback.html">tell us how it went</a>.</p>
 </div></section>
 <section aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
@@ -148,7 +149,7 @@ def body(series, gs, q_icon, guest_href):
   <div class="ways">
     <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one, a 25-minute group lesson and a note for families. The <a href="careers.html">career library</a> has 51 jobs with pay and ways in.</p></div>
     <div><h3>Librarians</h3><p>Build a display from the <a href="bookshelf.html">Guest Bookshelf</a>, with a Path Finder next to each guest\u2019s book.</p></div>
-    <div><h3>Families</h3><p>The <a href="families.html">families page</a> has first episodes to try, questions to ask and what to know before you listen. A full series also works as a homeschool unit.</p></div>
+    <div><h3>Families</h3><p>The <a href="families.html">families page</a> has first episodes to try, questions to ask and what to know before you listen. A full series also works as a homeschool unit, and the <a href="course.html#home">semester course</a> has a plan for learning at home.</p></div>
   </div>
   <h3 class="know">Good to know</h3>
   <dl class="know-list">

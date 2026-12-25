@@ -38,6 +38,10 @@ def table(rows, o):
         tr += f"<tr{h}>{first}" + "".join(f"<td>{cell(c)}</td>" for c in r[1:]) + "</tr>"
     return f'<table class="{o["kind"]}"><colgroup>{cols}</colgroup>{head}<tbody>{tr}</tbody></table>'
 def lines(n): return '<div class="ln"></div>'*n
+def target(L):
+    """Where the QR code goes and what a screen reader says for it. The course sets its own ("qr" in the entry)."""
+    return L.get("qr") or ("https://pathsofcuriosity.com/guests/"+L["slug"]+".html?src=qr", f"QR code to {L['g']['name']}\u2019s page on pathsofcuriosity.com")
+def doc_title(L, title): return smart(f"{L['title']} · {title} · {L['g']['name']}" if "g" in L else f"{L['title']} · {title} · Paths of Curiosity in an AI World")
 def page(L, doc, title, blocks):
     out = []; first = True; brk = ""
     for b in blocks:
@@ -45,7 +49,7 @@ def page(L, doc, title, blocks):
         if k == "break": brk = " brk"; continue
         if k == "top":
             tag = "h1" if first else "h2"; style = "" if first else ' style="font-size:24pt;margin:5pt 0 2pt"'
-            code = f'<img class="qr" alt="QR code to {e(L["g"]["name"])}\u2019s page on pathsofcuriosity.com" src="data:image/png;base64,{base64.b64encode(qr(b[-1] if False else "https://pathsofcuriosity.com/guests/"+L["slug"]+".html?src=qr")).decode()}"/>' if first else ""
+            code = f'<img class="qr" alt="{e(target(L)[1])}" src="data:image/png;base64,{base64.b64encode(qr(target(L)[0])).decode()}"/>' if first else ""
             x = f'<div class="top{" has" if first else ""}{brk}"><p class="kick"><span>{md(b[1])}</span><span>{md(b[2])}</span></p><div class="t"><{tag}{style}>{md(b[3])}</{tag}>' + (f'<p class="sub">{md(b[4])}</p>' if b[4] else "") + f'<p class="with">{md(b[5])}</p></div>{code}</div>'
             first = False; brk = ""
         elif k in ("h2", "h3"): x = f'<{k} class="{brk.strip()}">{md(b[1])}</{k}>'; brk = ""
@@ -65,5 +69,4 @@ def page(L, doc, title, blocks):
             x = f'<div class="talk"><h3><span class="n">{i}</span>{md(t)}</h3><div><p class="quote">{md(quote)} <span>{md(at)}</span></p><p><strong>Ask:</strong> {md(ask)}</p><p class="hear"><strong>Listen for:</strong> {md(hear)}</p></div></div>'
         else: raise SystemExit("unknown block " + k)
         out.append(x)
-    ttl = f"{L['title']} · {title} · {L['g']['name']}"
-    return f'<!DOCTYPE html><html lang="en-US"><head><meta charset="UTF-8"/><title>{e(smart(ttl))}</title><meta name="author" content="Paths of Curiosity in an AI World"/><link rel="stylesheet" href="{(REPO/"fonts/fonts.css").as_uri()}"/><style>{CSS}</style></head><body class="{doc}"><main>{"".join(out)}</main></body></html>'
+    return f'<!DOCTYPE html><html lang="en-US"><head><meta charset="UTF-8"/><title>{e(doc_title(L, title))}</title><meta name="author" content="Paths of Curiosity in an AI World"/><link rel="stylesheet" href="{(REPO/"fonts/fonts.css").as_uri()}"/><style>{CSS}</style></head><body class="{doc}"><main>{"".join(out)}</main></body></html>'
