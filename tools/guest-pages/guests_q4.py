@@ -57,7 +57,7 @@ G = [
  "advice_label": "Her advice to you",
  "advice": "Find things that drive your curiosity, and find the things you’re interested in, because you will always be better at the things you like to spend your time on.",
  "advice_card": None,
- "big_idea": ("Stars made your atoms", "Elements like gold were forged when stars exploded or collided. Labs like FRIB recreate those reactions on Earth."),
+ "big_idea": ("Made in the stars", "Elements like gold were forged when stars exploded or collided. Labs like FRIB recreate those reactions on Earth."),
  "try_this": "Practice disagreeing well: explain your reasons for an idea to a friend who sees it differently.",
  "recommended_note": "Dr. Spyrou said there is learning material “for students of all ages,” including on the FRIB website, and offered to send more links.",
  "recommended": [
@@ -156,7 +156,7 @@ G = [
  "role_short": "Professor of Physics & Computer Science, Wilfrid Laurier University",
  "bio": [
   "Dr. Shohini Ghose is a professor of physics and computer science at Wilfrid Laurier University in Canada. She is a theoretical physicist who works out how the rules of quantum physics can be used for computing and communication, and she and her colleagues were the first to observe a link between chaos and quantum entanglement.",
-  "She founded Laurier’s Centre for Women in Science, was one of the five original NSERC Chairs for Women in Science and Engineering, and is a past president of the Canadian Association of Physicists. Her book Her Space, Her Time tells the stories of women whose work changed physics and astronomy.",
+  "She founded Laurier’s Centre for Women in Science, holds one of Canada’s five regional NSERC Chairs for Women in Science and Engineering, and is a past president of the Canadian Association of Physicists. Her book Her Space, Her Time tells the stories of women whose work changed physics and astronomy.",
  ],
  "key_quote": "Not belonging is the group we all belong to.",
  "stops": [
