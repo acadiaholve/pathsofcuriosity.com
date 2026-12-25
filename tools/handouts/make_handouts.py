@@ -7,6 +7,7 @@ REPO = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path.insert(0, str(REPO / "tools" / "guest-pages"))
 from press_quotes import RELEASE_QUOTES as QUOTES
 from start_here import CAREERS
+import careers
 from site_data import SERIES, guests
 import qrcode, qrcode.image.svg
 e = html.escape
@@ -35,11 +36,16 @@ table { width: 100%; border-collapse: collapse; font-size: 9pt; margin-top: 4pt;
 th, td { text-align: left; vertical-align: top; padding: 3.5pt 5pt; border-bottom: .75pt solid #bbb; }
 th { font-size: 8.5pt; text-transform: uppercase; letter-spacing: .04em; }
 .qrrow { display: flex; gap: 12pt; align-items: center; margin-top: 9pt; }
-.qrrow svg { width: 0.95in; height: 0.95in; flex: none; }
+.qrpair { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; margin-bottom: 5pt; }
+.qrpair p { font-size: 9pt; overflow-wrap: anywhere; }
+.qrrow svg { width: 0.85in; height: 0.85in; flex: none; }
+.guide { font-size: 10pt; line-height: 1.36; }
+.guide h2 { margin-top: 8pt; }
+.guide .qrrow { margin-top: 6pt; }
 """
 
-def page(title, body):
-    return f'<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><title>{e(title)}</title><link rel="stylesheet" href="../../../fonts/fonts.css"/><style>{CSS}</style></head><body>{body}</body></html>'
+def page(title, body, cls=""):
+    return f'<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><title>{e(title)}</title><link rel="stylesheet" href="../../../fonts/fonts.css"/><style>{CSS}</style></head><body class="{cls}">{body}</body></html>'
 
 def release():
     q = "".join(f'<blockquote>\u201c{e(t)}\u201d<footer>{e(w)}</footer></blockquote>' for t, w in QUOTES)
@@ -58,7 +64,13 @@ def release():
 <p class="end">###</p>'''
     return page("Press release: Paths of Curiosity in an AI World", body)
 
+# Example jobs named in the counselor guide; each must be marked "none" in careers.py
+EXAMPLES = ["registered nurse", "respiratory therapist", "electrician", "machinist", "chef"]
+
 def counselor():
+    no_degree = [c for c in careers.CAREERS if c["school"] == "none"]
+    missing = set(EXAMPLES) - {c["name"].lower() for c in no_degree}
+    if missing: sys.exit(f"Counselor guide examples not marked as no four-year degree: {missing}")
     gs = guests(); by = {}
     for g in gs: by.setdefault(g["q"], []).append(g["name"])
     rows = "".join(f'<tr><td><strong>{e(SERIES[q]["title"])}</strong></td><td>{e(", ".join(n for n, c in CAREERS[q]))}</td><td>{e(", ".join(by[q]))}</td></tr>' for q in SERIES if q in CAREERS)
@@ -70,15 +82,20 @@ def counselor():
 <li><strong>5 minutes. Find a spark.</strong> The student takes the five-minute \u201cWhat\u2019s Your Spark?\u201d quiz for one series on a phone or laptop. The result names the guests to hear first.</li>
 <li><strong>5 minutes. Open the career map.</strong> Look at the series\u2019 Career Landscape Map together and pick one job that sounds interesting. Numbered dots show which guests connect to each job.</li>
 <li><strong>3 minutes. Read the Path Finder.</strong> Open that guest\u2019s page and read their path from college to today. Ask which turn surprised them.</li>
-<li><strong>2 minutes. Check the facts and set a next step.</strong> The career facts list links each job to My Next Move (U.S. Department of Labor) for pay, education and job outlook. The student listens to one episode before your next meeting.</li>
+<li><strong>2 minutes. Check the facts and set a next step.</strong> The Career library shows what a job is like, ways in, and U.S. Department of Labor pay. If a job isn\u2019t there, use the career facts list on the Start here page. The student listens to one episode before your next meeting.</li>
 </ol>
 <h2>Careers and guests by series</h2>
 <table><thead><tr><th>Series</th><th>Careers with official facts</th><th>Guests</th></tr></thead><tbody>{rows}</tbody></table>
+<h2>If a four-year degree isn\u2019t the plan</h2>
+<p>The Career library has {len(careers.CAREERS)} jobs guests talked about, and {len(no_degree)} of them don\u2019t need a four-year degree, including {", ".join(EXAMPLES[:-1])} and {EXAMPLES[-1]}. Choose \u201cNo four-year degree needed\u201d to see them all.</p>
 <h2>Questions that open things up</h2>
 <p>What part of this person\u2019s day would you enjoy, and what would you skip? \u00b7 Which class you\u2019re taking now shows up in their path? \u00b7 What would you ask this guest if you could?</p>
-<div class="qrrow">{qr("https://pathsofcuriosity.com/start-here.html?src=counselor")}<div><p><strong>Scan for the student Start here page:</strong> quizzes, guests, the Guest Bookshelf and career facts.<br/>pathsofcuriosity.com/start-here.html</p><p>Class guides and handouts: pathsofcuriosity.com/teach-this.html</p></div></div>
+<div class="qrpair">
+<div class="qrrow">{qr("https://pathsofcuriosity.com/start-here.html?src=counselor")}<p><strong>Start here (students):</strong> quizzes, career facts.<br/>pathsofcuriosity.com/start-here.html<br/><strong>Class guides:</strong><br/>pathsofcuriosity.com/teach-this.html</p></div>
+<div class="qrrow">{qr("https://pathsofcuriosity.com/careers.html?src=counselor")}<p><strong>Career library:</strong> {len(careers.CAREERS)} jobs, with a filter for no four-year degree.<br/>pathsofcuriosity.com/careers.html</p></div>
+</div>
 <p class="foot">\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia &amp; Alora Holve \u00b7 Free to share and adapt for non-commercial use (CC BY-NC-SA 4.0) \u00b7 pathsofcuriosity@gmail.com</p>'''
-    return page("Counselor guide: a 15-minute career conversation", body)
+    return page("Counselor guide: a 15-minute career conversation", body, "guide")
 
 (OUT / "press_release.html").write_text(release(), encoding="utf-8")
 (OUT / "counselor_guide.html").write_text(counselor(), encoding="utf-8")
