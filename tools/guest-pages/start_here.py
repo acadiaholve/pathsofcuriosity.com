@@ -28,7 +28,7 @@ STEPS = [
     ("Find your spark", "Take a five-minute quiz for any series. Your result names the guests to hear first."),
     ("Hear from someone who does it", "Open a guest\u2019s page and play their episode. Every guest talks about a real day at work and how AI is changing it."),
     ("See how they got there", "Read the guest\u2019s Path Finder on the same page. It shows the turns from college to today, including the detours."),
-    ("Keep going", "Pick a book the guests recommend from the Guest Bookshelf, then check the facts on a career below."),
+    ("Keep going", "Pick a book the guests recommend from the Guest Bookshelf, then look up a job in the career library."),
 ]
 
 def body(series, q_icon):
@@ -72,9 +72,11 @@ def body(series, q_icon):
 </div></section>
 <section aria-labelledby="careers"><div class="wrap">
   <h2 id="careers">Check the facts on a career</h2>
+  <p>Our career library shows what a job is like, what it pays, how people get in, what guests said about it and something to try.</p>
+  <div class="btns"><a class="btn gold" href="careers.html">Open the career library</a><a class="btn" href="careers.html#no-degree">Jobs without a four-year degree</a></div>
+  <details class="more-facts"><summary>Jobs from the career maps, on My Next Move</summary>
   <p>Each link opens <strong>My Next Move</strong>, the U.S. Department of Labor\u2019s free career site, with pay, the education you need and how many jobs are expected.</p>
-  <p>Want the whole picture for one job? Our <a href="careers.html">career library</a> adds what guests said about it, the ways in and something to try. It also shows <a href="careers.html#no-degree">jobs you can start without a four-year degree</a>.</p>
-  <div class="facts-grid">{facts}</div>
+  <div class="facts-grid">{facts}</div></details>
 </div></section>
 <section class="band alt" aria-labelledby="adults"><div class="wrap">
   <h2 id="adults">For counselors and teachers</h2>
