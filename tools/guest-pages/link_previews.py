@@ -9,7 +9,7 @@ Cards use words and line icons only: no guest photos.
 """
 import hashlib, html, json, pathlib, re, sys, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, guests
+from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, guests, next_guests
 import transcripts, careers
 from quarter_icons import ICONS, SITE_ICONS
 
@@ -39,6 +39,9 @@ def cards():
     add("index.html", "home", "A student-created podcast", "Exploring Tomorrow\u2019s Careers Through the Lens of AI", "Hosted by Acadia Holve, produced by Alora Holve", MIC)
     for g in guests():
         add(f"guests/{g['slug']}.html", f"guest-{g['slug']}", f"Year {YEAR - 2025} \u00b7 Q{g['q']} \u00b7 Episode {g['ep']}", g["name"], g["role_short"], ICONS[g["q"]],
+            shorten(strip_tags(g["episode"]["focus"])))
+    for g in next_guests():
+        add(f"guests/{g['slug']}.html", f"guest-{g['slug']}", f"Year {g['year'] - 2025} \u00b7 Q{g['q']} \u00b7 Episode {g['ep']}", g["name"], g["role_short"], ICONS[NEXT["icon"]],
             shorten(strip_tags(g["episode"]["focus"])))
     for q, s in SERIES.items():
         add(f"series/{YEAR}-q{q}.html", f"series-{YEAR}-q{q}", f"Q{q} {YEAR} series", s["title"], s["sub"], ICONS[q])

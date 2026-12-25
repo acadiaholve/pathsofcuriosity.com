@@ -264,6 +264,17 @@ P = {
  site=("https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/shohini-ghose/index.html", "Her Laurier page")),
 }
 
+P["maxwell-libbrecht"] = dict(
+ stops=[
+  ("moment", "Spark", "Articles he read online", "In high school, they convinced him computer science was \u201c**an exciting place to be**.\u201d"),
+  ("studied", "Fork", "BS in computer science, Stanford", "Joined a **biology** research group."),
+  ("job", "", "Software engineer, DNAnexus", ""),
+  ("studied", "", "PhD, University of Washington", "Of his first talks: \u201c**quite terrible**.\u201d"),
+  ("today", "", "Associate professor, SFU", "Uses machine learning to map the human genome."),
+ ],
+ about="He is one of the data analysts in ENCODE, a large group of researchers working out what each part of the human genome does. His group also studies how the bacteria that cause tuberculosis become resistant to antibiotics.",
+ site=("https://www.sfu.ca/fas/computing/people/faculty/faculty-members/maxwl.html", "His Simon Fraser University page"))
+
 TRY = {
  "mayank-goel": "Each week, pick one new tech tool and look up what people are building with it.",
  "brian-oshea": "Take as much math as you can, aiming for calculus, and try one programming class.",

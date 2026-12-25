@@ -11,6 +11,7 @@ To add or change a guest:
 For a new series, add it to `SERIES` in `site_data.py` and its episodes to `episodes.json`.
 
 Release day: add the episode's links in `episodes.json` (2026) or `NEXT` in `site_data.py` (2027) and run step 2. Until a platform has a link, its button reads "YouTube · Jan 5" (if the episode has a `release` date) or "YouTube · Coming soon", the same on every page.
+2027 guest pages: the entry is in `guests_y2q1.py` and the trail in `paths.py`. On release day also add the minutes to `MINUTES` in `teach_this.py`, as `("y2q1", 1)`. Transcripts, clips, lessons and the bookshelf still cover Year 1 only.
 Edit the About text in `about_body.html` and the feedback form in `feedback_form.html`. Host photos are `img/acadia-holve.webp` and `img/alora-holve.webp`.
 
 Teach This page: text, minutes and subject lists are in `teach_this.py`. After Path Finders change, run `node tools/teach/render_class_sets.js .` to remake the printable class sets in `teach/`. The Listening Sheet comes from `python3 tools/teach/build_listening_sheet.py .` and the Student Reflection Page from `python3 tools/teach/build_reflection_page.py .`.

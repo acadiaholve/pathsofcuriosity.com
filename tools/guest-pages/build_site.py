@@ -6,7 +6,7 @@ Then render the Path Finder PDFs with render_pdfs.js.
 import datetime, html, pathlib, re, sys, urllib.parse
 import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
+from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests, next_guests
 from quarter_icons import icon as q_icon
 import teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons
 from listening_notes import BEFORE
@@ -58,11 +58,15 @@ def qr_svg(url):
     s = qrcode.make(url, image_factory=qrcode.image.svg.SvgPathImage, box_size=10, border=2).to_string(encoding="unicode")
     return s[s.find("<svg"):]
 
-def pf_stem(g): return f"q{g['q']}-{g['ep']:02d}-{g['slug']}"
+# 2026 names carry no year (they are already printed and tracked); later years start with y2, y3...
+def y(g): return "" if g["year"] == YEAR else f"y{g['year'] - 2025}"
+def pf_stem(g): return f"{y(g)}q{g['q']}-{g['ep']:02d}-{g['slug']}"
 # num() is the internal tracking name (keep it so Sheet history doesn't split); label() is what people read.
-def num(g): return f"Q{g['q']} #{g['ep']}"
-def label(g): return f"Year {YEAR - 2025} \u00b7 Q{g['q']} \u00b7 Episode {g['ep']}"
+def num(g): return f"{y(g).upper()} Q{g['q']} #{g['ep']}".strip()
+def label(g): return f"Year {g['year'] - 2025} \u00b7 Q{g['q']} \u00b7 Episode {g['ep']}"
 def series_href(q, up=""): return f"{up}series/{YEAR}-q{q}.html"
+def series_of(g): return SERIES[g["q"]] if g["year"] == YEAR else NEXT
+def guest_series_href(g, up=""): return series_href(g["q"], up) if g["year"] == YEAR else next_href(up)
 def guest_href(g, up=""): return f"{up}guests/{g['slug']}.html"
 def link_for(item):
     return item.get("url") or WC + urllib.parse.quote_plus(item["q"])
@@ -165,8 +169,8 @@ def qr_blurb(g):
     if g["books_by"]: bits.append("books")
     if any(m.get("kind", "").lower().startswith("podcast") for m in g["made_by"]): bits.append("podcast")
     if g["recommended"]: bits.append("picks")
-    six = f"all six Q{g['q']} Path Finders"
-    if not bits: return f"All six Q{g['q']} Path Finders at pathsofcuriosity.com"
+    six = f"all six Q{g['q']} Path Finders" if g["year"] == YEAR else "more Path Finders"
+    if not bits: return f"{six[0].upper()}{six[1:]} at pathsofcuriosity.com"
     lst = bits[0] if len(bits) == 1 else ", ".join(bits[:-1]) + " and " + bits[-1]
     return f"{pron} {lst}, plus {six}, at pathsofcuriosity.com"
 
@@ -176,7 +180,7 @@ def qsize(t):
 
 def card_html(g, lowink):
     page = f"{SITE}/guests/{g['slug']}.html?src=pathfinder"
-    s = SERIES[g["q"]]
+    s = series_of(g)
     pron = {"he": "His", "she": "Her"}[g["he"]]
     stops = ""
     for k, tag, h, line in g["path"]:
@@ -304,7 +308,9 @@ def mins(ep):
 # ---------- guest page ----------
 def guest_page(g, all_guests):
     up = "../"
-    ep = g["episode"]; s = SERIES[g["q"]]; q = g["q"]
+    ep = g["episode"]; s = series_of(g); q = g["q"]
+    # Clips, listening notes and lessons are kept by Year 1 quarter and episode
+    spot = (q, g["ep"]) if g["year"] == YEAR else None
     pron = {"he": ("he", "his"), "she": ("she", "her")}[g["he"]]
     hook = strip_tags(ep["focus"] or "")
     now = f'<p class="now"><strong>Now:</strong> {e(g["now"])}</p>' if g["now"] else ""
@@ -320,19 +326,19 @@ def guest_page(g, all_guests):
     transcript = f'<p class="t-link"><a href="{transcripts.href(g, up)}">Read the transcript</a></p>' if transcripts.has(g) else ""
     lesson = f'<p class="t-link"><a href="{up}lessons.html#{g["slug"]}">Teachers: get the free lesson</a></p>' if g["slug"] in lessons.LESSONS else ""
     # The short clip (with its own heads-up) and what to know before the full episode
-    clip = CLIPS.get((q, g["ep"])); clip_line = ""
+    clip = CLIPS.get(spot); clip_line = ""
     if clip:
         # The clip's own heads-up shows only when the full-episode note doesn't already prepare the listener
-        heads = f' Heads-up: {e(clip["heads_up"][0].lower() + clip["heads_up"][1:])}' if clip["heads_up"] and (q, g["ep"]) not in BEFORE else ""
+        heads = f' Heads-up: {e(clip["heads_up"][0].lower() + clip["heads_up"][1:])}' if clip["heads_up"] and spot not in BEFORE else ""
         end = "" if clip["title"][-1] in ".?!" else "."
         clip_line = f'''<p class="t-link clip-link"><a href="{e(clip_guide.video(ep, clip["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Short on time? Play a {clip_guide.minutes(clip)}-minute clip<span class="sr-only"> on YouTube</span></a><span>{e(clip["title"])}{end} Stop at {clip_guide.clock(clip["stop"])}.{heads}</span></p>'''
-    before = f'<p class="before"><strong>Before you listen:</strong> {e(BEFORE[(q, g["ep"])])}</p>' if (q, g["ep"]) in BEFORE else ""
+    before = f'<p class="before"><strong>Before you listen:</strong> {e(BEFORE[spot])}</p>' if spot in BEFORE else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
                 f"{g['name']} on Paths of Curiosity in an AI World: path from college to today, episode links and picks for students.",
                 up, f"Guest {g['name']}").replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n</head>', 1), header(up, "guest")]
     out.append(f'''<main id="main">
 <div class="hero{' has-photo' if photo else ''}"><div class="wrap">{photo}<div class="hero-text">
-  <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}{mins(ep)}</p>
+  <p class="eyebrow"><a href="{guest_series_href(g, up)}" style="color:inherit">Q{q} {g['year']} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}{mins(ep)}</p>
   <h1>{e(g['name'])}{fn} <span class="creds">{e(g['creds'])}</span></h1>
   <p class="role">{e(role_of(ep))}<small>Role when we recorded</small></p>
   {now}
@@ -391,16 +397,18 @@ def guest_page(g, all_guests):
   {f"<p>{e(g['recommended_note'])}</p>" if g['recommended_note'] else ''}
   {f'<ul class="recs">{items}</ul>' if items else ''}
 </div></section>''')
-    res = f'<li><a class="btn" href="../{series_href(q)}#res">Q{q} free classroom resources</a></li>'
-    others = [o for o in all_guests if o["q"] == q and o["slug"] != g["slug"]]
+    res = (f'<li><a class="btn" href="../{series_href(q)}#res">Q{q} free classroom resources</a></li>' if g["year"] == YEAR
+           else f'<li><a class="btn" href="{guest_series_href(g, up)}">{e(s["title"])}: the series</a></li><li><a class="btn" href="../year-1.html">Year 1 guests</a></li>')
+    others = [o for o in all_guests if (o["year"], o["q"]) == (g["year"], q) and o["slug"] != g["slug"]]
     oth = "".join(f'<li><a class="btn" href="{o["slug"]}.html">{e(o["name"])}</a></li>' for o in others)
+    more = f'''  <h3 style="margin-top:28px">More guests from <a href="{guest_series_href(g, up)}">Q{q}: {e(s['title'])}</a></h3>
+  <ul class="btns" style="list-style:none">{oth}</ul>
+''' if oth else ""
     out.append(careers.guest_section(g))
     out.append(f'''<section aria-labelledby="more"><div class="wrap">
   <h2 id="more">Keep exploring</h2>
   <ul class="btns" style="list-style:none">{res}<li><a class="btn gold" href="../bookshelf.html">Guest Bookshelf</a></li></ul>
-  <h3 style="margin-top:28px">More guests from <a href="../{series_href(q)}">Q{q}: {e(s['title'])}</a></h3>
-  <ul class="btns" style="list-style:none">{oth}</ul>
-</div></section>
+{more}</div></section>
 </main>''')
     out.append(footer(up))
     return "".join(out)
@@ -459,8 +467,9 @@ def series_page(q, eps, gs):
 </div></section>
 </main>''', footer(up)])
 
-def episodes_page(eps, gs, nxt):
+def episodes_page(eps, gs, nxt, ngs):
     up = ""
+    nby = {(g["q"], g["ep"]): g for g in ngs}
     by = {(g["q"], g["ep"]): g for g in gs}
     blocks = ""
     for q, s in SERIES.items():
@@ -470,7 +479,7 @@ def episodes_page(eps, gs, nxt):
         f'<button class="btn" type="button" data-filter="q{q}" aria-pressed="false">{e(s["title"])}</button>' for q, s in SERIES.items())
     filt += f'<button class="btn" type="button" data-filter="{NEXT["key"]}" aria-pressed="false">{e(NEXT["title"])}</button>'
     n = len(eps) + len(nxt)
-    y2 = "".join(ep_card(ep, None, up, True) for ep in nxt)
+    y2 = "".join(ep_card(ep, nby.get((ep["q"], ep["ep"])), up, True) for ep in nxt)
     return "".join([head("All episodes \u00b7 Paths of Curiosity in an AI World", "Every episode of Paths of Curiosity in an AI World, grouped by year and series, with topic filters.", up, "All episodes"),
         header(up, "episodes"),
         f'''<main id="main">
@@ -533,9 +542,10 @@ def topic_page(q, eps, gs):
 # ---------- Year 2: the season on top of the home page ----------
 def next_href(up=""): return f"{up}series/{NEXT_YEAR}-q{NEXT['q']}.html"
 
-def next_series_page(nxt):
+def next_series_page(nxt, ngs):
     up = "../"
-    cards = "".join(ep_card(ep, None, up) for ep in nxt)
+    nby = {(g["q"], g["ep"]): g for g in ngs}
+    cards = "".join(ep_card(ep, nby.get((ep["q"], ep["ep"])), up) for ep in nxt)
     return "".join([head(f"{NEXT['title']} \u00b7 Paths of Curiosity in an AI World", f"{NEXT['title']}, Q{NEXT['q']} {NEXT_YEAR} of Paths of Curiosity in an AI World. Starts {NEXT['starts']}.", up, f"Series {NEXT_YEAR} Q{NEXT['q']}"),
         header(up, "series"), f'''<main id="main">
 <div class="hero"><div class="wrap">
@@ -708,11 +718,12 @@ def home_card(ep, g, cls, label):
         <div class="ep-listen">{home_btns(ep)}</div>
       </div>'''
 
-def home_season_block(eps, gs, nxt):
+def home_season_block(eps, gs, nxt, ngs):
     by = {(g["q"], g["ep"]): g for g in gs}
     # Featured 2027 episode: the newest one out, or the first one before the season starts
     feat = ([x for x in nxt if x["listen"]] or nxt[:1])[-1]
     when = f' \u00b7 {out_date(feat)}' if feat.get("release") else ""
+    feat_guest = {(g["q"], g["ep"]): g for g in ngs}.get((feat["q"], feat["ep"]))
     last = [x for x in eps if x["listen"]][-1]
     tag = "Latest from Year 1" if any(x["listen"] for x in nxt) else "Newest episode"
     first, rest = NEXT["title"].split(" ", 1)
@@ -737,7 +748,7 @@ def home_season_block(eps, gs, nxt):
         <a href="https://www.youtube.com/@PathsofCuriosity" class="btn-listen btn-youtube" target="_blank" onclick="trackEvent('Main Series','watch-youtube')">\u25b6 Subscribe on YouTube</a>
       </div>
     </div>
-    {home_card(feat, None, "season-card", f"Episode {feat['ep']:02d}{when}")}
+    {home_card(feat, feat_guest, "season-card", f"Episode {feat['ep']:02d}{when}")}
   </div>
 </section>
 
@@ -758,20 +769,20 @@ def home_season_block(eps, gs, nxt):
   </div>
 </section>'''
 
-def update_home(eps, gs, nxt):
+def update_home(eps, gs, nxt, ngs):
     import re
     p = OUT / "index.html"; s = p.read_text(encoding="utf-8")
-    new, n = re.subn(r"(<!-- home-season:start[^>]*-->\n).*?(<!-- home-season:end -->)", lambda m: m[1] + home_season_block(eps, gs, nxt) + "\n" + m[2], s, flags=re.S)
+    new, n = re.subn(r"(<!-- home-season:start[^>]*-->\n).*?(<!-- home-season:end -->)", lambda m: m[1] + home_season_block(eps, gs, nxt, ngs) + "\n" + m[2], s, flags=re.S)
     if n != 1: sys.exit("index.html: home-season markers not found, home page not updated")
     p.write_text(new, encoding="utf-8")
 
 if __name__ == "__main__":
-    eps = episodes(); gs = guests(); nxt = next_episodes()
+    eps = episodes(); gs = guests(); nxt = next_episodes(); ngs = next_guests()
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
     for d in ("guests", "path-finder", "series", "topics", "transcripts", "careers", "questions"): (OUT / d).mkdir(exist_ok=True)
-    for g in gs:
-        (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs), encoding="utf-8")
+    for g in gs + ngs:
+        (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs + ngs), encoding="utf-8")
         if transcripts.has(g):
             (OUT / transcripts.href(g)).write_text(transcript_page(g), encoding="utf-8")
         if g["has_pf"]:
@@ -783,9 +794,9 @@ if __name__ == "__main__":
     for q in SERIES:
         (OUT / "series" / f"{YEAR}-q{q}.html").write_text(series_page(q, eps, gs), encoding="utf-8")
         (OUT / "topics" / f"{SERIES[q]['topic']}.html").write_text(topic_page(q, eps, gs), encoding="utf-8")
-    (OUT / "episodes.html").write_text(episodes_page(eps, gs, nxt), encoding="utf-8")
+    (OUT / "episodes.html").write_text(episodes_page(eps, gs, nxt, ngs), encoding="utf-8")
     (OUT / "bookshelf.html").write_text(bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_icon, ver), encoding="utf-8")
-    (OUT / next_href()).write_text(next_series_page(nxt), encoding="utf-8")
+    (OUT / next_href()).write_text(next_series_page(nxt, ngs), encoding="utf-8")
     (OUT / "year-1.html").write_text(year1_page(gs), encoding="utf-8")
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
     (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
@@ -806,7 +817,7 @@ if __name__ == "__main__":
     pages = career_pages(gs)
     for rel, page in pages.items():
         (OUT / rel).write_text(page, encoding="utf-8")
-    update_sitemap(["lessons.html", *(transcripts.href(r) for r in recaps), *pages])
-    update_home(eps, gs, nxt)
+    update_sitemap(["lessons.html", *(guest_href(g) for g in ngs), *(transcripts.href(r) for r in recaps), *pages])
+    update_home(eps, gs, nxt, ngs)
     link_previews.add_tags(OUT, ver)
-    print(len(gs), "guests,", sum(g["has_pf"] for g in gs), "Path Finders")
+    print(len(gs + ngs), "guests,", sum(g["has_pf"] for g in gs + ngs), "Path Finders")

@@ -516,7 +516,7 @@ def hourly(f): return "." in f["pay"]
 
 def guest_section(g):
     """The "Jobs like these" block on a guest page."""
-    li = "".join(f'<li><a href="{href(c, "../")}">{e(c["name"])}</a> <span>{SCHOOL[c["school"]]}</span></li>' for c in for_guest(g["slug"]))
+    li = "".join(f'<li><a href="{href(c, "../")}">{e(c["name"])}</a> <span>{SCHOOL[c["school"]]}</span></li>' for c in ([BY[s] for s in g["jobs"]] if g.get("jobs") else for_guest(g["slug"])))
     return f'''<section class="band alt" aria-labelledby="jobs"><div class="wrap">
   <h2 id="jobs">Jobs from this conversation</h2>
   <p>Work {e(g["short"])} does, has done or talked about. Each page has the pay, the ways in and something to try.</p>
