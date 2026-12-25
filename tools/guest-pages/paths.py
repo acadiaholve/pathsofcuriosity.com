@@ -22,7 +22,7 @@ P = {
  site=("https://www.seattlechildrens.org/directory/christopher-longhurst/", "His Seattle Children\u2019s page")),
 "julia-adler-milstein": dict(
  stops=[
-  ("studied", "Spark", "BS in human biology, Stanford", ""),
+  ("studied", "Spark", "AB in human biology, Stanford", ""),
   ("job", "Fork", "Health care consultant, Accenture", ""),
   ("job", "Detour", "Research job at a big health system", "\u201cOh, I **really love research**.\u201d"),
   ("studied", "", "PhD in health policy, Harvard", "No program fit, so she **forged her own path**."),
@@ -260,7 +260,7 @@ P = {
   ("studied", "Leap", "PhD in physics, University of New Mexico", "Finished **just as quantum computing took off**."),
   ("today", "", "Professor, Wilfrid Laurier University", "Founded its Centre for Women in Science."),
  ],
- about="She and her colleagues were the first to observe a link between chaos and quantum entanglement. She was one of the five original NSERC Chairs for Women in Science and Engineering.",
+ about="She and her colleagues were the first to observe a link between chaos and quantum entanglement. She holds one of Canada’s five regional NSERC Chairs for Women in Science and Engineering.",
  site=("https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/shohini-ghose/index.html", "Her Laurier page")),
 }
 
