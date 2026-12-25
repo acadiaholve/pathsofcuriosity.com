@@ -63,7 +63,7 @@ def body(series, gs, q_icon, guest_href):
         pdf, word = next(h for t, h in r.items() if "(PDF)" in t), next(h for t, h in r.items() if "docx" in t)
         sr = f'<span class="sr-only"> for {e(s["title"])}</span>'
         k, ksr = f"teach/Q{q}_Activity", f'<span class="sr-only"> for {e(act)}</span>'
-        rows += f'''<li class="kit">
+        rows += f'''<li class="kit" id="q{q}" style="scroll-margin-top:60px">
       <span class="q-tile" aria-hidden="true">{q_icon(q, 30)}</span>
       <div class="kit-text"><h3>{e(s["title"])}</h3><p class="kit-fits">{e(fits)}</p>
 <div class="kit-act"><p class="kit-kind">Activity kit \u00b7 45 min</p><p><strong>{e(act)}</strong> {e(KITS[q][1])}</p>
@@ -71,6 +71,7 @@ def body(series, gs, q_icon, guest_href):
           <p>Short on time? <a href="{pdf}#page={page}" data-track="{name}|view-activity">Use the {mins}-minute version<span class="sr-only"> of {e(act)}</span></a> (guide, page {page}).</p></div></div>
       <div class="kit-links">
         <p class="kit-main"><a class="btn solid" href="{pdf}" data-track="{name}|view">Open the guide{sr}</a><span><a href="{word}" download data-track="{name}|download">Word<span class="sr-only"> guide{sr}</span></a> <a href="{pdf.replace(".pdf", "_low-ink.pdf")}" data-track="{name}|download-lowink">Low-ink<span class="sr-only"> guide{sr}</span></a></span></p>
+        <p class="kit-more"><span>From the interviews:</span> <a href="lessons.html#q{q}">Lessons{sr}</a> <a href="clip-guide.html#q{q}">Short clips{sr}</a></p>
         <p class="kit-more"><span>Class slides:</span> <a href="teach/Class_Slides_Q{q}.pptx" download data-track="Class Slides Q{q}|download">PowerPoint<span class="sr-only"> slides{sr}</span></a> <a href="teach/Class_Slides_Q{q}.pdf" data-track="Class Slides Q{q}|view">PDF<span class="sr-only"> slides{sr}</span></a> <a href="teach/Class_Slides_Q{q}_low-ink.pdf" data-track="Class Slides Q{q}|download-lowink">Low-ink<span class="sr-only"> slides{sr}</span></a></p>
         <p class="kit-more"><span>For students:</span> <a href="{quiz}" data-track="{pre}Whats Your Spark|view">Spark quiz{sr}</a> <a href="{cmap}" data-track="{pre}Career Landscape Map|view">Career map{sr}</a> <a href="teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">Path Finders{sr}</a></p>
       </div></li>'''

@@ -40,7 +40,7 @@ def body(series, gs, q_icon, guest_href):
       <ul class="lesson-files">{links}</ul>
     </li>'''
         blocks += f'''<section{' class="band alt"' if i % 2 else ""} aria-labelledby="q{q}"><div class="wrap">
-  <h2 id="q{q}" class="clip-h"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>{e(series[q]["title"])}</h2>
+  <h2 id="q{q}" class="clip-h" style="scroll-margin-top:60px"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>{e(series[q]["title"])}</h2>
   <ul class="clips">{li}</ul>
 </div></section>
 '''
