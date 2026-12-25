@@ -35,7 +35,7 @@ def body(series, gs, guest_href):
 <section class="band alt" aria-labelledby="talk"><div class="wrap">
   <h2 id="talk">Three questions for the car or the dinner table</h2>
   <ol class="talk">{ask}</ol>
-  <p class="alt-plan"><strong>Want to go further?</strong> Read the guest\u2019s Path Finder together. It shows the turns from college to today, including the detours. Then look up a job in the <a href="start-here.html#careers">career facts</a>, which link to official pay and education figures.</p>
+  <p class="alt-plan"><strong>Want to go further?</strong> Read the guest\u2019s Path Finder together. It shows the turns from college to today, including the detours. Then look up a job in the <a href="careers.html">career library</a>. It has official pay figures, the ways in and <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>.</p>
 </div></section>
 <section aria-labelledby="know"><div class="wrap">
   <h2 id="know">Good to know</h2>

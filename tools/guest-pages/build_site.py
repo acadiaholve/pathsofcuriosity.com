@@ -8,7 +8,7 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, topic_finder
+import teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder
 from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
@@ -252,7 +252,7 @@ def footer(up):
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
     <p>{FOOT_LICENSE}</p>
   </div>
-  <div class="footer-links"><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}teach-this.html">Teach This</a><a href="{up}counselors.html">Counselors</a><a href="{up}families.html">Families</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
+  <div class="footer-links"><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}careers.html">Career library</a><a href="{up}teach-this.html">Teach This</a><a href="{up}counselors.html">Counselors</a><a href="{up}families.html">Families</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -328,7 +328,7 @@ def guest_page(g, all_guests):
     before = f'<p class="before"><strong>Before you listen:</strong> {e(BEFORE[(q, g["ep"])])}</p>' if (q, g["ep"]) in BEFORE else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
                 f"{g['name']} on Paths of Curiosity in an AI World: path from college to today, episode links and picks for students.",
-                up, f"Guest {g['name']}"), header(up, "guest")]
+                up, f"Guest {g['name']}").replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n</head>', 1), header(up, "guest")]
     out.append(f'''<main id="main">
 <div class="hero{' has-photo' if photo else ''}"><div class="wrap">{photo}<div class="hero-text">
   <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}{mins(ep)}</p>
@@ -392,6 +392,7 @@ def guest_page(g, all_guests):
     res = f'<li><a class="btn" href="../{series_href(q)}#res">Q{q} free classroom resources</a></li>'
     others = [o for o in all_guests if o["q"] == q and o["slug"] != g["slug"]]
     oth = "".join(f'<li><a class="btn" href="{o["slug"]}.html">{e(o["name"])}</a></li>' for o in others)
+    out.append(careers.guest_section(g))
     out.append(f'''<section aria-labelledby="more"><div class="wrap">
   <h2 id="more">Keep exploring</h2>
   <ul class="btns" style="list-style:none">{res}<li><a class="btn gold" href="../bookshelf.html">Guest Bookshelf</a></li></ul>
@@ -624,6 +625,27 @@ def teach_page(gs):
     return "".join([head("Teach This: free classroom guides \u00b7 Paths of Curiosity in an AI World", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
         header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href), footer("")])
 
+def career_page(title, desc, up, page, body):
+    # Same page frame as the rest of the site, plus the library's own stylesheet and script
+    top = head(title, desc, up, page).replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n</head>', 1)
+    end = footer(up).replace("</body>", f'<script src="{up}js/careers.js?v={ver("js/careers.js")}"></script>\n</body>', 1)
+    return "".join([top, header(up, "start"), body, end])
+
+def career_pages(gs):
+    by = {g["slug"]: g for g in gs}
+    out = {"careers.html": career_page("Career library \u00b7 Paths of Curiosity in an AI World", f"{len(careers.CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, the ways in and what AI is changing.",
+                                       "", "Career library", careers.library_body(by))}
+    for c in careers.CAREERS:
+        out[careers.href(c)] = career_page(f"{c['name']} \u00b7 Career library \u00b7 Paths of Curiosity in an AI World", f"{c['what']} Pay, ways in and what our podcast guests said about it.",
+                                           "../", f"Career {c['name']}", careers.career_body(c, by, qr_svg(f"{SITE}/{careers.href(c)}?src=qr")))
+    return out
+
+def update_sitemap(pages):
+    # Add new career pages to sitemap.xml; pages already there keep their date
+    p = OUT / "sitemap.xml"; s = p.read_text(encoding="utf-8")
+    new = "".join(f"  <url><loc>{SITE}/{rel}</loc><lastmod>{datetime.date.today()}</lastmod></url>\n" for rel in pages if f"{SITE}/{rel}<" not in s)
+    p.write_text(s.replace("</urlset>", new + "</urlset>"), encoding="utf-8")
+
 def families_page(gs):
     return "".join([head("Families: listen together \u00b7 Paths of Curiosity in an AI World", "For parents and families: a first episode to try, three questions to ask, and what to know about cost, ads, privacy and heavier topics.", "", "Families page"),
         header("", "families"), families.body(SERIES, gs, guest_href), footer("")])
@@ -739,7 +761,7 @@ if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes()
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
-    for d in ("guests", "path-finder", "series", "topics", "transcripts", "questions"): (OUT / d).mkdir(exist_ok=True)
+    for d in ("guests", "path-finder", "series", "topics", "transcripts", "careers", "questions"): (OUT / d).mkdir(exist_ok=True)
     for g in gs:
         (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs), encoding="utf-8")
         if transcripts.has(g):
@@ -769,6 +791,10 @@ if __name__ == "__main__":
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:
         (OUT / f"{name}.html").write_text(doc_page(name), encoding="utf-8")
+    pages = career_pages(gs)
+    for rel, page in pages.items():
+        (OUT / rel).write_text(page, encoding="utf-8")
+    update_sitemap(pages)
     update_home(eps, gs, nxt)
     link_previews.add_tags(OUT, ver)
     print(len(gs), "guests,", sum(g["has_pf"] for g in gs), "Path Finders")

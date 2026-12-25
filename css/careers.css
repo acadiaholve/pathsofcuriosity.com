@@ -1,0 +1,60 @@
+/* Career library: careers.html and careers/*.html (uses pages.css for everything else) */
+.job-lib { padding-top: 32px; padding-bottom: 48px; }
+.job-tools { scroll-margin-top: 92px; }
+.job-tools label { display: block; font-weight: 600; color: var(--white); margin-bottom: 8px; }
+.job-tools input { width: 100%; max-width: 460px; min-height: 48px; padding: 0 16px; border-radius: 10px; border: 1.5px solid var(--cobalt-light); background: #0a1238; color: var(--white); font: inherit; }
+.job-tools input::placeholder { color: var(--gray); opacity: 1; }
+.job-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.job-filters button[aria-pressed="true"] { background: var(--gold); color: #07090f; border-color: var(--gold); }
+.job-tools .fine { min-height: 24px; margin-top: 12px; }
+.job-group { padding: 28px 0 8px; }
+.jobs { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 28px; }
+.job { border-top: 1px solid var(--line); padding: 14px 0 18px; }
+.job h3 a { color: var(--white); display: inline-block; padding: 4px 0; }
+.job p { font-size: 15px; margin-top: 2px; }
+.job .job-pay { color: var(--white); font-weight: 600; margin-top: 8px; }
+.job .job-school { font-size: 14px; color: #f1cf7e; }
+.job-links { list-style: none; margin-top: 14px; }
+.job-links li { display: flex; flex-wrap: wrap; align-items: center; column-gap: 14px; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.job-links a { font-weight: 600; color: #fff; display: inline-flex; align-items: center; min-height: 40px; }
+.job-links span { font-size: 15px; color: var(--gray); }
+.career .c-school { margin-top: 16px; }
+.c-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 32px 48px; }
+.c-day { padding-left: 20px; color: var(--text); }
+.c-day li { margin-top: 8px; }
+.c-fact { padding: 10px 0; border-top: 1px solid var(--line); }
+.c-fact dt { font-size: 14px; font-weight: 600; color: var(--gold); }
+.c-fact dd { color: var(--text); }
+.c-fact dd strong { display: block; color: #fff; font-size: 20px; line-height: 1.35; }
+.c-paths { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px 32px; margin-top: 16px; }
+.c-paths p { margin-top: 4px; }
+.c-lead { margin-top: 20px; }
+.c-quote { margin-top: 14px; }
+.c-quote + .c-quote { margin-top: 28px; }
+.c-quote blockquote { font-size: clamp(19px, 2.4vw, 23px); max-width: 44em; }
+.c-quote figcaption { margin-top: 8px; padding-left: 24px; font-size: 15px; color: var(--text); }
+.c-quote figcaption > a { font-weight: 600; color: #fff; }
+.c-quote figcaption span { display: block; font-size: 14px; color: var(--gray); }
+.c-quote figcaption span a { color: #cdd8ff; }
+.c-try h2 { margin: 0; font-family: inherit; line-height: 1.5; }
+.c-gap { margin-top: 36px; }
+.c-plain { list-style: none; }
+.c-print { display: none; }
+@media (max-width: 760px) { .c-two { grid-template-columns: 1fr; } }
+/* On paper: black on white, and the page fits on one or two sheets */
+@media print {
+  @page { margin: 14mm; }
+  .hero, main > section, .band { padding: 10px 0; }
+  .job-tools, .job-links.c-src span, .c-screen { display: none; }
+  h2 { font-size: 20px; margin-bottom: 6px; break-after: avoid; }
+  .c-gap { margin-top: 14px; } .c-paths { margin-top: 6px; } .job-links { margin-top: 4px; } .job-links a { min-height: 28px; }
+  .c-quote blockquote { font-size: 16px; } .c-fact { padding: 6px 0; } .c-quote + .c-quote { margin-top: 14px; }
+  .c-print { display: flex; align-items: center; gap: 14px; margin-top: 14px; break-inside: avoid; } .c-print p { color: #000; font-size: 14px; }
+  .c-qr { width: 78px; flex: none; } .c-qr svg { width: 100%; height: auto; display: block; }
+  .c-fact dt, .c-fact dd, .c-fact dd strong, .c-day, .job-links a, .job-links span, .job h3 a, .job p, .job .job-pay, .job .job-school,
+  .c-quote figcaption, .c-quote figcaption > a, .c-quote figcaption span, .c-quote figcaption span a { color: #000; }
+  .c-quote, .job, .c-fact, .c-paths li, .c-try { break-inside: avoid; }
+  .c-two { grid-template-columns: 1fr 1fr; gap: 12px 28px; }
+  .c-try .pf-lbl { color: #000; }
+  .tag { border: 1px solid #000; }
+}

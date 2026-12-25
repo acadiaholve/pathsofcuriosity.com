@@ -73,6 +73,7 @@ def body(series, q_icon):
 <section aria-labelledby="careers"><div class="wrap">
   <h2 id="careers">Check the facts on a career</h2>
   <p>Each link opens <strong>My Next Move</strong>, the U.S. Department of Labor\u2019s free career site, with pay, the education you need and how many jobs are expected.</p>
+  <p>Want the whole picture for one job? Our <a href="careers.html">career library</a> adds what guests said about it, the ways in and something to try. It also shows <a href="careers.html#no-degree">jobs you can start without a four-year degree</a>.</p>
   <div class="facts-grid">{facts}</div>
 </div></section>
 <section class="band alt" aria-labelledby="adults"><div class="wrap">
