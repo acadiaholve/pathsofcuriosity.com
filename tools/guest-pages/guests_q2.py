@@ -116,7 +116,7 @@ G = [
 },
 {
  "slug": "clarence-okoh", "q": 2, "ep": 5, "name": "Clarence Okoh", "short": "Mr. Okoh", "he": "he",
- "role_short": "Civil Rights Attorney and AI Policy Advocate",
+ "role_short": "National Director of Civil Rights and Technology, TechTonic Justice",
  "now": "National Director of Civil Rights and Technology, TechTonic Justice",
  "bio": [
   "Clarence Okoh is a civil rights attorney who works with communities facing injustice from AI and other new technologies. When we recorded, he was senior attorney for civil rights and technology at TechTonic Justice, a national organization focused on how AI affects low-income communities.",

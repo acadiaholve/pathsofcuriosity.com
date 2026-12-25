@@ -55,7 +55,7 @@ G = [
  "role_short": "Critical Care Physician and AI Researcher, UC San Diego",
  "bio": [
   "Dr. Gabriel Wardi is an emergency and critical care physician at UC San Diego Health, where he is an associate professor and the founding chief of the Division of Critical Care in the Department of Emergency Medicine.",
-  "He trained in emergency medicine at UC San Diego, serving as chief resident, and completed the institution\u2019s first joint fellowship in critical care. His research focuses on sepsis and resuscitation. He led the clinical rollout of a deep learning sepsis prediction model at UC San Diego Health that reduced sepsis deaths by 17%.",
+  "He trained in emergency medicine at UC San Diego, serving as chief resident, and completed the institution\u2019s first joint fellowship in critical care. His research focuses on sepsis and resuscitation. He led the clinical rollout of a deep learning sepsis prediction model at UC San Diego Health. After it went live, sepsis deaths fell by about 17%.",
  ],
  "key_quote": "I didn\u2019t know anyone who worked in a hospital. I just asked to volunteer there, and it worked out quite well.",
  "stops": [
@@ -70,7 +70,7 @@ G = [
  "advice_label": "His advice to you",
  "advice": "Stay interested, accept the change, and again, don\u2019t get discouraged if you reach out to someone you really want to work with and they don\u2019t respond.",
  "advice_card": None,
- "big_idea": ("AI that saves lives", "His team\u2019s sepsis model cut sepsis deaths at UC San Diego Health by 17%."),
+ "big_idea": ("AI as an early warning", "After his team\u2019s sepsis AI went live, sepsis deaths at UC San Diego Health fell by about 17%."),
  "try_this": "Ask a local hospital or medical center about volunteer or student research programs.",
  "books_by": [], "recommended": [], "recommended_note": None,
 },

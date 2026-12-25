@@ -618,8 +618,21 @@
     .footer { margin-top: 12px !important; }
   }
 </style>
+<style>/* Link bar back to the website: on screen only, never printed */
+  .site-bar { background: #010514; border-bottom: 1px solid rgba(91,135,245,0.4); padding: 6px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; font-family: 'DM Sans', Arial, sans-serif; }
+  .site-bar a { color: #e8f0fa; text-decoration: none; font-size: 15px; font-weight: 500; display: inline-flex; align-items: center; min-height: 44px; }
+  .site-bar a:hover { text-decoration: underline; }
+  .site-bar .home { font-weight: 700; margin-right: auto; }
+  .site-bar .home span { color: #8fb0ff; }
+  .site-bar a:focus-visible, .next-links a:focus-visible, .copy-btn:focus-visible, .quarter-label a:focus-visible { outline: 3px solid #e8b84b; outline-offset: 2px; }
+  .quarter-label a, .footer .site a { color: inherit; text-decoration: none; }
+  .quarter-label a:hover, .footer .site a:hover { text-decoration: underline; }
+  @media (max-width: 700px) { .site-bar .home { flex-basis: 100%; } }
+  @media print { .site-bar { display: none !important; } }
+</style>
 </head>
 <body>
+<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q4.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a></nav>
 <main class="page">
 
   <!-- PRINT NOTICE -->
@@ -637,7 +650,7 @@
     </div>
     <div class="header-right">
       <span class="podcast-badge">Student-Created Podcast</span>
-      <span class="quarter-label">pathsofcuriosity.com</span>
+      <span class="quarter-label"><a href="../index.html">pathsofcuriosity.com</a></span>
     </div>
   </div>
 
@@ -919,7 +932,7 @@
     </div>
     <div class="footer-right">
       <div class="footer-text">
-        <span class="site">pathsofcuriosity.com</span>
+        <span class="site"><a href="../index.html">pathsofcuriosity.com</a></span>
         <span class="tagline">Exploring tomorrow's careers through the lens of AI</span>
         <span class="qr-caption">Scan for episodes &amp; free resources</span>
       </div>
