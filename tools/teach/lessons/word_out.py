@@ -55,7 +55,7 @@ def save(L, doc, title, blocks, path):
             p = fmt(d.add_paragraph(), 0, 0, i < k-1); p.paragraph_format.line_spacing = Pt(ln); border(p, ("bottom", "between"))
         fmt(p, 0, 4)
     num = 0
-    for b in blocks:
+    for b, nxt in zip(blocks, [x[0] for x in blocks[1:]] + [None]):
         k = b[0]
         if k == "break": brk = True; continue
         p = None
@@ -95,6 +95,7 @@ def save(L, doc, title, blocks, path):
             p = d.add_heading(smart(f"{i}. {t}"), 3)
             x = fmt(rich(d.add_paragraph(), quote, italic=True), 0, 2, True); r = x.add_run("  "+smart(at)); r.font.size = Pt(9)
             fmt(rich(d.add_paragraph(), "**Ask:** "+ask), 0, 2, True); fmt(rich(d.add_paragraph(), "**Listen for:** "+hear, 10), 0, 3)
+        if p is not None and nxt == "table": p.paragraph_format.keep_with_next = True
         if brk and p is not None: p.paragraph_format.page_break_before = True; brk = False
     c = d.core_properties; c.title = smart(f"{L['title']} · {title} · {L['g']['name']}"); c.author = "Paths of Curiosity in an AI World"; c.language = "en-US"; c.comments = "Free to share and adapt with credit, not for sale (CC BY-NC-SA 4.0). pathsofcuriosity.com"
     d.save(path)
@@ -118,6 +119,7 @@ def tbl(d, rows, o):
             elif i == 0 and o["head"]:
                 r = p.add_run(smart(c).replace("*", "")); r.bold = True; r.font.size = Pt(10); r.font.color.rgb = ROYAL
             else: rich(p, c, 10)
+            if grid and len(rows) <= 9 and i < len(rows)-1: p.paragraph_format.keep_with_next = True   # short tables stay on one page
     fmt(d.add_paragraph(), 0, 0).paragraph_format.line_spacing = Pt(5)
 
 def anchor(inline, alt):

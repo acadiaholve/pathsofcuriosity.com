@@ -82,6 +82,9 @@ def top(L, label, sub=False):
         f"With {g['name']}, {L.get('role') or g['role_short']}")]
     return b
 
+def length(clip):
+    n = max(1, round((clip[1]-clip[0])/60)); return f"{n} minute" + "s"*(n > 1)
+
 def plan_minutes(L):
     d = [b-a for a, b in TIMES[L["slug"]]["clips"]]
     m = [math.ceil((x+15)/60) for x in d]
@@ -120,7 +123,7 @@ def teacher(L):
           ("h2", "Lesson steps")]
     span = lambda x: f"{x[0]} to {x[1]}"
     do = [f"**Ask.** {L['opener']}",
-          f"**Play clip 1.** Read the Part 1 questions together first. The clip is about {m[0]} minutes. Students finish Part 1 when it ends.",
+          f"**Play clip 1.** Read the Part 1 questions together first. The clip is about {length(T['clips'][0])}. Students finish Part 1 when it ends.",
           f"**Work it out.** {L['work_how']}",
           f"**Play clips 2 and 3.** Students fill in Part 3. Pause for a minute after each clip so they can write. In the 45-minute plan, skip clip 3 and the last row of the table.",
           "**Talk.** Choose one or two questions from the discussion guide. Pairs talk first, then the whole class.",
@@ -146,9 +149,9 @@ def teacher(L):
           ("h2", "If students ask"), ("ul", [f"**“{a}”** {c}" for a, c in L["ifask"]])]
     if L.get("note"): b.append(("box", L["note"]))
     b += [("break",)] + top(L, "Answer key") + [("h2", "Part 1"), ("ol", [a for _, _, a in L["p1"]]), ("h2", "Part 2")] + L["ans2"]
-    b += [("h2", "Part 3"), ("ul", [f"**{r}:** {a}" for r, a in L["p3"]]),
+    b += [("h2", "Part 3"), ("ul", [f"**{r}{'' if r.endswith("?") else ":"}** {a}" for r, a in L["p3"]]),
           ("h2", "Part 4: one good answer (others can earn full points too)"), ("p", L["sample"]), ("h2", "Extra page")] + L["ansx"]
-    b += [("break",)] + top(L, "Standards") + [("p", "Each code is matched to the part of the lesson where students do the work. The descriptions are short summaries in our words, so use the official documents for the full text.")]
+    b += [("h2", "Standards"), ("p", "Each code is matched to the part of the lesson where students do the work. The descriptions are short summaries in our words, so use the official documents for the full text.")]
     std = [("sl1", "Discussion"), ("sl3", "Part 3, discussion"), ("whst1", "Part 4")] + L["std"] + [("asca", "Part 4, next step")]
     b.append(light([["Standard", "In short", "Where"]] + [[f"**{BANK[k][0]}**  \n{BANK[k][1]}", BANK[k][2], w] for k, w in std], [38, 40, 22]))
     if any(k.startswith("ngss") for k, _ in std): b.append(("small", L.get("ngss_note", "We list NGSS practices only. The lesson doesn't fully teach any one NGSS performance expectation, so we don't claim one.")))
