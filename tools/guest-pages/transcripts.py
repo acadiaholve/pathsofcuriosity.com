@@ -22,23 +22,29 @@ def source(g): return HERE / "transcripts" / f"q{g['q']}-{g['ep']:02d}-{g['slug'
 def has(g): return source(g).exists()
 def href(g, up=""): return f"{up}transcripts/{g['slug']}.html"
 
-def words(g):
-    out = ""; opened = False
+def paragraphs(g):
+    """Yields (part, id, speaker, start time, is this the speaker's first paragraph, text). The ids are what the topic finder links to."""
+    part = who = at = None; n = 0
     for line in source(g).read_text(encoding="utf-8").splitlines()[2:]:
         line = line.strip()
         if not line: continue
-        if line in PARTS:
-            out += ("</section>\n" if opened else "") + f'<section class="t-part" aria-labelledby="{line[1:-1].lower()}"><h2 id="{line[1:-1].lower()}">{PARTS[line]}</h2>\n'
-            opened = True
-            continue
-        if not opened: sys.exit(f"{source(g).name}: text before the first part, such as [Intro]")
-        m = TURN.match(line)
-        if m:
-            who = "Acadia Holve" if m[1] == "Acadia" else m[1]
-            at = f' <span class="t-at">{m[2]}</span>' if m[2] else ""
-            out += f'<p class="t-who{" host" if m[1] == "Acadia" else ""}"><strong>{e(who)}</strong>{at}</p>\n'
-            line = line[m.end():]
-        out += f"<p>{e(line)}</p>\n"
+        if line in PARTS: part = line; continue
+        if not part: sys.exit(f"{source(g).name}: text before the first part, such as [Intro]")
+        m = TURN.match(line); n += 1
+        if m: who, at, line = m[1], m[2], line[m.end():]
+        yield part, f"p{n}", who, at, bool(m), line
+
+def words(g):
+    out = ""; opened = None
+    for part, pid, who, at, first, text in paragraphs(g):
+        if part != opened:
+            out += ("</section>\n" if opened else "") + f'<section class="t-part" aria-labelledby="{part[1:-1].lower()}"><h2 id="{part[1:-1].lower()}">{PARTS[part]}</h2>\n'
+            opened = part
+        if first:
+            name = "Acadia Holve" if who == "Acadia" else who
+            when = f' <span class="t-at">{at}</span>' if at else ""
+            out += f'<p class="t-who{" host" if who == "Acadia" else ""}"><strong>{e(name)}</strong>{when}</p>\n'
+        out += f'<p id="{pid}">{e(text)}</p>\n'
     return out + "</section>"
 
 def page_body(g, series, listen):
@@ -69,7 +75,7 @@ def list_body(gs, series, q_icon):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">Year 1</p>
   <h1>Transcripts</h1>
-  <p class="lede">Read any interview from start to finish, on screen or printed.</p>
+  <p class="lede">Read any interview from start to finish, on screen or printed. Looking for one subject? Try the <a href="topic-finder.html" style="color:inherit">topic finder</a>.</p>
 </div></div>
 <section aria-label="Transcripts by series"><div class="wrap">{blocks}</div></section>
 </main>'''

@@ -445,3 +445,25 @@ main p a, .know-list a { text-underline-offset: 3px; }
 .clip-play span:not(.sr-only) { display: block; font-size: 14px; margin-top: 8px; color: var(--text); }
 @media (max-width: 720px) { .clip { grid-template-columns: 1fr; } }
 @media print { .clip-q, .clip-q strong, .clip-heads strong, .clip-who a:first-child { color: #000; } }
+/* Topic finder */
+.transcript p[id], .tf-list li, #tf-results { scroll-margin-top: 84px; }
+.transcript p:target { background: rgba(232,184,75,0.14); box-shadow: 0 0 0 10px rgba(232,184,75,0.14); border-radius: 4px; }
+.tf-form { margin-top: 22px; max-width: 640px; }
+.tf-form label { display: block; font-weight: 600; margin-bottom: 8px; }
+.tf-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.tf-row input { flex: 1 1 240px; min-width: 0; min-height: 48px; padding: 0 16px; border-radius: 10px; border: 1.5px solid #8fb0ff; background: #fff; color: #07090f; font: inherit; font-size: 17px; }
+.tf-form .fine { margin-top: 10px; color: var(--text); }
+#tf-results h2 { overflow-wrap: anywhere; }
+#tf-results h2:focus { outline: none; }
+#tf-results h3 { margin-top: 24px; }
+#tf-results h3 + .fine { margin-top: 4px; }
+.tf-list { list-style: none; padding: 0; margin-top: 24px; display: grid; gap: 32px; }
+.tf-list blockquote { font-family: inherit; font-size: 18px; line-height: 1.6; border-left-width: 3px; max-width: 72ch; }
+.tf-list mark { background: rgba(232,184,75,0.28); color: #fff; border-radius: 3px; padding: 0 2px; }
+.tf-who { margin-top: 10px; padding-left: 23px; }
+.tf-who a:not(.fn) { font-weight: 700; color: #fff; display: inline-block; padding: 4px 0; }
+.tf-who span { font-size: 15px; color: var(--gray); }
+.tf-go { padding-left: 23px; display: flex; flex-wrap: wrap; column-gap: 22px; }
+.tf-go a { font-size: 15px; font-weight: 600; color: #cdd8ff; display: inline-block; padding: 10px 0; }
+.tf-go a span:not(.sr-only) { font-weight: 400; }
+@media print { .tf-form, .tf-go { display: none; } .tf-list li { break-inside: avoid; } .tf-who a:not(.fn), .tf-list mark { color: #000; background: none; } .tf-who span { color: #333; } .transcript p:target { background: none; box-shadow: none; } }

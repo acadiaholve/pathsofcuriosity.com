@@ -8,7 +8,7 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import teach_this, link_previews, start_here, clip_guide, transcripts
+import teach_this, link_previews, start_here, clip_guide, transcripts, topic_finder
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
 
@@ -251,7 +251,7 @@ def footer(up):
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
     <p>{FOOT_LICENSE}</p>
   </div>
-  <div class="footer-links"><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}teach-this.html">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
+  <div class="footer-links"><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}teach-this.html">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -454,7 +454,7 @@ def episodes_page(eps, gs, nxt):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">Every episode</p>
   <h1>All episodes</h1>
-  <p class="lede">Every episode from the {YEAR} and {NEXT_YEAR} seasons, newest season first. You can listen in any order. Pick a topic to see just that series. Prefer to read? See the <a href="transcripts.html" style="color:inherit">transcripts</a>.</p>
+  <p class="lede">Every episode from the {YEAR} and {NEXT_YEAR} seasons, newest season first. You can listen in any order. Pick a topic to see just that series. Prefer to read? See the <a href="transcripts.html" style="color:inherit">transcripts</a> or search them with the <a href="topic-finder.html" style="color:inherit">topic finder</a>.</p>
   <div class="filters" role="group" aria-label="Filter by topic">{filt}</div>
   <p id="filter-status" class="meta" role="status" data-noun="episodes" style="margin-top:10px">Showing {n} episodes.</p>
 </div></div>
@@ -619,6 +619,15 @@ def transcripts_page(gs):
     return "".join([head("Transcripts \u00b7 Paths of Curiosity in an AI World", "Full transcripts of every Year 1 interview from Paths of Curiosity in an AI World.", "", "Transcripts"),
         header("", "episodes"), transcripts.list_body(gs, SERIES, q_icon), footer("")])
 
+def topic_finder_page(questions):
+    return "".join([head("Topic finder \u00b7 Paths of Curiosity in an AI World", "Search a question about AI, like \u201cCan AI be fair?\u201d, and read what each of our guests said about it, linked to the transcripts.", "", "Topic finder"),
+        header("", "episodes"), topic_finder.body(questions, ver), footer("")])
+
+def question_page(q, questions, gs):
+    up = "../"
+    return "".join([head(f"{q['question']} \u00b7 Paths of Curiosity in an AI World", f"{q['question']} Read what {len(q['quotes'])} guests on Paths of Curiosity in an AI World said, in their own words.", up, f"Question {q['slug']}"),
+        header(up, "episodes"), topic_finder.question_body(q, questions, gs), footer(up)])
+
 def feedback_page():
     return "".join([head("Classroom feedback \u00b7 Paths of Curiosity in an AI World", "Used Paths of Curiosity with students? Tell Acadia and Alora how it went.", "", "Classroom feedback"),
         header("", "feedback"), f'''<main id="main">
@@ -704,7 +713,7 @@ if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes()
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
-    for d in ("guests", "path-finder", "series", "topics", "transcripts"): (OUT / d).mkdir(exist_ok=True)
+    for d in ("guests", "path-finder", "series", "topics", "transcripts", "questions"): (OUT / d).mkdir(exist_ok=True)
     for g in gs:
         (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs), encoding="utf-8")
         if transcripts.has(g):
@@ -723,6 +732,11 @@ if __name__ == "__main__":
     (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
     (OUT / "clip-guide.html").write_text(clip_page(eps, gs), encoding="utf-8")
     (OUT / "transcripts.html").write_text(transcripts_page(gs), encoding="utf-8")
+    questions = topic_finder.load(gs)
+    (OUT / topic_finder.INDEX).write_text(topic_finder.index(gs, questions), encoding="utf-8")
+    (OUT / "topic-finder.html").write_text(topic_finder_page(questions), encoding="utf-8")
+    for q in questions:
+        (OUT / topic_finder.href(q)).write_text(question_page(q, questions, gs), encoding="utf-8")
     (OUT / "start-here.html").write_text(start_page(), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:

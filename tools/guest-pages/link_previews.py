@@ -52,6 +52,10 @@ def cards():
     add("about.html", "about", "The hosts", "Meet Acadia and Alora", "The two sisters behind the podcast", MIC)
     add("feedback.html", "feedback", "For educators", "Used it with students?", "Tell us how it went", SITE_ICONS["mail"])
     add("press.html", "press", "Press kit", "Press", "Fact sheet, story ideas, guest list and photos", SITE_ICONS["mail"])
+    add("topic-finder.html", "topic-finder", "Search our interviews", "Topic Finder", "Ask a question about AI and see what each guest said", SITE_ICONS["compass"])
+    # The question pages share the topic finder's picture
+    for q in json.loads((pathlib.Path(__file__).resolve().parent / "topic_questions.json").read_text(encoding="utf-8")):
+        c[f"questions/{q['slug']}.html"] = c["topic-finder.html"]
     # Transcripts share the guest's picture, and their list shares the home picture
     for g in guests():
         if transcripts.has(g): c[transcripts.href(g)] = dict(c[f"guests/{g['slug']}.html"], desc=None)
