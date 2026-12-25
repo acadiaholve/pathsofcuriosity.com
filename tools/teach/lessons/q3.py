@@ -78,7 +78,7 @@ dict(slug="aaron-klein", title="What should a lender know about you?", sub="A le
        ("Taking turns", "I also believe one of the strengths of American democracy is that people take turns.", "He left a government job so someone else could have it. Should there be limits on how long people serve?", "Experience on one side, fresh ideas on the other."),
        ("Write to someone", "You reached out to me, and I didn't know you.", "Who would you write to if you knew they would answer? What would you ask?", "A specific person and one good question.")],
  facts=["**The real study:** researchers used more than 250,000 purchases at a German online store. They found that simple clues such as device and email type predicted who would pay as well as a credit bureau score, or better.",
-        "**Car insurance:** seven states, including California, don't let companies use gender to set prices. The rest generally do.",
+        "**Car insurance:** a few states, including California, don't let companies use gender to set prices. Most others do.",
         "**Your free report:** U.S. law lets you see your credit reports for free at AnnualCreditReport.com. Watch out for sites with similar names that charge.",
         "**If you are turned down,** a lender has to tell you why."],
  sources=["Berg and others (2018), nber.org/papers/w24551", "The Zebra, thezebra.com/research/men-women-auto-insurance-differences-by-state", "Consumer Financial Protection Bureau, consumerfinance.gov"],

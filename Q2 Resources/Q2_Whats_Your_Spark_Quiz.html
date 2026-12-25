@@ -631,6 +631,8 @@
       /* Page break helpers */
       .question-block { break-inside: avoid; }
       .spark-card { break-inside: avoid; }
+      .print-only:has(.score-box) { break-before: page; break-inside: avoid; }
+      .series-note { break-inside: avoid; }
     }
   
   /* Accessibility pass (Dec 2026): readable sizes, focus, motion, links */
@@ -1026,7 +1028,7 @@
     <div class="series-row">
       <span class="series-tag">Q4</span>
       <span class="series-desc">Science &amp; Discovery</span>
-      <span class="series-sub">— 6 episodes available now · recap coming soon</span>
+      <span class="series-sub">— 6 episodes · available now</span>
     </div>
     <p style="font-size:11.5px;color:var(--gray);margin-top:10px;">Each mini-series connects your spark to a new field. Your Spark A in healthcare might look like Spark A in law: the same curiosity, a different domain. Follow the show on YouTube, Spotify or Apple Podcasts so you don't miss what's next.</p>
   </div>

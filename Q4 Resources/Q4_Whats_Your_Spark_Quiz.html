@@ -631,6 +631,8 @@
       /* Page break helpers */
       .question-block { break-inside: avoid; }
       .spark-card { break-inside: avoid; }
+      .print-only:has(.score-box) { break-before: page; break-inside: avoid; }
+      .series-note { break-inside: avoid; }
     }
   
   /* QR + LICENSE (Q4 additions) */
@@ -1041,7 +1043,7 @@
     <div class="series-row">
       <span class="series-tag">Q4</span>
       <span class="series-desc">Science &amp; Discovery</span>
-      <span class="series-sub">— 6 episodes + recap · the series this quiz goes with</span>
+      <span class="series-sub">— 6 episodes · the series this quiz goes with</span>
     </div>
     <p style="font-size:11.5px;color:var(--gray);margin-top:10px;">Each mini-series connects your spark to a new field. Your Spark C in science might look like Spark B in data and behavior: the same curiosity, a different domain. Take the quiz for every quarter and see what stays the same.</p>
   </div>
