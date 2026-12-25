@@ -445,3 +445,19 @@ main p a, .know-list a { text-underline-offset: 3px; }
 .clip-play span:not(.sr-only) { display: block; font-size: 14px; margin-top: 8px; color: var(--text); }
 @media (max-width: 720px) { .clip { grid-template-columns: 1fr; } }
 @media print { .clip-q, .clip-q strong, .clip-heads strong, .clip-who a:first-child { color: #000; } }
+
+/* Clip and heads-up lines on guest pages; Teach This starter box; Families and Counselors pages */
+.before { margin-top: 18px; font-size: 16px; }
+.before strong { color: var(--gold); }
+.clip-link span:not(.sr-only) { display: block; margin-top: -8px; }
+.stop-at { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: var(--text); }
+.try-q { font-size: 19px; color: var(--white); border-left: 3px solid var(--gold); padding-left: 16px; margin-top: 16px; }
+.talk { margin: 14px 0 0 24px; }
+.talk li { font-size: 19px; color: var(--white); padding: 8px 0 8px 6px; max-width: 60ch; }
+.talk li::marker { color: var(--gold); font-weight: 700; }
+.know-list a { color: #8fb0ff; }
+.plan.four-up { grid-template-columns: 1fr 1fr 1.4fr 1.4fr; }
+@media (max-width: 760px) { .plan.four-up { grid-template-columns: 1fr; } }
+.ways strong { color: var(--white); }
+blockquote.paste { margin-top: 16px; font-family: 'DM Sans', Arial, sans-serif; font-size: 17px; line-height: 1.65; max-width: 70ch; }
+@media print { .try-q, .talk li, .before strong, .ways strong { color: #000; } }

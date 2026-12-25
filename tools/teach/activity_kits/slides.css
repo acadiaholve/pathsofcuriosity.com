@@ -26,6 +26,6 @@ nav{position:sticky;bottom:0;background:#fff;border-top:2px solid #8d97b5;paddin
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:640px){header,.in,nav,.foot{padding-left:1rem;padding-right:1rem}.title{padding:1.4rem 1rem}h1{font-size:2.3rem}.cells{grid-template-columns:1fr 1fr}.order{columns:1}.pair{grid-template-columns:1fr}#clock{margin-left:0}.title>p,.in{font-size:1.1rem}table{font-size:.85rem}th,td{padding:.35rem .25rem}}
 @page{size:13.333in 7.5in;margin:0}
-@media print{html{font-size:25px}nav,.timer button{display:none!important}.paper{display:inline;font-weight:600;border:1.5px solid #0a1228;border-radius:.4rem;padding:.2rem .7rem}
+@media print{html{font-size:25px}table{font-size:1rem}th,td{padding:.32rem .7rem}nav,.timer button{display:none!important}.paper{display:inline;font-weight:600;border:1.5px solid #0a1228;border-radius:.4rem;padding:.2rem .7rem}
 .slide,.js .slide:not(.on){display:flex;min-height:0;height:7.5in;break-after:page;overflow:hidden}.slide:last-child{break-after:auto}
 header,.title{background:none;color:#0a1228}header{border-bottom:2px solid #0a1228;margin:0 2.4rem;padding-left:0}.kick,.title .src{color:#333d5c}.cells .yes{background:none;border-color:#0a1228}.order .now{background:none;color:inherit}}

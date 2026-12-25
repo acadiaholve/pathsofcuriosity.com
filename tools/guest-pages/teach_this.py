@@ -1,12 +1,18 @@
 """The Teach This page (teach-this.html): guides, one-class plan, episodes by school subject."""
 import html
+import clip_guide
 e = html.escape
 
-# Minutes per episode, from Apple Podcasts. Add new episodes here when they come out.
-MINUTES = {(1, 1): 24, (1, 2): 19, (1, 3): 32, (1, 4): 31, (1, 5): 33, (1, 6): 20,
-           (2, 1): 38, (2, 2): 39, (2, 3): 35, (2, 4): 44, (2, 5): 38, (2, 6): 41,
-           (3, 1): 45, (3, 2): 51, (3, 3): 33, (3, 4): 52, (3, 5): 25, (3, 6): 37,
+# Minutes per episode, from Apple Podcasts. Add new episodes here when they come out (episode 7 is the recap).
+# Every page that lists episodes shows these. For 2027, use the series key: ("y2q1", 1): 30
+MINUTES = {(1, 1): 24, (1, 2): 19, (1, 3): 32, (1, 4): 31, (1, 5): 33, (1, 6): 20, (1, 7): 37,
+           (2, 1): 38, (2, 2): 39, (2, 3): 35, (2, 4): 44, (2, 5): 38, (2, 6): 41, (2, 7): 27,
+           (3, 1): 45, (3, 2): 51, (3, 3): 33, (3, 4): 52, (3, 5): 25, (3, 6): 37, (3, 7): 36,
            (4, 1): 34, (4, 2): 35, (4, 3): 30, (4, 4): 34, (4, 5): 27, (4, 6): 44}
+
+def length(ep):
+    """Minutes for an episode from episodes.json, or None if they aren\u2019t listed yet."""
+    return MINUTES.get((ep.get("key") or ep["q"], ep["ep"]))
 
 # (classes it fits, one activity in the guide: kind, minutes, its name in the guide, what students do, PDF page)
 GUIDES = {1: ("Biology, health, computer science", ("Group debate", 20, "The Trust Question", "The AI and the doctor disagree about a patient. Students decide what happens next.", 3)),
@@ -37,8 +43,11 @@ SUBJECTS = [
     ("Advisory and careers", [((1, 2), "keeping humans in charge of AI"), ((1, 1), "running a hospital"), ((2, 6), "what law students need now")]),
 ]
 
+# The one clip we suggest to a teacher who is new here
+TRY_FIRST = (1, 2)
+
 PLAN = [(5, "Ask", "Read out the guide\u2019s opening question. Students write a quick guess."),
-        (25, "Play", "Start the episode. Students fill in the Listening Sheet as they go."),
+        (25, "Play", "Play a short episode or the first 25 minutes. Students fill in the Listening Sheet as they go."),
         (10, "Talk", "Use the discussion prompt, first in pairs, then together."),
         (10, "Compare", "Pass out the Path Finder. Which turn surprised you?")]
 
@@ -82,16 +91,27 @@ def body(series, gs, q_icon, guest_href):
             fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
             li += f'<li><a href="{guest_href(g)}">{e(g["name"])}</a>{fn}<span>{e(about)} \u00b7&nbsp;{MINUTES[k]}&nbsp;min</span></li>'
         subj += f'<div><h3>{e(name)}</h3><ul>{li}</ul></div>'
+    fits_class = sorted((m, k) for k, m in MINUTES.items() if k in by and m <= 25)
+    short = ", ".join(f'<a href="{guest_href(by[k])}">{e(by[k]["name"])}</a>{"*" if by[k]["family"] else ""} ({m}&nbsp;min)' for m, k in fits_class)
+    c = next(c for c in clip_guide.clips() if (c["q"], c["ep"]) == TRY_FIRST)
+    tg = by[TRY_FIRST]
+    vid = clip_guide.video(tg["episode"], c["start"])
     missing = set(by) - {k for _, it in SUBJECTS for k, _ in it}
     if missing: raise SystemExit(f"teach_this.py: add these episodes to SUBJECTS: {sorted(missing)}")
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For teachers, counselors, librarians, families and student leaders</p>
   <h1>Teach This</h1>
-  <p class="lede">Free guides and handouts for every series, ready for your next class. No account and no prep.</p>
+  <p class="lede">Free guides and handouts for every series, ready for your next class. No account, and very little prep.</p>
   <nav class="qnav" aria-label="On this page"><a class="btn" href="#guides">Guides and activities</a><a class="btn" href="#kits">Activity kits</a><a class="btn" href="#plan">One-class plan</a><a class="btn" href="clip-guide.html">Short clips</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#lead">For student leaders</a><a class="btn" href="#more">Other ways to use it</a></nav>
 </div></div>
-<section aria-labelledby="guides"><div class="wrap">
+<section class="try-first" aria-labelledby="first"><div class="wrap">
+  <h2 id="first">New here? Try this first</h2>
+  <p>It takes about 10 minutes and needs one screen. Play {clip_guide.minutes(c)} minutes of <a href="{guest_href(tg)}">{e(tg["name"])}</a>, then ask your class:</p>
+  <p class="try-q">{e(c["question"])}</p>
+  <div class="btns"><a class="btn solid" href="{e(vid)}" data-track="Clip: {e(tg["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(tg["name"])}</span></a><span class="stop-at">Stop at {clip_guide.clock(c["stop"])}</span><a class="btn" href="clip-guide.html">Pick a different clip</a></div>
+</div></section>
+<section class="band alt" aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
   <p>Each guide has discussion prompts for every episode, group activities, learning goals and standards. The class slides have one slide per guest, with a short clip to play and a question to ask.</p>
   <ul class="kits">{rows}</ul>
@@ -104,9 +124,9 @@ def body(series, gs, q_icon, guest_href):
   <ul class="kits">{kits}</ul>
   <p class="alt-plan"><strong>These are new.</strong> No class has tried them yet, so the timings are our best guess. If you use one, <a href="feedback.html">tell us how it went</a>.</p>
 </div></section>
-<section class="band alt" aria-labelledby="plan"><div class="wrap">
+<section aria-labelledby="plan"><div class="wrap">
   <h2 id="plan">Use it in one class</h2>
-  <p>A 50-minute plan that works with any episode.</p>
+  <p>A 50-minute plan. {len(fits_class)} interviews fit the 25-minute play slot whole: {short}. For a longer one, play the first 25 minutes, use its <a href="clip-guide.html">short clip</a>, or have students finish it at home.</p>
   <ol class="plan">{steps}</ol>
   <div class="btns"><a class="btn gold" href="teach/Listening_Sheet.pdf" data-track="Listening Sheet|view">Listening Sheet (PDF)</a><a class="btn" href="teach/Listening_Sheet.docx" download data-track="Listening Sheet|download">Listening Sheet (Word)</a></div>
   <p class="alt-plan"><strong>After listening?</strong> Students fill in the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> on a computer or on paper: what surprised them, a job to learn more about and a next step. It\u2019s theirs to keep or share with you.</p>
@@ -115,34 +135,34 @@ def body(series, gs, q_icon, guest_href):
   <p class="alt-plan"><strong>Only 20 minutes?</strong> Take the Spark quiz, then read one Path Finder and share a result with a partner.</p>
   <p class="alt-plan"><strong>Two weeks or more?</strong> Assign one episode at a time as homework, talk about it in class, and finish with the guide\u2019s final reflection.</p>
 </div></section>
-<section aria-labelledby="subjects"><div class="wrap">
+<section class="band alt" aria-labelledby="subjects"><div class="wrap">
   <h2 id="subjects">What do you teach?</h2>
   <p>Start with an episode that fits your class. Each guest page has the listen links.</p>
   <div class="subjects">{subj}</div>
   <p class="note" id="family-note"><span aria-hidden="true">* </span>{e(series[1]["family"])}</p>
 </div></section>
-<section class="band alt" aria-labelledby="lead"><div class="wrap">
+<section aria-labelledby="lead"><div class="wrap">
   <h2 id="lead">Students: lead a session</h2>
   <p>Want to run this for a club, a study group or a library meetup? You don\u2019t need to be an expert. Your job is to ask good questions and make sure everyone gets a turn. This plan takes about 40 minutes.</p>
   <ol class="plan lead">{lead}</ol>
   <p class="alt-plan"><strong>Nobody talking?</strong> Give pairs one minute to talk first, then ask again.</p>
   <p class="alt-plan"><strong>Got a question you can\u2019t answer?</strong> Say so, write it down and look it up together. You can also <a href="index.html#ask">send it to us</a> for an upcoming guest.</p>
 </div></section>
-<section aria-labelledby="more"><div class="wrap">
+<section class="band alt" aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
   <div class="ways">
-    <div><h3>Counselors</h3><p>Open the career map in a one-on-one, find a job that sounds interesting, then hand over that guest\u2019s Path Finder. The <a href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">one-page counselor guide</a> has a 15-minute plan, and <a href="start-here.html#careers">career facts</a> link to official pay and outlook figures.</p></div>
+    <div><h3>Counselors</h3><p>Open the career map in a one-on-one, find a job that sounds interesting, then hand over that guest\u2019s Path Finder. The <a href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">one-page counselor guide</a> has a 15-minute plan, and the <a href="counselors.html">counselors page</a> adds a 25-minute group lesson and a note for families.</p></div>
     <div><h3>Librarians</h3><p>Build a display from the <a href="bookshelf.html">Guest Bookshelf</a>, with a Path Finder next to each guest\u2019s book.</p></div>
-    <div><h3>Families</h3><p>Listen together, take the quiz, and talk over one discussion prompt. A full series also works as a homeschool unit.</p></div>
+    <div><h3>Families</h3><p>The <a href="families.html">families page</a> has first episodes to try, questions to ask and what to know before you listen. A full series also works as a homeschool unit.</p></div>
   </div>
   <h3 class="know">Good to know</h3>
   <dl class="know-list">
-    <dt>Right for students</dt><dd>Every episode is clean and has no ads. Guests talk about their own jobs, and nobody pays to have a book mentioned.</dd>
+    <dt>Right for students</dt><dd>We have no ads or sponsors, and nobody pays to have a book mentioned. YouTube and podcast apps may show their own ads, so start the video before class. A few episodes cover heavier subjects or share strong opinions: see <a href="families.html#before">what to know before you listen</a>.</dd>
     <dt>Standards</dt><dd>The guides list Common Core speaking and listening standards and the ASCA student standards. Q2 and Q3 add the C3 Framework, and Q4 adds NGSS.</dd>
     <dt>Sharing</dt><dd>Copy it, post it for your class or change it, as long as it stays free and keeps our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</dd>
   </dl>
 </div></section>
-<section class="band alt" aria-labelledby="tell"><div class="wrap">
+<section aria-labelledby="tell"><div class="wrap">
   <h2 id="tell">Used it with students?</h2>
   <p>Two minutes of feedback tells us what to make next. We\u2019d also love to hear from schools and libraries that want to work with us.</p>
   <div class="btns"><a class="btn gold" href="feedback.html">Tell us how it went</a><a class="btn" href="index.html#contact">Get in touch</a></div>

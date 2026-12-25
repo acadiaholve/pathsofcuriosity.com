@@ -27,3 +27,5 @@ Guest Bookshelf: `bookshelf.py` builds the page, with `css/bookshelf.css` and `j
 Books a guest wrote can have `"pub": ("Publisher", "https://...")`, a smaller link to the publisher's page. Do not add it to books a guest only recommends.
 
 Link previews (the picture shown when a page is shared): text and icons are in `link_previews.py`. After changing a guest's name or role, a series or a card, run `node tools/guest-pages/render_previews.js .` and then the build. The build says so if a picture is out of date.
+
+Families and Counselors pages: text is in `families.py` and `counselors.py`. What to know before a full episode (heavier subjects, strong opinions) is in `listening_notes.py` and shows on the guest's page and the Families page. Episode minutes on every page come from `MINUTES` in `teach_this.py`.

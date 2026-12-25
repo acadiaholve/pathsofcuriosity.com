@@ -11,7 +11,7 @@ EXTRAS = {
   twist=("Patient 6 is worse", ["Patient 6 has just gotten much sicker. The alarm would have rung for him only at line 40.", "Two nurses also had to go home. For the next hour, your team can answer only <strong>four</strong> alarms."], "Can you keep your line? What are you giving up?"),
   twist_note="It makes the middle harder to choose. Line 60 misses Patient 6 and still rings five times. No line solves both problems.",
   jobs=[J("Medical assistant", "Checks patients in, takes their numbers and helps the doctor", "Certificate after high school", "$45,690", "healthcare/medical-assistants"),
-   J("Registered nurse", "Watches patients closely and acts when something is wrong", "Bachelor’s or two-year nursing degree", "$97,550", "healthcare/registered-nurses"),
+   J("Registered nurse", "Watches patients closely and acts when something is wrong", "Bachelor’s or two-year degree", "$97,550", "healthcare/registered-nurses"),
    J("Data scientist", "Builds and tests tools like the sepsis alarm", "Bachelor’s degree", "$120,230", DATA),
    J("Health services manager", "Runs a department and decides which tools it uses", "Bachelor’s degree", "$123,860", "management/medical-and-health-services-managers"),
    J("Doctor", "Works out what’s wrong and chooses the treatment", "Medical school", "$275,930", "healthcare/physicians-and-surgeons")],
