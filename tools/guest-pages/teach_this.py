@@ -14,6 +14,12 @@ GUIDES = {1: ("Biology, health, computer science", ("Group debate", 20, "The Tru
           3: ("Economics, psychology, statistics", ("Design challenge", 20, "The Nudge Test", "Students design two nudges for the school library and plan how to test them.", 3)),
           4: ("Physics, chemistry, space science", ("Group challenge", 20, "Signal or Noise?", "Groups decide how they would check a \u201cdiscovery\u201d before believing it.", 3))}
 
+# Full-class activity kits in teach/ (built by tools/teach/activity_kits): title, what students do
+KITS = {1: ("The Trust Question", "A hospital AI warns when a patient may have sepsis. Students pick which patients to check first, then decide when its alarm should ring."),
+        2: ("AI in the Courtroom", "A company wants AI to sort two million messages for a court case. Students sort some by hand, then hold a hearing."),
+        3: ("The Nudge Test", "An AI suggests ways to get more students to borrow library books. Students decide which are fair and test one with dice."),
+        4: ("Signal or Noise?", "Two detectors listen for ripples from space. Students look for a real signal, then decide whether to announce it.")}
+
 # For a student leading other students: about 40 minutes with a clip and one activity
 LEAD = [("Before", "Get ready", "Pick an episode you liked and listen to all of it. Choose its short part in the <a href=\"clip-guide.html\">clip guide</a>. If you\u2019re meeting at a school or library, ask a teacher or librarian first."),
         ("5 min", "Ask", "Read out the question that goes with the clip. Everyone shares a quick guess."),
@@ -58,6 +64,16 @@ def body(series, gs, q_icon, guest_href):
       </div></li>'''
     steps = "".join(f'<li style="--m:{m}"><span class="min">{m} min</span><h3>{t}</h3><p>{e(d)}</p></li>' for m, t, d in PLAN)
     lead = "".join(f'<li><span class="min">{m}</span><h3>{t}</h3><p>{d}</p></li>' for m, t, d in LEAD)
+    kits = ""
+    for q, (name, does) in KITS.items():
+        sr, k = f'<span class="sr-only"> for {e(name)}</span>', f"teach/Q{q}_Activity"
+        kits += f'''<li class="kit">
+      <span class="q-tile" aria-hidden="true">{q_icon(q, 30)}</span>
+      <div class="kit-text"><h3>{e(name)}</h3><p class="kit-fits">{e(series[q]["title"])}</p><p>{e(does)}</p></div>
+      <div class="kit-links">
+        <p class="kit-main"><a class="btn solid" href="{k}_Kit.pdf" data-track="Activity Kit Q{q}|view">Open the kit{sr}</a><span><a href="{k}_Kit_low-ink.pdf" data-track="Activity Kit Q{q}|download-lowink">Low-ink<span class="sr-only"> kit{sr}</span></a></span></p>
+        <p class="kit-more"><span>Slides:</span> <a href="{k}_Slides.html" data-track="Activity Slides Q{q}|view">With timers<span class="sr-only">, slides{sr}</span></a> <a href="{k}_Slides.pdf" data-track="Activity Slides Q{q}|download">PDF<span class="sr-only"> slides{sr}</span></a></p>
+      </div></li>'''
     subj = ""
     for name, items in SUBJECTS:
         li = ""
@@ -73,7 +89,7 @@ def body(series, gs, q_icon, guest_href):
   <p class="eyebrow">For teachers, counselors, librarians, families and student leaders</p>
   <h1>Teach This</h1>
   <p class="lede">Free guides and handouts for every series, ready for your next class. No account and no prep.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#guides">Guides and activities</a><a class="btn" href="#plan">One-class plan</a><a class="btn" href="clip-guide.html">Short clips</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#lead">For student leaders</a><a class="btn" href="#more">Other ways to use it</a></nav>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#guides">Guides and activities</a><a class="btn" href="#kits">Activity kits</a><a class="btn" href="#plan">One-class plan</a><a class="btn" href="clip-guide.html">Short clips</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#lead">For student leaders</a><a class="btn" href="#more">Other ways to use it</a></nav>
 </div></div>
 <section aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
@@ -81,6 +97,12 @@ def body(series, gs, q_icon, guest_href):
   <ul class="kits">{rows}</ul>
   <p class="alt-plan"><strong>Want more activities?</strong> Every guide also has Design the Job (25 min), where students redesign a career for 2035. The Science &amp; Discovery guide adds Check the AI (20 min), where students hunt for mistakes in an AI\u2019s answer.</p>
   <p class="fine">Path Finders are 4 \u00d7 6 cards, one per guest, that show the path from college to today.</p>
+</div></section>
+<section aria-labelledby="kits"><div class="wrap">
+  <h2 id="kits">Activity kits</h2>
+  <p>Print one and go. Each kit fills a 45-minute class with a short story, cards to sort, six roles to play and a decision to argue about. It has the teacher plan, answers, student sheet, a page of real jobs and a note for families.</p>
+  <ul class="kits">{kits}</ul>
+  <p class="alt-plan"><strong>These are new.</strong> No class has tried them yet, so the timings are our best guess. If you use one, <a href="feedback.html">tell us how it went</a>.</p>
 </div></section>
 <section class="band alt" aria-labelledby="plan"><div class="wrap">
   <h2 id="plan">Use it in one class</h2>
