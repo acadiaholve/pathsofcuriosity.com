@@ -64,7 +64,7 @@ BANK = {
  "eco2": ("C3 Framework", "D2.Eco.2.9-12", "Weigh marginal costs and benefits in an argument"),
  "eco6": ("C3 Framework", "D2.Eco.6.9-12", "When and why governments step into markets"),
  "eco7": ("C3 Framework", "D2.Eco.7.9-12", "Weigh costs and benefits of government policies"),
- "eco13": ("C3 Framework", "D2.Eco.13.9-12", "How technology and training raise productivity"),
+ "eco13": ("C3 Framework", "D2.Eco.13.9-12", "How new technology and training help an economy grow"),
  "psy6": ("C3 Framework", "D2.Psy.6.9-12", "Collect and analyze data to answer a psychology question"),
  "psy16": ("C3 Framework", "D2.Psy.16.9-12", "Think critically about claims from psychology"),
  "psy18": ("C3 Framework", "D2.Psy.18.9-12", "Apply psychology to daily life"),

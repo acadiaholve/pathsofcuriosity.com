@@ -20,7 +20,7 @@ const fs = require('fs'), path = require('path');
       await cards[1].screenshot({ path: path.join(pngDir, f.replace('.html', '-back.png')) });
     }
     await p.emulateMedia({ media: 'print' });
-    await p.pdf({ path: path.join(dir, f.replace('.html', '.pdf')), width: '4in', height: '6in', printBackground: true, preferCSSPageSize: true });
+    await p.pdf({ path: path.join(dir, f.replace('.html', '.pdf')), width: '4in', height: '6in', printBackground: true, preferCSSPageSize: true, tagged: true });
     await p.close();
   }
   await b.close();

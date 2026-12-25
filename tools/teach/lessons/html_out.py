@@ -22,7 +22,7 @@ table{border-collapse:collapse;width:100%%;margin:3pt 0 7pt;table-layout:fixed}t
 e = html.escape
 def md(s):
     s = e(smart(s), quote=False); s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s); s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
-    s = re.sub(r"(?<![\w/@])((?:pathsofcuriosity\.com|doi\.org|arxiv\.org|cdc\.gov|[a-z.]+\.(?:gov|edu))(?:/[\w./#?=&;-]*[\w/])?)", lambda m: f'<a href="https://{m[1]}">{m[1]}</a>', s)
+    s = re.sub(r"(?<![\w/@])((?:pathsofcuriosity\.com|doi\.org|arxiv\.org|cdc\.gov|[a-z.]+\.(?:gov(?:\.uk)?|edu))(?:/[\w./#?=&;-]*[\w/])?)", lambda m: f'<a href="https://{m[1]}">{m[1]}</a>', s)
     return s.replace("  \n", "<br/>")
 def qr(url):
     q = qrcode.QRCode(border=0, box_size=8); q.add_data(url); q.make(); f = io.BytesIO(); q.make_image().save(f, "PNG"); return f.getvalue()
