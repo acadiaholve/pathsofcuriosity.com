@@ -67,6 +67,7 @@ def cards():
         if transcripts.has(g): c[transcripts.href(g)] = dict(c[f"guests/{g['slug']}.html"], desc=None)
     for r in transcripts.recaps([dict(q=q, ep=7) for q in SERIES], SERIES): c[transcripts.href(r)] = dict(c[f"series/{YEAR}-q{r['q']}.html"], desc=None)
     c["transcripts.html"] = c["index.html"]
+    c["start-here.html"] = c["index.html"]
     # Policy pages share the home picture
     for p in ("privacy.html", "accessibility.html"): c[p] = c["index.html"]
     maps = {1: "Q1 Resources/Career_Landscape_Map_-_AI_in_Healthcare (1).html"}
@@ -109,7 +110,7 @@ def sheet(repo):
 def tags(rel, title, desc, card, ver):
     e = html.escape
     url = f"{SITE}/" + ("" if rel == "index.html" else urllib.parse.quote(rel))
-    short = title.replace(f" \u00b7 {SITE_NAME}", "").replace(f" | {SITE_NAME}", "")
+    short = title.replace(f" \u00b7 {SITE_NAME}", "").replace(f" | {SITE_NAME}", "").removesuffix(" \u00b7 Paths of Curiosity")
     meta = [("og:type", "website"), ("og:site_name", SITE_NAME), ("og:title", short), ("og:description", card["desc"] or desc), ("og:url", url),
             ("og:image", f"{SITE}/{card['img']}?v={ver(card['img'])}"), ("og:image:width", "1200"), ("og:image:height", "630"), ("og:image:alt", card["alt"])]
     return "\n".join([START, f'<link rel="canonical" href="{e(url)}"/>'] + [f'<meta property="{k}" content="{e(v)}"/>' for k, v in meta]
