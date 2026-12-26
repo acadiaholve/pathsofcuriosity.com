@@ -13,7 +13,7 @@ Acadia [0:37]: Syon Bhanot is an associate professor of economics at Swarthmore 
 
 Dr. Bhanot [1:33]: Thank you for having me.
 
-Acadia [1:36]: You ran an experiment in Kenya that made people two-thirds more likely to finish their tuberculosis treatment. How does something seemingly simple change something that serious?
+Acadia [1:36]: You ran an experiment in Kenya that made people more likely to finish their tuberculosis treatment. How does something seemingly simple change something that serious?
 
 Dr. Bhanot [1:50]: It's a great question, because it gets at the core of economics. We think that people respond to incentives. So if things are really important, like taking your medication, saving for retirement, or getting your exercise when you're not at your healthiest, we would think those things would be prioritized, because they matter so much at that moment in a person's life. But I'm a behavioral economist, and behavioral economists take the view that people struggle to be rational optimizers all the time. We struggle with self-control, we're forgetful, we're affected by our peers, and all those sorts of things. When you think about people as a bit less rational, you might have behaviors like taking your medication, which should matter more than anything else, that people just forget to do. How could you forget to do something so important? We forget to do important stuff all the time.
 
