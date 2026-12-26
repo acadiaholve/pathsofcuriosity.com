@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>What's Your Spark? | Paths of Curiosity in an AI World</title>
+  <title>What's Your Spark? Mind, Body &amp; Living Systems | Paths of Curiosity in an AI World</title>
 <meta name="description" content="A free quiz for students: find out which corner of Mind, Body &amp; Living Systems fits how you think."/>
 <!-- link preview:start -->
 <link rel="canonical" href="https://pathsofcuriosity.com/Q1%20Resources/whats_your_spark_quiz.html"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Paths of Curiosity in an AI World"/>
-<meta property="og:title" content="What&#x27;s Your Spark?"/>
+<meta property="og:title" content="What&#x27;s Your Spark? Mind, Body &amp; Living Systems"/>
 <meta property="og:description" content="A free quiz for students: find out which corner of Mind, Body &amp; Living Systems fits how you think."/>
 <meta property="og:url" content="https://pathsofcuriosity.com/Q1%20Resources/whats_your_spark_quiz.html"/>
 <meta property="og:image" content="https://pathsofcuriosity.com/img/share/quiz-q1.jpg?v=d8d3b3b6d8"/>
@@ -159,7 +159,7 @@
     .q-number {
       width: 26px;
       height: 26px;
-      background: rgba(255,255,255,0.2);
+      background: rgba(8,30,106,0.6);
       border-radius: 50%;
       font-size: 12px;
       font-weight: 700;
@@ -1103,6 +1103,7 @@
       const box = document.getElementById('resultBox');
       box.style.display = 'block';
       box.innerHTML = `<h3>Almost there!</h3><p>Answer at least 6 questions to see your result.</p>`;
+      box.focus({preventScroll: true});
       return;
     }
 

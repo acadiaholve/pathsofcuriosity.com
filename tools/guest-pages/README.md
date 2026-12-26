@@ -28,15 +28,19 @@ Lessons (one per interview): the words are in `tools/teach/lessons/q1.py` to `q4
 
 Transcripts: the words are in `transcripts/q<N>-<NN>-<slug>.txt` and `transcripts.py` builds the pages. Correct the text file, never the HTML, then run the build. If something said on the recording was wrong, leave the words and add a note to `CORRECTIONS` in `transcripts.py`. Recaps are named `q<N>-07-<topic>-recap.txt`, use `[Recap]` as their only part and `Alora` or `Acadia` as host names; adding the file is enough to get the page, the list entry and the link on the recap's card.
 
-Topic finder: `topic-finder.html` and one page per question in `questions/` come from `topic_finder.py` and `topic_questions.json`. To add a question or a quote, edit the JSON and run the build. Quotes must match the transcript word for word, and the build stops if one does not, so when you correct a transcript, correct the quote too. Add a new question to `sitemap.xml`. The search is `js/topic-finder.js` with `js/topic-index.json` (made by the build) and runs in the browser. Keep it that way: the privacy page says searches are never sent or counted.
+Topic finder: `topic-finder.html` and one page per question in `questions/` come from `topic_finder.py` and `topic_questions.json`. To add a question or a quote, edit the JSON and run the build. Quotes must match the transcript word for word, and the build stops if one does not, so when you correct a transcript, correct the quote too. The search is `js/topic-finder.js` with `js/topic-index.json` (made by the build) and runs in the browser. Keep it that way: the privacy page says searches are never sent or counted.
 
 Guest Bookshelf: `bookshelf.py` builds the page, with `css/bookshelf.css` and `js/bookshelf.js`. When you add a book, podcast or pick to a guest, also add its short title and the guest's reason to `shelf_data.py` (the build stops if one is missing). Reasons in quotation marks must be word for word from the transcript; leave the reason out if the guest gave none. The "Start here" row is the `START` list in the same file.
 Books a guest wrote can have `"pub": ("Publisher", "https://...")`, a smaller link to the publisher's page. Do not add it to books a guest only recommends.
 
 Link previews (the picture shown when a page is shared): text and icons are in `link_previews.py`. After changing a guest's name or role, a series or a card, run `node tools/guest-pages/render_previews.js .` and then the build. The build says so if a picture is out of date.
 
+Search engines: each guest's topic, used in the title of their page and transcript, is in `search_text.py`; add a line there for a new guest. The build lists every page in `link_previews.cards()` in `sitemap.xml` and moves a page's date only when that page changed, so never edit the dates by hand.
+
 Families and Counselors pages: text is in `families.py` and `counselors.py`. What to know before a full episode (heavier subjects, strong opinions) is in `listening_notes.py` and shows on the guest's page and the Families page. Episode minutes on every page come from `MINUTES` in `teach_this.py`.
 
 Career library: `careers.py` holds every job (`careers.html`, `careers/`) and the "Jobs from this conversation" block on guest pages. Quotes must be word for word from the transcripts; the build stops if one isn't. Pay, schooling and outlook are in `career_facts.json`: run `python3 tools/guest-pages/fetch_career_facts.py` once a year, or after adding a job, then the build. A new guest needs a line in `OWN` in `careers.py`.
+
+PDFs, every time: after making or remaking any PDF, run `python3 tools/a11y/fix_pdf_tags.py` (needs pikepdf and pymupdf). It repairs the hidden tags screen readers use and changes nothing on the printed page. If it says "check by eye", compare that table's rows with the page.
 
 Quiz printouts: `QN_Whats_Your_Spark_Quiz_low-ink.pdf` is the quiz page printed from Playwright (`page.pdf` with print media, Letter, `preferCSSPageSize`, `printBackground`, `tagged`). Print it again whenever a quiz page changes; it should stay four pages with the score box on page 3.

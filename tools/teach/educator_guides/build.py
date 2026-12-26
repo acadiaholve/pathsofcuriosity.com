@@ -50,6 +50,8 @@ class Guide:
             h.paragraph_format.space_before = h.paragraph_format.space_after = Pt(0)
             pb = h.element.pPr.find(qn("w:pBdr"))
             if pb is not None: h.element.pPr.remove(pb)
+        # Level 2 for screen readers, but looks like Heading 3 because it sits in a pale box, not on a blue bar
+        h = d.styles.add_style("Heading 2 Box", 1); h.base_style = d.styles["Heading 2"]; h.next_paragraph_style = d.styles["Normal"]; h.font.color.rgb = ROYAL
         d.styles["List Bullet"].paragraph_format.space_after = Pt(2.5)
 
     def para(s, where, before=0, after=3, style=None, keep=False):
@@ -165,7 +167,7 @@ class Guide:
             name, *lines = [x for x in sec.strip().splitlines() if x.strip()]
             if name == "ABOUT THIS GUIDE" or name == "ABOUT THE PODCAST":
                 if name == "ABOUT THE PODCAST": s.gap(6)
-                c = s.box("F7F7F7"); s.line(s.para(c, 0, 4, "Heading 3", True), name)
+                c = s.box("F7F7F7"); s.line(s.para(c, 0, 4, "Heading 2 Box", True), name)
                 for ln in lines: s.text(c, ln, 9.5)
                 if name == "ABOUT THE PODCAST": s.qr(c); s.gap(5)
                 continue
