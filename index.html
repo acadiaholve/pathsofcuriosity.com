@@ -67,7 +67,7 @@
   .hero-glow { position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(37,95,241,0.3) 0%, transparent 70%); top: -100px; right: -100px; pointer-events: none; }
   .hero-glow-2 { position: absolute; width: 400px; height: 400px; background: radial-gradient(circle, rgba(91,135,245,0.2) 0%, transparent 70%); bottom: 0; left: 20%; pointer-events: none; }
   .hero-inner { max-width: 1100px; margin: 0 auto; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; position: relative; z-index: 1; }
-  .hero-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cobalt-light); margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
+  .hero-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #8fb0ff; margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
   .hero-eyebrow::before { content: ''; display: block; width: 32px; height: 1px; background: var(--cobalt-light); }
   h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(36px, 5vw, 58px); font-weight: 900; line-height: 1.1; color: var(--white); margin-bottom: 24px; }
   h1 em { font-style: normal; background: linear-gradient(90deg, var(--cobalt-light), #a8c4ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
@@ -217,8 +217,9 @@
   .contact-form h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; font-weight: 900; color: var(--dark); margin-bottom: 28px; }
   .form-group { margin-bottom: 20px; }
   .form-group label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #555e7a; margin-bottom: 8px; }
-  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 16px; border: 1px solid rgba(37,95,241,0.2); border-radius: 8px; font-family: 'DM Sans', Arial, sans-serif; font-size: 14px; color: var(--dark); background: #f5f7ff; transition: border-color 0.2s; outline: none; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 16px; border: 1px solid #66749c; border-radius: 8px; font-family: 'DM Sans', Arial, sans-serif; font-size: 14px; color: var(--dark); background: #f5f7ff; transition: border-color 0.2s; outline: none; }
   .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--cobalt); background: white; }
+  .form-group ::placeholder { color: #5c6683; opacity: 1; }
   .form-group textarea { resize: vertical; min-height: 100px; }
   .ask-note { font-size: 14px; line-height: 1.6; color: #333c57; background: #eef2ff; border-left: 3px solid var(--cobalt); border-radius: 0 8px 8px 0; padding: 10px 14px; margin-bottom: 20px; }
   .form-group[hidden], .ask-note[hidden] { display: none; }
@@ -400,7 +401,10 @@
   /* ── ACCESSIBILITY ── */
   .skip-link { position: absolute; left: 12px; top: -60px; z-index: 300; background: var(--gold); color: #07090f; padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; }
   .skip-link:focus { top: 12px; }
-  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--focus, var(--gold)); outline-offset: 2px; }
+  /* Gold is too faint on white, so light areas use a blue focus outline */
+  #episodes, #educators, .resource-card, .contact-form { --focus: #0f38a0; }
+  .episode-card { --focus: var(--gold); }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -1030,6 +1034,7 @@
     }
     btn.addEventListener('click', function() { setOpen(!nav.classList.contains('menu-open')); });
     document.querySelectorAll('.nav-links a').forEach(function(a) { a.addEventListener('click', function() { setOpen(false); }); });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && nav.classList.contains('menu-open')) { setOpen(false); btn.focus(); } });
   })();
 
   // Newsletter signups (count only; no email is sent to our tracker)

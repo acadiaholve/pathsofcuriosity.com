@@ -204,7 +204,7 @@
   .cluster-number {
     width: 28px;
     height: 28px;
-    background: rgba(255,255,255,0.2);
+    background: rgba(8,30,106,0.6);
     border-radius: 50%;
     font-size: 14px;
     font-weight: 700;
@@ -357,7 +357,7 @@
 
   .paths-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 16px;
   }
 
@@ -369,6 +369,7 @@
   }
 
   .path-card h3 {
+    overflow-wrap: anywhere;
     font-size: 12px;
     font-weight: 700;
     color: var(--white);
@@ -567,7 +568,7 @@
     .series-note { break-inside: avoid; }
     .results-grid { gap: 10px !important; }
     .cluster-full .cluster-body { grid-template-columns: 1fr 1fr 1fr !important; }
-    .paths-grid { grid-template-columns: repeat(4, 1fr) !important; }
+    .paths-grid { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
     .options-grid { grid-template-columns: 1fr 1fr !important; }
     .option:nth-child(odd) { border-right: 1px solid #dde2f0 !important; }
     .score-grid { grid-template-columns: repeat(4, 1fr) !important; }
