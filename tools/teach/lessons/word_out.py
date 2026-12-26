@@ -7,7 +7,7 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
-from html_out import FOOT, qr
+from html_out import FOOT, doc_title, qr, target
 from lib import smart
 NAVY, ROYAL = RGBColor(8, 30, 106), RGBColor(15, 56, 160)
 WIDTH = 7.0
@@ -66,7 +66,7 @@ def save(L, doc, title, blocks, path):
             if b[4]: fmt(rich(d.add_paragraph(), b[4], 11.5), 0, 1, True)
             w = fmt(rich(d.add_paragraph(), b[5], 10), 0, 6); border(w, color="0F38A0", sz=8, space=5)
             if first:
-                run = p.add_run(); pic = run.add_picture(io.BytesIO(qr("https://pathsofcuriosity.com/guests/"+L["slug"]+".html?src=qr")), width=Inches(.72)); anchor(pic._inline, f"QR code to {L['g']['name']}\u2019s page on pathsofcuriosity.com")
+                run = p.add_run(); pic = run.add_picture(io.BytesIO(qr(target(L)[0])), width=Inches(.72)); anchor(pic._inline, target(L)[1])
                 h.paragraph_format.right_indent = Inches(.85)
             first = False
         elif k in ("h2", "h3"): p = d.add_heading(smart(b[1]), int(k[1]))
@@ -97,7 +97,7 @@ def save(L, doc, title, blocks, path):
             fmt(rich(d.add_paragraph(), "**Ask:** "+ask), 0, 2, True); fmt(rich(d.add_paragraph(), "**Listen for:** "+hear, 10), 0, 3)
         if p is not None and nxt == "table": p.paragraph_format.keep_with_next = True
         if brk and p is not None: p.paragraph_format.page_break_before = True; brk = False
-    c = d.core_properties; c.title = smart(f"{L['title']} · {title} · {L['g']['name']}"); c.author = "Paths of Curiosity in an AI World"; c.language = "en-US"; c.comments = "Free to share and adapt with credit, not for sale (CC BY-NC-SA 4.0). pathsofcuriosity.com"
+    c = d.core_properties; c.title = doc_title(L, title); c.author = "Paths of Curiosity in an AI World"; c.language = "en-US"; c.comments = "Free to share and adapt with credit, not for sale (CC BY-NC-SA 4.0). pathsofcuriosity.com"
     d.save(path)
 
 def tbl(d, rows, o):
