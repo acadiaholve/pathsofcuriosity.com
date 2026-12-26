@@ -46,8 +46,8 @@
   "about": "Sharing health records could help doctors learn what works. It can also make companies money. Dr. Holve explains what HIPAA protects, and why health details typed into a chatbot may not be covered.",
   "question": "Would you share your health information if it helped other patients? Would your answer change if a company made money from it?",
   "heads_up": "",
-  "start": 485,
-  "stop": 796
+  "start": 480,
+  "stop": 791
  },
  {
   "q": 1,
