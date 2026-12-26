@@ -17,7 +17,6 @@ TURN = re.compile(r"^((?:Dr|Mr|Ms)\. [A-Z][\w'\u2019-]+|Acadia|Alora)(?: \[(\d+:
 # If a line is cut from the recording and the transcript, remove its note here.
 CORRECTIONS = {
     "erin-holve": "The introduction says Dr. Holve \u201chelped write the laws meant to protect you.\u201d That goes too far. Dr. Holve helped develop some of the first HIPAA privacy documents, including the notice patients get at the doctor\u2019s office.",
-    "syon-bhanot": "Acadia\u2019s question at 1:36 says the program in Kenya made people \u201ctwo-thirds more likely to finish\u201d their tuberculosis treatment. The study found that it cut unsuccessful treatment by about two-thirds: 4% of patients who used the program, compared with 13% of those who didn\u2019t.",
     "mind-body-living-systems-recap": "The recap says Dr. Holve helped write HIPAA and the laws that protect your medical records. That goes too far. Dr. Holve helped develop some of the first HIPAA privacy documents, including the notice patients get at the doctor\u2019s office. Also, the five lives a month come from two emergency departments at UC San Diego, not one.",
     "data-behavior-human-systems-recap": "At 3:29, the recap says a program in Kenya made patients \u201ctwo-thirds more likely to finish\u201d their tuberculosis treatment. The study found that it cut unsuccessful treatment by about two-thirds: 4% of patients who used the program, compared with 13% of those who didn\u2019t. At 8:14, the word in brackets is hard to hear. Most states do allow gender to be used in pricing car insurance.",
 }
