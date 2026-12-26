@@ -19,9 +19,25 @@ Clip guide: clips are in `clips.json` (start and stop in seconds of the YouTube 
 
 Class slides: text is in `tools/teach/slide_data.py`. Run `python3 tools/teach/class_slides.py .` and then `node tools/teach/render_slides.js .` for the PowerPoint, PDF and low-ink files in `teach/`.
 
-Transcripts: the words are in `transcripts/q<N>-<NN>-<slug>.txt` and `transcripts.py` builds the pages. Correct the text file, never the HTML, then run the build. If something said on the recording was wrong, leave the words and add a note to `CORRECTIONS` in `transcripts.py`.
+Educator guides: the words are in `tools/teach/educator_guides/q1.txt` to `q4.txt`. Run `python3 tools/teach/educator_guides/build.py` (needs python-docx and LibreOffice; add quarter numbers to build only those) to remake the Word file, the PDF and the low-ink PDF in each `Q<N> Resources` folder. The standards page is read from the lessons, so rebuild the guides after changing a lesson's standards. Teach This links to `#page=3` for the group activities: keep them on page 3.
+
+Activity kits: text is in `tools/teach/activity_kits/` (`kit_q1.py` to `kit_q4.py`, plus `extras.py` for twist cards, jobs and family notes). Run `python3 tools/teach/activity_kits/build_kits.py OUTDIR` and `build_slides.py OUTDIR`, then copy the `Q*` files to `teach/`. The kit build prints the spare inches on each page; none may be negative. If a clip changes, change its times there too.
+
+Lessons (one per interview): the words are in `tools/teach/lessons/q1.py` to `q4.py`, one entry per guest. Quotes under `talk` must match the transcript word for word or the build stops. If a clip or quote changes, run `python3 find_times.py CAPTIONS_FOLDER` there first. Then run `python3 tools/teach/lessons/build.py OUTDIR [guest-slug ...]` (needs python-docx, qrcode and Playwright) and copy the files to `teach/lessons/`. `lessons.py` makes `lessons.html` from the same entries, so run `build_site.py` too.
+
+Transcripts: the words are in `transcripts/q<N>-<NN>-<slug>.txt` and `transcripts.py` builds the pages. Correct the text file, never the HTML, then run the build. If something said on the recording was wrong, leave the words and add a note to `CORRECTIONS` in `transcripts.py`. Recaps are named `q<N>-07-<topic>-recap.txt`, use `[Recap]` as their only part and `Alora` or `Acadia` as host names; adding the file is enough to get the page, the list entry and the link on the recap's card.
+
+Topic finder: `topic-finder.html` and one page per question in `questions/` come from `topic_finder.py` and `topic_questions.json`. To add a question or a quote, edit the JSON and run the build. Quotes must match the transcript word for word, and the build stops if one does not, so when you correct a transcript, correct the quote too. Add a new question to `sitemap.xml`. The search is `js/topic-finder.js` with `js/topic-index.json` (made by the build) and runs in the browser. Keep it that way: the privacy page says searches are never sent or counted.
 
 Guest Bookshelf: `bookshelf.py` builds the page, with `css/bookshelf.css` and `js/bookshelf.js`. When you add a book, podcast or pick to a guest, also add its short title and the guest's reason to `shelf_data.py` (the build stops if one is missing). Reasons in quotation marks must be word for word from the transcript; leave the reason out if the guest gave none. The "Start here" row is the `START` list in the same file.
 Books a guest wrote can have `"pub": ("Publisher", "https://...")`, a smaller link to the publisher's page. Do not add it to books a guest only recommends.
 
 Link previews (the picture shown when a page is shared): text and icons are in `link_previews.py`. After changing a guest's name or role, a series or a card, run `node tools/guest-pages/render_previews.js .` and then the build. The build says so if a picture is out of date.
+
+Families and Counselors pages: text is in `families.py` and `counselors.py`. What to know before a full episode (heavier subjects, strong opinions) is in `listening_notes.py` and shows on the guest's page and the Families page. Episode minutes on every page come from `MINUTES` in `teach_this.py`.
+
+Career library: `careers.py` holds every job (`careers.html`, `careers/`) and the "Jobs from this conversation" block on guest pages. Quotes must be word for word from the transcripts; the build stops if one isn't. Pay, schooling and outlook are in `career_facts.json`: run `python3 tools/guest-pages/fetch_career_facts.py` once a year, or after adding a job, then the build. A new guest needs a line in `OWN` in `careers.py`.
+
+PDFs, every time: after making or remaking any PDF, run `python3 tools/a11y/fix_pdf_tags.py` (needs pikepdf and pymupdf). It repairs the hidden tags screen readers use and changes nothing on the printed page. If it says "check by eye", compare that table's rows with the page.
+
+Quiz printouts: `QN_Whats_Your_Spark_Quiz_low-ink.pdf` is the quiz page printed from Playwright (`page.pdf` with print media, Letter, `preferCSSPageSize`, `printBackground`, `tagged`). Print it again whenever a quiz page changes; it should stay four pages with the score box on page 3.

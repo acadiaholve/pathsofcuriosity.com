@@ -28,7 +28,7 @@ STEPS = [
     ("Find your spark", "Take a five-minute quiz for any series. Your result names the guests to hear first."),
     ("Hear from someone who does it", "Open a guest\u2019s page and play their episode. Every guest talks about a real day at work and how AI is changing it."),
     ("See how they got there", "Read the guest\u2019s Path Finder on the same page. It shows the turns from college to today, including the detours."),
-    ("Keep going", "Pick a book the guests recommend from the Guest Bookshelf, then check the facts on a career below."),
+    ("Keep going", "Pick a book the guests recommend from the Guest Bookshelf, then look up a job in the career library."),
 ]
 
 def body(series, q_icon):
@@ -50,7 +50,9 @@ def body(series, q_icon):
 <section aria-labelledby="steps"><div class="wrap">
   <h2 id="steps">Four steps</h2>
   <ol class="student-steps">{steps}</ol>
+  <p class="alt-plan"><strong>Not sure where to start?</strong> Try <a href="guests/mayank-goel.html">Mayank Goel</a>. In 20 minutes, you\u2019ll hear what your earbuds could one day tell your doctor.</p>
   <p class="alt-plan"><strong>Finished listening?</strong> Use the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to note what surprised you, a job to look into and your next step. Type in it or print it. It\u2019s yours, and nothing you write is sent to us.</p>
+  <p class="alt-plan"><strong>Want to share it?</strong> <a href="teach-this.html#lead">Lead a session</a> for a club or study group with our 40-minute plan.</p>
 </div></section>
 <section class="band alt" aria-labelledby="quiz"><div class="wrap">
   <h2 id="quiz">Step 1: pick a quiz</h2>
@@ -58,10 +60,23 @@ def body(series, q_icon):
   <ul class="picks">{quizzes}</ul>
   <div class="btns"><a class="btn" href="year-1.html#guests">Browse all 24 guests</a><a class="btn" href="bookshelf.html">Guest Bookshelf</a></div>
 </div></section>
+<section aria-labelledby="finder"><div class="wrap">
+  <h2 id="finder">Have a question about AI?</h2>
+  <p>\u201cWill AI take people\u2019s jobs?\u201d \u201cWhat should you study?\u201d See what different guests said about the same question, in their own words.</p>
+  <div class="btns"><a class="btn gold" href="topic-finder.html">Open the topic finder</a></div>
+</div></section>
+<section class="band alt" aria-labelledby="ask"><div class="wrap">
+  <h2 id="ask">Ask a guest</h2>
+  <p>What would you ask someone who works with AI every day? Send us your question and we may ask it in an upcoming interview. We don\u2019t ask for your name or email.</p>
+  <div class="btns"><a class="btn gold" href="index.html#ask">Send a question</a></div>
+</div></section>
 <section aria-labelledby="careers"><div class="wrap">
   <h2 id="careers">Check the facts on a career</h2>
+  <p>Our career library shows what a job is like, what it pays, how people get in, what guests said about it and something to try.</p>
+  <div class="btns"><a class="btn gold" href="careers.html">Open the career library</a><a class="btn" href="careers.html#no-degree">Jobs without a four-year degree</a></div>
+  <details class="more-facts"><summary>Jobs from the career maps, on My Next Move</summary>
   <p>Each link opens <strong>My Next Move</strong>, the U.S. Department of Labor\u2019s free career site, with pay, the education you need and how many jobs are expected.</p>
-  <div class="facts-grid">{facts}</div>
+  <div class="facts-grid">{facts}</div></details>
 </div></section>
 <section class="band alt" aria-labelledby="adults"><div class="wrap">
   <h2 id="adults">For counselors and teachers</h2>

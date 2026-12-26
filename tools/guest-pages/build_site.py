@@ -8,7 +8,8 @@ import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import teach_this, link_previews, start_here, clip_guide, transcripts
+import teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons
+from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
 
@@ -231,7 +232,7 @@ def head(title, desc, up, page):
 
 def header(up, current=None):
     # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
-    items = [("2027", f"{up}index.html#about", "roadmap"), ("Episodes", f"{up}episodes.html", "episodes"),
+    items = [("Episodes", f"{up}episodes.html", "episodes"), ("2027 Season", f"{up}index.html#about", "roadmap"),
              ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
              ("Students", f"{up}start-here.html", "start"), ("Teach This", f"{up}teach-this.html", "teach"), ("About Us", f"{up}about.html", "about"),
              ("Press", f"{up}press.html", "press")]
@@ -251,7 +252,7 @@ def footer(up):
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
     <p>{FOOT_LICENSE}</p>
   </div>
-  <div class="footer-links"><a href="{up}index.html#about">2027</a><a href="{up}year-1.html">Year 1 (2026)</a><a href="{up}episodes.html">All episodes</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}index.html#resources">Resources</a><a href="{up}start-here.html">Start here (students)</a><a href="{up}teach-this.html">Teach This</a><a href="{up}feedback.html">Classroom feedback</a><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div>
+  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}careers.html">Career library</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -293,6 +294,13 @@ def role_of(ep):
     t = ep["title"] or ""
     return strip_tags(t.split('<span class="ep-now">')[0]).replace(" (at recording)", "")
 
+CLIPS = {(c["q"], c["ep"]): c for c in clip_guide.clips()}
+
+def mins(ep):
+    """ \u00b7 32 min, or nothing when the length isn't listed in teach_this.MINUTES yet."""
+    m = teach_this.length(ep)
+    return f" \u00b7&nbsp;{m}&nbsp;min" if m else ""
+
 # ---------- guest page ----------
 def guest_page(g, all_guests):
     up = "../"
@@ -310,19 +318,31 @@ def guest_page(g, all_guests):
         photo = f'<img class="guest-photo guest-cover" src="../img/guests/{g["cover"]["file"]}" width="{cw}" height="{ch}" alt="{e(g["cover"]["alt"])}">'
     fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
     transcript = f'<p class="t-link"><a href="{transcripts.href(g, up)}">Read the transcript</a></p>' if transcripts.has(g) else ""
+    lesson = f'<p class="t-link"><a href="{up}lessons.html#{g["slug"]}">Teachers: get the free lesson</a></p>' if g["slug"] in lessons.LESSONS else ""
+    # The short clip (with its own heads-up) and what to know before the full episode
+    clip = CLIPS.get((q, g["ep"])); clip_line = ""
+    if clip:
+        # The clip's own heads-up shows only when the full-episode note doesn't already prepare the listener
+        heads = f' Heads-up: {e(clip["heads_up"][0].lower() + clip["heads_up"][1:])}' if clip["heads_up"] and (q, g["ep"]) not in BEFORE else ""
+        end = "" if clip["title"][-1] in ".?!" else "."
+        clip_line = f'''<p class="t-link clip-link"><a href="{e(clip_guide.video(ep, clip["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Short on time? Play a {clip_guide.minutes(clip)}-minute clip<span class="sr-only"> on YouTube</span></a><span>{e(clip["title"])}{end} Stop at {clip_guide.clock(clip["stop"])}.{heads}</span></p>'''
+    before = f'<p class="before"><strong>Before you listen:</strong> {e(BEFORE[(q, g["ep"])])}</p>' if (q, g["ep"]) in BEFORE else ""
     out = [head(f"{g['name']} \u00b7 Paths of Curiosity in an AI World",
                 f"{g['name']} on Paths of Curiosity in an AI World: path from college to today, episode links and picks for students.",
-                up, f"Guest {g['name']}"), header(up, "guest")]
+                up, f"Guest {g['name']}").replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n</head>', 1), header(up, "guest")]
     out.append(f'''<main id="main">
 <div class="hero{' has-photo' if photo else ''}"><div class="wrap">{photo}<div class="hero-text">
-  <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}</p>
+  <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}{mins(ep)}</p>
   <h1>{e(g['name'])}{fn} <span class="creds">{e(g['creds'])}</span></h1>
   <p class="role">{e(role_of(ep))}<small>Role when we recorded</small></p>
   {now}
   <p class="lede" style="margin-top:18px">{e(hook)}</p>
   {fam}
-  <div class="btns" aria-label="Listen to the episode">{listen_btns(ep)}</div>
+  <div class="btns" role="group" aria-label="Listen to the episode">{listen_btns(ep)}</div>
+  {before}
+  {clip_line}
   {transcript}
+  {lesson}
 </div></div></div>''')
     if g.get("key_quote"):
         out.append(f'''<section class="band alt" aria-label="Key quote"><div class="wrap">
@@ -374,6 +394,7 @@ def guest_page(g, all_guests):
     res = f'<li><a class="btn" href="../{series_href(q)}#res">Q{q} free classroom resources</a></li>'
     others = [o for o in all_guests if o["q"] == q and o["slug"] != g["slug"]]
     oth = "".join(f'<li><a class="btn" href="{o["slug"]}.html">{e(o["name"])}</a></li>' for o in others)
+    out.append(careers.guest_section(g))
     out.append(f'''<section aria-labelledby="more"><div class="wrap">
   <h2 id="more">Keep exploring</h2>
   <ul class="btns" style="list-style:none">{res}<li><a class="btn gold" href="../bookshelf.html">Guest Bookshelf</a></li></ul>
@@ -397,8 +418,10 @@ def ep_card(ep, g, up, show_series=False):
     label = f"Q{ep['q']} \u00b7 Episode {ep['ep']}" if show_series else f"Episode {ep['ep']}"
     if ep.get("release") and not ep["listen"]: label += f" \u00b7 Out {out_date(ep)}"
     more = f'<a class="more" href="{guest_href(g, up)}">Guest page{" and Path Finder" if g["has_pf"] else ""}</a>' if g else ""
+    for r in transcripts.recaps([ep], SERIES) if not g and ep.get("key") is None else []:
+        more = f'<a class="more" href="{transcripts.href(r, up)}">Read the transcript<span class="sr-only"> of the {e(SERIES[r["q"]]["title"])} recap</span></a>'
     tag = f'<span class="tag">{e(strip_tags(ep["tag"]))}</span>' if ep["tag"] else ""
-    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}{tag}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep)}</div></li>'''
+    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}{mins(ep)}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}{tag}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep)}</div></li>'''
 
 def series_page(q, eps, gs):
     up = "../"; s = SERIES[q]
@@ -454,17 +477,17 @@ def episodes_page(eps, gs, nxt):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">Every episode</p>
   <h1>All episodes</h1>
-  <p class="lede">Every conversation, newest season first. Pick a topic to see just that series. Prefer to read? See the <a href="transcripts.html" style="color:inherit">transcripts</a>.</p>
+  <p class="lede">Every episode from the {YEAR} and {NEXT_YEAR} seasons, newest season first. You can listen in any order. Pick a topic to see just that series. Prefer to read? See the <a href="transcripts.html" style="color:inherit">transcripts</a> or search them with the <a href="topic-finder.html" style="color:inherit">topic finder</a>.</p>
   <div class="filters" role="group" aria-label="Filter by topic">{filt}</div>
   <p id="filter-status" class="meta" role="status" data-noun="episodes" style="margin-top:10px">Showing {n} episodes.</p>
 </div></div>
 <section aria-labelledby="y2"><div class="wrap">
-  <h2 id="y2">Year 2 \u00b7 {NEXT_YEAR}</h2>
+  <h2 id="y2">Year 2 \u00b7 {NEXT_YEAR} season</h2>
   <p>New episodes come out on the first and third Tuesday of each month.</p>
   <div class="series-block" data-q="{NEXT['key']}"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(NEXT['icon'], 22)}</span><a href="{next_href()}">Q{NEXT['q']} \u00b7 {e(NEXT['title'])}</a></h3><ul class="grid">{y2}</ul></div>
 </div></section>
 <section aria-labelledby="y1"><div class="wrap">
-  <h2 id="y1"><a href="year-1.html" style="color:inherit">Year 1 \u00b7 {YEAR}</a></h2>
+  <h2 id="y1"><a href="year-1.html" style="color:inherit">Year 1 \u00b7 {YEAR} season</a></h2>
   {blocks}
 </div></section>
 </main>''', footer(up)])
@@ -606,18 +629,60 @@ def teach_page(gs):
     return "".join([head("Teach This: free classroom guides \u00b7 Paths of Curiosity in an AI World", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
         header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href), footer("")])
 
+def career_page(title, desc, up, page, body):
+    # Same page frame as the rest of the site, plus the library's own stylesheet and script
+    top = head(title, desc, up, page).replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n</head>', 1)
+    end = footer(up).replace("</body>", f'<script src="{up}js/careers.js?v={ver("js/careers.js")}"></script>\n</body>', 1)
+    return "".join([top, header(up, "start"), body, end])
+
+def career_pages(gs):
+    by = {g["slug"]: g for g in gs}
+    out = {"careers.html": career_page("Career library \u00b7 Paths of Curiosity in an AI World", f"{len(careers.CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, the ways in and what AI is changing.",
+                                       "", "Career library", careers.library_body(by))}
+    for c in careers.CAREERS:
+        out[careers.href(c)] = career_page(f"{c['name']} \u00b7 Career library \u00b7 Paths of Curiosity in an AI World", f"{c['what']} Pay, ways in and what our podcast guests said about it.",
+                                           "../", f"Career {c['name']}", careers.career_body(c, by, qr_svg(f"{SITE}/{careers.href(c)}?src=qr")))
+    return out
+
+def update_sitemap(pages):
+    # Add new career pages to sitemap.xml; pages already there keep their date
+    p = OUT / "sitemap.xml"; s = p.read_text(encoding="utf-8")
+    new = "".join(f"  <url><loc>{SITE}/{rel}</loc><lastmod>{datetime.date.today()}</lastmod></url>\n" for rel in pages if f"{SITE}/{rel}<" not in s)
+    p.write_text(s.replace("</urlset>", new + "</urlset>"), encoding="utf-8")
+
+def families_page(gs):
+    return "".join([head("Families: listen together \u00b7 Paths of Curiosity in an AI World", "For parents and families: a first episode to try, three questions to ask, and what to know about cost, ads, privacy and heavier topics.", "", "Families page"),
+        header("", "families"), families.body(SERIES, gs, guest_href), footer("")])
+
+def counselors_page(eps, gs):
+    return "".join([head("Counselors: career conversations about AI \u00b7 Paths of Curiosity in an AI World", "For school counselors: a 15-minute one-on-one, a 25-minute group lesson, the ASCA standards they support and a note for families.", "", "Counselors page"),
+        header("", "counselors"), counselors.body(SERIES, eps, gs, guest_href), footer("")])
+
 def clip_page(eps, gs):
     return "".join([head("Clip guide for teachers \u00b7 Paths of Curiosity in an AI World", "Short parts of our interviews to play in class, each with a start time and one question to ask.", "", "Clip guide"),
         header("", "teach"), clip_guide.body(SERIES, eps, gs, q_icon, guest_href), footer("")])
 
+def lessons_page(gs):
+    return "".join([head("Lessons for every interview \u00b7 Paths of Curiosity in an AI World", "A free 45 or 50-minute lesson for each Year 1 interview, with a teacher pack, a student worksheet and printed clips, in PDF and Word.", "", "Lessons"),
+        header("", "teach"), lessons.body(SERIES, gs, q_icon, guest_href), footer("")])
+
 def transcript_page(g):
     up = "../"
-    return "".join([head(f"Transcript: {g['name']} \u00b7 Paths of Curiosity in an AI World", f"Read the full interview with {g['name']} from Paths of Curiosity in an AI World.", up, f"Transcript {g['name']}"),
+    return "".join([head(f"Transcript: {g['name']} \u00b7 Paths of Curiosity in an AI World", f"Read the full {'recap of ' + SERIES[g['q']]['title'] if g.get('recap') else 'interview with ' + g['name']} from Paths of Curiosity in an AI World.", up, f"Transcript {g['name']}"),
         header(up, "episodes"), transcripts.page_body(g, SERIES, listen_btns(g["episode"])), footer(up)])
 
-def transcripts_page(gs):
-    return "".join([head("Transcripts \u00b7 Paths of Curiosity in an AI World", "Full transcripts of every Year 1 interview from Paths of Curiosity in an AI World.", "", "Transcripts"),
-        header("", "episodes"), transcripts.list_body(gs, SERIES, q_icon), footer("")])
+def transcripts_page(gs, eps):
+    return "".join([head("Transcripts \u00b7 Paths of Curiosity in an AI World", "Full transcripts of the Year 1 interviews and recaps from Paths of Curiosity in an AI World.", "", "Transcripts"),
+        header("", "episodes"), transcripts.list_body(gs + transcripts.recaps(eps, SERIES), SERIES, q_icon), footer("")])
+
+def topic_finder_page(questions):
+    return "".join([head("Topic finder \u00b7 Paths of Curiosity in an AI World", "Search a question about AI, like \u201cCan AI be fair?\u201d, and read what each of our guests said about it, linked to the transcripts.", "", "Topic finder"),
+        header("", "episodes"), topic_finder.body(questions, ver), footer("")])
+
+def question_page(q, questions, gs):
+    up = "../"
+    return "".join([head(f"{q['question']} \u00b7 Paths of Curiosity in an AI World", f"{q['question']} Read what {len(q['quotes'])} guests on Paths of Curiosity in an AI World said, in their own words.", up, f"Question {q['slug']}"),
+        header(up, "episodes"), topic_finder.question_body(q, questions, gs), footer(up)])
 
 def feedback_page():
     return "".join([head("Classroom feedback \u00b7 Paths of Curiosity in an AI World", "Used Paths of Curiosity with students? Tell Acadia and Alora how it went.", "", "Classroom feedback"),
@@ -661,7 +726,7 @@ def home_season_block(eps, gs, nxt):
     return f'''<section id="about">
   <div class="section-inner season-grid">
     <div>
-      <div class="section-label">Year 2 \u00b7 {NEXT_YEAR}</div>
+      <div class="section-label">Year 2 \u00b7 {NEXT_YEAR} season</div>
       <h2>{e(first)} <em>{e(rest)}</em></h2>
       <div class="section-divider"></div>
       <p class="section-desc">{e(NEXT["desc"])} New episodes come out on the first and third Tuesday of each month.</p>
@@ -680,14 +745,14 @@ def home_season_block(eps, gs, nxt):
   <div class="section-inner">
     <div class="section-label" style="color:var(--cobalt);">Listen now</div>
     <h2>Year 1: the <em>{YEAR} season</em></h2>
-    <p class="explore-desc">Four series and {len(gs)} guests, from hospitals and courtrooms to particle colliders. Pick a series, or start with the newest episode.</p>
+    <p class="explore-desc">Four series and {len(gs)} guests, from hospitals and courtrooms to particle colliders. Pick a series, or start with the newest episode. Not sure? Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
     <div class="series-grid">{cards}
     </div>
     {home_card(last, by.get((last["q"], last["ep"])), "latest", f"{tag} \u00b7 Q{last['q']} {YEAR}")}
     <div class="explore-links">
       <a href="year-1.html" class="explore-btn solid">See all of Year 1</a>
       <a href="year-1.html#guests" class="explore-btn">Meet the {len(gs)} guests</a>
-      <a href="episodes.html" class="explore-btn">All episodes</a>
+      <a href="episodes.html" class="explore-btn">All episodes, {YEAR} and {NEXT_YEAR}</a>
       <a href="bookshelf.html" class="explore-btn">Guest Bookshelf</a>
     </div>
   </div>
@@ -704,7 +769,7 @@ if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes()
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
-    for d in ("guests", "path-finder", "series", "topics", "transcripts"): (OUT / d).mkdir(exist_ok=True)
+    for d in ("guests", "path-finder", "series", "topics", "transcripts", "careers", "questions"): (OUT / d).mkdir(exist_ok=True)
     for g in gs:
         (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs), encoding="utf-8")
         if transcripts.has(g):
@@ -712,6 +777,9 @@ if __name__ == "__main__":
         if g["has_pf"]:
             (OUT / "path-finder" / f"{pf_stem(g)}.html").write_text(card_html(g, False), encoding="utf-8")
             (OUT / "path-finder" / f"{pf_stem(g)}_low-ink.html").write_text(card_html(g, True), encoding="utf-8")
+    recaps = transcripts.recaps(eps, SERIES)
+    for r in recaps:
+        (OUT / transcripts.href(r)).write_text(transcript_page(r), encoding="utf-8")
     for q in SERIES:
         (OUT / "series" / f"{YEAR}-q{q}.html").write_text(series_page(q, eps, gs), encoding="utf-8")
         (OUT / "topics" / f"{SERIES[q]['topic']}.html").write_text(topic_page(q, eps, gs), encoding="utf-8")
@@ -721,12 +789,24 @@ if __name__ == "__main__":
     (OUT / "year-1.html").write_text(year1_page(gs), encoding="utf-8")
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
     (OUT / "teach-this.html").write_text(teach_page(gs), encoding="utf-8")
+    (OUT / "families.html").write_text(families_page(gs), encoding="utf-8")
+    (OUT / "counselors.html").write_text(counselors_page(eps, gs), encoding="utf-8")
     (OUT / "clip-guide.html").write_text(clip_page(eps, gs), encoding="utf-8")
-    (OUT / "transcripts.html").write_text(transcripts_page(gs), encoding="utf-8")
+    (OUT / "lessons.html").write_text(lessons_page(gs), encoding="utf-8")
+    (OUT / "transcripts.html").write_text(transcripts_page(gs, eps), encoding="utf-8")
+    questions = topic_finder.load(gs)
+    (OUT / topic_finder.INDEX).write_text(topic_finder.index(gs, questions), encoding="utf-8")
+    (OUT / "topic-finder.html").write_text(topic_finder_page(questions), encoding="utf-8")
+    for q in questions:
+        (OUT / topic_finder.href(q)).write_text(question_page(q, questions, gs), encoding="utf-8")
     (OUT / "start-here.html").write_text(start_page(), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:
         (OUT / f"{name}.html").write_text(doc_page(name), encoding="utf-8")
+    pages = career_pages(gs)
+    for rel, page in pages.items():
+        (OUT / rel).write_text(page, encoding="utf-8")
+    update_sitemap(["lessons.html", *(transcripts.href(r) for r in recaps), *pages])
     update_home(eps, gs, nxt)
     link_previews.add_tags(OUT, ver)
     print(len(gs), "guests,", sum(g["has_pf"] for g in gs), "Path Finders")

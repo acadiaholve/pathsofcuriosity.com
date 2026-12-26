@@ -6,7 +6,7 @@
   "about": "Going digital made care safer, but it put doctors behind keyboards. Dr. Longhurst thinks AI note-taking can bring back eye contact, and explains why he doesn’t expect people to disappear from health care.",
   "question": "Computers fixed one problem in hospitals and caused another. What new problem might AI note-taking cause, and how would you catch it early?",
   "heads_up": "",
-  "start": 341,
+  "start": 347,
   "stop": 673
  },
  {
@@ -26,7 +26,7 @@
   "about": "Dr. Wardi explains sepsis in plain words, why it is so easy to miss, and how a warning four to six hours early was followed by fewer deaths at UC San Diego.",
   "question": "The AI warns that a patient may get sepsis, but the patient looks fine to you. What do you do next, and what would you want to know first?",
   "heads_up": "Talks about patients dying.",
-  "start": 374,
+  "start": 378,
   "stop": 688
  },
  {
@@ -64,7 +64,7 @@
   "ep": 1,
   "title": "What your phone tells people as you walk around town",
   "about": "A walk through town, and everything that records it: cell towers, apps, license plate readers and store cameras. It includes the Supreme Court case Nathan Wessler argued and won.",
-  "question": "Police need a warrant to get your location from a phone company. Should they need one to buy it from a data company? Why or why not?",
+  "question": "Police generally need a warrant to get your location history from a phone company. Should they need one to buy it from a data company? Why or why not?",
   "heads_up": "Names federal agencies, including ICE and the FBI. Mentions a gynecologist visit and a boyfriend as examples of private stops.",
   "start": 751,
   "stop": 1068
@@ -96,7 +96,7 @@
   "about": "Two people sitting side by side on the same app can see worlds that don’t overlap. Dr. Srinivasan explains why that is a problem for democracy, and how the internet was meant to work.",
   "question": "Open the same app as the person next to you, or picture doing it. What is on your feed that isn’t on theirs, and who decided that?",
   "heads_up": "Kept short on purpose. Just before and just after this part, the talk turns to current politics, so stop on time.",
-  "start": 1059,
+  "start": 1056,
   "stop": 1293
  },
  {
@@ -157,7 +157,7 @@
   "question": "Pick one technology you use every day and hold it up to the test: does it make your life better, and does it make society better? What should happen if the answer is no?",
   "heads_up": "A strong point of view about tech companies.",
   "start": 1922,
-  "stop": 2224
+  "stop": 2225
  },
  {
   "q": 3,

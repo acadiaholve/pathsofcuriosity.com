@@ -1,0 +1,94 @@
+title: Data, Behavior & Human Systems: Your Future Jobs
+line: Quarter 3 Mini-Series • Paths of Curiosity in an AI World
+
+# ABOUT THIS GUIDE
+This guide accompanies the third mini-series of Paths of Curiosity in an AI World, a student-created podcast exploring how AI is reshaping real careers. Six researchers and practitioners in behavioral science, finance, technology ethnography, and data studies share how data and automated systems shape what people do, think, and become, and what it takes to study, build, and question them.
+Designed for: Advisory periods • College & career counseling • Economics, psychology & statistics electives • Data science • Early undergraduate
+Series format: 6 guest episodes plus a quarter recap, about 20 to 50 minutes each
+
+# HOW TO USE THIS GUIDE
+Each episode can be used independently or as a full six-part unit. Suggested uses:
+- Play an episode (or a 5–10 min clip) before a class discussion
+- Assign one episode per week as homework with a brief reflection
+- Use the career map handout alongside this guide for small-group exploration
+- Pair with the discussion prompts below for advisory or homeroom sessions
+- Hand out the one-page Listening Sheet, which works with any episode (pathsofcuriosity.com/teach-this)
+- Use the final reflection activity as a capstone after all six episodes
+
+# LEARNING OBJECTIVES
+After engaging with this series, students will be able to:
+- Describe at least three careers that study, build, or oversee data-driven systems
+- Explain how small design choices, like defaults and nudges, can change behavior at scale
+- Evaluate how biased data can lead to unfair outcomes in areas like lending and hiring
+- Explain why people sometimes distrust algorithms that outperform human experts
+- Connect their own interests to at least one emerging career pathway
+
+# CURRICULUM CONNECTIONS
+This series connects naturally to existing coursework in:
+- Economics & Behavioral Science: nudges, defaults, field experiments
+- Psychology: decision-making, trust, algorithm aversion
+- Statistics & Data Science: experiments, sampling, bias in data
+- Civics & Policy: financial regulation, fair lending, data and power
+- Sociology & Anthropology: ethnography, work, technology in daily life
+- English & Media Literacy: how research is explained to different audiences
+Supports: CCSS ELA SL.9-10.1 and SL.11-12.1 (discussion) • SL.9-10.3 and SL.11-12.3 (evaluating a speaker's reasoning and evidence) • C3 D2.Eco.1.9-12 (how incentives influence choices), D2.Civ.13.9-12 (intended and unintended outcomes of policies) • ASCA student standards M 6, B-LS 1, B-LS 7 (education after high school, critical thinking, career goals)
+
+# EPISODE GUIDE & DISCUSSION PROMPTS
+
+## Episode 1: [Dr. Syon Bhanot](https://pathsofcuriosity.com/guests/syon-bhanot.html) · 45 min
+_ Associate Professor of Economics | Swarthmore College
+Focus: How small design choices change behavior, and how field experiments test what really works
+Opening Question: If a default setting can change what millions of people do, who should get to choose the default?
+Discussion Prompt: Pick a habit at your school you'd like to change. How would you design a nudge, and how would you test it? What would make it respectful of people's choices?
+
+## Episode 2: [Aaron Klein](https://pathsofcuriosity.com/guests/aaron-klein.html) · 51 min
+_ Miriam K. Carliner Chair & Senior Fellow | Brookings Institution
+Focus: How AI and data in lending can open doors or quietly close them
+Opening Question: If the data an AI learns from reflects decades of bias, can its decisions ever be fair?
+Discussion Prompt: What data should a lender be allowed to use? How would you check that a model treats different groups fairly?
+
+## Episode 3: [Alex Rosenblat, PhD](https://pathsofcuriosity.com/guests/alex-rosenblat.html) · 33 min
+_ Director of Sociotechnical Research | The Markup & CalMatters • Author of Uberland
+Focus: What happens when an app becomes your manager, seen through years of riding with drivers
+Opening Question: What does an algorithm look like from the driver's seat instead of the boardroom?
+Discussion Prompt: Why might the way a platform describes work differ from the way workers experience it? What questions would you ask workers to find out?
+
+## Episode 4: [Dr. Jathan Sadowski](https://pathsofcuriosity.com/guests/jathan-sadowski.html) · 52 min
+_ Associate Professor & ARC Future Fellow | Monash University
+Focus: How "smart" devices and automated systems shift who holds power
+Opening Question: If your car, your city, and your thermostat are all collecting data, who is that data really working for?
+Discussion Prompt: Choose a "smart" product you use. Who benefits from the data it collects? What would change if the people being measured had more say?
+
+## Episode 5: [Dr. Kentaro Toyama](https://pathsofcuriosity.com/guests/kentaro-toyama.html) · 25 min
+_ W.K. Kellogg Professor of Community Information | University of Michigan
+Focus: Why technology amplifies the capacity already present in people and institutions
+Opening Question: If technology amplifies what's already there, what happens when what's there isn't good?
+Discussion Prompt: Think of a technology meant to solve a social problem. What would people and institutions need to be like for it to actually work?
+
+## Episode 6: [Dr. Berkeley Dietvorst](https://pathsofcuriosity.com/guests/berkeley-dietvorst.html) · 37 min
+_ Professor of Marketing | University of Chicago Booth
+Focus: Algorithm aversion: why people refuse to trust algorithms that outperform human experts
+Opening Question: If an algorithm is more accurate than an expert, why do so many of us still trust the expert?
+Discussion Prompt: What would an algorithm need to do to earn your trust? Would it matter if you could adjust its answer?
+
+## Episode 7: Quarter 3 Recap · 36 min
+Focus: Acadia and Alora pull the six conversations together and ask what it means to build a career where people and data meet. A good wrap-up before the final reflection.
+
+# CLASSROOM ACTIVITIES
+
+## Activity 1: Career Spark (15 min)
+After listening to one episode, students write for 5 minutes on: What surprised me. What I'm still wondering. One career from the map that now seems more interesting. Share in pairs, then open to full group.
+
+## Activity 2: The Nudge Test (20 min)
+Present a scenario: your school wants more students to use the library. In small groups, students design two different nudges, predict which will work better, and plan a quick test. Then discuss: Is either nudge unfair to anyone? How would you know if it worked? Connects to Episodes 1 and 6.
+
+## Activity 3: Design the Job (25 min)
+Students pick one career from the job map and redesign it for 2035. What tasks does AI handle? What does the human do? What new skills are required? What new ethical questions arise? Present to class in 2 minutes.
+
+## Final Reflection (After all 6 episodes)
+Students write 1 page on: Which guest's work most surprised you and why? What's one thing you'll think about differently the next time an app recommends something to you or a system makes a decision about you? What question do you still have that none of the guests answered?
+
+# ABOUT THE PODCAST
+Paths of Curiosity in an AI World is a student-created podcast built to help students, families, and advisors understand how AI is reshaping real careers, before students ever walk across a graduation stage. Created and hosted by two sisters, the show releases one focused mini-series per quarter, each covering a different professional domain.
+Also available: Q1 Mind, Body & Living Systems • Q2 Power, Law & Civic Life • Q4 Science & Discovery. Each quarter has its own Career Landscape Map, "What's Your Spark?" quiz, and educator guide.
+Find the podcast: [Apple Podcasts](https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577) • [Spotify](https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A) • [YouTube](https://www.youtube.com/@PathsofCuriosity) • [pathsofcuriosity.com](https://pathsofcuriosity.com)

@@ -58,6 +58,7 @@
   .nav-links a { white-space: nowrap; }
   @media (max-width: 1200px) { .nav-links { gap: 20px; } }
   @media (max-width: 1060px) { .nav-links { gap: 14px; } .nav-links a { font-size: 12px; letter-spacing: 0.02em; } }
+  @media (min-width: 901px) and (max-width: 980px) { .nav-links { gap: 9px; margin-left: 16px; } .nav-links .nav-cta { padding: 10px 14px; } }
   .nav-cta { background: var(--cobalt); color: white !important; padding: 8px 20px; border-radius: 6px; transition: background 0.2s !important; }
   .nav-cta:hover { background: var(--royal) !important; color: white !important; }
 
@@ -66,7 +67,7 @@
   .hero-glow { position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(37,95,241,0.3) 0%, transparent 70%); top: -100px; right: -100px; pointer-events: none; }
   .hero-glow-2 { position: absolute; width: 400px; height: 400px; background: radial-gradient(circle, rgba(91,135,245,0.2) 0%, transparent 70%); bottom: 0; left: 20%; pointer-events: none; }
   .hero-inner { max-width: 1100px; margin: 0 auto; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; position: relative; z-index: 1; }
-  .hero-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cobalt-light); margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
+  .hero-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #8fb0ff; margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
   .hero-eyebrow::before { content: ''; display: block; width: 32px; height: 1px; background: var(--cobalt-light); }
   h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(36px, 5vw, 58px); font-weight: 900; line-height: 1.1; color: var(--white); margin-bottom: 24px; }
   h1 em { font-style: normal; background: linear-gradient(90deg, var(--cobalt-light), #a8c4ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
@@ -216,9 +217,13 @@
   .contact-form h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; font-weight: 900; color: var(--dark); margin-bottom: 28px; }
   .form-group { margin-bottom: 20px; }
   .form-group label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #555e7a; margin-bottom: 8px; }
-  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 16px; border: 1px solid rgba(37,95,241,0.2); border-radius: 8px; font-family: 'DM Sans', Arial, sans-serif; font-size: 14px; color: var(--dark); background: #f5f7ff; transition: border-color 0.2s; outline: none; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 16px; border: 1px solid #66749c; border-radius: 8px; font-family: 'DM Sans', Arial, sans-serif; font-size: 14px; color: var(--dark); background: #f5f7ff; transition: border-color 0.2s; outline: none; }
   .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--cobalt); background: white; }
+  .form-group ::placeholder { color: #5c6683; opacity: 1; }
   .form-group textarea { resize: vertical; min-height: 100px; }
+  .ask-note { font-size: 14px; line-height: 1.6; color: #333c57; background: #eef2ff; border-left: 3px solid var(--cobalt); border-radius: 0 8px 8px 0; padding: 10px 14px; margin-bottom: 20px; }
+  .form-group[hidden], .ask-note[hidden] { display: none; }
+  #ask { scroll-margin-top: 150px; }
   .form-submit { width: 100%; background: linear-gradient(135deg, var(--cobalt), var(--navy)); color: white; padding: 14px; border: none; border-radius: 8px; font-family: 'DM Sans', Arial, sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; transition: all 0.2s; }
   .form-submit:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(37,95,241,0.4); }
 
@@ -230,7 +235,9 @@
   .footer-annual a:hover { color: white; }
   .footer-admin-link { color: var(--cobalt-light); text-decoration: none; font-size: 12px; margin-left: 12px; opacity: 0.5; transition: opacity 0.2s; }
   .footer-admin-link:hover { opacity: 1; }
-  .footer-links { display: flex; gap: 24px; }
+  .footer-links { display: grid; grid-template-columns: repeat(4, auto); gap: 24px 48px; flex-basis: 100%; justify-content: start; }
+  .footer-links a { display: block; padding: 5px 0; }
+  .footer-links .foot-h { color: #fff; font-size: 14px; font-weight: 600; margin-bottom: 4px; }
   .footer-links a { font-size: 13px; color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
   .footer-links a:hover { color: var(--cobalt-light); }
   .footer-social { display: flex; gap: 12px; }
@@ -394,13 +401,16 @@
   /* ── ACCESSIBILITY ── */
   .skip-link { position: absolute; left: 12px; top: -60px; z-index: 300; background: var(--gold); color: #07090f; padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; }
   .skip-link:focus { top: 12px; }
-  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--focus, var(--gold)); outline-offset: 2px; }
+  /* Gold is too faint on white, so light areas use a blue focus outline */
+  #episodes, #educators, .resource-card, .contact-form { --focus: #0f38a0; }
+  .episode-card { --focus: var(--gold); }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
 
-  .footer-links { flex-wrap: wrap; }
+  @media (max-width: 900px) { .footer-links { grid-template-columns: 1fr 1fr; } }
   .footer-annual a { text-decoration: underline; }
   @media (max-width: 480px) {
     .accordion-trigger { padding: 16px; }
@@ -449,8 +459,8 @@
   </a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">
-    <li><a href="#about">2027</a></li>
-    <li><a href="#episodes">Episodes</a></li>
+    <li><a href="episodes.html">Episodes</a></li>
+    <li><a href="#about">2027 Season</a></li>
     <li><a href="#resources">Resources</a></li>
     <li><a href="bookshelf.html">Bookshelf</a></li>
     <li><a href="start-here.html">Students</a></li>
@@ -487,7 +497,7 @@
 <section id="about">
   <div class="section-inner season-grid">
     <div>
-      <div class="section-label">Year 2 · 2027</div>
+      <div class="section-label">Year 2 · 2027 season</div>
       <h2>Life, <em>Decoded</em></h2>
       <div class="section-divider"></div>
       <p class="section-desc">Our first series of 2027 opens with a computer scientist who teaches machines to read the genome. New episodes come out on the first and third Tuesday of each month.</p>
@@ -512,7 +522,7 @@
   <div class="section-inner">
     <div class="section-label" style="color:var(--cobalt);">Listen now</div>
     <h2>Year 1: the <em>2026 season</em></h2>
-    <p class="explore-desc">Four series and 24 guests, from hospitals and courtrooms to particle colliders. Pick a series, or start with the newest episode.</p>
+    <p class="explore-desc">Four series and 24 guests, from hospitals and courtrooms to particle colliders. Pick a series, or start with the newest episode. Not sure? Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
     <div class="series-grid">
       <a class="series-card" href="series/2026-q1.html">
         <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></span>Q1 · 2026</span>
@@ -549,7 +559,7 @@
     <div class="explore-links">
       <a href="year-1.html" class="explore-btn solid">See all of Year 1</a>
       <a href="year-1.html#guests" class="explore-btn">Meet the 24 guests</a>
-      <a href="episodes.html" class="explore-btn">All episodes</a>
+      <a href="episodes.html" class="explore-btn">All episodes, 2026 and 2027</a>
       <a href="bookshelf.html" class="explore-btn">Guest Bookshelf</a>
     </div>
   </div>
@@ -562,7 +572,7 @@
     <h2>Free <em>Resources</em></h2>
     <div class="section-divider"></div>
     <p class="section-desc">A career map, a five-minute quiz and a teacher’s guide for every series.</p>
-    <div class="explore-links student-start"><a href="start-here.html" class="explore-btn solid">Students: start here</a></div>
+    <div class="explore-links student-start"><a href="start-here.html" class="explore-btn solid">Students: start here</a><a href="careers.html" class="explore-btn on-dark">Career library</a></div>
 
     <div class="res-tabs" role="tablist" aria-label="Choose a quarter">
       <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q1" data-quarter="q1" type="button">Quarter 1<span class="res-tab-sub">Mind &amp; Body</span></button>
@@ -726,10 +736,12 @@
     <h2>Ready for your <em>next class</em></h2>
     <div class="teach-teaser">
       <div>
-        <p>Free guides for every series, a one-class plan, student handouts, and episodes sorted by the subject you teach. For teachers, counselors, librarians and families.</p>
+        <p>A ready-made lesson for every interview, a hands-on kit for every series, and guides, slides and short clips. For teachers, counselors, librarians and families.</p>
         <div class="explore-links">
           <a href="teach-this.html" class="explore-btn solid">Open Teach This</a>
-          <a href="feedback.html" class="explore-btn">Tell us how it went</a>
+          <a href="lessons.html" class="explore-btn">Lessons</a>
+          <a href="counselors.html" class="explore-btn">For counselors</a>
+          <a href="families.html" class="explore-btn">For families</a>
         </div>
       </div>
       <blockquote><p>“The guest quality and the way Acadia structures these conversations gives students direct access to people actually shaping these fields. That’s rare at this level.”</p><footer>College Advisor</footer></blockquote>
@@ -756,6 +768,7 @@
       <div class="section-label" style="color:var(--cobalt-light);">Get in Touch</div>
       <h2 style="color:white;">Let's <em>Connect</em></h2>
       <p>Questions, ideas, or want to be a guest? We’d love to hear from you.</p>
+      <p><strong style="color:white;">Students:</strong> what would you ask someone who works with AI? <a href="#ask" style="color:#8fb0ff;">Send a question for a guest</a>, and we may ask it in an interview.</p>
       <div class="contact-channels">
         <div class="contact-channel">
           <div class="channel-icon" aria-hidden="true"><svg class="q-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2" stroke="#5b87f5"/><path d="m3.5 7 8.5 6 8.5-6" stroke="#e8b84b"/></svg></div>
@@ -778,6 +791,11 @@
     <div class="contact-form">
       <h3>Send a Message</h3>
       <form id="contact-form" action="https://formspree.io/f/maeqoazn" method="POST">
+        <div class="form-group" id="ask">
+          <label for="cf-topic">What are you sending?</label>
+          <select id="cf-topic" name="topic"><option>A message</option><option>A question for a guest</option></select>
+        </div>
+        <p class="ask-note" id="ask-note" hidden>We don’t ask for your name or email. Please leave names, your school and anything private out of your question. If you’re under 13, ask a parent or teacher to send it.</p>
         <div class="form-group"><label for="cf-name">Your Name</label><input id="cf-name" type="text" name="name" autocomplete="name" placeholder="First and last name" required/></div>
         <div class="form-group"><label for="cf-email">Email Address</label><input id="cf-email" type="email" name="email" autocomplete="email" placeholder="your@email.com" required/></div>
         <div class="form-group">
@@ -790,8 +808,8 @@
             <option>Potential Guest</option><option>Librarian</option><option>Other</option>
           </select>
         </div>
-        <div class="form-group"><label for="cf-message">Message</label><textarea id="cf-message" name="message" placeholder="What's on your mind?" required></textarea></div>
-        <p style="font-size:12px;color:#4a5578;margin:-4px 0 12px;">We use your details only to reply to you. See our <a href="privacy.html" style="color:#0f38a0;">privacy note</a>.</p>
+        <div class="form-group"><label for="cf-message" id="cf-message-label">Message</label><textarea id="cf-message" name="message" placeholder="What's on your mind?" required></textarea></div>
+        <p style="font-size:12px;color:#4a5578;margin:-4px 0 12px;"><span id="cf-use">We use your details only to reply to you.</span> See our <a href="privacy.html" style="color:#0f38a0;">privacy note</a>.</p>
         <button type="submit" class="form-submit">Send Message →</button>
         <div id="form-status" role="status" aria-live="polite" style="display:none;margin-top:16px;padding:12px 16px;border-radius:10px;font-size:14px;line-height:1.5;"></div>
       </form>
@@ -831,10 +849,7 @@
       <p>© <span data-year>2026</span> Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · pathsofcuriosity.com</p>
       <p>All resources are free to use, share and adapt for non-commercial use under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" style="color:var(--cobalt-light);">CC BY-NC-SA 4.0</a> license.</p>
     </div>
-    <div class="footer-links">
-      <a href="#about">2027</a><a href="year-1.html">Year 1 (2026)</a><a href="episodes.html">All episodes</a><a href="bookshelf.html">Guest Bookshelf</a>
-      <a href="#resources">Resources</a><a href="start-here.html">Start here (students)</a><a href="teach-this.html">Teach This</a><a href="feedback.html">Classroom feedback</a><a href="about.html">About us</a><a href="press.html">Press</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a>
-    </div>
+    <div class="footer-links"><div><p class="foot-h">Listen</p><a href="episodes.html">All episodes</a><a href="#about">2027 season</a><a href="year-1.html">2026 season</a><a href="topic-finder.html">Topic finder</a><a href="transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="start-here.html">Start here</a><a href="careers.html">Career library</a><a href="bookshelf.html">Guest Bookshelf</a><a href="families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="teach-this.html">Teach This</a><a href="lessons.html">Lessons</a><a href="#resources">Resources</a><a href="counselors.html">Counselors</a><a href="feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="about.html">About us</a><a href="press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></div></div>
     <div class="footer-social">
       <a href="https://x.com/PathsCuriosity" class="social-btn" aria-label="X" target="_blank">𝕏</a>
       <a href="https://www.linkedin.com/in/paths-of-curiosity-in-an-ai-world-2117803aa/" rel="noopener" class="social-btn" target="_blank">in<span class="sr-only"> LinkedIn</span></a>
@@ -908,10 +923,34 @@
       var body = 'Name: ' + fd.get('name') + '\nEmail: ' + fd.get('email') + '\nI am a: ' + (fd.get('type') || 'not specified') + '\n\n' + fd.get('message');
       window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Message from pathsofcuriosity.com') + '&body=' + encodeURIComponent(body);
     }
+    // A question for a guest needs no name or email, so those fields are switched off and never sent.
+    // Links to index.html#ask open the form this way.
+    var topic = document.getElementById('cf-topic');
+    function asking() { return topic.selectedIndex === 1; }
+    function setTopic() {
+      var q = asking();
+      ['cf-name', 'cf-email'].forEach(function(id) {
+        var f = document.getElementById(id);
+        f.disabled = q;
+        f.parentNode.hidden = q;
+      });
+      document.getElementById('ask-note').hidden = !q;
+      document.getElementById('cf-message-label').textContent = q ? 'Your question' : 'Message';
+      document.getElementById('cf-message').placeholder = q ? 'What would you ask someone who works with AI?' : "What's on your mind?";
+      document.getElementById('cf-use').textContent = q ? 'We use your question only to plan interviews. We may read it in an episode, without saying who sent it.' : 'We use your details only to reply to you.';
+      form.querySelector('.form-submit').textContent = q ? 'Send Question →' : 'Send Message →';
+    }
+    function fromLink() { if (location.hash === '#ask') { topic.selectedIndex = 1; setTopic(); } }
+    topic.addEventListener('change', setTopic);
+    document.querySelectorAll('a[href="#ask"]').forEach(function(a) { a.addEventListener('click', function() { topic.selectedIndex = 1; setTopic(); }); });
+    window.addEventListener('hashchange', fromLink);
+    setTopic(); fromLink();
     form.addEventListener('submit', function(e) {
       e.preventDefault();
       var fd = new FormData(form);
-      trackEvent('Contact Form', 'submit');
+      var q = asking();
+      if (q) fd.append('_subject', 'Question for a guest');
+      trackEvent('Contact Form', q ? 'submit-question' : 'submit');
       if (FORM_ENDPOINT.indexOf('your-form-id') !== -1) {
         mailtoFallback(fd);
         show('Opening your email app. If nothing opens, write to ' + CONTACT_EMAIL + ' directly.', true);
@@ -921,7 +960,7 @@
       btn.disabled = true;
       fetch(FORM_ENDPOINT, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } })
         .then(function(r) {
-          if (r.ok) { form.reset(); show('Thank you! Your message was sent. We will get back to you soon.', true); }
+          if (r.ok) { form.reset(); setTopic(); show(q ? 'Thank you! Your question was sent. We can’t ask every question, but we read them all.' : 'Thank you! Your message was sent. We will get back to you soon.', true); }
           else { show('Something went wrong. Please email us at ' + CONTACT_EMAIL + '.', false); }
         })
         .catch(function() { show('Something went wrong. Please email us at ' + CONTACT_EMAIL + '.', false); })
@@ -995,6 +1034,7 @@
     }
     btn.addEventListener('click', function() { setOpen(!nav.classList.contains('menu-open')); });
     document.querySelectorAll('.nav-links a').forEach(function(a) { a.addEventListener('click', function() { setOpen(false); }); });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && nav.classList.contains('menu-open')) { setOpen(false); btn.focus(); } });
   })();
 
   // Newsletter signups (count only; no email is sent to our tracker)

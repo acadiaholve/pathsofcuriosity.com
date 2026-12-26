@@ -10,7 +10,7 @@ Cards use words and line icons only: no guest photos.
 import hashlib, html, json, pathlib, re, sys, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, guests
-import transcripts
+import transcripts, careers
 from quarter_icons import ICONS, SITE_ICONS
 
 SITE = "https://pathsofcuriosity.com"
@@ -46,15 +46,26 @@ def cards():
     add(f"series/{NEXT_YEAR}-q{NEXT['q']}.html", f"series-{NEXT_YEAR}-q{NEXT['q']}", f"Q{NEXT['q']} {NEXT_YEAR} series", NEXT["title"], f"Starts {NEXT['starts']}", ICONS[NEXT["icon"]])
     add("teach-this.html", "teach-this", "For educators", "Teach This", "Free classroom guides, student handouts and a one-class plan", SITE_ICONS["board"])
     add("clip-guide.html", "clip-guide", "For educators", "Clip Guide", "Short parts of our interviews to play in class, with a question to ask", MIC)
+    add("lessons.html", "lessons", "For educators", "A Lesson for Every Interview", "Teacher pack, student worksheet and printed clips, all free", SITE_ICONS["board"])
+    add("families.html", "families", "For families", "Listen Together", "A first episode to try and questions to ask", MIC)
+    add("counselors.html", "counselors", "For counselors", "Career Conversations", "A 15-minute one-on-one and a 25-minute group lesson", SITE_ICONS["map"])
     add("bookshelf.html", "bookshelf", "From our guests", "Guest Bookshelf", "Books our guests wrote and the ones they recommend", SITE_ICONS["book"])
     add("year-1.html", "year-1", f"Year 1 \u00b7 {YEAR}", f"The {YEAR} Season", "Four series and 24 guests on how AI is changing their work", MIC)
     add("episodes.html", "episodes", "Listen", "All Episodes", "Every conversation, by year and topic", MIC)
     add("about.html", "about", "The hosts", "Meet Acadia and Alora", "The two sisters behind the podcast", MIC)
     add("feedback.html", "feedback", "For educators", "Used it with students?", "Tell us how it went", SITE_ICONS["mail"])
     add("press.html", "press", "Press kit", "Press", "Fact sheet, story ideas, guest list and photos", SITE_ICONS["mail"])
+    add("careers.html", "careers", "For students", "Career Library", "What the work is like, what it pays and how people get in", SITE_ICONS["compass"])
+    # Each job page shares the library's picture
+    for j in careers.CAREERS: c[careers.href(j)] = dict(c["careers.html"], desc=None)
+    add("topic-finder.html", "topic-finder", "Search our interviews", "Topic Finder", "Ask a question about AI and see what each guest said", SITE_ICONS["compass"])
+    # The question pages share the topic finder's picture
+    for q in json.loads((pathlib.Path(__file__).resolve().parent / "topic_questions.json").read_text(encoding="utf-8")):
+        c[f"questions/{q['slug']}.html"] = c["topic-finder.html"]
     # Transcripts share the guest's picture, and their list shares the home picture
     for g in guests():
         if transcripts.has(g): c[transcripts.href(g)] = dict(c[f"guests/{g['slug']}.html"], desc=None)
+    for r in transcripts.recaps([dict(q=q, ep=7) for q in SERIES], SERIES): c[transcripts.href(r)] = dict(c[f"series/{YEAR}-q{r['q']}.html"], desc=None)
     c["transcripts.html"] = c["index.html"]
     # Policy pages share the home picture
     for p in ("privacy.html", "accessibility.html"): c[p] = c["index.html"]

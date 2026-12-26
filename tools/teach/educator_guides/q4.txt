@@ -1,0 +1,100 @@
+title: Science & Discovery: Your Future Jobs
+line: Quarter 4 Mini-Series • From the Smallest Particles to the Universe • Paths of Curiosity in an AI World
+
+# ABOUT THIS GUIDE
+This guide accompanies the fourth mini-series of Paths of Curiosity in an AI World, a student-created podcast exploring how AI is reshaping real careers. Six physicists and astronomers share how they hunt for dark matter, recreate the nuclear reactions inside stars, listen for colliding black holes, simulate galaxies on supercomputers, and put quantum physics to work. Each one also talks honestly about what AI can and cannot do in their field, and how they found their own path.
+Designed for: Advisory periods • College & career counseling • Physics, chemistry, earth & space science • Computer science & engineering • Early undergraduate
+Series format: 6 guest episodes plus a quarter recap, about 20 to 50 minutes each
+Cost: Free. No account needed. Print or use digitally.
+
+# HOW TO USE THIS GUIDE
+Each episode can be used on its own or as a full six-part unit. Suggested uses:
+- Play an episode (or a 5 to 10 minute clip) before a class discussion
+- Assign one episode per week as homework with a brief reflection
+- Use the Q4 Career Landscape Map handout alongside this guide for small-group exploration
+- Have students take the Q4 "What's Your Spark?" quiz before or after the series
+- Pair with the discussion prompts below for advisory or homeroom sessions
+- Hand out the one-page Listening Sheet, which works with any episode (pathsofcuriosity.com/teach-this)
+- Use the final reflection activity as a capstone after all six episodes
+
+# LEARNING OBJECTIVES
+After engaging with this series, students will be able to:
+- Describe at least three careers in physics, astronomy, computing, or engineering research
+- Explain how scientists study things they cannot see or watch directly, such as dark matter, black holes, and galaxy formation
+- Explain why scientists cross-check results and separate real signals from noise before claiming a discovery
+- Evaluate when AI speeds up scientific work and why its answers still need to be checked by people
+- Connect their own interests to at least one emerging career pathway
+
+# CURRICULUM CONNECTIONS
+This series connects naturally to existing coursework in:
+- Physics: forces, energy conservation, waves, the Standard Model, quantum behavior
+- Chemistry: atomic structure, isotopes, radioactive decay, where the elements come from
+- Earth & Space Science: stellar life cycles, the Big Bang, black holes, galaxies
+- Computer Science: programming, simulation, machine learning, checking code
+- Engineering & Robotics: sensors, detectors, design for precision
+- English & Media Literacy: how science is explained, and how to judge a headline about a "discovery"
+NGSS links: HS-PS1-8 (nuclear processes) • HS-PS4 (waves and information) • HS-ESS1-2 (Big Bang evidence) • HS-ESS1-3 (how stars produce elements) • Science & Engineering Practices: analyzing data, using models, engaging in argument from evidence
+Also supports: CCSS ELA SL.9-10.1 and SL.11-12.1 (discussion) • SL.9-10.3 and SL.11-12.3 (evaluating a speaker's reasoning and evidence) • ASCA student standards M 6, B-LS 1, B-LS 7 (education after high school, critical thinking, career goals)
+
+# EPISODE GUIDE & DISCUSSION PROMPTS
+
+## Episode 1: [Dr. Daniel Whiteson](https://pathsofcuriosity.com/guests/daniel-whiteson.html) · 34 min
+_ Professor of Physics & Astronomy | University of California, Irvine
+Focus: Hunting for dark matter and new particles at CERN, and why a pattern found by machine learning still needs humans to decide what it means
+Opening Question: If most of the universe is made of something we have never seen, how do we know it is there at all?
+Discussion Prompt: A student brings Dr. Whiteson data that looks exactly like a new particle, and six months of cross-checks can't explain it. Then the team opens the half of the data they had saved, and the signal is gone. Why is it so important to try to prove your own result wrong? Where else in life should we do that?
+
+## Episode 2: [Dr. Artemis Spyrou](https://pathsofcuriosity.com/guests/artemis-spyrou.html) · 35 min
+_ Professor of Physics | Michigan State University & Facility for Rare Isotope Beams
+Focus: Making nuclei that last only a fraction of a second to learn how stars, and stars that exploded or collided, made the elements, including gold
+Opening Question: Most of the elements in your body were made by stars. How would you find out how?
+Discussion Prompt: Dr. Spyrou says curiosity is hard to get from a machine and has to come from you. Do you agree? What would you add to the list of things AI cannot replace in science?
+
+## Episode 3: [Dr. Michael Zevin](https://pathsofcuriosity.com/guests/michael-zevin.html) · 30 min
+_ Astronomer | Adler Planetarium
+Focus: Using gravitational waves to study colliding black holes, and how volunteers and machine learning work together on Gravity Spy to tell real signals from glitches
+Opening Question: If an instrument can feel a black hole collision and a passing car, how do you tell which is which?
+Discussion Prompt: Gravity Spy volunteers catch glitch types a machine was never trained to find. What are people better at noticing than machines? What are machines better at?
+
+## Episode 4: [Dr. Brian O'Shea](https://pathsofcuriosity.com/guests/brian-oshea.html) · 34 min
+_ Professor & Director, Institute for Cyber-Enabled Research | Michigan State University
+Focus: Simulating how galaxies form over billions of years on supercomputers, sharing the code for free, and deciding what to trust
+Opening Question: No one can watch a galaxy form, because it takes a billion years. So how do you test an idea about it?
+Discussion Prompt: Dr. O'Shea says that in a classroom you know the answer, but in research you don't. How does that change the way you would work? Which parts of research would you hand to AI, and which would you keep?
+
+## Episode 5: [Dr. Noah Kurinsky](https://pathsofcuriosity.com/guests/noah-kurinsky.html) · 27 min
+_ Senior Scientist | SLAC National Accelerator Laboratory
+Focus: Turning qubits, the chips inside quantum computers, into cameras for dark matter, and why AI-built analysis tools must be checked against the laws of physics
+Opening Question: If an AI gives you an explanation that sounds right but breaks a law of physics, how would you even notice?
+Discussion Prompt: Dr. Kurinsky says the real skill is knowing which few of a million approaches are worth trying. How can you practice that skill now, in any subject?
+
+## Episode 6: [Dr. Shohini Ghose](https://pathsofcuriosity.com/guests/shohini-ghose.html) · 44 min
+_ Professor of Physics & Computer Science | Wilfrid Laurier University
+Focus: What quantum entanglement is, how it could power new kinds of computing and communication, and whose discoveries get left out of physics textbooks
+Opening Question: If a particle can be in more than one state at once, what could we build with that?
+Discussion Prompt: Dr. Ghose says a formula that fits the data isn't enough: it becomes physics when you can say why it works. If an AI found a formula that was always right but nobody could explain, would you call that science?
+
+## Episode 7: Quarter 4 Recap
+Focus: Acadia and Alora pull the six conversations together and ask what it means to build a career in science and engineering when AI is changing how discovery happens. A good wrap-up before the final reflection.
+
+# CLASSROOM ACTIVITIES
+
+## Activity 1: Career Spark (15 min)
+After listening to one episode, students write for 5 minutes on: What surprised me. What I'm still wondering. One career from the map that now seems more interesting. Share in pairs, then open to the full group.
+
+## Activity 2: Signal or Noise? (20 min)
+Give small groups a short list of "discovery" headlines and a few possible explanations for each (a real effect, a detector glitch, a coincidence, a mistake in the analysis). Groups decide what cross-checks they would run before believing each one. Discuss: why couldn't six months of cross-checks explain the "new particle," and how did saving half of the data settle it? Connects to Episodes 1 and 3.
+
+## Activity 3: Check the AI (20 min)
+Ask an AI tool to explain a physics idea the class has studied, or use a teacher-prepared answer with one planted error. Students check it against laws they know, such as conservation of energy, and mark what holds up and what doesn't. Discuss: who is responsible when an AI-written answer is wrong? Connects to Episodes 4 and 5.
+
+## Activity 4: Design the Job (25 min)
+Students pick one career from the Q4 map and redesign it for 2035. What tasks does AI handle? What does the human do? What new skills are required? What new questions arise? Present to the class in 2 minutes.
+
+## Final Reflection (after all 6 episodes)
+Students write one page on: Which guest's work most surprised you and why? What is one thing you will think about differently the next time you read a headline about a scientific discovery or get an answer from an AI? What question do you still have that none of the guests answered?
+
+# ABOUT THE PODCAST
+Paths of Curiosity in an AI World is a student-created podcast built to help students, families, and advisors understand how AI is reshaping real careers, before students ever walk across a graduation stage. Created and hosted by two sisters, Acadia and Alora Holve, the show releases one focused mini-series per quarter, each covering a different professional domain.
+Also available: Q1 Mind, Body & Living Systems • Q2 Power, Law & Civic Life • Q3 Data, Behavior & Human Systems. Each quarter has its own Career Landscape Map, "What's Your Spark?" quiz, and educator guide.
+Find the podcast: [Apple Podcasts](https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577) • [Spotify](https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A) • [YouTube](https://www.youtube.com/@PathsofCuriosity) • [pathsofcuriosity.com](https://pathsofcuriosity.com)
