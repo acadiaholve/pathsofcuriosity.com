@@ -338,7 +338,7 @@ def guest_page(g, all_guests):
   {now}
   <p class="lede" style="margin-top:18px">{e(hook)}</p>
   {fam}
-  <div class="btns" aria-label="Listen to the episode">{listen_btns(ep)}</div>
+  <div class="btns" role="group" aria-label="Listen to the episode">{listen_btns(ep)}</div>
   {before}
   {clip_line}
   {transcript}
