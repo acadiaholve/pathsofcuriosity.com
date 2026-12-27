@@ -14,6 +14,9 @@
 .job p { font-size: 15px; margin-top: 2px; }
 .job .job-pay { color: var(--white); font-weight: 600; margin-top: 8px; }
 .job .job-school { font-size: 14px; color: #f1cf7e; }
+.job .fn { display: inline-block; min-width: 24px; min-height: 24px; padding: 0; margin: -4px 0; line-height: 24px; font-size: 1em; text-align: left; vertical-align: top; color: #f1cf7e; }
+.job-lib .note { margin-top: 28px; scroll-margin-top: 92px; }
+.job-lib .note a { color: #cdd8ff; }
 .job-links { list-style: none; margin-top: 14px; }
 .job-links li { display: flex; flex-wrap: wrap; align-items: center; column-gap: 14px; padding: 4px 0; border-bottom: 1px solid var(--line); }
 .job-links a { font-weight: 600; color: #fff; display: inline-flex; align-items: center; min-height: 40px; }
@@ -51,7 +54,7 @@
   .c-quote blockquote { font-size: 16px; } .c-fact { padding: 6px 0; } .c-quote + .c-quote { margin-top: 14px; }
   .c-print { display: flex; align-items: center; gap: 14px; margin-top: 14px; break-inside: avoid; } .c-print p { color: #000; font-size: 14px; }
   .c-qr { width: 78px; flex: none; } .c-qr svg { width: 100%; height: auto; display: block; }
-  .c-fact dt, .c-fact dd, .c-fact dd strong, .c-day, .job-links a, .job-links span, .job h3 a, .job p, .job .job-pay, .job .job-school,
+  .c-fact dt, .c-fact dd, .c-fact dd strong, .c-day, .job-links a, .job-links span, .job h3 a, .job p, .job .job-pay, .job .job-school, .job .fn, .job-lib .note a,
   .c-quote figcaption, .c-quote figcaption > a, .c-quote figcaption span, .c-quote figcaption span a { color: #000; }
   .c-quote, .job, .c-fact, .c-paths li, .c-try { break-inside: avoid; }
   .c-two { grid-template-columns: 1fr 1fr; gap: 12px 28px; }
