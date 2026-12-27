@@ -3,7 +3,7 @@
 Usage: python3 -I build_site.py /path/to/repo
 Then render the Path Finder PDFs with render_pdfs.js.
 """
-import datetime, html, pathlib, re, sys, urllib.parse
+import datetime, html, json, pathlib, re, sys, urllib.parse
 import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
@@ -304,6 +304,28 @@ def mins(ep):
     m = teach_this.length(ep)
     return f" \u00b7&nbsp;{m}&nbsp;min" if m else ""
 
+# Each guest's episode audio, saved from the podcast feed by fetch_audio.py
+AUDIO = json.loads((pathlib.Path(__file__).resolve().parent / "audio.json").read_text(encoding="utf-8"))
+
+def player(g):
+    """Play button for the guest's page, or nothing until the episode is in the feed. js/player.js runs it."""
+    a = AUDIO.get(g["slug"])
+    if not a: return ""
+    n = a["seconds"]; length = f"{n // 60}:{n % 60:02d}"
+    speeds = "".join(f'<option value="{v}"{" selected" if v == "1" else ""}>{t}</option>' for v, t in (("0.75", "0.75\u00d7"), ("1", "Normal"), ("1.25", "1.25\u00d7"), ("1.5", "1.5\u00d7"), ("2", "2\u00d7")))
+    return f'''<div class="player" role="group" aria-label="Episode player" data-count="{e(g["episode"]["data_ep"])}" data-title="{e(g["name"])}">
+    <audio controls preload="none" src="{e(a["src"])}" aria-label="Interview with {e(g["name"])}"></audio>
+    <div class="pl-ui" hidden>
+      <div class="pl-top"><button class="pl-play" type="button"><svg class="i-play" width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" focusable="false"><path d="M1 1.6v16.8L17 10z" fill="currentColor"/></svg><svg class="i-pause" width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" focusable="false"><path d="M2 1h5v18H2zM11 1h5v18h-5z" fill="currentColor"/></svg><span class="pl-word">Play the episode</span></button>
+        <span class="pl-time"><span class="pl-now">0:00</span> / <span class="pl-total">{length}</span></span></div>
+      <div class="pl-more" hidden>
+        <input class="pl-seek" type="range" min="0" max="{n}" step="5" value="0" aria-label="Place in the episode">
+        <div class="pl-row"><button class="btn pl-back" type="button">Back 15<span class="sr-only"> seconds</span></button><button class="btn pl-ahead" type="button">Forward 30<span class="sr-only"> seconds</span></button><label>Speed <select class="pl-speed">{speeds}</select></label></div>
+      </div>
+      <p class="pl-status" role="status"></p>
+    </div>
+  </div>'''
+
 # ---------- guest page ----------
 def guest_page(g, all_guests):
     up = "../"
@@ -331,7 +353,7 @@ def guest_page(g, all_guests):
         clip_line = f'''<p class="t-link clip-link"><a href="{e(clip_guide.video(ep, clip["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Short on time? Play a {clip_guide.minutes(clip)}-minute clip<span class="sr-only"> on YouTube</span></a><span>{e(clip["title"])}{end} Stop at {clip_guide.clock(clip["stop"])}.{heads}</span></p>'''
     before = f'<p class="before"><strong>Before you listen:</strong> {e(BEFORE[(q, g["ep"])])}</p>' if (q, g["ep"]) in BEFORE else ""
     out = [head(search_text.on_topic(g) + SUFFIX, guest_desc(g, ep),
-                up, f"Guest {g['name']}", search_text.crumbs((s["title"], series_href(q)), (g["name"], guest_href(g)))).replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n</head>', 1), header(up, "guest")]
+                up, f"Guest {g['name']}", search_text.crumbs((s["title"], series_href(q)), (g["name"], guest_href(g)))).replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n<link rel="stylesheet" href="{up}css/player.css?v={ver("css/player.css")}"/>\n</head>', 1), header(up, "guest")]
     out.append(f'''<main id="main">
 <div class="hero{' has-photo' if photo else ''}"><div class="wrap">{photo}<div class="hero-text">
   <p class="eyebrow"><a href="../{series_href(q)}" style="color:inherit">Q{q} {YEAR} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}{mins(ep)}</p>
@@ -340,8 +362,9 @@ def guest_page(g, all_guests):
   {now}
   <p class="lede" style="margin-top:18px">{e(hook)}</p>
   {fam}
-  <div class="btns" role="group" aria-label="Listen to the episode">{listen_btns(ep)}</div>
   {before}
+  {player(g)}
+  <div class="btns" role="group" aria-label="Listen to the episode">{listen_btns(ep)}</div>
   {clip_line}
   {transcript}
   {lesson}
@@ -404,7 +427,7 @@ def guest_page(g, all_guests):
   <ul class="btns" style="list-style:none">{oth}</ul>
 </div></section>
 </main>''')
-    out.append(footer(up))
+    out.append(footer(up).replace("</body>", f'<script src="{up}js/player.js?v={ver("js/player.js")}"></script>\n</body>', 1))
     return "".join(out)
 
 # ---------- episode card (series + all episodes) ----------
