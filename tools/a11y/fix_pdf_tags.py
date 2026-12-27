@@ -12,6 +12,7 @@ Chrome's PDF export leaves these gaps, and this closes them:
   - blank table cells are dropped, which shifts the column headings
   - heading levels sometimes jump, for example from 1 to 3
   - the title is missing from the file's metadata
+  - links to our own pages point at the computer that made the PDF (file:///...) instead of the website
 """
 import re
 import subprocess
@@ -189,6 +190,16 @@ def fix_table(pdf, table, edges):
         row.K = Array([at.get(n) or new_el(pdf, "TD", row) for n in range(width)])
 
 
+def web_link(uri):
+    """Chrome turns a link like ../guests/x.html into file:///.../pathsofcuriosity.com/guests/x.html. Return the website address."""
+    if not uri.startswith("file:"):
+        return uri
+    inside = uri.split("/pathsofcuriosity.com/", 1)
+    if len(inside) == 1:
+        raise SystemExit(f"This link points to a file outside the site folder, so it needs fixing by hand: {uri}")
+    return "https://pathsofcuriosity.com/" + re.sub(r"^index\.html(?=$|[?#])", "", inside[1])
+
+
 def fix(path):
     pdf = pikepdf.open(path, allow_overwriting_input=True)
     root = pdf.Root.StructTreeRoot
@@ -220,6 +231,8 @@ def fix(path):
     for i, page in enumerate(pdf.pages):
         mark_decoration(pdf, page)
         for a in page.get("/Annots", []):
+            if "/URI" in a.get("/A", Dictionary()):
+                a.A.URI = String(web_link(str(a.A.URI)))
             if a.get("/Subtype") != "/Link" or str(a.get("/Contents", "")).strip():
                 continue
             x0, y0, x1, y1 = map(float, a.Rect)
