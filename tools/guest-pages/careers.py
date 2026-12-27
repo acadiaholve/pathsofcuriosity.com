@@ -615,16 +615,21 @@ def blurb(c):
     first = c["what"].split(". ")[0].rstrip(".") + "."
     return first if len(first) > 60 else c["what"]
 
+def star(what):
+    """Asterisk that leads to the note at the bottom of the library."""
+    return f'<a class="fn" href="#pay-note" aria-label="Note about {e(what)}">*</a>'
+
 def library_body(gs):
+    year = max(f["pay_year"] for f in FACTS["jobs"].values())
     n = sum(c["school"] == "none" for c in CAREERS)
     groups = ""
     for key, (title, q) in FIELDS.items():
         cards = ""
         for c in [x for x in CAREERS if x["field"] == key]:
             f = facts(c)
-            pay = f'Typical pay: {money(f["pay"])} {"an hour" if hourly(f) else "a year"}' if f else "No official pay figure yet"
+            pay = f'Typical pay: {money(f["pay"])} {"an hour" if hourly(f) else "a year"}{star("pay for " + c["name"])}' if f else "No official pay figure yet"
             names = " ".join(gs[s]["name"] for s in guests_of(c))
-            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3><p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}</p></li>'''
+            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3><p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}{star("schooling for " + c["name"]) if c["school"] == "none" else ""}</p></li>'''
         groups += f'<section class="job-group" aria-labelledby="f-{key}"><h2 id="f-{key}">{title}</h2><ul class="jobs">{cards}</ul></section>'
     btn = '<button class="btn" type="button" data-school="all" aria-pressed="true">All jobs</button>' + "".join(
         f'<button class="btn" type="button" data-school="{k}" aria-pressed="false">{v}</button>' for k, v in SCHOOL.items())
@@ -642,9 +647,6 @@ def library_body(gs):
     <p class="fine" id="job-status" role="status"></p>
   </div>
   {groups}
-  <section class="job-group" aria-labelledby="how"><h2 id="how">How we made this</h2>
-  <p>We went through all 24 Year 1 interviews and listed the jobs guests have held, or named as a path or as part of their world. We left out jobs that only came up in passing. The quotes are word for word from our transcripts.</p>
-  <p>Pay, schooling and outlook come from the U.S. Department of Labor and are for the whole country. Pay is for 2025: half of the people in a job earn more than the typical figure, and half earn less. Pay where you live can be quite different, so follow the links to check your state. \u201cNo four-year degree needed\u201d means there is a common way in without one. Many of those jobs still take training, a license or a two-year degree.</p>
-  <p>Found something wrong? <a href="mailto:pathsofcuriosity@gmail.com">Tell us</a> and we\u2019ll fix it.</p></section>
+  <p class="note" id="pay-note" tabindex="-1"><span aria-hidden="true">* </span>Pay is the {year} U.S. midpoint, and pay, schooling and outlook come from the Department of Labor (<a href="https://www.mynextmove.org/">My Next Move</a> and <a href="https://www.onetonline.org/">O*NET OnLine</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, wording shortened). Pay where you live may differ, so check your own state. \u201cNo four-year degree needed\u201d jobs may still take training, a license or a two-year degree. Quotes are from our interviews. <a href="mailto:pathsofcuriosity@gmail.com">Spot a mistake? Tell us.</a></p>
 </div>
 </main>'''
