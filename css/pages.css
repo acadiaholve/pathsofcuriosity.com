@@ -1,7 +1,7 @@
 /* Shared styles for series, guest, episode and bookshelf pages (Paths of Curiosity design system) */
 :root { --navy: #081e6a; --panel: #0d1545; --cobalt: #255ff1; --cobalt-light: #5b87f5; --white: #e8f0fa; --text: #c6cfe6; --gray: #a8b4cc; --dark: #07090f; --gold: #e8b84b; --line: rgba(91,135,245,0.3); }
 * { margin: 0; padding: 0; box-sizing: border-box; min-width: 0; }
-html { scroll-padding-top: 24px; }
+html { scroll-padding-top: 84px; } /* keeps focus and #links clear of the sticky menu (WCAG 2.4.11) */
 body { font-family: 'DM Sans', Arial, sans-serif; background: #0d1545; color: var(--white); line-height: 1.65; overflow-x: clip; overflow-wrap: break-word; }
 .skip-link { position: absolute; left: 12px; top: -60px; background: var(--gold); color: #07090f; padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; z-index: 100; }
 .skip-link:focus { top: 12px; }
@@ -451,7 +451,7 @@ main p a, .know-list a { text-underline-offset: 3px; }
 @media (max-width: 720px) { .clip { grid-template-columns: 1fr; } }
 @media print { .clip-q, .clip-q strong, .clip-heads strong, .clip-who a:first-child { color: #000; } }
 /* Lessons page */
-.lesson { grid-template-columns: minmax(0, 1fr) 290px; scroll-margin-top: 90px; }
+.lesson { grid-template-columns: minmax(0, 1fr) 290px; scroll-margin-top: 24px; }
 .lesson .lesson-fits { color: var(--gold); font-size: 15px; margin-top: 2px; }
 .lesson .clip-q { margin-top: 12px; }
 .lesson-files { list-style: none; padding: 0; margin: 0; }
@@ -476,7 +476,7 @@ main p a, .know-list a { text-underline-offset: 3px; }
 blockquote.paste { margin-top: 16px; font-family: 'DM Sans', Arial, sans-serif; font-size: 17px; line-height: 1.65; max-width: 70ch; }
 @media print { .try-q, .talk li, .before strong, .ways strong { color: #000; } }
 /* Topic finder */
-.transcript p[id], .tf-list li, #tf-results { scroll-margin-top: 84px; }
+.transcript p[id], .tf-list li, #tf-results { scroll-margin-top: 24px; }
 .transcript p:target { background: rgba(232,184,75,0.14); box-shadow: 0 0 0 10px rgba(232,184,75,0.14); border-radius: 4px; }
 .tf-form { margin-top: 22px; max-width: 640px; }
 .tf-form label { display: block; font-weight: 600; margin-bottom: 8px; }
@@ -499,7 +499,15 @@ blockquote.paste { margin-top: 16px; font-family: 'DM Sans', Arial, sans-serif; 
 .tf-go a span:not(.sr-only) { font-weight: 400; }
 @media print { .fine { color: #333; } .tf-about { color: #000; } .tf-form, .tf-go { display: none; } .tf-list li { break-inside: avoid; } .tf-who a:not(.fn), .tf-list mark { color: #000; background: none; } .tf-who span { color: #333; } .transcript p:target { background: none; box-shadow: none; } }
 .kit-act a { margin-right: 14px; }
-.kit-act p:last-child a { margin-right: 0; }
 .more-facts { margin-top: 20px; }
 .more-facts summary { cursor: pointer; padding: 9px 0; font-weight: 600; color: #8fb0ff; text-decoration: underline; text-underline-offset: 3px; }
 .more-facts summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* Teach This: other file formats, tucked away under each topic */
+.kit-formats { margin-top: 4px; }
+.kit-formats summary { font-size: 15px; }
+#guides + p strong { color: var(--white); }
+@media print { .kit-formats summary, #guides + p strong { color: #000; } }
+
+/* Guest pages: transcript and lesson links share one line */
+.hero .t-link:not(.clip-link) { display: inline-block; margin: 6px 24px 0 0; }

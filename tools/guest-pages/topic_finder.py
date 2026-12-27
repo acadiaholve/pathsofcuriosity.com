@@ -82,7 +82,6 @@ def body(questions, ver):
 </div></section>
 <section class="band alt" aria-labelledby="questions"><div class="wrap">
   <h2 id="questions">Start with a question</h2>
-  <p>We picked these questions and matched each one with what guests told us.</p>
   {lists}
 </div></section>
 </main>

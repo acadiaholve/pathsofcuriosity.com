@@ -3,7 +3,7 @@
 Usage: python3 -I build_site.py /path/to/repo
 Then render the Path Finder PDFs with render_pdfs.js.
 """
-import datetime, html, pathlib, re, sys, urllib.parse
+import datetime, html, json, pathlib, re, sys, urllib.parse
 import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
@@ -257,6 +257,7 @@ def footer(up):
   <div class="footer-left">
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
     <p>{FOOT_LICENSE}</p>
+    <p>Follow the show on <a href="https://www.instagram.com/pathsofcuriositypod/">Instagram</a> and <a href="https://www.tiktok.com/@pathsofcuriositypod">TikTok</a></p>
   </div>
   <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}careers.html">Career library</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
 </div></footer>
@@ -275,10 +276,12 @@ def soon_btn(name, ep, cls):
     data = f' data-release="{rel}"' if rel else ""
     return f'<span class="{cls} soon"{data}>{name} \u00b7&nbsp;<span class="when">{when}</span></span>'
 
-def listen_btns(ep, cls="btn"):
+def listen_btns(ep, cls="btn", short=False):
+    # short: "Apple" on the small cards, so all three buttons fit on one line
+    text = lambda n: n.replace(" Podcasts", '<span class="sr-only"> Podcasts</span>') if short else n
     return "".join(
-        f'<a class="{cls}" href="{e(ep["listen"][n])}" data-ep="{e(ep["data_ep"])}" data-platform="{k}">{n}</a>' if n in ep["listen"]
-        else soon_btn(n, ep, cls) for n, k in PLATFORMS)
+        f'<a class="{cls}" href="{e(ep["listen"][n])}" data-ep="{e(ep["data_ep"])}" data-platform="{k}">{text(n)}</a>' if n in ep["listen"]
+        else soon_btn(text(n), ep, cls) for n, k in PLATFORMS)
 
 def home_btns(ep):
     # Same buttons in the home page's style
@@ -306,6 +309,28 @@ def mins(ep):
     """ \u00b7 32 min, or nothing when the length isn't listed in teach_this.MINUTES yet."""
     m = teach_this.length(ep)
     return f" \u00b7&nbsp;{m}&nbsp;min" if m else ""
+
+# Each guest's episode audio, saved from the podcast feed by fetch_audio.py
+AUDIO = json.loads((pathlib.Path(__file__).resolve().parent / "audio.json").read_text(encoding="utf-8"))
+
+def player(g):
+    """Play button for the guest's page, or nothing until the episode is in the feed. js/player.js runs it."""
+    a = AUDIO.get(g["slug"])
+    if not a: return ""
+    n = a["seconds"]; length = f"{n // 60}:{n % 60:02d}"
+    speeds = "".join(f'<option value="{v}"{" selected" if v == "1" else ""}>{t}</option>' for v, t in (("0.75", "0.75\u00d7"), ("1", "Normal"), ("1.25", "1.25\u00d7"), ("1.5", "1.5\u00d7"), ("2", "2\u00d7")))
+    return f'''<div class="player" role="group" aria-label="Episode player" data-count="{e(g["episode"]["data_ep"])}" data-title="{e(g["name"])}">
+    <audio controls preload="none" src="{e(a["src"])}" aria-label="Interview with {e(g["name"])}"></audio>
+    <div class="pl-ui" hidden>
+      <div class="pl-top"><button class="pl-play" type="button"><svg class="i-play" width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" focusable="false"><path d="M1 1.6v16.8L17 10z" fill="currentColor"/></svg><svg class="i-pause" width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" focusable="false"><path d="M2 1h5v18H2zM11 1h5v18h-5z" fill="currentColor"/></svg><span class="pl-word">Play the episode</span></button>
+        <span class="pl-time"><span class="pl-now">0:00</span> / <span class="pl-total">{length}</span></span></div>
+      <div class="pl-more" hidden>
+        <input class="pl-seek" type="range" min="0" max="{n}" step="5" value="0" aria-label="Place in the episode">
+        <div class="pl-row"><button class="btn pl-back" type="button">Back 15<span class="sr-only"> seconds</span></button><button class="btn pl-ahead" type="button">Forward 30<span class="sr-only"> seconds</span></button><label>Speed <select class="pl-speed">{speeds}</select></label></div>
+      </div>
+      <p class="pl-status" role="status"></p>
+    </div>
+  </div>'''
 
 # ---------- guest page ----------
 def guest_page(g, all_guests):
@@ -336,17 +361,18 @@ def guest_page(g, all_guests):
         clip_line = f'''<p class="t-link clip-link"><a href="{e(clip_guide.video(ep, clip["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Short on time? Play a {clip_guide.minutes(clip)}-minute clip<span class="sr-only"> on YouTube</span></a><span>{e(clip["title"])}{end} Stop at {clip_guide.clock(clip["stop"])}.{heads}</span></p>'''
     before = f'<p class="before"><strong>Before you listen:</strong> {e(BEFORE[spot])}</p>' if spot in BEFORE else ""
     out = [head(search_text.on_topic(g) + SUFFIX, guest_desc(g, ep),
-                up, f"Guest {g['name']}", search_text.crumbs((s["title"], guest_series_href(g)), (g["name"], guest_href(g)))).replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n</head>', 1), header(up, "guest")]
+                up, f"Guest {g['name']}", search_text.crumbs((s["title"], guest_series_href(g)), (g["name"], guest_href(g)))).replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n<link rel="stylesheet" href="{up}css/player.css?v={ver("css/player.css")}"/>\n</head>', 1), header(up, "guest")]
     out.append(f'''<main id="main">
 <div class="hero{' has-photo' if photo else ''}"><div class="wrap">{photo}<div class="hero-text">
   <p class="eyebrow"><a href="{guest_series_href(g, up)}" style="color:inherit">Q{q} {g['year']} \u00b7 {e(s['title'])}</a> \u00b7 Episode {g['ep']}{mins(ep)}</p>
   <h1>{e(g['name'])}{fn} <span class="creds">{e(g['creds'])}</span></h1>
-  <p class="role">{e(role_of(ep))}<small>Role when we recorded</small></p>
+  <p class="role">{e(role_of(ep))}{"<small>Role when we recorded</small>" if g["now"] else ""}</p>
   {now}
   <p class="lede" style="margin-top:18px">{e(hook)}</p>
   {fam}
-  <div class="btns" role="group" aria-label="Listen to the episode">{listen_btns(ep)}</div>
   {before}
+  {player(g)}
+  <div class="btns" role="group" aria-label="Listen to the episode">{listen_btns(ep)}</div>
   {clip_line}
   {transcript}
   {lesson}
@@ -388,7 +414,6 @@ def guest_page(g, all_guests):
         items = "".join(f'''<li class="card"><p class="num">{e(b.get('kind', 'Book'))}</p><h3>{e(b['title'])}</h3><p class="meta">{e(b['meta'])}</p>{f"<p>{e(b['about'])}</p>" if b.get('about') else ''}<a class="more" href="{e(link_for(b))}">{'Find it at a library' if 'q' in b else 'Listen'}</a>{pub_link(b)}</li>''' for b in made)
         out.append(f'''<section aria-labelledby="by"><div class="wrap">
   <h2 id="by">{kinds} by {e(g['name'])}</h2>
-  <p>Want more of {e(g['short'])}\u2019s thinking? Start here.</p>
   <ul class="grid">{items}</ul>
 </div></section>''')
     if g["recommended"] or g["recommended_note"]:
@@ -411,7 +436,7 @@ def guest_page(g, all_guests):
   <ul class="btns" style="list-style:none">{res}<li><a class="btn gold" href="../bookshelf.html">Guest Bookshelf</a></li></ul>
 {more}</div></section>
 </main>''')
-    out.append(footer(up))
+    out.append(footer(up).replace("</body>", f'<script src="{up}js/player.js?v={ver("js/player.js")}"></script>\n</body>', 1))
     return "".join(out)
 
 # ---------- episode card (series + all episodes) ----------
@@ -429,8 +454,7 @@ def ep_card(ep, g, up, show_series=False):
     more = f'<a class="more" href="{guest_href(g, up)}">Guest page{" and Path Finder" if g["has_pf"] else ""}</a>' if g else ""
     for r in transcripts.recaps([ep], SERIES) if not g and ep.get("key") is None else []:
         more = f'<a class="more" href="{transcripts.href(r, up)}">Read the transcript<span class="sr-only"> of the {e(SERIES[r["q"]]["title"])} recap</span></a>'
-    tag = f'<span class="tag">{e(strip_tags(ep["tag"]))}</span>' if ep["tag"] else ""
-    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}{mins(ep)}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}{tag}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep)}</div></li>'''
+    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}{mins(ep)}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep, short=True)}</div></li>'''
 
 def series_page(q, eps, gs):
     up = "../"; s = SERIES[q]
@@ -441,8 +465,7 @@ def series_page(q, eps, gs):
     res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in s["res"])
     pf = [g for g in gs if g["q"] == q and g["has_pf"]]
     pfl = "".join(f'<li><a class="btn" href="../path-finder/{pf_stem(g)}.pdf" data-track="Path Finder {num(g)}|download-color">Episode {g['ep']}: {e(g["name"])}</a></li>' for g in pf)
-    pfl_low = "".join(f'<a href="../path-finder/{pf_stem(g)}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink" aria-label="Low-ink Path Finder, Episode {g['ep']}: {e(g['name'])}">Episode {g['ep']}</a>{" \u00b7 " if i < len(pf) - 1 else ""}' for i, g in enumerate(pf))
-    pf_block = (f'''<h3 style="margin-top:28px">Path Finders: collect all six</h3><p>Printable 4 \u00d7 6 cards that trace each guest\u2019s path from college to today.</p><ul class="btns" style="list-style:none">{pfl}</ul><p style="margin-top:12px">Printer-friendly low-ink versions: {pfl_low}</p>'''
+    pf_block = (f'''<h3 style="margin-top:28px">Path Finders: collect all six</h3><p>Printable 4 \u00d7 6 cards that trace each guest\u2019s path from college to today.</p><ul class="btns" style="list-style:none">{pfl}</ul><p style="margin-top:12px">Printing for a class? <a href="../teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">Get all six in one low-ink PDF</a>.</p>'''
                 if pf else '')
     fam = f'<p class="note" id="family-note"><span aria-hidden="true">* </span>{e(s["family"])}</p>' if s.get("family") else ""
     return "".join([head(f"{search_text.SERIES_TOPIC[q]}: {s['title']}, Q{q} {YEAR}{SUFFIX}", f"{s['desc']} A free podcast series for students, with classroom resources.", up, f"Series Q{q}",
@@ -463,7 +486,6 @@ def series_page(q, eps, gs):
 </div></section>
 <section class="band alt" aria-labelledby="res"><div class="wrap">
   <h2 id="res">Free resources for Q{q}</h2>
-  <p>Print them or use them on screen.</p>
   <ul class="btns" style="list-style:none">{res}</ul>
   {pf_block}
 </div></section>
@@ -486,9 +508,8 @@ def episodes_page(eps, gs, nxt, ngs):
         header(up, "episodes"),
         f'''<main id="main">
 <div class="hero"><div class="wrap">
-  <p class="eyebrow">Every episode</p>
   <h1>All episodes</h1>
-  <p class="lede">Every episode from the {YEAR} and {NEXT_YEAR} seasons, newest season first. You can listen in any order. Pick a topic to see just that series. Prefer to read? See the <a href="transcripts.html" style="color:inherit">transcripts</a> or search them with the <a href="topic-finder.html" style="color:inherit">topic finder</a>.</p>
+  <p class="lede">Listen in any order. Prefer to read? Open the <a href="transcripts.html" style="color:inherit">transcripts</a>, or search them with the <a href="topic-finder.html" style="color:inherit">topic finder</a>.</p>
   <div class="filters" role="group" aria-label="Filter by topic">{filt}</div>
   <p id="filter-status" class="meta" role="status" data-noun="episodes" style="margin-top:10px">Showing {n} episodes.</p>
 </div></div>
@@ -573,7 +594,7 @@ def guest_items(gs, q):
         for g in sorted((g for g in gs if g["q"] == q), key=lambda g: g["ep"]))
 
 def year1_page(gs):
-    cards = "".join(f'''<li class="card"><div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div><p class="num">Q{q} \u00b7 {e(s['status'])}</p><h3><a href="{series_href(q)}">{e(s['title'])}</a></h3><p class="meta">{e(s['sub'])}</p><p>{e(s['desc'])}</p><a class="more" href="{series_href(q)}">Episodes and resources<span class="sr-only"> for Q{q}</span></a></li>''' for q, s in SERIES.items())
+    cards = "".join(f'''<li class="card"><div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div><p class="num">Q{q} \u00b7 {e(s['status'])}</p><h3><a href="{series_href(q)}">{e(s['title'])}</a></h3><p class="meta">{e(s['sub'])}</p><p>{e(s['desc'])}</p></li>''' for q, s in SERIES.items())
     cols = "".join(f'<li class="card"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>Q{q} \u00b7 {e(s["short"])}</h3><ul class="guest-list">{guest_items(gs, q)}</ul></li>' for q, s in SERIES.items())
     topics = "".join(f'<li><a class="btn" href="{topic_href(q)}">{e(s["title"])}</a></li>' for q, s in SERIES.items())
     return "".join([head(f"Year 1: the {YEAR} season \u00b7 Paths of Curiosity in an AI World", f"The {YEAR} season of Paths of Curiosity in an AI World: four series and {len(gs)} guests on how AI is changing their careers.", "", "Year 1"),
@@ -590,7 +611,7 @@ def year1_page(gs):
 </div></section>
 <section class="band alt" aria-labelledby="guests"><div class="wrap">
   <h2 id="guests">Meet the guests</h2>
-  <p>Every guest has their own page with how they got where they are, their advice for students and the books they recommend.</p>
+  <p>Open a guest\u2019s page for the path they took, their advice and their book picks.</p>
   <ul class="grid four">{cols}</ul>
   <p class="note" id="family-note"><span aria-hidden="true">* </span>{e(SERIES[1]["family"])}</p>
 </div></section>
@@ -605,7 +626,7 @@ def about_page():
 <div class="hero"><div class="wrap">
   <p class="eyebrow">The hosts</p>
   <h1>Created by two sisters</h1>
-  <p class="lede">We started this show because we wanted to understand what the future of work actually looks like before we got there. We\u2019re students figuring this out alongside you.</p>
+  <p class="lede">We wanted to understand what the future of work looks like before we got there. We\u2019re students, figuring this out alongside you.</p>
 </div></div>
 <section aria-label="About the hosts and the show"><div class="wrap">
 {(HERE / "about_body.html").read_text(encoding="utf-8")}
@@ -762,7 +783,7 @@ def home_season_block(eps, gs, nxt, ngs):
       <h2>{e(first)} <em>{e(rest)}</em></h2>
       <div class="section-divider"></div>
       <p class="section-desc">{e(NEXT["desc"])} New episodes come out on the first and third Tuesday of each month.</p>
-      <p class="section-desc" style="margin-top:16px;">Each quarter we take one field and talk with six people who work in it about what their jobs look like today and where AI is taking them. It\u2019s made for students, and for the parents, teachers, counselors and librarians who help them.</p>
+      <p class="section-desc" style="margin-top:16px;">Each quarter, six people who work in one field tell us what their jobs are like and how AI is changing them.</p>
       <div class="roadmap-subscribe-row">
         <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">\u266b Follow on Spotify</a>
         <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">\u266b Follow on Apple</a>
@@ -777,15 +798,13 @@ def home_season_block(eps, gs, nxt, ngs):
   <div class="section-inner">
     <div class="section-label" style="color:var(--cobalt);">Listen now</div>
     <h2>Year 1: the <em>{YEAR} season</em></h2>
-    <p class="explore-desc">Four series and {len(gs)} guests, from hospitals and courtrooms to particle colliders. Pick a series, or start with the newest episode. Not sure? Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
+    <p class="explore-desc">Four series and {len(gs)} guests. Not sure where to start? Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
     <div class="series-grid">{cards}
     </div>
     {home_card(last, by.get((last["q"], last["ep"])), "latest", f"{tag} \u00b7 Q{last['q']} {YEAR}")}
     <div class="explore-links">
-      <a href="year-1.html" class="explore-btn solid">See all of Year 1</a>
-      <a href="year-1.html#guests" class="explore-btn">Meet the {len(gs)} guests</a>
-      <a href="episodes.html" class="explore-btn">All episodes, {YEAR} and {NEXT_YEAR}</a>
-      <a href="bookshelf.html" class="explore-btn">Guest Bookshelf</a>
+      <a href="year-1.html#guests" class="explore-btn solid">Meet the {len(gs)} guests</a>
+      <a href="episodes.html" class="explore-btn">All episodes</a>
     </div>
   </div>
 </section>'''

@@ -60,7 +60,7 @@ main > section.start { padding: 40px 0 44px; border-bottom: 0; }
 .jump a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: #8fadf9; }
 
 /* ---------- The bookcase ---------- */
-.case { padding: 30px 0 0; scroll-margin-top: 76px; }
+.case { padding: 30px 0 0; scroll-margin-top: 0; }
 .case h2 { display: flex; align-items: center; gap: 12px; }
 .shelves { display: flex; flex-wrap: wrap; border: solid #8a6514; border-width: 12px 12px 0; border-radius: 6px 6px 0 0; background: #060d36; }
 .guest { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 28px; background: linear-gradient(#01051480, #01051400 40px); }

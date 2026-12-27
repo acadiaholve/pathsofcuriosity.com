@@ -605,6 +605,7 @@
   .opt-letter { font-weight: 700; margin-right: 4px; }
   .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
   .cluster-subtitle, .spark-subtitle { color: #ffffff !important; }
+  @media print { .cluster-subtitle, .spark-subtitle { color: #444 !important; } } /* must follow the white rule above, or the line prints white on white */
   .spark-card-header.gold .spark-title, .spark-card-header.gold .spark-subtitle, .spark-card-header.teal-light .spark-title, .spark-card-header.teal-light .spark-subtitle { color: #07090f !important; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 

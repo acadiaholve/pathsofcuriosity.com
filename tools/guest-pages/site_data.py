@@ -52,7 +52,7 @@ NEXT = {"q": 1, "key": "y2q1", "title": "Life, Decoded", "icon": 1, "starts": "J
         "episodes": [
             {"q": 1, "ep": 1, "key": "y2q1", "guest": "Maxwell Libbrecht, PhD",
              "title": "Associate Professor of Computing Science, Simon Fraser University",
-             "focus": "Your genome is a very long string of letters, and most of it is still hard to read. Prof. Libbrecht builds machine learning tools that help work out what each part does and how genes get switched on and off.",
+             "focus": "Your genome is a very long string of letters, and most of it is still hard to read. Prof. Libbrecht uses machine learning to work out what each part does.",
              "tag": "Genomics & Machine Learning", "release": "2027-01-05", "links": [], "data_ep": "Episode 29"},
         ]}
 
