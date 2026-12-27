@@ -203,148 +203,144 @@ Acadia [22:06]: Dr. Whiteson, the particle physicist, grew up in Los Alamos. His
 
 Alora [22:49]: Dr. Spyrou?
 
-Acadia [22:50]: Dr. Spyrou grew up in Greece and originally planned to become a high school math or physics teacher. She became interested in atomic physics, lab work and astrophysics, and then discovered nuclear astrophysics, a field that combined all three. She also considered nuclear medicine until a class trip to the hospital where she nearly fainted.
+Acadia [22:50]: Dr. Spyrou planned to teach high school. She became interested in atomic physics, lab work and astrophysics, and then discovered nuclear astrophysics, a field that combined all three. She also considered nuclear medicine until a class trip to the hospital where she nearly fainted.
 
-Alora [23:13]: That made the decision for her.
+Alora [23:10]: That made the decision for her.
 
-Acadia [23:16]: It did. Dr. Zevin loved dinosaurs as a child, studied physics and astronomy, and then worked as a science educator for a couple years before graduate school.
+Acadia [23:13]: It did. Dr. Zevin loved dinosaurs as a child, studied physics and astronomy, and then worked as a science educator for a couple years before graduate school.
 
-Alora [23:27]: Dr. O'Shea, the astrophysicist who simulates galaxies.
+Alora [23:24]: Dr. O'Shea, the astrophysicist who simulates galaxies.
 
-Acadia [23:31]: A physics professor he admired inspired him to switch to engineering physics. Then he attended a talk at a supercomputing center, went up to the speaker afterwards, and offered to work for him for free. He ended up doing research with that professor for two years and said it was the most exciting thing he has ever done.
+Acadia [23:28]: A physics professor he admired inspired him to switch to engineering physics. Then he attended a talk at a supercomputing center, went up to the speaker afterwards, and offered to work for him for free. He ended up doing research with that professor for two years and said it was the most exciting thing he has ever done.
 
-Alora [23:52]: Dr. Kurinsky?
+Alora [23:49]: Dr. Kurinsky?
 
-Acadia [23:54]: In high school he had a chance to do an independent research project. He never finished it, but he loved the process of searching for answers. He studied engineering physics in college, which meant more engineering and programming courses.
+Acadia [23:51]: In high school he had a chance to do an independent research project. He never finished it, but he loved the process of searching for answers. He studied engineering physics in college, which meant more engineering and programming courses.
 
-Dr. Kurinsky [24:09]: I always tell people my foreign language was C++.
+Dr. Kurinsky [24:06]: I always tell people my foreign language was C++.
 
-Acadia [24:12]: As an undergraduate he studied how galaxies evolve and decided to make dark matter his focus.
+Acadia [24:09]: As an undergraduate he studied how galaxies evolve and decided to make dark matter his focus.
 
-Alora [24:19]: And Dr. Ghose.
+Alora [24:16]: And Dr. Ghose.
 
-Acadia [24:21]: Dr. Ghose was born and raised in India and was a curious child who loved puzzles and mysteries. She double majored in physics and mathematics in the United States, and a summer research project introduced her to quantum physics. She said she didn't fully understand what she was doing at that time, but she knew she could calculate things.
+Acadia [24:18]: Dr. Ghose was born and raised in India and was a curious child who loved puzzles and mysteries. She double majored in physics and mathematics in the United States, and a summer research project introduced her to quantum physics. She said she didn't fully understand what she was doing at that time, but she knew she could calculate things.
 
-Alora [24:42]: One pattern stood out to me. Two of these guests originally planned to teach.
+Alora [24:39]: Dr. Whiteson also had advice about choosing a field for the right reasons.
 
-Acadia [24:48]: Dr. Spyrou planned to teach high school and she has led education and outreach at FRIB. Dr. Zevin worked as a science educator and now he is an astronomer at the planetarium, explaining science to the public. Neither of them abandoned their first goal. It became part of their research careers.
+Dr. Whiteson [24:45]: Even if we discover nothing, it's a good time. So that's why it's so important for students to figure out not just what field seems like it's asking fun big questions, but what field involves work that you enjoy doing day to day, right? You can't hate the work because you can't rely on the big discoveries.
 
-Alora [25:08]: Dr. Whiteson also had advice about choosing a field for the right reasons.
+Alora [25:03]: That's an important point for anyone choosing a field because it sounds exciting.
 
-Dr. Whiteson [25:14]: Even if we discover nothing, it's a good time. So that's why it's so important for students to figure out not just what field seems like it's asking fun big questions, but what field involves work that you enjoy doing day to day, right? You can't hate the work because you can't rely on the big discoveries.
+Acadia [25:08]: Dr. Ghose talked about a different kind of fit. She was often the only woman in her class and workplaces, and often the only woman of color. She said that at some point almost everyone feels like they don't belong. She describes it as the one group we all belong to. And she shared a question she would ask herself.
 
-Alora [25:32]: That's an important point for anyone choosing a field because it sounds exciting.
+Dr. Ghose [25:30]: I would feel like I don't belong because I'm the only girl in my class, right? And then I asked myself: does it have anything to do with me being a girl? Turns out no, right? Because gravity works the same whether or not I'm a girl. So in physics, it doesn't matter. So, and that helped me to realize that has more to do with everybody else rather than me.
 
-Acadia [25:37]: Dr. Ghose talked about a different kind of fit. She was often the only woman in her class and workplaces, and often the only woman of color. She said that at some point almost everyone feels like they don't belong. She describes it as the one group we all belong to. And she shared a question she would ask herself.
+Alora [25:50]: Gravity works the same whether or not I'm a girl. That's going to stay with me.
 
-Dr. Ghose [25:59]: I would feel like I don't belong because I'm the only girl in my class, right? And then I asked myself: does it have anything to do with me being a girl? Turns out no, right? Because gravity works the same whether or not I'm a girl. So in physics, it doesn't matter. So, and that helped me to realize that has more to do with everybody else rather than me.
+Acadia [25:55]: Her advice was to ask whether the feeling comes from a skill you can build or from the environment. If it's the environment, find other people who are a little different too. When enough of them come together, you are no longer the minority.
 
-Alora [26:19]: Gravity works the same whether or not I'm a girl. That's going to stay with me.
+Alora [26:13]: You asked every guest what their work requires that most people would never guess. I assumed most of them would say math, programming, or other things of that sort.
 
-Acadia [26:24]: Her advice was to ask whether the feeling comes from a skill you can build or from the environment. If it's the environment, find other people who are a little different too. When enough of them come together, you are no longer the minority.
+Acadia [26:25]: Almost none of them did. Most of their answers were about communicating and working with other people.
 
-Alora [26:42]: You asked every guest what their work requires that most people would never guess. I assumed most of them would say math, programming, or other things of that sort.
+Alora [26:31]: Start with Dr. O'Shea.
 
-Acadia [26:54]: Almost none of them did. Most of their answers were about communicating and working with other people.
+Acadia [26:33]: Dr. O'Shea, who runs the galaxy simulation, said that as a physicist he does a shocking amount of writing: grant proposals, journal articles and presentations. He said many people go into physics for the math and then discover that in some way it is a public speaking career. Science depends on sharing your work so others can build on it.
 
-Alora [27:00]: Start with Dr. O'Shea.
+Alora [26:58]: Dr. Spyrou said collaboration.
 
-Acadia [27:02]: Dr. O'Shea, who runs the galaxy simulation, said that as a physicist he does a shocking amount of writing: grant proposals, journal articles and presentations. He said many people go into physics for the math and then discover that in some way it is a public speaking career. Science depends on sharing your work so others can build on it.
+Dr. Spyrou [27:01]: I have never in my life run an experiment by myself or even just with my own research group. We always collaborate with different groups and even disagreeing with each other, that's also a skill to learn that you can disagree and it's still okay as long as you have the reasons and you can justify and you can communicate.
 
-Alora [27:27]: Dr. Spyrou said collaboration.
+Acadia [27:21]: Dr. Zevin said public engagement. As an astronomer at a planetarium, he explains complicated science to the public, gives news interviews, and once worked with a chef at a Michelin-star restaurant to design a space-themed menu. Dr. Whiteson said that being a professor includes teaching, managing budgets and mentoring students, and no one trained him for any of it.
 
-Dr. Spyrou [27:30]: I have never in my life run an experiment by myself or even just with my own research group. We always collaborate with different groups and even disagreeing with each other, that's also a skill to learn that you can disagree and it's still okay as long as you have the reasons and you can justify and you can communicate.
+Alora [27:48]: And Dr. Ghose said talking with people outside your own field.
 
-Acadia [27:50]: Dr. Zevin said public engagement. As an astronomer at a planetarium, he explains complicated science to the public, gives news interviews, and once worked with a chef at a Michelin-star restaurant to design a space-themed menu. Dr. Whiteson said that being a professor includes teaching, managing budgets and mentoring students, and no one trained him for any of it.
+Acadia [27:53]: She said your career won't follow a single track, and people who seem unrelated to your work often end up being important to it. Dr. Kurinsky had a different take. His answer was about building things by hand.
 
-Alora [28:17]: And Dr. Ghose said talking with people outside your own field.
+Dr. Kurinsky [28:08]: A lot of the skills that aren't changing are like how do you make something really well? And in that context, like having something that can do more CAD is great, but you still need a really flat surface that doesn't have rust on it and a really good screw.
 
-Acadia [28:22]: She said your career won't follow a single track, and people who seem unrelated to your work often end up being important to it. Dr. Kurinsky had a different take. His answer was about building things by hand.
+Alora [28:22]: His students have to learn screw sizes.
 
-Dr. Kurinsky [28:37]: A lot of the skills that aren't changing are like how do you make something really well? And in that context, like having something that can do more CAD is great, but you still need a really flat surface that doesn't have rust on it and a really good screw.
+Acadia [28:25]: They do. If you look up a picture of a quantum computer, most of what you see is cables and steel tubes. A lot of the work involves machining. So the list is writing, communication, collaboration, and knowing how to build something well.
 
-Alora [28:51]: His students have to learn screw sizes.
+Alora [28:43]: This is the one topic where our guests clearly disagree, and I think it's one of the most useful parts of this quarter.
 
-Acadia [28:54]: They do. If you look up a picture of a quantum computer, most of what you see is cables and steel tubes. A lot of the work involves machining. So the list is writing, communication, collaboration, and knowing how to build something well.
+Acadia [28:51]: Dr. Kurinsky thinks the role of programming is changing.
 
-Alora [29:12]: This is the one topic where our guests clearly disagree, and I think it's one of the most useful parts of this quarter.
+Dr. Kurinsky [28:55]: I think the days that people need to understand computing languages are over, and I think some people are upset about that. I'm not particularly upset about that.
 
-Acadia [29:20]: Dr. Kurinsky thinks the role of programming is changing.
+Acadia [29:05]: He compares AI to a universal translator, something that lets more people take part. Dr. Spyrou leaned in a similar direction. She said that five years ago she would have told students to learn programming. Now she would tell them to focus on curiosity, because that is the part a machine cannot provide.
 
-Dr. Kurinsky [29:24]: I think the days that people need to understand computing languages are over, and I think some people are upset about that. I'm not particularly upset about that.
+Alora [29:27]: And the other side?
 
-Acadia [29:34]: He compares AI to a universal translator, something that lets more people take part. Dr. Spyrou leaned in a similar direction. She said that five years ago she would have told students to learn programming. Now she would tell them to focus on curiosity, because that is the part a machine cannot provide.
+Acadia [29:28]: Dr. O'Shea disagreed strongly.
 
-Alora [29:56]: And the other side?
+Dr. O'Shea [29:31]: And so, I have seen a lot of software written by people who are not programmers and do not really understand what computers can and can't do. And fundamentally, what happens when that is done is the AI agent writes something that sort of is superficially plausible for a little while, but you don't know how to extend it when it produces the wrong results or when it doesn't work at all.
 
-Acadia [29:57]: Dr. O'Shea disagreed strongly.
+Acadia [30:02]: Dr. Ghose agreed with him and explained it with a comparison.
 
-Dr. O'Shea [30:00]: And so, I have seen a lot of software written by people who are not programmers and do not really understand what computers can and can't do. And fundamentally, what happens when that is done is the AI agent writes something that sort of is superficially plausible for a little while, but you don't know how to extend it when it produces the wrong results or when it doesn't work at all.
+Dr. Ghose [30:07]: Even if we have self-driving cars, I hope we all are still forced to get our own driver's license, because imagine if we didn't know and something happened, right?
 
-Acadia [30:31]: Dr. Ghose agreed with him and explained it with a comparison.
+Alora [30:17]: So who's right?
 
-Dr. Ghose [30:36]: Even if we have self-driving cars, I hope we all are still forced to get our own driver's license, because imagine if we didn't know and something happened, right?
+Acadia [30:18]: I think they agree more than it first sounds. None of them said students should memorize programming syntax. All of them said you need to understand what the computer is doing well enough to notice when it's wrong. Dr. Zevin took a middle position: learn to code and learn how to use AI tools to help you code. The real disagreement is about how you build that understanding.
 
-Alora [30:46]: So who's right?
+Alora [30:45]: Let's make this concrete. What should someone do if this sparked their interest?
 
-Acadia [30:47]: I think they agree more than it first sounds. None of them said students should memorize programming syntax. All of them said you need to understand what the computer is doing well enough to notice when it's wrong. Dr. Zevin took a middle position: learn to code and learn how to use AI tools to help you code. The real disagreement is about how you build that understanding.
+Acadia [30:50]: Dr. O'Shea said, learn as much math, physics, and programming as you can. Aim to take AP calculus, taking a programming class at school or online through a site like Coursera, and get involved in research as early as possible.
 
-Alora [31:14]: Let's make this concrete. What should someone do if this sparked their interest?
+Dr. O'Shea [31:06]: That's fundamentally the difference between classroom work and research is like anything you do in a physics class, like you know what the answer is. And anything you're doing for research, it's fundamentally unknown.
 
-Acadia [31:19]: Dr. O'Shea said, learn as much math, physics, and programming as you can. Aim to take AP calculus, taking a programming class at school or online through a site like Coursera, and get involved in research as early as possible.
+Alora [31:20]: Dr. Ghose recommended the IBM Quantum, where you can run a program on a real quantum computer. She also said you don't need a PhD in quantum physics to work in the quantum industry. It needs project managers, engineers, and people in the trades like electrical work and plumbing.
 
-Dr. O'Shea [31:35]: That's fundamentally the difference between classroom work and research is like anything you do in a physics class, like you know what the answer is. And anything you're doing for research, it's fundamentally unknown.
+Acadia [31:39]: Dr. Kurinsky suggested a way to learn with AI. Ask it about a problem you find interesting and then ask it to recommend a good book or article on the subject. That way you learn the science and how to use the tool responsibly at the same time.
 
-Alora [31:49]: Dr. Ghose recommended the IBM Quantum, where you can run a program on a real quantum computer. She also said you don't need a PhD in quantum physics to work in the quantum industry. It needs project managers, engineers, and people in the trades like electrical work and plumbing.
+Alora [31:56]: Dr. Whiteson said to try many different things: lab work, computing, theory, and different fields. Then pay close attention to whether you actually enjoy the work.
 
-Acadia [32:08]: Dr. Kurinsky suggested a way to learn with AI. Ask it about a problem you find interesting and then ask it to recommend a good book or article on the subject. That way you learn the science and how to use the tool responsibly at the same time.
+Acadia [32:08]: Dr. Ghose suggested starting with something you already care about, such as health or even sports, and look for how it connects to science. She said there is almost always a connection.
 
-Alora [32:25]: Dr. Whiteson said to try many different things: lab work, computing, theory, and different fields. Then pay close attention to whether you actually enjoy the work.
+Alora [32:20]: There are more ways into this work than people would assume. Physics and math are part of it, but so are engineering, computer science, machining, writing, teaching and the trades. The students who succeed won't necessarily be the ones who know most about AI today. They will be the ones who stay curious, communicate clearly, and understand their tools well enough to recognize when they're wrong.
 
-Acadia [32:37]: Dr. Ghose suggested starting with something you already care about, such as health or even sports, and look for how it connects to science. She said there is almost always a connection.
+Acadia [32:46]: And if you're looking for anything more on these episodes, we have free resources at pathsofcuriosity.com.
 
-Alora [32:49]: There are more ways into this work than people would assume. Physics and math are part of it, but so are engineering, computer science, machining, writing, teaching and the trades. The students who succeed won't necessarily be the ones who know most about AI today. They will be the ones who stay curious, communicate clearly, and understand their tools well enough to recognize when they're wrong.
+Alora [32:53]: And now for the books, podcasts, and other resources our guests recommended.
 
-Acadia [33:15]: And if you're looking for anything more on these episodes, we have free resources at pathsofcuriosity.com.
+Acadia [32:59]: Dr. Whiteson recommended his own podcast, Daniel and Kelly's Extraordinary Universe, as well as Sean Carroll's Mindscape and The Joy of Why from Quanta.
 
-Alora [33:22]: And now for the books, podcasts, and other resources our guests recommended.
+Alora [33:10]: Dr. Spyrou pointed to the educational materials on the FRIB website and offered to send additional links for the show notes.
 
-Acadia [33:28]: Dr. Whiteson recommended his own podcast, Daniel and Kelly's Extraordinary Universe, as well as Sean Carroll's Mindscape and The Joy of Why from Quanta.
+Acadia [33:19]: Dr. Zevin recommended Astrobites, a blog that explains a new astronomy research paper every day, and Bill Bryson's A Short History of Nearly Everything.
 
-Alora [33:39]: Dr. Spyrou pointed to the educational materials on the FRIB website and offered to send additional links for the show notes.
+Alora [33:31]: Dr. O'Shea recommended Carl Sagan and Brian Greene, and said some of the most thoughtful writing about AI is on Substack.
 
-Acadia [33:48]: Dr. Zevin recommended Astrobites, a blog that explains a new astronomy research paper every day, and Bill Bryson's A Short History of Nearly Everything.
+Acadia [33:40]: Dr. Kurinsky recommended Dan Hooper's popular science books and Jim Al-Khalili's books on science during the Islamic Golden Age. He also said that when he's having a hard week, he still watches Cosmos.
 
-Alora [34:00]: Dr. O'Shea recommended Carl Sagan and Brian Greene, and said some of the most thoughtful writing about AI is on Substack.
+Alora [33:55]: And Dr. Ghose recommended the Perimeter Institute's Quantum 101 videos, her ten minute TED talk on quantum computing, and the quantum resources from IBM and Harvard. So now I want to end with a question Acadia asked almost every single guest: What is the one question in your field you most wish you could answer?
 
-Acadia [34:09]: Dr. Kurinsky recommended Dan Hooper's popular science books and Jim Al-Khalili's books on science during the Islamic Golden Age. He also said that when he's having a hard week, he still watches Cosmos.
+Acadia [34:17]: Dr. Whiteson wants to know what everything is made of at the most basic level, or whether there is a most basic level at all.
 
-Alora [34:24]: And Dr. Ghose recommended the Perimeter Institute's Quantum 101 videos, her ten minute TED talk on quantum computing, and the quantum resources from IBM and Harvard. So now I want to end with a question Acadia asked almost every single guest: What is the one question in your field you most wish you could answer?
+Alora [34:26]: Dr. Spyrou wants to understand exactly where the heavy elements come from, a question her field has been working on for more than 70 years.
 
-Acadia [34:46]: Dr. Whiteson wants to know what everything is made of at the most basic level, or whether there is a most basic level at all.
+Acadia [34:35]: Dr. Zevin named some of the biggest questions in astronomy: whether there is life elsewhere in the universe, and what happened before the Big Bang.
 
-Alora [34:55]: Dr. Spyrou wants to understand exactly where the heavy elements come from, a question her field has been working on for more than 70 years.
+Alora [34:45]: Dr. O'Shea's hope was that within a decade AI could take over most of the debugging, so he and his students could spend more of their time thinking about galaxies.
 
-Acadia [35:04]: Dr. Zevin named some of the biggest questions in astronomy: whether there is life elsewhere in the universe, and what happened before the Big Bang.
+Acadia [34:57]: Dr. Kurinsky still wants to know what dark matter is. He said discovering it wouldn't give us a new energy source, but it would tell us what is missing from our understanding of physics.
 
-Alora [35:14]: Dr. O'Shea's hope was that within a decade AI could take over most of the debugging, so he and his students could spend more of their time thinking about galaxies.
+Alora [35:10]: And Dr. Ghose said her question has always been the same. What really is entanglement?
 
-Acadia [35:26]: Dr. Kurinsky still wants to know what dark matter is. He said discovering it wouldn't give us a new energy source, but it would tell us what is missing from our understanding of physics.
+Acadia [35:16]: None of them said AI was about to answer their question, though they did say it could help them in their search.
 
-Alora [35:39]: And Dr. Ghose said her question has always been the same. What really is entanglement?
+Alora [35:24]: Which means most of what there is to know about the universe is still waiting to be found by people who learn to read what's been left behind.
 
-Acadia [35:45]: None of them said AI was about to answer their question, though they did say it could help them in their search.
+Acadia [35:33]: Dr. Whiteson explained why he titled his book We Have No Idea.
 
-Alora [35:53]: Which means most of what there is to know about the universe is still waiting to be found by people who learn to read what's been left behind.
+Dr. Whiteson [35:39]: I sincerely believe that most of the answers to how the universe works are in our future, that the bigger fraction of human knowledge is yet to be discovered.
 
-Acadia [36:02]: Dr. Whiteson explained why he titled his book We Have No Idea.
+Alora [35:50]: All six episodes are linked in the show notes. If you're not sure where to start, pick the guest whose work connects to something you already care about.
 
-Dr. Whiteson [36:08]: I sincerely believe that most of the answers to how the universe works are in our future, that the bigger fraction of human knowledge is yet to be discovered.
+Acadia [36:00]: And for our listeners, you can find all of the episodes and more free resources at pathsofcuriosity.com. And we want to hear from you. If something this season sparked a question, if you reached out to a scientist, or if you signed up for a programming class, let us know. That's the whole point.
 
-Alora [36:19]: All six episodes are linked in the show notes. If you're not sure where to start, pick the guest whose work connects to something you already care about.
+Alora [36:20]: This has been Paths of Curiosity in an AI World. I'm Alora.
 
-Acadia [36:29]: And for our listeners, you can find all of the episodes and more free resources at pathsofcuriosity.com. And we want to hear from you. If something this season sparked a question, if you reached out to a scientist, or if you signed up for a programming class, let us know. That's the whole point.
-
-Alora [36:49]: This has been Paths of Curiosity in an AI World. I'm Alora.
-
-Acadia [36:54]: And I'm Acadia. Until next time, stay curious.
+Acadia [36:25]: And I'm Acadia. Until next time, stay curious.
