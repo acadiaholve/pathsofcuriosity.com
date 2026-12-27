@@ -1,5 +1,5 @@
-# Q1 2027 · Life, Decoded. Quotes come from the recording's transcript in Descript (Dec 14, 2026), before the
-# final edit, with "um" and repeated words taken out. Check them against the finished episode.
+# Q1 2027 · Life, Decoded. Quotes come from Descript's automatic transcript of the finished edit (Dec 27, 2026),
+# with "um" and repeated words taken out. If the edit changes, check them again.
 # "jobs" are pages in the career library. Everything else works like guests_q1.py to guests_q4.py.
 G = [
 {
