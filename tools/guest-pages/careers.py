@@ -519,7 +519,7 @@ def guest_section(g):
     li = "".join(f'<li><a href="{href(c, "../")}">{e(c["name"])}</a> <span>{SCHOOL[c["school"]]}</span></li>' for c in for_guest(g["slug"]))
     return f'''<section class="band alt" aria-labelledby="jobs"><div class="wrap">
   <h2 id="jobs">Jobs from this conversation</h2>
-  <p>Work {e(g["short"])} does, has done or talked about. Each page has the pay, the ways in and something to try.</p>
+  <p>Work {e(g["short"])} does, has done or talked about.</p>
   <ul class="job-links">{li}</ul>
   <div class="btns"><a class="btn" href="../careers.html">See the whole career library</a></div>
 </div></section>'''
