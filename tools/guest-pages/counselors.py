@@ -34,18 +34,17 @@ def body(series, eps, gs, guest_href):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For school counselors</p>
   <h1>Counselors</h1>
-  <p class="lede">Free ways to help a student picture a career they haven\u2019t met yet: a 15-minute one-on-one, a 25-minute group lesson and a note to send home.</p>
+  <p class="lede">Free ways to help a student picture a career they haven\u2019t met yet.</p>
   <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a></nav>
 </div></div>
 <section aria-labelledby="one"><div class="wrap">
   <h2 id="one">With one student: 15 minutes</h2>
-  <p>Start with a quiz, open the career map, then read one guest\u2019s Path Finder together and choose a next step. The one-page guide has the timing.</p>
-  <p>If college isn\u2019t the plan, or isn\u2019t the plan yet, open the <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>. Each page has the pay and the ways in, and prints for a student to take home.</p>
+  <p>Take a quiz, open the career map, read one guest\u2019s Path Finder and choose a next step. The one-page guide has the timing.</p>
+  <p>If college isn\u2019t the plan, or isn\u2019t the plan yet, open the <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>. Each page prints for a student to take home.</p>
   <div class="btns"><a class="btn gold" href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">Counselor guide (PDF)</a><a class="btn" href="careers.html">Career library</a><a class="btn" href="teach-this.html#guides">Maps and Path Finders</a></div>
 </div></section>
 <section class="band alt" aria-labelledby="group"><div class="wrap">
   <h2 id="group">With a group: 25 minutes</h2>
-  <p>For advisory, a career unit or a lunch group.</p>
   <ol class="plan four-up">{steps}</ol>
   <h3 class="know">Pick a quiz</h3>
   <ul class="btns" style="list-style:none;margin-top:12px">{quizzes}</ul>
@@ -53,11 +52,11 @@ def body(series, eps, gs, guest_href):
   <div class="ways">{picks}</div>
   <p class="fine">The clip titles are ours, not quotes. Find one for every guest in the <a href="clip-guide.html">clip guide</a>.</p>
   <p class="alt-plan"><strong>Did it help?</strong> Ask the same question at the start and the end: \u201cName a job you\u2019d like to know more about, and say why.\u201d Compare the two answers.</p>
-  <p class="alt-plan"><strong>About the quiz:</strong> it starts a conversation. It isn\u2019t a tested career assessment. For one, try the U.S. Department of Labor\u2019s free <a href="https://www.mynextmove.org/explore/ip">O*NET Interest Profiler</a>.</p>
+  <p class="alt-plan"><strong>About the quiz:</strong> it starts a conversation, but it isn\u2019t a tested career assessment. For one, try the U.S. Department of Labor\u2019s free <a href="https://www.mynextmove.org/explore/ip">O*NET Interest Profiler</a>.</p>
 </div></section>
 <section aria-labelledby="standards"><div class="wrap">
   <h2 id="standards">Standards it supports</h2>
-  <p>From the <a href="{ASCA_PDF}">ASCA Student Standards: Mindsets &amp; Behaviors for Student Success (PDF)</a>. We matched these ourselves. ASCA hasn\u2019t reviewed our materials.</p>
+  <p>From the <a href="{ASCA_PDF}">ASCA Student Standards: Mindsets &amp; Behaviors for Student Success (PDF)</a>. We matched these ourselves, and ASCA hasn\u2019t reviewed them.</p>
   <dl class="know-list">{asca}</dl>
 </div></section>
 <section class="band alt" aria-labelledby="send"><div class="wrap">

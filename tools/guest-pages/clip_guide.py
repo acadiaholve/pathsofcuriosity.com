@@ -58,7 +58,7 @@ def body(series, eps, gs, q_icon, guest_href):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For teachers</p>
   <h1>Clip guide</h1>
-  <p class="lede">No time for a full episode? Play one short part, then ask one question. Each button opens the video at the right moment.</p>
+  <p class="lede">Play one short part of an interview, then ask one question. Each button opens the video at the right moment.</p>
   <nav class="qnav" aria-label="Jump to a series">{nav}</nav>
   <div class="btns"><a class="btn gold" href="teach/Clip_Guide.pdf" data-track="Clip Guide|view">Print the guide (PDF)</a></div>
 </div></div>
