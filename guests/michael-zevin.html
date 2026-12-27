@@ -27,6 +27,7 @@
 .nav-links{display:flex;align-items:center;list-style:none;margin:0;padding:0}
 @media (max-width:900px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
 <link rel="stylesheet" href="../css/careers.css?v=e8de10d6e4"/>
+<link rel="stylesheet" href="../css/player.css?v=b0896853bc"/>
 </head>
 <body data-page="Guest Michael Zevin">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -43,8 +44,20 @@
   
   <p class="lede" style="margin-top:18px">When black holes collide, they shake spacetime itself. Dr. Zevin uses gravitational waves to uncover the lives and deaths of massive stars, and helps lead Gravity Spy, a citizen-science project that pairs volunteers with machine learning.</p>
   
-  <div class="btns" role="group" aria-label="Listen to the episode"><a class="btn" href="https://open.spotify.com/episode/6rjiXqozvAsLi5Q2P3J9zh" data-ep="Episode 24" data-platform="spotify">Spotify</a><a class="btn" href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000799815985" data-ep="Episode 24" data-platform="apple">Apple Podcasts</a><a class="btn" href="https://www.youtube.com/watch?v=MH7-1Nl-oYw" data-ep="Episode 24" data-platform="youtube">YouTube</a></div>
   
+  <div class="player" role="group" aria-label="Episode player" data-count="Episode 24" data-title="Michael Zevin">
+    <audio controls preload="none" src="https://www.buzzsprout.com/2563986/episodes/20064643-what-happens-when-black-holes-collide-michael-zevin-phd.mp3" aria-label="Interview with Michael Zevin"></audio>
+    <div class="pl-ui" hidden>
+      <div class="pl-top"><button class="pl-play" type="button"><svg class="i-play" width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" focusable="false"><path d="M1 1.6v16.8L17 10z" fill="currentColor"/></svg><svg class="i-pause" width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" focusable="false"><path d="M2 1h5v18H2zM11 1h5v18h-5z" fill="currentColor"/></svg><span class="pl-word">Play the episode</span></button>
+        <span class="pl-time"><span class="pl-now">0:00</span> / <span class="pl-total">29:40</span></span></div>
+      <div class="pl-more" hidden>
+        <input class="pl-seek" type="range" min="0" max="1780" step="5" value="0" aria-label="Place in the episode">
+        <div class="pl-row"><button class="btn pl-back" type="button">Back 15<span class="sr-only"> seconds</span></button><button class="btn pl-ahead" type="button">Forward 30<span class="sr-only"> seconds</span></button><label>Speed <select class="pl-speed"><option value="0.75">0.75×</option><option value="1" selected>Normal</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div>
+      </div>
+      <p class="pl-status" role="status"></p>
+    </div>
+  </div>
+  <div class="btns" role="group" aria-label="Listen to the episode"><a class="btn" href="https://open.spotify.com/episode/6rjiXqozvAsLi5Q2P3J9zh" data-ep="Episode 24" data-platform="spotify">Spotify</a><a class="btn" href="https://podcasts.apple.com/us/podcast/q4-ai-in-engineering-science-and-discovery-mysteries/id1867335577?i=1000799815985" data-ep="Episode 24" data-platform="apple">Apple Podcasts</a><a class="btn" href="https://www.youtube.com/watch?v=MH7-1Nl-oYw" data-ep="Episode 24" data-platform="youtube">YouTube</a></div>
   <p class="t-link clip-link"><a href="https://www.youtube.com/watch?v=MH7-1Nl-oYw&amp;t=1057s" data-track="Clip: Michael Zevin|youtube">Short on time? Play a 5-minute clip<span class="sr-only"> on YouTube</span></a><span>What volunteers spotted that the machine missed. Stop at 22:16.</span></p>
   <p class="t-link"><a href="../transcripts/michael-zevin.html">Read the transcript</a></p>
   <p class="t-link"><a href="../lessons.html#michael-zevin">Teachers: get the free lesson</a></p>
@@ -89,5 +102,6 @@
 </div></footer>
 <script src="../js/site.js?v=48c273f7e8"></script>
 <script src="../js/pages.js?v=4a4c1bf6bf"></script>
+<script src="../js/player.js?v=79eba009c6"></script>
 </body>
 </html>
