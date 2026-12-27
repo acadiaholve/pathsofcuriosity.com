@@ -11,6 +11,7 @@ To add or change a guest:
 For a new series, add it to `SERIES` in `site_data.py` and its episodes to `episodes.json`.
 
 Release day: add the episode's links in `episodes.json` (2026) or `NEXT` in `site_data.py` (2027) and run step 2. Until a platform has a link, its button reads "YouTube · Jan 5" (if the episode has a `release` date) or "YouTube · Coming soon", the same on every page.
+Then run `python3 tools/guest-pages/fetch_audio.py` and build again: it saves the episode's audio address and length from the podcast feed to `audio.json`, which gives the guest's page its play button. Run it again if the audio or title changes on Buzzsprout.
 Edit the About text in `about_body.html` and the feedback form in `feedback_form.html`. Host photos are `img/acadia-holve.webp` and `img/alora-holve.webp`.
 
 Teach This page: text, minutes and subject lists are in `teach_this.py`. After Path Finders change, run `node tools/teach/render_class_sets.js .` to remake the printable class sets in `teach/`. The Listening Sheet comes from `python3 tools/teach/build_listening_sheet.py .` and the Student Reflection Page from `python3 tools/teach/build_reflection_page.py .`.
@@ -26,6 +27,8 @@ Activity kits: text is in `tools/teach/activity_kits/` (`kit_q1.py` to `kit_q4.p
 Lessons (one per interview): the words are in `tools/teach/lessons/q1.py` to `q4.py`, one entry per guest. Quotes under `talk` must match the transcript word for word or the build stops. If a clip or quote changes, run `python3 find_times.py CAPTIONS_FOLDER` there first. Then run `python3 tools/teach/lessons/build.py OUTDIR [guest-slug ...]` (needs python-docx, qrcode and Playwright) and copy the files to `teach/lessons/`. `lessons.py` makes `lessons.html` from the same entries, so run `build_site.py` too.
 
 Transcripts: the words are in `transcripts/q<N>-<NN>-<slug>.txt` and `transcripts.py` builds the pages. Correct the text file, never the HTML, then run the build. If something said on the recording was wrong, leave the words and add a note to `CORRECTIONS` in `transcripts.py`. Recaps are named `q<N>-07-<topic>-recap.txt`, use `[Recap]` as their only part and `Alora` or `Acadia` as host names; adding the file is enough to get the page, the list entry and the link on the recap's card.
+
+Play button: `player()` in `build_site.py`, `js/player.js` and `css/player.css`. The privacy page says nothing loads from Buzzsprout until someone presses Play, so keep `preload="none"` and never autoplay.
 
 Topic finder: `topic-finder.html` and one page per question in `questions/` come from `topic_finder.py` and `topic_questions.json`. To add a question or a quote, edit the JSON and run the build. Quotes must match the transcript word for word, and the build stops if one does not, so when you correct a transcript, correct the quote too. The search is `js/topic-finder.js` with `js/topic-index.json` (made by the build) and runs in the browser. Keep it that way: the privacy page says searches are never sent or counted.
 
