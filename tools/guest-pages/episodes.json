@@ -600,7 +600,16 @@
   "title": "Quarter 4 Finale",
   "focus": "Six guests, one question: what does a career in science look like when AI is changing how discovery happens?",
   "tag": null,
-  "links": [],
+  "links": [
+   [
+    "https://podcasts.apple.com/us/podcast/careers-from-particles-to-the-universe-q4-recap/id1867335577?i=1000809943209",
+    "apple"
+   ],
+   [
+    "https://www.youtube.com/watch?v=hAcH_29L1Yc",
+    "youtube"
+   ]
+  ],
   "data_ep": null
  }
 ]

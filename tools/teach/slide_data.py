@@ -18,7 +18,7 @@ SERIES_SLIDES = {
      "activity": {"title": "The nudge test", "big": "2 nudges", "says": "Your school wants more students to use the library. Design two different nudges.",
         "but": "A nudge is a small change that makes a choice easier, without forcing anyone.", "ask": "Which will work better?", "how": "Plan a quick test. Then ask if either nudge is unfair to anyone.",
         "notes": "The Nudge Test (about 20 minutes, Activity 2 in the educator guide).\n\nSmall groups design two nudges, predict which will work better and plan a quick test. Then discuss: is either nudge unfair to anyone? How would you know if it worked?\n\nIt works best after Dr. Bhanot or Dr. Dietvorst."}},
- 4: {"sub": "Six physicists and astronomers on how AI is changing discovery", "list_title": "Six guests, from tiny particles to galaxies", "recap": None,
+ 4: {"sub": "Six physicists and astronomers on how AI is changing discovery", "list_title": "Six guests, from tiny particles to galaxies", "recap": 37,
      "quiz": "Find out which kind of science career fits how you think.",
      "activity": {"title": "Signal or noise?", "big": "6 months", "says": "That\u2019s how long Dr. Whiteson\u2019s team checked a signal that looked just like a new particle. Then it went away.",
         "but": "Now you read a headline about a big discovery.", "ask": "Is it real?", "how": "List other explanations: a glitch, a coincidence, a mistake. What would you check first?",
