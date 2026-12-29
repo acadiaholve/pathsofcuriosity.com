@@ -31,7 +31,7 @@ SERIES = {
              ("Teach This educator guide (.docx)", "Q3%20Resources/Q3_Educator_Guide.docx", "Q3 Teach This")]},
  4: {"title": "Science & Discovery", "sub": "From the Smallest Particles to the Universe", "short": "Science & Discovery",
      "desc": "Six physicists and astronomers on how AI is changing discovery, from particles to galaxies.",
-     "topic": "science-discovery", "areas": "Physics, astronomy, computing, discovery", "status": "Now airing",
+     "topic": "science-discovery", "areas": "Physics, astronomy, computing, discovery", "status": "Complete",
      "res": [("Career Landscape Map", "Q4%20Resources/Q4_Career_Landscape_Map.html", "Q4 Career Landscape Map"),
              ("What\u2019s Your Spark? quiz", "Q4%20Resources/Q4_Whats_Your_Spark_Quiz.html", "Q4 Whats Your Spark"),
              ("Teach This educator guide (PDF)", "Q4%20Resources/Q4_Educator_Guide.pdf", "Q4 Teach This"),
