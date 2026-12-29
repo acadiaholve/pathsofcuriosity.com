@@ -1,0 +1,59 @@
+/* Career quiz (career-quiz.html); uses pages.css for everything else */
+#cq-quiz, #cq-result { scroll-margin-top: 0; }
+#cq-form { max-width: 820px; }
+.cq-bar { height: 6px; border-radius: 3px; background: rgba(91,135,245,0.3); overflow: hidden; margin-bottom: 28px; }
+.cq-bar span { display: block; height: 100%; width: 0; background: var(--gold); transition: width 0.2s; }
+.cq-step { border: 0; }
+.cq-step legend { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(24px, 3.4vw, 30px); font-weight: 700; line-height: 1.2; padding: 0; }
+.cq-step legend:focus, #cq-title:focus { outline: none; }
+.cq-num { display: block; font-family: 'DM Sans', Arial, sans-serif; font-size: 15px; font-weight: 600; color: var(--gold); margin-bottom: 6px; }
+.cq-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 10px; margin-top: 20px; }
+.cq-opt { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 10px 16px; border: 1.5px solid var(--cobalt-light); border-radius: 12px; background: #101a52; cursor: pointer; font-size: 17px; line-height: 1.35; }
+.cq-opt:hover { background: #16236a; }
+.cq-opt input { flex: none; width: 20px; height: 20px; accent-color: var(--gold); }
+.cq-opt:has(input:checked) { border-color: var(--gold); box-shadow: inset 0 0 0 1.5px var(--gold); }
+.cq-opt:has(input:focus-visible) { outline: 3px solid var(--gold); outline-offset: 3px; }
+.cq-opt input:focus-visible { outline: none; }
+.cq-error { color: #ffd3c7; font-weight: 600; min-height: 26px; margin-top: 14px; }
+#cq-form .btns { margin-top: 6px; }
+.cq-h { font-size: 20px; color: var(--gold); margin-top: 32px; }
+.cq-mix { margin-top: 4px; }
+.cq-list { list-style: none; display: grid; gap: 14px; margin-top: 12px; }
+.cq-list.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.cq-list.jobs { grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 0 28px; }
+.cq-guest { display: flex; flex-direction: column; background: #101a52; border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+#cq-first .cq-guest { border: 2px solid var(--gold); }
+.cq-guest h4 { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; line-height: 1.25; }
+#cq-first h4 { font-size: 28px; }
+.cq-guest h4 a:not(.fn), .cq-job h4 a { color: var(--white); }
+.cq-guest p { margin-top: 8px; }
+.cq-guest .cq-role { font-size: 15px; color: var(--white); margin-top: 2px; }
+.cq-guest .cq-before { font-size: 15px; }
+.cq-before strong { color: var(--white); }
+.cq-guest .cq-why { font-size: 15px; color: #f1cf7e; }
+.cq-print { display: none; }
+.cq-guest .cq-go { margin-top: auto; padding-top: 14px; }
+.cq-job { border-top: 1px solid var(--line); padding: 12px 0 16px; }
+.cq-job h4 { font-size: 18px; }
+.cq-job h4 a { display: inline-block; padding: 4px 0; }
+.cq-job p { font-size: 15px; margin-top: 2px; }
+.cq-job .cq-school { font-size: 14px; color: #f1cf7e; }
+@media print {
+  @page { size: Letter; margin: 0.5in; }
+  .cq-go, .cq-why, .cq-mix, .hero .lede, .hero .eyebrow, #cq-title + p, #cq-result .fine, .cq-job p:not(.cq-school) { display: none; }
+  main .hero, main > section { padding: 0; border: 0; }
+  .wrap { padding: 0; max-width: none; }
+  h1 { font-size: 24px; margin: 0 0 12px; }
+  .cq-guest { padding: 10px 14px; }
+  .cq-guest p, .cq-job p { margin-top: 2px; line-height: 1.4; }
+  #cq-first h4, .cq-guest h4 { font-size: 20px; }
+  .cq-job { padding: 6px 0 8px; }
+  .cq-print { display: flex; align-items: center; gap: 14px; margin-top: 14px; }
+  .cq-qr svg { width: 0.8in; height: 0.8in; display: block; }
+  .cq-h, .cq-guest h4 a:not(.fn), .cq-job h4 a, .cq-before strong, .cq-guest .cq-role, .cq-job .cq-school { color: #000; }
+  .cq-guest, #cq-first .cq-guest { background: none; border-color: #000; }
+  .cq-guest, .cq-job { break-inside: avoid; }
+  .cq-h { break-after: avoid; margin-top: 10px; }
+  .cq-list.two { grid-template-columns: 1fr 1fr; }
+  .cq-list.jobs { grid-template-columns: 1fr 1fr 1fr; }
+}

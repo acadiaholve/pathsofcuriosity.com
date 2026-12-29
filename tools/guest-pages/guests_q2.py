@@ -87,7 +87,7 @@ G = [
  "role_short": "Professor and Author, UCLA",
  "bio": [
   "Dr. Ramesh Srinivasan is a professor at UCLA and the founder of the Digital Cultures Lab. He studies how algorithms encode cultural and racial bias, asking whose values get built into the platforms billions of people use every day.",
-  "He is the author of several books, contributes regularly to CNN, MSNBC and the BBC, and has advised the White House and the European Union on building a more equitable, human-centered digital future. He hosts the Utopias podcast.",
+  "He is the author of several books, contributes regularly to CNN, MSNBC and the BBC, and has advised the European Union on building a more equitable, human-centered digital future. He hosts the Utopias podcast.",
  ],
  "key_quote": "What is it all for? Including technology. What is X, Y, or Z for? Who does it serve? What else does it make possible?",
  "stops": [

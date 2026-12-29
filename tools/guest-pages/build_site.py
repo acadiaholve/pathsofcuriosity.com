@@ -9,7 +9,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests, next_guests
 from quarter_icons import icon as q_icon
-import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons
+import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz
 from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
@@ -655,7 +655,7 @@ def doc_page(name):
 </main>''', footer("")])
 
 def start_page():
-    return "".join([head(f"AI and your future career: where students can start{SUFFIX}", "Four steps for students: take a five-minute quiz, hear from someone who does the job, see how they got there, and check the facts on a career.", "", "Start here"),
+    return "".join([head(f"AI and your future career: where students can start{SUFFIX}", "Four steps for students: take a career quiz, hear from someone who does the job, see how they got there, and check the facts on a career.", "", "Start here"),
         header("", "start"), start_here.body(SERIES, q_icon), footer("")])
 
 def teach_page(gs):
@@ -677,6 +677,11 @@ def career_pages(gs):
                                            "../", f"Career {c['name']}", careers.career_body(c, by, qr_svg(f"{SITE}/{careers.href(c)}?src=qr")),
                                            search_text.crumbs(("Career library", "careers.html"), (c["name"], careers.href(c))))
     return out
+
+def quiz_page(gs):
+    top = head(f"Career quiz for teens: find a job and an episode to try{SUFFIX}", "A seven-question career quiz for students. Get a podcast episode to start with, two more guests to hear and five jobs to look up.", "", "Career quiz")
+    return "".join([top.replace("</head>", f'<link rel="stylesheet" href="css/career-quiz.css?v={ver("css/career-quiz.css")}"/>\n</head>', 1), header("", "start"), career_quiz.body(SERIES, gs, qr_svg(f"{SITE}/career-quiz.html?src=qr")),
+        footer("").replace("</body>", f'<script src="js/career-quiz.js?v={ver("js/career-quiz.js")}"></script>\n</body>', 1)])
 
 def guest_desc(g, ep):
     n = teach_this.length(ep)
@@ -860,6 +865,7 @@ if __name__ == "__main__":
     pages = career_pages(gs)
     for rel, page in pages.items():
         (OUT / rel).write_text(page, encoding="utf-8")
+    (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")
     update_home(eps, gs, nxt, ngs)
     link_previews.add_tags(OUT, ver)
     update_sitemap(listed, before)
