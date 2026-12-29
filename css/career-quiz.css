@@ -40,20 +40,20 @@
 .cq-job .cq-school { font-size: 14px; color: #f1cf7e; }
 @media print {
   @page { size: Letter; margin: 0.5in; }
-  .cq-go, .cq-mix, .hero .lede, .hero .eyebrow, #cq-title + p, #cq-result .fine, .cq-job p:not(.cq-school) { display: none; }
+  .cq-go, .cq-why, .cq-mix, .hero .lede, .hero .eyebrow, #cq-title + p, #cq-result .fine, .cq-job p:not(.cq-school) { display: none; }
   main .hero, main > section { padding: 0; border: 0; }
   .wrap { padding: 0; max-width: none; }
   h1 { font-size: 24px; margin: 0 0 12px; }
   .cq-guest { padding: 10px 14px; }
-  .cq-guest p { margin-top: 4px; }
+  .cq-guest p, .cq-job p { margin-top: 2px; line-height: 1.4; }
+  #cq-first h4, .cq-guest h4 { font-size: 20px; }
   .cq-job { padding: 6px 0 8px; }
-  .cq-guest .cq-why { color: #000; }
   .cq-print { display: flex; align-items: center; gap: 14px; margin-top: 14px; }
   .cq-qr svg { width: 0.8in; height: 0.8in; display: block; }
   .cq-h, .cq-guest h4 a:not(.fn), .cq-job h4 a, .cq-before strong, .cq-guest .cq-role, .cq-job .cq-school { color: #000; }
   .cq-guest, #cq-first .cq-guest { background: none; border-color: #000; }
   .cq-guest, .cq-job { break-inside: avoid; }
-  .cq-h { break-after: avoid; margin-top: 14px; }
+  .cq-h { break-after: avoid; margin-top: 10px; }
   .cq-list.two { grid-template-columns: 1fr 1fr; }
   .cq-list.jobs { grid-template-columns: 1fr 1fr 1fr; }
 }
