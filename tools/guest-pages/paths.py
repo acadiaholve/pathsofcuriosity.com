@@ -115,7 +115,7 @@ P = {
   ("studied", "", "PhD in design, Harvard", ""),
   ("today", "", "Professor, UCLA", "Author and podcaster asking who technology really serves."),
  ],
- about="He founded UCLA\u2019s Digital Cultures Lab and has written several books. He has advised the White House and the European Union, and he hosts the Utopias podcast.",
+ about="He founded UCLA\u2019s Digital Cultures Lab and has written several books. He has advised the European Union, and he hosts the Utopias podcast.",
  site=("https://seis.ucla.edu/faculty/ramesh-srinivasan/", "His UCLA page")),
 "clarence-okoh": dict(
  stops=[
