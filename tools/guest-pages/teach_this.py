@@ -144,8 +144,8 @@ def body(series, gs, q_icon, guest_href):
 <section aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
   <div class="ways">
-    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one and a 25-minute group lesson.</p></div>
-    <div><h3>Librarians</h3><p>Build a display from the <a href="bookshelf.html">Guest Bookshelf</a>, with a Path Finder next to each guest\u2019s book.</p></div>
+    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one, a 25-minute group lesson and <a href="counselors.html#career-day">Career Day in a Box</a>.</p></div>
+    <div><h3>Librarians</h3><p>Build a display from the <a href="bookshelf.html">Guest Bookshelf</a>, with a Path Finder next to each guest\u2019s book. Or run a <a href="counselors.html#career-day">career day for teens</a>.</p></div>
     <div><h3>Families</h3><p>The <a href="families.html">families page</a> has a first episode to try and questions to ask. A full series also works as a homeschool unit.</p></div>
   </div>
   <h3 class="know">Good to know</h3>
