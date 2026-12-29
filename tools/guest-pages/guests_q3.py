@@ -50,7 +50,7 @@ G = [
  "advice_label": "His advice to you",
  "advice": "Just reach out to people. People will respond.",
  "advice_card": None,
- "big_idea": ("Your credit file matters", "Algorithms judge you on your credit history. A bank or credit union account can start one."),
+ "big_idea": ("Your credit file matters", "Algorithms judge you on your credit history. Start one early, use it carefully and pay on time."),
  "try_this": "Go to a local talk or book signing and introduce yourself to the speaker afterward.",
  "books_by": [],
  "recommended_note": "Mr. Klein said these two are \u201cfrequently high on my list\u201d and are \u201cwhere I would start.\u201d",
