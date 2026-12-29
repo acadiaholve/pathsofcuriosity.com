@@ -56,6 +56,7 @@ def cards():
     add("feedback.html", "feedback", "For educators", "Used it with students?", "Tell us how it went", SITE_ICONS["mail"])
     add("press.html", "press", "Press kit", "Press", "Fact sheet, story ideas, guest list and photos", SITE_ICONS["mail"])
     add("careers.html", "careers", "For students", "Career Library", "What the work is like, what it pays and how people get in", SITE_ICONS["compass"])
+    add("career-quiz.html", "career-quiz", "For students", "Career Quiz", "Find an episode to start with and jobs to look up", SITE_ICONS["spark"])
     # Each job page shares the library's picture
     for j in careers.CAREERS: c[careers.href(j)] = dict(c["careers.html"], desc=None)
     add("topic-finder.html", "topic-finder", "Search our interviews", "Topic Finder", "Ask a question about AI and see what each guest said", SITE_ICONS["compass"])

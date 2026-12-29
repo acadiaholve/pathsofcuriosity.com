@@ -638,6 +638,7 @@ def library_body(gs):
   <p class="eyebrow">For students, families and counselors</p>
   <h1>Career library</h1>
   <p class="lede">{len(CAREERS)} jobs our guests have done or talked about. Each page tells you what the work is like, what it pays, how people get in and what AI is changing. You can start {n} of them without a four-year degree.</p>
+  <div class="btns"><a class="btn" href="career-quiz.html">Not sure? Take the career quiz</a></div>
 </div></div>
 <div class="wrap job-lib">
   <div class="job-tools" id="no-degree" role="search" aria-label="Find a job">
