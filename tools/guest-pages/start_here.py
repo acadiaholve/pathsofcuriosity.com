@@ -25,7 +25,7 @@ CAREERS = {
 }
 
 STEPS = [
-    ("Find your spark", "<a href=\"#quiz\">Take a five-minute quiz</a>. Your result names the guests to hear first."),
+    ("Find your spark", "<a href=\"career-quiz.html\">Take the career quiz</a>. Your result names a guest to hear first and jobs to look up."),
     ("Hear from someone who does it", "<a href=\"year-1.html#guests\">Pick a guest</a> and play their episode."),
     ("See how they got there", "On the same page, read the guest\u2019s Path Finder: the turns from college to today, detours included."),
     ("Keep going", "Look up a job in the <a href=\"careers.html\">career library</a>, or pick a book from the <a href=\"bookshelf.html\">Guest Bookshelf</a>."),
@@ -55,8 +55,10 @@ def body(series, q_icon):
   <p class="alt-plan"><strong>Want to share it?</strong> <a href="teach-this.html#lead">Lead a session</a> for a club or study group. It takes 40 minutes.</p>
 </div></section>
 <section class="band alt" aria-labelledby="quiz"><div class="wrap">
-  <h2 id="quiz">Pick a quiz</h2>
-  <p>Choose the series that sounds most interesting.</p>
+  <h2 id="quiz">Take a quiz</h2>
+  <p>Not sure what you like yet? Start with the career quiz.</p>
+  <div class="btns"><a class="btn solid" href="career-quiz.html">Take the career quiz</a></div>
+  <p class="alt-plan">Already have a favorite topic? Take its five-minute quiz.</p>
   <ul class="picks">{quizzes}</ul>
 </div></section>
 <section aria-labelledby="questions"><div class="wrap">

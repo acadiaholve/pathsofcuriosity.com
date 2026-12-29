@@ -47,6 +47,7 @@ def body(series, eps, gs, guest_href):
   <h2 id="group">With a group: 25 minutes</h2>
   <ol class="plan four-up">{steps}</ol>
   <h3 class="know">Pick a quiz</h3>
+  <p>If students don\u2019t have a topic in mind, use the <a href="career-quiz.html">career quiz</a>. It covers all four series.</p>
   <ul class="btns" style="list-style:none;margin-top:12px">{quizzes}</ul>
   <h3 class="know">Clips that work well</h3>
   <div class="ways">{picks}</div>
