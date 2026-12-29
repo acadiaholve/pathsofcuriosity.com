@@ -8,7 +8,7 @@ SERIES_SLIDES = {
      "activity": {"title": "Who do you trust?", "big": "90%", "says": "An AI model gives a patient a 90% chance of a heart attack in the next 48 hours.",
         "but": "The doctor disagrees, based on clinical intuition.", "ask": "What should happen?", "how": "Argue it out in small groups. Then compare answers.",
         "notes": "The Trust Question (about 20 minutes, Activity 2 in the educator guide). This is a made-up case, not a real patient.\n\nClinical intuition means the sense a doctor builds up from years of seeing patients.\n\nIt works best after Dr. Wardi or Dr. Pageler. If groups agree quickly, ask who is responsible if their choice turns out to be wrong."}},
- 2: {"sub": "Six lawyers and scholars on what happens when algorithms help make the rules", "list_title": "Six guests, six ways to work on fairness", "recap": 27,
+ 2: {"sub": "Six lawyers and scholars on what happens when algorithms help make the rules", "list_title": "Six guests, six ways to work on fairness", "recap": 26,
      "quiz": "Find out which kind of law or policy career fits how you think.",
      "activity": {"title": "AI in the courtroom", "big": "2 million", "says": "documents in one lawsuit. The court wants to use AI to review them.",
         "but": "One side objects.", "ask": "What should the rules be?", "how": "Pick a role: judge, a lawyer for each side, or technology expert. Then argue it out.",
