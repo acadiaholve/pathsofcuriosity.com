@@ -463,6 +463,8 @@ main p a, .know-list a { text-underline-offset: 3px; }
 /* Clip and heads-up lines on guest pages; Teach This starter box; Families and Counselors pages */
 .before { margin-top: 18px; font-size: 16px; }
 .before strong { color: var(--gold); }
+.fact-notes { margin: 14px 0 0 24px; max-width: 70ch; }
+.fact-notes li { padding: 6px 0 6px 6px; }
 .clip-link span:not(.sr-only) { display: block; margin-top: -8px; }
 .stop-at { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: var(--text); }
 .try-q { font-size: 19px; color: var(--white); border-left: 3px solid var(--gold); padding-left: 16px; margin-top: 16px; }

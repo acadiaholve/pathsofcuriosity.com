@@ -41,6 +41,8 @@ Search engines: each guest's topic, used in the title of their page and transcri
 
 Families and Counselors pages: text is in `families.py` and `counselors.py`. What to know before a full episode (heavier subjects, strong opinions) is in `listening_notes.py` and shows on the guest's page and the Families page. Episode minutes on every page come from `MINUTES` in `teach_this.py`.
 
+Fact notes: `fact_notes.py` holds short notes for things a guest said that a source contradicts. They show on the guest's page.
+
 Career library: `careers.py` holds every job (`careers.html`, `careers/`) and the "Jobs from this conversation" block on guest pages. Quotes must be word for word from the transcripts; the build stops if one isn't. Pay, schooling and outlook are in `career_facts.json`: run `python3 tools/guest-pages/fetch_career_facts.py` once a year, or after adding a job, then the build. A new guest needs a line in `OWN` in `careers.py`.
 
 PDFs, every time: after making or remaking any PDF, run `python3 tools/a11y/fix_pdf_tags.py` (needs pikepdf and pymupdf). It repairs the hidden tags screen readers use and changes nothing on the printed page. If it says "check by eye", compare that table's rows with the page.

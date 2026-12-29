@@ -11,6 +11,7 @@ from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, gu
 from quarter_icons import icon as q_icon
 import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons
 from listening_notes import BEFORE
+from fact_notes import NOTES
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
 
@@ -395,6 +396,13 @@ def guest_page(g, all_guests):
     </div>
   </div>
   <div class="dl"><a class="btn gold" href="{base}.pdf" data-track="Path Finder {num(g)}|download-color">Print the card (4\u00d76, two-sided)</a> <a class="lowink-link" href="{base}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink">Low-ink version</a></div>
+</div></section>''')
+    if g["slug"] in NOTES:
+        ns = "".join(f'<li><strong>{t}</strong> {e(said)} {e(fact)} Source: <a href="{e(url)}">{e(src)}</a>.</li>' for t, said, fact, src, url in NOTES[g["slug"]])
+        out.append(f'''<section aria-labelledby="facts"><div class="wrap">
+  <h2 id="facts">Fact notes</h2>
+  <p>We checked this interview after it came out. Here is what our sources say.</p>
+  <ul class="fact-notes">{ns}</ul>
 </div></section>''')
     about = [g["about"]] if g.get("about") else g["bio"]
     if about:
