@@ -539,7 +539,7 @@ def quote_html(q, gs, up):
     w = ("" if w[0].isupper() else "\u2026") + w + ("" if re.search(r"[.?!][\u201d]?$", w) else "\u2026")
     star = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if slug in FAMILY else ""
     return f'''{f"<p class='c-lead'>{e(lead[0])}</p>" if lead else ""}<figure class="c-quote"><blockquote><p>\u201c{e(w)}\u201d</p></blockquote>
-<figcaption><a href="{up}guests/{slug}.html">{e(g["name"])}</a>{star}, {e(g["role_short"])} <span>at {at}, <a href="{up}transcripts/{slug}.html">transcript</a></span></figcaption></figure>'''
+<figcaption><a href="{up}guests/{slug}.html">{e(g["name"])}</a>{star}, {e(g["role_short"])} <span>answer starts at {at}, <a href="{up}transcripts/{slug}.html">transcript</a></span></figcaption></figure>'''
 
 def pay_block(c):
     f = facts(c)
@@ -561,6 +561,7 @@ def career_body(c, gs, qr):
     quotes = "".join(quote_html(x, gs, up) for x in c["quotes"])
     who = f'''<section aria-labelledby="heard"><div class="wrap">
   <h2 id="heard">What we heard on the show</h2>{quotes}
+  <p class="fine">Quotes are lightly edited for length and clarity.</p>
 </div></section>''' if quotes else ""
     ai = ""
     if c["ai"]:
@@ -573,7 +574,7 @@ def career_body(c, gs, qr):
 <li><a href="{ONETL}{c["onet"]}">{e(f["title"])} on O*NET OnLine</a> <span>the full details</span></li>''' if f else '<li><a href="https://www.mynextmove.org/">Search My Next Move</a> <span>the U.S. Department of Labor\u2019s free career site for students</span></li>'
     heard = [gs[s] for s in guests_of(c)]
     listen = "".join(f'<li><a class="btn" href="{up}guests/{g["slug"]}.html">{e(g["name"])}</a></li>' for g in heard)
-    fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Chris Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c)) else ""
+    fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c)) else ""
     same = [x for x in CAREERS if x["field"] == c["field"] and x is not c]
     i = CAREERS.index(c)
     same = sorted(same, key=lambda x: (abs(CAREERS.index(x) - i)))[:5]

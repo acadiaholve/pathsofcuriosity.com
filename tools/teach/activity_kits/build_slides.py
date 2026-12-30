@@ -59,7 +59,7 @@ def page(k, S):
         body += f'<section class="slide" id="s{i}" aria-labelledby="h{i}"><header><p class="kick">{kick}</p><h2 id="h{i}" tabindex="-1">{t}</h2></header><div class="in">{b}</div><p class="foot">{k["title"]} · pathsofcuriosity.com · {i} of {n}</p></section>'
     return f'''<!DOCTYPE html>
 <html lang="en-US"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex"/>
-<title>{k["title"]}: class slides with timers | Paths of Curiosity in an AI World</title><style>{FONTS}{CSS}</style></head>
+<title>{k["title"]}: class slides with timers</title><style>{FONTS}{CSS}</style></head>
 <body><main>{body}</main>
 <nav aria-label="Slides"><button type="button" id="prev">Back</button><span id="where" aria-live="polite">1 of {n}</span><button type="button" id="next">Next</button>
 <div id="clock" hidden><span id="what"></span> <strong id="left" role="timer"></strong><button type="button" id="pause">Pause</button><button type="button" id="stop">Clear</button></div><p id="say" class="vh" role="status"></p></nav>

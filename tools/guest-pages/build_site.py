@@ -163,7 +163,7 @@ def qr_blurb(g):
     """What the QR code leads to, matching what the guest page really has."""
     pron = {"he": "His", "she": "Her"}[g["he"]]
     bits = []
-    if g["books_by"]: bits.append("books")
+    if g["books_by"]: bits.append("books" if len(g["books_by"]) > 1 else "book")
     if any(m.get("kind", "").lower().startswith("podcast") for m in g["made_by"]): bits.append("podcast")
     if g["recommended"]: bits.append("picks")
     six = f"all six Q{g['q']} Path Finders"
@@ -212,7 +212,16 @@ def card_html(g, lowink):
 </section>{CARD_JS}</body></html>'''
 
 # ---------- shared page chrome ----------
+def fit_title(title, most=65):
+    """Search results cut long titles, so a title that is too long drops the show's name."""
+    for end in (" \u00b7 Paths of Curiosity in an AI World", SUFFIX):
+        if len(title) > most and title.endswith(end):
+            short = title[:-len(end)]
+            return short + SUFFIX if len(short + SUFFIX) <= most else short
+    return title
+
 def head(title, desc, up, page, extra=""):
+    title = fit_title(title)
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -226,7 +235,7 @@ def head(title, desc, up, page, extra=""):
 <link rel="stylesheet" href="{up}css/pages.css?v={ver("css/pages.css")}"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
 .nav-links{{display:flex;align-items:center;list-style:none;margin:0;padding:0}}
-@media (max-width:900px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
+@media (max-width:1240px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
 </head>
 <body data-page="{e(page)}">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -236,7 +245,8 @@ def header(up, current=None):
     # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
     items = [("Episodes", f"{up}episodes.html", "episodes"), ("2027 Season", f"{up}index.html#about", "roadmap"),
              ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
-             ("Students", f"{up}start-here.html", "start"), ("Teach This", f"{up}teach-this.html", "teach"), ("About Us", f"{up}about.html", "about"),
+             ("Students", f"{up}start-here.html", "start"), ("Teach This", f"{up}teach-this.html", "teach"),
+             ("Counselors", f"{up}counselors.html", "counselors"), ("Families", f"{up}families.html", "families"), ("About Us", f"{up}about.html", "about"),
              ("Press", f"{up}press.html", "press")]
     if current in ("series", "topics", "guest"):
         current = "episodes"
@@ -255,7 +265,7 @@ def footer(up):
     <p>{FOOT_LICENSE}</p>
     <p>Follow the show on <a href="https://www.instagram.com/pathsofcuriositypod/">Instagram</a> and <a href="https://www.tiktok.com/@pathsofcuriositypod">TikTok</a></p>
   </div>
-  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}careers.html">Career library</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
+  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}career-quiz.html">Career quiz</a><a href="{up}careers.html">Career library</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -395,6 +405,7 @@ def guest_page(g, all_guests):
     </div>
   </div>
   <div class="dl"><a class="btn gold" href="{base}.pdf" data-track="Path Finder {num(g)}|download-color">Print the card (4\u00d76, two-sided)</a> <a class="lowink-link" href="{base}_low-ink.pdf" data-track="Path Finder {num(g)}|download-lowink">Low-ink version</a></div>
+  <p class="fine">Quotes are lightly edited for length and clarity.</p>
 </div></section>''')
     about = [g["about"]] if g.get("about") else g["bio"]
     if about:
@@ -404,7 +415,7 @@ def guest_page(g, all_guests):
 </div></section>''')
     made = g["books_by"] + g["made_by"]
     if made:
-        kinds = ("Books" if g["books_by"] else "") + (" and podcasts" if g["books_by"] and g["made_by"] else ("Podcasts" if g["made_by"] else ""))
+        kinds = (("Books" if len(g["books_by"]) > 1 or g["made_by"] else "Book") if g["books_by"] else "") + (" and podcasts" if g["books_by"] and g["made_by"] else ("Podcasts" if g["made_by"] else ""))
         items = "".join(f'''<li class="card"><p class="num">{e(b.get('kind', 'Book'))}</p><h3>{e(b['title'])}</h3><p class="meta">{e(b['meta'])}</p>{f"<p>{e(b['about'])}</p>" if b.get('about') else ''}<a class="more" href="{e(link_for(b))}">{'Find it at a library' if 'q' in b else 'Listen'}</a>{pub_link(b)}</li>''' for b in made)
         out.append(f'''<section aria-labelledby="by"><div class="wrap">
   <h2 id="by">{kinds} by {e(g['name'])}</h2>

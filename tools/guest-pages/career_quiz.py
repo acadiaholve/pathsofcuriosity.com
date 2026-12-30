@@ -139,7 +139,7 @@ def body(series, gs, qr):
         li = "".join(f'<label class="cq-opt"><input type="radio" name="q{i + 1}" value="{n}"/><span>{e(t)}</span></label>' for n, (t, _) in enumerate(opts))
         steps += f'<fieldset class="cq-step" {"" if i == 0 else "hidden"}><legend tabindex="-1"><span class="cq-num">Question {i + 1} of {total}</span> {e(q)}</legend><div class="cq-opts">{li}</div></fieldset>\n'
     quizzes = "".join(f'<li><a href="{next(h for t, h, n in s["res"] if "quiz" in t)}">{e(s["title"])}</a></li>' for s in series.values())
-    fam = next(g["family"] for g in gs if g["family"])
+    fam = series[1]["family"]
     blob = json.dumps(data(), ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
@@ -149,7 +149,8 @@ def body(series, gs, qr):
 </div></div>
 <section id="cq-quiz" aria-label="Quiz"><div class="wrap">
   <noscript><p class="note">This quiz needs JavaScript. These four work on paper too:</p><ul class="t-list">{quizzes}</ul></noscript>
-  <form id="cq-form" hidden>
+  <noscript><style>#cq-form {{ display: none; }}</style></noscript>
+  <form id="cq-form">
     <div class="cq-bar" aria-hidden="true"><span></span></div>
 {steps}    <p class="cq-error" id="cq-error" role="alert"></p>
     <div class="btns"><button class="btn" type="button" id="cq-back" hidden>Back</button><button class="btn solid" type="submit" id="cq-next">Next</button></div>
