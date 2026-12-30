@@ -192,9 +192,9 @@ split() {
   $('.f').onclick = () => { const g = +r.value, yes = g >= min; n++; if (yes) me += 10 - g; say(`${yes ? `Deal! You keep $${10 - g}.` : 'They said no. You both get nothing.'} ${n > 2 ? `You\u2019ve made $${me} from ${n} strangers. In real studies, about half of people turn down less than $3.` : 'A new stranger sits down.'}`); min = 1 + rnd(4); };
 },
 notice() {
-  const dogs = 2 + rnd(2), clock = rnd(3), um = ['red', 'yellow', 'blue'][rnd(3)], C = [['\ud83d\udd52', '3:00'], ['\ud83d\udd55', '6:00'], ['\ud83d\udd58', '9:00']][clock];
-  const things = mix([...Array(dogs).fill(['\ud83d\udc15', 'a dog']), [C[0], `a clock showing ${C[1]}`], [`<i class="um" style="background:${{ red: '#d9473a', yellow: '#f2c500', blue: '#2f74d0' }[um]}"></i>`, `a ${um} umbrella`], ['\ud83d\udc69\u200d\ud83d\udcbb', 'a woman on a laptop'], ['\ud83d\udc74', 'an older man, alone'], ['\u2615', 'a coffee'], ['\ud83e\uddc1', 'a cupcake'], ['\ud83d\udc76', 'a baby']]);
-  html(`<div class="jg-scene">${things.map(t => `<span role="img" aria-label="${t[1]}">${t[0]}</span>`).join('')}</div>${row(btn('I\u2019ve seen enough', 'f'))}`); say('');
+  const dogs = 2 + rnd(2), um = ['red', 'yellow', 'blue'][rnd(3)], C = ['', ['3:00', '6:00', '9:00'][rnd(3)]];
+  const things = mix([...['A dog under a table', 'A dog tied up outside', 'A dog on someone\u2019s lap'].slice(0, dogs), `The wall clock says ${C[1]}`, `A ${um} umbrella by the door`, 'A woman on a laptop', 'An older man, alone', 'A full cup of coffee, gone cold', 'A sign: cash only', 'A baby, asleep']);
+  html(`<ul class="jg-scene" style="list-style:none;font-size:16px;line-height:1.35">${things.map(t => `<li>${t}</li>`).join('')}</ul>${row(btn('I\u2019ve seen enough', 'f'))}`); say('');
   const Q = [['How many dogs?', ['1', '2', '3', '4'], '' + dogs], ['What time was it?', ['3:00', '6:00', '9:00'], C[1]], ['What color was the umbrella?', ['red', 'yellow', 'blue'], um]]; let k = 0, ok = 0;
   const ask = () => { html(`<p class="jg-card">${Q[k][0]}</p>${row(Q[k][1].map(o => btn(o)).join(''))}`); all('.jg-b').forEach(b => b.onclick = () => { const y = b.textContent === Q[k][2]; ok += y; const m = y ? 'Yes.' : `It was ${Q[k][2]}.`; k++; if (k < 3) { say(m); ask(); $('.jg-b').focus(); } else { html(`<p class="jg-card">${ok} of 3</p>`); say(`${m} Memory slips fast. That\u2019s why ethnographers write everything down.`); again(G.notice); } }); };
   $('.f').onclick = () => { ask(); $('.jg-b').focus(); };
