@@ -1,4 +1,4 @@
-"""The light view: navy text on cream, for the "Light view" button at the top of every page.
+"""The light view: navy text on cream, which every page opens in. The button at the top switches to the dark view.
 
 build_site.py runs this first. It reads each style sheet in css/ (and the styles inside index.html, 404.html and the
 quizzes and career maps), works out a light color for every dark one, and writes the result in a marked block at the
@@ -11,7 +11,7 @@ end of the same file. Never edit that block: change the normal rule above it, or
   EXTRA            rules written by hand for what the lists can't work out
   SKIP             files that are already light
 
-The button and its script are in js/light-view.js. The choice travels in the page address (?view=light). Nothing is saved.
+The button and its script are in js/light-view.js. The choice travels in the page address (?view=dark). Nothing is saved.
 """
 import pathlib, re, sys
 A, B = "/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */", "/* END LIGHT VIEW */"

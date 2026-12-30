@@ -1,13 +1,13 @@
-// The "Light view" button at the top of every page. The colors are made by tools/guest-pages/light_view.py.
-// The choice travels in the page address (?view=light), added to our own links as they are used. Nothing is saved, sent or counted.
+// The "Dark view" / "Light view" button at the top of every page. Pages open in the light view. The light colors are made by tools/guest-pages/light_view.py.
+// The choice travels in the page address (?view=dark), added to our own links as they are used. Nothing is saved, sent or counted.
 (function () {
   var root = document.documentElement, btn = document.querySelector('.view-btn');
   function light() { return root.getAttribute('data-view') === 'light'; }
-  function mark(url) { if (light()) url.searchParams.set('view', 'light'); else url.searchParams.delete('view'); return url; }
+  function mark(url) { if (light()) url.searchParams.delete('view'); else url.searchParams.set('view', 'dark'); return url; }
   // An address on this site, with the choice added. Files such as PDFs are left alone.
   window.viewLink = function (href) {
     var u = new URL(href, location.href);
-    return u.origin === location.origin && /(\/|\.html)$/.test(u.pathname) && (light() || u.searchParams.has('view')) ? mark(u).href : href;
+    return u.origin === location.origin && /(\/|\.html)$/.test(u.pathname) && (!light() || u.searchParams.has('view')) ? mark(u).href : href;
   };
   function onLink(e) {
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;

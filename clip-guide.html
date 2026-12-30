@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -20,7 +20,7 @@
 <!-- link preview:end -->
 <link rel="icon" href="favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
-<script>/* Light view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=light(&|$)/.test(location.search))document.documentElement.setAttribute('data-view','light')</script>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <link rel="stylesheet" href="fonts/fonts.css"/>
 <link rel="stylesheet" href="css/pages.css?v=f3444087c3"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
@@ -220,6 +220,6 @@
 </div></footer>
 <script src="js/site.js?v=48c273f7e8"></script>
 <script src="js/pages.js?v=4a4c1bf6bf"></script>
-<script src="js/light-view.js?v=c4d4f505f8"></script>
+<script src="js/light-view.js?v=5f2177f573"></script>
 </body>
 </html>

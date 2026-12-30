@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -20,7 +20,7 @@
 <!-- link preview:end -->
 <link rel="icon" href="favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
-<script>/* Light view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=light(&|$)/.test(location.search))document.documentElement.setAttribute('data-view','light')</script>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <link rel="stylesheet" href="fonts/fonts.css"/>
 <link rel="stylesheet" href="css/pages.css?v=f3444087c3"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
@@ -62,7 +62,7 @@
   </div>
   <p style="margin-top:16px;"><strong>Searches:</strong> our <a href="topic-finder.html">search</a> runs in your browser. What you type is not sent to us or anyone else, and we don’t count it. It shows in the page address, so it can appear in your own browser history.</p>
   <p style="margin-top:16px;"><strong>Career quiz:</strong> the <a href="career-quiz.html">career quiz</a> runs in your browser too. Your answers and your result are not sent to us or anyone else, and we don’t save or count them. The games work the same way. So does the <a href="email-someone.html">email helper</a>: what you type stays in your browser.</p>
-  <p style="margin-top:16px;"><strong>Light view:</strong> the button at the top of each page adds “view=light” to the page’s address, so your choice follows you as you click. We don’t save it on your device or count it.</p>
+  <p style="margin-top:16px;"><strong>Dark view:</strong> the button at the top of each page adds “view=dark” to the page’s address, so your choice follows you as you click. We don’t save it on your device or count it.</p>
   <p style="margin-top:16px;"><strong>Guide to 100 college majors:</strong> the <a href="majors.html">majors guide</a> runs in your browser too. What you search for, compare, pick or type on your challenge card is not sent to us or anyone else, and we don’t save or count it.</p>
   <p style="margin-top:16px;">There are no accounts, no advertising or tracking pixels, and the site sets no cookies. It stores nothing on your device, with one exception that only our team uses: a page that tells the site not to count clicks from that browser saves that one setting there, and it is never sent to us. If your browser sends a Global Privacy Control or Do Not Track signal, the site doesn’t send click counts at all.</p>
 
@@ -97,6 +97,6 @@
 </div></footer>
 <script src="js/site.js?v=48c273f7e8"></script>
 <script src="js/pages.js?v=4a4c1bf6bf"></script>
-<script src="js/light-view.js?v=c4d4f505f8"></script>
+<script src="js/light-view.js?v=5f2177f573"></script>
 </body>
 </html>
