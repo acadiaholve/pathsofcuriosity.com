@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
+import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors, course
 import explore, games, visitor_pages
 from listening_notes import BEFORE
 from press_quotes import QUOTES
@@ -272,7 +272,7 @@ def footer(up):
     <p>{FOOT_LICENSE}</p>
     <p>Follow the show on <a href="https://www.instagram.com/pathsofcuriositypod/">Instagram</a> and <a href="https://www.tiktok.com/@pathsofcuriositypod">TikTok</a></p>
   </div>
-  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Search</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}career-quiz.html">Career quiz</a><a href="{up}games.html">Games</a><a href="{up}careers.html">Career library</a><a href="{up}majors.html">100 college majors</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}how-we-make-it.html">How we make it</a><a href="{up}be-a-guest.html">Be a guest</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
+  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Search</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}career-quiz.html">Career quiz</a><a href="{up}games.html">Games</a><a href="{up}careers.html">Career library</a><a href="{up}majors.html">100 college majors</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}course.html">Semester course</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}how-we-make-it.html">How we make it</a><a href="{up}be-a-guest.html">Be a guest</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -768,6 +768,10 @@ def lessons_page(gs):
     return "".join([head(f"Free AI and careers lesson plans for high school{SUFFIX}", f"{len(lessons.LESSONS)} free lesson plans on AI and careers, 45 or 50 minutes each: a teacher pack, a student worksheet and printed clips, in PDF and Word.", "", "Lessons"),
         header("", "teach"), lessons.body(SERIES, gs, q_icon, guest_href), footer("")])
 
+def course_page(gs):
+    return "".join([head(f"Free AI and careers course for high school{SUFFIX}", "A free 18-week elective for grades 9 to 12, built on 24 interviews, with a plan for every class, four projects and scoring guides.", "", "Course"),
+        header("", "teach"), course.body(SERIES, gs, q_icon, guest_href), footer("")])
+
 def transcript_page(g):
     up = "../"
     return "".join([head(f"Transcript: {g['name'] if g.get('recap') else search_text.on_topic(g)}{SUFFIX}",
@@ -899,6 +903,7 @@ if __name__ == "__main__":
     (OUT / "counselors.html").write_text(counselors_page(eps, gs), encoding="utf-8")
     (OUT / "clip-guide.html").write_text(clip_page(eps, gs), encoding="utf-8")
     (OUT / "lessons.html").write_text(lessons_page(gs), encoding="utf-8")
+    (OUT / "course.html").write_text(course_page(gs), encoding="utf-8")
     (OUT / "transcripts.html").write_text(transcripts_page(gs, eps), encoding="utf-8")
     questions = topic_finder.load(gs)
     (OUT / topic_finder.INDEX).write_text(topic_finder.index(gs, questions), encoding="utf-8")

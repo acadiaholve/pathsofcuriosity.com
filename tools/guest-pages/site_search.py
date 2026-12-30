@@ -19,6 +19,7 @@ PAGES = [
     ("Start here", "Four steps for students.", "start-here.html", "new begin student"),
     ("Teach This", "Free guides, handouts and slides for class.", "teach-this.html", "teacher educator classroom activity kit worksheet slides librarian library printable download pdf standards ngss free club"),
     ("Lessons", "A lesson for every interview.", "lessons.html", "teacher educator classroom plan worksheet pdf standards ngss free"),
+    ("Semester course", "18 weeks, built from all 24 lessons.", "course.html", "teacher educator classroom homeschool elective curriculum syllabus weekly plan projects free"),
     ("For counselors", "A 15-minute one-on-one and a group lesson.", "counselors.html", "counselor academic advisor adviser asca standards"),
     ("Career Day in a Box", "A ready-to-run career day for a school or library.", "counselors.html#career-day", "career fair event poster slides passport librarian counselor kit printable"),
     ("For families", "A first episode to try and questions to ask.", "families.html", "parent mom dad family teen"),
