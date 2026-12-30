@@ -1,7 +1,7 @@
 """The guide to AI and 100 college majors: majors.html, majors/<major>.html and the printables.
 
 What students see is short: majors/short/*.txt (read by majors_text.py), majors/first.json (nursing, computer science and music),
-majors/table.txt (groups and "What do you like?" letters) and the drawings in majors_art.py.
+majors/what.txt (one line on what you study), majors/table.txt (groups and "What do you like?" letters) and the drawings in majors_art.py.
 The facts and sources behind it are in majors/*.md (one file for each part, one ## heading for each major).
 build_site.py makes the pages; tools/handouts/render_majors.js makes the low-ink PDFs from print_html().
 """
@@ -135,6 +135,13 @@ def short():
     for g, m in M.items(): m.setdefault("svg", art.get(g))
     return M
 
+@functools.lru_cache(None)
+def what():
+    """majors/what.txt: one line for each major on what you study"""
+    W = dict(l.split("|") for l in (HERE / "what.txt").read_text(encoding="utf-8").strip().split("\n"))
+    if set(W) != {m["slug"] for m in all_majors()}: sys.exit(f"majors: check what.txt: {set(W) ^ {m['slug'] for m in all_majors()}}")
+    return W
+
 def _json(d): return json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 def _tile(t, base): return f'<li data-k="{t["k"]}" style="--c:var(--{t["f"]})"><a href="{base}{t["g"]}.html">{e(t["full"])}</a></li>'
 def _t(s): return e(s, quote=False)
@@ -157,11 +164,11 @@ def major_body(m):
     a = d["arg"]; link = f' <a href="{e(d["link"][1])}">{_t(d["link"][0])}</a>' if "link" in d else ""
     data = _json(dict(q=[[q[1], q[2]] for q in d["q"]], toy=d["toy"], td=d["td"]))
     return f"""<main id="main"><div class="mj" style="--c:var(--{t['f']})">
-<div class="mh"><div class="w"><div class="t"><a href="../majors.html#group-{t['f']}">{F[t['f']]}</a><h1>{e(t['full'])}</h1><p>{_t(t['a'])} <b>{_t(t['b'])}</b></p></div>{d['svg'].replace('0 0 560 420', '0 0 560 384')}</div></div>
+<div class="mh"><div class="w"><div class="t"><a href="../majors.html#group-{t['f']}">{F[t['f']]}</a><h1>{e(t['full'])}</h1><p class="wh">{_t(what()[m['slug']])}</p><p>{_t(t['a'])} <b>{_t(t['b'])}</b></p></div>{d['svg'].replace('0 0 560 420', '0 0 560 384')}</div></div>
 <div class="w cards"><section class="cd game" aria-labelledby="g"><h2 id="g">Who does it today? <small>Take a guess.</small></h2>{qs}</section>
 <section class="cd toy" id="toy" aria-label="Quick game"><noscript><p>This small game needs JavaScript. Everything else on the page works without it.</p></noscript></section>
-<section class="cd arg" aria-labelledby="ar"><h2 id="ar">{_t(a[0])}</h2><div class="two">{"".join(f'<div class="bub"><h3>{_t(x[0])}</h3><p>{_t(x[1])}</p></div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p></section>
-<section class="cd try" aria-labelledby="ty"><h2 id="ty">{_t(d['tt'])}</h2><p>{_t(d['tp'])}{link}</p><h3 class="lv">You might love it if you like</h3><ul class="fit">{"".join(f"<li>{_t(x)}</li>" for x in d['fit'])}</ul></section>
+<section class="cd arg" aria-labelledby="ar"><p class="kk">Two sides</p><h2 id="ar">{_t(a[0])}</h2><div class="two">{"".join(f'<div class="bub"><h3>{_t(x[0])}</h3><p>{_t(x[1])}</p></div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p></section>
+<section class="cd try" aria-labelledby="ty"><p class="kk">Try this</p><h2 id="ty">{_t(d['tt'])}</h2><p>{_t(d['tp'])}{link}</p><h3 class="lv">You might love it if you like</h3><ul class="fit">{"".join(f"<li>{_t(x)}</li>" for x in d['fit'])}</ul></section>
 <section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul><p class="avg">{LEAD_NOTE}</p></section>
 {heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul></section></div>
 <div class="w links"><a href="../majors.html">All 100 majors</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
@@ -174,13 +181,13 @@ def hub_body():
     T = tiles(); s = front("01-introduction")[1]; cant = next(k for k in s if k.startswith("Can")); first = next(t for t in T if t["g"] == "music")
     chips = '<button class="btn" type="button" data-k="" aria-pressed="true">Show all 100</button>' + "".join(f'<button class="btn" type="button" data-k="{k}" aria-pressed="false">{v}</button>' for k, v in LIKE.items())
     key = "".join(f'<li style="--c:var(--{k})"><a href="#group-{k}">{v}</a></li>' for k, v in F.items())
-    wall = "".join(f'<section class="grp" id="group-{k}" style="--c:var(--{k})" aria-labelledby="h-{k}"><h3 id="h-{k}" tabindex="-1">{v}</h3><ul class="ms">{"".join(_tile(t, "majors/") for t in T if t["f"] == k)}</ul></section>' for k, v in F.items())
+    wall = "".join(f'<section class="grp" id="group-{k}" style="--c:var(--{k})" aria-labelledby="h-{k}"><h3 id="h-{k}" tabindex="-1">{v}</h3><ul class="ms">{"".join(_tile(t, "majors/") for t in T if t["f"] == k)}</ul></section>' for k, v in F.items()) + '<p class="cant"><a href="#neighbor">Can\u2019t find your major? See the closest match</a></p>'
     prints = f'<p>Black on white, to save ink. Each major is one page.</p><ul><li><a href="{WHOLE}">The whole guide (PDF)</a></li><li><a href="{SHEET}">One page for counselors (PDF)</a></li>' + "".join(f'<li><a href="{pdf(k)}">{v} (PDF)</a>, {sum(t["f"] == k for t in T)} majors</li>' for k, v in F.items()) + "</ul>"
     return f"""<main id="main">
 <div class="top"><div class="w"><div><h1>What is AI doing to your major?</h1><p class="lede">100 majors. Two minutes each.</p></div><div class="hook" id="hook" aria-live="polite" style="--c:var(--{first['f']})"><p class="hn">{first['full']}</p><p class="ha">{_t(first['a'])}</p><p class="hb">{_t(first['b'])}</p><div class="btns"><a class="btn f" href="majors/{first['g']}.html">Open {first['full']}</a><button class="btn" type="button" id="sh" hidden>Show me another</button></div></div></div></div>
 <div class="like"><div class="w"><h2 id="lk">What do you like?</h2><div class="chips" role="group" aria-labelledby="lk" hidden>{chips}</div>
 <p class="sr-only" role="status" id="st"></p><h2 class="kh" id="kh">Or pick a color to jump to that group</h2><ul class="key" aria-labelledby="kh">{key}</ul><div class="wall" id="tb">{wall}</div></div></div>
-<section class="three" aria-label="What we noticed"><div class="w"><div><strong>1 in 3</strong><p>or so. That\u2019s how many bachelor\u2019s students change majors within three years. You\u2019re allowed to change your mind.</p></div><div><strong>17%</strong><p>worse on their own. That\u2019s how students did after practicing math with a plain chatbot. Learn it first.</p></div><div><strong>0</strong><p>people know which majors are \u201csafe.\u201d Pick work you\u2019d enjoy.</p></div></div></section>
+<section class="three" aria-label="What we noticed"><div class="w"><div><strong>1 in 3</strong><p>or so. That\u2019s how many bachelor\u2019s students change majors within three years. You\u2019re allowed to change your mind.</p></div><div><strong>17%</strong><p>worse on the exam. That\u2019s how students did after practicing math with a plain chatbot. Learn it first.</p></div><div><strong>0</strong><p>people know which majors are \u201csafe.\u201d Pick work you\u2019d enjoy.</p></div></div></section>
 <div class="w links"><a href="{COUNSELORS}">For counselors</a><a href="careers.html#no-degree">Jobs without a four-year degree</a><a href="{METHOD}">How we made this guide</a></div>
 {_fold("neighbor", cant, blocks(link_neighbors(s[cant])))}{_fold("print", "Printable copies", prints)}{_src([["Students who changed majors within three years (US Department of Education)", "https://nces.ed.gov/pubs2018/2018434.pdf"], ["Math practice with a chatbot: a study of high school students", "https://doi.org/10.1073/pnas.2422633122", "A version that gave hints instead of answers mostly avoided the problem."]], "We used AI tools to research and write this guide. Every fact links to where we found it. Free to share: CC BY-NC-SA 4.0.")}
 <script type="application/json" id="major-data">{_json(dict(hook=T))}</script></main>"""
@@ -216,7 +223,7 @@ def _doc(name, title, cls="doc"):
     return f'<section class="{cls}"><h2>{e(title)}</h2>{blocks(top, links=False) if top else ""}' + "".join(f"<h3>{_t(k)}</h3>{blocks(v, links=False)}" for k, v in s.items()) + "</section>"
 
 # These need slightly smaller type to stay on one page. render_majors.js says so if another one gets too long.
-LONG = {"biology", "psychology", "health-care-administration", "criminal-justice-and-criminology", "international-relations", "business-administration", "health-information-and-informatics", "information-technology-and-information-systems", "ethnic-and-gender-studies", "astronomy-and-astrophysics", "anthropology", "biochemistry-and-molecular-biology", "animal-and-veterinary-science", "forestry-wildlife-and-natural-resources", "biomedical-engineering", "philosophy", "health-sciences", "sociology", "social-work", "human-resources", "public-policy-and-administration", "english-literature-and-writing"}
+LONG = {"computer-science", "information-science", "software-engineering", "history", "communication-and-media-studies", "biology", "psychology", "health-care-administration", "criminal-justice-and-criminology", "international-relations", "business-administration", "health-information-and-informatics", "information-technology-and-information-systems", "ethnic-and-gender-studies", "astronomy-and-astrophysics", "anthropology", "biochemistry-and-molecular-biology", "animal-and-veterinary-science", "forestry-wildlife-and-natural-resources", "biomedical-engineering", "philosophy", "health-sciences", "sociology", "social-work", "human-resources", "public-policy-and-administration", "english-literature-and-writing"}
 
 def _major_print(m):
     d = short()[m["slug"]]; t = next(x for x in tiles() if x["g"] == m["slug"]); box = '<span class="box" aria-hidden="true"></span>'
@@ -230,10 +237,10 @@ def _major_print(m):
         game = f'<h3>{_t(d["td"][0])}</h3><ul class="opts">' + "".join(f'<li>{box}{_t(o[0])}</li>' for o in d["td"][1]) + "</ul>"; right = [o for o in d["td"][1] if o[1]]
         ans += " <b>Quick question:</b> " + " ".join(f'{_t(o[0])}{"" if o[0][-1] in ".?!" else "."} {_t(o[2])}' for o in right or d["td"][1])
     a = d["arg"]; hear = "".join(f'<li><b>{_t(h[2])}</b> {_t(h[1])}{f", out {h[4]}, 2027" if h[4] else f", {h[3]} minutes"}</li>' for h in d["hear"])
-    return f"""<section class="major{" tight" if m["slug"] in LONG else ""}">{f'<p class="part">{F[t["f"]]}</p>' if len(t['full']) < 34 else ''}<h2>{e(t['full'])}</h2><p class="take">{_t(t['a'])} <b>{_t(t['b'])}</b></p>
+    return f"""<section class="major{" tight" if m["slug"] in LONG else ""}">{f'<p class="part">{F[t["f"]]}</p>' if len(t['full']) < 34 else ''}<h2>{e(t['full'])}</h2>{"" if m["slug"] in LONG else f'<p>{_t(what()[m["slug"]])}</p>'}<p class="take">{_t(what()[m["slug"]]) + " " if m["slug"] in LONG else ""}{_t(t['a'])} <b>{_t(t['b'])}</b></p>
 <h3>Who does it today? Take a guess.</h3><table class="t"><caption class="sr-only">Who does each task: AI, a person or both</caption><tbody>{rows}</tbody></table>
 {game}<h3>{_t(a[0])}</h3><div class="two">{"".join(f'<div><b>{_t(x[0])}</b>{_t(x[1])}</div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p>
-<div class="try"><h3>{_t(d['tt'])}</h3><p>{_t(d['tp'])}</p><p><b>You might love it if you like:</b> {_t("; ".join([d['fit'][0]] + [x[0].lower() + x[1:] if not re.match(r"[A-Z]{2}|I |English|Legos|Lego", x) else x for x in d['fit'][1:]]))}.</p></div>
+<div class="try"><h3>Try this: {_t(d['tt'])}</h3><p>{_t(d['tp'])}</p><p><b>You might love it if you like:</b> {_t("; ".join([d['fit'][0]] + [x[0].lower() + x[1:] if not re.match(r"[A-Z]{2}|I |English|Legos|Lego", x) else x for x in d['fit'][1:]]))}.</p></div>
 <h3>Where it can lead</h3><table class="c"><thead><tr><th scope="col">Job</th><th scope="col">Typical pay</th><th scope="col">Schooling</th><th scope="col">Jobs by 2035</th></tr></thead><tbody>{"".join(f'<tr><th scope="row">{_t(p[0])}</th><td><b>{f"${p[1]:,}" if p[1] else "No yearly figure"}</b></td><td>{_t(p[2][0])}</td><td>{_t(p[2][1].replace("Jobs ", "").replace(" by 2035", "").capitalize())}{". " + _t(p[2][2]) if p[2][2] else ""}</td></tr>' for p in d['pay'])}</tbody></table>
 {f"<h3>Hear it on our show</h3><ul class='cols'>{hear}</ul>" if hear else ""}<div class="ans"><p><b>Answers.</b> {ans}</p><p class="src">Pay is for a year, and new graduates often start lower. {LEAD_NOTE} <b>Sources and links:</b> pathsofcuriosity.com/{href(m)}</p></div></section>"""
 

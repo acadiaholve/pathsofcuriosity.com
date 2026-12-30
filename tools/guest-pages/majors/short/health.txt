@@ -2,7 +2,7 @@
 b|Measure how you walk|AI can track your joints from ordinary video. A review of 22 studies found it good at walking speed and poor at ankles.
 p|Notice you’re in trouble mid-workout|Exercise physiologists watch people as they move and step in at signs of distress.
 p|Give a cancer survivor exercise advice|When researchers asked ChatGPT, only 1 of 14 answers was reasonably accurate.
-arg|Can an app be your coach?|Sure|It never gets tired, and newer tools may do better.|Hold on|The chatbot study’s authors said it was not an accurate counseling tool.|They all need more testing.
+arg|Can an app be your coach?|Sure|It never gets tired, and newer tools may do better.|Hold on|Researchers who tested ChatGPT’s exercise advice said it was not accurate enough to counsel people.|They all need more testing.
 fit|How bodies move|Physics you can feel|Coaching a friend
 try|Film a squat|Film a friend from the side (ask first). Play it in slow motion. What do the knees, hips and back do?|Name the muscles|0
 pick|You jump. Which muscles push you off the ground?|Biceps=Those bend your arms. Try again.|*Calves and thighs=Yes. Now jump and feel them work.|Abs=They keep you steady. Something else does the pushing.
@@ -14,7 +14,7 @@ p|Take responsibility when care goes wrong|No tool can do that.
 arg|Can a formula be fair?|It can get fairer|Changing what goes into it can help.|It’s messy|The evidence is mixed, and fixing one thing can cost another.|Changing one number changes who gets care.
 fit|Biology|Asking “says who?”|Keeping your options open
 try|Check a health claim|Pick one you saw online this week. Look it up. What did it say, and what does the evidence say?|Search MedlinePlus|0
-pick|“9 out of 10 people felt better!” What should you ask first?|What did it cost?=Useful later. It won’t tell you if it works.|*How many people were tested?=Yes. It could have been just ten people.|Who is the famous person in the ad?=Fame isn’t evidence.
+pick|“9 out of 10 people felt better!” What should you ask first?|What did it cost?=Useful later. It won’t tell you if it works.|*How many people were tested?=Yes. It could have been just ten people.|Who is the famous person in the ad?=Celebrities get paid to say it.
 near|public-health|nursing|biology|health-care-administration
 @public-health
 b|Spot an outbreak early|A review of 67 studies found AI can notice outbreaks sooner. Poor data, bias and privacy are still problems.
@@ -38,10 +38,10 @@ pick|A salesperson says an AI tool is “95% accurate.” What do you ask?|Does 
 say|julia-adler-milstein|I definitely think AI has created a need for what we usually call AI governance, which is the oversight of AI tools.|who studies technology in health care
 near|business-administration|health-information-and-informatics|public-health|human-resources
 @speech-language-and-hearing-sciences
-b|Quiet a noisy restaurant|Some hearing aids use AI to turn down the background.
+a|Quiet a noisy restaurant|Some hearing aids use AI to turn down the background.
 b|Understand unusual speech|Speech recognition did worse with people who have speech disorders. Training it on each person’s own voice helped.
 p|Help someone speak again after a stroke|It takes practice, courage and someone who believes you can.
-arg|Can an app replace a speech therapist?|Not yet|In one survey, 84% of students agreed ChatGPT can’t.|Who knows?|A review of 24 studies found few had compared the two.|Someone still has to run that comparison.
+arg|Can an app replace a speech therapist?|Not yet|In one survey, 84% of students agreed ChatGPT can’t replace one.|Who knows?|A review of 24 studies found few had compared the two.|Someone still has to run that comparison.
 fit|Really listening|Languages|Little kids or older adults
 try|Break the captions|Turn on automatic captions for a quiet voice, then for a noisy one. Count the mistakes in a minute.|How speech develops|0
 pick|Say “pat,” then “bat.” What changes?|Your lips=They do the same thing both times. Look lower.|*Your throat=Yes. Put a hand on it. It buzzes sooner for the b.|Your tongue=It barely moves. Look lower.

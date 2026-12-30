@@ -1,8 +1,8 @@
 @business-administration
 b|Finish a consultant’s to-do list|In one experiment, people with AI worked 25.1% faster. On a harder task, they were 19% less likely to get it right.
 b|Give a shop owner advice|In Kenya, strong businesses may have gained more than 15% from an AI adviser. Struggling ones did nearly 10% worse.
-p|Know when the advice is wrong for you|In that study, what owners chose to follow made the difference.
-arg|Who gets the most out of AI at work?|Beginners|In a customer support study, it was the newest workers.|The best|In the Kenya study, it was the strongest businesses.|Which would you be?
+p|Know when the advice is wrong for you|When shop owners in Kenya got AI advice, which tips they chose to follow made the difference.
+arg|Who gets the most out of AI at work?|Beginners|At one company’s help desk, the newest workers improved the most.|The best|In a study in Kenya, the strongest businesses gained and struggling ones lost.|Which would you be?
 fit|Running things|Working with people|Coming up with plans
 try|Plan a real business|What does your town need? Write one page. Then ask a possible customer what you got wrong.|Free guide|0
 pick|Your lemonade costs $1 to make and you sell it for $1. You sell 100. How much did you make?|$100=That’s what came in. You also spent $100.|*Nothing=Yes. Busy isn’t the same as making money.|A lot of friends=Probably true!
@@ -50,7 +50,7 @@ near|kinesiology-and-exercise-science|business-administration|marketing|hospital
 b|Sort a pile of résumés|AI models in one study favored White-associated names in 85.1% of tests.
 b|Interview someone for a job|In a large experiment, people who talked to an AI voice were 12% more likely to get an offer. People made the final choice.
 p|Settle a fight between a worker and a boss|That’s a conversation only people can have.
-arg|Is AI fairer than people?|Could be|In that experiment, more of the people it interviewed stayed.|Look at the names|The résumé study shows it can copy our worst habits.|It depends on the tool and who checks it.
+arg|Is AI fairer than people?|Could be|In one experiment, more of the people hired after an AI interview stayed in the job.|Look at the names|AI in one study favored White-associated names on résumés.|It depends on the tool and who checks it.
 fit|People|Fairness|Keeping a secret
 try|Write five questions|For a job you know, like lifeguard. Would each one be fair to everyone who applies?|Your rights at work|0
 pick|Which question is the fair one to ask?|“Do you plan to have kids?”=It has nothing to do with the job, and it can break the law.|*“Tell me about a time you fixed a problem.”=Yes. Everyone can answer it, and it’s about the work.|“What’s that accent?”=No. Ask about the job.
@@ -65,7 +65,7 @@ try|Plan a visitor’s day|Ask a chatbot to plan one in your town. You know the 
 pick|A guest’s room isn’t ready and they’re tired. What do you say first?|“It’s not my fault.”=True, maybe. It won’t help.|“Check-in is at 4.”=They know.|*“I’m sorry. Let me take your bags.”=Yes. Then find them a cold drink.
 near|business-administration|food-science|sport-management|world-languages
 @supply-chain-and-logistics
-b|Guess how many people will want one|A review covered 119 studies of AI that predicts demand.
+b|Guess how many coats a store will sell|AI can help. One review covered 119 studies of tools that predict what people will buy.
 b|Move boxes around a warehouse|One US study linked robots to 40% fewer severe injuries and 77% more minor ones.
 p|Call the supplier when a truck breaks down|Logisticians fix problems by knowing people.
 arg|Can AI see the next crisis coming?|Some of it|It learns from what happened before.|Not that one|If it has never happened, it’s hard to predict.|So have a backup plan.
