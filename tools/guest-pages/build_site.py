@@ -277,7 +277,7 @@ PLATFORMS = [("Spotify", "spotify"), ("Apple Podcasts", "apple"), ("YouTube", "y
 
 def soon_btn(name, ep, cls):
     # A platform without a link yet: says so in words and is not a link. Same on every page.
-    rel = ep.get("release")
+    rel = None if ep.get("expected") else ep.get("release")
     when = f"{datetime.date.fromisoformat(rel):%b} {int(rel[8:])}" if rel else "Coming soon"
     data = f' data-release="{rel}"' if rel else ""
     return f'<span class="{cls} soon"{data}>{name} \u00b7&nbsp;<span class="when">{when}</span></span>'
@@ -453,7 +453,10 @@ def ep_card(ep, g, up, show_series=False):
         name += f'<a class="fn" href="{note}" aria-label="Family member, see note">*</a>'
 
     label = f"Q{ep['q']} \u00b7 Episode {ep['ep']}" if show_series else f"Episode {ep['ep']}"
-    if ep.get("release") and not ep["listen"]: label += f" \u00b7 Out {out_date(ep)}"
+    if ep.get("release") and not ep["listen"]:
+        # A date that could still move goes without the episode number, which could move with it
+        if ep.get("expected"): label = f"Q{ep['q']} \u00b7 Expected {out_date(ep)}" if show_series else f"Expected {out_date(ep)}"
+        else: label += f" \u00b7 Out {out_date(ep)}"
     more = f'<a class="more" href="{guest_href(g, up)}">Guest page{" and Path Finder" if g["has_pf"] else ""}</a>' if g else ""
     for r in transcripts.recaps([ep], SERIES) if not g and ep.get("key") is None else []:
         more = f'<a class="more" href="{transcripts.href(r, up)}">Read the transcript<span class="sr-only"> of the {e(SERIES[r["q"]]["title"])} recap</span></a>'
@@ -582,6 +585,7 @@ def next_series_page(nxt):
 </div></div>
 <section aria-labelledby="eps"><div class="wrap">
   <h2 id="eps">Episodes</h2>
+  <p>More guests are on the way. Expected dates may change.</p>
   <ul class="grid">{cards}</ul>
 </div></section>
 </main>''', footer(up)])
