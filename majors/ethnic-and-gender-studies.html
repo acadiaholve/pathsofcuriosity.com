@@ -23,10 +23,11 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png"/>
 <script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <link rel="stylesheet" href="../fonts/fonts.css"/>
-<link rel="stylesheet" href="../css/pages.css?v=166a44ea67"/>
+<link rel="stylesheet" href="../css/pages.css?v=8b3ba7b2f8"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
 .nav-links{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}
-@media (max-width:1100px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
+@media (max-width:1180px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
+<link rel="stylesheet" href="../css/explore.css?v=bf93988654"/>
 <link rel="stylesheet" href="../css/majors.css?v=a39dedabd2"/>
 </head>
 <body data-page="Major Ethnic and gender studies">
@@ -36,7 +37,7 @@
   <button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>
   <a href="../topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="nav-links"><li><a href="../episodes.html">Episodes</a></li><li><a href="../start-here.html" aria-current="page">Students</a></li><li><a href="../teach-this.html">Teachers</a></li><li><a href="../counselors.html">Counselors</a></li><li><a href="../families.html">Families</a></li><li><a href="../about.html">About</a></li><li><a href="../index.html#contact" class="nav-cta">Contact</a></li></ul>
+  <ul class="nav-links" id="nav-links"><li><a href="../episodes.html">Episodes</a></li><li><details class="xp"><summary>Explore</summary><div class="xp-panel"><div class="xp-g"><p class="xp-h" id="xp-1">Find your path</p><ul aria-labelledby="xp-1"><li><a class="xp-a" href="../career-quiz.html"><b>Career quiz</b> <span>Seven questions, then jobs to look up</span></a></li><li><a class="xp-a" href="../majors.html"><b>100 college majors</b> <span>How AI is changing each one</span></a></li><li><a class="xp-a" href="../majors/compare.html"><b>Compare two majors</b> <span>See them side by side</span></a></li><li><a class="xp-a" href="../careers.html"><b>Career library</b> <span>What jobs pay, and ways in</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-2">Hear from our guests</p><ul aria-labelledby="xp-2"><li><a class="xp-a" href="../bookshelf.html"><b>Guest Bookshelf</b> <span>Books they wrote and recommend</span></a></li><li><a class="xp-a" href="../topic-finder.html#questions"><b>Big questions</b> <span>Can AI be fair? See what they said</span></a></li><li><a class="xp-a" href="../clip-guide.html"><b>Short clips</b> <span>A few minutes from each interview</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-3">Try something</p><ul aria-labelledby="xp-3"><li><a class="xp-a" href="../games.html"><b>Games</b> <span>Do a small part of a real job</span></a></li><li><a class="xp-a" href="../email-someone.html"><b>Email someone</b> <span>Write to a person whose job you like</span></a></li><li><a class="xp-a" href="../index.html#resources"><b>Free resources</b> <span>Maps, quizzes and guides to print</span></a></li></ul></div></div></details></li><li><a href="../start-here.html" aria-current="page">Students</a></li><li><a href="../teach-this.html">Teachers</a></li><li><a href="../counselors.html">Counselors</a></li><li><a href="../families.html">Families</a></li><li><a href="../about.html">About</a></li><li><a href="../index.html#contact" class="nav-cta">Contact</a></li></ul>
 </nav></header>
 <main id="main"><div class="mj" style="--c:var(--humanities)">
 <div class="mh"><div class="w"><div class="t"><a href="../majors.html#group-humanities">Languages and ideas</a><h1>Ethnic and gender studies</h1><p class="wh">You study the history and culture of racial and ethnic groups, women and gender, and who has power.</p><p>AI learns from what people have written. <b>That includes their prejudice.</b></p></div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 21-.578-1.734A26.6 26.6 0 0 0 7 14a26.6 26.6 0 0 0-2.422 5.266L4 21"/><path d="M17 8v6"/><path d="M2 13s2.415-5 5-5 5 5 5 5 2.415-5 5-5 5 5 5 5"/><path d="m20 21-.578-1.734A26.6 26.6 0 0 0 17 14a26.6 26.6 0 0 0-2.422 5.266L14 21"/><path d="M7 8v6"/><circle cx="17" cy="4" r="1" fill="currentColor"/><circle cx="7" cy="4" r="1" fill="currentColor"/></svg></span></div></div>
@@ -59,6 +60,7 @@
 <script src="../js/site.js?v=48c273f7e8"></script>
 <script src="../js/pages.js?v=53e418ed8e"></script>
 <script src="../js/light-view.js?v=5f2177f573"></script>
+<script src="../js/explore.js?v=1e447e5f4f"></script>
 <script src="../js/majors.js?v=969604c1a2"></script>
 </body>
 </html>
