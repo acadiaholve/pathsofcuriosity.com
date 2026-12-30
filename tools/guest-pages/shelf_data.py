@@ -8,6 +8,7 @@ Here, per guest and full title:
   look    "book" (default), "podcast", "read" (article, blog, website, newsletter) or "video"
   why     why the guest picked it. Words inside quotation marks must be word for word from the
           transcript. If the guest gave no reason, leave it out.
+  meta    the small line under the title, if the guest page's line would repeat the reason. "" hides it
   hard    True shows "For a challenge"
 Every item in the guest files needs an entry here; the build stops if one is missing.
 """
@@ -97,7 +98,7 @@ SHELF = {
       "why": "\u201cHis stuff always reads like a thriller, even though it\u2019s nonfiction.\u201d"},
  },
  "aaron-klein": {
-  "Peter Conti-Brown\u2019s Substack": {"short": "Peter Conti-Brown\u2019s Substack", "by": "", "look": "read",
+  "Peter Conti-Brown\u2019s Substack": {"short": "Peter Conti-Brown\u2019s Substack", "by": "", "look": "read", "meta": "",
       "why": "\u201cHe\u2019s a Wharton professor who writes on financial regulation.\u201d"},
   "Banking with Interest": {"short": "Banking with Interest", "by": "Blackwell", "look": "podcast",
       "why": "\u201cThat podcast and that Substack are where I would start.\u201d"},

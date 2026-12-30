@@ -47,7 +47,7 @@ def items_for(g, link_for):
             if "q" in b:
                 verb = "Find it at a library"
             out.append({"own": own, "title": b["title"], "short": extra["short"], "by": extra.get("by", ""), "look": look, "art": extra.get("art"),
-                        "kind": b.get("kind", "Book"), "meta": b["meta"], "why": extra.get("why") or b.get("about", ""),
+                        "kind": b.get("kind", "Book"), "meta": extra.get("meta", b["meta"]), "why": extra.get("why") or b.get("about", ""),
                         "hard": extra.get("hard"), "pub": pub_link(b) if own else "", "href": link_for(b), "verb": b.get("link", verb)})
     return out
 
@@ -78,8 +78,9 @@ def thing(it, gid, n, k):
 def entry(it, gid, n):
     hard = '<span class="hard">For a challenge</span>' if it["hard"] else ""
     why = f'<p class="why">{e(it["why"])}</p>' if it["why"] else ""
+    meta = f'<p class="meta">{e(it["meta"])}</p>' if it["meta"] else ""
     return (f'<li id="{gid}-{n}" data-format="{it["look"]}"><p class="kind">{fmt_icon(it["look"])}{e(it["kind"])}{hard}</p>'
-            f'<h4>{e(it["short"])}</h4><p class="meta">{e(it["meta"])}</p>{why}'
+            f'<h4>{e(it["short"])}</h4>{meta}{why}'
             f'<a href="{e(it["href"])}">{e(it["verb"])}<span class="sr-only">: {e(it["short"])}</span></a>{it["pub"]}</li>')
 
 def group(g, items, color, guest_href):
