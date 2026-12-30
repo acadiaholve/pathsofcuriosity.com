@@ -52,6 +52,7 @@ def body(series, eps, gs, guest_href):
   <h3 class="know">Clips that work well</h3>
   <div class="ways">{picks}</div>
   <p class="fine">The clip titles are ours, not quotes. Find one for every guest in the <a href="clip-guide.html">clip guide</a>.</p>
+  <p class="alt-plan"><strong>College students?</strong> Run the <a href="undecided.html">30-minute workshop for undecided students</a>.</p>
   <p class="alt-plan"><strong>Did it help?</strong> Ask the same question at the start and the end: \u201cName a job you\u2019d like to know more about, and say why.\u201d Compare the two answers.</p>
   <p class="alt-plan"><strong>About the quiz:</strong> it starts a conversation, but it isn\u2019t a tested career assessment. For one, try the U.S. Department of Labor\u2019s free <a href="https://www.mynextmove.org/explore/ip">O*NET Interest Profiler</a>.</p>
 </div></section>
