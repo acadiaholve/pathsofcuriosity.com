@@ -1,6 +1,6 @@
 @mechanical-engineering
 b|Hear a machine wearing out|Sensors and AI can warn you. Cost and messy data still get in the way.
-b|Design a part that won’t break|Researchers run AI’s designs through simulations, because one that reads well may not work.
+b|Design a part that won’t break|Researchers run AI’s designs through simulations, because a design can sound right and still break.
 p|Sign off that it’s safe|A person does that when a failure could hurt someone.
 arg|Can AI design a machine on its own?|Someday?|Researchers are building tests to find out.|Not proven|Nobody has shown that it can be trusted to.|Would you ride in it?
 fit|Taking things apart|Physics|Making it move
@@ -37,7 +37,7 @@ try|Build a computer|This free game starts with one switch and ends with a worki
 bits|Computers count with switches. Flip them to make
 near|computer-science|electrical-engineering|robotics-and-mechatronics|cybersecurity
 @biomedical-engineering
-b|Turn thoughts of speech into words|A brain implant helped a man with paralysis write about 56 words a minute.
+a|Turn thoughts of speech into words|A brain implant helped a man with paralysis write about 56 words a minute.
 p|Make sure a device is safe|Of 903 cleared AI devices, those with no public patient studies were more likely to be recalled.
 p|Ask the nurse if anyone will use it|Nurses and patients know what really gets used.
 arg|How much proof should a new device need?|More|Less testing means more risk.|Less|More testing means people wait.|Experts disagree on the balance.
@@ -66,7 +66,7 @@ pick|Why do pilots read a checklist they already know by heart?|They forgot=They
 near|aerospace-engineering|physics|hospitality-and-tourism|atmospheric-science-and-meteorology
 @aerospace-engineering
 b|Plan a drive on Mars|In December 2025, NASA’s Perseverance rover made its first drives on a route planned by AI.
-b|Work out what ice does to a tail|An AI shortcut did it with thousands of times less computing. It’s good enough for early designs.
+b|Work out what ice does to an airplane’s tail|An AI shortcut did it with thousands of times less computing. It’s good enough for early designs.
 p|Say “don’t launch”|Someone decides when a risk is too big.
 arg|How do you prove AI is safe enough to fly?|Test it|Engineers stress every part.|The usual way won’t do|The FAA says its normal proofs are hard to apply to AI.|New rules are on the way.
 fit|Space|Math|Testing until it breaks
@@ -94,7 +94,7 @@ say|christopher-longhurst|I think systems thinking, systems design, or systems e
 near|supply-chain-and-logistics|mechanical-engineering|business-administration|health-care-administration
 @architecture-and-landscape-architecture
 b|Come up with early ideas|In one study, some AI tools helped new designers with ideas. Others helped them rethink the problem.
-b|Draw a building from 1850|Teachers tried it. The pictures have to be checked for accuracy.
+b|Draw a building from 1850|Teachers tried AI for this. The pictures have to be checked for accuracy.
 p|Make sure it won’t hurt anyone|That’s why architects need a license.
 arg|What happens to beginners’ drawing jobs?|They shrink|AI can make a picture fast.|They change|Somebody has to check it and make it buildable.|So learn what makes a building work.
 fit|Drawing|Buildings and parks|How a room makes you feel
@@ -120,10 +120,10 @@ try|Walk one block|Mark every spot that would be hard for a wheelchair, a child 
 pick|A road is always jammed. You add a lane. What often happens?|No more traffic=For a while.|*It fills up again=Yes. More road invites more driving.|People slow down=Not for long.
 near|geography-and-mapping|architecture-and-landscape-architecture|civil-engineering|public-policy-and-administration
 @materials-science-and-engineering
-b|Dream up 2.2 million new crystals|Google’s AI predicted that many. Scientists had already made 736 of them.
+a|Dream up 2.2 million new crystals|Google’s AI predicted that many. Scientists had already made 736 of them.
 b|Choose what to put in a battery|Teams use AI to pick which ingredients to test.
 p|Notice when a crystal is nonsense|Two chemists who checked the list found little that was new, believable and useful.
-arg|Was the giant list a breakthrough?|Yes|Nobody had a list like that before.|Not really|You still have to make the stuff.|The people who make materials need to be involved.
+arg|AI listed 2.2 million new materials. Breakthrough?|Yes|Nobody had a list like that before.|Not really|You still have to make the stuff.|The people who make materials need to be involved.
 fit|What things are made of|Chemistry|Breaking stuff on purpose
 try|Kill a paper clip|Bend one back and forth until it breaks. Count. Now bend another only half as far. How much longer does it last?|Build a molecule|0
 pick|A diamond and pencil lead are made of the same thing. What?|Lead=There’s no lead in a pencil.|*Carbon=Yes. The atoms are just stacked differently.|Glass=Glass is mostly sand.

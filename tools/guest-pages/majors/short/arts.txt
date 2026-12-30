@@ -1,8 +1,8 @@
 @communication-and-media-studies
-b|Choose what’s in your feed|Researchers used AI to move angry political posts up or down. Feelings shifted by about two points out of 100.
+a|Choose what’s in your feed|Researchers used AI to move angry political posts up or down. Feelings shifted by about two points out of 100.
 b|Tell you the news|In August 2026, 15% of US adults got news from chatbots at least sometimes. A year before, it was 9%.
 p|Notice nobody is laughing|Good communicators read the room.
-arg|Do feeds make people hate each other?|They play a part|That experiment changed how people felt.|Not all of it|How big a part is still debated.|Check how you feel after ten minutes.
+arg|Do feeds make people hate each other?|They play a part|When researchers changed what people saw, it changed how they felt.|Not all of it|How big a part is still debated.|Check how you feel after ten minutes.
 fit|Talking|Media|Reading the room
 try|Spot the troll|Take the quiz. Then watch your own feed for a day. What made you angry? What does the app want you to do?|Take the quiz|0
 pick|A post makes you furious. What’s the smartest first move?|Share it=That’s what it was made for.|Write a comment=The app loves that too.|*Check who posted it=Yes. Anger is how a lot of false stories travel.
@@ -35,7 +35,7 @@ try|Enemies, then friends|Read one Shakespeare scene twice with a friend. First 
 stress|Tap the word you want to lean on.
 near|film-and-video-production|music|english-literature-and-writing|fashion-design
 @film-and-video-production
-b|Make a clip from one sentence|AI can. In a large test, it still had trouble with the laws of physics.
+a|Make a clip from one sentence|AI can. In a large test, it still had trouble with the laws of physics.
 p|Win an acting Oscar|For the 2027 awards, only roles performed by humans count.
 p|Choose the shot that makes people cry|Editors put moments in an order that makes you feel something.
 arg|Will AI help small filmmakers?|Yes|It makes some shots cheaper.|At a cost|That work used to pay someone.|Both can be true.
@@ -66,13 +66,13 @@ near|studio-art|marketing|animation|human-computer-interaction
 b|Show a client an idea|In one company’s survey, 69% of designers had used AI to picture ideas. (It sells design software.)
 b|Make the final plan|Most students in one study welcomed AI early on, and less so near the end.
 p|Make a room work for a toddler and a grandparent|No picture can guess what they need.
-arg|Will every room start to look the same?|I’m worried|More than half of designers in that survey were.|Not mine|You still have to listen to the people who live there.|What does your room say about you?
+arg|Will every room start to look the same?|I’m worried|So were more than half of the designers in one survey.|Not mine|You still have to listen to the people who live there.|What does your room say about you?
 fit|Color and texture|Rearranging your room|Helping people feel at home
 try|Move the furniture|Draw a room on graph paper and cut out paper furniture. Could someone in a wheelchair turn around? They need five feet.
 pick|A small room feels cramped. What’s the cheapest fix?|A bigger couch=Oh no.|*A mirror by the window=Yes. It bounces the light around and fools your eye.|Knock down a wall=Is it holding up the roof?
 near|architecture-and-landscape-architecture|studio-art|graphic-design|fashion-design
 @animation
-b|Make a short scene from a sentence|AI video can. In tests, it had trouble with how real things move.
+a|Make a short scene from a sentence|AI video can. In tests, it had trouble with how real things move.
 p|Make you love a lamp|A pause or a blink tells you what a character is thinking.
 b|Copy an artist’s style|People learn by copying. AI can do it too, even if the artist never agreed.
 arg|Will there be fewer beginner jobs?|Animators worry|Their union set up a group to push for protection.|No numbers yet|Nobody has solid ones.|Would you miss the human touch?

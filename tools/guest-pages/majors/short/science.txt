@@ -2,7 +2,7 @@
 b|Work out the shape of a protein|AlphaFold can predict it, and its makers shared the 2024 Nobel Prize in Chemistry.
 b|Sort a million wildlife photos|Researchers trained AI on 1.3 million camera photos to tell 24 kinds of mammals apart.
 p|Wonder about something new|AI finds patterns in data people already have. Someone still has to ask the question.
-arg|Does AlphaFold understand proteins?|It’s amazing|It changed how scientists work.|It may just remember|A 2024 study found it caught only one of seven shape-shifting proteins it hadn’t trained on.|Scientists are still arguing.
+arg|Does AI understand proteins?|It’s amazing|An AI called AlphaFold changed how scientists work.|It may just remember|A 2024 study found AlphaFold caught only one of seven shape-shifting proteins it hadn’t trained on.|Scientists are still arguing.
 fit|Being outside|Asking why|Trying again when it fails
 try|One square of ground|Mark off a patch the size of a pizza box. List everything alive in it for 15 minutes. Come back in a week.|Read about ecology|0
 order|Who eats whom? Start with the plant and tap your way up.|Right. That’s a food chain. Take out the frogs and see what happens to the snakes.|Grass|Grasshopper|Frog|Snake|Hawk
@@ -63,7 +63,7 @@ pick|Corn prices just doubled. Who’s unhappy?|Corn farmers=They’re doing fin
 say|jathan-sadowski|They’re computers on wheels.|who studies technology and power, on modern tractors
 near|business-administration|plant-and-soil-sciences|supply-chain-and-logistics|economics
 @geology-and-earth-science
-b|Hear earthquakes nobody felt|On Vancouver Island, AI found nearly 3,000 small quakes in 16 days. An older list showed one event.
+a|Hear earthquakes nobody felt|On Vancouver Island, AI found nearly 3,000 small quakes in 16 days. An older list showed one event.
 b|Choose where to look for minerals|In a Canadian study, AI cut the search area by 87% on average for one type of deposit.
 p|Explain a hazard map to a town|Someone has to say what it means and what it leaves out.
 arg|Can AI predict the next big earthquake?|It can find quakes|Even tiny ones, after they happen.|That’s different|Finding small ones afterward isn’t predicting big ones.|So don’t throw out your emergency kit.

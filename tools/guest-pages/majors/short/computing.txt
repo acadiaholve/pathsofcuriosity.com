@@ -2,7 +2,7 @@
 b|Answer a help desk question|One company gave 5,172 support agents an AI helper. They solved 15% more problems an hour on average.
 b|Sort through security alerts|AI can do it. A review found big gaps in testing these tools in real workplaces.
 p|Calm someone locked out before a deadline|That takes patience, and a person.
-arg|Will there be fewer support jobs?|Maybe|If AI takes the easy questions, how do beginners learn?|Maybe not|In that one company, newer workers improved the most.|It could go either way.
+arg|Will there be fewer support jobs?|Maybe|AI can take the easy questions.|Maybe not|When one company gave its help desk an AI helper, newer workers improved the most.|It could go either way.
 fit|Fixing things|Being the one people call|Computers
 try|Map your network|Draw every device on your home Wi-Fi (ask first). Which could you turn off without anyone noticing?|Safety tips|0
 pick|The Wi-Fi is down for everyone in the house. What do you check first?|Your phone=If it’s down for everyone, your phone isn’t the problem.|*The router=Yes. Look at the thing everyone shares.|The weather=Rarely. Start closer to home.
@@ -10,7 +10,7 @@ near|cybersecurity|computer-science|business-administration|health-information-a
 @mathematics
 a|Win gold at a math contest|In 2025, Google’s AI solved five of six problems at the International Mathematical Olympiad.
 b|Crack an open problem|A chatbot paired with a strict checker found better answers to a well-known one.
-p|Decide which questions matter|And explain the answer so someone else gets it.
+p|Decide which questions matter|Someone has to choose the problem, then explain the answer so others get it.
 arg|Is AI really reasoning?|Looks like it|Newer systems keep getting better.|Maybe it’s a shortcut|One 2025 study found right answers often came from patterns instead of sound proofs.|People still argue about it.
 fit|Puzzles|Patterns|Proving you’re right
 try|Prove it|Two odd numbers always add up to an even one. Show why with a drawing. Then ask a chatbot. Did it skip a step?
@@ -46,7 +46,7 @@ pick|Two websites disagree. What should you do first?|Pick the nicer-looking one
 near|history|data-science-and-analytics|human-computer-interaction|communication-and-media-studies
 @physics
 a|Decide in 50 billionths of a second|Particle smashers make too much data to keep. One team’s AI flags the odd events that fast.
-b|Do physics homework|In a small study, students using ChatGPT wrongly believed nearly half of its answers were correct.
+b|Do physics homework|In a small study, students used ChatGPT. Nearly half the time, they believed an answer that was wrong.
 p|Build the experiment|Someone still has to turn the screws.
 arg|AI finds a pattern nobody understands. Is that physics?|Yes|It works, so use it.|No|If no one knows why, are we done?|Physicists are arguing about this one.
 fit|Asking why, a lot|Math|Taking things apart
@@ -67,7 +67,7 @@ near|mathematics|data-science-and-analytics|actuarial-science|public-health
 b|Clean up messy data|Teams tested 26 AI models on data work. They found real strengths and clear weaknesses.
 b|Explain a chart|Chatbots sometimes give wrong explanations, and the answer can change.
 p|Ask who is missing|The data can’t tell you who was never counted.
-arg|Will AI do the whole job?|Maybe|It can do many of the steps.|Not the first one|Somebody has to know what the city or company needs.|Doing one step well isn’t the whole job.
+arg|Will AI do the whole job?|Maybe|It can do many of the steps.|Not the first step|Somebody has to know what the city or company needs.|Doing one step well isn’t the whole job.
 fit|Patterns|Drawing charts|Being a bit nosy
 try|Lie with a chart|Track your sleep for a week. Draw one fair chart and one that misleads. What did you change?|See great charts|0
 axis|Same numbers, different chart. Drag where the chart starts.
@@ -101,7 +101,7 @@ try|Insure a water bottle|How often do they get lost at your school? What do the
 pick|100 students each risk losing a $20 bottle. About 10 will. What’s the least you can charge each and break even?|$20=You’d make a fortune. Nobody would buy it.|*$2=Yes. 10 bottles × $20 = $200, split 100 ways.|20 cents=You’d run out of money fast.
 near|mathematics|finance|statistics|economics
 @astronomy-and-astrophysics
-b|Sort millions of alerts from the sky|The Rubin Observatory in Chile expects to send up to seven million a night. Software, including AI, will sort them.
+a|Sort millions of alerts from the sky|The Rubin Observatory in Chile expects to send up to seven million a night. Software, including AI, will sort them.
 b|Spot galaxies that crashed|AI found 96% of them in one test. An older method found 76%.
 p|Choose where to point the telescope|That starts with somebody wondering.
 arg|Can AI find something truly new?|Maybe|It never gets tired of looking.|It has blind spots|It learns from what we already know.|Researchers are studying what it might miss.

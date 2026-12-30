@@ -2,7 +2,7 @@
 b|Help someone with depression|In a trial, symptoms fell by about half with a chatbot called Therabot. Nobody compared it with a human therapist.
 b|Predict what people will choose|A model trained on more than 10 million choices can do it. Experts argue about what it really learned.
 p|Wait until someone is ready to talk|People open up at their own speed.
-arg|Can a chatbot be your therapist?|It has promise|That trial had good results.|Not alone|Its first author said no AI is ready to work on its own in mental health.|The APA says it shouldn’t replace a professional.
+arg|Can a chatbot be your therapist?|It has promise|In a trial, people with depression felt better with one.|Not alone|The scientist who led that trial said no AI is ready to work on its own in mental health.|The APA says it shouldn’t replace a professional.
 fit|Why people do what they do|Listening|Testing ideas fairly
 try|Watch and count|Pick a busy spot and one small habit, like holding the door. Guess first, then count for 20 minutes. No names, no photos.|How scientists do it|0
 pick|People who eat breakfast get better grades. So does breakfast raise grades?|Yes=Maybe. Or something else causes both.|*We can’t tell yet=Yes. Sleep, money or family could be behind both.|No=We don’t know that either.
@@ -11,12 +11,12 @@ near|cognitive-science|social-work|sociology|neuroscience
 pay|1|2|3|4
 @criminal-justice-and-criminology
 b|Match a face to a photo|It can be wrong. Detroit police wrongly arrested Robert Williams in 2020 after a bad match.
-b|Write the police report|AI can draft it from body-camera sound. A trial with 85 officers found no time saved.
+b|Write the police report|AI can draft it from body-camera sound. In a trial with 85 officers, it saved no time.
 p|Keep a scared person calm|Officers respond in person, and give first aid.
-arg|Should police use face matching?|Yes|Supporters say it helps solve crimes.|No|Critics say the mistakes fall hardest on people of color.|In Detroit, a match alone is no longer enough to arrest someone.
+arg|Should police use face matching?|Yes|Supporters say it helps solve crimes.|No|Critics say the mistakes fall hardest on people of color.|In Detroit, a match alone can’t lead to an arrest now.
 fit|Fairness|Staying calm|Asking what really happened
-try|Go to court|Many hearings are open to anyone. Who speaks? Who decides? Where could a computer’s mistake change a life?
-pick|Three people saw the same bike thief. They describe three different jackets. Who’s lying?|The first one=Maybe nobody.|*Maybe nobody=Yes. Memory makes mistakes. That’s why evidence matters.|All of them=Probably none of them.
+try|Go to court|Many hearings are open to anyone. Who speaks? Who decides? Could a computer’s mistake change a life?
+pick|Three people saw a bike thief. Each describes a different jacket. Who’s lying?|The first one=Maybe nobody.|*Maybe nobody=Yes. Memory makes mistakes.|All of them=Probably none of them.
 say|nathan-wessler|no matter what, this technology is sometimes going to get it wrong, for various reasons.|privacy lawyer at the ACLU, on face matching
 near|forensic-science|legal-studies|sociology|psychology
 pay|1|2|3|5
@@ -33,7 +33,7 @@ near|public-policy-and-administration|international-relations|legal-studies|hist
 b|Do some of the work young people get hired for|A US study found jobs for some young workers 19% below where they would have been. One in Denmark found almost no effect.
 p|Prove what caused it|People in jobs open to AI take longer to find work now. That could have other causes, like remote work.
 p|Decide if the trade is worth it|Numbers show the trade-off. People choose.
-arg|How much will AI grow the economy?|A lot|Others expect far more than a little.|A little|One Nobel Prize winner’s estimate is under 1% over ten years.|They can’t both be right.
+arg|How much will AI grow the economy?|A little|One Nobel Prize winner’s estimate is under 1% over ten years.|A lot|Other economists expect far more.|They can’t both be right.
 fit|Why people choose what they choose|Math|Big arguments
 try|Cheat or cooperate?|Play this free half-hour game. Then find the same thing going on at your school.|Evolution of Trust|0
 trust|You and a machine each choose at the same time. Both share: 2 points each. One steals: 3 for the thief, 0 for the other. Both steal: 0. Play five rounds.
@@ -53,7 +53,7 @@ near|anthropology|social-work|psychology|ethnic-and-gender-studies
 b|Write up a home visit|Some UK social workers use AI. It helped with paperwork, but false statements could end up in people’s records.
 b|Help decide which reports to look into|A Pennsylvania county uses a computer score. One study found it narrowed gaps between Black and white children.
 p|Stand up for someone in a crisis|You have to be there.
-arg|Should a score help decide about a family?|It can help|The numbers in that study looked good.|It’s a family|Many people object, whatever the numbers say.|What would you want if it were yours?
+arg|Should a score help decide about a family?|It can help|In one study, a county’s score narrowed gaps between Black and white children.|It’s a family|Many people object, whatever the numbers say.|What would you want if it were yours?
 fit|Helping people|Listening|Standing up for someone
 try|Make a help list|A food bank, a shelter, a free clinic, a crisis line. Check every number. Ask your counselor if they’d like to post it.
 pick|A friend tells you something hard. What helps most?|“At least it’s not worse.”=You mean well. It can feel like you’re not listening.|*“That sounds really hard. I’m here.”=Yes. If they might be in danger, get an adult you trust.|“Here’s what I’d do.”=Later, maybe. Listen first.

@@ -39,7 +39,7 @@ say|jathan-sadowski|I think the single most important skill is critical reasonin
 near|legal-studies|cognitive-science|religious-studies|mathematics
 @religious-studies
 b|Give a sermon|Some temples let robots try. Listeners found them less believable than human preachers.
-b|Find a passage in seconds|AI can. Many believers say guidance has to come from a person.
+a|Find a passage in seconds|AI can. Many believers say guidance has to come from a person.
 p|Be there at a wedding or a funeral|Clergy lead people through the biggest days of their lives.
 arg|Should you ask AI about faith?|To look things up|It can find a passage fast.|Not for guidance|Many people want that from someone who knows them.|In 2025 the Vatican wrote a long note about AI.
 fit|What people believe|Big questions|Listening with respect
