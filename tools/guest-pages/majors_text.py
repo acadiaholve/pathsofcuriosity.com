@@ -6,6 +6,7 @@ Each major starts with @its-name. Then, one per line:
   fit|           three things a student might like
   try|           title|what to do|link words|which link in "Try this for free" in majors/*.md (from 0)
   pick|, order|, num| or the name of a game in js/majors.js, then its question and answers
+  play|          a hands-on game that replaces the pick question on the website. Paper keeps the question
   say|           guest page name|quote, word for word|who they are
   near|          four majors to try next
   pay|           which rows of the careers table to show (the first four if left out)
@@ -188,9 +189,10 @@ def load(majors):
                     if len(x) > 2: a, u = LK.findall(sec["Try this for free"])[int(x[3])]; m["link"] = [x[2], u]; more = [[cap(a), u]]
                     else: more = []
                 elif k == "pick": m["toy"] = "pick"; m["td"] = [x[0], [[o.lstrip("*").split("=", 1)[0], int(o[0] == "*"), o.split("=", 1)[1]] for o in x[1:]]]
+                elif k == "play": m["play"] = x
                 else: m["toy"] = k; m["td"] = x
             if len(m["q"]) != 3 or not all(k in m for k in ("arg", "fit", "near", "tt", "toy")) or len(m["near"]) != 4: sys.exit(f"majors: something is missing for {g} in {f.name}")
-            m["pay"], ps = pay(sec, p); s = sources(sec); m["src"] = s + [x for x in more if x[1] not in [y[1] for y in s]] + ps
+            m["pay"], ps = pay(sec, p); s = sources(sec) + EXTRA.get(g, []); m["src"] = s + [x for x in more if x[1] not in [y[1] for y in s]] + ps
             # The same order every time, but not always the person last
             z = random.Random(g); z.shuffle(m["q"])
             if m["toy"] == "pick" and any(o[1] for o in m["td"][1]): z.shuffle(m["td"][1])
@@ -206,4 +208,7 @@ def load(majors):
     if set(majors) - set(M): bad.append(f"no short words for {set(majors) - set(M)}")
     if bad: sys.exit("majors: " + "\n        ".join(bad))
     return M
+# Sources for facts in the hands-on games
+EXTRA = {"bioinformatics": [["Letters in human DNA: about 3 billion pairs", "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"]],
+         "psychology": [["Remembering a word that was never on the list", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2789473"]]}
 OK = {"architecture-and-landscape-architecture": {"1850"}}  # part of a made-up task, not a fact

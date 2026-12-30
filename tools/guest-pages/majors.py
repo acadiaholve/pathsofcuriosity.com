@@ -142,6 +142,26 @@ def what():
     if set(W) != {m["slug"] for m in all_majors()}: sys.exit(f"majors: check what.txt: {set(W) ^ {m['slug'] for m in all_majors()}}")
     return W
 
+def _play(d): return d["play"] if "play" in d else None
+
+# Majors many students haven't heard of, for the last step of the three-major challenge
+RARE = "actuarial-science linguistics cognitive-science human-computer-interaction bioinformatics information-science materials-science-and-engineering industrial-engineering supply-chain-and-logistics geography-and-mapping robotics-and-mechatronics medical-laboratory-science health-information-and-informatics respiratory-care pharmaceutical-sciences speech-language-and-hearing-sciences plant-and-soil-sciences agribusiness food-science urban-planning atmospheric-science-and-meteorology human-development-and-family-studies public-policy-and-administration kinesiology-and-exercise-science anthropology".split()
+WORDS, COMPARE, CHALLENGE, CARD = "majors/words.json", "majors/compare.html", "majors/challenge.html", PDF + "Three_Major_Challenge_low-ink.pdf"
+def words_json():
+    """majors/words.json: what the search box, the compare page and the challenge use. Other parts of the site can read it too.
+    "words" are the other names and interests people type, from majors/search.txt."""
+    W = {}
+    for l in (HERE / "search.txt").read_text(encoding="utf-8").strip().split("\n"):
+        g, w = l.split("|"); W[g] = [x.strip() for x in w.split(",")]
+    slugs = {t["g"] for t in tiles()}
+    if set(W) != slugs or set(RARE) - slugs: sys.exit(f"majors: check search.txt and RARE: {set(W) ^ slugs or set(RARE) - slugs}")
+    out = []
+    for t in tiles():
+        d = short()[t["g"]]
+        out.append(dict(id=t["g"], url=f"majors/{t['g']}.html", name=t["full"], group=t["f"], what=what()[t["g"]], ai=t["a"], people=t["b"], words=W[t["g"]], like=d["fit"], rare=t["g"] in RARE, near=d["near"],
+                        jobs=[dict(name=p[0], pay=p[1], school=p[2][0], growth=p[2][1]) for p in d["pay"]], episodes=[dict(guest=h[0], title=h[2], date=h[4]) for h in d["hear"]]) | {"try": f"{d['tt']}{'' if d['tt'][-1] in '.?!' else '.'} {d['tp']}"})
+    return "[\n" + ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in out) + "\n]\n"
+
 def _json(d): return json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 def _tile(t, base): return f'<li data-k="{t["k"]}" style="--c:var(--{t["f"]})"><a href="{base}{t["g"]}.html">{e(t["full"])}</a></li>'
 def _t(s): return e(s, quote=False)
@@ -162,7 +182,7 @@ def major_body(m):
     say = f'<div><blockquote>\u201c{_t(d["say"][0])}\u201d</blockquote><p>{_t(d["say"][2])}, {_t(d["say"][3])}</p></div>' if "say" in d else ""
     heard = f'<section class="cd wide say" aria-labelledby="he"><div><h2 id="he">Hear it on our show</h2><ul class="ep">{ep}</ul></div>{say}</section>' if ep else ""
     a = d["arg"]; link = f' <a href="{e(d["link"][1])}">{_t(d["link"][0])}</a>' if "link" in d else ""
-    data = _json(dict(q=[[q[1], q[2]] for q in d["q"]], toy=d["toy"], td=d["td"]))
+    data = _json(dict(q=[[q[1], q[2]] for q in d["q"]], toy=_play(d)[0] if _play(d) else d["toy"], td=_play(d)[1:] if _play(d) else d["td"]))
     return f"""<main id="main"><div class="mj" style="--c:var(--{t['f']})">
 <div class="mh"><div class="w"><div class="t"><a href="../majors.html#group-{t['f']}">{F[t['f']]}</a><h1>{e(t['full'])}</h1><p class="wh">{_t(what()[m['slug']])}</p><p>{_t(t['a'])} <b>{_t(t['b'])}</b></p></div>{d['svg'].replace('0 0 560 420', '0 0 560 384')}</div></div>
 <div class="w cards"><section class="cd game" aria-labelledby="g"><h2 id="g">Who does it today? <small>Take a guess.</small></h2>{qs}</section>
@@ -171,7 +191,7 @@ def major_body(m):
 <section class="cd try" aria-labelledby="ty"><p class="kk">Try this</p><h2 id="ty">{_t(d['tt'])}</h2><p>{_t(d['tp'])}{link}</p><h3 class="lv">You might love it if you like</h3><ul class="fit">{"".join(f"<li>{_t(x)}</li>" for x in d['fit'])}</ul></section>
 <section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul><p class="avg">{LEAD_NOTE}</p></section>
 {heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul></section></div>
-<div class="w links"><a href="../majors.html">All 100 majors</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
+<div class="w links"><a href="../majors.html">All 100 majors</a><a href="compare.html#{m['slug']}">Compare it with another major</a><a href="challenge.html">Three-major challenge</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(d['src'], PAY_NOTE)}</div>
 <script type="application/json" id="major-data">{data}</script></main>"""
 
@@ -182,15 +202,46 @@ def hub_body():
     chips = '<button class="btn" type="button" data-k="" aria-pressed="true">Show all 100</button>' + "".join(f'<button class="btn" type="button" data-k="{k}" aria-pressed="false">{v}</button>' for k, v in LIKE.items())
     key = "".join(f'<li style="--c:var(--{k})"><a href="#group-{k}">{v}</a></li>' for k, v in F.items())
     wall = "".join(f'<section class="grp" id="group-{k}" style="--c:var(--{k})" aria-labelledby="h-{k}"><h3 id="h-{k}" tabindex="-1">{v}</h3><ul class="ms">{"".join(_tile(t, "majors/") for t in T if t["f"] == k)}</ul></section>' for k, v in F.items()) + '<p class="cant"><a href="#neighbor">Can\u2019t find your major? See the closest match</a></p>'
-    prints = f'<p>Black on white, to save ink. Each major is one page.</p><ul><li><a href="{WHOLE}">The whole guide (PDF)</a></li><li><a href="{SHEET}">One page for counselors (PDF)</a></li>' + "".join(f'<li><a href="{pdf(k)}">{v} (PDF)</a>, {sum(t["f"] == k for t in T)} majors</li>' for k, v in F.items()) + "</ul>"
+    prints = f'<p>Black on white, to save ink. Each major is one page.</p><ul><li><a href="{WHOLE}">The whole guide (PDF)</a></li><li><a href="{CARD}">Three-major challenge card (PDF)</a></li><li><a href="{SHEET}">One page for counselors (PDF)</a></li>' + "".join(f'<li><a href="{pdf(k)}">{v} (PDF)</a>, {sum(t["f"] == k for t in T)} majors</li>' for k, v in F.items()) + "</ul>"
     return f"""<main id="main">
 <div class="top"><div class="w"><div><h1>What is AI doing to your major?</h1><p class="lede">100 majors. Two minutes each.</p></div><div class="hook" id="hook" aria-live="polite" style="--c:var(--{first['f']})"><p class="hn">{first['full']}</p><p class="ha">{_t(first['a'])}</p><p class="hb">{_t(first['b'])}</p><div class="btns"><a class="btn f" href="majors/{first['g']}.html">Open {first['full']}</a><button class="btn" type="button" id="sh" hidden>Show me another</button></div></div></div></div>
-<div class="like"><div class="w"><h2 id="lk">What do you like?</h2><div class="chips" role="group" aria-labelledby="lk" hidden>{chips}</div>
+<div class="like"><div class="w"><form class="find" role="search" aria-label="Majors" hidden><label for="ms">Find a major, a job or something you like</label><input type="search" id="ms" autocomplete="off" placeholder="Try pre-med, dance or animals"/><p role="status" id="mst"></p><ul id="mr"></ul></form>
+<div class="two3"><a href="majors/challenge.html"><b>Take the three-major challenge</b><span>Pick three, vote, and print a card to show a counselor.</span></a><a href="majors/compare.html"><b>Compare two majors</b><span>See them side by side.</span></a></div>
+<h2 id="lk">What do you like?</h2><div class="chips" role="group" aria-labelledby="lk" hidden>{chips}</div>
 <p class="sr-only" role="status" id="st"></p><h2 class="kh" id="kh">Or pick a color to jump to that group</h2><ul class="key" aria-labelledby="kh">{key}</ul><div class="wall" id="tb">{wall}</div></div></div>
 <section class="three" aria-label="What we noticed"><div class="w"><div><strong>1 in 3</strong><p>or so. That\u2019s how many bachelor\u2019s students change majors within three years. You\u2019re allowed to change your mind.</p></div><div><strong>17%</strong><p>worse on the exam. That\u2019s how students did after practicing math with a plain chatbot. Learn it first.</p></div><div><strong>0</strong><p>people know which majors are \u201csafe.\u201d Pick work you\u2019d enjoy.</p></div></div></section>
 <div class="w links"><a href="{COUNSELORS}">For counselors</a><a href="careers.html#no-degree">Jobs without a four-year degree</a><a href="{METHOD}">How we made this guide</a></div>
 {_fold("neighbor", cant, blocks(link_neighbors(s[cant])))}{_fold("print", "Printable copies", prints)}{_src([["Students who changed majors within three years (US Department of Education)", "https://nces.ed.gov/pubs2018/2018434.pdf"], ["Math practice with a chatbot: a study of high school students", "https://doi.org/10.1073/pnas.2422633122", "A version that gave hints instead of answers mostly avoided the problem."]], "We used AI tools to research and write this guide. Every fact links to where we found it. Free to share: CC BY-NC-SA 4.0.")}
 <script type="application/json" id="major-data">{_json(dict(hook=T))}</script></main>"""
+
+def _options(first): return (f'<option value="">{first}</option>' if first else "") + "".join(f'<optgroup label="{e(v)}">' + "".join(f'<option value="{t["g"]}">{e(t["full"])}</option>' for t in sorted(tiles(), key=lambda t: t["full"]) if t["f"] == k) + "</optgroup>" for k, v in F.items())
+def _tool_page(title, lead, body, page): return f"""<main id="main"><div class="mj" style="--c:var(--computing)">
+<div class="mh"><div class="w one"><div class="t"><a href="../majors.html">100 college majors</a><h1>{title}</h1><p>{lead}</p></div></div></div>
+<div class="w tool"><noscript><p>This page needs JavaScript. The <a href="../majors.html">100 majors</a> work without it.</p></noscript>{body}</div>
+<div class="w links"><a href="../majors.html">All 100 majors</a><a href="{'challenge.html' if page == COMPARE else 'compare.html'}">{'Three-major challenge' if page == COMPARE else 'Compare two majors'}</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page={page}#mistake">Spot a mistake? Tell us</a></div></div></main>"""
+
+PAIRS = [("computer-science software-engineering", "Computer science or software engineering?"), ("nursing health-sciences", "Nursing or health sciences?"), ("psychology social-work", "Psychology or social work?"),
+         ("economics business-administration", "Economics or business?"), ("marketing communication-and-media-studies", "Marketing or communication?"), ("biology marine-biology", "Biology or marine biology?")]
+def compare_body():
+    pairs = "".join(f'<button class="btn" type="button" data-pair="{k}">{v}</button>' for k, v in PAIRS)
+    return _tool_page("Compare two majors", "Stuck between two? Put them side by side.", f"""<div id="cmp" hidden><div class="sel"><div><label for="c1">First major</label><select id="c1" autocomplete="off">{_options("")}</select></div><div><label for="c2">Second major</label><select id="c2" autocomplete="off">{_options("")}</select></div></div>
+<div class="chips"><button class="btn f" type="button" id="cmpr">Surprise me</button>{pairs}</div><p class="sr-only" role="status" id="cmps"></p></div><div id="cmpo"></div>
+<p class="avg">Pay is typical US pay for a year, and new graduates often start lower. {LEAD_NOTE} Sources are on each major\u2019s page.</p>""", COMPARE)
+
+STEPS = [("One I like", "One you like"), ("One I\u2019m curious about", "One you\u2019re curious about"), ("One I\u2019d never heard of", "One you\u2019ve never heard of")]
+ASK = ["Which classes here would let me try one of these?", "Where could I study it, and what would it cost?", "Do you know someone who does this work?"]
+def challenge_body():
+    votes = lambda i: "".join(f'<label><input type="radio" name="v{i}" value="{v}" autocomplete="off"/> {v}</label>' for v in ("Love it", "Maybe", "Not for me"))
+    steps = "".join(f'<section class="st" data-k="{a}" aria-labelledby="t{i}"><h2 id="t{i}">{i}. {b}</h2><label for="m{i}">Major</label><select id="m{i}" autocomplete="off">{_options("Choose one")}</select><button class="btn pk" type="button">Pick one for me<span class="sr-only">: {b.lower()}</span></button><div class="so"></div><fieldset><legend>Your vote</legend>{votes(i)}</fieldset><label for="w{i}">What surprised you?</label><input type="text" id="w{i}" maxlength="90" autocomplete="off"/></section>' for i, (a, b) in enumerate(STEPS, 1))
+    ask = "".join(f"<li>{x}</li>" for x in ASK)
+    return _tool_page("The three-major challenge", "Pick three. Spend two minutes on each. Print your card and show a counselor.", f"""<div id="chal"><p role="status" id="cs">0 of 3 picked.</p><div class="steps" hidden>{steps}</div>
+<div class="cw" hidden><div class="btns"><button class="btn f" type="button" id="pr">Print my card</button><a class="btn" href="../{CARD}">Blank card (PDF)</a></div><p class="fine">Nothing you pick or type is sent or saved, so print before you leave this page.</p>
+<article id="card" aria-labelledby="ct"><h2 id="ct">My three-major challenge</h2><p>Name: <span class="ln"></span></p><div class="cg"></div><h3>Ask your counselor</h3><ul>{ask}</ul><p class="cf">pathsofcuriosity.com/majors.html</p></article></div></div>""", CHALLENGE)
+
+def _challenge_print():
+    ln = '<span class="wl"></span>'
+    box = "".join(f'<div class="try"><h3>{b}</h3><p><b>Major:</b> {ln}</p><p><b>One job it can lead to:</b> {ln}</p><p><b>What surprised me:</b> {ln}</p><p><b>My vote:</b> ' + " &nbsp; ".join(f'<span class="box" aria-hidden="true"></span>{v}' for v in ("Love it", "Maybe", "Not for me")) + "</p></div>" for a, b in STEPS)
+    return f'<section class="doc chalp"><h2>The three-major challenge</h2><p>Pick three majors at pathsofcuriosity.com/majors.html. Spend two minutes on each, then vote.</p><p><b>Name:</b> {ln}</p>{box}<h3>Ask your counselor</h3><ul>{"".join(f"<li>{x}</li>" for x in ASK)}</ul><p><b>My next step:</b> {ln}</p></section>'
 
 def doc_body(name, title, page, extra=""):
     top, s = front(name); up = "../"
@@ -216,6 +267,7 @@ h3 { font: 700 14pt/1.2 "Playfair Display", Georgia, serif; margin-top: 13pt; } 
 .major { font-size: 11pt; line-height: 1.29; } .major h3 { font-size: 13pt; margin-top: 8pt; } .major p { margin-top: 3pt; } .major li { margin-top: 2pt; } .major { position: relative; } .major .part { position: absolute; right: 0; top: 0; margin: 0; font-size: 9pt; } .major .t th { padding: 2pt 8pt 2pt 0; } .major .take { font-size: 12pt; padding-bottom: 6pt; } .major .try { margin-top: 10pt; } .major .try h3 { margin: 0; } .tight { font-size: 10.5pt; line-height: 1.2; } .tight h2 { font-size: 21pt; } .major.tight .take { padding-bottom: 4pt; } .major.tight .end { margin-top: 1pt; } .tight .c { line-height: 1.15; } .tight .ans { line-height: 1.2; margin-top: 6pt; } .tight .c th, .tight .c td { padding: 1pt 8pt 1pt 0; } .major.tight h3 { margin-top: 6pt; } .major.tight .try { margin-top: 7pt; } .major.tight .try h3 { margin: 0; }
 .ans { font-size: 10pt; line-height: 1.27; margin-top: 8pt; padding-top: 4pt; border-top: .75pt solid #000; } .src { font-size: 10pt; margin-top: 4pt; }
 .intro { font-size: 11pt; line-height: 1.3; } .intro h3 { margin-top: 10pt; } .intro li { margin-top: 2pt; } .toc h3 { margin-top: 8pt; } .toc p { margin-top: 1pt; font-size: 11pt; } .cols { columns: 2; } .sheet { font-size: 12pt; line-height: 1.33; } .sheet h3 { margin-top: 11pt; }
+.wl { display: inline-block; width: 62%; border-bottom: 1pt solid #000; height: 15pt; } .chalp p { margin-top: 7pt; }
 .m-k { display: none; } .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }"""
 
 def _doc(name, title, cls="doc"):
@@ -256,9 +308,11 @@ def print_docs():
     intro = lambda keys: "".join(f"<h3>{_t(k)}</h3>{blocks(s[k], links=False)}" for k in keys)
     how = '<p class="src">Free to share and adapt for non-commercial use with credit, under the same license (CC BY-NC-SA 4.0). We used AI tools to research and write this guide. Every fact links to its source online at pathsofcuriosity.com/majors.html.</p>'
     toc = '<section class="doc toc"><h2>The 100 majors</h2>' + "".join(f'<h3>{v}</h3><p>{e("; ".join(t["full"] for t in tiles() if t["f"] == k))}</p>' for k, v in F.items()) + "</section>"
+    toc_page = toc
     by = {m["slug"]: m for m in all_majors()}; pages = lambda k: "".join(_major_print(by[t["g"]]) for t in tiles() if k in (None, t["f"]))
     out = {WHOLE: page(title, f'<section class="doc intro"><h1>{title}</h1>{blocks(top, links=False)}{intro([use, about, cant])}{how}</section>{toc}' + _doc("02-counselors", "For counselors", "doc sheet") + pages(None) + _doc("03-research", "How we made this guide", "doc intro")),
            SHEET: page("The majors guide, for counselors", _doc("02-counselors", "The majors guide, for counselors", "doc sheet").replace("</section>", how + "</section>"))}
+    out[CARD] = page("The three-major challenge", _challenge_print() + toc_page)
     for k, v in F.items():
         names = [t["full"] for t in tiles() if t["f"] == k]
         out[pdf(k)] = page(f"{title} {v}", f'<section class="doc toc"><h1>{v}</h1><p>{len(names)} of the 100 majors in our free guide, \u201c{title}\u201d</p><h3>In this part</h3><ul class="cols">{"".join("<li>" + e(n) + "</li>" for n in names)}</ul>{intro([use, about])}{how}</section>' + pages(k))

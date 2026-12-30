@@ -6,6 +6,7 @@ arg|Do feeds make people hate each other?|They play a part|When researchers chan
 fit|Talking|Media|Reading the room
 try|Spot the troll|Take the quiz. Then watch your own feed for a day. What made you angry? What does the app want you to do?|Take the quiz|0
 pick|A post makes you furious. What’s the smartest first move?|Share it=That’s what it was made for.|Write a comment=The app loves that too.|*Check who posted it=Yes. Anger is how a lot of false stories travel.
+play|feed|This is your feed. Like something.
 near|public-relations-and-advertising|journalism|film-and-video-production|sociology
 @studio-art
 b|Make more art, faster|On one big art site, artists who used AI made more work. On average, each piece was less original.
@@ -51,6 +52,7 @@ arg|Should newsrooms use AI?|For some things|Some use it to write up recordings.
 fit|Asking questions|Writing|Finding out what’s true
 try|Report one true story|300 words about your school. Talk to three people. Check one fact with a document.
 pick|Two people tell you the same rumor. Is it confirmed?|Yes, two sources=Who told them?|*Not if they heard it from the same person=Right. That’s one source, twice.|Print it and see=Please don’t.
+play|spot|One line in this news story doesn’t belong. Tap it.|The school board voted 5 to 2 on Tuesday.=0=You can check that. It stays.|The new lunch starts March 1.=0=You can check that. It stays.|“I’m excited to try it,” one student said.=0=It’s a real person’s opinion, in quotes. But get their name!|Everyone knows the old food was terrible.=1=Yes! Everyone? Who says? That’s the writer’s opinion.
 say|ramesh-srinivasan|I think journalists are so, so important, more than ever now|UCLA professor
 near|english-literature-and-writing|communication-and-media-studies|political-science|film-and-video-production
 @graphic-design
