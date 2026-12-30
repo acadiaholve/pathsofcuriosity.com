@@ -62,16 +62,16 @@ P = {
   ("job", "Leap", "AcademyHealth, then DC\u2019s health care agency", "Found she was \u201c**a good translator**.\u201d"),
   ("today", "", "Health Services Researcher", "Works on the data systems behind trustworthy health AI."),
  ],
- about="Over two decades she has worked across government, research and policy to turn health data into evidence that improves care. She has helped create shared language and standards for AI and data in health policy, so patients, clinicians and technologists can understand one another.",
+ about="She has spent two decades in government, research and policy, using health data to improve care. She has helped create shared terms and standards for AI and data in health policy.",
  site=None),
 "mayank-goel": dict(
  stops=[
   ("studied", "Spark", "BTech in computer science, GGSIP University, India", "Always about \u201c**doing more with less**.\u201d"),
   ("studied", "", "MS in computer science, Georgia Tech", ""),
   ("studied", "Fork", "PhD, University of Washington", "His advisors worked on health and on places with few resources."),
-  ("today", "", "Professor, Carnegie Mellon", "\u201cI talk more to **doctors** at this point than to computer scientists.\u201d"),
+  ("today", "", "Associate Professor, Carnegie Mellon", "\u201cI talk more to **doctors** at this point than to computer scientists.\u201d"),
  ],
- about="His lab has built earbuds that measure blood pressure, smartwatches that detect medication levels through the skin, and sensors that catch early signs of illness. His work has won best paper awards at CHI, UbiComp and MobiCom.",
+ about="His work has won best paper awards at CHI, UbiComp and MobiCom.",
  site=("https://www.hcii.cmu.edu/people/mayank-goel", "His Carnegie Mellon page")),
 "nathan-wessler": dict(
  stops=[
@@ -146,7 +146,7 @@ P = {
   ("studied", "Fork", "MPP and PhD, Harvard Kennedy School", "\u201c**Stumbled into**\u201d the study of decision-making."),
   ("today", "", "Economics professor, Swarthmore", "Runs field experiments with governments around the world."),
  ],
- about="His experiments range from water conservation in California to health programs in Kenya, where a phone program he helped test cut failed tuberculosis treatment by about two-thirds.",
+ about="In Kenya, a phone program he helped test cut failed tuberculosis treatment by about two-thirds.",
  site=("https://www.swarthmore.edu/profile/syon-bhanot", "His Swarthmore page"),
  try_this="Skim the short summaries (abstracts) in a recent issue of the American Economic Review. Which ones grab you?"),
 "aaron-klein": dict(
@@ -158,7 +158,7 @@ P = {
   ("job", "Leap", "U.S. Treasury", "Helped write **Dodd-Frank** after the 2008 crisis."),
   ("today", "", "Senior fellow, Brookings", "Studies how fintech and AI open or close doors to credit."),
  ],
- about="He holds the Miriam K. Carliner Chair at Brookings, where he focuses on financial technology, regulation and the future of payments.",
+ about="At Brookings, he focuses on financial technology, regulation and the future of payments.",
  site=("https://www.brookings.edu/people/aaron-klein/", "His Brookings page")),
 "alex-rosenblat": dict(
  stops=[
@@ -178,7 +178,7 @@ P = {
   ("studied", "Leap", "PhD, Arizona State", "Science and technology studies. Researched smart cities."),
   ("today", "", "Associate professor, Monash University", "Teaches **computer science students** to question the tech they build."),
  ],
- about="He wrote Too Smart and The Mechanic and the Luddite, and co-hosts This Machine Kills, a weekly podcast about the political economy of technology.",
+ about="He wrote Too Smart and The Mechanic and the Luddite, and co-hosts the weekly podcast This Machine Kills.",
  site=("https://www.jathansadowski.com/", "His website")),
 "kentaro-toyama": dict(
  stops=[
@@ -230,7 +230,7 @@ P = {
   ("job", "", "NASA Hubble Fellow, University of Chicago", ""),
   ("today", "", "Astronomer, Adler Planetarium", "**Back at the planetarium** where he once taught."),
  ],
- about="He is one of the lead researchers of Gravity Spy, where volunteers and machine learning work together to sort real signals from noise in LIGO\u2019s data.",
+ about="He is one of the lead researchers of Gravity Spy, which sorts real signals from noise in data from the LIGO detectors.",
  site=("https://michaelzevin.com/", "His website")),
 "brian-oshea": dict(
  stops=[
@@ -256,7 +256,7 @@ P = {
 "shohini-ghose": dict(
  stops=[
   ("moment", "Spark", "A curious kid in India", "Loved mysteries, puzzles and the unknown."),
-  ("studied", "Fork", "Physics and math, Miami University", "A **double major**. First quantum research one summer."),
+  ("studied", "Fork", "Physics and math, Miami University (Ohio)", "A **double major**. First quantum research one summer."),
   ("studied", "Leap", "PhD in physics, University of New Mexico", "Finished **just as quantum computing took off**."),
   ("today", "", "Professor, Wilfrid Laurier University", "Founded its Centre for Women in Science."),
  ],

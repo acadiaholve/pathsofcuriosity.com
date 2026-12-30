@@ -1,4 +1,4 @@
-// Guest Bookshelf: open a guest's book under their shelf, and filter by format.
+// Guest Bookshelf: open a guest's notes under their shelf, and filter by format.
 (function () {
   var root = document.documentElement;
   root.classList.add('js');
@@ -66,7 +66,7 @@
       document.querySelectorAll('.library [data-format]').forEach(function (x) { x.hidden = show !== 'all' && x.dataset.format !== show; });
       document.querySelectorAll('.part').forEach(function (p) { p.hidden = !p.querySelector('li:not([hidden])'); });
       var n = 0;
-      groups.forEach(function (g) { var c = g.querySelectorAll('.thing:not([hidden])').length; g.hidden = !c; n += c; });
+      groups.forEach(function (g) { var c = g.querySelectorAll('.slot:not([hidden])').length; g.hidden = !c; n += c; });
       document.querySelectorAll('.case').forEach(function (c) {
         c.hidden = !c.querySelector('.guest:not([hidden])');
         document.querySelector('.jump a[href="#' + c.id + '"]').parentNode.hidden = c.hidden;

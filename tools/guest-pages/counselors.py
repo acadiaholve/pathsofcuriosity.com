@@ -1,6 +1,7 @@
 """The page for school counselors (counselors.html): a one-on-one, an advisory lesson, a note for families."""
 import html
 import clip_guide
+from guest_quotes import said
 e = html.escape
 
 # About 25 minutes, for an advisory period or a small group
@@ -41,25 +42,29 @@ def body(series, eps, gs, guest_href):
     quizzes = "".join(f'<li><a class="btn" href="{next(h for t, h, n in s["res"] if "quiz" in t)}" data-track="{"" if q == 1 else f"Q{q} "}Whats Your Spark|view">{e(s["title"])}</a></li>' for q, s in series.items())
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
-  <p class="eyebrow">For school counselors</p>
+  <p class="eyebrow">For school counselors and college advisors</p>
   <h1>Counselors</h1>
   <p class="lede">Free ways to help a student picture a career they haven\u2019t met yet.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#career-day">Career day</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a></nav>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#career-day">Career day</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a><a class="btn" href="undecided.html">Undecided college students</a></nav>
 </div></div>
 <section aria-labelledby="one"><div class="wrap">
   <h2 id="one">With one student: 15 minutes</h2>
   <p>Take a quiz, open the career map, read one guest\u2019s Path Finder and choose a next step. The one-page guide has the timing.</p>
-  <p>If college isn\u2019t the plan, or isn\u2019t the plan yet, open the <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>. Each page prints for a student to take home.</p>
-  <div class="btns"><a class="btn gold" href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">Counselor guide (PDF)</a><a class="btn" href="careers.html">Career library</a><a class="btn" href="teach-this.html#guides">Maps and Path Finders</a></div>
+  <p>College isn\u2019t the plan? Open the <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>. Each page prints.</p>
+  <p>Can\u2019t pick a major? Ask for a <a href="majors/challenge.html">three-major challenge</a> card, then put two of them <a href="majors/compare.html">side by side</a>.</p>
+  <div class="btns"><a class="btn gold" href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">Counselor guide (PDF)</a><a class="btn" href="careers.html">Career library</a><a class="btn" href="majors.html">AI and 100 college majors</a><a class="btn" href="teach-this.html#guides">Maps and Path Finders</a></div>
+  {said("nathan-wessler", "What has served me best is to make the best decision I can when that decision is in front of me.", "[Nathan Wessler], ACLU lawyer")}
 </div></section>
 <section class="band alt" aria-labelledby="group"><div class="wrap">
   <h2 id="group">With a group: 25 minutes</h2>
   <ol class="plan four-up">{steps}</ol>
   <h3 class="know">Pick a quiz</h3>
+  <p>If students don\u2019t have a topic in mind, use the <a href="career-quiz.html">career quiz</a>. It covers all four series.</p>
   <ul class="btns" style="list-style:none;margin-top:12px">{quizzes}</ul>
   <h3 class="know">Clips that work well</h3>
   <div class="ways">{picks}</div>
   <p class="fine">The clip titles are ours, not quotes. Find one for every guest in the <a href="clip-guide.html">clip guide</a>.</p>
+  <p class="alt-plan"><strong>College students?</strong> Run the <a href="undecided.html">30-minute workshop for undecided students</a>.</p>
   <p class="alt-plan"><strong>Did it help?</strong> Ask the same question at the start and the end: \u201cName a job you\u2019d like to know more about, and say why.\u201d Compare the two answers.</p>
   <p class="alt-plan"><strong>About the quiz:</strong> it starts a conversation, but it isn\u2019t a tested career assessment. For one, try the U.S. Department of Labor\u2019s free <a href="https://www.mynextmove.org/explore/ip">O*NET Interest Profiler</a>.</p>
 </div></section>

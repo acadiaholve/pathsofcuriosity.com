@@ -1,0 +1,109 @@
+health
+Nu|Nursing|nursing|hs
+Kn|Kinesiology|kinesiology-and-exercise-science|hs
+Hs|Health sciences|health-sciences|hs
+Ph|Public health|public-health|ho
+Ha|Health care admin|health-care-administration|oh
+Sp|Speech and hearing|speech-language-and-hearing-sciences|hw
+Nt|Nutrition|nutrition-and-dietetics|hs
+Ml|Medical lab science|medical-laboratory-science|sm
+Mi|Medical imaging|medical-imaging-and-radiation-therapy|hs
+Pc|Pharma sciences|pharmaceutical-sciences|s
+Hi|Health informatics|health-information-and-informatics|ch
+Rc|Respiratory care|respiratory-care|h
+science
+Bi|Biology|biology|sn
+En|Environmental science|environmental-science-and-studies|ns
+Bc|Biochemistry|biochemistry-and-molecular-biology|s
+Ne|Neuroscience|neuroscience|sp
+Av|Animal and vet science|animal-and-veterinary-science|nh
+Fw|Forestry and wildlife|forestry-wildlife-and-natural-resources|n
+Ag|Agribusiness|agribusiness|no
+Ge|Geology|geology-and-earth-science|ns
+Mb|Microbiology|microbiology|s
+Pl|Plant and soil science|plant-and-soil-sciences|ns
+Mr|Marine biology|marine-biology|ns
+Fs|Food science|food-science|sb
+Wx|Weather science|atmospheric-science-and-meteorology|nm
+Bf|Bioinformatics|bioinformatics|cs
+computing
+Cs|Computer science|computer-science|cm
+It|IT and info systems|information-technology-and-information-systems|co
+Ma|Mathematics|mathematics|m
+Ch|Chemistry|chemistry|s
+Cy|Cyber- security|cybersecurity|cm
+In|Information science|information-science|cp
+Py|Physics|physics|ms
+St|Statistics|statistics|m
+Da|Data science|data-science-and-analytics|cm
+Se|Software engineering|software-engineering|cb
+Gd|Game design|game-design|ca
+Ac|Actuarial science|actuarial-science|mo
+As|Astronomy|astronomy-and-astrophysics|ms
+Hc|Human-computer interaction|human-computer-interaction|cp
+Ai|Artificial intelligence|artificial-intelligence|cm
+engineering
+Me|Mechanical eng.|mechanical-engineering|bm
+Ee|Electrical eng.|electrical-engineering|bm
+Ce|Civil eng.|civil-engineering|bm
+Cp|Computer eng.|computer-engineering|bc
+Be|Biomedical eng.|biomedical-engineering|bh
+Cm|Chemical eng.|chemical-engineering|bs
+Fl|Aviation|aviation|b
+Ae|Aerospace eng.|aerospace-engineering|bm
+Cn|Construction management|construction-management|bo
+Ie|Industrial eng.|industrial-engineering|bo
+Ar|Architecture|architecture-and-landscape-architecture|ba
+Ev|Environmental eng.|environmental-engineering|bn
+Up|Urban planning|urban-planning|bp
+Mt|Materials science|materials-science-and-engineering|bs
+Ro|Robotics|robotics-and-mechatronics|bc
+business
+Ba|Business|business-administration|o
+Fi|Finance|finance|om
+Mk|Marketing|marketing|op
+At|Accounting|accounting|om
+Sm|Sport management|sport-management|o
+Hr|Human resources|human-resources|op
+Ht|Hotels and tourism|hospitality-and-tourism|o
+Sc|Supply chain|supply-chain-and-logistics|om
+society
+Ps|Psychology|psychology|ph
+Cj|Criminal justice|criminal-justice-and-criminology|p
+Po|Political science|political-science|wp
+Ec|Economics|economics|mp
+So|Sociology|sociology|p
+Sw|Social work|social-work|h
+Hd|Human development|human-development-and-family-studies|hp
+An|Anthro- pology|anthropology|p
+Ir|International relations|international-relations|pw
+Lg|Legal studies|legal-studies|w
+Pp|Public policy|public-policy-and-administration|ow
+Gg|Geography|geography-and-mapping|np
+Cg|Cognitive science|cognitive-science|pc
+Fo|Forensic science|forensic-science|s
+education
+El|Elementary teaching|elementary-education|h
+Ey|Early childhood|early-childhood-education|h
+Sd|Special education|special-education|h
+Sy|High school teaching|secondary-education|hw
+humanities
+Wr|English and writing|english-literature-and-writing|w
+Hy|History|history|wp
+Wl|World languages|world-languages|wp
+Pi|Philosophy|philosophy|w
+Re|Religious studies|religious-studies|wp
+Eg|Ethnic and gender studies|ethnic-and-gender-studies|pw
+Li|Linguistics|linguistics|wm
+arts
+Co|Media studies|communication-and-media-studies|wp
+Sa|Studio art|studio-art|a
+Pr|PR and ads|public-relations-and-advertising|wo
+Mu|Music|music|a
+Th|Theatre|theatre|a
+Fv|Film and video|film-and-video-production|a
+Jo|Journalism|journalism|w
+Gr|Graphic design|graphic-design|a
+Id|Interior design|interior-design|ab
+Am|Animation|animation|ac
+Fa|Fashion design|fashion-design|ab

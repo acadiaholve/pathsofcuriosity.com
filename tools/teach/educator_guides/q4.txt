@@ -1,32 +1,32 @@
-title: Science & Discovery: Your Future Jobs
+title: Science & Discovery
 line: Quarter 4 Mini-Series • From the Smallest Particles to the Universe • Paths of Curiosity in an AI World
 
 # ABOUT THIS GUIDE
-This guide accompanies the fourth mini-series of Paths of Curiosity in an AI World, a student-created podcast exploring how AI is reshaping real careers. Six physicists and astronomers share how they hunt for dark matter, recreate the nuclear reactions inside stars, listen for colliding black holes, simulate galaxies on supercomputers, and put quantum physics to work. Each one also talks honestly about what AI can and cannot do in their field, and how they found their own path.
+Six physicists and astronomers share how they hunt for dark matter, study the reactions inside stars, listen for colliding black holes, simulate galaxies and put quantum physics to work. Each one also says what AI can and can't do in their field.
 Designed for: Advisory periods • College & career counseling • Physics, chemistry, earth & space science • Computer science & engineering • Early undergraduate
 Series format: 6 guest episodes plus a quarter recap, about 20 to 50 minutes each
 Cost: Free. No account needed. Print or use digitally.
 
 # HOW TO USE THIS GUIDE
-Each episode can be used on its own or as a full six-part unit. Suggested uses:
-- Play an episode (or a 5 to 10 minute clip) before a class discussion
-- Assign one episode per week as homework with a brief reflection
-- Use the Q4 Career Landscape Map handout alongside this guide for small-group exploration
-- Have students take the Q4 "What's Your Spark?" quiz before or after the series
-- Pair with the discussion prompts below for advisory or homeroom sessions
+Use one episode on its own or all six as a unit.
+- Play an episode, or a 5 to 10 minute clip, before a class discussion
+- Assign one episode a week as homework with a short reflection
+- Use the career map for small-group work
+- Take the "What's Your Spark?" quiz before or after the series
+- Use the discussion prompts below in advisory or homeroom
 - Hand out the one-page Listening Sheet, which works with any episode (pathsofcuriosity.com/teach-this)
-- Use the final reflection activity as a capstone after all six episodes
+- End with the final reflection after all six episodes
 
 # LEARNING OBJECTIVES
-After engaging with this series, students will be able to:
-- Describe at least three careers in physics, astronomy, computing, or engineering research
-- Explain how scientists study things they cannot see or watch directly, such as dark matter, black holes, and galaxy formation
-- Explain why scientists cross-check results and separate real signals from noise before claiming a discovery
-- Evaluate when AI speeds up scientific work and why its answers still need to be checked by people
-- Connect their own interests to at least one emerging career pathway
+Students will be able to:
+- Describe at least three careers in physics, astronomy, computing or engineering research
+- Explain how scientists study things they can't see, such as dark matter and black holes
+- Explain why scientists cross-check a result before they claim a discovery
+- Explain when AI speeds up science, and why people still need to check its answers
+- Connect their own interests to at least one career
 
 # CURRICULUM CONNECTIONS
-This series connects naturally to existing coursework in:
+This series fits:
 - Physics: forces, energy conservation, waves, the Standard Model, quantum behavior
 - Chemistry: atomic structure, isotopes, radioactive decay, where the elements come from
 - Earth & Space Science: stellar life cycles, the Big Bang, black holes, galaxies
@@ -74,13 +74,13 @@ Focus: What quantum entanglement is, how it could power new kinds of computing a
 Opening Question: If a particle can be in more than one state at once, what could we build with that?
 Discussion Prompt: Dr. Ghose says a formula that fits the data isn't enough: it becomes physics when you can say why it works. If an AI found a formula that was always right but nobody could explain, would you call that science?
 
-## Episode 7: Quarter 4 Recap
+## Episode 7: Quarter 4 Recap · 37 min
 Focus: Acadia and Alora pull the six conversations together and ask what it means to build a career in science and engineering when AI is changing how discovery happens. A good wrap-up before the final reflection.
 
 # CLASSROOM ACTIVITIES
 
 ## Activity 1: Career Spark (15 min)
-After listening to one episode, students write for 5 minutes on: What surprised me. What I'm still wondering. One career from the map that now seems more interesting. Share in pairs, then open to the full group.
+After one episode, students write for 5 minutes: What surprised me? What am I still wondering? Which career on the map looks more interesting now? They share in pairs, then with the class.
 
 ## Activity 2: Signal or Noise? (20 min)
 Give small groups a short list of "discovery" headlines and a few possible explanations for each (a real effect, a detector glitch, a coincidence, a mistake in the analysis). Groups decide what cross-checks they would run before believing each one. Discuss: why couldn't six months of cross-checks explain the "new particle," and how did saving half of the data settle it? Connects to Episodes 1 and 3.
@@ -89,12 +89,12 @@ Give small groups a short list of "discovery" headlines and a few possible expla
 Ask an AI tool to explain a physics idea the class has studied, or use a teacher-prepared answer with one planted error. Students check it against laws they know, such as conservation of energy, and mark what holds up and what doesn't. Discuss: who is responsible when an AI-written answer is wrong? Connects to Episodes 4 and 5.
 
 ## Activity 4: Design the Job (25 min)
-Students pick one career from the Q4 map and redesign it for 2035. What tasks does AI handle? What does the human do? What new skills are required? What new questions arise? Present to the class in 2 minutes.
+Students pick one career from the Q4 map and redesign it for 2035. What does AI do? What does the person do? Which new skills and new ethical questions come up? Each group presents for 2 minutes.
 
 ## Final Reflection (after all 6 episodes)
-Students write one page on: Which guest's work most surprised you and why? What is one thing you will think about differently the next time you read a headline about a scientific discovery or get an answer from an AI? What question do you still have that none of the guests answered?
+Students write one page: Which guest's work most surprised you and why? What is one thing you will think about differently the next time you read a headline about a scientific discovery or get an answer from an AI? What question did none of the guests answer?
 
 # ABOUT THE PODCAST
-Paths of Curiosity in an AI World is a student-created podcast built to help students, families, and advisors understand how AI is reshaping real careers, before students ever walk across a graduation stage. Created and hosted by two sisters, Acadia and Alora Holve, the show releases one focused mini-series per quarter, each covering a different professional domain.
-Also available: Q1 Mind, Body & Living Systems • Q2 Power, Law & Civic Life • Q3 Data, Behavior & Human Systems. Each quarter has its own Career Landscape Map, "What's Your Spark?" quiz, and educator guide.
+Two sisters, Acadia and Alora Holve, created and host this podcast about how AI is changing real careers. It is made for students, families and advisors. Each quarter is one mini-series on one field.
+Also available: Q1 Mind, Body & Living Systems • Q2 Power, Law & Civic Life • Q3 Data, Behavior & Human Systems. Each has its own career map, "What's Your Spark?" quiz and educator guide.
 Find the podcast: [Apple Podcasts](https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577) • [Spotify](https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A) • [YouTube](https://www.youtube.com/@PathsofCuriosity) • [pathsofcuriosity.com](https://pathsofcuriosity.com)

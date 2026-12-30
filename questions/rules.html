@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -21,18 +21,22 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Topic finder", "item": "https://pathsofcuriosity.com/topic-finder.html"}, {"@type": "ListItem", "position": 2, "name": "Who should make the rules for AI?", "item": "https://pathsofcuriosity.com/questions/rules.html"}]}</script>
 <link rel="icon" href="../favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="../apple-touch-icon.png"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <link rel="stylesheet" href="../fonts/fonts.css"/>
-<link rel="stylesheet" href="../css/pages.css?v=52bb236602"/>
+<link rel="stylesheet" href="../css/pages.css?v=a3a6591c37"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
-.nav-links{display:flex;align-items:center;list-style:none;margin:0;padding:0}
-@media (max-width:900px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
+.nav-links{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}
+@media (max-width:1180px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
+<link rel="stylesheet" href="../css/explore.css?v=bf93988654"/>
 </head>
 <body data-page="Question rules">
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site"><nav class="site-nav" aria-label="Main">
   <a href="../index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P↗C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  <button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>
+  <a href="../topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="nav-links"><li><a href="../episodes.html" aria-current="page">Episodes</a></li><li><a href="../index.html#about">2027 Season</a></li><li><a href="../index.html#resources">Resources</a></li><li><a href="../bookshelf.html">Bookshelf</a></li><li><a href="../start-here.html">Students</a></li><li><a href="../teach-this.html">Teach This</a></li><li><a href="../about.html">About Us</a></li><li><a href="../press.html">Press</a></li><li><a href="../index.html#contact" class="nav-cta">Contact</a></li></ul>
+  <ul class="nav-links" id="nav-links"><li><a href="../episodes.html" aria-current="page">Episodes</a></li><li><details class="xp"><summary>Explore</summary><div class="xp-panel"><div class="xp-g"><p class="xp-h" id="xp-1">Find your path</p><ul aria-labelledby="xp-1"><li><a class="xp-a" href="../career-quiz.html"><b>Career quiz</b> <span>Seven questions, then jobs to look up</span></a></li><li><a class="xp-a" href="../majors.html"><b>100 college majors</b> <span>How AI is changing each one</span></a></li><li><a class="xp-a" href="../majors/compare.html"><b>Compare two majors</b> <span>See them side by side</span></a></li><li><a class="xp-a" href="../careers.html"><b>Career library</b> <span>What jobs pay, and ways in</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-2">Hear from our guests</p><ul aria-labelledby="xp-2"><li><a class="xp-a" href="../bookshelf.html"><b>Guest Bookshelf</b> <span>Books they wrote and recommend</span></a></li><li><a class="xp-a" href="../topic-finder.html#questions"><b>Big questions</b> <span>Can AI be fair? See what they said</span></a></li><li><a class="xp-a" href="../clip-guide.html"><b>Short clips</b> <span>A few minutes from each interview</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-3">Try something</p><ul aria-labelledby="xp-3"><li><a class="xp-a" href="../games.html"><b>Games</b> <span>Do a small part of a real job</span></a></li><li><a class="xp-a" href="../majors/challenge.html"><b>Three-major challenge</b> <span>Pick three, then print a card</span></a></li><li><a class="xp-a" href="../email-someone.html"><b>Email someone</b> <span>Write to a person whose job you like</span></a></li><li><a class="xp-a" href="../index.html#resources"><b>Free resources</b> <span>Maps, quizzes and guides to print</span></a></li></ul></div></div></details></li><li><a href="../start-here.html">Students</a></li><li><a href="../teach-this.html">Teachers</a></li><li><a href="../counselors.html">Counselors</a></li><li><a href="../families.html">Families</a></li><li><a href="../about.html">About</a></li><li><a href="../index.html#contact" class="nav-cta">Contact</a></li></ul>
 </nav></header>
 <main id="main">
 <div class="hero"><div class="wrap">
@@ -45,30 +49,30 @@
   <p class="fine">Short parts of longer answers, lightly edited for reading. Open the transcript for everything the guest said.</p>
   <ul class="tf-list"><li><blockquote><p>One, of course, is to make our voices heard to lawmakers and the people setting policy, whether that&#x27;s sending emails and letters, showing up at forums, or building coalitions at the local level, or even in our schools, to advocate for policies that protect us.</p></blockquote>
 <p class="tf-who"><a href="../guests/nathan-wessler.html">Nathan Wessler</a> <span>Deputy Director, ACLU Speech, Privacy &amp; Technology Project · Q2 · Episode 1</span></p>
-<p class="tf-go"><a href="../transcripts/nathan-wessler.html#p43" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: Nathan Wessler</span></a><a href="https://www.youtube.com/watch?v=Dl4CVZDItg8&amp;t=1785s" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: Nathan Wessler</span> <span>(starts at 29:45)</span></a></p></li>
+<p class="tf-go"><a href="../transcripts/nathan-wessler.html#p43" data-track="Topic finder|transcript">Transcript<span class="sr-only">: Nathan Wessler</span></a><a href="https://www.youtube.com/watch?v=Dl4CVZDItg8&amp;t=1785s" data-track="Topic finder|play">Hear it on YouTube<span class="sr-only">: Nathan Wessler</span> <span>at 29:45</span></a></p></li>
 <li><blockquote><p>But when that decision-making shifts from a human being to a machine, it becomes much more difficult to hold anyone accountable, because we don&#x27;t really have comprehensive legal frameworks in the United States that specifically address the harms and consequences of artificial intelligence and automation.</p></blockquote>
 <p class="tf-who"><a href="../guests/clarence-okoh.html">Clarence Okoh</a> <span>National Director of Civil Rights and Technology, TechTonic Justice · Q2 · Episode 5</span></p>
-<p class="tf-go"><a href="../transcripts/clarence-okoh.html#p21" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: Clarence Okoh</span></a><a href="https://www.youtube.com/watch?v=3SimvM4LJlE&amp;t=338s" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: Clarence Okoh</span> <span>(starts at 5:38)</span></a></p></li>
+<p class="tf-go"><a href="../transcripts/clarence-okoh.html#p21" data-track="Topic finder|transcript">Transcript<span class="sr-only">: Clarence Okoh</span></a><a href="https://www.youtube.com/watch?v=3SimvM4LJlE&amp;t=338s" data-track="Topic finder|play">Hear it on YouTube<span class="sr-only">: Clarence Okoh</span> <span>at 5:38</span></a></p></li>
 <li><blockquote><p>And third, governance. We, the stakeholders, should have power over designing these technologies in lots of ways, and we should be able to audit them.</p></blockquote>
 <p class="tf-who"><a href="../guests/ramesh-srinivasan.html">Ramesh Srinivasan</a> <span>Professor and Author, UCLA · Q2 · Episode 4</span></p>
-<p class="tf-go"><a href="../transcripts/ramesh-srinivasan.html#p41" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: Ramesh Srinivasan</span></a><a href="https://www.youtube.com/watch?v=qdMwRtEPe6k&amp;t=1692s" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: Ramesh Srinivasan</span> <span>(starts at 28:12)</span></a></p></li>
+<p class="tf-go"><a href="../transcripts/ramesh-srinivasan.html#p41" data-track="Topic finder|transcript">Transcript<span class="sr-only">: Ramesh Srinivasan</span></a><a href="https://www.youtube.com/watch?v=qdMwRtEPe6k&amp;t=1692s" data-track="Topic finder|play">Hear it on YouTube<span class="sr-only">: Ramesh Srinivasan</span> <span>at 28:12</span></a></p></li>
 <li><p class="tf-about">On algorithms that set workers’ pay</p><blockquote><p>But I see a lot of state-level efforts to regulate this practice, because there&#x27;s some bipartisan support for the idea that if you work really hard, you should be able to earn enough to support yourself. That&#x27;s a basic idea of fairness under capitalism.</p></blockquote>
 <p class="tf-who"><a href="../guests/veena-dubal.html">Veena Dubal</a> <span>Professor of Law, UC Irvine School of Law · Q2 · Episode 2</span></p>
-<p class="tf-go"><a href="../transcripts/veena-dubal.html#p50" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: Veena Dubal</span></a><a href="https://www.youtube.com/watch?v=L0CTgFD6ZPI&amp;t=2228s" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: Veena Dubal</span> <span>(starts at 37:08)</span></a></p></li>
+<p class="tf-go"><a href="../transcripts/veena-dubal.html#p50" data-track="Topic finder|transcript">Transcript<span class="sr-only">: Veena Dubal</span></a><a href="https://www.youtube.com/watch?v=L0CTgFD6ZPI&amp;t=2228s" data-track="Topic finder|play">Hear it on YouTube<span class="sr-only">: Veena Dubal</span> <span>at 37:08</span></a></p></li>
 <li><blockquote><p>We can formalize these principles in policy or in our communities: what technologies we use, how we assess and evaluate them, and how we get rid of technologies that already exist but maybe shouldn&#x27;t.</p></blockquote>
 <p class="tf-who"><a href="../guests/jathan-sadowski.html">Jathan Sadowski</a> <span>Associate Professor and ARC Future Fellow, Monash University · Q3 · Episode 4</span></p>
-<p class="tf-go"><a href="../transcripts/jathan-sadowski.html#p50" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: Jathan Sadowski</span></a><a href="https://www.youtube.com/watch?v=fMr3igPLRCM&amp;t=1939s" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: Jathan Sadowski</span> <span>(starts at 32:19)</span></a></p></li>
+<p class="tf-go"><a href="../transcripts/jathan-sadowski.html#p50" data-track="Topic finder|transcript">Transcript<span class="sr-only">: Jathan Sadowski</span></a><a href="https://www.youtube.com/watch?v=fMr3igPLRCM&amp;t=1939s" data-track="Topic finder|play">Hear it on YouTube<span class="sr-only">: Jathan Sadowski</span> <span>at 32:19</span></a></p></li>
 <li><blockquote><p>What are the real nodes of resistance or adoption that people are experiencing, and so what frameworks can we use to govern these technologies?</p></blockquote>
 <p class="tf-who"><a href="../guests/alex-rosenblat.html">Alex Rosenblat</a> <span>Director of Sociotechnical Research, The Markup &amp; CalMatters · Q3 · Episode 3</span></p>
-<p class="tf-go"><a href="../transcripts/alex-rosenblat.html#p48" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: Alex Rosenblat</span></a><a href="https://www.youtube.com/watch?v=o2Ws701FaAM&amp;t=1641s" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: Alex Rosenblat</span> <span>(starts at 27:21)</span></a></p></li>
+<p class="tf-go"><a href="../transcripts/alex-rosenblat.html#p48" data-track="Topic finder|transcript">Transcript<span class="sr-only">: Alex Rosenblat</span></a><a href="https://www.youtube.com/watch?v=o2Ws701FaAM&amp;t=1641s" data-track="Topic finder|play">Hear it on YouTube<span class="sr-only">: Alex Rosenblat</span> <span>at 27:21</span></a></p></li>
 <li><p class="tf-about">On fair rules for insurance and credit</p><blockquote><p>Nothing&#x27;s going to be perfect. Something will lean toward either too much cross-subsidization or too much reliance on immutable characteristics, and we have to hold hands and make some agreements about what is and isn&#x27;t allowed.</p></blockquote>
 <p class="tf-who"><a href="../guests/aaron-klein.html">Aaron Klein</a> <span>Senior Fellow, Brookings Institution · Q3 · Episode 2</span></p>
-<p class="tf-go"><a href="../transcripts/aaron-klein.html#p77" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: Aaron Klein</span></a><a href="https://www.youtube.com/watch?v=F9Hg7EHivNk&amp;t=2527s" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: Aaron Klein</span> <span>(starts at 42:07)</span></a></p></li>
+<p class="tf-go"><a href="../transcripts/aaron-klein.html#p77" data-track="Topic finder|transcript">Transcript<span class="sr-only">: Aaron Klein</span></a><a href="https://www.youtube.com/watch?v=F9Hg7EHivNk&amp;t=2527s" data-track="Topic finder|play">Hear it on YouTube<span class="sr-only">: Aaron Klein</span> <span>at 42:07</span></a></p></li>
 <li><blockquote><p>For us to dramatically change the way we deliver healthcare, we&#x27;re going to have to change the way we pay for healthcare and the way we regulate healthcare.</p></blockquote>
 <p class="tf-who"><a href="../guests/christopher-longhurst.html">Christopher Longhurst</a><a class="fn" href="#family-note" aria-label="Family member, see note below">*</a> <span>CEO, Seattle Children’s Hospital · Q1 · Episode 1</span></p>
-<p class="tf-go"><a href="../transcripts/christopher-longhurst.html#p25" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: Christopher Longhurst</span></a><a href="https://www.youtube.com/watch?v=_1wQL3Dj3Vs&amp;t=687s" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: Christopher Longhurst</span> <span>(starts at 11:27)</span></a></p></li>
+<p class="tf-go"><a href="../transcripts/christopher-longhurst.html#p25" data-track="Topic finder|transcript">Transcript<span class="sr-only">: Christopher Longhurst</span></a><a href="https://www.youtube.com/watch?v=_1wQL3Dj3Vs&amp;t=687s" data-track="Topic finder|play">Hear it on YouTube<span class="sr-only">: Christopher Longhurst</span> <span>at 11:27</span></a></p></li>
 </ul>
-  <p class="note" id="family-note">* Dr. Longhurst is our uncle.</p>
+  <p class="note" id="family-note">* Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>
 </div></section>
 <section class="band alt" aria-labelledby="talk"><div class="wrap">
   <h2 id="talk">Think or talk about it</h2>
@@ -77,7 +81,7 @@
 <section aria-labelledby="more"><div class="wrap">
   <h2 id="more">More questions</h2>
   <ul class="t-list"><li><a href="fair.html">Can AI be fair?</a><span>7 guests</span></li><li><a href="trust.html">Can you trust what AI tells you?</a><span>9 guests</span></li><li><a href="decide.html">Which decisions should people make, not AI?</a><span>8 guests</span></li><li><a href="power.html">Who gains from AI, and who gets left out?</a><span>7 guests</span></li></ul>
-  <div class="btns"><a class="btn gold" href="../topic-finder.html">Search all 24 interviews</a></div>
+  <div class="btns"><a class="btn gold" href="../topic-finder.html">Search for something else</a></div>
 </div></section>
 </main><footer class="site"><div class="footer-inner">
   <div class="footer-left">
@@ -85,9 +89,11 @@
     <p>© <span data-year>2026</span> Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · CC BY-NC-SA 4.0</p>
     <p>Follow the show on <a href="https://www.instagram.com/pathsofcuriositypod/">Instagram</a> and <a href="https://www.tiktok.com/@pathsofcuriositypod">TikTok</a></p>
   </div>
-  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="../episodes.html">All episodes</a><a href="../index.html#about">2027 season</a><a href="../year-1.html">2026 season</a><a href="../topic-finder.html">Topic finder</a><a href="../transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="../start-here.html">Start here</a><a href="../careers.html">Career library</a><a href="../bookshelf.html">Guest Bookshelf</a><a href="../families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="../teach-this.html">Teach This</a><a href="../lessons.html">Lessons</a><a href="../index.html#resources">Resources</a><a href="../counselors.html">Counselors</a><a href="../feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="../about.html">About us</a><a href="../press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="../privacy.html">Privacy</a><a href="../accessibility.html">Accessibility</a></div></div>
+  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="../episodes.html">All episodes</a><a href="../index.html#about">2027 season</a><a href="../year-1.html">2026 season</a><a href="../topic-finder.html">Search</a><a href="../transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="../start-here.html">Start here</a><a href="../career-quiz.html">Career quiz</a><a href="../games.html">Games</a><a href="../careers.html">Career library</a><a href="../majors.html">100 college majors</a><a href="../bookshelf.html">Guest Bookshelf</a><a href="../families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="../teach-this.html">Teach This</a><a href="../lessons.html">Lessons</a><a href="../index.html#resources">Resources</a><a href="../counselors.html">Counselors</a><a href="../feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="../about.html">About us</a><a href="../how-we-make-it.html">How we make it</a><a href="../be-a-guest.html">Be a guest</a><a href="../press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="../privacy.html">Privacy</a><a href="../accessibility.html">Accessibility</a></div></div>
 </div></footer>
 <script src="../js/site.js?v=48c273f7e8"></script>
-<script src="../js/pages.js?v=4a4c1bf6bf"></script>
+<script src="../js/pages.js?v=53e418ed8e"></script>
+<script src="../js/light-view.js?v=5f2177f573"></script>
+<script src="../js/explore.js?v=1e447e5f4f"></script>
 </body>
 </html>

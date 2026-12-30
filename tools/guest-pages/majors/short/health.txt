@@ -1,0 +1,113 @@
+@kinesiology-and-exercise-science
+b|Measure how you walk|AI can track your joints from ordinary video. A review of 22 studies found it good at walking speed and poor at ankles.
+p|Notice you’re in trouble mid-workout|Exercise physiologists watch people as they move and step in at signs of distress.
+p|Give a cancer survivor exercise advice|When researchers asked ChatGPT, only 1 of 14 answers was reasonably accurate.
+arg|Can an app be your coach?|Sure|It never gets tired, and newer tools may do better.|Hold on|Researchers who tested ChatGPT’s exercise advice said it was not accurate enough to counsel people.|They all need more testing.
+fit|How bodies move|Physics you can feel|Coaching a friend
+try|Film a squat|Film a friend from the side (ask first). Play it in slow motion. What do the knees, hips and back do?|Name the muscles|0
+pick|You jump. Which muscles push you off the ground?|Biceps=Those bend your arms. Try again.|*Calves and thighs=Yes. Now jump and feel them work.|Abs=They keep you steady. Something else does the pushing.
+play|body|You jump. Tap the two muscle groups that push you off the ground.
+near|physics|nursing|sport-management|nutrition-and-dietetics
+@health-sciences
+b|Choose which patients get extra help|Health systems use formulas to flag people. Depending on how they’re built, they can shrink racial gaps in care or make them worse.
+p|Ask who was left out of the data|A tool can’t ask that about itself.
+p|Take responsibility when care goes wrong|No tool can do that.
+arg|Can a formula be fair?|It can get fairer|Changing what goes into it can help.|It’s messy|The evidence is mixed, and fixing one thing can cost another.|Changing one number changes who gets care.
+fit|Biology|Asking “says who?”|Keeping your options open
+try|Check a health claim|Pick one you saw online this week. Look it up. What did it say, and what does the evidence say?|Search MedlinePlus|0
+pick|“9 out of 10 people felt better!” What should you ask first?|What did it cost?=Useful later. It won’t tell you if it works.|*How many people were tested?=Yes. It could have been just ten people.|Who is the famous person in the ad?=Celebrities get paid to say it.
+play|bayes|A test for a rare illness is right 9 times out of 10. You test positive. How likely is it that you’re sick?|About 1 person in 100 has this illness. Set your guess first.
+near|public-health|nursing|biology|health-care-administration
+@public-health
+b|Spot an outbreak early|A review of 67 studies found AI can notice outbreaks sooner. Poor data, bias and privacy are still problems.
+b|Look for tuberculosis on X-rays|South African researchers tested 12 programs. Some were quite accurate. Nearly all did worst with older people.
+p|Find out what’s making people sick|Epidemiologists track down the cause, then explain it to doctors, leaders and everyone else.
+arg|How much of your data would you share to stop an outbreak?|A lot|Better tracking can mean faster warnings.|Not much|Better tracking can also mean less privacy.|People disagree about where to draw the line.
+fit|Solving mysteries|Maps and numbers|Helping a whole town at once
+try|Look up your county|Compare it with the one next door on two measures. What could explain the difference?|County Health Rankings|0
+spread|Each sick person gives it to others. Drag to see what happens after five rounds.
+say|erin-holve|It’s really important to make sure you’re actually talking to people|health researcher
+pay|1|2|3|4
+near|statistics|nursing|sociology|geography-and-mapping
+@health-care-administration
+b|Predict which patients are at risk|About 65% of US hospitals used models for this. Of those, only 44% checked them for bias.
+b|Write and summarize|More than half of US hospitals said they’d likely be using generative AI by the end of 2025.
+p|Choose when there aren’t enough beds|Someone has to decide what matters most, and answer for it.
+arg|Does AI save hospitals money?|It might|That’s the hope behind a lot of these tools.|It might not|Buying, checking and training cost money too.|For most tools, it’s too early to say.
+fit|Running things|Spotting what slows everyone down|Asking salespeople hard questions
+try|Map the wait|Next time you’re at a clinic or pharmacy, draw every step from walking in to leaving. Mark where people wait.
+pick|A salesperson says an AI tool is “95% accurate.” What do you ask?|Does it come in blue?=Bold. Try a harder question.|*Accurate on whose patients?=Yes. A tool can do well in one hospital and worse in yours.|Can we have it today?=Slow down. Check it first.
+play|stock|About 20 patients a day need a bed. How many beds should this hospital keep?|beds|Some days are quiet and some are packed. Pick a number and run the month.
+say|julia-adler-milstein|I definitely think AI has created a need for what we usually call AI governance, which is the oversight of AI tools.|who studies technology in health care
+near|business-administration|health-information-and-informatics|public-health|human-resources
+@speech-language-and-hearing-sciences
+a|Quiet a noisy restaurant|Some hearing aids use AI to turn down the background.
+b|Understand unusual speech|Speech recognition did worse with people who have speech disorders. Training it on each person’s own voice helped.
+p|Help someone speak again after a stroke|It takes practice, courage and someone who believes you can.
+arg|Can an app replace a speech therapist?|Not yet|In one survey, 84% of students agreed ChatGPT can’t replace one.|Who knows?|A review of 24 studies found few had compared the two.|Someone still has to run that comparison.
+fit|Really listening|Languages|Little kids or older adults
+try|Break the captions|Turn on automatic captions for a quiet voice, then for a noisy one. Count the mistakes in a minute.|How speech develops|0
+pick|Say “pat,” then “bat.” What changes?|Your lips=They do the same thing both times. Look lower.|*Your throat=Yes. Put a hand on it. It buzzes sooner for the b.|Your tongue=It barely moves. Look lower.
+play|sort|Put a hand on your throat and say each sound. Does it buzz?|It buzzes|No buzz|You just sorted sounds the way speech experts do.|zzz=1=Z buzzes.|sss=2=S is only air.|vvv=1=V buzzes.|fff=2=F is only air.|mmm=1=M buzzes, and even your nose joins in.|shh=2=That one is quiet, of course.
+near|linguistics|psychology|special-education|neuroscience
+@nutrition-and-dietetics
+b|Count what’s on your plate|Apps can guess from a photo. They still struggle with portions, mixed dishes and foods from many cultures.
+p|Plan a teenager’s diet safely|In one study, AI plans came out about 700 calories a day lower than a dietitian’s.
+p|Fit a plan to a family’s culture and religion|Dietitians build that in, along with lab results.
+arg|Do food apps help people eat better?|They can help|Measuring food gets easier.|Be careful|Measuring isn’t eating well, and tracking every bite isn’t healthy for everyone.|It depends on the person.
+fit|Cooking|Chemistry you can eat|Spotting bad advice
+try|Quiz a chatbot|Ask it how much protein is in five foods you like. Then check the government’s numbers. (Skip this if counting food isn’t good for you.)|FoodData Central|0
+pick|Which is the best sign a diet tip is worth trusting?|A celebrity does it=Fame isn’t evidence.|It works in three days=Quick promises are a warning sign.|*It links to a real study=A good start. Now see who was in the study.
+play|spot|Ingredients are listed from most to least. Which bread is mostly whole grain?|Hearty Multigrain: wheat flour, water, oats, barley, honey=0=Many grains, but the main one is wheat flour. That isn’t whole grain.|Honey Wheat: enriched wheat flour, water, honey, whole wheat flour=0=There’s some whole wheat, in fourth place. Less of it than honey.|Plain Sandwich: whole wheat flour, water, yeast, salt=1=Yes. The first ingredient is whole wheat. The fancy names on the others were on the front, not in the list.|Dark Country: wheat flour, water, molasses, rye flour=0=The dark color comes from molasses.
+near|food-science|kinesiology-and-exercise-science|biology|public-health
+@medical-laboratory-science
+b|Look for germs under a microscope|A 2026 review found AI microscopes about as accurate as the standard methods for several tests in small labs.
+p|Notice the tube has the wrong name on it|A mislabeled tube can fool software.
+p|Make sure the result is right|Lab workers check the findings and keep the machines running.
+arg|If machines count the cells, are there fewer jobs?|Maybe|That’s one task off the list.|Maybe not|People may spend more time on strange samples and on checking the machines.|Would you trust a count with no person behind it?
+fit|Puzzles with real stakes|Following steps exactly|Chemistry
+try|Sort real cells|Scientists need volunteers to sort microscope pictures. Find a project with cells.|Zooniverse|0
+order|Your blood test has five steps. Tap them in order.|Right. A mix-up at any step ruins the rest.|Take the blood|Label the tube|Run the test|Check the result|Tell the doctor
+play|sort|Does the tube match the form? A mix-up could hurt someone.|Run the test|Stop|In a real lab, you’d check hundreds a day. That’s why labs also use bar codes.|Tube: Maria Lopez, 3/14/2008<br>Form: Maria Lopez, 3/14/2008=1=Name and birthday both match.|Tube: Jon Baker, 7/02/1996<br>Form: John Baker, 7/02/1996=2=Jon or John? Find out first.|Tube: Ana Silva, 11/21/1987<br>Form: Ana Silva, 11/12/1987=2=The birthday is off: 21 or 12.|Tube: Lee Chen, 5/30/2001<br>Form: Chen Lee, 5/30/2001=2=Same names, flipped. It might be the same person. You can’t guess.|Tube: Omar Haddad, 9/09/1975<br>Form: Omar Haddad, 9/09/1975=1=Both match.|Tube: Grace Kim, 1/08/1969<br>Form: Grace Kim, 1/08/1996=2=Two numbers traded places.
+near|microbiology|biochemistry-and-molecular-biology|nursing|chemistry
+@medical-imaging-and-radiation-therapy
+b|Find breast cancer on a scan|In a German study of 463,094 women, doctors using AI found 17.6% more cancers without calling back more women.
+b|Outline organs before radiation|AI can draw the lines. In one British project it saved time at 80% of the hospitals.
+p|Calm a nervous patient|Technologists explain what’s about to happen, help you into position and watch over you.
+arg|Will AI take over the scans?|No|81% of British radiographers in a survey agreed it won’t replace them in the long run.|But…|Many worried about losing their skills, and 71% had no AI training.|Learning the tools is part of the job now.
+fit|How bodies look inside|Machines|Being the calm one
+try|Explain a scan|Pick two scans, like an MRI and a CT. Make a one-page chart for a nervous patient. What will it feel like?|RadiologyInfo.org|0
+pick|Which scan uses a giant magnet?|X-ray=That one uses radiation.|CT=That’s many X-rays put together.|*MRI=Yes. That’s why you leave metal outside the room.
+play|slice|A scan shows a mystery object one slice at a time. Drag through it. What is it?
+near|nursing|physics|respiratory-care|biomedical-engineering
+@pharmaceutical-sciences
+b|Dream up a new medicine|One company used AI to pick a target and design a drug for lung scarring. It took about 18 months to find a candidate.
+b|Get a drug through testing|In a 2024 study, 80% to 90% of drugs found with AI passed the first round. In the second, about 40% did, close to the usual rate.
+p|Decide it’s safe to try on a person|People make that call, and regulators review the evidence.
+arg|Will AI bring us better medicines?|Hopefully|It can get you to the starting line faster.|Wait and see|The hard part has always been proving a drug helps people.|Come back in ten years.
+fit|Chemistry|Being very careful|Helping people you’ll never meet
+try|Spin a molecule|Find a protein that a medicine acts on. Turn it around in 3D and sketch where the drug fits.|Open PDB-101|0
+pick|Why do drug trials give some people a fake pill?|To save money=No, trials are expensive either way.|*To see if the real one beats hope=Yes. People can feel better just because they expect to.|To trick them=No. They’re told it could happen.
+play|trial|This pill does nothing. Half of people get better anyway. How good can it look?
+near|biochemistry-and-molecular-biology|chemistry|medical-laboratory-science|biology
+@health-information-and-informatics
+b|Turn a sprained ankle into a code|Every diagnosis gets one. The best chatbot in one test got the exact code less than half the time, and some were made up.
+p|Fix a wrong code|It can follow a patient or change a bill, so someone has to catch it.
+p|Get doctors, coders and lawyers to agree|They all need the same system to work.
+arg|Will AI do the coding by itself?|It’s getting there|A model trained just for this got 69% exactly right.|Not so fast|That leaves a lot of records for a person to fix.|Would you want a person to check yours?
+fit|Computers and health care|Tidying up a mess|Keeping secrets
+try|Find the code|Look up “sprained ankle.” How many codes are there? Ask a chatbot for one, then check it.|Search the codes|0
+pick|Which password is hardest to guess?|Fluffy2010=Pet plus a year. Easy to guess.|P@ssw0rd=Everyone knows that trick.|*purple-ladder-soup-canyon=Yes. Long and random wins.
+play|who|We took the names off a town’s health records. How few facts does it take to find one person?|20,000 people live here. Tap facts you might know about a neighbor.
+say|natalie-pageler|In fact, the technology can often be the smallest piece.|children’s doctor, on bringing new technology into hospitals
+near|information-technology-and-information-systems|health-care-administration|data-science-and-analytics|cybersecurity
+@respiratory-care
+b|Adjust a tiny baby’s oxygen|In a study of 69 premature babies, those on an automatic system spent 11 days on a ventilator, compared with 40.
+b|Tell when someone can breathe alone|Researchers are testing AI that predicts it. Many doctors don’t know the tools yet.
+p|Help with CPR|Respiratory therapists are there in emergencies.
+arg|The computer says the patient is ready. You don’t think so.|Trust the computer|It has seen more patients than you ever will.|Trust yourself|You can see this one.|There’s no single accepted answer. What would you do?
+fit|Staying calm|How bodies work|Helping right now
+try|Watch the air|Check your air quality every day for a week. Who in your town would the worst day hurt most?|How the lungs work|0
+breathe|Try to breathe with the circle.
+say|natalie-pageler|we really need to gain the perspectives of all of our caregivers across the health system, our pediatricians, our nurses, our respiratory therapists|children’s doctor
+near|nursing|medical-imaging-and-radiation-therapy|biology|kinesiology-and-exercise-science

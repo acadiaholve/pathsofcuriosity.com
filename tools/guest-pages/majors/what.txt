@@ -1,0 +1,100 @@
+nursing|You learn to care for people who are sick or hurt, in class and in real hospitals.
+kinesiology-and-exercise-science|You study how the body moves, and how exercise trains it and helps it heal.
+health-sciences|You take a bit of everything in health care, then choose where to go deeper.
+public-health|You study how to keep whole towns and countries healthy, not one patient at a time.
+health-care-administration|You learn to run hospitals and clinics: the money, the staff and the rules.
+speech-language-and-hearing-sciences|You study how people speak and hear, and how to help when that gets hard.
+nutrition-and-dietetics|You study what food does in the body, and how to help people eat well.
+medical-laboratory-science|You learn to test blood and other samples, so doctors know what is wrong.
+medical-imaging-and-radiation-therapy|You learn to take X-rays and scans safely, or to give radiation treatment.
+pharmaceutical-sciences|You study how medicines are designed, made and tested. Being a pharmacist takes more school.
+health-information-and-informatics|You learn to organize, protect and make sense of medical records.
+respiratory-care|You learn to help people who have trouble breathing.
+biology|You study living things, from single cells to whole forests.
+environmental-science-and-studies|You study air, water, land and living things, and how to solve problems like pollution.
+biochemistry-and-molecular-biology|You study the chemistry inside living things, like proteins and DNA.
+neuroscience|You study the brain and nerves, from single cells to behavior.
+animal-and-veterinary-science|You study how animals grow and stay healthy, mostly farm animals. Being a vet takes more school.
+forestry-wildlife-and-natural-resources|You learn to protect and use forests, water, fish and wildlife.
+agribusiness|You learn to run a farm or a food business.
+geology-and-earth-science|You study rocks, water, volcanoes, earthquakes and the Earth’s long history.
+microbiology|You study living things too small to see, like bacteria and viruses.
+plant-and-soil-sciences|You study how to grow and protect crops, and how to keep soil healthy.
+marine-biology|You study life in the ocean, from microbes to whales.
+food-science|You study how to turn crops into food that is safe, lasts and tastes good.
+atmospheric-science-and-meteorology|You study weather, climate and the air around us, with a lot of math.
+bioinformatics|You use code to answer questions in biology, like which genes matter in a disease.
+computer-science|You study how computers work and how to solve problems with code. There’s math, too.
+information-technology-and-information-systems|You learn to set up and run the computers, networks and data a workplace needs.
+mathematics|You study numbers, shapes and logic, and how to prove something is always true.
+chemistry|You study what things are made of and how they change.
+cybersecurity|You learn to find weak spots in computer systems and protect them.
+information-science|You study how information is found, organized and used. Think libraries plus computers.
+physics|You study matter, energy and the rules they follow, from tiny particles to the universe.
+statistics|You learn to collect data and tell a real pattern from luck.
+data-science-and-analytics|You learn to find answers in huge piles of data, using math and code.
+software-engineering|You learn to design, build and fix big programs, usually as a team.
+game-design|You learn to make games: the rules, stories, art, sound and code.
+actuarial-science|You use math to put a price on risk. How likely is a flood, and what should insurance cost?
+astronomy-and-astrophysics|You study stars, galaxies and how the universe works. It’s mostly physics and code.
+human-computer-interaction|You study how people use technology, and design things that are easy to use.
+artificial-intelligence|You study how to make computers see, plan and use language. Expect math and code.
+mechanical-engineering|You learn to design things that move, like engines, tools and robots.
+electrical-engineering|You learn to put electricity to work, from tiny circuits to the power grid.
+civil-engineering|You learn to design roads, bridges, water systems and buildings.
+computer-engineering|You study both sides of a computer: the chips and the code that runs on them.
+biomedical-engineering|You use engineering to solve health problems, with things like scanners and artificial joints.
+chemical-engineering|You learn to turn chemistry into products by the ton, like fuel, medicine and food.
+aviation|You study how flying works. Some programs train pilots, and others teach airports or repairs.
+aerospace-engineering|You learn to design and test aircraft and spacecraft.
+construction-management|You learn to run building projects: the schedule, the money, the safety and the crews.
+industrial-engineering|You learn to make factories, hospitals and airports run better.
+architecture-and-landscape-architecture|You learn to design buildings, or parks and outdoor places.
+environmental-engineering|You learn to build the systems that keep air, water and land clean.
+urban-planning|You study how cities grow, and how to plan homes, roads and parks.
+materials-science-and-engineering|You study what things are made of, and how to make them stronger, lighter or cleaner.
+robotics-and-mechatronics|You learn to build machines that sense and move, using mechanics, electronics and code.
+business-administration|You learn a bit of everything about running a business: money, marketing, people and law.
+finance|You study how people, companies and governments raise, invest and protect money.
+marketing|You study what customers want and how to reach them.
+accounting|You learn to track, check and explain where an organization’s money goes.
+sport-management|You learn the business side of sports: running teams, events and stadiums.
+human-resources|You learn how workplaces hire, train, pay and support people.
+hospitality-and-tourism|You learn to run hotels, restaurants, events and trips.
+supply-chain-and-logistics|You study how things get made, stored and moved to the store on time.
+psychology|You study how people think, feel and act, and how to test ideas about it fairly.
+criminal-justice-and-criminology|You study police, courts, prisons and why crime happens.
+political-science|You study governments, elections and power, here and around the world.
+economics|You study how people and countries choose when there isn’t enough of something. There’s math.
+sociology|You study groups, families and schools, and why some people get more than others.
+social-work|You learn to support people through hard times and connect them with help.
+human-development-and-family-studies|You study how people grow, from babies to old age, and how families work.
+anthropology|You study people everywhere, past and present: cultures, languages, bones and ancient sites.
+international-relations|You study how countries deal with each other: war, trade and peace.
+legal-studies|You study how laws are made and how courts work. Law school comes later, if you want it.
+public-policy-and-administration|You learn how governments make decisions, pay for them and see if they worked.
+geography-and-mapping|You study places and people, and learn to make maps with a computer.
+cognitive-science|You study how minds work, using psychology, computers, philosophy and brain science.
+forensic-science|You use biology and chemistry to study evidence from crimes.
+elementary-education|You learn to teach young children all the main subjects, with practice in real classrooms.
+early-childhood-education|You study how children up to about age eight learn, and how to teach through play.
+special-education|You learn to teach students with disabilities, so each one can take part.
+secondary-education|You learn to teach middle or high school, plus the subject you’ll teach.
+english-literature-and-writing|You read stories, poems, plays and essays closely, and learn to write well.
+history|You study the past through evidence, like letters, records, photos and objects.
+world-languages|You learn to speak, read and write another language, and get to know its cultures.
+philosophy|You study big questions, like what is fair and what we can know, and how to argue well.
+religious-studies|You study what people believe and do in many religions. You’re not taught to follow one.
+ethnic-and-gender-studies|You study the history and culture of racial and ethnic groups, women and gender, and who has power.
+linguistics|You study how language works: its sounds, its grammar and how children learn it.
+communication-and-media-studies|You study how people share messages, from a talk with a friend to news and social media.
+studio-art|You make art, like painting, sculpture, prints and photos, and learn to talk about it.
+public-relations-and-advertising|You learn to plan messages that build trust or sell something.
+music|You study how music works and how to make it, whether you play, write, record or teach.
+theatre|You learn to put on plays: acting, directing, design and running the show.
+film-and-video-production|You learn to tell stories with a camera, sound and editing.
+journalism|You learn to find out what’s true and report it.
+graphic-design|You learn to explain ideas with words, pictures, color and layout.
+interior-design|You learn to plan rooms that are safe, useful and good-looking.
+animation|You learn to make drawings and models move, for films, games and ads.
+fashion-design|You learn to design clothes and get them made, from sketch to finished piece.
