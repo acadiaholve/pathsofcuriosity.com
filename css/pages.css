@@ -437,7 +437,7 @@ main p a, .know-list a { text-underline-offset: 3px; }
 .doc .boilerplate { background: #101a52; border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; color: var(--white); }
 .doc .quote { margin: 16px 0 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--gold); max-width: 780px; }
 .doc .quote p { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; line-height: 1.5; color: var(--white); }
-.doc .quote footer { margin-top: 6px; font-size: 14px; color: var(--gray); }
+.doc .quote footer { margin-top: 6px; font: 400 14px/1.5 "DM Sans", sans-serif; color: var(--gray); }
 .doc > .btns { margin: 16px 0 8px; }
 
 /* Clip guide for teachers (Dec 23) */
