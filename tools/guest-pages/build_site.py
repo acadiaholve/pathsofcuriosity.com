@@ -688,10 +688,10 @@ def career_pages(gs):
                                            search_text.crumbs(("Career library", "careers.html"), (c["name"], careers.href(c))), game=True)
     return out
 
-def games_page():
+def games_page(gs):
     top, end = head(f"Career games for teens: try {len(careers.CAREERS)} jobs{SUFFIX}", "Free one-minute games for students: spot the broken bone, light the LED, judge a case or plan a hospital shift. No sign-up, nothing saved.", "", "Games"), footer("")
     for c in ("job-games", "games"): top = top.replace("</head>", f'<link rel="stylesheet" href="css/{c}.css?v={ver(f"css/{c}.css")}"/>\n</head>', 1)
-    return "".join([top, header("", "start"), games.body(), end.replace("</body>", f'<script src="js/job-games.js?v={ver("js/job-games.js")}"></script>\n</body>', 1)])
+    return "".join([top, header("", "start"), games.body(gs), end.replace("</body>", f'<script src="js/job-games.js?v={ver("js/job-games.js")}"></script>\n<script src="js/games.js?v={ver("js/games.js")}"></script>\n</body>', 1)])
 
 def quiz_page(gs):
     top = head(f"Career quiz for teens: find a job and an episode to try{SUFFIX}", "A seven-question career quiz for students. Get a podcast episode to start with, two more guests to hear and five jobs to look up.", "", "Career quiz")
@@ -897,7 +897,7 @@ if __name__ == "__main__":
         (OUT / rel).write_text(page, encoding="utf-8")
     (OUT / majors.WORDS).write_text(majors.words_json(), encoding="utf-8")
     (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")
-    (OUT / "games.html").write_text(games_page(), encoding="utf-8")
+    (OUT / "games.html").write_text(games_page(gs), encoding="utf-8")
     update_home(eps, gs, nxt)
     link_previews.add_tags(OUT, ver)
     update_sitemap(listed, before)
