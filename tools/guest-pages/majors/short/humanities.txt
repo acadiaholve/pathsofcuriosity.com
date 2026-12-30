@@ -34,7 +34,7 @@ near|linguistics|international-relations|hospitality-and-tourism|secondary-educa
 b|Give advice about right and wrong|Americans rated an AI’s advice slightly more moral than a newspaper ethics expert’s. That doesn’t make it right.
 b|Change your mind|ChatGPT gave different answers to the same moral question. It still swayed people, more than they realized.
 p|Decide what matters|Data can help. It can’t choose for you.
-arg|Could a machine ever be conscious?|Maybe|In 2023, a group of experts said no AI was, but saw no clear barrier.|Who knows?|Another philosopher says the science is too young to tell.|Welcome to philosophy.
+arg|Could a machine ever be conscious?|Maybe|In 2023, a group of experts said no AI was, but saw no clear barrier.|Who knows?|One philosopher says the science is too young to tell.|Welcome to philosophy.
 fit|Big questions|Arguing for fun|“But why?”
 try|Three sentences|Read one short essay. Explain it to a friend in three sentences. Then say why it might be wrong.|Pick an essay|0
 pick|You replace every part of a ship, one at a time. Is it still the same ship?|Yes=Then what if someone rebuilds the old parts into a second ship?|No=Then which piece was the one that changed it?|It depends what “same” means=Now you’re doing philosophy.

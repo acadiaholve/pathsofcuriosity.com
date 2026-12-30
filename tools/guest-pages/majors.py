@@ -166,6 +166,7 @@ def _json(d): return json.dumps(d, ensure_ascii=False, separators=(",", ":")).re
 def _tile(t, base): return f'<li data-k="{t["k"]}" style="--c:var(--{t["f"]})"><a href="{base}{t["g"]}.html">{e(t["full"])}</a></li>'
 def _t(s): return e(s, quote=False)
 def _src(rows, note):
+    rows = [[re.sub(r"\"([^\"]+)\"", "\u201c\\1\u201d", r[0]), *r[1:]] for r in rows]
     li = "".join(f'<li><a href="{e(s[1])}">{_t(s[0])}</a>{". " + _t(s[2]) if len(s) > 2 else ""}</li>' for s in rows)
     return f'<div class="src"><div class="w"><details><summary>Sources</summary><ul>{li}</ul><p class="fine">{note}</p></details></div></div>'
 PAY_NOTE = 'Pay is the midpoint for May 2025, and job growth is a government estimate for 2025 to 2035. Both are from the US Bureau of Labor Statistics. O*NET information is from the US Department of Labor, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.'

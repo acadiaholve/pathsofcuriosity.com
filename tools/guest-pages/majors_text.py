@@ -96,7 +96,7 @@ def hear(major, said=None):
     return [[x, who(x), *EP[x], None] for x in l] + [[k, v["name"], v["title"], v["mins"], coming(k)] for k, v in SOON.items() if major in v["majors"].split()]
 
 LK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
-cap=lambda x:x[0].upper()+x[1:]
+cap=lambda x:x if x.startswith('iN') else x[0].upper()+x[1:]
 def pay(sec,idx):
     rows=[[c.strip() for c in l.strip('| \n').split('|')] for l in next(v for k,v in sec.items() if k.startswith('Careers')).split('\n') if l.startswith('| [')or(l.startswith('| ') and '$' in l)]
     P=[];S=[]
@@ -109,7 +109,7 @@ def pay(sec,idx):
         if not g: assert re.search('[Ll]ittle|0%',o),(name,o)
         P.append([name,num,sch.rstrip('.')+'. '+o2+'.']+([CAR[name]] if name in CAR else []))
         if not num: P[-1][2]+=' '+re.sub(r'\[|\]\([^)]*\)','',p).rstrip('.')+'.' if 'hour' in p else ''
-        if m:S.append(['Pay and outlook: '+name[0].lower()+name[1:],m[2]])
+        if m:S.append(['Pay and outlook: '+(name if name[1].isupper() else name[0].lower()+name[1:]),m[2]])
     return P,S
 def sources(sec):
     S=[];seen=set()
