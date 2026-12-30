@@ -6,7 +6,7 @@
 
 Paths of Curiosity in an AI World is a podcast by Acadia and Alora Holve. We used AI tools to research and write this guide. AI can make mistakes, including ones that sound right, so we checked the facts and quotes against their sources.
 
-No outside expert has reviewed the guide. If you work in one of these fields and see something wrong, please [write to us](mailto:pathsofcuriosity@gmail.com).
+No outside expert has reviewed the guide. If you work in one of these fields and see something wrong, please [write to us](https://pathsofcuriosity.com/index.html?page=majors/how-we-made-it.html#mistake).
 
 ## Where the facts come from
 
