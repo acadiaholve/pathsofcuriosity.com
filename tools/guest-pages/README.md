@@ -64,3 +64,7 @@ Pages for one kind of visitor (`email-someone.html` and its neighbors): words, s
 PDFs, every time: after making or remaking any PDF, run `python3 tools/a11y/fix_pdf_tags.py` (needs pikepdf and pymupdf). It repairs the hidden tags screen readers use and changes nothing on the printed page. If it says "check by eye", compare that table's rows with the page.
 
 Quiz printouts: `QN_Whats_Your_Spark_Quiz_low-ink.pdf` is the quiz page printed from Playwright (`page.pdf` with print media, Letter, `preferCSSPageSize`, `printBackground`, `tagged`). Print it again whenever a quiz page changes; it should stay four pages with the score box on page 3.
+
+## Light view
+
+The "Light view" button at the top of every page. `light_view.py` works out a light color for every dark one and writes it in a marked block at the end of each file in `css/` (and inside `index.html`, `404.html`, the quizzes and the career maps). `build_site.py` runs it, so a new style sheet gets a light version by itself. Never edit the marked blocks. The palette is at the top of `light_view.py`: a cream page, near-white cards, navy text and buttons, blue links and four pale tints. Don't add bright colors. `js/light-view.js` carries the choice in the page address (`?view=light`), because the privacy page promises that nothing is saved. A script that opens another page should use `viewLink('page.html')`. Check both views after any color change.
