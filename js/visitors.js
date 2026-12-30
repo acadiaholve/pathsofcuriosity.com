@@ -10,7 +10,7 @@
   }
   const card = document.getElementById('v-card');
   if (card) {
-    const all = [...document.querySelectorAll('.v-asks li')].map(x => [x.closest('div').querySelector('h3').textContent, x.textContent]), when = document.getElementById('v-when'); let left = [];
+    const all = [...document.querySelectorAll('.v-moments li li')].map(x => [x.closest('.v-moments > li').querySelector('h3').textContent, x.textContent]), when = document.getElementById('v-when'); let left = [];
     const deal = () => { if (!left.length) left = all.filter(q => q[1] !== card.textContent).sort(() => Math.random() - .5); [when.textContent, card.textContent] = left.pop(); };
     document.getElementById('v-deal').hidden = false; deal(); document.getElementById('v-more').addEventListener('click', deal);
   }

@@ -28,7 +28,7 @@ ART = {
  "letter": _svg('<path d="M30 70 125 18l95 52v80H30z" fill="#0f38a0"/><rect x="52" y="30" width="146" height="110" rx="5" fill="#fff"/><path d="M70 52h64M70 68h108M70 82h108M70 96h72" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M30 70l95 56 95-56v80H30z" fill="#2f62d9"/><path d="M30 150l78-34M220 150l-78-34" stroke="#0f38a0" stroke-width="3"/><circle cx="178" cy="50" r="13" fill="#f2c14e"/>'),
  "signs": _svg('<g stroke="#0a1140" stroke-width="7" stroke-linecap="round"><path d="M48 80v70M125 66v84M202 80v70"/></g><rect x="14" y="36" width="68" height="50" rx="9" fill="#0f38a0"/><rect x="84" y="16" width="82" height="58" rx="9" fill="#fff"/><rect x="168" y="36" width="68" height="50" rx="9" fill="#139a83"/><g font-family="Georgia,serif" font-weight="700" text-anchor="middle"><text x="48" y="70" font-size="26" fill="#fff">AI</text><text x="125" y="53" font-size="24" fill="#0a1140">both</text></g><circle cx="202" cy="53" r="8" fill="#fff"/><path d="M186 78c0-20 32-20 32 0z" fill="#fff"/>'),
  "cards": _svg('<g transform="rotate(-9 62 100)"><rect x="24" y="40" width="70" height="100" rx="9" fill="#fff"/><path d="M40 62h38M40 76h28" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M34 52l50 76M84 52l-50 76" stroke="#d8453a" stroke-width="7" stroke-linecap="round"/></g><rect x="92" y="28" width="70" height="108" rx="9" fill="#0f38a0"/><path d="M108 52h38M108 66h26" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><circle cx="127" cy="102" r="15" fill="#f2c14e"/><g transform="rotate(9 200 100)"><rect x="164" y="40" width="70" height="100" rx="9" fill="#139a83"/><path d="M180 62h38M180 76h28" stroke="#d6f5ef" stroke-width="6" stroke-linecap="round"/><path d="M186 118l14-26 14 26z" fill="#fff"/></g>'),
- "talk": _svg('<path d="M18 22h112a12 12 0 0 1 12 12v42a12 12 0 0 1-12 12H62l-24 22V88H18A12 12 0 0 1 6 76V34a12 12 0 0 1 12-12z" fill="#0f38a0"/><path d="M30 46h84M30 62h54" stroke="#c9d8fb" stroke-width="7" stroke-linecap="round"/><path d="M120 66h112a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12h-14v22l-26-22h-72a12 12 0 0 1-12-12V78a12 12 0 0 1 12-12z" fill="#fff" stroke="#0a1140" stroke-width="2.5"/><circle cx="150" cy="95" r="7" fill="#d8453a"/><circle cx="176" cy="95" r="7" fill="#f2c14e"/><circle cx="202" cy="95" r="7" fill="#139a83"/>'),
+ "talk": _svg('<path d="M20 12h104a13 13 0 0 1 13 13v58a13 13 0 0 1-13 13H62l-25 22V96H20A13 13 0 0 1 7 83V25a13 13 0 0 1 13-13z" fill="#0f38a0"/><path d="M58 42c0-17 28-17 28 0 0 11-14 11-14 22" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="72" cy="79" r="5" fill="#fff"/><path d="M130 62h98a13 13 0 0 1 13 13v36a13 13 0 0 1-13 13h-12v22l-26-22h-60a13 13 0 0 1-13-13V75a13 13 0 0 1 13-13z" fill="#fff" stroke="#0a1140" stroke-width="2.5"/><path d="M136 84h84M136 102h52" stroke="#9db8ea" stroke-width="7" stroke-linecap="round"/>'),
 }
 
 # ---------- Students: email someone whose job you like ----------
@@ -41,15 +41,16 @@ SAFE = ["<strong>Show a parent or another adult you trust</strong> before you se
         "<strong>Use your first name.</strong> Leave out your address, phone number, school and photos.",
         "<strong>Meet by video or at their workplace,</strong> with an adult you trust there.",
         "<strong>If anything feels odd, stop</strong> and show an adult. You don\u2019t owe anyone a reply."]
-WHO = [("Someone nearby", "A vet, a builder, a city planner. Look for a work email on their website."),
-       ("Someone you read about", "A name in a news story, or the author of a book you liked."),
-       ("Someone who was in your shoes", "Ask your counselor if a former student does the job now.")]
+AFTER = [("First", "Pick someone", "Someone nearby, like a vet or a city planner. The author of a book you liked. Or ask your counselor about a former student."),
+         ("They answer", "Say thank you within a day", "Tell them one thing you\u2019ll do because of it."),
+         ("A week goes by", "Send one short, friendly reminder", "Then leave it."),
+         ("Still nothing", "Write to someone else", "It happens to everyone.")]
 
 def email_page():
     swaps = "".join(f'<li><span class="no">Instead of \u201c{e(a)}\u201d</span><span class="yes"><span class="sr-only">Ask: </span><span>{e(b)}</span></span></li>' for a, b in SWAPS)
     f = lambda i, label, eg, cls="", more="": f'<div{cls}><label class="v-f" for="v-{i}">{label}</label><input type="text" id="v-{i}" placeholder="{e(eg)}" autocomplete="off" maxlength="160"/>{more}</div>'
     m = lambda i, eg: f'<mark data-f="{i}">{e(eg)}</mark>'
-    return f'''<main id="main" class="v">
+    return f'''<main id="main" class="v sun">
 {hero("For students", "Email someone whose job you like", "A few sentences can get you a real answer. Write yours here.", "letter")}
 <section class="wide" aria-labelledby="write">
   <h2 id="write">Write your email</h2>
@@ -88,21 +89,13 @@ def email_page():
   <h2 id="safe">Stay safe</h2>
   <ul class="v-list">{"".join(f"<li>{s}</li>" for s in SAFE)}</ul>
 </section>
-<section aria-labelledby="who">
-  <h2 id="who">Who could you write to?</h2>
-  <ul class="v-cols">{"".join(f"<li><h3>{e(t)}</h3><p>{e(d)}</p></li>" for t, d in WHO)}</ul>
-  <p style="margin-top:12px">Is it for one of our guests? <a href="index.html#ask">Send us the question</a>, and we may ask it in an interview.</p>
-  {said("aaron-klein", "People will respond. You reached out to me, and I didn\u2019t know you.", "[Aaron Klein], economist, on saying yes to our interview")}
-</section>
-<section aria-labelledby="next">
-  <h2 id="next">Then what?</h2>
-  <ul class="v-cols">
-    <li><h3>They answer</h3><p>Say thank you within a day. Tell them one thing you\u2019ll do because of it.</p></li>
-    <li><h3>A week goes by</h3><p>Send one short, friendly reminder. Then leave it.</p></li>
-    <li><h3>Still nothing</h3><p>It happens to everyone. Write to someone else.</p></li>
-  </ul>
-  {said("gabriel-wardi", "don\u2019t get discouraged if you reach out to someone you really want to work with and they don\u2019t respond.", "[Dr. Gabriel Wardi], emergency doctor")}
-  <p class="v-print"><a href="{PDF}Email_Someone_low-ink.pdf" data-track="Email Someone|view">Print a fill-in copy (PDF)</a></p>
+<section class="wide" aria-labelledby="next">
+  <h2 id="next">Before and after you send it</h2>
+  <ul class="v-plan">{"".join(f'<li><span class="m">{a}</span><h3>{b}</h3><div><p>{c}</p></div></li>' for a, b, c in AFTER)}</ul>
+  <div class="v-pair">{said("aaron-klein", "People will respond. You reached out to me, and I didn\u2019t know you.", "[Aaron Klein], economist, on saying yes to our interview")}
+  {said("gabriel-wardi", "don\u2019t get discouraged if you reach out to someone you really want to work with and they don\u2019t respond.", "[Dr. Gabriel Wardi], emergency doctor")}</div>
+  <p class="v-print">Is it for one of our guests? <a href="index.html#ask">Send us the question</a>, and we may ask it in an interview.</p>
+  {pdf_link("Email_Someone_low-ink.pdf", "Print a fill-in copy (PDF)")}
 </section>
 </div></main>'''
 
@@ -291,9 +284,9 @@ INSTEAD = [("What do you want to be?", "What do you want to try next?", ""),
 TURN = ["What did you want to be at my age?", "What was the worst job you ever had?", "What has AI changed in your day, if anything?", "What would you do differently?"]
 
 def parent_page():
-    asks = "".join(f'<div><h3>{h}</h3><ul>{"".join(f"<li>{e(q)}</li>" for q in qs)}</ul></div>' for h, qs in ASKS)
+    asks = "".join(f'<li><h3 class="m">{h}</h3><ul>{"".join(f"<li>{e(q)}</li>" for q in qs)}</ul></li>' for h, qs in ASKS)
     sw = "".join(f'<li><span class="no">Instead of \u201c{e(a)}\u201d</span><span class="yes"><span class="sr-only">Try: </span><span>{e(b)}</span>{f" {c}" if c else ""}</span></li>' for a, b, c in INSTEAD)
-    return f"""<main id="main" class="v rose">
+    return f"""<main id="main" class="v">
 {hero("For parents and families", "Questions to ask at home", "Skip \u201cWhat do you want to do with your life?\u201d Start small.", "talk")}
 <section class="wide tint" aria-labelledby="one">
   <h2 id="one">Ask one tonight</h2>
@@ -302,8 +295,8 @@ def parent_page():
   {pdf_link("Questions_at_Home_low-ink.pdf", "Print all 12 as cards (PDF)")}
 </section>
 <section class="wide" aria-labelledby="all">
-  <h2 id="all">All 12</h2>
-  <div class="v-asks">{asks}</div>
+  <h2 id="all">Pick your moment</h2>
+  <ul class="v-plan v-moments">{asks}</ul>
 </section>
 <section aria-labelledby="swap">
   <h2 id="swap">Say it another way</h2>
