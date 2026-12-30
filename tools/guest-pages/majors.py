@@ -1,7 +1,7 @@
 """The guide to AI and 100 college majors: majors.html, majors/<major>.html and the printables.
 
 What students see is short: majors/short/*.txt (read by majors_text.py), majors/first.json (nursing, computer science and music),
-majors/what.txt (one line on what you study), majors/table.txt (groups and "What do you like?" letters) and the drawings in majors_art.py.
+majors/what.txt (one line on what you study), majors/table.txt (groups and "What do you like?" letters) and the line icons in majors/icons.json (Lucide, ISC license). majors_art.py has the older drawings, not used now.
 The facts and sources behind it are in majors/*.md (one file for each part, one ## heading for each major).
 build_site.py makes the pages; tools/handouts/render_majors.js makes the low-ink PDFs from print_html().
 """
@@ -131,9 +131,8 @@ def tiles():
 
 @functools.lru_cache(None)
 def short():
-    import majors_art
-    M = majors_text.load({m["slug"]: m for m in all_majors()}); art = majors_art.build()
-    for g, m in M.items(): m.setdefault("svg", art.get(g))
+    M = majors_text.load({m["slug"]: m for m in all_majors()}); icons = json.loads((HERE / "icons.json").read_text(encoding="utf-8"))
+    for g, m in M.items(): m["svg"] = f'<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">{icons[g][1]}</svg></span>'
     return M
 
 @functools.lru_cache(None)
@@ -191,7 +190,7 @@ def major_body(m):
     a = d["arg"]; link = f' <a href="{e(d["link"][1])}">{_t(d["link"][0])}</a>' if "link" in d else ""
     data = _json(dict(q=[[q[1], q[2]] for q in d["q"]], toy=_play(d)[0] if _play(d) else d["toy"], td=_play(d)[1:] if _play(d) else d["td"]))
     return f"""<main id="main"><div class="mj" style="--c:var(--{t['f']})">
-<div class="mh"><div class="w"><div class="t"><a href="../majors.html#group-{t['f']}">{F[t['f']]}</a><h1>{e(t['full'])}</h1><p class="wh">{_t(what()[m['slug']])}</p><p>{_t(t['a'])} <b>{_t(t['b'])}</b></p></div>{d['svg'].replace('0 0 560 420', '0 0 560 384')}</div></div>
+<div class="mh"><div class="w"><div class="t"><a href="../majors.html#group-{t['f']}">{F[t['f']]}</a><h1>{e(t['full'])}</h1><p class="wh">{_t(what()[m['slug']])}</p><p>{_t(t['a'])} <b>{_t(t['b'])}</b></p></div>{d['svg']}</div></div>
 <div class="w cards"><section class="cd game" aria-labelledby="g"><h2 id="g">Who does it today? <small>Take a guess.</small></h2>{qs}</section>
 <section class="cd toy" id="toy" aria-label="Quick game"><noscript><p>This small game needs JavaScript. Everything else on the page works without it.</p></noscript></section>
 <section class="cd arg" aria-labelledby="ar"><p class="kk">Two sides</p><h2 id="ar">{_t(a[0])}</h2><div class="two">{"".join(f'<div class="bub"><h3>{_t(x[0])}</h3><p>{_t(x[1])}</p></div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p></section>
