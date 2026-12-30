@@ -689,12 +689,14 @@ def quiz_page(gs):
         footer("").replace("</body>", f'<script src="js/career-quiz.js?v={ver("js/career-quiz.js")}"></script>\n</body>', 1)])
 
 def major_pages():
-    def page(title, desc, up, name, body, crumb=""):
+    def page(title, desc, up, name, body, crumb="", js=("majors",)):
         css = "".join(f'<link rel="stylesheet" href="{up}css/{c}.css?v={ver(f"css/{c}.css")}"/>\n' for c in ("majors",))
         return "".join([head(title, desc, up, name, crumb).replace("</head>", css + "</head>", 1), header(up, "start"), body,
-                        footer(up).replace("</body>", f'<script src="{up}js/majors.js?v={ver("js/majors.js")}"></script>\n</body>', 1)])
+                        footer(up).replace("</body>", "".join(f'<script src="{up}js/{j}.js?v={ver(f"js/{j}.js")}"></script>\n' for j in js) + "</body>", 1)])
     crumb = lambda n, h: search_text.crumbs(("100 college majors", "majors.html"), (n, h))
-    out = {"majors.html": page(f"How AI is changing 100 college majors{SUFFIX}", "A free guide for students who haven\u2019t chosen a major. Guess who does each job, play a quick game, see what it pays and find one free thing to try.", "", "Majors guide", majors.hub_body()),
+    out = {"majors.html": page(f"How AI is changing 100 college majors{SUFFIX}", "A free guide for students who haven\u2019t chosen a major. Guess who does each job, play a quick game, see what it pays and find one free thing to try.", "", "Majors guide", majors.hub_body(), js=("majors", "majors-tools")),
+           majors.COMPARE: page(f"Compare two college majors side by side{SUFFIX}", "Put two of 100 college majors side by side: what you study, what AI is doing, the jobs, the pay and one free thing to try.", "../", "Compare two majors", majors.compare_body(), crumb("Compare two majors", majors.COMPARE), js=("majors-tools",)),
+           majors.CHALLENGE: page(f"The three-major challenge{SUFFIX}", "Pick one college major you like, one you\u2019re curious about and one you\u2019ve never heard of. Then print a card to show your counselor.", "../", "Three-major challenge", majors.challenge_body(), crumb("Three-major challenge", majors.CHALLENGE), js=("majors-tools",)),
            majors.COUNSELORS: page(f"AI and college majors: one page for counselors{SUFFIX}", "For school counselors: a 15-minute conversation about AI and choosing a major, and what to watch for.", "../", "Majors guide for counselors", majors.counselors_body(), crumb("For counselors", majors.COUNSELORS)),
            majors.METHOD: page(f"How we made the guide to 100 majors{SUFFIX}", "Where the facts in our guide to AI and college majors come from, and what to be careful about.", "../", "Majors guide method", majors.method_body(), crumb("How we made this guide", majors.METHOD))}
     for m in majors.all_majors():
@@ -883,6 +885,7 @@ if __name__ == "__main__":
     pages = {**career_pages(gs), **major_pages()}
     for rel, page in pages.items():
         (OUT / rel).write_text(page, encoding="utf-8")
+    (OUT / majors.WORDS).write_text(majors.words_json(), encoding="utf-8")
     (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")
     update_home(eps, gs, nxt)
     link_previews.add_tags(OUT, ver)

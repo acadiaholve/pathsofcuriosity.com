@@ -35,6 +35,7 @@ arg|Could a machine ever be conscious?|Maybe|In 2023, a group of experts said no
 fit|Big questions|Arguing for fun|“But why?”
 try|Three sentences|Read one short essay. Explain it to a friend in three sentences. Then say why it might be wrong.|Pick an essay|0
 pick|You replace every part of a ship, one at a time. Is it still the same ship?|Yes=Then what if someone rebuilds the old parts into a second ship?|No=Then which piece was the one that changed it?|It depends what “same” means=Now you’re doing philosophy.
+play|ship|Fix an old ship, one plank at a time. When is it a new ship?
 say|jathan-sadowski|I think the single most important skill is critical reasoning: being able to ask hard questions.|who switched from chemistry to philosophy after one class
 near|legal-studies|cognitive-science|religious-studies|mathematics
 @religious-studies

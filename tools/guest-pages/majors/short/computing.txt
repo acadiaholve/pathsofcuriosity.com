@@ -52,6 +52,7 @@ arg|AI finds a pattern nobody understands. Is that physics?|Yes|It works, so use
 fit|Asking why, a lot|Math|Taking things apart
 try|Bounce a ball|Drop it from five heights and measure each bounce. Can you predict a sixth?|Try a simulation|0
 pick|Drop a hammer and a feather on the Moon. Which lands first?|The hammer=On Earth, yes, because of air. The Moon has none.|The feather=Not even there.|*They tie=Yes. An astronaut tried it in 1971.
+play|drop|Drop a hammer and a feather. Which lands first?
 say|noah-kurinsky|Having something that can do more CAD is great, but you still need a really flat surface that doesn’t have rust on it and a really good screw.|who builds dark matter detectors
 near|astronomy-and-astrophysics|mathematics|electrical-engineering|music
 @statistics
@@ -99,6 +100,7 @@ arg|Can you use a model nobody can explain?|If it works|Better guesses could mea
 fit|Math with money in it|“What if?”|Planning ahead
 try|Insure a water bottle|How often do they get lost at your school? What do they cost? What would you charge?|About the job|0
 pick|100 students each risk losing a $20 bottle. About 10 will. What’s the least you can charge each and break even?|$20=You’d make a fortune. Nobody would buy it.|*$2=Yes. 10 bottles × $20 = $200, split 100 ways.|20 cents=You’d run out of money fast.
+play|insure|Run a water bottle insurance company. What will you charge each student?
 near|mathematics|finance|statistics|economics
 @astronomy-and-astrophysics
 a|Sort millions of alerts from the sky|The Rubin Observatory in Chile expects to send up to seven million a night. Software, including AI, will sort them.
@@ -118,6 +120,7 @@ arg|How human should AI sound?|Friendly|A warm voice can help.|Careful|It can al
 fit|People-watching|Design|Fixing annoying apps
 try|Don’t help|Ask someone to do one task in your favorite app while thinking out loud. Where do they stop?|Test a website|0
 pick|Everyone pushes a door that says PULL. What’s the problem?|The people=All of them? Really?|*The door=Yes. A good door needs no sign.|The sign is too small=A bigger sign won’t fix a confusing handle.
+play|fitts|Tap the dots as fast as you can.
 say|kentaro-toyama|one of the challenges with AI is how easily we tend to think of it as something human-like.|who studies technology and people
 near|psychology|graphic-design|computer-science|cognitive-science
 @artificial-intelligence
@@ -128,5 +131,6 @@ arg|Major in AI, or in computer science?|AI|It’s the thing itself.|Computer sc
 fit|Math|Code|Asking “should we?”
 try|Train your own AI|Teach it two objects with your camera. Then try to fool it. What did it really learn?|Teachable Machine|0
 pick|You trained an AI on photos of dogs on grass. What might it call a cat on grass?|Cat=It has never been told about cats.|*Dog=Yes. It may have learned “grass.”|Nothing=It will usually guess something.
+play|train|Train an AI to tell cats from dogs.|Choose the photos it learns from. Then test it.
 say|shohini-ghose|I’d love to think of AI as another member of the research team.|quantum physicist
 near|computer-science|mathematics|philosophy|cognitive-science

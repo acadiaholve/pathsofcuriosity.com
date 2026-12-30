@@ -36,6 +36,7 @@ arg|The AI suggests an answer. Another model disagrees. Now what?|Go with it|It�
 fit|Things that add up|Catching mistakes|Being trusted
 try|Follow your money|Write down every dollar you spend for two weeks. Sort it into groups. What surprised you?|Free tax lessons|0
 pick|Expenses: $20, $35, $15. The report says the total is $80. What do you do?|Sign it=Add it up again.|*Ask about $10=Yes. It adds up to $70. Somebody has some explaining to do.|Round it off=Accountants everywhere just shivered.
+play|spot|One line in this report is wrong. Tap it.|Paint, 4 cans at $5: $20=0=4 × 5 is 20. That’s right.|Wood, 7 boards at $5: $35=0=7 × 5 is 35. That’s right.|Nails, 3 boxes at $5: $15=0=3 × 5 is 15. That’s right.|Total: $80=1=You caught it! It adds up to $70. Somebody has some explaining to do.
 near|finance|business-administration|actuarial-science|criminal-justice-and-criminology
 @sport-management
 b|Call a strike|Since the 2026 season, Major League players can challenge the call. Cameras track the pitch and settle it.

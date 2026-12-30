@@ -6,6 +6,7 @@ arg|Can a chatbot be your therapist?|It has promise|In a trial, people with depr
 fit|Why people do what they do|Listening|Testing ideas fairly
 try|Watch and count|Pick a busy spot and one small habit, like holding the door. Guess first, then count for 20 minutes. No names, no photos.|How scientists do it|0
 pick|People who eat breakfast get better grades. So does breakfast raise grades?|Yes=Maybe. Or something else causes both.|*We can’t tell yet=Yes. Sleep, money or family could be behind both.|No=We don’t know that either.
+play|recall|Can you trust your memory?
 say|maura-grossman|You have to let them tell you what their problems are, and those problems unfold at their own rate, so you need a lot of patience.|who was a clinical psychologist before turning to law and computer science
 near|cognitive-science|social-work|sociology|neuroscience
 pay|1|2|3|4
@@ -17,6 +18,7 @@ arg|Should police use face matching?|Yes|Supporters say it helps solve crimes.|N
 fit|Fairness|Staying calm|Asking what really happened
 try|Go to court|Many hearings are open to anyone. Who speaks? Who decides? Could a computer’s mistake change a life?
 pick|Three people saw a bike thief. Each describes a different jacket. Who’s lying?|The first one=Maybe nobody.|*Maybe nobody=Yes. Memory makes mistakes.|All of them=Probably none of them.
+play|witness|You see a bike thief. How good a witness are you?
 say|nathan-wessler|no matter what, this technology is sometimes going to get it wrong, for various reasons.|privacy lawyer at the ACLU, on face matching
 near|forensic-science|legal-studies|sociology|psychology
 pay|1|2|3|5
@@ -114,6 +116,7 @@ arg|Should anyone be able to see everything on a map?|Yes|Maps help in an emerge
 fit|Maps|Exploring|Places and people
 try|Fix the map|Find your street on a free map built by volunteers. Walk around. What’s missing or wrong?|OpenStreetMap|0
 pick|On most wall maps, Greenland looks as big as Africa. Which is bigger?|Greenland=The map fooled you. Africa is about 14 times bigger.|They’re the same=The map fooled you. Africa is about 14 times bigger.|*Africa, by a lot=Yes. About 14 times bigger. You can’t flatten a ball without stretching it.
+play|globe|Greenland looks as big as Africa. Drag it down to the equator.
 near|urban-planning|environmental-science-and-studies|geology-and-earth-science|anthropology
 @cognitive-science
 b|Predict your next choice|An AI trained on 10 million choices did it better than older models.

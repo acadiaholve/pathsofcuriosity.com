@@ -8,7 +8,7 @@ An honest answer is, “Nobody knows yet.” AI does some tasks in most fields. 
 
 ## A 15-minute conversation
 
-1. **Pick three majors (3 minutes).** “What made you pick these?”
+1. **Pick three majors (3 minutes).** “What made you pick these?” The [three-major challenge](https://pathsofcuriosity.com/majors/challenge.html) prints a card they can bring you.
 2. **Play one page together (5 minutes).** Guess who does each job. “Which part sounds like you?”
 3. **Look at pay and school (4 minutes).** “Is that much school OK with you?”
 4. **Choose the free activity (3 minutes).** “When will you try it?”

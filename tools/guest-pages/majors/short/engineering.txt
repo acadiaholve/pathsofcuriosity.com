@@ -26,6 +26,7 @@ arg|AI makes a mistake in a bridge plan. Who’s responsible?|The engineer|A per
 fit|Building big|Being outdoors|Physics
 try|Hunt for cracks|Sketch five cracks in a sidewalk from a safe spot. Which look old? What caused each one?|Play with forces|0
 pick|Why do bridges have small gaps in the road?|Someone ran out of road=Nice try.|*Bridges grow in the heat=Yes. The gaps leave room.|To let rain through=Drains do that.
+play|heat|It’s getting hot. Drag to warm up this bridge.
 near|environmental-engineering|construction-management|urban-planning|geology-and-earth-science
 @computer-engineering
 b|Fit AI inside a tiny sensor|Engineers build chips that do it. They trade speed against energy.
@@ -54,6 +55,7 @@ arg|It works in the test tube. Will it work in a factory?|Hopefully|AI can find 
 fit|Chemistry|Making lots of something|Staying safe
 try|Sugar race|Dissolve sugar in cold, warm and hot water. Time each one. Now imagine doing it with 10,000 gallons.|Why heat helps|0
 pick|You’re cooking for 100 instead of 4. What goes wrong first?|Nothing, just multiply=If only.|*The middle stays cold=Yes. Heat takes longer to reach the center of a big pot.|The recipe expires=Recipes are patient.
+play|scale|You’re cooking for a crowd. Make the pot bigger.
 near|chemistry|materials-science-and-engineering|environmental-engineering|food-science
 @aviation
 p|Land when something goes wrong|Airline pilots respond as a crew.
@@ -72,6 +74,7 @@ arg|How do you prove AI is safe enough to fly?|Test it|Engineers stress every pa
 fit|Space|Math|Testing until it breaks
 try|Parachute test|Use a plastic bag, string and a washer. Change the size. Which one falls slowest?|Find out why|0
 pick|Why can’t you drive a Mars rover like a remote-control car?|No gas stations=It runs on nuclear power.|*Your signal takes minutes to arrive=Yes. By then, it could be in a hole.|Mars has traffic=Not yet.
+play|rover|Drive a rover on Mars. Watch out for the holes!
 near|mechanical-engineering|aviation|astronomy-and-astrophysics|robotics-and-mechatronics
 @construction-management
 b|Watch the site through a camera|That’s mostly how AI is used in building today: reading pictures and text.
@@ -90,6 +93,7 @@ arg|You can make the line faster, but it wears people out. Do it?|Yes|More gets 
 fit|Making things run better|Numbers|“There must be a faster way”
 try|Time your morning|Time each step for three days. What makes you wait? Change one thing and time it again.
 pick|Two checkout lines, or one line that feeds two cashiers?|Two lines=You’ll always pick the slow one.|*One line=Yes. Nobody gets stuck behind the person with 300 coupons.|It’s the same=Watch a store for ten minutes.
+play|queue|Two cashiers. Should each have a line, or should everyone share one?
 say|christopher-longhurst|I think systems thinking, systems design, or systems engineering is a critical skill.|hospital leader
 near|supply-chain-and-logistics|mechanical-engineering|business-administration|health-care-administration
 @architecture-and-landscape-architecture

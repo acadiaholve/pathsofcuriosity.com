@@ -6,6 +6,7 @@ arg|Can an app be your coach?|Sure|It never gets tired, and newer tools may do b
 fit|How bodies move|Physics you can feel|Coaching a friend
 try|Film a squat|Film a friend from the side (ask first). Play it in slow motion. What do the knees, hips and back do?|Name the muscles|0
 pick|You jump. Which muscles push you off the ground?|Biceps=Those bend your arms. Try again.|*Calves and thighs=Yes. Now jump and feel them work.|Abs=They keep you steady. Something else does the pushing.
+play|body|You jump. Tap the two muscle groups that push you off the ground.
 near|physics|nursing|sport-management|nutrition-and-dietetics
 @health-sciences
 b|Choose which patients get extra help|Health systems use formulas to flag people. Depending on how they’re built, they can shrink racial gaps in care or make them worse.
@@ -45,6 +46,7 @@ arg|Can an app replace a speech therapist?|Not yet|In one survey, 84% of student
 fit|Really listening|Languages|Little kids or older adults
 try|Break the captions|Turn on automatic captions for a quiet voice, then for a noisy one. Count the mistakes in a minute.|How speech develops|0
 pick|Say “pat,” then “bat.” What changes?|Your lips=They do the same thing both times. Look lower.|*Your throat=Yes. Put a hand on it. It buzzes sooner for the b.|Your tongue=It barely moves. Look lower.
+play|sort|Put a hand on your throat and say each sound. Does it buzz?|It buzzes|No buzz|You just sorted sounds the way speech experts do.|zzz=1=Z buzzes.|sss=2=S is only air.|vvv=1=V buzzes.|fff=2=F is only air.|mmm=1=M buzzes, and even your nose joins in.|shh=2=That one is quiet, of course.
 near|linguistics|psychology|special-education|neuroscience
 @nutrition-and-dietetics
 b|Count what’s on your plate|Apps can guess from a photo. They still struggle with portions, mixed dishes and foods from many cultures.
@@ -72,6 +74,7 @@ arg|Will AI take over the scans?|No|81% of British radiographers in a survey agr
 fit|How bodies look inside|Machines|Being the calm one
 try|Explain a scan|Pick two scans, like an MRI and a CT. Make a one-page chart for a nervous patient. What will it feel like?|RadiologyInfo.org|0
 pick|Which scan uses a giant magnet?|X-ray=That one uses radiation.|CT=That’s many X-rays put together.|*MRI=Yes. That’s why you leave metal outside the room.
+play|slice|A scan shows a mystery object one slice at a time. Drag through it. What is it?
 near|nursing|physics|respiratory-care|biomedical-engineering
 @pharmaceutical-sciences
 b|Dream up a new medicine|One company used AI to pick a target and design a drug for lung scarring. It took about 18 months to find a candidate.
@@ -81,6 +84,7 @@ arg|Will AI bring us better medicines?|Hopefully|It can get you to the starting 
 fit|Chemistry|Being very careful|Helping people you’ll never meet
 try|Spin a molecule|Find a protein that a medicine acts on. Turn it around in 3D and sketch where the drug fits.|Open PDB-101|0
 pick|Why do drug trials give some people a fake pill?|To save money=No, trials are expensive either way.|*To see if the real one beats hope=Yes. People can feel better just because they expect to.|To trick them=No. They’re told it could happen.
+play|trial|This pill does nothing. Half of people get better anyway. How good can it look?
 near|biochemistry-and-molecular-biology|chemistry|medical-laboratory-science|biology
 @health-information-and-informatics
 b|Turn a sprained ankle into a code|Every diagnosis gets one. The best chatbot in one test got the exact code less than half the time, and some were made up.
