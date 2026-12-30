@@ -9,7 +9,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz
+import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
 from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
@@ -688,6 +688,20 @@ def quiz_page(gs):
     return "".join([top.replace("</head>", f'<link rel="stylesheet" href="css/career-quiz.css?v={ver("css/career-quiz.css")}"/>\n</head>', 1), header("", "start"), career_quiz.body(SERIES, gs, qr_svg(f"{SITE}/career-quiz.html?src=qr")),
         footer("").replace("</body>", f'<script src="js/career-quiz.js?v={ver("js/career-quiz.js")}"></script>\n</body>', 1)])
 
+def major_pages():
+    def page(title, desc, up, name, body, crumb=""):
+        css = "".join(f'<link rel="stylesheet" href="{up}css/{c}.css?v={ver(f"css/{c}.css")}"/>\n' for c in ("majors",))
+        return "".join([head(title, desc, up, name, crumb).replace("</head>", css + "</head>", 1), header(up, "start"), body,
+                        footer(up).replace("</body>", f'<script src="{up}js/majors.js?v={ver("js/majors.js")}"></script>\n</body>', 1)])
+    crumb = lambda n, h: search_text.crumbs(("100 college majors", "majors.html"), (n, h))
+    out = {"majors.html": page(f"How AI is changing 100 college majors{SUFFIX}", "A free guide for students who haven\u2019t chosen a major. Guess who does each job, play a quick game, see what it pays and find one free thing to try.", "", "Majors guide", majors.hub_body()),
+           majors.COUNSELORS: page(f"AI and college majors: one page for counselors{SUFFIX}", "For school counselors: a 15-minute conversation about AI and choosing a major, and what to watch for.", "../", "Majors guide for counselors", majors.counselors_body(), crumb("For counselors", majors.COUNSELORS)),
+           majors.METHOD: page(f"How we made the guide to 100 majors{SUFFIX}", "Where the facts in our guide to AI and college majors come from, and what to be careful about.", "../", "Majors guide method", majors.method_body(), crumb("How we made this guide", majors.METHOD))}
+    for m in majors.all_majors():
+        out[majors.href(m)] = page(f"{m['name']} major: AI, careers and pay{SUFFIX}", f"{majors.plain_text(m['take'])} A guessing game, what the jobs pay and one free thing to try.", "../", f"Major {m['name']}",
+                                   majors.major_body(m), crumb(m["name"], majors.href(m)))
+    return out
+
 def guest_desc(g, ep):
     n = teach_this.length(ep)
     parts = ["the guest\u2019s career path"] + (["the transcript"] if transcripts.has(g) else []) + (["a free lesson"] if g["slug"] in lessons.LESSONS else [])
@@ -832,7 +846,7 @@ if __name__ == "__main__":
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
     listed = list(link_previews.cards())
     before = {rel: plain((OUT / rel).read_text(encoding="utf-8")) for rel in listed if (OUT / rel).exists()}
-    for d in ("guests", "path-finder", "series", "topics", "transcripts", "careers", "questions"): (OUT / d).mkdir(exist_ok=True)
+    for d in ("guests", "path-finder", "series", "topics", "transcripts", "careers", "questions", "majors"): (OUT / d).mkdir(exist_ok=True)
     for g in gs:
         (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs), encoding="utf-8")
         if transcripts.has(g):
@@ -866,7 +880,7 @@ if __name__ == "__main__":
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:
         (OUT / f"{name}.html").write_text(doc_page(name), encoding="utf-8")
-    pages = career_pages(gs)
+    pages = {**career_pages(gs), **major_pages()}
     for rel, page in pages.items():
         (OUT / rel).write_text(page, encoding="utf-8")
     (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")

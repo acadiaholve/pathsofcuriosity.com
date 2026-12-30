@@ -71,7 +71,7 @@ def body(series, q_icon):
 <section class="band alt" aria-labelledby="careers"><div class="wrap">
   <h2 id="careers">Look up a job</h2>
   <p>What the work is like, what it pays and how people get in.</p>
-  <div class="btns"><a class="btn gold" href="careers.html">Open the career library</a><a class="btn" href="careers.html#no-degree">Jobs without a four-year degree</a></div>
+  <div class="btns"><a class="btn gold" href="careers.html">Open the career library</a><a class="btn" href="careers.html#no-degree">Jobs without a four-year degree</a><a class="btn" href="majors.html">AI and 100 college majors</a></div>
   <details class="more-facts"><summary>More jobs, on My Next Move</summary>
   <p>Each link opens the U.S. Department of Labor\u2019s free career site.</p>
   <div class="facts-grid">{facts}</div></details>

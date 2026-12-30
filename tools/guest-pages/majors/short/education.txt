@@ -1,0 +1,37 @@
+@elementary-education
+b|Plan next week’s lessons|Teachers of older students spent 31% less time planning with ChatGPT and a guide.
+b|Help a tutor explain it better|AI tips for tutors made students 4 percentage points more likely to master a topic. The tutors were people.
+p|Notice a kid is having a bad day|Teachers do that before the bell rings.
+arg|Is AI good for schools?|Yes|Only 6% of US teachers said more good than harm in 2023.|No|25% said more harm than good.|Most said it was mixed, or they weren’t sure.
+fit|Kids|Explaining things|A little chaos
+try|Teach a trick|Show a younger kid a card trick or a knot in ten minutes. What confused them? Teach it better the second time.|Reading ideas|0
+pick|A kid says 12 + 9 = 111. What happened?|They guessed=Look closer. There’s a reason.|*They didn’t carry the 1=Yes. 2 + 9 is 11, so they wrote it next to the 1. Now you know what to teach.|They can’t do math=They can. They missed one step.
+near|early-childhood-education|special-education|secondary-education|human-development-and-family-studies
+@early-childhood-education
+b|Play pretend|Researchers watched young kids play with an AI toy. It struggled with pretend play and could misread feelings.
+b|Come up with an activity|Future teachers liked AI for ideas. They found weak spots when they knew the subject well.
+p|Comfort a crying three-year-old|They need a person.
+arg|Should little kids have AI toys?|Maybe one day|Some teachers hoped they could help with language.|Not now|Common Sense Media tells parents to avoid them for age 5 and under.|Researchers want stronger safety rules.
+fit|Little kids|Making things up|Patience
+try|Read to a kid|Stop often and ask, “What do you think happens next?” Write down every question they ask you.
+pick|Two four-year-olds want the same truck. What works best?|Take the truck away=Now two kids are crying.|*Help them make a plan=Yes. “You for five minutes, then you.” They’re learning a big skill.|Buy a second truck=Tomorrow they’ll want the same spoon.
+near|elementary-education|human-development-and-family-studies|special-education|psychology
+@special-education
+b|Read a page out loud|AI can do that, turn speech into text and simplify writing.
+b|Write goals for a student’s plan|In one study, ChatGPT’s were rated about as good as teachers’ goals.
+p|Notice progress a test would miss|You have to know the student.
+arg|The plan looks good on paper. Is it good?|Probably|It scored well.|Ask the student|A rating can’t show if it fits a real person.|And it holds private information.
+fit|Patience|Finding another way|Cheering people on
+try|Redesign a worksheet|See how ADHD or dyslexia can feel. Then change one worksheet so more students could use it.|Through My Eyes|0
+pick|Curb cuts were made for wheelchairs. Who else uses them?|Nobody=Look again next time you’re out.|*Strollers, bikes, suitcases=Yes. Fix it for one person and it often helps everyone.|Only skateboarders=Them too!
+near|speech-language-and-hearing-sciences|elementary-education|psychology|secondary-education
+@secondary-education
+b|Help with math homework|Students with a plain chatbot later did 17% worse on their own. One that gave hints mostly avoided that.
+b|Grade a physics test|GPT-4 was more consistent than people, but less accurate in most cases.
+p|Get someone to keep trying|Teachers do that when the work gets hard.
+arg|Is AI making everyone cheat?|It feels like it|72% of students in one study admitted to cheating.|It was like that before|The study found it was about the same before chatbots.|So what would you change?
+fit|One subject you love|Teenagers|Good arguments
+try|Beat the chatbot|Take a homework question. Rewrite it so a chatbot’s answer isn’t enough. Show a teacher.
+pick|What’s the best way to study for a test?|Read it again=It feels good. It fades fast.|Highlight everything=Now your book is yellow.|*Quiz yourself=Yes. Pulling it out of your memory makes it stick.
+near|elementary-education|english-literature-and-writing|mathematics|history
+pay|1|2|3|4

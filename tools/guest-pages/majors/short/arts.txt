@@ -1,0 +1,91 @@
+@communication-and-media-studies
+b|Choose what’s in your feed|Researchers used AI to move angry political posts up or down. Feelings shifted by about two points out of 100.
+b|Tell you the news|In August 2026, 15% of US adults got news from chatbots at least sometimes. A year before, it was 9%.
+p|Notice nobody is laughing|Good communicators read the room.
+arg|Do feeds make people hate each other?|They play a part|That experiment changed how people felt.|Not all of it|How big a part is still debated.|Check how you feel after ten minutes.
+fit|Talking|Media|Reading the room
+try|Spot the troll|Take the quiz. Then watch your own feed for a day. What made you angry? What does the app want you to do?|Take the quiz|0
+pick|A post makes you furious. What’s the smartest first move?|Share it=That’s what it was made for.|Write a comment=The app loves that too.|*Check who posted it=Yes. Anger is how a lot of false stories travel.
+near|public-relations-and-advertising|journalism|film-and-video-production|sociology
+@studio-art
+b|Make more art, faster|On one big art site, artists who used AI made more work. On average, each piece was less original.
+p|Make something that matters to someone|In one study, people rated art lower when told AI made it. The story behind it counted.
+p|Get clay under your nails|Artists work with ink, paint, clay and light.
+arg|Was it fair to train AI on artists’ work?|Yes|AI companies are defending it in court.|No|Artists are fighting it in court.|What if it were your drawing?
+fit|Making things|Looking closely|Getting messy
+try|Seven days, one thing|Draw the same object every day for a week. New angle or material each time. Which one feels like you?
+mix|Mix paint. Tap two colors and see what you get.
+near|graphic-design|animation|interior-design|history
+@public-relations-and-advertising
+b|Write the first draft|Guides to AI in PR are mostly about speed. They say little about ethics.
+b|Make many versions of an ad|AI can make and test them. In one study, people trusted ads less with an AI label.
+p|Refuse to say something that isn’t true|That one’s on you.
+arg|AI wrote it. Do you tell people?|Yes|Honesty builds trust.|It’s tricky|The label can lower trust.|What would you want to be told?
+fit|Writing|Persuading people|Staying cool in a crisis
+try|One cause, three messages|Write to students, parents and the principal. Under 60 words each, all true. What did you change?
+pick|Your company messed up. What do you say first?|Nothing, wait it out=People notice.|“Mistakes were made.”=By whom?|*“We got this wrong. Here’s what we’re doing.”=Yes. Say it, own it, fix it.
+near|marketing|communication-and-media-studies|journalism|graphic-design
+@theatre
+b|Write a script|Fifteen theatre and film pros tried an AI helper. They saw uses for it, and worried about copying.
+b|Do improv|One group performed with an AI at a festival. Performers were excited. Audiences weren’t so sure.
+p|Save the show when a prop goes missing|No two nights are the same.
+arg|Should AI “actors” get parts?|Only if…|Screen actors agreed in June 2026 that they must add “significant additional value.”|What does that mean?|The contract is new, so we’ll have to see how it works.|Watch this one.
+fit|Being on stage|Or running it from backstage|Pretending
+try|Enemies, then friends|Read one Shakespeare scene twice with a friend. First as enemies, then as old friends. Don’t change a word.|Pick a scene|0
+stress|Tap the word you want to lean on.
+near|film-and-video-production|music|english-literature-and-writing|fashion-design
+@film-and-video-production
+b|Make a clip from one sentence|AI can. In a large test, it still had trouble with the laws of physics.
+p|Win an acting Oscar|For the 2027 awards, only roles performed by humans count.
+p|Choose the shot that makes people cry|Editors put moments in an order that makes you feel something.
+arg|Will AI help small filmmakers?|Yes|It makes some shots cheaper.|At a cost|That work used to pay someone.|Both can be true.
+fit|Movies|Telling stories|Working with a crew
+try|One minute, no talking|Someone wants something. Something gets in the way. Film it on a phone. Can three people tell you the story?
+cut|His face never changes. Pick what he’s looking at.
+near|animation|journalism|music|theatre
+@journalism
+b|Answer a question about the news|Journalists checked more than 3,000 AI answers. 45% had at least one serious problem.
+p|Catch a city’s chatbot breaking the law|Reporters at The Markup tested New York City’s and showed it was.
+p|Protect a source|You gave your word.
+arg|Should newsrooms use AI?|For some things|Some use it to write up recordings.|Careful|In one study, readers trusted stories labeled as AI-made less.|Showing the sources helps.
+fit|Asking questions|Writing|Finding out what’s true
+try|Report one true story|300 words about your school. Talk to three people. Check one fact with a document.
+pick|Two people tell you the same rumor. Is it confirmed?|Yes, two sources=Who told them?|*Not if they heard it from the same person=Right. That’s one source, twice.|Print it and see=Please don’t.
+say|ramesh-srinivasan|I think journalists are so, so important, more than ever now|UCLA professor
+near|english-literature-and-writing|communication-and-media-studies|political-science|film-and-video-production
+@graphic-design
+b|Make a quick picture for someone online|On one freelance site, jobs for images fell 17% after AI tools came out.
+b|Guess which design will work|Designers at one ad company had to learn when to trust the AI’s guess.
+p|Work out what the client means|People often can’t say what they want until you show them.
+arg|How much will the job shrink?|A little|The government expects a small drop by 2035.|Could go either way|There will still be thousands of openings each year.|AI could change that.
+fit|Color|Lettering|Making it clear
+try|Fix a bad sign|Redesign one at your school. Can a stranger get it in three seconds?|Play a type game|0
+contrast|Make the sign readable. Drag the letters from light to dark.
+near|studio-art|marketing|animation|human-computer-interaction
+@interior-design
+b|Show a client an idea|In one company’s survey, 69% of designers had used AI to picture ideas. (It sells design software.)
+b|Make the final plan|Most students in one study welcomed AI early on, and less so near the end.
+p|Make a room work for a toddler and a grandparent|No picture can guess what they need.
+arg|Will every room start to look the same?|I’m worried|More than half of designers in that survey were.|Not mine|You still have to listen to the people who live there.|What does your room say about you?
+fit|Color and texture|Rearranging your room|Helping people feel at home
+try|Move the furniture|Draw a room on graph paper and cut out paper furniture. Could someone in a wheelchair turn around? They need five feet.
+pick|A small room feels cramped. What’s the cheapest fix?|A bigger couch=Oh no.|*A mirror by the window=Yes. It bounces the light around and fools your eye.|Knock down a wall=Is it holding up the roof?
+near|architecture-and-landscape-architecture|studio-art|graphic-design|fashion-design
+@animation
+b|Make a short scene from a sentence|AI video can. In tests, it had trouble with how real things move.
+p|Make you love a lamp|A pause or a blink tells you what a character is thinking.
+b|Copy an artist’s style|People learn by copying. AI can do it too, even if the artist never agreed.
+arg|Will there be fewer beginner jobs?|Animators worry|Their union set up a group to push for protection.|No numbers yet|Nobody has solid ones.|Would you miss the human touch?
+fit|Drawing|Cartoons (still)|Doing it frame by frame
+try|Sticky-note movie|Draw a bouncing ball on the corners of a pad and flip it. Make one ball heavy and one light.|Try it on screen|0
+flip|Press play and drag the speed. How few drawings a second can you get away with?
+near|film-and-video-production|game-design|studio-art|graphic-design
+@fashion-design
+b|Sketch the first ideas|Design students in Milan tried AI. It helped at some stages and was weak at others.
+b|Model the clothes|Some brands use AI copies of real models. Models said the effects were more mixed than brands say.
+p|Make it fit|Designers try it on real bodies and fix what’s wrong.
+arg|A digital copy of you does the modeling. Who gets paid?|You|It’s your face.|Whoever owns the copy|It depends on the contract.|The laws are still catching up.
+fit|Clothes|Sewing|Having a style
+try|Rescue old clothes|Turn one old piece into something new. Unpick a seam first to see how it was made.|Free patterns|0
+order|How does a shirt get made?|Right. Then you fix it and try it on again.|Sketch it|Draw the pattern|Cut the cloth|Sew it|Try it on
+near|studio-art|interior-design|theatre|marketing
