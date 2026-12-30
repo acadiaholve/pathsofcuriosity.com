@@ -214,7 +214,7 @@ def card_html(g, lowink):
 </section>{CARD_JS}</body></html>'''
 
 # ---------- shared page chrome ----------
-LIGHT_HEAD = """<script>/* Light view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=light(&|$)/.test(location.search))document.documentElement.setAttribute('data-view','light')</script>\n"""
+LIGHT_HEAD = """<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>\n"""
 VIEW_BTN = '<button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>'
 
 def fit_title(title, most=65):
@@ -228,7 +228,7 @@ def fit_title(title, most=65):
 def head(title, desc, up, page, extra=""):
     title = fit_title(title)
     return f'''<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
