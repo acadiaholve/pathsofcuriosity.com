@@ -12,6 +12,7 @@ Duties and training come from My Next Move and O*NET OnLine (U.S. Department of 
 Pay, schooling and outlook are in career_facts.json: run fetch_career_facts.py once a year, then the build.
 """
 import html, json, pathlib, re, sys
+from job_games import GAMES
 HERE = pathlib.Path(__file__).resolve().parent
 e = html.escape
 
@@ -553,6 +554,14 @@ def pay_block(c):
 <div class="c-fact"><dt>Usual schooling</dt><dd>{e(schooling(c))}</dd></div>
 <div class="c-fact"><dt>Outlook, {f["years"].replace("-", " to ")}</dt><dd><strong>{growth}</strong> About {f["openings"]} openings a year across the country, counting people who leave or retire.</dd></div>'''
 
+def game(c):
+    """The small game under "What you might do". Hidden until js/job-games.js has drawn it."""
+    kind, q, data = GAMES[c["slug"]]
+    blob = json.dumps({"kind": kind, "data": data}, ensure_ascii=False).replace("</", "<\\/")
+    return f'''<div class="jg" id="job-game" data-field="{c["field"]}" role="group" aria-labelledby="jg-h" hidden>
+    <h2 id="jg-h">Try the job</h2><p class="jg-q">{e(q)}</p><div class="jg-area"></div><p class="jg-out" role="status"></p>
+    <script type="application/json" id="job-game-data">{blob}</script></div>'''
+
 def career_body(c, gs, qr):
     up = "../"; f = facts(c)
     field, q = FIELDS[c["field"]]
@@ -589,7 +598,7 @@ def career_body(c, gs, qr):
   <p class="c-school"><span class="tag">{SCHOOL[c["school"]]}</span></p>
 </div></div>
 <section aria-labelledby="like"><div class="wrap c-two">
-  <div><h2 id="like">What you might do</h2><ul class="c-day">{day}</ul></div>
+  <div><h2 id="like">What you might do</h2><ul class="c-day">{day}</ul>{game(c)}</div>
   <div><h2>The facts</h2><dl class="c-facts">{pay_block(c)}</dl>{note}{stamp}</div>
 </div></section>
 <section class="band alt" aria-labelledby="in"><div class="wrap">
@@ -638,7 +647,7 @@ def library_body(gs):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For students, families and counselors</p>
   <h1>Career library</h1>
-  <p class="lede">{len(CAREERS)} jobs our guests have done or talked about. Each page tells you what the work is like, what it pays, how people get in and what AI is changing. You can start {n} of them without a four-year degree.</p>
+  <p class="lede">{len(CAREERS)} jobs our guests have done or talked about. Each page has a small game to try and tells you what the work is like, what it pays, how people get in and what AI is changing. You can start {n} of them without a four-year degree.</p>
   <div class="btns"><a class="btn" href="career-quiz.html">Not sure? Take the career quiz</a><a class="btn" href="majors.html">Thinking about college majors?</a></div>
 </div></div>
 <div class="wrap job-lib">

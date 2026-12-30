@@ -27,6 +27,7 @@
 .nav-links{display:flex;align-items:center;list-style:none;margin:0;padding:0}
 @media (max-width:1240px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
 <link rel="stylesheet" href="../css/careers.css?v=e60137b20a"/>
+<link rel="stylesheet" href="../css/job-games.css?v=f2eb224eba"/>
 </head>
 <body data-page="Career Software developer">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -43,7 +44,9 @@
   <p class="c-school"><span class="tag">Four-year degree</span></p>
 </div></div>
 <section aria-labelledby="like"><div class="wrap c-two">
-  <div><h2 id="like">What you might do</h2><ul class="c-day"><li>Find out what users need</li><li>Write and test code, often with AI helping</li><li>Fix what breaks</li></ul></div>
+  <div><h2 id="like">What you might do</h2><ul class="c-day"><li>Find out what users need</li><li>Write and test code, often with AI helping</li><li>Fix what breaks</li></ul><div class="jg" id="job-game" data-field="science" role="group" aria-labelledby="jg-h" hidden>
+    <h2 id="jg-h">Try the job</h2><p class="jg-q">A ticket site asks for your age. Is this a bug?</p><div class="jg-area"></div><p class="jg-out" role="status"></p>
+    <script type="application/json" id="job-game-data">{"kind": "sort", "data": {"bins": ["Bug", "Works fine"], "items": [["You type 15. It says: Student ticket.", 1, "Just what we want."], ["You type −5. It says: Child ticket.", 0, "Nobody is minus five."], ["You leave it blank. It says: Please enter your age.", 1, "Good, it asks nicely."], ["You type 999. It says: Senior ticket.", 0, "It should ask again."], ["You type “ten.” The page freezes.", 0, "People will type anything. Plan for it."], ["You type 0. It says: Babies get in free.", 1, "Zero is a real age."]], "end": "Breaking things on purpose is part of the job."}}</script></div></div>
   <div><h2>The facts</h2><dl class="c-facts"><div class="c-fact"><dt>Typical pay</dt><dd><strong>$135,980 a year</strong> Half earn more and half earn less. One in ten earns $82,460 or less, and one in ten earns $214,670 or more.</dd></div>
 <div class="c-fact"><dt>Usual schooling</dt><dd>Bachelor’s degree</dd></div>
 <div class="c-fact"><dt>Outlook, 2025 to 2035</dt><dd><strong>Growing much faster than most jobs</strong> About 95,300 openings a year across the country, counting people who leave or retire.</dd></div></dl><p class="fine">Pay is for 2025, United States. Source: U.S. Bureau of Labor Statistics, shown on O*NET OnLine and My Next Move by the U.S. Department of Labor, Employment and Training Administration (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). We shortened the wording. Checked December 25, 2026.</p></div>
@@ -81,5 +84,6 @@
 <script src="../js/site.js?v=48c273f7e8"></script>
 <script src="../js/pages.js?v=4a4c1bf6bf"></script>
 <script src="../js/careers.js?v=d459a61241"></script>
+<script src="../js/job-games.js?v=f1069872fe"></script>
 </body>
 </html>
