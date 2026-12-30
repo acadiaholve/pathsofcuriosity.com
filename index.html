@@ -57,10 +57,9 @@
   .nav-title { white-space: nowrap; font-family: 'DM Sans', Arial, sans-serif; font-weight: 600; font-size: 14px; color: var(--white); letter-spacing: 0.02em; }
   .nav-title span { color: var(--cobalt-light); }
   .nav-links { display: flex; align-items: center; gap: 22px; list-style: none; }
-  .nav-links a { color: rgba(252,252,255,0.7); text-decoration: none; font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; transition: color 0.2s; }
+  .nav-links a { color: rgba(252,252,255,0.7); text-decoration: none; font-size: 15px; font-weight: 500; transition: color 0.2s; }
   .nav-links a:hover { color: var(--cobalt-light); }
   .nav-links a { white-space: nowrap; }
-  @media (max-width: 1620px) { .nav-links { gap: 15px; } .nav-links a { font-size: 12px; letter-spacing: 0.02em; } }
   .nav-cta { background: var(--cobalt); color: white !important; padding: 8px 20px; border-radius: 6px; transition: background 0.2s !important; }
   .nav-cta:hover { background: var(--royal) !important; color: white !important; }
 
@@ -203,6 +202,12 @@
   .teach-teaser { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px 64px; align-items: start; margin-top: 16px; }
   .teach-teaser p { font-size: 17px; color: #4a5578; line-height: 1.7; }
   .teach-teaser blockquote { border-left: 4px solid var(--gold); padding-left: 20px; }
+  .explore-desc a { color: var(--cobalt); }
+  .who { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; padding: 18px 20px; background: #0d1545; }
+  .who p { margin: 0 6px 0 0; font-weight: 600; font-size: 16px; color: #fff; }
+  .who a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1.5px solid #8fb0ff; color: #fff; font-weight: 600; font-size: 15px; text-decoration: none; }
+  @media (max-width: 480px) { .who { gap: 8px 6px; padding: 16px 12px; } .who a { padding: 0 13px; } }
+  .who a:hover { background: rgba(143,176,255,0.2); }
   .teach-teaser blockquote footer { background: none; border: 0; padding: 0; text-align: left; font-size: 14px; color: #4a5578; margin-top: 8px; display: block; }
   @media (max-width: 900px) { .teach-teaser { grid-template-columns: 1fr; } }
 
@@ -369,7 +374,7 @@
   .nav-links { margin-left: auto; } .nav-search { order: 3; margin-left: 6px; width: 40px; height: 40px; flex: none; display: grid; place-items: center; color: #fff; border-radius: 8px; } .nav-search:hover { color: var(--cobalt-light); }
   .nav-toggle { display: none; background: none; border: 1px solid rgba(91,135,245,0.4); border-radius: 8px; width: 42px; height: 38px; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
   .nav-toggle span { display: block; width: 18px; height: 2px; background: var(--white); border-radius: 2px; }
-  @media (max-width: 1360px) {
+  @media (max-width: 1100px) {
     .view-btn { order: 0; margin: 0 4px 0 auto; } .nav-links { margin-left: 0; } .nav-search { order: 0; margin: 0 8px 0 0; }
     nav { padding: 0 20px; }
     .nav-links { display: none; }
@@ -528,6 +533,10 @@ html[data-view="light"] .res-tab { background: rgba(10,17,64,0.06); color: #2c34
 html[data-view="light"] .res-tab.active { background: #0a1140; color: #fff; border-color: var(--cobalt); box-shadow: 0 6px 18px rgba(37,95,241,0.35); }
 html[data-view="light"] .resource-quarter { color: #0f38a0; }
 html[data-view="light"] .teach-teaser blockquote { border-left-color: #d5d2c8; }
+html[data-view="light"] .explore-desc a { color: #0f38a0; }
+html[data-view="light"] .who { background: #f7f4ed; }
+html[data-view="light"] .who p { color: #0a1140; }
+html[data-view="light"] .who a { border-color: #66749c; color: #0a1140; }
 html[data-view="light"] #about-us .section-label::before { background: #0a1140; }
 html[data-view="light"] #about-us .section-desc { color: #2c345a; }
 html[data-view="light"] #contact { background: #e9f2ff; color: #0a1140; }
@@ -567,7 +576,7 @@ html[data-view="light"] .guests-col li span { color: #4a5578; }
 html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
 html[data-view="light"] .nav-search { color: #0a1140; }
 html[data-view="light"] .nav-toggle span { background: #0a1140; }
-@media (max-width: 1360px) {
+@media (max-width: 1100px) {
 html[data-view="light"] nav.menu-open .nav-links { background: #fffdf9; }
 }
 html[data-view="light"] .newsletter { background: #0a1140; }
@@ -602,6 +611,9 @@ html[data-view="light"] .hero-glow, html[data-view="light"] .hero-glow-2 { displ
 html[data-view="light"] h1 em { background: none; color: #0f38a0; -webkit-text-fill-color: #0f38a0; }
 html[data-view="light"] .res-tab.active, html[data-view="light"] .res-tab.active * { color: #fff; opacity: 1; }
 html[data-view="light"] .hero-do a { box-shadow: inset 0 0 0 1px rgba(10,17,64,.14); }
+html[data-view="light"] .res-tab.active .res-tab-sub { color: #fff; }
+html[data-view="light"] .teach-teaser blockquote footer { background: none; }
+html[data-view="light"] .who { background: #fffdf9; }
 html[data-view="light"] [style="color:#8fb0ff;"] { color: #0f38a0 !important; }
 html[data-view="light"] [style="color:var(--cobalt);"] { color: #0f38a0 !important; }
 html[data-view="light"] [style="color:white;"] { color: #0a1140 !important; }
@@ -623,15 +635,11 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">
     <li><a href="episodes.html">Episodes</a></li>
-    <li><a href="#about">2027 Season</a></li>
-    <li><a href="#resources">Resources</a></li>
-    <li><a href="bookshelf.html">Bookshelf</a></li>
     <li><a href="start-here.html">Students</a></li>
-    <li><a href="teach-this.html">Teach This</a></li>
+    <li><a href="teach-this.html">Teachers</a></li>
     <li><a href="counselors.html">Counselors</a></li>
     <li><a href="families.html">Families</a></li>
-    <li><a href="about.html">About Us</a></li>
-    <li><a href="press.html">Press</a></li>
+    <li><a href="about.html">About</a></li>
     <li><a href="#contact" class="nav-cta">Contact</a></li>
   </ul>
 </nav>
@@ -663,6 +671,8 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
   </div>
 </section>
 
+<div class="who" role="navigation" aria-label="Find your page"><p>I’m a</p><a href="start-here.html">Student</a><a href="teach-this.html">Teacher</a><a href="counselors.html">Counselor or advisor</a><a href="families.html">Parent</a><a href="press.html">Reporter</a></div>
+
 <!-- home-season:start (generated by tools/guest-pages/build_site.py) -->
 <section id="about">
   <div class="section-inner season-grid">
@@ -670,8 +680,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
       <div class="section-label">Year 2 · 2027 season</div>
       <h2>Life, <em>Decoded</em></h2>
       <div class="section-divider"></div>
-      <p class="section-desc">Our first series of 2027 opens with a computer scientist who teaches machines to read the genome. New episodes come out on the first and third Tuesday of each month.</p>
-      <p class="section-desc" style="margin-top:16px;">Each quarter, six people who work in one field tell us what their jobs are like and how AI is changing them.</p>
+      <p class="section-desc">Six people in one field tell us what their jobs are like and how AI is changing them. New episodes come out on the first and third Tuesday of each month.</p>
       <div class="roadmap-subscribe-row">
         <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">♫ Follow on Spotify</a>
         <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">♫ Follow on Apple</a>
@@ -698,25 +707,21 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
         <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></span>Q1 · 2026</span>
         <span class="series-title">Mind, Body &amp; Living Systems</span>
         <span class="series-sub">People, Data &amp; Decisions</span>
-        <span class="series-status">Complete</span>
       </a>
       <a class="series-card" href="series/2026-q2.html">
         <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></span>Q2 · 2026</span>
         <span class="series-title">Power, Law &amp; Civic Life</span>
         <span class="series-sub">When Algorithms Govern Your Life</span>
-        <span class="series-status">Complete</span>
       </a>
       <a class="series-card" href="series/2026-q3.html">
         <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></span>Q3 · 2026</span>
         <span class="series-title">Data, Behavior &amp; Human Systems</span>
         <span class="series-sub">How Data Shapes What We Do, Think, and Become</span>
-        <span class="series-status">Complete</span>
       </a>
       <a class="series-card" href="series/2026-q4.html">
         <span class="series-q"><span class="series-icon" aria-hidden="true"><svg class="q-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></span>Q4 · 2026</span>
         <span class="series-title">Science &amp; Discovery</span>
         <span class="series-sub">From the Smallest Particles to the Universe</span>
-        <span class="series-status">Complete</span>
       </a>
     </div>
     <div class="episode-card latest">
@@ -736,11 +741,10 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
 
 <section id="resources">
   <div class="section-inner">
-    <div class="section-label">Free Downloads</div>
     <h2>Free <em>Resources</em></h2>
     <div class="section-divider"></div>
     <p class="section-desc">A career map, a five-minute quiz and a teacher’s guide for every series.</p>
-    <div class="explore-links student-start"><a href="start-here.html" class="explore-btn solid">Students: start here</a><a href="career-quiz.html" class="explore-btn on-dark">Career quiz</a><a href="careers.html" class="explore-btn on-dark">Career library</a><a href="majors.html" class="explore-btn on-dark">100 college majors</a></div>
+    <div class="explore-links student-start"><a href="careers.html" class="explore-btn on-dark">Career library</a><a href="majors.html" class="explore-btn on-dark">100 college majors</a></div>
 
     <div class="res-tabs" role="tablist" aria-label="Choose a quarter">
       <button class="res-tab" role="tab" aria-selected="false" aria-controls="res-q1" data-quarter="q1" type="button">Quarter 1<span class="res-tab-sub">Mind &amp; Body</span></button>
@@ -776,7 +780,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
           <div class="resource-icon" aria-hidden="true"><svg class="q-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z" stroke="#5b87f5"/><path d="M12 6.5V20" stroke="#e8b84b"/><path d="M6 9h3.5M6 12h3.5M14.5 9H18M14.5 12H18" stroke="#5b87f5" stroke-width="1.2" opacity=".8"/></svg></div>
           <div class="resource-quarter">Q1 · Mind &amp; Body</div>
           <div class="resource-title">Teach This</div>
-          <div class="resource-desc">Discussion prompts and activities for a class or advisory session, ready to use.</div>
+          <div class="resource-desc">Discussion prompts and activities for a class or advisory session.</div>
           <div class="resource-buttons">
             <a href="Q1%20Resources/Q1_Educator_Guide.pdf" target="_blank" class="btn-view res-btn" data-name="Teach This" data-action="view">Preview</a>
             <a href="Q1%20Resources/Q1_Educator_Guide.docx" download class="btn-download res-btn" data-name="Teach This" data-action="download">↓ Download</a>
@@ -812,7 +816,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
           <div class="resource-icon" aria-hidden="true"><svg class="q-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z" stroke="#5b87f5"/><path d="M12 6.5V20" stroke="#e8b84b"/><path d="M6 9h3.5M6 12h3.5M14.5 9H18M14.5 12H18" stroke="#5b87f5" stroke-width="1.2" opacity=".8"/></svg></div>
           <div class="resource-quarter">Q2 · Power &amp; Law</div>
           <div class="resource-title">Teach This</div>
-          <div class="resource-desc">Discussion prompts and activities on algorithms, privacy and civil rights, ready to use.</div>
+          <div class="resource-desc">Discussion prompts and activities on algorithms, privacy and civil rights.</div>
           <div class="resource-buttons">
             <a href="Q2%20Resources/Q2_Educator_Guide.pdf" target="_blank" class="btn-view res-btn" data-name="Q2 Teach This" data-action="view">Preview</a>
             <a href="Q2%20Resources/Q2_Educator_Guide.docx" download class="btn-download res-btn" data-name="Q2 Teach This" data-action="download">↓ Download</a>
@@ -848,7 +852,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
           <div class="resource-icon" aria-hidden="true"><svg class="q-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z" stroke="#5b87f5"/><path d="M12 6.5V20" stroke="#e8b84b"/><path d="M6 9h3.5M6 12h3.5M14.5 9H18M14.5 12H18" stroke="#5b87f5" stroke-width="1.2" opacity=".8"/></svg></div>
           <div class="resource-quarter">Q3 · Data &amp; Behavior</div>
           <div class="resource-title">Teach This</div>
-          <div class="resource-desc">Discussion prompts and activities on nudges, trust in algorithms and data, ready to use.</div>
+          <div class="resource-desc">Discussion prompts and activities on nudges, trust in algorithms and data.</div>
           <div class="resource-buttons">
             <a href="Q3%20Resources/Q3_Educator_Guide.pdf" target="_blank" class="btn-view res-btn" data-name="Q3 Teach This" data-action="view">Preview</a>
             <a href="Q3%20Resources/Q3_Educator_Guide.docx" download class="btn-download res-btn" data-name="Q3 Teach This" data-action="download">↓ Download</a>
@@ -885,7 +889,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
           <div class="resource-icon" aria-hidden="true"><svg class="q-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z" stroke="#5b87f5"/><path d="M12 6.5V20" stroke="#e8b84b"/><path d="M6 9h3.5M6 12h3.5M14.5 9H18M14.5 12H18" stroke="#5b87f5" stroke-width="1.2" opacity=".8"/></svg></div>
           <div class="resource-quarter">Q4 · Science &amp; Discovery</div>
           <div class="resource-title">Teach This</div>
-          <div class="resource-desc">Discussion prompts, activities and NGSS links on signal versus noise, ready to use.</div>
+          <div class="resource-desc">Discussion prompts, activities and NGSS links on signal versus noise.</div>
           <div class="resource-buttons">
             <a href="Q4%20Resources/Q4_Educator_Guide.pdf" target="_blank" class="btn-view res-btn" data-name="Q4 Teach This" data-action="view">Preview</a>
             <a href="Q4%20Resources/Q4_Educator_Guide.docx" download class="btn-download res-btn" data-name="Q4 Teach This" data-action="download">↓ Download</a>
@@ -900,7 +904,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
 
 <section id="educators">
   <div class="section-inner">
-    <div class="section-label" style="color:var(--cobalt);">Teach This</div>
+    <div class="section-label" style="color:var(--cobalt);">For teachers</div>
     <h2>Ready for your <em>next class</em></h2>
     <div class="teach-teaser">
       <div>
@@ -908,8 +912,6 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
         <div class="explore-links">
           <a href="teach-this.html" class="explore-btn solid">Open Teach This</a>
           <a href="lessons.html" class="explore-btn">Lessons</a>
-          <a href="counselors.html" class="explore-btn">For counselors</a>
-          <a href="families.html" class="explore-btn">For families</a>
         </div>
       </div>
       <blockquote><p>“The guest quality and the way Acadia structures these conversations gives students direct access to people actually shaping these fields. That’s rare at this level.”</p><footer>College Advisor</footer></blockquote>
@@ -919,13 +921,12 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
 
 <section id="about-us">
   <div class="section-inner">
-    <div class="section-label">The Hosts</div>
     <h2>Meet <em>Acadia and Alora</em></h2>
     <div class="hosts">
       <div class="host"><img src="img/acadia-holve.webp" width="104" height="104" loading="lazy" alt="Acadia Holve"/><div><h3>Acadia Holve</h3><p class="host-role">Host &amp; Co-Producer</p><p>Hosts every episode and looks for the patterns that connect one field to the next.</p></div></div>
       <div class="host"><img src="img/alora-holve.webp" width="104" height="104" loading="lazy" alt="Alora Holve"/><div><h3>Alora Holve</h3><p class="host-role">Producer &amp; Recap Co-Host</p><p>Produces every episode, from research to editing and design, and co-hosts each series recap.</p></div></div>
     </div>
-    <a class="explore-btn on-dark" href="about.html">Read our story</a>
+    <a class="explore-btn on-dark" href="about.html">More about us</a>
   </div>
 </section>
 
@@ -933,8 +934,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
   <div class="hero-grid"></div>
   <div class="contact-inner">
     <div class="contact-left">
-      <div class="section-label" style="color:var(--cobalt-light);">Get in Touch</div>
-      <h2 style="color:white;">Let's <em>Connect</em></h2>
+      <h2 style="color:white;">Contact <em>us</em></h2>
       <p>Questions, ideas, or want to be a guest? We’d love to hear from you.</p>
       <p><strong style="color:white;">Students:</strong> <a href="#ask" style="color:#8fb0ff;">Send a question for a guest</a>, and we may ask it in an interview.</p>
       <div class="contact-channels">
@@ -971,7 +971,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
             <option>Student</option><option>Parent</option>
             <option>School Counselor / College Advisor</option>
             <option>Teacher or Educator</option>
-            <option>Potential Guest</option><option>Librarian</option><option>Other</option>
+            <option>Potential Guest</option><option>Reporter</option><option>Librarian</option><option>Other</option>
           </select>
         </div>
         <div class="form-group"><label for="cf-message" id="cf-message-label">Message</label><textarea id="cf-message" name="message" placeholder="What's on your mind?" required></textarea></div>

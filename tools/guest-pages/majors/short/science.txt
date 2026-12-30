@@ -6,6 +6,7 @@ arg|Does AI understand proteins?|It’s amazing|An AI called AlphaFold changed h
 fit|Being outside|Asking why|Trying again when it fails
 try|One square of ground|Mark off a patch the size of a pizza box. List everything alive in it for 15 minutes. Come back in a week.|Read about ecology|0
 order|Who eats whom? Start with the plant and tap your way up.|Right. That’s a food chain. Take out the frogs and see what happens to the snakes.|Grass|Grasshopper|Frog|Snake|Hawk
+play|sort|In this field, grasshoppers eat grass, frogs eat grasshoppers, snakes eat frogs and hawks eat snakes. All the frogs die. What happens next?|More|Fewer|Take out one animal and the whole field changes. Real food webs have many more links, so they’re harder to predict.|Grasshoppers=1=Nothing is eating them now.|Grass=2=More grasshoppers are eating it.|Snakes=2=They lost their food.|Hawks=2=Fewer snakes means less food for them, too.
 near|microbiology|environmental-science-and-studies|neuroscience|bioinformatics
 @environmental-science-and-studies
 b|Warn a town about a flood|AI can predict floods on rivers with no measuring stations. It feeds a free warning system.
@@ -75,6 +76,7 @@ arg|Can AI predict the next big earthquake?|It can find quakes|Even tiny ones, a
 fit|Rocks|Being outdoors|Thinking in 3D
 try|Three days of quakes|Mark every one on your own sketch of the world. What pattern do you see?|Live quake map|0
 order|Which came first? Tap from oldest to newest.|Right. People showed up very, very late.|First life|First dinosaurs|Dinosaurs die out|First people|The last ice age ends
+play|sort|A cliff has a layer full of seashells. Is each thing older or younger than that layer?|Older|Younger|You just dated a cliff with no lab. Geologists do this first, then measure the ages.|A layer of sand below it=1=Lower layers were laid down first.|A crack that cuts through it=2=The layer had to be there before it could crack.|Pebbles stuck inside it=1=The pebbles were rocks before the layer formed around them.|A layer of ash on top of it=2=It landed there later.|A bend in all the layers=2=They were laid down flat, and bent later.
 near|environmental-science-and-studies|geography-and-mapping|civil-engineering|physics
 @microbiology
 b|Search for a new antibiotic|A team used machine learning to list 863,498 possible germ fighters. Of 100 they made, 63 worked in the lab.

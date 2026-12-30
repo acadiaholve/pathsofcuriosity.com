@@ -33,15 +33,15 @@ def body(series, eps, gs, guest_href):
     quizzes = "".join(f'<li><a class="btn" href="{next(h for t, h, n in s["res"] if "quiz" in t)}" data-track="{"" if q == 1 else f"Q{q} "}Whats Your Spark|view">{e(s["title"])}</a></li>' for q, s in series.items())
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
-  <p class="eyebrow">For school counselors</p>
+  <p class="eyebrow">For school counselors and college advisors</p>
   <h1>Counselors</h1>
   <p class="lede">Free ways to help a student picture a career they haven\u2019t met yet.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a></nav>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a><a class="btn" href="undecided.html">Undecided college students</a></nav>
 </div></div>
 <section aria-labelledby="one"><div class="wrap">
   <h2 id="one">With one student: 15 minutes</h2>
   <p>Take a quiz, open the career map, read one guest\u2019s Path Finder and choose a next step. The one-page guide has the timing.</p>
-  <p>If college isn\u2019t the plan, or isn\u2019t the plan yet, open the <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>. Each page prints for a student to take home.</p>
+  <p>College isn\u2019t the plan? Open the <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>. Each page prints.</p>
   <div class="btns"><a class="btn gold" href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">Counselor guide (PDF)</a><a class="btn" href="careers.html">Career library</a><a class="btn" href="majors.html">AI and 100 college majors</a><a class="btn" href="teach-this.html#guides">Maps and Path Finders</a></div>
   {said("nathan-wessler", "What has served me best is to make the best decision I can when that decision is in front of me.", "[Nathan Wessler], ACLU lawyer")}
 </div></section>

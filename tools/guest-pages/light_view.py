@@ -60,7 +60,7 @@ footer.site { background: #efece3; border-color: #d5d2c8; } .mj-chips.mj-chips.m
 "majors.css": ".key a, .ms a { " + THIN + " }",
 "index.html": """
 body { background: #fffdf9; } nav { background: rgba(255,253,249,.98); border-color: #d5d2c8; } .nav-search { color: #0a1140; } .hero-glow, .hero-glow-2 { display: none; }
-h1 em { background: none; color: #0f38a0; -webkit-text-fill-color: #0f38a0; } .res-tab.active, .res-tab.active * { color: #fff; opacity: 1; } .hero-do a { """ + THIN + """ }
+h1 em { background: none; color: #0f38a0; -webkit-text-fill-color: #0f38a0; } .res-tab.active, .res-tab.active * { color: #fff; opacity: 1; } .hero-do a { """ + THIN + """ } .res-tab.active .res-tab-sub { color: #fff; } .teach-teaser blockquote footer { background: none; } .who { background: #fffdf9; }
 """}
 
 def inline(html, name):
