@@ -17,16 +17,24 @@ def said(slug, quote, who, href="guests/"):
     text = next((HERE / "transcripts").glob(f"q*-{slug}.txt")).read_text(encoding="utf-8")
     flat = lambda s: s.replace("\u2019", "'").replace("\u201c", '"').replace("\u201d", '"')
     if flat(quote) not in flat(text): sys.exit(f"visitor_pages.py: not word for word in {slug}'s transcript: {quote}")
-    return f'<blockquote><p>\u201c{"\u2026" if quote[0].islower() else ""}{e(quote, quote=False)}\u201d</p></blockquote>\n  <p>{who.replace("[", f"""<a href="{href}{slug}.html">""").replace("]", "</a>")}</p>'
+    return f'<div class="v-say"><blockquote><p>\u201c{"\u2026" if quote[0].islower() else ""}{e(quote, quote=False)}\u201d</p></blockquote>\n  <p>{who.replace("[", f"""<a href="{href}{slug}.html">""").replace("]", "</a>")}</p></div>'
 
-def hero(eyebrow, h1, lede, nav=()):
-    links = "".join(f'<a class="btn" href="#{i}">{e(t)}</a>' for i, t in nav)
-    return f'''<div class="hero"><div class="wrap">
+def hero(eyebrow, h1, lede, art):
+    return f'''<div class="hero"><div class="wrap"><div class="txt">
   <p class="eyebrow">{eyebrow}</p>
   <h1>{h1}</h1>
   <p class="lede">{lede}</p>
-  {f'<nav class="qnav" aria-label="On this page">{links}</nav>' if nav else ""}
-</div></div>'''
+</div>{ART[art]}</div></div>
+<div class="wrap v-grid">'''
+
+# Flat drawings for the top of each page: the majors guide's style
+_svg = lambda x: f'<svg viewBox="0 0 250 150" width="250" height="150" aria-hidden="true">{x}</svg>'
+ART = {
+ "letter": _svg('<path d="M30 70 125 18l95 52v80H30z" fill="#0f38a0"/><rect x="52" y="30" width="146" height="110" rx="5" fill="#fff"/><path d="M70 52h64M70 68h108M70 82h108M70 96h72" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M30 70l95 56 95-56v80H30z" fill="#2f62d9"/><path d="M30 150l78-34M220 150l-78-34" stroke="#0f38a0" stroke-width="3"/><circle cx="178" cy="50" r="13" fill="#f2c14e"/>'),
+ "signs": _svg('<g stroke="#0a1140" stroke-width="7" stroke-linecap="round"><path d="M48 80v70M125 66v84M202 80v70"/></g><rect x="14" y="36" width="68" height="50" rx="9" fill="#0f38a0"/><rect x="84" y="16" width="82" height="58" rx="9" fill="#fff"/><rect x="168" y="36" width="68" height="50" rx="9" fill="#139a83"/><g font-family="Georgia,serif" font-weight="700" text-anchor="middle"><text x="48" y="70" font-size="26" fill="#fff">AI</text><text x="125" y="53" font-size="24" fill="#0a1140">both</text></g><circle cx="202" cy="53" r="8" fill="#fff"/><path d="M186 78c0-20 32-20 32 0z" fill="#fff"/>'),
+ "cards": _svg('<g transform="rotate(-9 62 100)"><rect x="24" y="40" width="70" height="100" rx="9" fill="#fff"/><path d="M40 62h38M40 76h28" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M34 52l50 76M84 52l-50 76" stroke="#d8453a" stroke-width="7" stroke-linecap="round"/></g><rect x="92" y="28" width="70" height="108" rx="9" fill="#0f38a0"/><path d="M108 52h38M108 66h26" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><circle cx="127" cy="102" r="15" fill="#f2c14e"/><g transform="rotate(9 200 100)"><rect x="164" y="40" width="70" height="100" rx="9" fill="#139a83"/><path d="M180 62h38M180 76h28" stroke="#d6f5ef" stroke-width="6" stroke-linecap="round"/><path d="M186 118l14-26 14 26z" fill="#fff"/></g>'),
+ "talk": _svg('<path d="M18 22h112a12 12 0 0 1 12 12v42a12 12 0 0 1-12 12H62l-24 22V88H18A12 12 0 0 1 6 76V34a12 12 0 0 1 12-12z" fill="#0f38a0"/><path d="M30 46h84M30 62h54" stroke="#c9d8fb" stroke-width="7" stroke-linecap="round"/><path d="M120 66h112a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12h-14v22l-26-22h-72a12 12 0 0 1-12-12V78a12 12 0 0 1 12-12z" fill="#fff"/><circle cx="150" cy="95" r="7" fill="#d8453a"/><circle cx="176" cy="95" r="7" fill="#f2c14e"/><circle cx="202" cy="95" r="7" fill="#139a83"/>'),
+}
 
 # ---------- Students: email someone whose job you like ----------
 SWAPS = [("Can you tell me about your career?", "What did you think this job was before you started?"),
@@ -43,23 +51,22 @@ WHO = [("Someone nearby", "A vet, a builder, a city planner. Look for a work ema
        ("Someone who was in your shoes", "Ask your counselor if a former student does the job now.")]
 
 def email_page():
-    swaps = "".join(f'<li><span class="no"><span class="k">Instead of</span><span>{e(a)}</span></span><span class="yes"><span class="k">Ask</span><span>{e(b)}</span></span></li>' for a, b in SWAPS)
-    f = lambda i, label, eg, auto="off": f'<label class="v-f" for="v-{i}">{label}</label><input type="text" id="v-{i}" placeholder="{e(eg)}" autocomplete="{auto}" maxlength="160"/>'
+    swaps = "".join(f'<li><span class="no">Instead of \u201c{e(a)}\u201d</span><span class="yes"><span class="sr-only">Ask: </span><span>{e(b)}</span></span></li>' for a, b in SWAPS)
+    f = lambda i, label, eg, cls="", more="": f'<div{cls}><label class="v-f" for="v-{i}">{label}</label><input type="text" id="v-{i}" placeholder="{e(eg)}" autocomplete="off" maxlength="160"/>{more}</div>'
     m = lambda i, eg: f'<mark data-f="{i}">{e(eg)}</mark>'
     return f'''<main id="main" class="v">
-{hero("For students", "Email someone whose job you like", "A few sentences can get you a real answer. Write yours here.")}
-<section class="v-band" aria-labelledby="write"><div class="wrap">
+{hero("For students", "Email someone whose job you like", "A few sentences can get you a real answer. Write yours here.", "letter")}
+<section class="wide white" aria-labelledby="write">
   <h2 id="write">Write your email</h2>
   <p>Nothing you type is sent, saved or counted. You copy it and send it yourself.</p>
   <div class="v-mail plain" id="v-mail">
-    <form id="v-form" hidden>
+    <form id="v-form" class="v-form" hidden>
       {f("to", "Who is it to?", "Dr. Rivera")}
       {f("field", "What do they work on?", "coral reefs")}
       {f("found", "How did you find them?", "your talk at our library")}
-      {f("q", "Your one question", SWAPS[0][1])}
-      <button type="button" class="v-idea" id="v-idea">Give me a question</button>
       {f("me", "Your first name", "Sam")}
-      <fieldset><legend>What are you asking for?</legend>
+      {f("q", "Your one question", SWAPS[0][1], ' class="full"', '<button type="button" class="v-idea" id="v-idea">Give me a question</button>')}
+      <fieldset class="full"><legend>What are you asking for?</legend>
         <label><input type="radio" name="v-ask" id="v-reply" checked/> A short reply</label>
         <label><input type="radio" name="v-ask" id="v-call"/> A 15-minute video call</label>
       </fieldset>
@@ -74,25 +81,25 @@ def email_page():
         <p data-ask="call" hidden>Could we talk about it for 15 minutes by video? A parent or teacher will be there too.</p>
         <p>Thank you for your time,<br/>{m("me", "Sam")}</p>
       </div>
-      <div class="v-copy" id="v-copyrow" hidden><button type="button" class="btn dark" id="v-copy">Copy my email</button><p id="v-said" role="status"></p></div>
+      <div class="v-copy" id="v-copyrow" hidden><button type="button" class="btn ink" id="v-copy">Copy my email</button><p id="v-said" role="status"></p></div>
     </div>
   </div>
-</div></section>
-<section class="v-band sun" aria-labelledby="ask"><div class="wrap">
+</section>
+<section aria-labelledby="ask">
   <h2 id="ask">Ask one thing they can answer fast</h2>
   <ul class="v-swap">{swaps}</ul>
-</div></section>
-<section aria-labelledby="safe"><div class="wrap">
+</section>
+<section class="tint" aria-labelledby="safe">
   <h2 id="safe">Stay safe</h2>
   <ul class="v-list">{"".join(f"<li>{s}</li>" for s in SAFE)}</ul>
-</div></section>
-<section class="v-band leaf" aria-labelledby="who"><div class="wrap">
+</section>
+<section aria-labelledby="who">
   <h2 id="who">Who could you write to?</h2>
   <ul class="v-cols">{"".join(f"<li><h3>{e(t)}</h3><p>{e(d)}</p></li>" for t, d in WHO)}</ul>
-  <p style="margin-top:18px">Is it for one of our guests? <a href="index.html#ask">Send us the question</a>, and we may ask it in an interview.</p>
+  <p style="margin-top:12px">Is it for one of our guests? <a href="index.html#ask">Send us the question</a>, and we may ask it in an interview.</p>
   {said("aaron-klein", "People will respond. You reached out to me, and I didn\u2019t know you.", "[Aaron Klein], economist, on saying yes to our interview")}
-</div></section>
-<section class="v-band rose" aria-labelledby="next"><div class="wrap">
+</section>
+<section aria-labelledby="next">
   <h2 id="next">Then what?</h2>
   <ul class="v-cols">
     <li><h3>They answer</h3><p>Say thank you within a day. Tell them one thing you\u2019ll do because of it.</p></li>
@@ -101,8 +108,8 @@ def email_page():
   </ul>
   {said("gabriel-wardi", "don\u2019t get discouraged if you reach out to someone you really want to work with and they don\u2019t respond.", "[Dr. Gabriel Wardi], emergency doctor")}
   <p class="v-print"><a href="{PDF}Email_Someone_low-ink.pdf" data-track="Email Someone|view">Print a fill-in copy (PDF)</a></p>
-</div></section>
-</main>'''
+</section>
+</div></main>'''
 
 def email_print():
     line = '<span class="ln"></span>'
@@ -142,32 +149,32 @@ def rounds():
 def teacher_page():
     rs = "".join(f'<details class="v-round"><summary>{e(t, quote=False)}</summary><p class="a"><strong>{ANSWER[a]}</strong>{e(w, quote=False)}</p><p class="w">Source on the <a href="majors/{m}.html">{e(major[m])}</a> page</p></details>' for m, t, a, w in rounds())
     gs = "".join(f'<li><a href="majors/{g}.html">{e(major[g])}</a></li>' for g in GROUPS)
-    return f"""<main id="main" class="v">
-{hero("For teachers", "One class: who does the job?", "Students guess what AI does at work, then argue about it. 45 minutes, for grades 9 to 12.", [("plan", "The plan"), ("guess", "Guess together"), ("print", "Handouts")])}
-<section class="v-band sun" aria-labelledby="plan"><div class="wrap">
+    return f"""<main id="main" class="v lilac">
+{hero("For teachers", "One class: who does the job?", "Students guess what AI does at work, then argue about it. 45 minutes, for grades 9 to 12.", "signs")}
+<section class="wide" aria-labelledby="plan">
   <h2 id="plan">The plan</h2>
   <p>You need one screen, and a phone or a printed page for each group.</p>
   {plan([(5, "Warm up", "<p>Think of a job you know well. Write down one part you\u2019d let AI do, and one part you\u2019d keep for a person.</p>"),
          (10, "Guess together", '<p>Show the <a href="#guess">five tasks below</a>. Students point to a corner: AI, a person or both. Ask one student why, then show the answer.</p>'),
-         (15, "Dig in, in groups", f'<p>Each group takes one major. They guess who does each job, play the game, and read \u201cTwo sides.\u201d</p><ul class="mj-chips" style="margin-top:10px">{gs}</ul><p>Or let them pick from <a href="majors.html">all 100</a>.</p>'),
+         (15, "Dig in, in groups", f'<p>Each group takes one major. They guess who does each job, play the game, and read \u201cTwo sides.\u201d</p><ul class="mj-chips">{gs}</ul><p>Or let them pick from <a href="majors.html">all 100</a>.</p>'),
          (10, "Make a case", "<p>One minute each. What surprised your group? Which of the two sides do you take, and what\u2019s your evidence?</p>"),
          (5, "Look back", "<p>Read your warm-up again. What would you change now, and why?</p>")])}
-</div></section>
-<section class="v-band leaf" aria-labelledby="guess"><div class="wrap">
+</section>
+<section class="wide dark" aria-labelledby="guess">
   <h2 id="guess">Guess together</h2>
   <p>Who does this today: AI, a person or both?</p>
-  <div class="v-rounds" id="v-rounds">{rs}<div class="v-step" id="v-step" hidden><p id="v-at" role="status"></p><button type="button" id="v-next">Next one</button></div></div>
-</div></section>
-<section class="v-band" aria-labelledby="print"><div class="wrap">
+  <div id="v-rounds">{rs}<div class="v-step" id="v-step" hidden><p id="v-at" role="status"></p><button type="button" class="btn" id="v-next">Next one</button></div></div>
+</section>
+<section class="wide tint" aria-labelledby="print">
   <h2 id="print">Handouts</h2>
-  <ul class="v-cols">
+  <ul class="v-cols across">
     <li><h3><a href="{PDF}Who_Does_the_Job_low-ink.pdf" data-track="Who Does the Job|view">Plan and student sheet (PDF)</a></h3><p>Two pages, black on white. The answers are on yours.</p></li>
     <li><h3><a href="teach/majors/Majors_Guide_low-ink.pdf" data-track="Majors Guide|view">All 100 majors (PDF)</a></h3><p>No phones? Print one page per group. The answers are at the bottom, so fold them under.</p></li>
   </ul>
-</div></section>
-<section aria-labelledby="change"><div class="wrap">
+</section>
+<section class="wide" aria-labelledby="change">
   <h2 id="change">Make it fit</h2>
-  <dl class="know-list">
+  <dl class="know-list v-know">
     <dt>20 minutes</dt><dd>Warm up, guess together, look back.</dd>
     <dt>Homework</dt><dd>The <a href="majors/challenge.html">three-major challenge</a>: pick three, vote and print a card.</dd>
     <dt>Early finishers</dt><dd><a href="games.html">Try a small part of 51 jobs</a>.</dd>
@@ -175,8 +182,8 @@ def teacher_page():
     <dt>Standards</dt><dd>Common Core ELA {STD["sl1"][1]} (discussion) and {STD["sl4"][1]} (presenting evidence). We matched these ourselves.</dd>
   </dl>
   <p class="alt-plan"><strong>This class is new.</strong> Nobody has taught it yet, so the timing is our best guess. <a href="feedback.html">Tell us how it went</a>.</p>
-</div></section>
-</main>"""
+</section>
+</div></main>"""
 
 def teacher_print():
     key = "".join(f"<tr><td>{i}. {e(t, quote=False)}</td><td><strong>{ANSWER[a]}.</strong> {e(w, quote=False)}</td></tr>" for i, (m, t, a, w) in enumerate(rounds(), 1))
@@ -220,36 +227,36 @@ def advisor_page():
           (10, ADV_STEPS[2][1], f'<p>Put them <a href="majors/compare.html">side by side</a>. {ADV_STEPS[2][3]}</p>'),
           (10, ADV_STEPS[3][1], f"<p>{ADV_STEPS[3][3]}</p>")]
     tests = "".join(f"<li>{t}</li>" for t in [TESTS[0], TESTS[1], TESTS[2], '<a href="email-someone.html">Email someone who does the job</a>'])
-    return f"""<main id="main" class="v">
-{hero("For college advisors", "Undecided? Cross one out", "A 30-minute workshop for a group of undecided students. Each one leaves with one small test to run.", [("plan", "The plan"), ("say", "What to say"), ("turns", "Three paths with a turn")])}
-<section class="v-band lilac" aria-labelledby="plan"><div class="wrap">
+    return f"""<main id="main" class="v mint">
+{hero("For college advisors", "Undecided? Cross one out", "A 30-minute workshop for a group of undecided students. Each one leaves with one small test to run.", "cards")}
+<section class="wide" aria-labelledby="plan">
   <h2 id="plan">The plan</h2>
   <p>Works in a first-year seminar, a residence hall or online. You need one screen, and a phone or laptop for each pair.</p>
   {plan(st)}
-  <h3 style="margin-top:20px">Small tests to choose from</h3>
+  <h3 style="margin-top:12px">Small tests to choose from</h3>
   <ul class="v-list" style="margin-top:6px">{tests}</ul>
   {pdf_link("Undecided_Workshop_low-ink.pdf", "Print the plan and student sheet (PDF)")}
-</div></section>
-<section aria-labelledby="say"><div class="wrap">
+</section>
+<section aria-labelledby="say">
   <h2 id="say">When they say\u2026</h2>
-  <dl class="know-list wide">{"".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in TELL)}</dl>
-</div></section>
-<section class="v-band sun" aria-labelledby="turns"><div class="wrap">
-  <h2 id="turns">Three paths with a turn</h2>
-  <ul class="v-cols">{cols}</ul>
-  <p>A few turns from each path. Their pages have the rest.</p>
-</div></section>
-<section class="v-band mint" aria-labelledby="after"><div class="wrap">
+  <ul class="v-swap">{"".join(f"""<li><span class="no">{a}</span><span class="yes">{b}</span></li>""" for a, b in TELL)}</ul>
+</section>
+<section class="tint" aria-labelledby="after">
   <h2 id="after">Two weeks later</h2>
   <p>Send them this:</p>
-  <blockquote style="margin-top:12px"><p>What did you try? What did it rule out? Come by if you\u2019d like to pick the next one.</p></blockquote>
-  <p class="v-print" style="padding-left:0">One student at a time? Use the <a href="majors/for-counselors.html">15-minute conversation</a>.</p>
-</div></section>
-<section aria-labelledby="note"><div class="wrap">
+  <div class="v-say"><blockquote><p>\u201cWhat did you try? What did it rule out? Come by if you\u2019d like to pick the next one.\u201d</p></blockquote></div>
+  <p class="v-print">One student at a time? Use the <a href="majors/for-counselors.html">15-minute conversation</a>.</p>
+</section>
+<section class="wide" aria-labelledby="turns">
+  <h2 id="turns">Three paths with a turn</h2>
+  <ul class="v-cols across">{cols}</ul>
+  <p>A few turns from each path. Their pages have the rest.</p>
+</section>
+<section class="wide" aria-labelledby="note">
   <h2 id="note">Good to know</h2>
   <p>Use your own catalog for requirements and deadlines. Pay and job figures here are for the whole US. This workshop is new, and nobody has run it yet. <a href="feedback.html">Tell us how it went</a>.</p>
-</div></section>
-</main>"""
+</section>
+</div></main>"""
 
 def advisor_print():
     ln = '<span class="ln full"></span>'
@@ -288,37 +295,37 @@ TURN = ["What did you want to be at my age?", "What was the worst job you ever h
 
 def parent_page():
     asks = "".join(f'<div><h3>{h}</h3><ul>{"".join(f"<li>{e(q)}</li>" for q in qs)}</ul></div>' for h, qs in ASKS)
-    sw = "".join(f'<li><span class="no"><span class="k">Instead of</span><span>{e(a)}</span></span><span class="yes"><span class="k">Try</span><span>{e(b)}</span>{f"""<span class="k">{c}</span>""" if c else ""}</span></li>' for a, b, c in INSTEAD)
-    return f"""<main id="main" class="v">
-{hero("For parents and families", "Questions to ask at home", "Skip \u201cWhat do you want to do with your life?\u201d Start small.")}
-<section class="v-band rose" aria-labelledby="one"><div class="wrap">
+    sw = "".join(f'<li><span class="no">Instead of \u201c{e(a)}\u201d</span><span class="yes"><span class="sr-only">Try: </span><span>{e(b)}</span>{f" {c}" if c else ""}</span></li>' for a, b, c in INSTEAD)
+    return f"""<main id="main" class="v rose">
+{hero("For parents and families", "Questions to ask at home", "Skip \u201cWhat do you want to do with your life?\u201d Start small.", "talk")}
+<section class="wide dark" aria-labelledby="one">
   <h2 id="one">Ask one tonight</h2>
-  <div class="v-deal" id="v-deal" hidden><div aria-live="polite"><span id="v-when"></span><p id="v-card"></p></div><button type="button" id="v-more">Another question</button></div>
+  <div class="v-deal" id="v-deal" hidden><div aria-live="polite"><span id="v-when"></span><p id="v-card"></p></div><button type="button" class="btn soft" id="v-more">Another question</button></div>
   <noscript><p>Pick any question below.</p></noscript>
   {pdf_link("Questions_at_Home_low-ink.pdf", "Print all 12 as cards (PDF)")}
-</div></section>
-<section aria-labelledby="all"><div class="wrap">
+</section>
+<section class="wide" aria-labelledby="all">
   <h2 id="all">All 12</h2>
   <div class="v-asks">{asks}</div>
-</div></section>
-<section class="v-band sun" aria-labelledby="swap"><div class="wrap">
+</section>
+<section aria-labelledby="swap">
   <h2 id="swap">Say it another way</h2>
   <ul class="v-swap">{sw}</ul>
-</div></section>
-<section class="v-band leaf" aria-labelledby="turn"><div class="wrap">
+</section>
+<section class="tint" aria-labelledby="turn">
   <h2 id="turn">Now let them interview you</h2>
   <p>Any work counts, paid or not.</p>
   <ol class="v-list">{"".join(f"<li>{e(q)}</li>" for q in TURN)}</ol>
-</div></section>
-<section class="v-band" aria-labelledby="more"><div class="wrap">
+</section>
+<section class="wide" aria-labelledby="more">
   <h2 id="more">Next step together</h2>
-  <ul class="v-cols">
+  <ul class="v-cols across">
     <li><h3><a href="families.html">Listen to an episode</a></h3><p>Pick one that fits your student.</p></li>
     <li><h3><a href="games.html">Play a game</a></h3><p>Try a small part of 51 jobs.</p></li>
     <li><h3><a href="email-someone.html">Email someone</a></h3><p>Read it with them before they send it.</p></li>
   </ul>
-</div></section>
-</main>"""
+</section>
+</div></main>"""
 
 def parent_print():
     cells = [(h, q) for h, qs in ASKS for q in qs]
