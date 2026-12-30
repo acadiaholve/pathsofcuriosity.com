@@ -41,7 +41,7 @@ BUTTON = re.compile(r"var\(--(cobalt|cobalt-light|royal|ink|a)\)|#255ff1|#5a68b8
 GOLDEN = re.compile(r"var\(--gold\)|#e8b84b|#f1cf7e", re.I); PRESS = re.compile(r"btn|button|play|aria-|skip|pf-mk|submit")
 
 # Selectors left alone in both views
-KEEP = {"bookshelf.css": r"\.(cover|c\d|s\d|thing|plate|guest|open-book|page-|part|hard|lines|kind)\b|^\.js ",
+KEEP = {"bookshelf.css": r"\.(cover|s\d|l\d|thing|slot|open-book|page-|part|hard|lines|play)\b",
         "majors.css": r"\.(toy|bub|lake|mars|days|sign|film|beat|code|seq|lit|tq|opt|bits|grid|blob|hist|drs|circ|cupw|bod|dna|s2|fz|dot|pk|fd|pt)\b|#card",
         "pages.css": r"\.(feedback|g-band|three|back)\b",
         "index.html": r"\.(contact-form|form-group|ask-note|logo-container|nav-logo-mark)\b"}
@@ -53,9 +53,8 @@ EXTRA = {
 footer.site { background: #efece3; border-color: #d5d2c8; } .mj-chips.mj-chips.mj-chips.mj-chips li a, .sf-try button { """ + THIN + """ }
 """,
 "bookshelf.css": """
-.s0, .c1 { background: #d9e6fc; color: #0a1140; } .s1, .c0 { background: #fdf0cc; color: #0a1140; } .s2 { background: #e9f2ff; color: #0a1140; } .s4 { background: #ece4d6; color: #0a1140; } .s5, .c3 { background: #d9eee8; color: #0a1140; } .s6, .c4 { background: #e4ddf5; color: #0a1140; }
-.cover.podcast { background: #e4ddf5; color: #0a1140; } .cover.podcast i { background: radial-gradient(circle, #0a1140 0 2px, transparent 2.4px) 0 0/11px 11px; } .say .kind { color: #0f38a0; } .shelves { border-color: #d9ceb8; background: #fffdf9; } .guest { background: none; } .guest h3 { background: #d9ceb8; border-top-color: #efe6d4; box-shadow: 0 4px 6px rgba(10,17,64,.14); } .say::before { background: #efe6d4; border-bottom-color: #d9ceb8; }
-.js .plate[aria-expanded="true"] { background: #0a1140; color: #fff; } .thing, .cover { box-shadow: 0 2px 5px rgba(10,17,64,.16), inset 0 0 0 1px rgba(10,17,64,.12); } .start { background: #fffdf9; } .thing:focus-visible, .plate:focus-visible { outline-color: #0f38a0; }
+.start { background: #fffdf9; } .slot, .display { --ledge: #e6dcc8; --under: #cfc2a8; } .plate { color: #0a1140; } .open-book { border-color: #d5d2c8; }
+.show [aria-pressed="true"], .all[aria-pressed="true"] { background: #0a1140; color: #fff; border-color: #0a1140; }
 """,
 "majors.css": ".key a, .ms a { " + THIN + " }",
 "index.html": """

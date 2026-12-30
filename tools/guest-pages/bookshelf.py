@@ -1,9 +1,10 @@
 """Guest Bookshelf page (bookshelf.html). Styles: css/bookshelf.css. Behavior: js/bookshelf.js.
 
 Works without JavaScript: every guest's open book is then shown under their books.
-Covers and spines are our own drawings, never the publishers' covers.
+Covers are our own drawings (bookshelf_art.py), never the publishers' covers.
 """
 import html
+import bookshelf_art
 from shelf_data import START, SHELF, EXTRA, SKIP, NOTE
 
 e = html.escape
@@ -16,7 +17,9 @@ FORMAT_ICON = {
     "video": '<rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9l5 2.5-5 2.5zM8 21h8"/>',
 }
 OPEN_FIRST = "michael-zevin"   # the open book when the page loads
-SPINES = 7   # colors s0 to s6 in css/bookshelf.css
+CLOTHS = 6   # cloth colors s0 to s5 in css/bookshelf.css
+SIZES = [(13.4, 19.6), (14.4, 21.2), (13, 18.6), (14.6, 20.2), (13.6, 21.8)]   # book width and height, in em
+WIDTH = {"podcast": 13.6, "read": 13.2, "video": 13.8}
 
 def fmt_icon(look):
     return (f'<svg class="fi" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" '
@@ -43,47 +46,34 @@ def items_for(g, link_for):
             verb = {"book": "Find it at a library", "podcast": "Listen", "read": "Read it", "video": "Watch"}[look]
             if "q" in b:
                 verb = "Find it at a library"
-            out.append({"own": own, "title": b["title"], "short": extra["short"], "by": extra.get("by", ""), "look": look,
+            out.append({"own": own, "title": b["title"], "short": extra["short"], "by": extra.get("by", ""), "look": look, "art": extra.get("art"),
                         "kind": b.get("kind", "Book"), "meta": b["meta"], "why": extra.get("why") or b.get("about", ""),
                         "hard": extra.get("hard"), "pub": pub_link(b) if own else "", "href": link_for(b), "verb": b.get("link", verb)})
     return out
 
-def is_two(t, by):
-    """Long titles take two lines on the spine."""
-    return len(t) > 24 or len(t) * 10.4 + len(by) * 7.4 + 66 > 300
+def cover(it, k):
+    """The front of one thing: a cloth book, a podcast sleeve, a printed article or a video. Sizes are in em, so CSS scales it."""
+    t, look = it["short"], it["look"]
+    w, h = SIZES[k % len(SIZES)] if look == "book" else (WIDTH[look], None)
+    longest = max(len(x) for x in t.replace("-", "- ").split())
+    size = min(2.2 if look == "book" else 1.6, (w - 3.6) / (longest * .59), 1.7 if len(t) > 34 else 9)   # no word may break
+    if look == "book":
+        if not it["art"]:
+            raise SystemExit(f'shelf_data.py: "{t}" needs a drawing ("art")')
+        art = getattr(bookshelf_art, it["art"])()
+    art = {"book": lambda: f'<svg class="art" viewBox="0 0 100 80" width="100" height="80">{art}</svg>',
+           "podcast": lambda: f'<svg class="art" viewBox="0 0 100 40" width="100" height="40">{bookshelf_art.wave(t)}</svg>',
+           "read": lambda: '<span class="lines"></span>', "video": lambda: '<span class="play"></span>'}[look]()
+    style = f"--w:{w}em;--t:{size:.2f}em" + (f";--h:{h}em" if h else "")
+    by = f'<span class="by">{e(it["by"])}</span>' if it["by"] else ""
+    return (f'<span class="cover {look} l{k % 3} s{k % CLOTHS}" style="{style}" aria-hidden="true">'
+            f'<span class="t">{e(t)}</span>{art}{by}</span>')
 
-def spine(it, gid, n, color, flat=False):
-    """One thing on the shelf. A button that opens the guest's book below it."""
-    t, by = it["short"], it["by"]
-    style = ""
-    if it["look"] == "book" and not flat:
-        two = is_two(t, by)
-        need = (len(t) * (5.2 if two else 10.4)) + len(by) * 7.4 + 66
-        style = f' style="--h:{int(min(max(need, 178), 296))}px;--w:{78 if two else 50 + (len(t) * 5) % 13}px"'
-    elif flat:
-        style = f' style="--fw:{300 if len(t) > 30 else 232}px"'
-    by_html = f'<span class="by">{e(by)}</span>' if by else ""
-    hidden = f'<span class="sr-only">, {e(FORMATS[it["look"]][1])}</span>'
-    art = {"podcast": '<span class="dots" aria-hidden="true"></span>',
-           "read": '<span class="lines" aria-hidden="true"></span>',
-           "video": '<span class="play" aria-hidden="true"></span>'}.get(it["look"], "")
-    return (f'<button type="button" class="thing {it["look"]}{" two" if is_two(t, by) else ""}{" flat" if flat else ""} s{color % SPINES}" data-format="{it["look"]}" '
-            f'data-item="{gid}-{n}" aria-expanded="true" aria-controls="open-{gid}"{style}>'
-            f'<span class="t">{e(t)}</span>{by_html}{art}{hidden}</button>')
-
-def shelf_things(items, gid, color):
-    """Books stand up. With three or more, the last two lie flat with one podcast on top, like a real shelf."""
-    drawn = [(n, it) for n, it in enumerate(items)]
-    books = [x for x in drawn if x[1]["look"] == "book"]
-    rest = [x for x in drawn if x[1]["look"] != "book"]
-    pile = books[-2:] if len(books) >= 3 else []
-    stand = [x for x in books if x not in pile]
-    top = [x for x in rest if x[1]["look"] == "podcast"][:1] if pile else []
-    rest = [x for x in rest if x not in top]
-    out = "".join(spine(it, gid, n, color + n) for n, it in stand)
-    if pile:
-        out += '<div class="pile">' + "".join(spine(it, gid, n, color + n, it["look"] == "book") for n, it in top + pile) + "</div>"
-    return out + "".join(spine(it, gid, n, color + n) for n, it in rest)
+def thing(it, gid, n, k):
+    """One thing on the shelf: a button that opens the guest's notes below it."""
+    by = f' by {it["by"]}' if it["by"] else ""
+    return (f'<div class="slot" data-format="{it["look"]}"><button type="button" class="thing" data-item="{gid}-{n}" aria-expanded="true" '
+            f'aria-controls="open-{gid}" aria-label="{e(it["short"] + by)}, {FORMATS[it["look"]][1]}">{cover(it, k)}</button></div>')
 
 def entry(it, gid, n):
     hard = '<span class="hard">For a challenge</span>' if it["hard"] else ""
@@ -103,7 +93,7 @@ def group(g, items, color, guest_href):
     note = f'<p class="extra">{NOTE[gid]}</p>' if gid in NOTE else ""
     fam = f'<p class="extra">{e(g["family"])}</p>' if g["family"] else ""
     return f'''<div class="guest" data-guest="{gid}">
-  <div class="things">{shelf_things(items, gid, color)}</div>
+  <div class="things">{"".join(thing(it, gid, n, color + n) for n, it in enumerate(items))}</div>
   <h3><button type="button" class="plate" aria-expanded="true" aria-controls="open-{gid}">{e(g['name'])}</button></h3>
 </div>
 <div class="open-book" id="open-{gid}" data-guest="{gid}" role="group" aria-label="{e(g['name'])}\u2019s shelf">
@@ -113,33 +103,34 @@ def group(g, items, color, guest_href):
 </div>
 '''
 
-def cover(it, k):
-    by = f'<span class="by">{e(it["by"])}</span>' if it["by"] else ""
-    return f'<div class="cover {it["look"]} c{k}" aria-hidden="true"><span class="t">{e(it["short"])}</span>{by}<i></i></div>'
-
 def bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_icon, ver):
     by_slug = {g["slug"]: g for g in gs}
     all_items = {g["slug"]: items_for(g, link_for) for g in gs}
     total = sum(len(v) for v in all_items.values())
 
+    looks, k = {}, 0          # each guest's first cover number, so a book looks the same in both places
+    for q in sorted(SERIES, reverse=True):          # newest series on top
+        for g in sorted((g for g in gs if g["q"] == q), key=lambda g: g["ep"]):
+            looks[g["slug"]] = k
+            k += len(all_items[g["slug"]]) + bool(all_items[g["slug"]])
+
     start = ""
-    for k, (slug, title, why) in enumerate(START):
+    for slug, title, why in START:
         g = by_slug[slug]
         it = next(i for i in all_items[slug] if i["title"] == title)
         who = "By" if it["own"] or it["by"] == g["name"].split()[-1] else "Picked by"
-        start += f'''<li>{cover(it, k)}<div class="say">
+        start += f'''<li>{cover(it, looks[slug] + all_items[slug].index(it))}<div class="say">
   <p class="kind">{fmt_icon(it["look"])}{e(it["kind"])}</p><h3>{e(it["short"])}</h3>
   <p class="why">{e(why)}</p><p class="by-line">{who} <a href="{guest_href(g)}">{e(g["name"])}</a></p>
   <a class="go" href="{e(it["href"])}">{e(it["verb"])}<span class="sr-only">: {e(it["short"])}</span></a></div></li>'''
 
-    cases, color = "", 0
-    for q in sorted(SERIES, reverse=True):          # newest series on top
+    cases = ""
+    for q in sorted(SERIES, reverse=True):
         groups = ""
         for g in sorted((g for g in gs if g["q"] == q), key=lambda g: g["ep"]):
             items = all_items[g["slug"]]
             if items:
-                groups += group(g, items, color, guest_href)
-                color += len(items) + 1
+                groups += group(g, items, looks[g["slug"]], guest_href)
         cases += f'''<section class="case" id="shelf-q{q}" aria-labelledby="case-q{q}">
 <h2 id="case-q{q}"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>{e(SERIES[q]["title"])}</h2>
 <div class="shelves">{groups}</div>
@@ -156,21 +147,21 @@ def bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_ico
     return top + header("", "bookshelf") + f'''<main id="main">
 <div class="hero"><div class="wrap">
   <h1>Guest Bookshelf</h1>
-  <p class="lede">What our guests wrote, and what they\u2019d hand a curious student to read, hear or watch next.</p>
+  <p class="lede">What our guests made, and what they\u2019d hand a curious student next.</p>
 </div></div>
 <section class="start" aria-labelledby="start"><div class="wrap">
   <h2 id="start">Start here</h2>
-  <p>New to these topics? Any of these five is a friendly first pick.</p>
+  <p>Five friendly first picks.</p>
   <ul class="display">{start}</ul>
 </div></section>
 <section class="library" data-open="{OPEN_FIRST}" aria-labelledby="shelves"><div class="wrap">
   <h2 id="shelves">Browse the shelves</h2>
-  <p class="js-only">Choose a book or a name to see why our guest picked it.</p>
+  <p class="js-only">Choose a title to see what it\u2019s about and why it\u2019s here.</p>
   <div class="tools"><div class="show" role="group" aria-label="Show">{filt}</div>
-  <button class="btn all js-only" type="button" aria-pressed="false" id="open-all">Open every book</button></div>
+  <button class="btn all js-only" type="button" aria-pressed="false" id="open-all">Show all notes</button></div>
   <p id="shelf-status" class="meta" role="status">Showing all {total} books, podcasts, articles and videos.</p>
   <nav aria-label="Shelves by topic"><ul class="jump">{jump}</ul></nav>
 {cases}
-  <p class="note">Library links search WorldCat, which shows libraries near you. If yours doesn\u2019t have a book, ask about interlibrary loan. It\u2019s usually free. We drew these books ourselves, so the real covers look different.</p>
+  <p class="note">Library links search WorldCat for libraries near you. Not at yours? Ask about interlibrary loan. It\u2019s usually free. We designed these covers, so the real ones look different.</p>
 </div></section>
 </main>''' + end
