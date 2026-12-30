@@ -11,7 +11,7 @@ const voice = box => { const p = document.createElement('p'); p.className = 'sr-
 (() => {
   const F = read('feed-data'), K = Object.keys(F), box = id('feed-game'), tell = voice(box), LEARN = 6, GUESS = 4;
   let like, round, right, used, plan, pair, guess;
-  const post = t => { const fresh = F[t].posts.filter(x => !used.has(x)), p = mix(fresh.length ? fresh : F[t].posts)[0]; used.add(p); return p; };
+  const post = t => { const fresh = F[t].filter(x => !used.has(x)), p = mix(fresh.length ? fresh : F[t])[0]; used.add(p); return p; };
   const start = () => { like = Object.fromEntries(K.map(t => [t, 0])); round = right = 0; used = new Set(); const a = mix(K); plan = [[0, 1], [2, 3], [4, 5], [0, 2], [1, 4], [3, 5]].map(([x, y]) => [a[x], a[y]]); step(''); };
   const step = (msg, focus) => {
     if (round === LEARN + GUESS) return end(msg);
@@ -23,7 +23,7 @@ const voice = box => { const p = document.createElement('p'); p.className = 'sr-
     }
     guess = like[pair[0]] >= like[pair[1]] ? pair[0] : pair[1];
     box.innerHTML = `<h3 tabindex="-1">${learning ? `Learning: ${round + 1} of ${LEARN}` : `Guessing: ${round - LEARN + 1} of ${GUESS}`}</h3><p class="jg-q">${learning ? 'Which would you tap?' : 'It has locked in a guess. Which would you tap?'}</p>
-      <div class="g-duo">${pair.map(t => `<button type="button" style="--k:${F[t].color}" data-t="${t}"><b>${post(t)}</b><span>${t}</span></button>`).join('')}</div><p class="jg-out">${msg}</p>`;
+      <div class="g-duo">${pair.map(t => `<button type="button" data-t="${t}"><b>${post(t)}</b><span>${t}</span></button>`).join('')}</div><p class="jg-out">${msg}</p>`;
     tell(msg);
     box.querySelectorAll('.g-duo button').forEach(b => b.onclick = () => {
       const t = b.dataset.t, other = pair.find(x => x !== t); let m = '';
@@ -36,7 +36,7 @@ const voice = box => { const p = document.createElement('p'); p.className = 'sr-
     tell(`${msg} It guessed ${right} of ${GUESS}.`);
     const r = [...K].sort((a, b) => like[b] - like[a]), lo = like[r[r.length - 1]], hi = like[r[0]];
     box.innerHTML = `<h3 tabindex="-1">The result</h3>${msg ? `<p>${msg}</p>` : ''}<p class="jg-q g-gap">It guessed ${right} of ${GUESS}</p><p>A coin flip gets about 2. This is what it thinks you like:</p>
-      <ul class="g-bars">${r.map(t => `<li><span>${t}</span><i aria-hidden="true" style="background:${F[t].color};width:${Math.max(3, (like[t] - lo) / (hi - lo || 1) * 100)}%"></i></li>`).join('')}</ul>
+      <ul class="g-bars">${r.map(t => `<li><span>${t}</span><i aria-hidden="true" style="width:${Math.max(3, (like[t] - lo) / (hi - lo || 1) * 100)}%"></i></li>`).join('')}</ul>
       <p>From here on, it would show you mostly ${r[0].toLowerCase()}. When would you see ${r[r.length - 1].toLowerCase()} again?</p>
       <p class="g-said">\u201cWhen you log off, it\u2019s a failure for them.\u201d <a href="questions/apps.html">Syon Bhanot, on how apps keep you scrolling</a></p><div class="jg-row"><button type="button" class="jg-b f">Start over</button></div>`;
     box.querySelector('h3').focus(); box.querySelector('.f').onclick = () => { start(); box.querySelector('h3').focus(); };
