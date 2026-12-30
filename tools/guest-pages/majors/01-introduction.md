@@ -30,5 +30,5 @@ Colleges use thousands of names, so look for a close neighbor.
 ## About the pay and job numbers
 
 - **Pay** is the midpoint for everyone in that job in the US in May 2025: half earn more and half earn less. New graduates often start lower.
-- **More or fewer jobs** is what the US Bureau of Labor Statistics expects from 2025 to 2035. The average for all jobs is 3% more.
+- **Job growth** is how much the US Bureau of Labor Statistics expects the number of jobs to change from 2025 to 2035. The average for all jobs is 3% growth. A shrinking job can still have openings as people retire or move on.
 - **These are estimates, not promises.** The Bureau says the effect of AI on them is [very uncertain](https://www.bls.gov/emp/factsheets/si-impacts.htm).
