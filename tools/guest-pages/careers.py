@@ -649,6 +649,6 @@ def library_body(gs):
     <p class="fine" id="job-status" role="status"></p>
   </div>
   {groups}
-  <p class="note" id="pay-note" tabindex="-1"><span aria-hidden="true">* </span>Pay is the {year} U.S. midpoint, and pay, schooling and outlook come from the Department of Labor (<a href="https://www.mynextmove.org/">My Next Move</a> and <a href="https://www.onetonline.org/">O*NET OnLine</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, wording shortened). Pay where you live may differ, so check your own state. \u201cNo four-year degree needed\u201d jobs may still take training, a license or a two-year degree. Quotes are from our interviews. <a href="mailto:pathsofcuriosity@gmail.com">Spot a mistake? Tell us.</a></p>
+  <p class="note" id="pay-note" tabindex="-1"><span aria-hidden="true">* </span>Pay is the {year} U.S. midpoint, and pay, schooling and outlook come from the Department of Labor (<a href="https://www.mynextmove.org/">My Next Move</a> and <a href="https://www.onetonline.org/">O*NET OnLine</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, wording shortened). Pay where you live may differ, so check your own state. \u201cNo four-year degree needed\u201d jobs may still take training, a license or a two-year degree. Quotes are from our interviews. <a href="index.html?page=careers.html#mistake">Spot a mistake? Tell us.</a></p>
 </div>
 </main>'''

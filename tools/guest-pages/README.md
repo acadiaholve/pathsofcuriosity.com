@@ -39,6 +39,8 @@ Link previews (the picture shown when a page is shared): text and icons are in `
 
 Search engines: each guest's topic, used in the title of their page and transcript, is in `search_text.py`; add a line there for a new guest. The build lists every page in `link_previews.cards()` in `sitemap.xml` and moves a page's date only when that page changed, so never edit the dates by hand.
 
+"Spot a mistake?" links: point them at `index.html?page=<this page>#mistake`, never at an email address. That opens the contact form with "I spotted a mistake" chosen and the page filled in. The choices in the form are in `KINDS` near the end of `index.html`; if you change what one asks for, change `privacy_body.html` too.
+
 Families and Counselors pages: text is in `families.py` and `counselors.py`. What to know before a full episode (heavier subjects, strong opinions) is in `listening_notes.py` and shows on the guest's page and the Families page. Episode minutes on every page come from `MINUTES` in `teach_this.py`.
 
 Career library: `careers.py` holds every job (`careers.html`, `careers/`) and the "Jobs from this conversation" block on guest pages. Quotes must be word for word from the transcripts; the build stops if one isn't. Pay, schooling and outlook are in `career_facts.json`: run `python3 tools/guest-pages/fetch_career_facts.py` once a year, or after adding a job, then the build. A new guest needs a line in `OWN` in `careers.py`.

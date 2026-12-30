@@ -162,7 +162,7 @@ def major_body(m):
 <section class="cd try" aria-labelledby="ty"><h2 id="ty">{_t(d['tt'])}</h2><p>{_t(d['tp'])}{link}</p><h3 class="lv">You might love it if you like</h3><ul class="fit">{"".join(f"<li>{_t(x)}</li>" for x in d['fit'])}</ul></section>
 <section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul></section>
 {heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul></section></div>
-<div class="w links"><a href="../majors.html">All 100 majors</a><a href="../majors.html#print">Printable copies</a><a href="mailto:pathsofcuriosity@gmail.com">Spot a mistake? Tell us</a></div>
+<div class="w links"><a href="../majors.html">All 100 majors</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(d['src'], PAY_NOTE)}</div>
 <script type="application/json" id="major-data">{data}</script></main>"""
 
@@ -183,17 +183,17 @@ def hub_body():
 {_fold("neighbor", cant, blocks(link_neighbors(s[cant])))}{_fold("print", "Printable copies", prints)}{_src([["Students who changed majors within three years (US Department of Education)", "https://nces.ed.gov/pubs2018/2018434.pdf"], ["Math practice with a chatbot: a study of high school students", "https://doi.org/10.1073/pnas.2422633122", "A version that gave hints instead of answers mostly avoided the problem."]], "We used AI tools to research and write this guide. Every fact links to where we found it. Free to share: CC BY-NC-SA 4.0.")}
 <script type="application/json" id="major-data">{_json(dict(hook=T))}</script></main>"""
 
-def doc_body(name, title, extra=""):
+def doc_body(name, title, page, extra=""):
     top, s = front(name); up = "../"
     lead = inline(re.sub(r"^\*\*In one line:\*\* ", "", top), up)
     cards = "".join(f'<section class="cd doc{" arg" if i == 0 else " try" if i == 1 else ""}{" wide" if i == len(s) - 1 and len(s) % 2 else ""}" aria-labelledby="s{i}"><h2 id="s{i}">{_t(k)}</h2>{blocks(v, up)}</section>' for i, (k, v) in enumerate(s.items()))
     return f"""<main id="main"><div class="mj" style="--c:var(--computing)">
 <div class="mh"><div class="w one"><div class="t"><a href="../majors.html">100 college majors</a><h1>{title}</h1><p>{lead}</p>{extra}</div></div></div>
 <div class="w cards">{cards}</div>
-<div class="w links"><a href="../majors.html">All 100 majors</a><a href="../majors.html#print">Printable copies</a><a href="mailto:pathsofcuriosity@gmail.com">Spot a mistake? Tell us</a></div></div></main>"""
+<div class="w links"><a href="../majors.html">All 100 majors</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page={page}#mistake">Spot a mistake? Tell us</a></div></div></main>"""
 
-def counselors_body(): return doc_body("02-counselors", "The majors guide, for counselors", f'<div class="btns"><a class="btn f" href="../{SHEET}">Print this page (PDF)</a></div>')
-def method_body(): return doc_body("03-research", "How we made this guide")
+def counselors_body(): return doc_body("02-counselors", "The majors guide, for counselors", COUNSELORS, f'<div class="btns"><a class="btn f" href="../{SHEET}">Print this page (PDF)</a></div>')
+def method_body(): return doc_body("03-research", "How we made this guide", METHOD)
 
 # ---------- paper: one page for each major ----------
 PRINT_CSS = """@page { size: Letter; margin: 0.5in 0.7in 0.65in; @bottom-left { content: "Paths of Curiosity in an AI World \\00b7  CC BY-NC-SA 4.0 \\00b7  pathsofcuriosity.com/majors.html"; font: 9pt "DM Sans", Arial, sans-serif; } @bottom-right { content: counter(page); font: 9pt "DM Sans", Arial, sans-serif; } }
