@@ -17,6 +17,7 @@ arg|Will AI show us the whole past?|More of it|Teams are using it to read burned
 fit|Detective work|Old stuff|A good story
 try|Read a real letter|Pick an old one from the National Archives. Write down five questions about it.|Citizen Archivist|0
 order|Which came first? Tap from oldest to newest.|Right. Your great-grandparents may have been around for the last three.|Printing press|Telephone|Moon landing|World Wide Web|ChatGPT
+play|spot|This soldier’s letter is dated 1916. One line proves it’s a fake. Tap it.|We marched eleven miles in the rain today.=0=Armies marched everywhere. Nothing wrong here.|The gas came before dawn. We got our masks on in time.=0=Poison gas was used from 1915, so this fits.|They say World War One will be over by spring.=1=Yes. Nobody called it “One” until there was a second. People said “the Great War,” or just “the war.”|I read your letter by candlelight until it went out.=0=Candles were common in the trenches. This fits.
 say|jathan-sadowski|my book is really trying to recover the original meaning of who the Luddites were.|who studies technology and power, on the workers who smashed machines 200 years ago
 near|political-science|anthropology|english-literature-and-writing|legal-studies
 @world-languages

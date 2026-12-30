@@ -209,7 +209,11 @@ def load(majors):
     if bad: sys.exit("majors: " + "\n        ".join(bad))
     return M
 # Sources for facts in the hands-on games
-EXTRA = {"bioinformatics": [["Letters in human DNA: about 3 billion pairs", "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"]],
+EXTRA = {"history": [["When gas was first used, and what people called the war", "https://en.wikipedia.org/wiki/World_War_I"]],
+         "geology-and-earth-science": [["Lower layers, cracks and pebbles: which is older", "https://geo.libretexts.org/Courses/Chabot_College/Introduction_to_Physical_Geology_(Shulman)/19:_Geologic_Time/19.01:_Relative_Dating"]],
+         "forensic-science": [["What a shoe print can show", "https://www.ojp.gov/pdffiles1/nij/grants/233981.pdf"]],
+         "astronomy-and-astrophysics": [["Finding planets by the dip in a star\u2019s light", "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets"]],
+         "bioinformatics": [["Letters in human DNA: about 3 billion pairs", "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"]],
          "psychology": [["Remembering a word that was never on the list", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2789473"]],
          "environmental-engineering": [["Boiling and UV light: what they do and don’t fix", "https://www.cdc.gov/water-emergency/about/index.html"]],
          "human-development-and-family-studies": [["What most two-year-olds can do", "https://www.cdc.gov/act-early/milestones/2-years.html"], ["What most four-year-olds can do", "https://www.cdc.gov/act-early/milestones/4-years.html"], ["What most five-year-olds can do", "https://www.cdc.gov/act-early/milestones/5-years.html"]],

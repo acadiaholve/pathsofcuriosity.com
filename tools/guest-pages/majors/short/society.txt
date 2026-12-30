@@ -142,4 +142,5 @@ arg|AI says it’s a match, but can’t say why. Good enough for court?|If it’
 fit|Mysteries|Lab work|Being very careful
 try|Lift your own prints|Rub your fingertips on pencil lead. Lift each print with clear tape. Compare all ten.
 order|You find a shoe print in the mud. What do you do?|Right. Touch it before the photo and it’s ruined.|Take a photo|Make a cast|Label it|Test it in the lab|Explain it in court
+play|spot|A shoe print was found by a broken window. One line in this report claims more than the print can show. Tap it.|The print is from a shoe about size 9.=0=A clear print can show the size.|The pattern matches a common running shoe.=0=That’s fair. It says “common,” because many people own that shoe.|A cut in the sole matches a cut in the suspect’s shoe.=0=That’s strong evidence. Wear and damage can point to one shoe.|The suspect was at the window that night.=1=Yes. A print can point to a shoe. It can’t say who was wearing it, or when.
 near|chemistry|biology|criminal-justice-and-criminology|medical-laboratory-science

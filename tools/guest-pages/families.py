@@ -23,7 +23,7 @@ def body(series, gs, guest_href):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For parents and families</p>
   <h1>Listen together</h1>
-  <p class="lede">A free podcast where students ask people how AI is changing their jobs. You don\u2019t need to know anything about AI to enjoy it together.</p>
+  <p class="lede">Students ask people how AI is changing their jobs. It\u2019s free, and you don\u2019t need to know anything about AI.</p>
   <nav class="qnav" aria-label="On this page"><a class="btn" href="#first">First episode</a><a class="btn" href="#talk">Questions to ask</a><a class="btn" href="#know">Good to know</a><a class="btn" href="#before">Before you listen</a></nav>
 </div></div>
 <section aria-labelledby="first"><div class="wrap">
@@ -45,7 +45,7 @@ def body(series, gs, guest_href):
     <dt>Length</dt><dd>Interviews run from {min(lengths)} to {max(lengths)} minutes. Each one also has a <a href="clip-guide.html">short clip</a> and a <a href="transcripts.html">transcript</a>.</dd>
     <dt>Privacy</dt><dd>Your student never has to give us a name or email, and the site sets no cookies. See our <a href="privacy.html">privacy page</a>.</dd>
     <dt>Age</dt><dd>High school and early college. Younger listeners may like it with an adult.</dd>
-    <dt>Who makes it</dt><dd>Two sisters, Acadia and Alora Holve. <a href="about.html">Read our story</a>.</dd>
+    <dt>Who makes it</dt><dd>Two sisters, Acadia and Alora Holve. <a href="about.html">Meet them</a>.</dd>
   </dl>
 </div></section>
 <section class="band alt" aria-labelledby="before"><div class="wrap">

@@ -239,8 +239,8 @@ def head(title, desc, up, page, extra=""):
 {LIGHT_HEAD}<link rel="stylesheet" href="{up}fonts/fonts.css"/>
 <link rel="stylesheet" href="{up}css/pages.css?v={ver("css/pages.css")}"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
-.nav-links{{display:flex;align-items:center;list-style:none;margin:0;padding:0}}
-@media (max-width:1360px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
+.nav-links{{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}}
+@media (max-width:1100px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
 </head>
 <body data-page="{e(page)}">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -248,11 +248,9 @@ def head(title, desc, up, page, extra=""):
 
 def header(up, current=None):
     # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
-    items = [("Episodes", f"{up}episodes.html", "episodes"), ("2027 Season", f"{up}index.html#about", "roadmap"),
-             ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
-             ("Students", f"{up}start-here.html", "start"), ("Teach This", f"{up}teach-this.html", "teach"),
-             ("Counselors", f"{up}counselors.html", "counselors"), ("Families", f"{up}families.html", "families"), ("About Us", f"{up}about.html", "about"),
-             ("Press", f"{up}press.html", "press")]
+    # Short on purpose (Acadia, Dec 30): one link per kind of visitor. Everything else is in the footer
+    items = [("Episodes", f"{up}episodes.html", "episodes"), ("Students", f"{up}start-here.html", "start"), ("Teachers", f"{up}teach-this.html", "teach"),
+             ("Counselors", f"{up}counselors.html", "counselors"), ("Families", f"{up}families.html", "families"), ("About", f"{up}about.html", "about")]
     if current in ("series", "topics", "guest"):
         current = "episodes"
     links = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a></li>' for t, h, k in items)
@@ -488,7 +486,7 @@ def series_page(q, eps, gs):
         f'''<main id="main">
 <div class="hero"><div class="wrap">
   <div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div>
-  <p class="eyebrow"><a href="../year-1.html" style="color:inherit">Year 1</a> \u00b7 Q{q} {YEAR} \u00b7 {e(s['status'])}</p>
+  <p class="eyebrow"><a href="../year-1.html" style="color:inherit">Year 1</a> \u00b7 Q{q} {YEAR}</p>
   <h1>{e(s['title'])}</h1>
   <p class="lede">{e(s['sub'])}. {e(s['desc'])}</p>
   {fam}
@@ -552,7 +550,7 @@ def topic_page(q, eps, gs):
         cards = "".join(ep_card(ep, by.get((qq, ep["ep"])), up) for ep in eps if ep["q"] == qq)
         res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in ss["res"])
         sections += f'''<section aria-labelledby="run-{yr}-q{qq}"><div class="wrap">
-  <p class="eyebrow">{yr} \u00b7 Q{qq} \u00b7 {e(ss['status'])}</p>
+  <p class="eyebrow">{yr} \u00b7 Q{qq}</p>
   <h2 id="run-{yr}-q{qq}">{e(ss['sub'])}</h2>
   <p>{e(ss['desc'])} <a href="../{series_href(qq)}">Series page with Path Finders</a></p>
   <ul class="grid">{cards}</ul>
@@ -607,7 +605,7 @@ def guest_items(gs, q):
         for g in sorted((g for g in gs if g["q"] == q), key=lambda g: g["ep"]))
 
 def year1_page(gs):
-    cards = "".join(f'''<li class="card"><div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div><p class="num">Q{q} \u00b7 {e(s['status'])}</p><h3><a href="{series_href(q)}">{e(s['title'])}</a></h3><p class="meta">{e(s['sub'])}</p><p>{e(s['desc'])}</p></li>''' for q, s in SERIES.items())
+    cards = "".join(f'''<li class="card"><div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div><p class="num">Q{q}</p><h3><a href="{series_href(q)}">{e(s['title'])}</a></h3><p class="meta">{e(s['sub'])}</p><p>{e(s['desc'])}</p></li>''' for q, s in SERIES.items())
     cols = "".join(f'<li class="card"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>Q{q} \u00b7 {e(s["short"])}</h3><ul class="guest-list">{guest_items(gs, q)}</ul></li>' for q, s in SERIES.items())
     topics = "".join(f'<li><a class="btn" href="{topic_href(q)}">{e(s["title"])}</a></li>' for q, s in SERIES.items())
     return "".join([head(f"Year 1: the {YEAR} season \u00b7 Paths of Curiosity in an AI World", f"The {YEAR} season of Paths of Curiosity in an AI World: four series and {len(gs)} guests on how AI is changing their careers.", "", "Year 1"),
@@ -821,7 +819,6 @@ def home_season_block(eps, gs, nxt):
         <span class="series-q"><span class="series-icon" aria-hidden="true">{q_icon(q, 20)}</span>Q{q} \u00b7 {YEAR}</span>
         <span class="series-title">{e(s["title"])}</span>
         <span class="series-sub">{e(s["sub"])}</span>
-        <span class="series-status">{e(s["status"])}</span>
       </a>''' for q, s in SERIES.items())
     return f'''<section id="about">
   <div class="section-inner season-grid">
@@ -829,8 +826,7 @@ def home_season_block(eps, gs, nxt):
       <div class="section-label">Year 2 \u00b7 {NEXT_YEAR} season</div>
       <h2>{e(first)} <em>{e(rest)}</em></h2>
       <div class="section-divider"></div>
-      <p class="section-desc">{e(NEXT["desc"])} New episodes come out on the first and third Tuesday of each month.</p>
-      <p class="section-desc" style="margin-top:16px;">Each quarter, six people who work in one field tell us what their jobs are like and how AI is changing them.</p>
+      <p class="section-desc">Six people in one field tell us what their jobs are like and how AI is changing them. New episodes come out on the first and third Tuesday of each month.</p>
       <div class="roadmap-subscribe-row">
         <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">\u266b Follow on Spotify</a>
         <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">\u266b Follow on Apple</a>

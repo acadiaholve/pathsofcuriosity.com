@@ -114,6 +114,7 @@ arg|Can AI find something truly new?|Maybe|It never gets tired of looking.|It ha
 fit|The night sky|Math and code|Really big questions
 try|Sort real galaxies|Your answers help scientists. When one is hard to label, write down why.|Galaxy Zoo|0
 order|Closest to farthest from Earth?|Right. The nearest star after the Sun is over four light-years away.|Space Station|Moon|Mars|Jupiter|Next star over
+play|spot|Each row is one star’s brightness, night after night. Which star has a planet crossing in front of it?|100, 99, 100, 100, 100, 98, 100, 100=0=It dips twice, but not by the same amount. That could be noise.|100, 98, 96, 94, 96, 98, 100, 98=0=It fades and brightens slowly. The star itself is changing.|100, 100, 99, 100, 100, 99, 100, 100=1=Yes. The same tiny dip, every three nights. A big planet blocks only about 1% of a star’s light.|100, 60, 100, 100, 60, 100, 100, 60=0=It’s regular, but far too deep for a planet. That’s probably another star.
 say|michael-zevin|they can work together in really magical ways|who works with volunteers on black hole data, about people and AI
 near|physics|mathematics|computer-science|aerospace-engineering
 @human-computer-interaction
