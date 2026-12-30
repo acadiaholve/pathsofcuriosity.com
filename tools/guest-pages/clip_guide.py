@@ -46,8 +46,8 @@ def body(series, eps, gs, q_icon, guest_href):
         <p class="clip-q"><strong>Ask your class</strong>{e(c["question"])}</p>{heads}</div>
       <p class="clip-play"><a class="btn solid" href="{e(video(ep_by[(q, c["ep"])], c["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Play from {clock(c["start"])}<span class="sr-only"> on YouTube, {e(g["name"])}</span></a><span>Stop at {clock(c["stop"])}, about {minutes(c)} minutes</span></p>
     </li>'''
-        alt = ' class="band alt"' if i % 2 else ""
-        blocks += f'''<section{alt} aria-labelledby="q{q}"><div class="wrap">
+        alt = ' class="band alt"' if i % 2 else ""; n = sum(c["q"] == q for c in got)
+        blocks += f'''<section{alt} aria-labelledby="q{q}"><div class="wrap" data-fold="{n} clips">
   <h2 id="q{q}" class="clip-h"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>{e(series[q]["title"])}</h2>
   <ul class="clips">{li}</ul>
 </div></section>

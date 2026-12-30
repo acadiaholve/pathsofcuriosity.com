@@ -65,6 +65,10 @@ Pages for one kind of visitor (`email-someone.html` and its neighbors): words, s
 
 PDFs, every time: after making or remaking any PDF, run `python3 tools/a11y/fix_pdf_tags.py` (needs pikepdf and pymupdf). It repairs the hidden tags screen readers use and changes nothing on the printed page. If it says "check by eye", compare that table's rows with the page.
 
+One series at a time: the clip guide, lessons and All episodes pages fold each `data-fold` block (`js/pages.js`). A link to anything inside a folded series opens it, the browser's own search still finds the words, and printing shows everything. The first series with something to play starts open.
+
+Career map printouts: `QN_Career_Landscape_Map_low-ink.pdf` is the map page printed the same way as the quizzes below. It should stay three pages, with the fifth group starting page 3. Then run `tools/a11y/fix_pdf_tags.py`.
+
 Quiz printouts: `QN_Whats_Your_Spark_Quiz_low-ink.pdf` is the quiz page printed from Playwright (`page.pdf` with print media, Letter, `preferCSSPageSize`, `printBackground`, `tagged`). Print it again whenever a quiz page changes; it should stay four pages with the score box on page 3.
 
 ## Light view
