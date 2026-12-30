@@ -12,6 +12,14 @@ PLAN = [(6, "Quiz", "Everyone takes one Spark quiz, on a phone or on paper."),
 
 CLIPS = [((3, 6), "College planning"), ((2, 6), "First jobs"), ((1, 2), "Using AI wisely")]
 
+# Career Day in a Box: made by tools/teach/career_day/build.py
+CAREER_DAY = [("Slides", [("PowerPoint", "Career_Day_Slides.pptx"), ("PDF", "Career_Day_Slides.pdf"), ("Low-ink", "Career_Day_Slides_low-ink.pdf")]),
+              ("Poster", [("PDF", "Career_Day_Poster.pdf"), ("Low-ink", "Career_Day_Poster_low-ink.pdf")]),
+              ("Table signs", [("PDF", "Table_Signs.pdf"), ("Low-ink", "Table_Signs_low-ink.pdf")]),
+              ("Student passport", [("PDF", "Student_Passport.pdf")]),
+              ("Printed clips", [("PDF", "Printed_Clips.pdf")]),
+              ("Emails to families", [("Word", "Emails_to_Families.docx")])]
+
 # Wording from the ASCA Student Standards: Mindsets & Behaviors for Student Success (2021)
 ASCA = [("M 6", "Understanding that postsecondary education and life-long learning are necessary for long-term success"),
         ("B-LS 1", "Critical-thinking skills to make informed decisions"),
@@ -29,6 +37,7 @@ def body(series, eps, gs, guest_href):
         c, g = clip[k], by[k]
         heads = f' Heads-up: {e(c["heads_up"][0].lower() + c["heads_up"][1:])}' if c["heads_up"] else ""
         picks += f'<div><h3>{e(topic)}</h3><p><strong>{e(c["title"])}</strong> Guest: <a href="{guest_href(g)}">{e(g["name"])}</a>. <a href="{e(clip_guide.video(ep_by[k], c["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(g["name"])}</span></a>, about {clip_guide.minutes(c)} minutes.{heads}</p></div>'
+    kit = "".join(f"<dt>{t}</dt><dd>" + " \u00b7 ".join(f'<a href="teach/career-day/{f}" data-track="Career Day {t}|{"view" if f.endswith("pdf") else "download"}"{"" if f.endswith("pdf") else " download"}>{l}<span class="sr-only"> of the {t.lower()}</span></a>' for l, f in fs) + "</dd>" for t, fs in CAREER_DAY)
     asca = "".join(f"<dt>{c}</dt><dd>{e(t)}</dd>" for c, t in ASCA)
     quizzes = "".join(f'<li><a class="btn" href="{next(h for t, h, n in s["res"] if "quiz" in t)}" data-track="{"" if q == 1 else f"Q{q} "}Whats Your Spark|view">{e(s["title"])}</a></li>' for q, s in series.items())
     return f'''<main id="main">
@@ -36,7 +45,7 @@ def body(series, eps, gs, guest_href):
   <p class="eyebrow">For school counselors and college advisors</p>
   <h1>Counselors</h1>
   <p class="lede">Free ways to help a student picture a career they haven\u2019t met yet.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a><a class="btn" href="undecided.html">Undecided college students</a></nav>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#career-day">Career day</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a><a class="btn" href="undecided.html">Undecided college students</a></nav>
 </div></div>
 <section aria-labelledby="one"><div class="wrap">
   <h2 id="one">With one student: 15 minutes</h2>
@@ -59,12 +68,20 @@ def body(series, eps, gs, guest_href):
   <p class="alt-plan"><strong>Did it help?</strong> Ask the same question at the start and the end: \u201cName a job you\u2019d like to know more about, and say why.\u201d Compare the two answers.</p>
   <p class="alt-plan"><strong>About the quiz:</strong> it starts a conversation, but it isn\u2019t a tested career assessment. For one, try the U.S. Department of Labor\u2019s free <a href="https://www.mynextmove.org/explore/ip">O*NET Interest Profiler</a>.</p>
 </div></section>
-<section aria-labelledby="standards"><div class="wrap">
+<section aria-labelledby="career-day"><div class="wrap">
+  <h2 id="career-day">Career Day in a Box</h2>
+  <p>A 45-minute career day for a school or library, with no speakers to book. Guests visit on video, and students move between five tables. One table is all jobs that don\u2019t need a four-year degree.</p>
+  <div class="btns"><a class="btn gold" href="teach/career-day/Career_Day_in_a_Box.zip" download data-track="Career Day Kit|download">Download the whole kit (ZIP)</a><a class="btn" href="teach/career-day/Organizer_Guide.pdf" data-track="Career Day Organizer Guide|view">Organizer guide (PDF)</a></div>
+  <h3 class="know">Or take one piece</h3>
+  <dl class="know-list">{kit}</dl>
+  <p class="fine">This kit is new, and no school or library has tried it yet. <a href="feedback.html">Tell us how it goes</a>.</p>
+</div></section>
+<section class="band alt" aria-labelledby="standards"><div class="wrap">
   <h2 id="standards">Standards it supports</h2>
   <p>From the <a href="{ASCA_PDF}">ASCA Student Standards: Mindsets &amp; Behaviors for Student Success (PDF)</a>. We matched these ourselves, and ASCA hasn\u2019t reviewed them.</p>
   <dl class="know-list">{asca}</dl>
 </div></section>
-<section class="band alt" aria-labelledby="send"><div class="wrap">
+<section aria-labelledby="send"><div class="wrap">
   <h2 id="send">A note for families</h2>
   <p>Copy this into your newsletter or an email home.</p>
   <blockquote class="paste"><p>Wondering how AI will change the jobs your student is thinking about? Paths of Curiosity in an AI World is a free podcast made by two students. They ask doctors, lawyers, physicists and others what their work is like and how they got there. Every series has a five-minute quiz and a career map. There is no account to make. Start with the page for families: pathsofcuriosity.com/families</p></blockquote>
