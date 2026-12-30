@@ -284,7 +284,7 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var q = input.value.trim();
-    history.replaceState(null, '', q ? '#q=' + encodeURIComponent(q) : location.pathname);
+    history.replaceState(null, '', q ? '#q=' + encodeURIComponent(q) : location.pathname + location.search);
     run(q, true);
   });
   input.addEventListener('focus', function () { load().catch(function () {}); });

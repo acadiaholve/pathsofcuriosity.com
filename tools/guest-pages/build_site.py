@@ -1,3 +1,4 @@
+import light_view
 """Build guest pages, Path Finders, series pages, All episodes and Guest Bookshelf into the site repo.
 
 Usage: python3 -I build_site.py /path/to/repo
@@ -213,6 +214,9 @@ def card_html(g, lowink):
 </section>{CARD_JS}</body></html>'''
 
 # ---------- shared page chrome ----------
+LIGHT_HEAD = """<script>/* Light view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=light(&|$)/.test(location.search))document.documentElement.setAttribute('data-view','light')</script>\n"""
+VIEW_BTN = '<button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>'
+
 def fit_title(title, most=65):
     """Search results cut long titles, so a title that is too long drops the show's name."""
     for end in (" \u00b7 Paths of Curiosity in an AI World", SUFFIX):
@@ -232,11 +236,11 @@ def head(title, desc, up, page, extra=""):
 <meta name="description" content="{e(desc)}"/>
 {extra}<link rel="icon" href="{up}favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png"/>
-<link rel="stylesheet" href="{up}fonts/fonts.css"/>
+{LIGHT_HEAD}<link rel="stylesheet" href="{up}fonts/fonts.css"/>
 <link rel="stylesheet" href="{up}css/pages.css?v={ver("css/pages.css")}"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
 .nav-links{{display:flex;align-items:center;list-style:none;margin:0;padding:0}}
-@media (max-width:1240px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
+@media (max-width:1360px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
 </head>
 <body data-page="{e(page)}">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -254,6 +258,7 @@ def header(up, current=None):
     links = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a></li>' for t, h, k in items)
     return f'''<header class="site"><nav class="site-nav" aria-label="Main">
   <a href="{up}index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P\u2197C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  {VIEW_BTN}
   <a href="{up}topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">{links}<li><a href="{up}index.html#contact" class="nav-cta">Contact</a></li></ul>
@@ -271,6 +276,7 @@ def footer(up):
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
+<script src="{up}js/light-view.js?v={ver("js/light-view.js")}"></script>
 </body>
 </html>
 '''
@@ -862,6 +868,7 @@ if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes()
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
+    light_view.run(OUT)  # the light view's colors, at the end of each style sheet
     listed = list(link_previews.cards())
     before = {rel: plain((OUT / rel).read_text(encoding="utf-8")) for rel in listed if (OUT / rel).exists()}
     for d in ("guests", "path-finder", "series", "topics", "transcripts", "careers", "questions", "majors"): (OUT / d).mkdir(exist_ok=True)
