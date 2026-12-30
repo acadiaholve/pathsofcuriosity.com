@@ -27,6 +27,7 @@
     'future predict prediction', 'bank loan credit lending', 'democracy vote election', 'race racial skin color'];
 
   function stem(w) {
+    if (/^polic(y|ies)$/.test(w)) return 'pol-icy'; // so that "police" doesn't find policy jobs
     if (w.length > 4 && /ies$/.test(w)) return w.slice(0, -3) + 'y';
     if (w.length > 3 && /[^sui]s$/.test(w) && w !== 'bias') w = w.slice(0, -1);
     if (w.length > 6 && /ness$/.test(w)) w = w.slice(0, -4);

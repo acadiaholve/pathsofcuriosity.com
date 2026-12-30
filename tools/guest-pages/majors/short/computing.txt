@@ -33,7 +33,7 @@ p|Decide what’s right|Testing a system without permission is a crime, even if 
 arg|Who gains more from AI?|The attackers|Better scams, faster.|The defenders|The same tools can find the holes first.|Experts disagree, and it may keep changing.
 fit|Thinking like a burglar|Puzzles|Keeping people safe
 try|Play Bandit|It’s a free game that teaches security one level at a time. Only practice on systems that invite you in.|Start level 0|0
-cipher|A secret message! Slide until you can read it.|KRYH PB VHFUHW? FKDQJH WKH SDVVZRUG.
+cipher|A secret message! Slide until you can read it.|PHHW PH DW WKH OLEUDUB
 near|computer-science|information-technology-and-information-systems|criminal-justice-and-criminology|mathematics
 @information-science
 b|Catch a chatbot making things up|Researchers built a method that warns when one is probably inventing an answer.

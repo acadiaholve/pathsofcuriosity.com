@@ -130,3 +130,4 @@ h1:focus{outline:none}
 @media print{body:has(#card) header,body:has(#card) footer,body:has(#card) .mh,body:has(#card) .steps,body:has(#card) .cw>:not(#card),body:has(#card) #cs,body:has(#card) .links,#cmp{display:none!important}#card{padding:0;margin:0;max-width:none}.cr .cc>div{background:none;border:1px solid #000}.cr *,.ch *{color:#000!important}.ch a{background:none!important}}
 @media print{.toy,.mh svg,.links,.like,.hook,.src{display:none!important}body,.mh,.cd,.cards .cd,.bub,.bub:nth-child(2),.three,.top{background:none!important}.mj *,.top *,.three *{color:#000!important}.cd,.bub{border:1px solid #000;break-inside:avoid}.mh .w{display:block}}
 .cd .pay li p+p{margin-top:2px}.cd .avg{line-height:1.4;font-size:14px;margin-top:12px;max-width:none}
+.cr li a{display:inline-block;padding:3px 0}.toy .c+.out{margin-top:10px}

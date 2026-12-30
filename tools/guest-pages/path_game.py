@@ -17,10 +17,10 @@ GUESS = {
     "nathan-wessler": ("Privacy lawyer", ["Lawyer for political campaigns", "Reporter who covers elections", "Campaign manager"]),
     "veena-dubal": ("Law professor", ["Professor of political history", "Owner of a taxi company", "Lawyer for movie stars"]),
     "maura-grossman": ("Computer science professor", ["Professor who teaches painting", "Art museum director", "Therapist for lawyers"]),
-    "ramesh-srinivasan": ("Professor and author", ["Professor of music history", "Host of a morning radio show", "Engineer who designs factories"]),
+    "ramesh-srinivasan": ("Professor and author", ["Professor of music history", "Director of a concert hall", "Engineer who designs factories"]),
     "clarence-okoh": ("Civil rights lawyer", ["Lawyer for the space program", "High school principal", "Member of Congress"]),
     "jennifer-leonard": ("Founder of her own company", ["Judge in Philadelphia", "Crime novelist", "College president"]),
-    "syon-bhanot": ("Economics professor", ["Professor of African languages", "Head of an aid charity", "Reporter in East Africa"]),
+    "syon-bhanot": ("Economics professor", ["Professor of African languages", "Ambassador to Kenya", "Reporter in East Africa"]),
     "aaron-klein": ("Researcher at a think tank", ["Economics professor", "Mayor of his home town", "High school principal"]),
     "alex-rosenblat": ("Research director at a newsroom", ["Professor of Canadian history", "History teacher", "City bus planner"]),
     "jathan-sadowski": ("Professor who questions technology", ["Professor who invents new plastics", "Mayor of a smart city", "App designer"]),
@@ -31,7 +31,7 @@ GUESS = {
     "michael-zevin": ("Astronomer at a planetarium", ["Professor who digs up dinosaurs", "Fossil hunter in Montana", "High school band teacher"]),
     "brian-oshea": ("Physicist who studies galaxies", ["Physicist who designs power plants", "Engineer at a power plant", "Weather forecaster"]),
     "noah-kurinsky": ("Physicist who builds sensors", ["Physicist who studies earthquakes", "Rocket software engineer", "Person who repairs telescopes"]),
-    "shohini-ghose": ("Physics professor", ["Astronomy professor", "Writer of crossword puzzles", "Math teacher in India"]),
+    "shohini-ghose": ("Physics professor", ["Astronomy professor", "Writer of crossword puzzles", "Math teacher in Ohio"]),
 }
 
 def people(gs):
