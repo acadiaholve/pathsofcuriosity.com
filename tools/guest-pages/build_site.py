@@ -667,10 +667,13 @@ def teach_page(gs):
     return "".join([head(f"Teach AI and careers: free classroom guides{SUFFIX}", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
         header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href), footer("")])
 
-def career_page(title, desc, up, page, body, extra=""):
+def career_page(title, desc, up, page, body, extra="", game=False):
     # Same page frame as the rest of the site, plus the library's own stylesheet and script
     top = head(title, desc, up, page, extra).replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n</head>', 1)
     end = footer(up).replace("</body>", f'<script src="{up}js/careers.js?v={ver("js/careers.js")}"></script>\n</body>', 1)
+    if game:
+        top = top.replace("</head>", f'<link rel="stylesheet" href="{up}css/job-games.css?v={ver("css/job-games.css")}"/>\n</head>', 1)
+        end = end.replace("</body>", f'<script src="{up}js/job-games.js?v={ver("js/job-games.js")}"></script>\n</body>', 1)
     return "".join([top, header(up, "start"), body, end])
 
 def career_pages(gs):
@@ -680,7 +683,7 @@ def career_pages(gs):
     for c in careers.CAREERS:
         out[careers.href(c)] = career_page(f"{c['name']} career: pay, schooling and daily work{SUFFIX}", f"{c['what']} Pay, ways in and what our guests said.",
                                            "../", f"Career {c['name']}", careers.career_body(c, by, qr_svg(f"{SITE}/{careers.href(c)}?src=qr")),
-                                           search_text.crumbs(("Career library", "careers.html"), (c["name"], careers.href(c))))
+                                           search_text.crumbs(("Career library", "careers.html"), (c["name"], careers.href(c))), game=True)
     return out
 
 def quiz_page(gs):
