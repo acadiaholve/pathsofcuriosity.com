@@ -5,7 +5,7 @@ p|Sign off that it’s safe|A person does that when a failure could hurt someone
 arg|Can AI design a machine on its own?|Someday?|Researchers are building tests to find out.|Not proven|Nobody has shown that it can be trusted to.|Would you ride in it?
 fit|Taking things apart|Physics|Making it move
 try|Spaghetti bridge|Use 20 dry sticks and tape. Guess where it will break. Add weight until it does.|Test forces first|0
-lever|The kid weighs 60 pounds. The bear weighs 300. Move the bear until it balances.
+lever|The small box weighs 60 pounds. The big one weighs 300. Move the big one until they balance.
 say|noah-kurinsky|a lot of the skills that aren’t changing are about how you make something really well.|physicist who learned from machinists
 near|aerospace-engineering|robotics-and-mechatronics|industrial-engineering|physics
 @electrical-engineering
@@ -45,6 +45,7 @@ arg|How much proof should a new device need?|More|Less testing means more risk.|
 fit|Building things|Bodies|Helping someone you know
 try|Fix one thing|Who do you know who struggles to open jars or remember pills? Interview them. Build a fix out of cardboard.
 pick|You built a gadget for your grandpa. He never uses it. Now what?|Explain it again=He heard you the first time.|Make it blue=It might help. Ask first.|*Ask him to show you his day=Yes. Watch first, then redesign.
+play|alarm|Build a heart monitor. How long a pause between beats should set off the alarm?
 say|mayank-goel|Usually the biggest challenge is the sensors, or the data we need to collect.|who builds health sensors
 near|mechanical-engineering|biology|electrical-engineering|medical-imaging-and-radiation-therapy
 @chemical-engineering
@@ -65,6 +66,7 @@ arg|Would you board a plane with no pilot?|Someday|Automation already does a lot
 fit|Airplanes|Staying calm|Checklists
 try|Paper plane test|Fold three that differ in one way, like wing width. Fly each ten times. Which design wins?|How lift works|0
 pick|Why do pilots read a checklist they already know by heart?|They forgot=They could say it in their sleep.|*Everyone skips a step sometimes=Yes. The list never gets tired.|To look busy=The plane is busy enough.
+play|wind|Fly to the airport on the right. The wind has other plans.|Aim, then fly.
 near|aerospace-engineering|physics|hospitality-and-tourism|atmospheric-science-and-meteorology
 @aerospace-engineering
 b|Plan a drive on Mars|In December 2025, NASA’s Perseverance rover made its first drives on a route planned by AI.
@@ -84,6 +86,7 @@ arg|Cameras watch workers all day. OK?|Yes|They can protect people.|No|They also
 fit|Being in charge|Building things|Plans that change
 try|Plan a small job|Clean a garage or build a shelf. List every step and how long it takes. Then do it. Where was your plan wrong?
 order|Build a house. What goes first?|Right. Do it out of order and you’ll be tearing out walls.|Foundation|Frame|Pipes and wires|Walls|Paint
+play|sort|The base takes 3 weeks, then the frame 4, the roof 2 and the inside 6. The yard takes 3, any time after the base. Will this make the house late?|Late|Still on time|Builders call it the critical path: the jobs that can’t slip by even a day.|The frame takes an extra week=1=Everything after it waits.|The yard starts two weeks late=2=There’s plenty of slack. It can go on while others work inside.|The roof tiles come three days late=1=Nobody can start inside without a roof.|The yard takes five weeks, not three=2=It still ends long before the inside does.|You hire more people for the yard=2=Nice yard. Same finish date.|The base sets two days slowly=1=It’s the first job, so every other job moves.
 near|civil-engineering|architecture-and-landscape-architecture|business-administration|supply-chain-and-logistics
 @industrial-engineering
 b|Spot a flaw on the line|Cameras with AI can. In a 2026 review, 77% of the systems were still tests or prototypes.
@@ -104,6 +107,7 @@ arg|What happens to beginners’ drawing jobs?|They shrink|AI can make a picture
 fit|Drawing|Buildings and parks|How a room makes you feel
 try|Redesign your room|Measure it and draw it to scale. Now make it work for someone in a wheelchair. What moves?|Try it in 3D|0
 pick|Everyone cuts across the grass. What do you do?|Put up a fence=They’ll go around it.|*Build the path there=Yes. People already showed you the best route.|Put up a sign=Nobody reads it.
+play|shade|How far should the roof stick out to keep this window shaded in summer and sunny in winter?
 near|interior-design|urban-planning|civil-engineering|studio-art
 @environmental-engineering
 b|Clean water with fewer chemicals|At one plant, a simulation suggested AI could cut a chemical by 32% to 51%.
@@ -113,6 +117,7 @@ arg|It saved money on the computer. Will it in real life?|Probably|The math look
 fit|Clean water|Chemistry|Fixing big messes
 try|Build a filter|Use a cut bottle, gravel, sand and cotton. Pour in muddy water. (Don’t drink it!)|Look up your water|0
 pick|The water looks perfectly clear. Is it safe?|Yes=Germs and lead are invisible.|No=You don’t know that either.|*You can’t tell by looking=Yes. That’s why someone tests it.
+play|water|Make this water safe to drink, for as little money as you can.|You can pick more than one step.
 near|civil-engineering|environmental-science-and-studies|chemical-engineering|public-health
 @urban-planning
 b|Read thousands of comments|Planners in New Zealand tried ChatGPT. It helped, but it overgeneralized and sometimes missed details.
@@ -122,6 +127,7 @@ arg|Can a chatbot give planning advice?|Good answers|In one study, experts liked
 fit|Maps|Cities|Fairness
 try|Walk one block|Mark every spot that would be hard for a wheelchair, a child or an older adult.|See your block|0
 pick|A road is always jammed. You add a lane. What often happens?|No more traffic=For a while.|*It fills up again=Yes. More road invites more driving.|People slow down=Not for long.
+play|street|This street has four lanes. Move 15,000 people an hour. Tap a lane to change it.|Four lanes of cars move up to 6,400 people an hour.
 near|geography-and-mapping|architecture-and-landscape-architecture|civil-engineering|public-policy-and-administration
 @materials-science-and-engineering
 a|Dream up 2.2 million new crystals|Google’s AI predicted that many. Scientists had already made 736 of them.
@@ -131,6 +137,7 @@ arg|AI listed 2.2 million new materials. Breakthrough?|Yes|Nobody had a list lik
 fit|What things are made of|Chemistry|Breaking stuff on purpose
 try|Kill a paper clip|Bend one back and forth until it breaks. Count. Now bend another only half as far. How much longer does it last?|Build a molecule|0
 pick|A diamond and pencil lead are made of the same thing. What?|Lead=There’s no lead in a pencil.|*Carbon=Yes. The atoms are just stacked differently.|Glass=Glass is mostly sand.
+play|steel|Steel is iron with a little carbon. How much carbon does each order need?|Make the metal for this. Start low and test.
 near|chemistry|mechanical-engineering|chemical-engineering|physics
 @robotics-and-mechatronics
 b|Learn a new trick from five examples|One AI system taught a two-armed robot new skills from just one to five.

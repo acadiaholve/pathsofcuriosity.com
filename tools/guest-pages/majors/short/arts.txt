@@ -16,6 +16,7 @@ arg|Was it fair to train AI on artists’ work?|Yes|AI companies are defending i
 fit|Making things|Looking closely|Getting messy
 try|Seven days, one thing|Draw the same object every day for a week. New angle or material each time. Which one feels like you?
 mix|Mix paint. Tap two colors and see what you get.
+play|gray|Make the two small squares the same gray. Trust your eyes.|Slide until they look the same.
 near|graphic-design|animation|interior-design|history
 @public-relations-and-advertising
 b|Write the first draft|Guides to AI in PR are mostly about speed. They say little about ethics.
@@ -25,6 +26,7 @@ arg|AI wrote it. Do you tell people?|Yes|Honesty builds trust.|It’s tricky|The
 fit|Writing|Persuading people|Staying cool in a crisis
 try|One cause, three messages|Write to students, parents and the principal. Under 60 words each, all true. What did you change?
 pick|Your company messed up. What do you say first?|Nothing, wait it out=People notice.|“Mistakes were made.”=By whom?|*“We got this wrong. Here’s what we’re doing.”=Yes. Say it, own it, fix it.
+play|trim|A bakery sold bread with nuts in it and didn’t say so. Cut the three lines that dodge the blame.|Now it says what happened, who did it, and what comes next.|On Tuesday, we sold bread with nuts in it and no warning label.~Keep it. It says plainly what happened.|*We’re sorry if anyone was upset.~“If” makes it their problem. They were in danger, not upset.|That was our mistake.~Keep it. Short, and it takes the blame.|*Mistakes were made.~By whom? It hides who did it.|*We have been a family bakery since 1982.~Nice, but not now. It sounds like asking for a pass.|If you bought the seeded loaf, don’t eat it. Bring it back for your money.~Keep it. This is the part people need most.|We now check every label twice.~Keep it. It says what will change.
 near|marketing|communication-and-media-studies|journalism|graphic-design
 @theatre
 b|Write a script|Fifteen theatre and film pros tried an AI helper. They saw uses for it, and worried about copying.
@@ -72,6 +74,7 @@ arg|Will every room start to look the same?|I’m worried|So were more than half
 fit|Color and texture|Rearranging your room|Helping people feel at home
 try|Move the furniture|Draw a room on graph paper and cut out paper furniture. Could someone in a wheelchair turn around? They need five feet.
 pick|A small room feels cramped. What’s the cheapest fix?|A bigger couch=Oh no.|*A mirror by the window=Yes. It bounces the light around and fools your eye.|Knock down a wall=Is it holding up the roof?
+play|room|Fit a bed, a desk and a closet into this room. You still have to be able to walk around.|Start with the bed: 2 squares wide, 3 long. Tap where its top left corner goes.
 near|architecture-and-landscape-architecture|studio-art|graphic-design|fashion-design
 @animation
 a|Make a short scene from a sentence|AI video can. In tests, it had trouble with how real things move.
@@ -90,4 +93,5 @@ arg|A digital copy of you does the modeling. Who gets paid?|You|It’s your face
 fit|Clothes|Sewing|Having a style
 try|Rescue old clothes|Turn one old piece into something new. Unpick a seam first to see how it was made.|Free patterns|0
 order|How does a shirt get made?|Right. Then you fix it and try it on again.|Sketch it|Draw the pattern|Cut the cloth|Sew it|Try it on
+play|skirt|A skirt starts as a flat piece of a circle. Drag to use more of the circle.
 near|studio-art|interior-design|theatre|marketing

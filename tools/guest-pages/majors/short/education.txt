@@ -6,6 +6,7 @@ arg|Is AI good for schools?|More good than harm|6% of US teachers said so in 202
 fit|Kids|Explaining things|A little chaos
 try|Teach a trick|Show a younger kid a card trick or a knot in ten minutes. What confused them? Teach it better the second time.|Reading ideas|0
 pick|A kid says 12 + 9 = 111. What happened?|They guessed=Look closer. There’s a reason.|*They didn’t carry the 1=Yes. 2 + 9 is 11, so they wrote it next to the 1. Now you know what to teach.|They can’t do math=They can. They missed one step.
+play|rounds|Each kid makes the same mistake every time. What will they write next?|Now you know what to teach, instead of saying “wrong.”|12 + 9 = 111, and 25 + 8 = 213.<br>What about 34 + 7?~311~41~47~This kid adds each column and writes the whole answer down. 4 + 7 is 11, so: 3, then 11.|42 − 17 = 35, and 63 − 28 = 45.<br>What about 51 − 26?~35~25~77~This kid always takes the small number from the big one, even when it’s upside down.|½ + ⅓ = 2/5, and ¼ + ⅔ = 3/7.<br>What about ⅕ + ½?~2/7~7/10~1/7~This kid adds the tops, then adds the bottoms. It’s neat, and it’s wrong.
 near|early-childhood-education|special-education|secondary-education|human-development-and-family-studies
 @early-childhood-education
 b|Play pretend|Researchers watched young kids play with an AI toy. It struggled with pretend play and could misread feelings.
@@ -15,6 +16,7 @@ arg|Should little kids have AI toys?|Maybe one day|Some teachers hoped they coul
 fit|Little kids|Making things up|Patience
 try|Read to a kid|Stop often and ask, “What do you think happens next?” Write down every question they ask you.
 pick|Two four-year-olds want the same truck. What works best?|Take the truck away=Now two kids are crying.|*Help them make a plan=Yes. “You for five minutes, then you.” They’re learning a big skill.|Buy a second truck=Tomorrow they’ll want the same spoon.
+play|rounds|What will most three-year-olds say?|They aren’t being silly. Their thinking is still growing, and good teachers plan for it.|Two rows of five coins. You spread one row out. “Which has more?”~The longer row~They’re the same~The shorter row~Longer looks like more. Most kids work this out around age six.|You pour juice from a short, wide cup into a tall, thin one. “Is there more now?”~Yes, the tall one has more~No, it’s the same~There’s less now~Tall looks like more, even when they watched you pour.|A candy box turns out to have pencils inside. “Your friend hasn’t looked. What will they think is in it?”~Pencils~Candy~They won’t know~At three, many kids think that if they know it, everyone does.
 near|elementary-education|human-development-and-family-studies|special-education|psychology
 @special-education
 b|Read a page out loud|AI can do that, turn speech into text and simplify writing.
@@ -24,6 +26,7 @@ arg|AI wrote a student’s learning plan. Is it good?|Probably|In one study, AI�
 fit|Patience|Finding another way|Cheering people on
 try|Redesign a worksheet|See how ADHD or dyslexia can feel. Then change one worksheet so more students could use it.|Through My Eyes|0
 pick|Curb cuts were made for wheelchairs. Who else uses them?|Nobody=Look again next time you’re out.|*Strollers, bikes, suitcases=Yes. Fix it for one person and it often helps everyone.|Only skateboarders=Them too!
+play|sort|Does this change how a student learns, or what they learn?|How|What|Changing how opens the door. Changing what is a bigger decision, made by the student’s whole team.|Extra time on a test=1=Same test, same goal.|Listening to the novel=1=Same story, by ear.|Skipping the unit on fractions=2=Now the goal is different.|Saying the answer instead of writing it=1=You still learn what they know.|A spelling list with easier words=2=The other students learn harder words.|Taking the test in a quiet room=1=Same test, less noise.|Being graded on a different standard=2=That changes what counts as learning it.
 near|speech-language-and-hearing-sciences|elementary-education|psychology|secondary-education
 @secondary-education
 b|Help with math homework|Students with a plain chatbot later did 17% worse on their own. One that gave hints mostly avoided that.
@@ -33,5 +36,6 @@ arg|Is AI making everyone cheat?|It feels like it|72% of students in one study a
 fit|One subject you love|Teenagers|Good arguments
 try|Beat the chatbot|Take a homework question. Rewrite it so a chatbot’s answer isn’t enough. Show a teacher.
 pick|What’s the best way to study for a test?|Read it again=It feels good. It fades fast.|Highlight everything=Now your book is yellow.|*Quiz yourself=Yes. Pulling it out of your memory makes it stick.
+play|wait|You’re the teacher. Ask a question. How long do you wait before you call on someone?|Try it once before you think about it.
 near|elementary-education|english-literature-and-writing|mathematics|history
 pay|1|2|3|4

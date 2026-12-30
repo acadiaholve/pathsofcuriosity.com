@@ -5,7 +5,7 @@ majors/what.txt (one line on what you study), majors/table.txt (groups and "What
 The facts and sources behind it are in majors/*.md (one file for each part, one ## heading for each major).
 build_site.py makes the pages; tools/handouts/render_majors.js makes the low-ink PDFs from print_html().
 """
-import functools, html, json, pathlib, re, sys
+import functools, hashlib, html, json, pathlib, re, sys
 import majors_text
 from guest_quotes import said
 
@@ -173,6 +173,12 @@ PAY_NOTE = 'Pay is the midpoint for May 2025, and job growth is a government est
 
 LEAD_NOTE = "This is the schooling people usually need. Bachelor\u2019s: about 4 years. Master\u2019s: about 6 in all. Doctorate: often 7 or more. Job growth is a government estimate, and the average for all US jobs is 3%."
 
+def _lab(play):
+    """The newer games are in js/majors-lab.js. Every page takes the CSS, and only the pages that need it take the script."""
+    ROOT = majors_text.ROOT; v = lambda p: hashlib.md5((ROOT / p).read_bytes()).hexdigest()[:8]
+    js = play and re.search(rf"^{play[0]}:\{{h:", (ROOT / "js/majors-lab.js").read_text(encoding="utf-8"), re.M)
+    return f'<link rel="stylesheet" href="../css/majors-lab.css?v={v("css/majors-lab.css")}">' + (f'<script src="../js/majors-lab.js?v={v("js/majors-lab.js")}"></script>' if js else "")
+
 def major_body(m):
     t = next(x for x in tiles() if x["g"] == m["slug"]); d = short()[m["slug"]]; by = {x["g"]: x for x in tiles()}
     opts = "".join(f'<button type="button" data-o="{k}">{v}</button>' for k, v in OPT.items())
@@ -194,7 +200,7 @@ def major_body(m):
 {heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul></section></div>
 <div class="w links"><a href="../majors.html">All 100 majors</a><a href="compare.html#{m['slug']}">Compare it with another major</a><a href="challenge.html">Three-major challenge</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(d['src'], PAY_NOTE)}</div>
-<script type="application/json" id="major-data">{data}</script></main>"""
+<script type="application/json" id="major-data">{data}</script>{_lab(_play(d))}</main>"""
 
 def _fold(id_, title, inner): return f'<div class="src"><div class="w"><details id="{id_}"><summary>{title}</summary>{inner}</details></div></div>'
 
