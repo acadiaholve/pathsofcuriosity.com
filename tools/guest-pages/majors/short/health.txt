@@ -16,6 +16,7 @@ arg|Can a formula be fair?|It can get fairer|Changing what goes into it can help
 fit|Biology|Asking “says who?”|Keeping your options open
 try|Check a health claim|Pick one you saw online this week. Look it up. What did it say, and what does the evidence say?|Search MedlinePlus|0
 pick|“9 out of 10 people felt better!” What should you ask first?|What did it cost?=Useful later. It won’t tell you if it works.|*How many people were tested?=Yes. It could have been just ten people.|Who is the famous person in the ad?=Celebrities get paid to say it.
+play|bayes|A test for a rare illness is right 9 times out of 10. You test positive. How likely is it that you’re sick?|About 1 person in 100 has this illness. Set your guess first.
 near|public-health|nursing|biology|health-care-administration
 @public-health
 b|Spot an outbreak early|A review of 67 studies found AI can notice outbreaks sooner. Poor data, bias and privacy are still problems.
@@ -36,6 +37,7 @@ arg|Does AI save hospitals money?|It might|That’s the hope behind a lot of the
 fit|Running things|Spotting what slows everyone down|Asking salespeople hard questions
 try|Map the wait|Next time you’re at a clinic or pharmacy, draw every step from walking in to leaving. Mark where people wait.
 pick|A salesperson says an AI tool is “95% accurate.” What do you ask?|Does it come in blue?=Bold. Try a harder question.|*Accurate on whose patients?=Yes. A tool can do well in one hospital and worse in yours.|Can we have it today?=Slow down. Check it first.
+play|stock|About 20 patients a day need a bed. How many beds should this hospital keep?|beds|Some days are quiet and some are packed. Pick a number and run the month.
 say|julia-adler-milstein|I definitely think AI has created a need for what we usually call AI governance, which is the oversight of AI tools.|who studies technology in health care
 near|business-administration|health-information-and-informatics|public-health|human-resources
 @speech-language-and-hearing-sciences
@@ -56,6 +58,7 @@ arg|Do food apps help people eat better?|They can help|Measuring food gets easie
 fit|Cooking|Chemistry you can eat|Spotting bad advice
 try|Quiz a chatbot|Ask it how much protein is in five foods you like. Then check the government’s numbers. (Skip this if counting food isn’t good for you.)|FoodData Central|0
 pick|Which is the best sign a diet tip is worth trusting?|A celebrity does it=Fame isn’t evidence.|It works in three days=Quick promises are a warning sign.|*It links to a real study=A good start. Now see who was in the study.
+play|spot|Ingredients are listed from most to least. Which bread is mostly whole grain?|Hearty Multigrain: wheat flour, water, oats, barley, honey=0=Many grains, but the main one is wheat flour. That isn’t whole grain.|Honey Wheat: enriched wheat flour, water, honey, whole wheat flour=0=There’s some whole wheat, in fourth place. Less of it than honey.|Plain Sandwich: whole wheat flour, water, yeast, salt=1=Yes. The first ingredient is whole wheat. The fancy names on the others were on the front, not in the list.|Dark Country: wheat flour, water, molasses, rye flour=0=The dark color comes from molasses.
 near|food-science|kinesiology-and-exercise-science|biology|public-health
 @medical-laboratory-science
 b|Look for germs under a microscope|A 2026 review found AI microscopes about as accurate as the standard methods for several tests in small labs.
@@ -65,6 +68,7 @@ arg|If machines count the cells, are there fewer jobs?|Maybe|That’s one task o
 fit|Puzzles with real stakes|Following steps exactly|Chemistry
 try|Sort real cells|Scientists need volunteers to sort microscope pictures. Find a project with cells.|Zooniverse|0
 order|Your blood test has five steps. Tap them in order.|Right. A mix-up at any step ruins the rest.|Take the blood|Label the tube|Run the test|Check the result|Tell the doctor
+play|sort|Does the tube match the form? A mix-up could hurt someone.|Run the test|Stop|In a real lab, you’d check hundreds a day. That’s why labs also use bar codes.|Tube: Maria Lopez, 3/14/2008<br>Form: Maria Lopez, 3/14/2008=1=Name and birthday both match.|Tube: Jon Baker, 7/02/1996<br>Form: John Baker, 7/02/1996=2=Jon or John? Find out first.|Tube: Ana Silva, 11/21/1987<br>Form: Ana Silva, 11/12/1987=2=The birthday is off: 21 or 12.|Tube: Lee Chen, 5/30/2001<br>Form: Chen Lee, 5/30/2001=2=Same names, flipped. It might be the same person. You can’t guess.|Tube: Omar Haddad, 9/09/1975<br>Form: Omar Haddad, 9/09/1975=1=Both match.|Tube: Grace Kim, 1/08/1969<br>Form: Grace Kim, 1/08/1996=2=Two numbers traded places.
 near|microbiology|biochemistry-and-molecular-biology|nursing|chemistry
 @medical-imaging-and-radiation-therapy
 b|Find breast cancer on a scan|In a German study of 463,094 women, doctors using AI found 17.6% more cancers without calling back more women.
@@ -94,6 +98,7 @@ arg|Will AI do the coding by itself?|It’s getting there|A model trained just f
 fit|Computers and health care|Tidying up a mess|Keeping secrets
 try|Find the code|Look up “sprained ankle.” How many codes are there? Ask a chatbot for one, then check it.|Search the codes|0
 pick|Which password is hardest to guess?|Fluffy2010=Pet plus a year. Easy to guess.|P@ssw0rd=Everyone knows that trick.|*purple-ladder-soup-canyon=Yes. Long and random wins.
+play|who|We took the names off a town’s health records. How few facts does it take to find one person?|20,000 people live here. Tap facts you might know about a neighbor.
 say|natalie-pageler|In fact, the technology can often be the smallest piece.|children’s doctor, on bringing new technology into hospitals
 near|information-technology-and-information-systems|health-care-administration|data-science-and-analytics|cybersecurity
 @respiratory-care

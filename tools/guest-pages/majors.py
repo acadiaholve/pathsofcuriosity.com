@@ -1,12 +1,13 @@
 """The guide to AI and 100 college majors: majors.html, majors/<major>.html and the printables.
 
 What students see is short: majors/short/*.txt (read by majors_text.py), majors/first.json (nursing, computer science and music),
-majors/what.txt (one line on what you study), majors/table.txt (groups and "What do you like?" letters) and the drawings in majors_art.py.
+majors/what.txt (one line on what you study), majors/table.txt (groups and "What do you like?" letters) and the line icons in majors/icons.json (Lucide, ISC license). majors_art.py has the older drawings, not used now.
 The facts and sources behind it are in majors/*.md (one file for each part, one ## heading for each major).
 build_site.py makes the pages; tools/handouts/render_majors.js makes the low-ink PDFs from print_html().
 """
-import functools, html, json, pathlib, re, sys
+import functools, hashlib, html, json, pathlib, re, sys
 import majors_text
+from guest_quotes import said
 
 HERE = pathlib.Path(__file__).resolve().parent / "majors"
 SITE = "https://pathsofcuriosity.com"
@@ -130,9 +131,8 @@ def tiles():
 
 @functools.lru_cache(None)
 def short():
-    import majors_art
-    M = majors_text.load({m["slug"]: m for m in all_majors()}); art = majors_art.build()
-    for g, m in M.items(): m.setdefault("svg", art.get(g))
+    M = majors_text.load({m["slug"]: m for m in all_majors()}); icons = json.loads((HERE / "icons.json").read_text(encoding="utf-8"))
+    for g, m in M.items(): m["svg"] = f'<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">{icons[g][1]}</svg></span>'
     return M
 
 @functools.lru_cache(None)
@@ -172,6 +172,12 @@ PAY_NOTE = 'Pay is the midpoint for May 2025, and job growth is a government est
 
 LEAD_NOTE = "This is the schooling people usually need. Bachelor\u2019s: about 4 years. Master\u2019s: about 6 in all. Doctorate: often 7 or more. Job growth is a government estimate, and the average for all US jobs is 3%."
 
+def _lab(play):
+    """The newer games are in js/majors-lab.js. Every page takes the CSS, and only the pages that need it take the script."""
+    ROOT = majors_text.ROOT; v = lambda p: hashlib.md5((ROOT / p).read_bytes()).hexdigest()[:8]
+    js = play and re.search(rf"^{play[0]}:\{{h:", (ROOT / "js/majors-lab.js").read_text(encoding="utf-8"), re.M)
+    return f'<link rel="stylesheet" href="../css/majors-lab.css?v={v("css/majors-lab.css")}">' + (f'<script src="../js/majors-lab.js?v={v("js/majors-lab.js")}"></script>' if js else "")
+
 def major_body(m):
     t = next(x for x in tiles() if x["g"] == m["slug"]); d = short()[m["slug"]]; by = {x["g"]: x for x in tiles()}
     opts = "".join(f'<button type="button" data-o="{k}">{v}</button>' for k, v in OPT.items())
@@ -184,7 +190,7 @@ def major_body(m):
     a = d["arg"]; link = f' <a href="{e(d["link"][1])}">{_t(d["link"][0])}</a>' if "link" in d else ""
     data = _json(dict(q=[[q[1], q[2]] for q in d["q"]], toy=_play(d)[0] if _play(d) else d["toy"], td=_play(d)[1:] if _play(d) else d["td"]))
     return f"""<main id="main"><div class="mj" style="--c:var(--{t['f']})">
-<div class="mh"><div class="w"><div class="t"><a href="../majors.html#group-{t['f']}">{F[t['f']]}</a><h1>{e(t['full'])}</h1><p class="wh">{_t(what()[m['slug']])}</p><p>{_t(t['a'])} <b>{_t(t['b'])}</b></p></div>{d['svg'].replace('0 0 560 420', '0 0 560 384')}</div></div>
+<div class="mh"><div class="w"><div class="t"><a href="../majors.html#group-{t['f']}">{F[t['f']]}</a><h1>{e(t['full'])}</h1><p class="wh">{_t(what()[m['slug']])}</p><p>{_t(t['a'])} <b>{_t(t['b'])}</b></p></div>{d['svg']}</div></div>
 <div class="w cards"><section class="cd game" aria-labelledby="g"><h2 id="g">Who does it today? <small>Take a guess.</small></h2>{qs}</section>
 <section class="cd toy" id="toy" aria-label="Quick game"><noscript><p>This small game needs JavaScript. Everything else on the page works without it.</p></noscript></section>
 <section class="cd arg" aria-labelledby="ar"><p class="kk">Two sides</p><h2 id="ar">{_t(a[0])}</h2><div class="two">{"".join(f'<div class="bub"><h3>{_t(x[0])}</h3><p>{_t(x[1])}</p></div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p></section>
@@ -193,7 +199,7 @@ def major_body(m):
 {heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul></section></div>
 <div class="w links"><a href="../majors.html">All 100 majors</a><a href="compare.html#{m['slug']}">Compare it with another major</a><a href="challenge.html">Three-major challenge</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(d['src'], PAY_NOTE)}</div>
-<script type="application/json" id="major-data">{data}</script></main>"""
+<script type="application/json" id="major-data">{data}</script>{_lab(_play(d))}</main>"""
 
 def _fold(id_, title, inner): return f'<div class="src"><div class="w"><details id="{id_}"><summary>{title}</summary>{inner}</details></div></div>'
 
@@ -209,7 +215,7 @@ def hub_body():
 <div class="two3"><a href="majors/challenge.html"><b>Take the three-major challenge</b><span>Pick three, vote, and print a card to show a counselor.</span></a><a href="majors/compare.html"><b>Compare two majors</b><span>See them side by side.</span></a></div>
 <h2 id="lk">What do you like?</h2><div class="chips" role="group" aria-labelledby="lk" hidden>{chips}</div>
 <p class="sr-only" role="status" id="st"></p><h2 class="kh" id="kh">Or pick a color to jump to that group</h2><ul class="key" aria-labelledby="kh">{key}</ul><div class="wall" id="tb">{wall}</div></div></div>
-<section class="three" aria-label="What we noticed"><div class="w"><div><strong>1 in 3</strong><p>or so. That\u2019s how many bachelor\u2019s students change majors within three years. You\u2019re allowed to change your mind.</p></div><div><strong>17%</strong><p>worse on the exam. That\u2019s how students did after practicing math with a plain chatbot. Learn it first.</p></div><div><strong>0</strong><p>people know which majors are \u201csafe.\u201d Pick work you\u2019d enjoy.</p></div></div></section>
+<section class="three" aria-label="What we noticed"><div class="w"><div><strong>1 in 3</strong><p>or so. That\u2019s how many bachelor\u2019s students change majors within three years. You\u2019re allowed to change your mind.</p></div><div><strong>17%</strong><p>worse on the exam. That\u2019s how students did after practicing math with a plain chatbot. Learn it first.</p></div><div><strong>0</strong><p>people know which majors are \u201csafe.\u201d Pick work you\u2019d enjoy.</p></div>{said("jathan-sadowski", "If I want to take more philosophy classes, I just have to change my major.", "[Dr. Jathan Sadowski], who switched from chemistry to philosophy")}</div></section>
 <div class="w links"><a href="{COUNSELORS}">For counselors</a><a href="careers.html#no-degree">Jobs without a four-year degree</a><a href="{METHOD}">How we made this guide</a></div>
 {_fold("neighbor", cant, blocks(link_neighbors(s[cant])))}{_fold("print", "Printable copies", prints)}{_src([["Students who changed majors within three years (US Department of Education)", "https://nces.ed.gov/pubs2018/2018434.pdf"], ["Math practice with a chatbot: a study of high school students", "https://doi.org/10.1073/pnas.2422633122", "A version that gave hints instead of answers mostly avoided the problem."]], "We used AI tools to research and write this guide. Every fact links to where we found it. Free to share: CC BY-NC-SA 4.0.")}
 <script type="application/json" id="major-data">{_json(dict(hook=T))}</script></main>"""

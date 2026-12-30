@@ -6,6 +6,7 @@ arg|Will there be fewer support jobs?|Maybe|AI can take the easy questions.|Mayb
 fit|Fixing things|Being the one people call|Computers
 try|Map your network|Draw every device on your home Wi-Fi (ask first). Which could you turn off without anyone noticing?|Safety tips|0
 pick|The Wi-Fi is down for everyone in the house. What do you check first?|Your phone=If it’s down for everyone, your phone isn’t the problem.|*The router=Yes. Look at the thing everyone shares.|The weather=Rarely. Start closer to home.
+play|fix|A website won’t open on your laptop. You get two checks. What’s broken?|Choose the checks that tell you the most.|2|My laptop~The router~The internet company~That website|Try it on your phone, same Wi-Fi~It opens.~Nothing opens.~Nothing opens.~Other sites open. This one doesn’t.|Look at the router’s lights~All normal.~All off.~The internet light is red.~All normal.|Ask a neighbor with the same internet company~Theirs works.~Theirs works.~Theirs is out too.~Theirs works, except that site.|Restart the laptop~It opens now.~No change.~No change.~No change.
 near|cybersecurity|computer-science|business-administration|health-information-and-informatics
 @mathematics
 a|Win gold at a math contest|In 2025, Google’s AI solved five of six problems at the International Mathematical Olympiad.
@@ -33,7 +34,7 @@ p|Decide what’s right|Testing a system without permission is a crime, even if 
 arg|Who gains more from AI?|The attackers|Better scams, faster.|The defenders|The same tools can find the holes first.|Experts disagree, and it may keep changing.
 fit|Thinking like a burglar|Puzzles|Keeping people safe
 try|Play Bandit|It’s a free game that teaches security one level at a time. Only practice on systems that invite you in.|Start level 0|0
-cipher|A secret message! Slide until you can read it.|KRYH PB VHFUHW? FKDQJH WKH SDVVZRUG.
+cipher|A secret message! Slide until you can read it.|PHHW PH DW WKH OLEUDUB
 near|computer-science|information-technology-and-information-systems|criminal-justice-and-criminology|mathematics
 @information-science
 b|Catch a chatbot making things up|Researchers built a method that warns when one is probably inventing an answer.
@@ -43,6 +44,7 @@ arg|Does AI search make us better informed?|It’s fast|You get an answer in sec
 fit|Finding things|Helping people|Asking where that came from
 try|Check its homework|Ask a chatbot about your town’s history and ask for sources. Look up each one. How many are real?
 pick|Two websites disagree. What should you do first?|Pick the nicer-looking one=Looks are cheap.|Pick the first result=First doesn’t mean right.|*See who wrote each one=Yes. Then look for a third source.
+play|spot|Follow one story from the study to your phone. Tap the line where it stops being true.|Study: “In a group of 30 students, those who ate chocolate scored slightly higher on one quiz.”=0=Small and careful. That’s how a study should sound.|News: “Chocolate eaters did a little better on a quiz, small study finds.”=0=Shorter, but still fair.|Blog: “Chocolate makes you smarter, study shows.”=1=Yes. The study saw two things happen together. It never showed that one caused the other.|Post: “Eat chocolate before every test!”=0=Bad advice, but it only repeats a mistake that was already there. Go back one step.
 near|history|data-science-and-analytics|human-computer-interaction|communication-and-media-studies
 @physics
 a|Decide in 50 billionths of a second|Particle smashers make too much data to keep. One team’s AI flags the odd events that fast.
@@ -82,6 +84,7 @@ arg|What will a beginner’s first job look like?|Different|AI can write the sim
 fit|Building with a team|Fixing it again|Making things people use
 try|Program a sandwich|Write exact instructions. A friend follows them word for word. What went wrong?|Build with Scratch|0
 pick|Your app crashes for one user. What’s your first question?|“Is it your fault?”=They’ll love that. Try again.|*“What did you do just before?”=Yes. If you can make it happen again, you can fix it.|“Can you use another app?”=Tempting!
+play|bisect|Version 1 works. Version 100 crashes. Which version broke it?|Find it in as few tests as you can.
 near|computer-science|game-design|computer-engineering|human-computer-interaction
 @game-design
 b|Write side stories for a role-playing game|Researchers built AI that does it, with checks to keep the characters consistent.
@@ -91,6 +94,7 @@ arg|Should studios use AI at all?|Some do|It can help fill a big world.|Some won
 fit|Making up rules|Art and code|Watching people play
 try|One die, ten coins|Invent a game with rules that fit on an index card. Watch two people play. Don’t explain anything.|Make it digital|0
 pick|Players keep quitting at level 3. What do you try first?|Tell them to try harder=They already left.|*Watch someone play it=Yes. You’ll see the exact moment it stops being fun.|Delete level 3=Maybe. Find out why first.
+play|tune|This level is losing players. Set it so at least 60 of 100 keep playing.|Right now it’s fast, with one life. Try it on 100 players.
 near|animation|computer-science|graphic-design|english-literature-and-writing
 @actuarial-science
 b|Predict how long people live|Newer AI can beat the usual method when it’s set up carefully.
@@ -110,6 +114,7 @@ arg|Can AI find something truly new?|Maybe|It never gets tired of looking.|It ha
 fit|The night sky|Math and code|Really big questions
 try|Sort real galaxies|Your answers help scientists. When one is hard to label, write down why.|Galaxy Zoo|0
 order|Closest to farthest from Earth?|Right. The nearest star after the Sun is over four light-years away.|Space Station|Moon|Mars|Jupiter|Next star over
+play|spot|Each row is one star’s brightness, night after night. Which star has a planet crossing in front of it?|100, 99, 100, 100, 100, 98, 100, 100=0=It dips twice, but not by the same amount. That could be noise.|100, 98, 96, 94, 96, 98, 100, 98=0=It fades and brightens slowly. The star itself is changing.|100, 100, 99, 100, 100, 99, 100, 100=1=Yes. The same tiny dip, every three nights. A big planet blocks only about 1% of a star’s light.|100, 60, 100, 100, 60, 100, 100, 60=0=It’s regular, but far too deep for a planet. That’s probably another star.
 say|michael-zevin|they can work together in really magical ways|who works with volunteers on black hole data, about people and AI
 near|physics|mathematics|computer-science|aerospace-engineering
 @human-computer-interaction

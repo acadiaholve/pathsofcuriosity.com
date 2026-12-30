@@ -1,3 +1,4 @@
+import light_view
 """Build guest pages, Path Finders, series pages, All episodes and Guest Bookshelf into the site repo.
 
 Usage: python3 -I build_site.py /path/to/repo
@@ -10,7 +11,7 @@ from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
 import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
-import games
+import games, visitor_pages
 from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
@@ -213,6 +214,9 @@ def card_html(g, lowink):
 </section>{CARD_JS}</body></html>'''
 
 # ---------- shared page chrome ----------
+LIGHT_HEAD = """<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>\n"""
+VIEW_BTN = '<button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>'
+
 def fit_title(title, most=65):
     """Search results cut long titles, so a title that is too long drops the show's name."""
     for end in (" \u00b7 Paths of Curiosity in an AI World", SUFFIX):
@@ -224,7 +228,7 @@ def fit_title(title, most=65):
 def head(title, desc, up, page, extra=""):
     title = fit_title(title)
     return f'''<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -232,11 +236,11 @@ def head(title, desc, up, page, extra=""):
 <meta name="description" content="{e(desc)}"/>
 {extra}<link rel="icon" href="{up}favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png"/>
-<link rel="stylesheet" href="{up}fonts/fonts.css"/>
+{LIGHT_HEAD}<link rel="stylesheet" href="{up}fonts/fonts.css"/>
 <link rel="stylesheet" href="{up}css/pages.css?v={ver("css/pages.css")}"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
-.nav-links{{display:flex;align-items:center;list-style:none;margin:0;padding:0}}
-@media (max-width:1240px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
+.nav-links{{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}}
+@media (max-width:1100px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
 </head>
 <body data-page="{e(page)}">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -244,16 +248,15 @@ def head(title, desc, up, page, extra=""):
 
 def header(up, current=None):
     # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
-    items = [("Episodes", f"{up}episodes.html", "episodes"), ("2027 Season", f"{up}index.html#about", "roadmap"),
-             ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
-             ("Students", f"{up}start-here.html", "start"), ("Teach This", f"{up}teach-this.html", "teach"),
-             ("Counselors", f"{up}counselors.html", "counselors"), ("Families", f"{up}families.html", "families"), ("About Us", f"{up}about.html", "about"),
-             ("Press", f"{up}press.html", "press")]
+    # Short on purpose (Acadia, Dec 30): one link per kind of visitor. Everything else is in the footer
+    items = [("Episodes", f"{up}episodes.html", "episodes"), ("Students", f"{up}start-here.html", "start"), ("Teachers", f"{up}teach-this.html", "teach"),
+             ("Counselors", f"{up}counselors.html", "counselors"), ("Families", f"{up}families.html", "families"), ("About", f"{up}about.html", "about")]
     if current in ("series", "topics", "guest"):
         current = "episodes"
     links = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a></li>' for t, h, k in items)
     return f'''<header class="site"><nav class="site-nav" aria-label="Main">
   <a href="{up}index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P\u2197C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  {VIEW_BTN}
   <a href="{up}topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">{links}<li><a href="{up}index.html#contact" class="nav-cta">Contact</a></li></ul>
@@ -271,6 +274,7 @@ def footer(up):
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
+<script src="{up}js/light-view.js?v={ver("js/light-view.js")}"></script>
 </body>
 </html>
 '''
@@ -286,6 +290,7 @@ def soon_btn(name, ep, cls):
 
 def listen_btns(ep, cls="btn", short=False):
     # short: "Apple" on the small cards, so all three buttons fit on one line
+    if ep.get("expected") and not ep["listen"]: return f'<span class="{cls} soon">Coming soon</span>'  # no firm date yet: one label, not three
     text = lambda n: n.replace(" Podcasts", '<span class="sr-only"> Podcasts</span>') if short else n
     return "".join(
         f'<a class="{cls}" href="{e(ep["listen"][n])}" data-ep="{e(ep["data_ep"])}" data-platform="{k}">{text(n)}</a>' if n in ep["listen"]
@@ -482,7 +487,7 @@ def series_page(q, eps, gs):
         f'''<main id="main">
 <div class="hero"><div class="wrap">
   <div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div>
-  <p class="eyebrow"><a href="../year-1.html" style="color:inherit">Year 1</a> \u00b7 Q{q} {YEAR} \u00b7 {e(s['status'])}</p>
+  <p class="eyebrow"><a href="../year-1.html" style="color:inherit">Year 1</a> \u00b7 Q{q} {YEAR}</p>
   <h1>{e(s['title'])}</h1>
   <p class="lede">{e(s['sub'])}. {e(s['desc'])}</p>
   {fam}
@@ -546,7 +551,7 @@ def topic_page(q, eps, gs):
         cards = "".join(ep_card(ep, by.get((qq, ep["ep"])), up) for ep in eps if ep["q"] == qq)
         res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in ss["res"])
         sections += f'''<section aria-labelledby="run-{yr}-q{qq}"><div class="wrap">
-  <p class="eyebrow">{yr} \u00b7 Q{qq} \u00b7 {e(ss['status'])}</p>
+  <p class="eyebrow">{yr} \u00b7 Q{qq}</p>
   <h2 id="run-{yr}-q{qq}">{e(ss['sub'])}</h2>
   <p>{e(ss['desc'])} <a href="../{series_href(qq)}">Series page with Path Finders</a></p>
   <ul class="grid">{cards}</ul>
@@ -601,7 +606,7 @@ def guest_items(gs, q):
         for g in sorted((g for g in gs if g["q"] == q), key=lambda g: g["ep"]))
 
 def year1_page(gs):
-    cards = "".join(f'''<li class="card"><div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div><p class="num">Q{q} \u00b7 {e(s['status'])}</p><h3><a href="{series_href(q)}">{e(s['title'])}</a></h3><p class="meta">{e(s['sub'])}</p><p>{e(s['desc'])}</p></li>''' for q, s in SERIES.items())
+    cards = "".join(f'''<li class="card"><div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div><p class="num">Q{q}</p><h3><a href="{series_href(q)}">{e(s['title'])}</a></h3><p class="meta">{e(s['sub'])}</p><p>{e(s['desc'])}</p></li>''' for q, s in SERIES.items())
     cols = "".join(f'<li class="card"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>Q{q} \u00b7 {e(s["short"])}</h3><ul class="guest-list">{guest_items(gs, q)}</ul></li>' for q, s in SERIES.items())
     topics = "".join(f'<li><a class="btn" href="{topic_href(q)}">{e(s["title"])}</a></li>' for q, s in SERIES.items())
     return "".join([head(f"Year 1: the {YEAR} season \u00b7 Paths of Curiosity in an AI World", f"The {YEAR} season of Paths of Curiosity in an AI World: four series and {len(gs)} guests on how AI is changing their careers.", "", "Year 1"),
@@ -693,6 +698,12 @@ def games_page(gs):
     top, end = head(f"Career games for teens: try {len(careers.CAREERS)} jobs{SUFFIX}", "Free one-minute games for students: spot the broken bone, light the LED, judge a case or plan a hospital shift. No sign-up, nothing saved.", "", "Games"), footer("")
     for c in ("job-games", "games"): top = top.replace("</head>", f'<link rel="stylesheet" href="css/{c}.css?v={ver(f"css/{c}.css")}"/>\n</head>', 1)
     return "".join([top, header("", "start"), games.body(gs), end.replace("</body>", f'<script src="js/job-games.js?v={ver("js/job-games.js")}"></script>\n<script src="js/games.js?v={ver("js/games.js")}"></script>\n</body>', 1)])
+
+def visitor_page(rel):
+    v = visitor_pages.PAGES[rel]
+    top = head(v["title"], v["desc"], "", v["name"]).replace("</head>", f'<link rel="stylesheet" href="css/visitors.css?v={ver("css/visitors.css")}"/>\n</head>', 1)
+    end = footer("").replace("</body>", "".join(f'<script src="js/{j}.js?v={ver(f"js/{j}.js")}"></script>\n' for j in v["js"]) + "</body>", 1)
+    return "".join([top, header("", v["nav"]), v["body"](), end])
 
 def quiz_page(gs):
     top = head(f"Career quiz for teens: find a job and an episode to try{SUFFIX}", "A seven-question career quiz for students. Get a podcast episode to start with, two more guests to hear and five jobs to look up.", "", "Career quiz")
@@ -810,7 +821,6 @@ def home_season_block(eps, gs, nxt):
         <span class="series-q"><span class="series-icon" aria-hidden="true">{q_icon(q, 20)}</span>Q{q} \u00b7 {YEAR}</span>
         <span class="series-title">{e(s["title"])}</span>
         <span class="series-sub">{e(s["sub"])}</span>
-        <span class="series-status">{e(s["status"])}</span>
       </a>''' for q, s in SERIES.items())
     return f'''<section id="about">
   <div class="section-inner season-grid">
@@ -818,8 +828,7 @@ def home_season_block(eps, gs, nxt):
       <div class="section-label">Year 2 \u00b7 {NEXT_YEAR} season</div>
       <h2>{e(first)} <em>{e(rest)}</em></h2>
       <div class="section-divider"></div>
-      <p class="section-desc">{e(NEXT["desc"])} New episodes come out on the first and third Tuesday of each month.</p>
-      <p class="section-desc" style="margin-top:16px;">Each quarter, six people who work in one field tell us what their jobs are like and how AI is changing them.</p>
+      <p class="section-desc">Six people in one field tell us what their jobs are like and how AI is changing them. New episodes come out on the first and third Tuesday of each month.</p>
       <div class="roadmap-subscribe-row">
         <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">\u266b Follow on Spotify</a>
         <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">\u266b Follow on Apple</a>
@@ -857,6 +866,7 @@ if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes()
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
+    light_view.run(OUT)  # the light view's colors, at the end of each style sheet
     listed = list(link_previews.cards())
     before = {rel: plain((OUT / rel).read_text(encoding="utf-8")) for rel in listed if (OUT / rel).exists()}
     for d in ("guests", "path-finder", "series", "topics", "transcripts", "careers", "questions", "majors"): (OUT / d).mkdir(exist_ok=True)
@@ -898,6 +908,7 @@ if __name__ == "__main__":
         (OUT / rel).write_text(page, encoding="utf-8")
     (OUT / majors.WORDS).write_text(majors.words_json(), encoding="utf-8")
     (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")
+    for rel in visitor_pages.PAGES: (OUT / rel).write_text(visitor_page(rel), encoding="utf-8")
     (OUT / "games.html").write_text(games_page(gs), encoding="utf-8")
     update_home(eps, gs, nxt)
     link_previews.add_tags(OUT, ver)

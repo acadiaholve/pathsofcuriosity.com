@@ -82,7 +82,7 @@ special-education|teaching, teacher, education, disabilities, autism, sign langu
 secondary-education|teaching, teacher, education, high school teacher, middle school, music education, art education, physical education, pe, math education, coach, health education
 english-literature-and-writing|creative writing, books, reading, author, poetry, literature, pre-law, prelaw, law school, publishing, humanities, liberal arts
 history|museums, ancient history, pre-law, prelaw, law school, classics, humanities, liberal arts, art history
-world-languages|spanish, french, german, chinese, japanese, korean, arabic, italian, latin, translation, foreign languages, study abroad, asl
+world-languages|spanish, french, german, chinese, mandarin, japanese, korean, arabic, italian, latin, translation, foreign languages, study abroad, asl
 philosophy|ethics, logic, pre-law, prelaw, law school, humanities, liberal arts
 religious-studies|theology, religion, ministry, divinity, bible, pastor
 ethnic-and-gender-studies|african american studies, black studies, chicano studies, latino studies, native american studies, asian american studies, women's studies, lgbtq studies, queer studies, american studies, social justice

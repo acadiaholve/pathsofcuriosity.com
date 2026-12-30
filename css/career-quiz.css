@@ -57,3 +57,18 @@
   .cq-list.two { grid-template-columns: 1fr 1fr; }
   .cq-list.jobs { grid-template-columns: 1fr 1fr 1fr; }
 }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] .cq-bar span { background: #fdf5dc; }
+html[data-view="light"] .cq-opt { background: #fffdf9; }
+html[data-view="light"] .cq-opt:hover { background: #fffdf9; }
+html[data-view="light"] .cq-opt:has(input:checked) { border-color: #d5d2c8; box-shadow: inset 0 0 0 1.5px #d5d2c8; }
+html[data-view="light"] .cq-opt:has(input:focus-visible) { outline-color: #d5d2c8; }
+html[data-view="light"] .cq-error { color: #0f38a0; }
+html[data-view="light"] .cq-guest { background: #fffdf9; }
+html[data-view="light"] #cq-first .cq-guest { border-color: #d5d2c8; }
+html[data-view="light"] .cq-guest .cq-why { color: #0f38a0; }
+html[data-view="light"] .cq-job .cq-school { color: #0f38a0; }
+
+}
+/* END LIGHT VIEW */

@@ -6,6 +6,7 @@ arg|Who gets the most out of AI at work?|Beginners|At one company’s help desk,
 fit|Running things|Working with people|Coming up with plans
 try|Plan a real business|What does your town need? Write one page. Then ask a possible customer what you got wrong.|Free guide|0
 pick|Your lemonade costs $1 to make and you sell it for $1. You sell 100. How much did you make?|$100=That’s what came in. You also spent $100.|*Nothing=Yes. Busy isn’t the same as making money.|A lot of friends=Probably true!
+play|stock|You run a lemonade stand. How many cups should you make each day?|cups|A cup costs you $1 and sells for $3. You never know how many people will come: anywhere from 30 to 120.
 say|berkeley-dietvorst|algorithms for the predictions and humans for the decisions|who studies why people trust algorithms
 near|marketing|finance|human-resources|supply-chain-and-logistics
 @finance
@@ -26,6 +27,7 @@ arg|Should every AI ad have a label?|Yes|It’s honest.|It’ll cost you|Labels 
 fit|What makes people buy|Being creative|A little psychology
 try|Ad detective|Pick two ads for the same thing. Who is each one for? What does it leave out? Ask five people which they trust.
 pick|Why do so many prices end in .99?|Stores love pennies=Nobody loves pennies.|*$4.99 feels a lot cheaper than $5=Yes. We notice the first number most.|It’s the law=No law like that.
+play|ab|Two ads. One really works better. How soon can you tell?|Show them to a few people, then decide. Every showing costs money.
 say|berkeley-dietvorst|it’s easy to build a really bad algorithm|marketing professor
 near|public-relations-and-advertising|psychology|graphic-design|data-science-and-analytics
 @accounting
@@ -55,6 +57,7 @@ arg|Is AI fairer than people?|Could be|In one experiment, more of the people hir
 fit|People|Fairness|Keeping a secret
 try|Write five questions|For a job you know, like lifeguard. Would each one be fair to everyone who applies?|Your rights at work|0
 pick|Which question is the fair one to ask?|“Do you plan to have kids?”=It has nothing to do with the job, and it can break the law.|*“Tell me about a time you fixed a problem.”=Yes. Everyone can answer it, and it’s about the work.|“What’s that accent?”=No. Ask about the job.
+play|sort|You’re hiring. Is it OK to ask this in the interview?|Fine to ask|Don’t ask|The trick: ask about the job, not about the person’s life.|“Are you allowed to work in the United States?”=1=Fine, if you ask everyone.|“Where were you born?”=2=It points to national origin. That can’t decide who gets hired.|“Can you work Saturdays?”=1=Fine, if the job needs it and you ask everyone.|“Do you go to church on Sundays?”=2=Ask about the schedule, never about religion.|“Have you ever been arrested?”=2=An arrest doesn’t mean someone did anything wrong.|“Which languages do you speak well?”=1=Fine, if the job uses them.|“What do you speak at home?”=2=Almost the same question, but this one is about family.
 near|business-administration|psychology|sociology|legal-studies
 @hospitality-and-tourism
 b|Plan a trip|Chatbots can suggest one. Sometimes they make things up.
@@ -64,6 +67,7 @@ arg|Would you want a robot to check you in?|Fun!|In one set of hotel reviews, gu
 fit|Taking care of people|Travel and food|Fast days
 try|Plan a visitor’s day|Ask a chatbot to plan one in your town. You know the place. What did it get wrong?
 pick|A guest’s room isn’t ready and they’re tired. What do you say first?|“It’s not my fault.”=True, maybe. It won’t help.|“Check-in is at 4.”=They know.|*“I’m sorry. Let me take your bags.”=Yes. Then find them a cold drink.
+play|stock|Your hotel has 100 rooms. About 1 guest in 10 never shows up. How many bookings should you take?|hotel|A full room earns $100. Sending a guest to another hotel costs you $300.
 near|business-administration|food-science|sport-management|world-languages
 @supply-chain-and-logistics
 b|Guess how many coats a store will sell|AI can help. One review covered 119 studies of tools that predict what people will buy.
@@ -73,4 +77,5 @@ arg|Can AI see the next crisis coming?|Some of it|It learns from what happened b
 fit|Puzzles|Maps|Keeping it moving
 try|Trace your cereal|Follow one thing in your kitchen back as far as you can. Where would a storm cause the most trouble?
 order|How does a chocolate bar get to you?|Right. Now think of all the places it could get stuck.|Cocoa farm|Ship|Factory|Warehouse|Store
+play|supply|You stock chocolate bars. New boxes take two weeks to arrive. Can you go eight weeks without running out?|You have 20 boxes, and 10 more on the way each week. Last week, people wanted 10.
 near|industrial-engineering|business-administration|agribusiness|geography-and-mapping

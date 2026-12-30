@@ -1,7 +1,7 @@
 """Everything besides the interviews that the site's search box finds: jobs, majors, episodes and other pages.
 topic_finder.py puts this list in js/topic-index.json. Each row is [kind, name, one line, address, other words people type]."""
 import html, pathlib, re
-import careers, majors
+import careers, majors, visitor_pages
 HERE = pathlib.Path(__file__).resolve().parent
 plain = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s or "")).replace("**", "")
 
@@ -17,17 +17,18 @@ PAGES = [
     ("Three-major challenge", "Pick three, vote and print a card.", "majors/challenge.html", "undecided undeclared"),
     ("Guest Bookshelf", "Books our guests wrote and recommend.", "bookshelf.html", "book reading read author"),
     ("Start here", "Four steps for students.", "start-here.html", "new begin student"),
-    ("Teach This", "Free guides, handouts and slides for class.", "teach-this.html", "teacher educator classroom activity kit worksheet slides librarian printable download"),
-    ("Lessons", "A lesson for every interview.", "lessons.html", "teacher educator classroom plan worksheet"),
-    ("For counselors", "A 15-minute one-on-one and a group lesson.", "counselors.html", "counselor academic advisor adviser asca college undecided"),
+    ("Teach This", "Free guides, handouts and slides for class.", "teach-this.html", "teacher educator classroom activity kit worksheet slides librarian library printable download pdf standards ngss free club"),
+    ("Lessons", "A lesson for every interview.", "lessons.html", "teacher educator classroom plan worksheet pdf standards ngss free"),
+    ("For counselors", "A 15-minute one-on-one and a group lesson.", "counselors.html", "counselor academic advisor adviser asca standards"),
     ("For families", "A first episode to try and questions to ask.", "families.html", "parent mom dad family teen"),
-    ("All episodes", "Every conversation, by year and topic.", "episodes.html", "listen podcast spotify apple youtube"),
+    ("All episodes", "Every conversation, by year and topic.", "episodes.html", "listen podcast spotify apple youtube subscribe follow newsletter new long"),
+    ("Life, Decoded", "The 2027 series.", "series/2027-q1.html", "new season january genome genetics dna genes cell animal libbrecht briefer adamala"),
     ("Transcripts", "Every interview, in writing.", "transcripts.html", "transcript captions read"),
-    ("Meet Acadia and Alora", "The two sisters behind the podcast.", "about.html", "host hosts acadia alora holve sisters who"),
+    ("Meet Acadia and Alora", "The two sisters behind the podcast.", "about.html", "host hosts acadia alora holve sisters who made created team story"),
     ("How we make it", "Who does what, and where AI helps.", "how-we-make-it.html", "ai use used chatgpt claude behind the scenes about trust sources process"),
-    ("Be a guest", "What we talk about, and what happens next.", "be-a-guest.html", "guest speaker interview apply invite expert join"),
-    ("Press", "Fact sheet, story ideas and photos.", "press.html", "media reporter news interview"),
-    ("Contact us", "Send a message or a question for a guest.", "index.html#contact", "email contact message guest ask"),
+    ("Be a guest", "What we talk about, and how it works.", "be-a-guest.html", "guest speaker interview apply invite expert join"),
+    ("Press", "Fact sheet, story ideas and photos.", "press.html", "media reporter news interview photo photos logo newspaper article"),
+    ("Contact us", "Send a message or a question for a guest.", "index.html#contact", "email contact message guest ask speaker"),
     ("Privacy", "What we collect, and what we don\u2019t.", "privacy.html", "privacy cookies data"),
 ]
 
@@ -44,4 +45,4 @@ def rows(gs):
         out.append(["Major", t["full"], plain(t["a"]), f'majors/{t["g"]}.html', W[t["g"]].lower()])
     for g in gs:
         out.append(["Episode", g["name"], g["role_short"], f'guests/{g["slug"]}.html', plain(g["episode"]["focus"]).lower()])
-    return out + [["Page", *p] for p in PAGES]
+    return out + [["Page", *p] for p in PAGES] + [["Page", *v["search"][:2], rel, v["search"][2]] for rel, v in visitor_pages.PAGES.items()]

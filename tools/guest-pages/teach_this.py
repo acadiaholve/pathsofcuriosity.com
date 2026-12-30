@@ -1,6 +1,7 @@
 """The Teach This page (teach-this.html): guides, one-class plan, episodes by school subject."""
 import html
 import clip_guide
+from guest_quotes import said
 e = html.escape
 
 # Minutes per episode, from Apple Podcasts. Add new episodes here when they come out (episode 7 is the recap).
@@ -113,14 +114,15 @@ def body(series, gs, q_icon, guest_href):
   <dl class="know-list by-time">
     <dt>10 minutes</dt><dd>Play a <a href="clip-guide.html">short clip</a> and ask one question.</dd>
     <dt>20 minutes</dt><dd>Take a <a href="#guides">Spark quiz</a>, then read one Path Finder with a partner.</dd>
-    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, or <a href="#plan">play a full episode</a>.</dd>
+    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, try <a href="who-does-the-job.html">Who does the job?</a> with the majors guide, or <a href="#plan">play a full episode</a>.</dd>
     <dt>Two weeks or more</dt><dd>Assign episodes as homework, talk about them in class, and finish with the <a href="#guides">guide\u2019s</a> reflection.</dd>
   </dl>
   <p class="alt-plan"><strong>The lessons and kits are new.</strong> No class has tried them yet, so the timings are our best guess.</p>
+  {said("natalie-pageler", "it\u2019s important not only to teach people about the newest tools, but to teach people how to constantly learn.", "[Dr. Natalie Pageler], children\u2019s doctor")}
 </div></section>
 <section aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
-  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class with cards, roles and a decision to argue about. <strong>Path Finders</strong> are 4 \u00d7 6 cards that show each guest\u2019s path from college to today. <strong>Spark quizzes</strong> help students pick a guest, and <strong>lessons</strong> are full class plans for one interview.</p>
+  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class. <strong>Path Finders</strong> are cards that show each guest\u2019s path from college to today. <strong>Spark quizzes</strong> help students pick a guest.</p>
   <ul class="kits">{rows}</ul>
 </div></section>
 <section class="band alt" aria-labelledby="plan"><div class="wrap">

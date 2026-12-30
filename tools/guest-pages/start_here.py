@@ -5,6 +5,7 @@ for students: each page shows pay, education and job outlook. Codes checked Dec 
 Add careers here when a new series comes out; each needs at least one series number.
 """
 import html
+from guest_quotes import said
 e = html.escape
 
 ONET = "https://www.mynextmove.org/profile/summary/"
@@ -52,13 +53,13 @@ def body(series, q_icon):
   <ol class="student-steps">{steps}</ol>
   <p class="alt-plan"><strong>Not sure where to start?</strong> Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
   <p class="alt-plan"><strong>Finished listening?</strong> Use the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to note what surprised you and your next step. It\u2019s yours. Nothing you write is sent to us.</p>
+  <p class="alt-plan"><strong>Like someone\u2019s job?</strong> <a href="email-someone.html">Write them a short email</a>. We\u2019ll help you with the words.</p>
   <p class="alt-plan"><strong>Want to share it?</strong> <a href="teach-this.html#lead">Lead a session</a> for a club or study group. It takes 40 minutes.</p>
 </div></section>
 <section class="band alt" aria-labelledby="quiz"><div class="wrap">
-  <h2 id="quiz">Take a quiz</h2>
-  <p>Not sure what you like yet? Start with the career quiz.</p>
-  <div class="btns"><a class="btn solid" href="career-quiz.html">Take the career quiz</a></div>
-  <p class="alt-plan">Already have a favorite topic? Take its five-minute quiz.</p>
+  <h2 id="quiz">Still deciding?</h2>
+  {said("maura-grossman", "When I was at Brown University, I had no idea what I wanted to be when I grew up.", "[Dr. Maura Grossman], who became a psychologist, then a lawyer, then a computer science professor")}
+  <p class="alt-plan">The <a href="career-quiz.html">career quiz</a> covers everything. If you have a favorite topic, take its five-minute quiz.</p>
   <ul class="picks">{quizzes}</ul>
 </div></section>
 <section aria-labelledby="questions"><div class="wrap">

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -12,7 +12,7 @@
 <meta property="og:title" content="Guest Bookshelf"/>
 <meta property="og:description" content="Books, podcasts, articles and videos that Paths of Curiosity guests made or recommend to students, and why they picked them."/>
 <meta property="og:url" content="https://pathsofcuriosity.com/bookshelf.html"/>
-<meta property="og:image" content="https://pathsofcuriosity.com/img/share/bookshelf.jpg?v=67b32aaabd"/>
+<meta property="og:image" content="https://pathsofcuriosity.com/img/share/bookshelf.jpg?v=5f555665f9"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="Guest Bookshelf. Books our guests wrote and the ones they recommend"/>
@@ -20,20 +20,22 @@
 <!-- link preview:end -->
 <link rel="icon" href="favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <link rel="stylesheet" href="fonts/fonts.css"/>
-<link rel="stylesheet" href="css/pages.css?v=c80335acdc"/>
+<link rel="stylesheet" href="css/pages.css?v=b8f78da3f8"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
-.nav-links{display:flex;align-items:center;list-style:none;margin:0;padding:0}
-@media (max-width:1240px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
-<link rel="stylesheet" href="css/bookshelf.css?v=d2831a3853"/>
+.nav-links{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}
+@media (max-width:1100px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
+<link rel="stylesheet" href="css/bookshelf.css?v=a3612c9711"/>
 </head>
 <body data-page="Guest Bookshelf">
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site"><nav class="site-nav" aria-label="Main">
   <a href="index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P↗C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  <button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>
   <a href="topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="nav-links"><li><a href="episodes.html">Episodes</a></li><li><a href="index.html#about">2027 Season</a></li><li><a href="index.html#resources">Resources</a></li><li><a href="bookshelf.html" aria-current="page">Bookshelf</a></li><li><a href="start-here.html">Students</a></li><li><a href="teach-this.html">Teach This</a></li><li><a href="counselors.html">Counselors</a></li><li><a href="families.html">Families</a></li><li><a href="about.html">About Us</a></li><li><a href="press.html">Press</a></li><li><a href="index.html#contact" class="nav-cta">Contact</a></li></ul>
+  <ul class="nav-links" id="nav-links"><li><a href="episodes.html">Episodes</a></li><li><a href="start-here.html">Students</a></li><li><a href="teach-this.html">Teachers</a></li><li><a href="counselors.html">Counselors</a></li><li><a href="families.html">Families</a></li><li><a href="about.html">About</a></li><li><a href="index.html#contact" class="nav-cta">Contact</a></li></ul>
 </nav></header>
 <main id="main">
 <div class="hero"><div class="wrap">
@@ -267,6 +269,7 @@
 </div></footer>
 <script src="js/site.js?v=48c273f7e8"></script>
 <script src="js/pages.js?v=4a4c1bf6bf"></script>
+<script src="js/light-view.js?v=5f2177f573"></script>
 <script src="js/bookshelf.js?v=1264ccc61d"></script>
 </body>
 </html>

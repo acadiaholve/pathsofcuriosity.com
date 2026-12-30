@@ -49,6 +49,7 @@ arg|Will AI make life more equal?|It could|It might help people with less traini
 fit|People-watching|Fairness|“Why does everyone do that?”
 try|Find a secret rule|Watch a cafeteria for 20 minutes. What rules does everyone follow without saying them? No names, no photos.
 pick|You get in an elevator and face the back wall. What happens?|Someone calls the police=Not yet.|*People get uncomfortable=Yes. You broke a rule nobody ever said out loud.|Nothing=Try it. Watch their faces.
+play|seg|Circles and squares share a town. Each one moves if too few neighbors are like them. What happens?|How many alike neighbors should each one want?
 say|alex-rosenblat|not everything can be measured in a way that gives you the right proportions|who rode along with ride-hail drivers
 near|anthropology|social-work|psychology|ethnic-and-gender-studies
 @social-work
@@ -59,6 +60,7 @@ arg|Should a score help decide about a family?|It can help|In one study, a count
 fit|Helping people|Listening|Standing up for someone
 try|Make a help list|A food bank, a shelter, a free clinic, a crisis line. Check every number. Ask your counselor if they’d like to post it.
 pick|A friend tells you something hard. What helps most?|“At least it’s not worse.”=You mean well. It can feel like you’re not listening.|*“That sounds really hard. I’m here.”=Yes. If they might be in danger, get an adult you trust.|“Here’s what I’d do.”=Later, maybe. Listen first.
+play|talk|A friend sounds off today. Can you find out what’s wrong?|She told you what’s wrong and what would help. That’s the skill: ask, listen, don’t rush to fix it.|“I skipped practice again.”~“What’s been going on?”~1~“My mom lost her job. It’s weird at home.”~“Coach is going to be so mad.”~0~“I know.” She looks away. Then, quietly: “My mom lost her job.”~“I skip stuff all the time.”~0~“Ha. Yeah.” A long pause. “My mom lost her job.”|“So everything’s weird at home.”~“That sounds really hard.”~1~“It is. I think we might have to move.”~“She’ll find another one.”~0~“Maybe.” She shrugs. “We might have to move.”~“My dad lost his job once too.”~0~“Oh. What did he do?” Now you’re talking about him. Later she says: “We might have to move.”|“I don’t even know what to do this week.”~“What would help most right now?”~1~“A ride to practice. And someone to sit with at lunch.”~“You should make a list.”~0~“Yeah. Maybe.”~“Try not to think about it.”~0~“OK.” She picks up her bag.
 near|psychology|human-development-and-family-studies|sociology|public-health
 @human-development-and-family-studies
 b|Listen to a teen who feels down|In a national survey, 12% of US teens said they’d used a chatbot for support. Most had not.
@@ -68,6 +70,7 @@ arg|Do AI friends help or hurt?|Help|They’re always there.|Hurt|Common Sense M
 fit|Families|How people grow up|Listening
 try|Ask someone older|Someone at least 40 years older. What scared parents when they were your age? What turned out to matter?
 pick|A baby drops a spoon. You pick it up. They drop it again. Why?|To annoy you=It feels that way.|*They’re testing it=Yes. Will it fall again? Will you come back? It’s science.|Weak hands=Their grip is great.
+play|sort|Can most two-year-olds do this?|Yes|Not yet|People often expect too much of small kids, or too little.|Say two words together, like “more milk”=1=Most can by two.|Hop on one foot=2=More like five.|Notice when someone is hurt=1=Most pause or look sad by two.|Take turns in a game=2=More like five. Two-year-olds aren’t being rude.|Walk up a few stairs=1=Most can, with or without help.|Draw a person with a body=2=More like four.|Eat with a spoon=1=Most can. Expect a mess.
 near|early-childhood-education|social-work|psychology|elementary-education
 @anthropology
 b|Find ancient drawings in the desert|With AI helping, a team in Peru nearly doubled the number of known Nazca picture drawings.
@@ -77,16 +80,18 @@ arg|Who owns old stories?|Everyone|They’re part of human history.|The people t
 fit|How people live|Old things|Being a guest
 try|One object, three stories|Pick something in your home with a history. Ask three relatives about it, separately. Where do they disagree?|Dig deeper|0
 pick|You dig up an old trash pile. Good news or bad?|Bad, it’s garbage=That’s the best part!|*Great news=Yes. People lie about what they do. Their trash doesn’t.|Put it back=Not before you look.
+play|dig|Someone lived here long ago. Dig six squares of their trash. Who were they?|Every square is a clue, or just dirt.
 say|alex-rosenblat|I’m an ethnographer, which is someone who immerses themselves in different areas to experience them firsthand|who studies technology at work
 near|sociology|history|linguistics|geography-and-mapping
 @international-relations
 p|Keep a crisis from getting worse|Researchers let five AI models run countries in a game. All of them sometimes made things worse.
 b|Choose a target|Weapons that pick their own are already being developed and used, says the Red Cross.
 p|Earn the other side’s trust|Agreements depend on knowing what they need and fear.
-arg|Should weapons that choose their own targets be banned?|Yes|The UN’s leader says so.|Not yet|In November 2026, countries agreed to keep talking for two more years.|There are no binding rules so far.
+arg|Should weapons that choose their own targets be banned?|Yes|The UN’s leader called for it in 2025.|Not yet|In November 2026, countries agreed to keep talking for two more years.|There are no binding rules so far.
 fit|World news|Languages|Making peace
 try|Two sides, one story|Pick news about two countries. Read a source from each. What do both say? What does only one say?
 pick|Two people want the last orange. One wants juice, one wants the peel for a cake. Best deal?|Cut it in half=Both lose half of what they want.|Flip a coin=Someone goes home sad.|*Ask why they want it=Yes. One takes the juice, one takes the peel. Everybody wins.
+play|deal|Two countries share a border. Make a deal both sides will sign.|You want all of it. So do they. Tap a line to change it.
 near|political-science|world-languages|history|economics
 @legal-studies
 b|Look up the law|Special AI tools for lawyers made things up 17% to 33% of the time in one careful test.
@@ -96,6 +101,7 @@ arg|Can AI help people who can’t afford a lawyer?|It might|Some help beats no 
 fit|Arguing (nicely)|Reading closely|What’s fair
 try|Argue both sides|Take a mock case. Argue one side, then switch. Which was harder?|Mock cases|0
 pick|The sign says “No vehicles in the park.” What about a kid’s bike?|It’s a vehicle, so no=Then what about a stroller? A wheelchair?|It’s fine, obviously=Then what about an electric bike?|*What was the rule for?=Now you sound like a lawyer. If it’s about safety, that helps you decide.
+play|judge|The sign says “No vehicles in the park.” You’re the judge.|Rule on each one.|Now write the rule in one sentence that gets all six right. That’s harder than it looks.|A kid’s bike~Then a stroller has wheels too. Is that next?~So speed is fine. Remember that for the next one.|An ambulance~Someone is hurt in there. Did the people who wrote the sign want that?~But the sign doesn’t say “except in an emergency.” You added that.|An electric scooter~It’s slower than some bikes. Were you fair to both?~It has a motor. So does a car.|A wheelchair with a motor~Then some people can’t use the park at all.~So a motor isn’t what makes something a vehicle.|An old army truck, as a war memorial~It can’t move. Is it still a vehicle?~It’s the biggest vehicle on the list. So size isn’t the point either.|A delivery drone~It never touches the ground. Is it “in” the park?~So the sky doesn’t count. Would people in the park agree?
 say|maura-grossman|it became very easy to make fake evidence on a computer, for free, in under five minutes|lawyer and computer science professor
 near|political-science|criminal-justice-and-criminology|philosophy|english-literature-and-writing
 @public-policy-and-administration
@@ -106,6 +112,7 @@ arg|Should a computer help decide who gets benefits?|It’s faster|It can check 
 fit|Fixing your town|Making a plan|Hearing everyone out
 try|Read a budget|Find your town’s online. What costs the most? What would you change, and what would you cut?|The US budget|0
 order|How does an idea become a US law?|Right. Most ideas never make it past step two.|Someone has an idea|It’s written as a bill|Congress votes yes|The president signs|It’s the law
+play|cuts|Your town is $10 million short this year. You have to close the gap.|10|Tap a choice to see who feels it.|Close the library on weekends~2~Students and people without internet at home lose out.|Raise the bus fare~3~People without cars pay the most.|Put off fixing the roads~4~Nobody notices this year. Next year, it costs more.|Raise the property tax~5~Homeowners pay more, and landlords may raise the rent.|Don’t replace firefighters who retire~3~Trucks may take longer to come.|Charge for parking downtown~2~Shop owners worry that people will stay home.
 say|erin-holve|All research and all policy is about paying attention to what’s happening in your own life and to those around you|health researcher
 near|political-science|urban-planning|economics|social-work
 @geography-and-mapping
@@ -135,4 +142,5 @@ arg|AI says it’s a match, but can’t say why. Good enough for court?|If it’
 fit|Mysteries|Lab work|Being very careful
 try|Lift your own prints|Rub your fingertips on pencil lead. Lift each print with clear tape. Compare all ten.
 order|You find a shoe print in the mud. What do you do?|Right. Touch it before the photo and it’s ruined.|Take a photo|Make a cast|Label it|Test it in the lab|Explain it in court
+play|spot|A shoe print was found by a broken window. One line in this report claims more than the print can show. Tap it.|The print is from a shoe about size 9.=0=A clear print can show the size.|The pattern matches a common running shoe.=0=That’s fair. It says “common,” because many people own that shoe.|A cut in the sole matches a cut in the suspect’s shoe.=0=That’s strong evidence. Wear and damage can point to one shoe.|The suspect was at the window that night.=1=Yes. A print can point to a shoe. It can’t say who was wearing it, or when.
 near|chemistry|biology|criminal-justice-and-criminology|medical-laboratory-science

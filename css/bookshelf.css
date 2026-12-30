@@ -150,3 +150,31 @@ main > section.start { padding: 40px 0 44px; border-bottom: 0; }
   .display { grid-template-columns: 1fr 1fr; } .say { padding: 0; } .say::before { display: none; }
   .say *, .open-book *, .start p { color: #000 !important; } .hard { background: none; border: 1px solid #000; }
 }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] .start { background: #e9f2ff; }
+html[data-view="light"] .say::before { background: #fdf5dc; }
+html[data-view="light"] .say a { color: #0a1140; }
+html[data-view="light"] .show [aria-pressed="true"], html[data-view="light"] .all[aria-pressed="true"] { background: #0a1140; color: #fff; border-color: #0a1140; }
+html[data-view="light"] .jump a { color: #0f38a0; }
+html[data-view="light"] .shelves { background: #e9f2ff; }
+html[data-view="light"] .s0, html[data-view="light"] .c1 { background: #d9e6fc; color: #0a1140; }
+html[data-view="light"] .s1, html[data-view="light"] .c0 { background: #fdf0cc; color: #0a1140; }
+html[data-view="light"] .s2 { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .s4 { background: #ece4d6; color: #0a1140; }
+html[data-view="light"] .s5, html[data-view="light"] .c3 { background: #d9eee8; color: #0a1140; }
+html[data-view="light"] .s6, html[data-view="light"] .c4 { background: #e4ddf5; color: #0a1140; }
+html[data-view="light"] .cover.podcast { background: #e4ddf5; color: #0a1140; }
+html[data-view="light"] .cover.podcast i { background: radial-gradient(circle, #0a1140 0 2px, transparent 2.4px) 0 0/11px 11px; }
+html[data-view="light"] .say .kind { color: #0f38a0; }
+html[data-view="light"] .shelves { border-color: #d9ceb8; background: #fffdf9; }
+html[data-view="light"] .guest { background: none; }
+html[data-view="light"] .guest h3 { background: #d9ceb8; border-top-color: #efe6d4; box-shadow: 0 4px 6px rgba(10,17,64,.14); }
+html[data-view="light"] .say::before { background: #efe6d4; border-bottom-color: #d9ceb8; }
+html[data-view="light"] .js .plate[aria-expanded="true"] { background: #0a1140; color: #fff; }
+html[data-view="light"] .thing, html[data-view="light"] .cover { box-shadow: 0 2px 5px rgba(10,17,64,.16), inset 0 0 0 1px rgba(10,17,64,.12); }
+html[data-view="light"] .start { background: #fffdf9; }
+html[data-view="light"] .thing:focus-visible, html[data-view="light"] .plate:focus-visible { outline-color: #0f38a0; }
+
+}
+/* END LIGHT VIEW */

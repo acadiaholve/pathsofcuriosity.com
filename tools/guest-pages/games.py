@@ -4,18 +4,19 @@ The job games themselves are in job_games.py and js/job-games.js. The page only 
 """
 import html, json
 import careers, majors, path_game
+from guest_quotes import said
 from job_games import GAMES
 e = html.escape
 SHORT = {"health": "Health", "law": "Law", "people": "People and money", "science": "Science", "trades": "Hands-on", "arts": "Arts"}
 
 # Teach the feed: made-up posts, three or four for each topic
 FEED = {
-    "Animals": ("#cbf2b6", ["Dog meets snow for the first time", "Octopus opens a jar from inside", "Why cats knock things over", "A crow that remembers faces"]),
-    "Space": ("#e0d4ff", ["What a black hole sounds like", "What astronauts eat", "A storm bigger than Earth", "Footprints still on the Moon"]),
-    "Sports": ("#ffd09c", ["The longest shot of the season", "How goalies guess", "One trick to run faster", "The race that ended in a tie"]),
-    "Food": ("#fff4ae", ["Noodles in four minutes", "The world\u2019s hottest pepper", "Bread, start to finish", "Can you fry ice cream?"]),
-    "Music": ("#ffd0ee", ["One song, ten instruments", "How a beat gets made", "Singer forgets the words", "A guitar made from a shovel"]),
-    "Building": ("#c0e0ff", ["Tiny house, built in a day", "Fixing a 100-year-old clock", "A robot from old toys", "The tallest block tower yet"]),
+    "Animals": ["Dog meets snow for the first time", "Octopus opens a jar from inside", "Why cats knock things over", "A crow that remembers faces"],
+    "Space": ["What a black hole sounds like", "What astronauts eat", "A storm bigger than Earth", "Footprints still on the Moon"],
+    "Sports": ["The longest shot of the season", "How goalies guess", "One trick to run faster", "The race that ended in a tie"],
+    "Food": ["Noodles in four minutes", "The world\u2019s hottest pepper", "Bread, start to finish", "Can you fry ice cream?"],
+    "Music": ["One song, ten instruments", "How a beat gets made", "Singer forgets the words", "A guitar made from a shovel"],
+    "Building": ["Tiny house, built in a day", "Fixing a 100-year-old clock", "A robot from old toys", "The tallest block tower yet"],
 }
 _blob = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
 
@@ -32,7 +33,7 @@ def body(gs):
   <noscript><p class="lede">The games need JavaScript.</p></noscript>
   <div class="btns"><a class="btn" href="#jobs">Try a job</a><a class="btn" href="#feed">Teach the feed</a><a class="btn" href="#paths">Where did they end up?</a><a class="btn" href="#majors">Try a major</a></div>
 </div></div>
-<section class="g-band" id="jobs" aria-labelledby="g-jobs" data-c="health"><div class="wrap">
+<section class="g-band" id="jobs" aria-labelledby="g-jobs"><div class="wrap">
   <h2 id="g-jobs">Try a job</h2>
   <p>{len(deck)} jobs, one small part of each.</p>
   <div class="g-picks" role="group" aria-label="Kind of job" hidden><button class="jg-pick" type="button" data-field="all" aria-pressed="true">Surprise me</button>{fields}</div>
@@ -41,20 +42,21 @@ def body(gs):
     <div class="jg-row jg-next"><button type="button" class="jg-b f" id="jg-deal">Try another job</button><a id="jg-more" href="careers.html"></a></div>
     <script type="application/json" id="job-game-data">{blob}</script></div>
   <p><a href="careers.html">See all {len(deck)} jobs</a></p>
+  {said("daniel-whiteson", "how do you know you don\u2019t want something until you try it?", "[Dr. Daniel Whiteson], physicist")}
 </div></section>
-<section class="g-band" id="feed" aria-labelledby="g-feed" data-c="feed"><div class="wrap">
+<section class="g-band" id="feed" aria-labelledby="g-feed"><div class="wrap">
   <h2 id="g-feed">Teach the feed</h2>
   <p>Pick what you\u2019d tap. Then see if it can guess you. The posts are made up.</p>
   <div class="jg" id="feed-game" role="group" aria-labelledby="g-feed" hidden></div>
-  <script type="application/json" id="feed-data">{_blob({k: dict(color=c, posts=p) for k, (c, p) in FEED.items()})}</script>
+  <script type="application/json" id="feed-data">{_blob({k: p for k, p in FEED.items()})}</script>
 </div></section>
-<section class="g-band" id="paths" aria-labelledby="g-paths" data-c="paths"><div class="wrap">
+<section class="g-band" id="paths" aria-labelledby="g-paths"><div class="wrap">
   <h2 id="g-paths">Where did they end up?</h2>
   <p>Real turns from our guests\u2019 lives. Guess early if you dare.</p>
   <div class="jg" id="path-game" role="group" aria-labelledby="g-paths" hidden></div>
   <script type="application/json" id="path-data">{_blob(path_game.people(gs))}</script>
 </div></section>
-<section class="g-band" id="majors" aria-labelledby="g-majors" data-c="majors"><div class="wrap">
+<section class="g-band" id="majors" aria-labelledby="g-majors"><div class="wrap">
   <h2 id="g-majors">Try a college major</h2>
   <p>Guess who does the job: a person, AI or both. Then play that major\u2019s game.</p>
   <div class="g-go"><a class="g-btn" id="g-major" href="majors.html" data-links="{e(links)}">Surprise me</a><a href="majors.html">See all {n} majors</a></div>

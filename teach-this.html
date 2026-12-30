@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -20,19 +20,21 @@
 <!-- link preview:end -->
 <link rel="icon" href="favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <link rel="stylesheet" href="fonts/fonts.css"/>
-<link rel="stylesheet" href="css/pages.css?v=c80335acdc"/>
+<link rel="stylesheet" href="css/pages.css?v=b8f78da3f8"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
-.nav-links{display:flex;align-items:center;list-style:none;margin:0;padding:0}
-@media (max-width:1240px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
+.nav-links{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}
+@media (max-width:1100px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
 </head>
 <body data-page="Teach This page">
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site"><nav class="site-nav" aria-label="Main">
   <a href="index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P↗C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  <button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>
   <a href="topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="nav-links"><li><a href="episodes.html">Episodes</a></li><li><a href="index.html#about">2027 Season</a></li><li><a href="index.html#resources">Resources</a></li><li><a href="bookshelf.html">Bookshelf</a></li><li><a href="start-here.html">Students</a></li><li><a href="teach-this.html" aria-current="page">Teach This</a></li><li><a href="counselors.html">Counselors</a></li><li><a href="families.html">Families</a></li><li><a href="about.html">About Us</a></li><li><a href="press.html">Press</a></li><li><a href="index.html#contact" class="nav-cta">Contact</a></li></ul>
+  <ul class="nav-links" id="nav-links"><li><a href="episodes.html">Episodes</a></li><li><a href="start-here.html">Students</a></li><li><a href="teach-this.html" aria-current="page">Teachers</a></li><li><a href="counselors.html">Counselors</a></li><li><a href="families.html">Families</a></li><li><a href="about.html">About</a></li><li><a href="index.html#contact" class="nav-cta">Contact</a></li></ul>
 </nav></header>
 <main id="main">
 <div class="hero"><div class="wrap">
@@ -52,14 +54,16 @@
   <dl class="know-list by-time">
     <dt>10 minutes</dt><dd>Play a <a href="clip-guide.html">short clip</a> and ask one question.</dd>
     <dt>20 minutes</dt><dd>Take a <a href="#guides">Spark quiz</a>, then read one Path Finder with a partner.</dd>
-    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, or <a href="#plan">play a full episode</a>.</dd>
+    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, try <a href="who-does-the-job.html">Who does the job?</a> with the majors guide, or <a href="#plan">play a full episode</a>.</dd>
     <dt>Two weeks or more</dt><dd>Assign episodes as homework, talk about them in class, and finish with the <a href="#guides">guide’s</a> reflection.</dd>
   </dl>
   <p class="alt-plan"><strong>The lessons and kits are new.</strong> No class has tried them yet, so the timings are our best guess.</p>
+  <div class="v-say"><blockquote><p>“…it’s important not only to teach people about the newest tools, but to teach people how to constantly learn.”</p></blockquote>
+  <p><a href="guests/natalie-pageler.html">Dr. Natalie Pageler</a>, children’s doctor. <a class="hear" href="guests/natalie-pageler.html">Hear the episode<span class="sr-only"> with Dr. Natalie Pageler</span> (31 minutes)</a></p></div>
 </div></section>
 <section aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
-  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class with cards, roles and a decision to argue about. <strong>Path Finders</strong> are 4 × 6 cards that show each guest’s path from college to today. <strong>Spark quizzes</strong> help students pick a guest, and <strong>lessons</strong> are full class plans for one interview.</p>
+  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class. <strong>Path Finders</strong> are cards that show each guest’s path from college to today. <strong>Spark quizzes</strong> help students pick a guest.</p>
   <ul class="kits"><li class="kit">
       <span class="q-tile" aria-hidden="true"><svg class="q-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></span>
       <div class="kit-text"><h3>Mind, Body &amp; Living Systems</h3><p class="kit-fits">Biology, health, computer science</p>
@@ -167,5 +171,6 @@
 </div></footer>
 <script src="js/site.js?v=48c273f7e8"></script>
 <script src="js/pages.js?v=4a4c1bf6bf"></script>
+<script src="js/light-view.js?v=5f2177f573"></script>
 </body>
 </html>

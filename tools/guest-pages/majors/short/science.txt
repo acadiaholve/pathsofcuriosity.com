@@ -6,6 +6,7 @@ arg|Does AI understand proteins?|It’s amazing|An AI called AlphaFold changed h
 fit|Being outside|Asking why|Trying again when it fails
 try|One square of ground|Mark off a patch the size of a pizza box. List everything alive in it for 15 minutes. Come back in a week.|Read about ecology|0
 order|Who eats whom? Start with the plant and tap your way up.|Right. That’s a food chain. Take out the frogs and see what happens to the snakes.|Grass|Grasshopper|Frog|Snake|Hawk
+play|sort|In this field, grasshoppers eat grass, frogs eat grasshoppers, snakes eat frogs and hawks eat snakes. All the frogs die. What happens next?|More|Fewer|Take out one animal and the whole field changes. Real food webs have many more links, so they’re harder to predict.|Grasshoppers=1=Nothing is eating them now.|Grass=2=More grasshoppers are eating it.|Snakes=2=They lost their food.|Hawks=2=Fewer snakes means less food for them, too.
 near|microbiology|environmental-science-and-studies|neuroscience|bioinformatics
 @environmental-science-and-studies
 b|Warn a town about a flood|AI can predict floods on rivers with no measuring stations. It feeds a free warning system.
@@ -15,6 +16,7 @@ arg|Does AI help or hurt the planet?|Help|It finds floods and leaks.|Hurt|One es
 fit|Being outdoors|Chemistry|Fixing what’s broken
 try|Search your town|Pick one site near you. What is it allowed to release? Who checks?|Envirofacts|0
 num|An AI flood warning system went worldwide. How many countries did it cover when the study came out?|80|5|200||More than 80.
+play|tub|The air is like a bathtub. We pour in CO2, and oceans and plants drain about half of it. How big a cut stops it from rising?
 near|biology|geology-and-earth-science|urban-planning|environmental-engineering
 @biochemistry-and-molecular-biology
 b|Hunt for a germ-killing protein|Machine learning listed nearly a million that might work. Scientists made 100, and 79 were active in the lab.
@@ -24,6 +26,7 @@ arg|Can AI predict how proteins move?|Getting closer|Predicting shapes helped wi
 fit|Chemistry|Tiny things|Neat notebooks
 try|Look up insulin|The colors show how sure the AI is about each part. Where is it unsure?|AlphaFold database|0
 pick|Why does an egg turn white when you cook it?|It dries out=A little. Something bigger happens.|*Its proteins change shape=Yes. Heat unfolds them and they tangle together.|It freezes=Wrong direction!
+play|fold|Fold this protein. Tap a bead to bend the chain so the filled, sticky beads touch.|A protein only works when it folds into the right shape. Water pushes the sticky beads together.
 near|chemistry|microbiology|pharmaceutical-sciences|bioinformatics
 @neuroscience
 b|Help a man with paralysis speak|A brain implant turned his tries at speech into about 56 words a minute. He said 92% of the sentences came out mostly right.
@@ -42,6 +45,7 @@ arg|Should your vet use AI?|It can help|It was good at spotting normal X-rays.|N
 fit|Animals, even the smelly ones|Biology|Noticing small things
 try|Watch one animal|Twenty minutes. Every 30 seconds, write down what it’s doing. What did you miss in between?
 pick|Your cat hides and stops eating. What is it telling you?|It’s being rude=Cats are polite in their own way. Try again.|*It may be sick=Yes. Many animals hide when they feel bad. Call the vet.|It wants a toy=Probably not.
+play|sort|Is this dog relaxed or worried?|Relaxed|Worried|A dog that wags isn’t always happy. Vets watch the whole body.|Yawns, but isn’t tired=2=Yawning can be a sign of stress.|Big, loose, circling tail=1=A circling tail is a happy one.|Tail high and stiff, wagging fast=2=That’s a dog on alert.|Licks its lips, no food around=2=Often a sign of nerves.|Soft eyes, leaning on you=1=That’s trust.|You can see the whites of its eyes=2=Give this dog some room.
 near|biology|agribusiness|forestry-wildlife-and-natural-resources|marine-biology
 @forestry-wildlife-and-natural-resources
 b|Name the animal in the photo|One system, tested on 120,000 pictures of 24 kinds of mammals, scored 96%.
@@ -61,6 +65,7 @@ arg|Will small farms win or lose?|Win|New tools could help anyone.|Lose|New mach
 fit|Running things|Food and land|Making a deal
 try|Chart a crop|Pick one from your state and chart its price over ten years. What caused the biggest jump?|Quick Stats|0
 pick|Corn prices just doubled. Who’s unhappy?|Corn farmers=They’re doing fine today.|*Cattle ranchers=Yes. Cows eat corn, so feeding them just got expensive.|Nobody=Somebody always pays.
+play|grain|You have 4 loads of corn and 6 months to sell them. When do you sell?|Corn is $4.00 a bushel today. Nobody knows what it will do next.
 say|jathan-sadowski|They’re computers on wheels.|who studies technology and power, on modern tractors
 near|business-administration|plant-and-soil-sciences|supply-chain-and-logistics|economics
 @geology-and-earth-science
@@ -71,6 +76,7 @@ arg|Can AI predict the next big earthquake?|It can find quakes|Even tiny ones, a
 fit|Rocks|Being outdoors|Thinking in 3D
 try|Three days of quakes|Mark every one on your own sketch of the world. What pattern do you see?|Live quake map|0
 order|Which came first? Tap from oldest to newest.|Right. People showed up very, very late.|First life|First dinosaurs|Dinosaurs die out|First people|The last ice age ends
+play|sort|A cliff has a layer full of seashells. Is each thing older or younger than that layer?|Older|Younger|You just dated a cliff with no lab. Geologists do this first, then measure the ages.|A layer of sand below it=1=Lower layers were laid down first.|A crack that cuts through it=2=The layer had to be there before it could crack.|Pebbles stuck inside it=1=The pebbles were rocks before the layer formed around them.|A layer of ash on top of it=2=It landed there later.|A bend in all the layers=2=They were laid down flat, and bent later.
 near|environmental-science-and-studies|geography-and-mapping|civil-engineering|physics
 @microbiology
 b|Search for a new antibiotic|A team used machine learning to list 863,498 possible germ fighters. Of 100 they made, 63 worked in the lab.
@@ -89,6 +95,7 @@ arg|Will farmers use it?|If it works|Accuracy matters.|If they trust it|Studies 
 fit|Growing things|Dirt|Fair tests
 try|Bean race|Plant five beans in soil from outside and five in potting mix. Measure them for two weeks.|Look up your soil|0
 order|Put a plant’s life in order.|Right. And inside the fruit? More seeds.|Seed|Roots|Leaves|Flower|Fruit
+play|pots|Does this soil need plant food? Set up two pots that would prove it.|Tap what each pot gets.
 near|agribusiness|biology|food-science|environmental-science-and-studies
 @marine-biology
 b|Hear a whale|AI can pick out the calls of rare right whales and help work out where they are.
@@ -108,6 +115,7 @@ arg|An AI invents a new flavor. Would you eat it?|Yes!|It might suggest somethin
 fit|Cooking|Chemistry|Snacks
 try|Blind taste test|Get two versions of one food. Ask five people which is which. Ask about allergies first.|Check the numbers|0
 pick|Why does bread rise?|The oven blows it up=The heat finishes the job. Something starts it.|*Yeast makes gas=Yes. Tiny living things breathe bubbles into the dough.|The flour melts=Flour doesn’t melt.
+play|bread|How warm should the water be to make bread rise?|You have one hour. Pick a temperature.
 near|nutrition-and-dietetics|chemistry|microbiology|hospitality-and-tourism
 @atmospheric-science-and-meteorology
 b|Forecast tomorrow|In one comparison, an AI model called GraphCast beat two leading physics models on many measures.

@@ -5,7 +5,7 @@ Each major starts with @its-name. Then, one per line:
   arg|           question|side one|why|side two|why|last word
   fit|           three things a student might like
   try|           title|what to do|link words|which link in "Try this for free" in majors/*.md (from 0)
-  pick|, order|, num| or the name of a game in js/majors.js, then its question and answers
+  pick|, order|, num| or the name of a game in js/majors.js or js/majors-lab.js, then its question and answers
   play|          a hands-on game that replaces the pick question on the website. Paper keeps the question
   say|           guest page name|quote, word for word|who they are
   near|          four majors to try next
@@ -209,6 +209,25 @@ def load(majors):
     if bad: sys.exit("majors: " + "\n        ".join(bad))
     return M
 # Sources for facts in the hands-on games
-EXTRA = {"bioinformatics": [["Letters in human DNA: about 3 billion pairs", "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"]],
-         "psychology": [["Remembering a word that was never on the list", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2789473"]]}
+EXTRA = {"history": [["When gas was first used, and what people called the war", "https://en.wikipedia.org/wiki/World_War_I"]],
+         "geology-and-earth-science": [["Lower layers, cracks and pebbles: which is older", "https://geo.libretexts.org/Courses/Chabot_College/Introduction_to_Physical_Geology_(Shulman)/19:_Geologic_Time/19.01:_Relative_Dating"]],
+         "forensic-science": [["What a shoe print can show", "https://www.ojp.gov/pdffiles1/nij/grants/233981.pdf"]],
+         "astronomy-and-astrophysics": [["Finding planets by the dip in a star\u2019s light", "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets"]],
+         "bioinformatics": [["Letters in human DNA: about 3 billion pairs", "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"]],
+         "psychology": [["Remembering a word that was never on the list", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2789473"]],
+         "environmental-engineering": [["Boiling and UV light: what they do and don’t fix", "https://www.cdc.gov/water-emergency/about/index.html"]],
+         "human-development-and-family-studies": [["What most two-year-olds can do", "https://www.cdc.gov/act-early/milestones/2-years.html"], ["What most four-year-olds can do", "https://www.cdc.gov/act-early/milestones/4-years.html"], ["What most five-year-olds can do", "https://www.cdc.gov/act-early/milestones/5-years.html"]],
+         "human-resources": [["What you can and can’t ask in an interview", "https://www.hmc.edu/wp-content/uploads/sites/23/2014/04/EEOC-Guide-to-Pre-Employment-Inquiries.pdf"]],
+         "urban-planning": [["How many people a lane can move", "https://nacto.org/publication/transit-street-design-guide/introduction/why/designing-move-people/"]],
+         "secondary-education": [["How long teachers wait after a question", "https://www.kent.edu/ctl/wait-time-making-space-authentic-learning"]],
+         "early-childhood-education": [["Why the longer row looks like more", "https://www.simplypsychology.org/conservation.html"], ["What three-year-olds think a friend knows", "https://www.earlyyears.tv/theory-of-mind/"]],
+         "special-education": [["Changing how or what a student learns", "https://www.understood.org/articles/common-classroom-accommodations-and-modifications"]],
+         "ethnic-and-gender-studies": [["Twenty people who made Apollo happen", "https://www.smithsonianmag.com/air-space-magazine/twenty-people-who-made-apollo-happen-180972374/"], ["The women of Apollo", "https://www.smithsonianmag.com/blogs/american-womens-history-initiative/2019/07/11/women-apollo/"], ["The memory weavers", "https://www.sciencenews.org/article/core-memory-weavers-navajo-apollo-raytheon-computer-nasa"]],
+         "religious-studies": [["The Golden Rule in many traditions", "https://en.wikipedia.org/wiki/Golden_Rule"]],
+         "world-languages": [["Sayings that don’t translate word for word", "https://blog.ted.com/40-idioms-that-cant-be-translated-literally/"]],
+         "materials-science-and-engineering": [["How much carbon is in steel", "https://en.wikipedia.org/wiki/Carbon_steel"]],
+         "environmental-science-and-studies": [["Global Carbon Budget 2025", "https://essd.copernicus.org/articles/18/3211/2026/essd-18-3211-2026.html"]],
+         "food-science": [["Yeast and temperature", "https://annex.exploratorium.edu/cooking/bread/yeast_temp.html"]],
+         "animal-and-veterinary-science": [["Reading a dog’s body language", "https://vetmed.tamu.edu/news/pet-talk/understanding-canine-body-language/"]],
+         "nutrition-and-dietetics": [["Whole grain labels can mislead", "https://www.health.harvard.edu/blog/whole-grain-or-no-grain-food-labels-can-be-misleading-2020093021025"]]}
 OK = {"architecture-and-landscape-architecture": {"1850"}}  # part of a made-up task, not a fact

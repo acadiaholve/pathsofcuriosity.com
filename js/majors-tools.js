@@ -12,7 +12,9 @@ const money=n=>n?'$'+n.toLocaleString('en-US'):'No yearly figure';
 const near=(a,b)=>{if(Math.abs(a.length-b.length)>1||a[0]!==b[0])return false;let i=0,j=0,d=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++d>1)return false;if(a[i]===b[j+1]&&a[i+1]===b[j]){i+=2;j+=2}else if(a.length>b.length)i++;else if(a.length<b.length)j++;else{i++;j++}}return d+(a.length-i)+(b.length-j)<2};
 const find=(L,text,loose)=>{const q=norm(text).split(' ').filter(w=>w.length>1&&!['the','and','of','in','to','for','major','majors','degree','want','be','become','like','study'].includes(w));if(!q.length)return [];const s=q.join(' ');
  const hit=t=>{const n=norm(t),w=n.split(' ');return n===s?3:(' '+n+' ').includes(' '+s+' ')?2.4:(' '+n).includes(' '+s)?1.3:q.every(x=>w.some(y=>y.startsWith(x)||(loose&&x.length>3&&near(x,y))))?1:0};
- return L.map(m=>{let best=[hit(m.name)*30,''];const go=(l,k,why)=>l.forEach(t=>{const h=hit(t);if(h&&h*k>best[0])best=[h*k,why(t)]});if(best[0])best[0]+=20;go(m.words,25,t=>t);go(m.jobs.map(j=>j.name),18,t=>'Job: '+t);go(m.like,9,t=>'If you like: '+t);return{m,score:best[0],why:best[1]}}).filter(x=>x.score).sort((a,b)=>b.score-a.score).slice(0,8)};
+ const all=L.map(m=>{let best=[hit(m.name)*30,''];const go=(l,k,why)=>l.forEach(t=>{const h=hit(t);if(h&&h*k>best[0])best=[h*k,why(t)]});if(best[0])best[0]+=20;go(m.words,25,t=>t);go(m.jobs.map(j=>j.name),18,t=>'Job: '+t);go(m.like,9,t=>'If you like: '+t);return{m,score:best[0],why:best[1]}}).filter(x=>x.score).sort((a,b)=>b.score-a.score);
+ // two letters, like AI or IT: if they are a name of their own, skip words that only start with them
+ return (s.length<3&&all.length&&all[0].score>=60?all.filter(x=>x.score>=60):all).slice(0,8)};
 const box=$('#ms');
 if(box){const r=$('#mr'),st=$('#mst');let n=0;$('.find').hidden=false;
  const go=async()=>{const t=box.value,k=++n;if(norm(t).length<2){r.innerHTML='';st.textContent='';return}let L;try{L=await load()}catch(e){st.textContent='The search didn’t load. The full list is below.';return}if(k!==n)return;let f=find(L,t),guess=false;if(!f.length){f=find(L,t,true);guess=true}

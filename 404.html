@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -7,6 +7,7 @@
 <meta name="robots" content="noindex"/>
 <link rel="icon" href="/favicon.png" type="image/png"/>
 <link rel="stylesheet" href="/fonts/fonts.css"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <style>
   body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, #07090f 0%, #081e6a 60%, #255ff1 100%); color: #fff; font-family: 'DM Sans', Arial, sans-serif; padding: 24px; box-sizing: border-box; }
   main { max-width: 560px; text-align: center; }
@@ -15,9 +16,21 @@
   ul { list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
   a { display: inline-block; color: #fff; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.35); border-radius: 999px; padding: 10px 20px; text-decoration: none; font-weight: 600; }
   a:hover, a:focus-visible { background: rgba(255,255,255,0.22); outline: 2px solid #fff; outline-offset: 2px; }
+  .view-btn { display: none; position: absolute; top: 14px; right: 16px; flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #8fb0ff; background: none; color: #fff; font: 600 14px/1 'DM Sans', Arial, sans-serif; white-space: nowrap; cursor: pointer; } html[data-js] .view-btn { display: inline-flex; align-items: center; } .view-btn:hover { background: rgba(143,176,255,0.2); } .view-btn .to-dark, html[data-view="light"] .view-btn .to-light { display: none; } html[data-view="light"] .view-btn .to-dark { display: inline; } html[data-view="light"] .view-btn { color: #0a1140; border-color: #0f38a0; }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] body { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] p { color: #2c345a; }
+html[data-view="light"] a { color: #0a1140; background: rgba(10,17,64,0.06); border-color: #d5d2c8; }
+html[data-view="light"] a:hover, html[data-view="light"] a:focus-visible { background: rgba(10,17,64,0.06); outline-color: #0a1140; }
+html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
+
+}
+/* END LIGHT VIEW */
 </style>
 </head>
 <body>
+<button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>
 <main>
   <h1>We couldn’t find that page</h1>
   <p>The link may be old, or the page may have moved. Everything on the site is free, so try one of these.</p>
@@ -28,5 +41,6 @@
     <li><a href="/#contact">Contact</a></li>
   </ul>
 </main>
+<script src="/js/light-view.js"></script>
 </body>
 </html>

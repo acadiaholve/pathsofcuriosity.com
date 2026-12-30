@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,13 +12,14 @@
 <meta property="og:title" content="Data, Behavior &amp; Human Systems: Career Landscape Map"/>
 <meta property="og:description" content="A free map of careers in Data, Behavior &amp; Human Systems: the paths in this field, how AI is changing them, and where our guests sit."/>
 <meta property="og:url" content="https://pathsofcuriosity.com/Q3%20Resources/Q3_Career_Landscape_Map.html"/>
-<meta property="og:image" content="https://pathsofcuriosity.com/img/share/map-q3.jpg?v=a158f2aa36"/>
+<meta property="og:image" content="https://pathsofcuriosity.com/img/share/map-q3.jpg?v=f22225be23"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="Career Landscape Map. Data, Behavior &amp; Human Systems"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <!-- link preview:end -->
 <link rel="stylesheet" href="../fonts/fonts.css"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <style>
   :root {
     --teal: #255ff1;
@@ -615,10 +616,49 @@
   .quarter-label a:hover, .footer .site a:hover { text-decoration: underline; }
   @media (max-width: 700px) { .site-bar .home { flex-basis: 100%; } }
   @media print { .site-bar { display: none !important; } }
+ .view-btn { display: none; order: 2; margin-left: 0; flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #8fb0ff; background: none; color: #fff; font: 600 14px/1 'DM Sans', Arial, sans-serif; white-space: nowrap; cursor: pointer; } html[data-js] .view-btn { display: inline-flex; align-items: center; } .view-btn:hover { background: rgba(143,176,255,0.2); } .view-btn .to-dark, html[data-view="light"] .view-btn .to-light { display: none; } html[data-view="light"] .view-btn .to-dark { display: inline; } html[data-view="light"] .view-btn { color: #0a1140; border-color: #0f38a0; } @media print { .view-btn { display: none !important; } }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] { --white: #0a1140; --gray: #4a5578; --gold: #0f38a0; --teal-light: #0f38a0; --teal-pale: #fffdf9; --teal-mid: #c9d8fb; --gray-light: #f7f4ed; --gold-light: #fdf5dc; color-scheme: light; }
+html[data-view="light"] { --guest-bg: #fffdf9; }
+html[data-view="light"] body { background: #f7f4ed; }
+html[data-view="light"] .page { background: #fffdf9; }
+html[data-view="light"] .podcast-badge { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .guest-pill { background: #fffdf9; }
+html[data-view="light"] .guest-dot { background: #fdf5dc; }
+html[data-view="light"] .cluster-header { background: #e9f2ff; }
+html[data-view="light"] .cluster-number { background: #fffdf9; color: #0a1140; }
+html[data-view="light"] .cluster-title { color: #0a1140; }
+html[data-view="light"] .cluster-subtitle { color: #2c345a; }
+html[data-view="light"] .cluster-body { background: #fffdf9; }
+html[data-view="light"] a.guest-tag:hover { box-shadow: 0 0 0 2px #0a1140; }
+html[data-view="light"] .guest-tag { background: #fdf5dc; }
+html[data-view="light"] .role-desc { color: #4a5578; }
+html[data-view="light"] .role-tag.skills { color: #0f38a0; background: #fffdf9; }
+html[data-view="light"] .role-tag.spark { color: #0b6557; background: #e5f5f1; }
+html[data-view="light"] .cluster-full .cluster-header { background: #fffdf9; }
+html[data-view="light"] .cluster-full .cluster-body { background: #fffdf9; }
+html[data-view="light"] .path-card { background: #fffdf9; }
+html[data-view="light"] .path-card p { color: #4a5578; }
+html[data-view="light"] .print-notice-text { color: #0f38a0; }
+html[data-view="light"] .print-notice-text strong { color: #0f38a0; }
+html[data-view="light"] .print-btn { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .print-btn:hover { background: #e9f2ff; }
+html[data-view="light"] :focus-visible { outline-color: #d5d2c8 !important; }
+html[data-view="light"] .option:focus-within { outline-color: #d5d2c8; }
+html[data-view="light"] .cluster-subtitle, html[data-view="light"] .spark-subtitle { color: #2c345a !important; }
+html[data-view="light"] .site-bar { background: #fffdf9; }
+html[data-view="light"] .site-bar a { color: #0a1140; }
+html[data-view="light"] .site-bar .home span { color: #0f38a0; }
+html[data-view="light"] .site-bar a:focus-visible, html[data-view="light"] .next-links a:focus-visible, html[data-view="light"] .copy-btn:focus-visible, html[data-view="light"] .quarter-label a:focus-visible { outline-color: #d5d2c8; }
+html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
+html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"] { color: #4a5578 !important; }
+}
+/* END LIGHT VIEW */
 </style>
 </head>
 <body>
-<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q3.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a></nav>
+<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q3.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a><button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button></nav>
 <main class="page">
 
   <!-- PRINT NOTICE -->
@@ -925,5 +965,6 @@
   </div>
 
 </main>
+<script src="../js/light-view.js"></script>
 </body>
 </html>

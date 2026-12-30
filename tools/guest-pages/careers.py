@@ -13,6 +13,7 @@ Pay, schooling and outlook are in career_facts.json: run fetch_career_facts.py o
 """
 import html, json, pathlib, re, sys
 import connect
+from guest_quotes import said
 from job_games import GAMES
 HERE = pathlib.Path(__file__).resolve().parent
 e = html.escape
@@ -452,7 +453,7 @@ job("writer", "Writer or author", "arts", "27-3043.00", "college",
 
 # Extra words the search box should find, for topics that aren't in a job's own text
 TAGS = {
-    "astronomer": "space stars", "physicist": "space quantum particles math", "veterinarian": "pets animals", "musician": "music band singing", "cartoonist": "art drawing comics",
+    "astronomer": "space stars", "physicist": "space quantum particles math", "veterinarian": "vet pets animals", "musician": "music band singing", "cartoonist": "art drawing comics",
     "podcast-producer": "audio radio sound", "chef": "food cooking restaurant", "farmer": "food animals outdoors", "farm-equipment-mechanic": "cars engines repair tractor", "rideshare-driver": "uber lyft car",
     "electrician": "construction building trade apprentice", "plumber": "construction building trade apprentice", "machinist": "metal manufacturing trade apprentice", "software-developer": "coding programming games apps",
     "computer-scientist": "coding programming ai machine learning", "information-security-analyst": "cybersecurity hacking privacy", "financial-analyst": "money investing stocks banking", "bank-loan-officer": "money banking",
@@ -652,7 +653,7 @@ def library_body(gs):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For students, families and counselors</p>
   <h1>Career library</h1>
-  <p class="lede">{len(CAREERS)} jobs our guests have done or talked about. Each page has a small game to try and tells you what the work is like, what it pays, how people get in and what AI is changing. You can start {n} of them without a four-year degree.</p>
+  <p class="lede">{len(CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, how people get in and what AI is changing. You can start {n} without a four-year degree.</p>
   <div class="btns"><a class="btn" href="career-quiz.html">Not sure? Take the career quiz</a><a class="btn" href="majors.html">Thinking about college majors?</a></div>
 </div></div>
 <div class="wrap job-lib">
@@ -662,6 +663,7 @@ def library_body(gs):
     <div class="job-filters" role="group" aria-label="How much school">{btn}</div>
     <p class="fine" id="job-status" role="status"></p>
   </div>
+  {said("clarence-okoh", "a lot of the jobs I\u2019ve done didn\u2019t actually exist when I was a kid.", "[Clarence Okoh], civil rights lawyer")}
   {groups}
   <p class="note" id="pay-note" tabindex="-1"><span aria-hidden="true">* </span>Pay is the {year} U.S. midpoint, and pay, schooling and outlook come from the Department of Labor (<a href="https://www.mynextmove.org/">My Next Move</a> and <a href="https://www.onetonline.org/">O*NET OnLine</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, wording shortened). Pay where you live may differ, so check your own state. \u201cNo four-year degree needed\u201d jobs may still take training, a license or a two-year degree. Quotes are from our interviews. <a href="index.html?page=careers.html#mistake">Spot a mistake? Tell us.</a></p>
 </div>

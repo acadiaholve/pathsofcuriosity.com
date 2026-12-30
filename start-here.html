@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -20,19 +20,21 @@
 <!-- link preview:end -->
 <link rel="icon" href="favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <link rel="stylesheet" href="fonts/fonts.css"/>
-<link rel="stylesheet" href="css/pages.css?v=c80335acdc"/>
+<link rel="stylesheet" href="css/pages.css?v=b8f78da3f8"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
-.nav-links{display:flex;align-items:center;list-style:none;margin:0;padding:0}
-@media (max-width:1240px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
+.nav-links{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}
+@media (max-width:1100px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
 </head>
 <body data-page="Start here">
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site"><nav class="site-nav" aria-label="Main">
   <a href="index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P↗C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  <button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>
   <a href="topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="nav-links"><li><a href="episodes.html">Episodes</a></li><li><a href="index.html#about">2027 Season</a></li><li><a href="index.html#resources">Resources</a></li><li><a href="bookshelf.html">Bookshelf</a></li><li><a href="start-here.html" aria-current="page">Students</a></li><li><a href="teach-this.html">Teach This</a></li><li><a href="counselors.html">Counselors</a></li><li><a href="families.html">Families</a></li><li><a href="about.html">About Us</a></li><li><a href="press.html">Press</a></li><li><a href="index.html#contact" class="nav-cta">Contact</a></li></ul>
+  <ul class="nav-links" id="nav-links"><li><a href="episodes.html">Episodes</a></li><li><a href="start-here.html" aria-current="page">Students</a></li><li><a href="teach-this.html">Teachers</a></li><li><a href="counselors.html">Counselors</a></li><li><a href="families.html">Families</a></li><li><a href="about.html">About</a></li><li><a href="index.html#contact" class="nav-cta">Contact</a></li></ul>
 </nav></header>
 <main id="main">
 <div class="hero"><div class="wrap">
@@ -45,13 +47,14 @@
   <ol class="student-steps"><li><h3>Find your spark</h3><p><a href="career-quiz.html">Take the career quiz</a>. Your result names a guest to hear first and jobs to look up.</p></li><li><h3>Hear from someone who does it</h3><p><a href="year-1.html#guests">Pick a guest</a> and play their episode.</p></li><li><h3>See how they got there</h3><p>On the same page, read the guest’s Path Finder: the turns from college to today, detours included.</p></li><li><h3>Keep going</h3><p>Look up a job in the <a href="careers.html">career library</a>, <a href="games.html">play a game</a>, or pick a book from the <a href="bookshelf.html">Guest Bookshelf</a>.</p></li></ol>
   <p class="alt-plan"><strong>Not sure where to start?</strong> Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
   <p class="alt-plan"><strong>Finished listening?</strong> Use the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to note what surprised you and your next step. It’s yours. Nothing you write is sent to us.</p>
+  <p class="alt-plan"><strong>Like someone’s job?</strong> <a href="email-someone.html">Write them a short email</a>. We’ll help you with the words.</p>
   <p class="alt-plan"><strong>Want to share it?</strong> <a href="teach-this.html#lead">Lead a session</a> for a club or study group. It takes 40 minutes.</p>
 </div></section>
 <section class="band alt" aria-labelledby="quiz"><div class="wrap">
-  <h2 id="quiz">Take a quiz</h2>
-  <p>Not sure what you like yet? Start with the career quiz.</p>
-  <div class="btns"><a class="btn solid" href="career-quiz.html">Take the career quiz</a></div>
-  <p class="alt-plan">Already have a favorite topic? Take its five-minute quiz.</p>
+  <h2 id="quiz">Still deciding?</h2>
+  <div class="v-say"><blockquote><p>“When I was at Brown University, I had no idea what I wanted to be when I grew up.”</p></blockquote>
+  <p><a href="guests/maura-grossman.html">Dr. Maura Grossman</a>, who became a psychologist, then a lawyer, then a computer science professor. <a class="hear" href="guests/maura-grossman.html">Hear the episode<span class="sr-only"> with Dr. Maura Grossman</span> (35 minutes)</a></p></div>
+  <p class="alt-plan">The <a href="career-quiz.html">career quiz</a> covers everything. If you have a favorite topic, take its five-minute quiz.</p>
   <ul class="picks"><li><a class="pick" href="Q1%20Resources/whats_your_spark_quiz.html" data-track="Whats Your Spark|view"><span class="q-tile" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3c0 5 8 4.5 8 9s-8 4-8 9" stroke="#e8b84b"/><path d="M16 3c0 5-8 4.5-8 9s8 4 8 9" stroke="#5b87f5"/><path d="M9.2 5h5.6M10 10.2h4M10 13.8h4M9.2 19h5.6" stroke="#5b87f5" stroke-width="1.3" opacity=".85"/></svg></span><span>Mind, Body &amp; Living Systems</span></a></li><li><a class="pick" href="Q2%20Resources/Q2_Whats_Your_Spark_Quiz.html" data-track="Q2 Whats Your Spark|view"><span class="q-tile" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5V20M8.5 20h7" stroke="#5b87f5"/><path d="M4.5 7.5h15" stroke="#e8b84b"/><circle cx="12" cy="4" r="1.1" fill="#e8b84b" stroke="none"/><path d="M4.5 7.5 2.3 13.5M4.5 7.5l2.2 6M17.3 13.5l2.2-6 2.2 6" stroke="#5b87f5" stroke-width="1.3"/><path d="M2 13.5c.6 2.4 4.4 2.4 5 0ZM17 13.5c.6 2.4 4.4 2.4 5 0Z" stroke="#e8b84b" fill="#e8b84b" fill-opacity=".25"/></svg></span><span>Power, Law &amp; Civic Life</span></a></li><li><a class="pick" href="Q3%20Resources/Q3_Whats_Your_Spark_Quiz.html" data-track="Q3 Whats Your Spark|view"><span class="q-tile" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3.5V20h16.5" stroke="#5b87f5"/><circle cx="7.5" cy="16.5" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="9.8" cy="13.8" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="12" cy="15" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="14.3" cy="11" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="16.6" cy="9.2" r="1.35" fill="#e8b84b" stroke="none"/><circle cx="18.8" cy="6" r="1.35" fill="#e8b84b" stroke="none"/></svg></span><span>Data, Behavior &amp; Human Systems</span></a></li><li><a class="pick" href="Q4%20Resources/Q4_Whats_Your_Spark_Quiz.html" data-track="Q4 Whats Your Spark|view"><span class="q-tile" aria-hidden="true"><svg class="q-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.7" stroke="#5b87f5" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="2" fill="#e8b84b" stroke="none"/></svg></span><span>Science &amp; Discovery</span></a></li></ul>
 </div></section>
 <section aria-labelledby="questions"><div class="wrap">
@@ -79,5 +82,6 @@
 </div></footer>
 <script src="js/site.js?v=48c273f7e8"></script>
 <script src="js/pages.js?v=4a4c1bf6bf"></script>
+<script src="js/light-view.js?v=5f2177f573"></script>
 </body>
 </html>
