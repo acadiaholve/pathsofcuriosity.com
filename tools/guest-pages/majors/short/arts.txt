@@ -61,7 +61,7 @@ near|english-literature-and-writing|communication-and-media-studies|political-sc
 b|Make a quick picture for someone online|On one freelance site, jobs for images fell 17% after AI tools came out.
 b|Guess which design will work|Designers at one ad company had to learn when to trust the AI’s guess.
 p|Work out what the client means|People often can’t say what they want until you show them.
-arg|How much will the job shrink?|A little|The government expects a small drop by 2035.|Could go either way|There will still be thousands of openings each year.|AI could change that.
+arg|What’s ahead for designers?|Plenty of openings|The government expects thousands each year through 2035.|A bit fewer jobs|It also expects a small drop overall.|AI could change that in either direction.
 fit|Color|Lettering|Making it clear
 try|Fix a bad sign|Redesign one at your school. Can a stranger get it in three seconds?|Play a type game|0
 contrast|Make the sign readable. Drag the letters from light to dark.
@@ -80,7 +80,7 @@ near|architecture-and-landscape-architecture|studio-art|graphic-design|fashion-d
 a|Make a short scene from a sentence|AI video can. In tests, it had trouble with how real things move.
 p|Make you love a lamp|A pause or a blink tells you what a character is thinking.
 b|Copy an artist’s style|People learn by copying. AI can do it too, even if the artist never agreed.
-arg|Will there be fewer beginner jobs?|Animators worry|Their union set up a group to push for protection.|No numbers yet|Nobody has solid ones.|Would you miss the human touch?
+arg|What will first jobs look like?|Animators want a say|Their union set up a group to push for protection.|No numbers yet|Nobody has solid ones.|Would you miss the human touch?
 fit|Drawing|Cartoons (still)|Doing it frame by frame
 try|Sticky-note movie|Draw a bouncing ball on the corners of a pad and flip it. Make one ball heavy and one light.|Try it on screen|0
 flip|Press play and drag the speed. How few drawings a second can you get away with?

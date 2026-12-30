@@ -403,7 +403,7 @@ You learn to [plan, run and pay for building projects](https://nces.ed.gov/ipeds
 
 ### Try this for free
 
-Plan a real small project, such as building a shelf or cleaning a garage. List every step, who does it, how long it takes and what must come first. Then do it and compare. Where was your plan wrong?
+Plan a real small project, such as building a shelf or cleaning a garage. List every step, who does it, how long it takes and what must come first. Then do it and compare. What would you plan differently?
 
 ### Careers it can lead to
 
@@ -482,7 +482,7 @@ You learn to [design buildings and the spaces around them](https://nces.ed.gov/i
 ### Where experts disagree, or nobody knows yet
 
 - **Will AI save time or just make more choices?** In a survey of building and design workers, top worries were [made-up answers, privacy and who owns the work](https://doi.org/10.1016/j.aei.2026.104392).
-- **What happens to beginners’ drawing jobs?** Nobody knows yet.
+- **How will beginners’ jobs change?** Nobody knows yet.
 
 ### What still depends on people
 

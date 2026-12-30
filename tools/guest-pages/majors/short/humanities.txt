@@ -24,7 +24,7 @@ near|political-science|anthropology|english-literature-and-writing|legal-studies
 b|Translate hospital instructions|AI was about as good as professionals in Spanish and Portuguese. It made more serious errors in Haitian Creole.
 b|Get hired to translate online|On a large freelance site, requests for human translators fell after ChatGPT came out.
 p|Get the joke|Jokes, manners and silence don’t translate word for word.
-arg|Is learning a language still worth it?|Why bother|An app can translate your words.|Yes|It can’t make you part of the conversation.|What do you think?
+arg|Why learn a language when there’s an app?|For the words|An app can translate those.|For the people|It can’t make you part of the conversation.|Who would you like to talk to?
 fit|Travel|Talking to people|Music and movies from everywhere
 try|Translate a song|Do it yourself, then run it through an app. Where does it lose the joke or the feeling?
 pick|In Spanish, “tomar el pelo” means “to take the hair.” What is it really saying?|To get a haircut=An app might think so too.|*To tease someone=Yes. In English, we pull your leg instead. Also strange!|To be bald=No, but good guess.

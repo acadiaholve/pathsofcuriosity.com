@@ -275,8 +275,8 @@ def advisor_print():
 # ---------- Parents: questions for home ----------
 ASKS = [("In the car", ["If you could watch any job for a day, which one?", "What did you see AI do this week? Was it any good?", "What do your friends come to you for help with?"]),
         ("At dinner", ["What should AI never be allowed to do?", "When did you last lose track of time?", "What\u2019s something you\u2019d like to be good at, even if nobody paid you?"]),
-        ("After an episode", ["Would you want that person\u2019s Tuesday?", "What would you have asked them?", "What did they have to learn the hard way?"]),
-        ("When they\u2019re worried", ["Which part worries you most?", "Who do we know who does that job?", "What\u2019s one thing we could find out this week?"])]
+        ("After an episode", ["Would you want that person\u2019s Tuesday?", "What would you have asked them?", "What do you think they’re proudest of?"]),
+        ("When they\u2019re worried", ["What would help you feel ready?", "Who do we know who does that job?", "What\u2019s one thing we could find out this week?"])]
 INSTEAD = [("What do you want to be?", "What do you want to try next?", ""),
            ("AI will take that job.", "Which parts would still need you?", ""),
            ("Is there any money in that?", "Let\u2019s look up what it pays.", '<a href="careers.html">Career library</a>'),

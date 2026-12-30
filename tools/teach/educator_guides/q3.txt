@@ -67,7 +67,7 @@ Discussion Prompt: Think of a technology meant to solve a social problem. What w
 
 ## Episode 6: [Dr. Berkeley Dietvorst](https://pathsofcuriosity.com/guests/berkeley-dietvorst.html) · 37 min
 _ Professor of Marketing | University of Chicago Booth
-Focus: Algorithm aversion: why people refuse to trust algorithms that outperform human experts
+Focus: Algorithm aversion: why people often stop trusting algorithms, even ones that outperform human experts
 Opening Question: If an algorithm is more accurate than an expert, why do so many of us still trust the expert?
 Discussion Prompt: What would an algorithm need to do to earn your trust? Would it matter if you could adjust its answer?
 

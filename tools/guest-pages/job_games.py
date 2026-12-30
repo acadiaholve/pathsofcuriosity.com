@@ -61,7 +61,7 @@ GAMES = {
     good="That could be true.", end="Clean! Most data starts out messy.")),
 "high-school-teacher": ("mind", "A student wrote this. What will the same student write next?", {}),
 "school-counselor": ("slots", "Build Jo\u2019s day. Every class has to fit.", dict(slots=["1st", "2nd", "3rd", "4th"], rows=[
-    ["Biology", "Taught 1st or 3rd", [0, 2]], ["Math", "Not first thing, please", [1, 2, 3]], ["Band", "Only 3rd", [2]], ["English", "Taught 2nd or 3rd", [1, 2]]], end="It works! Now do 400 more students.")),
+    ["Biology", "Taught 1st or 3rd", [0, 2]], ["Math", "Not first thing, please", [1, 2, 3]], ["Band", "Only 3rd", [2]], ["English", "Taught 2nd or 3rd", [1, 2]]], end="It works! Jo’s day fits, and you made it happen.")),
 "college-professor": ("spot", "\u201cStudy proves music makes you smarter!\u201d Tap the weak spots.", dict(lines=[["We tested six people.", 1, "Six is tiny. Luck could explain it."], ["They were all our friends.", 1, "Friends want to help you be right."], ["Everyone took the same quiz.", 0, "Good. That part is fair."], ["Nobody took it without music.", 1, "Then there\u2019s nothing to compare."], ["We shared all our data.", 0, "Good. Now others can check it."]], good="", end="Send it back with kind notes. Professors do this for each other.")),
 "economist": ("split", "You have $10 to share with a stranger. If they say no, nobody gets anything.", {}),
 "ethnographer": ("notice", "Watch this caf\u00e9 as long as you like. Then see what you noticed.", {}),

@@ -172,6 +172,8 @@ def _src(rows, note):
 PAY_NOTE = 'Pay is the midpoint for May 2025, and job growth is a government estimate for 2025 to 2035. Both are from the US Bureau of Labor Statistics. O*NET information is from the US Department of Labor, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.'
 
 LEAD_NOTE = "This is the schooling people usually need. Bachelor\u2019s: about 4 years. Master\u2019s: about 6 in all. Doctorate: often 7 or more. Job growth is a government estimate, and the average for all US jobs is 3%."
+SHRINK_NOTE = " Shrinking jobs still hire, as people retire or move on."  # only where a job on the page is shrinking
+def lead_note(text): return LEAD_NOTE + (SHRINK_NOTE if "Jobs shrinking" in text else "")
 
 def _lab(play):
     """The newer games are in js/majors-lab.js. Every page takes the CSS, and only the pages that need it take the script."""
@@ -196,7 +198,7 @@ def major_body(m):
 <section class="cd toy" id="toy" aria-label="Quick game"><noscript><p>This small game needs JavaScript. Everything else on the page works without it.</p></noscript></section>
 <section class="cd arg" aria-labelledby="ar"><p class="kk">Two sides</p><h2 id="ar">{_t(a[0])}</h2><div class="two">{"".join(f'<div class="bub"><h3>{_t(x[0])}</h3><p>{_t(x[1])}</p></div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p></section>
 <section class="cd try" aria-labelledby="ty"><p class="kk">Try this</p><h2 id="ty">{_t(d['tt'])}</h2><p>{_t(d['tp'])}{link}</p><h3 class="lv">You might love it if you like</h3><ul class="fit">{"".join(f"<li>{_t(x)}</li>" for x in d['fit'])}</ul></section>
-<section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul><p class="avg">{LEAD_NOTE}</p></section>
+<section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul><p class="avg">{lead_note(pays)}</p></section>
 {heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul></section></div>
 <div class="w links"><a href="../majors.html">All 100 majors</a><a href="compare.html#{m['slug']}">Compare it with another major</a><a href="challenge.html">Three-major challenge</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(d['src'], PAY_NOTE)}</div>
@@ -233,7 +235,7 @@ def compare_body():
     pairs = "".join(f'<button class="btn" type="button" data-pair="{k}">{v}</button>' for k, v in PAIRS)
     return _tool_page("Compare two majors", "Stuck between two? Put them side by side.", f"""<div id="cmp" hidden><div class="sel"><div><label for="c1">First major</label><select id="c1" autocomplete="off">{_options("")}</select></div><div><label for="c2">Second major</label><select id="c2" autocomplete="off">{_options("")}</select></div></div>
 <div class="chips"><button class="btn f" type="button" id="cmpr">Surprise me</button>{pairs}</div><p class="sr-only" role="status" id="cmps"></p></div><div id="cmpo"></div>
-<p class="avg">Pay is typical US pay for a year, and new graduates often start lower. {LEAD_NOTE} Sources are on each major\u2019s page.</p>""", COMPARE)
+<p class="avg">Pay is typical US pay for a year, and new graduates often start lower. {LEAD_NOTE}{SHRINK_NOTE} Sources are on each major\u2019s page.</p>""", COMPARE)
 
 STEPS = [("One I like", "One you like"), ("One I\u2019m curious about", "One you\u2019re curious about"), ("One I\u2019d never heard of", "One you\u2019ve never heard of")]
 ASK = ["Which classes here would let me try one of these?", "Where could I study it, and what would it cost?", "Do you know someone who does this work?"]
@@ -282,7 +284,7 @@ def _doc(name, title, cls="doc"):
     return f'<section class="{cls}"><h2>{e(title)}</h2>{blocks(top, links=False) if top else ""}' + "".join(f"<h3>{_t(k)}</h3>{blocks(v, links=False)}" for k, v in s.items()) + "</section>"
 
 # These need slightly smaller type to stay on one page. render_majors.js says so if another one gets too long.
-LONG = {"computer-science", "information-science", "software-engineering", "history", "communication-and-media-studies", "biology", "psychology", "health-care-administration", "criminal-justice-and-criminology", "international-relations", "business-administration", "health-information-and-informatics", "information-technology-and-information-systems", "ethnic-and-gender-studies", "astronomy-and-astrophysics", "anthropology", "biochemistry-and-molecular-biology", "animal-and-veterinary-science", "forestry-wildlife-and-natural-resources", "biomedical-engineering", "philosophy", "health-sciences", "sociology", "social-work", "human-resources", "public-policy-and-administration", "english-literature-and-writing"}
+LONG = {"computer-science", "information-science", "software-engineering", "history", "communication-and-media-studies", "biology", "psychology", "health-care-administration", "criminal-justice-and-criminology", "international-relations", "business-administration", "health-information-and-informatics", "information-technology-and-information-systems", "ethnic-and-gender-studies", "astronomy-and-astrophysics", "anthropology", "biochemistry-and-molecular-biology", "animal-and-veterinary-science", "forestry-wildlife-and-natural-resources", "biomedical-engineering", "philosophy", "health-sciences", "sociology", "social-work", "human-resources", "public-policy-and-administration", "english-literature-and-writing", "urban-planning", "linguistics"}
 
 def _major_print(m):
     d = short()[m["slug"]]; t = next(x for x in tiles() if x["g"] == m["slug"]); box = '<span class="box" aria-hidden="true"></span>'
@@ -301,7 +303,7 @@ def _major_print(m):
 {game}<h3>{_t(a[0])}</h3><div class="two">{"".join(f'<div><b>{_t(x[0])}</b>{_t(x[1])}</div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p>
 <div class="try"><h3>Try this: {_t(d['tt'])}</h3><p>{_t(d['tp'])}</p><p><b>You might love it if you like:</b> {_t("; ".join([d['fit'][0]] + [x[0].lower() + x[1:] if not re.match(r"[A-Z]{2}|I |English|Legos|Lego", x) else x for x in d['fit'][1:]]))}.</p></div>
 <h3>Where it can lead</h3><table class="c"><thead><tr><th scope="col">Job</th><th scope="col">Typical pay</th><th scope="col">Schooling</th><th scope="col">Jobs by 2035</th></tr></thead><tbody>{"".join(f'<tr><th scope="row">{_t(p[0])}</th><td><b>{f"${p[1]:,}" if p[1] else "No yearly figure"}</b></td><td>{_t(p[2][0])}</td><td>{_t(p[2][1].replace("Jobs ", "").replace(" by 2035", "").capitalize())}{". " + _t(p[2][2]) if p[2][2] else ""}</td></tr>' for p in d['pay'])}</tbody></table>
-{f"<h3>Hear it on our show</h3><ul class='cols'>{hear}</ul>" if hear else ""}<div class="ans"><p><b>Answers.</b> {ans}</p><p class="src">Pay is for a year, and new graduates often start lower. {LEAD_NOTE} <b>Sources and links:</b> pathsofcuriosity.com/{href(m)}</p></div></section>"""
+{f"<h3>Hear it on our show</h3><ul class='cols'>{hear}</ul>" if hear else ""}<div class="ans"><p><b>Answers.</b> {ans}</p><p class="src">Pay is for a year, and new graduates often start lower. {lead_note(str(d["pay"]))} <b>Sources and links:</b> pathsofcuriosity.com/{href(m)}</p></div></section>"""
 
 def hash_order(x):
     import hashlib

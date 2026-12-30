@@ -61,7 +61,7 @@ near|environmental-science-and-studies|animal-and-veterinary-science|geography-a
 b|Predict the harvest|Many research teams use machine learning on weather, soil and plant data.
 b|Decide how much fertilizer to use|Software can suggest it. In one study, farmers leaned more on people they trust.
 p|Save a crop in a drought|Farm managers respond when no plan covers it.
-arg|Will small farms win or lose?|Win|New tools could help anyone.|Lose|New machines cost a lot, so size matters.|A lot depends on the price of the machine.
+arg|Will AI help small farms?|It could|New tools could help anyone.|At a cost|New machines cost a lot, so size matters.|A lot depends on the price of the machine.
 fit|Running things|Food and land|Making a deal
 try|Chart a crop|Pick one from your state and chart its price over ten years. What caused the biggest jump?|Quick Stats|0
 pick|Corn prices just doubled. Who’s unhappy?|Corn farmers=They’re doing fine today.|*Cattle ranchers=Yes. Cows eat corn, so feeding them just got expensive.|Nobody=Somebody always pays.
