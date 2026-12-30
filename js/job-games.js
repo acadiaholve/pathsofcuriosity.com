@@ -1,9 +1,10 @@
-// One small game on each job page (careers/*.html). Questions and words come from tools/guest-pages/job_games.py.
+// One small game on each job page (careers/*.html), and all of them, dealt one at a time, on games.html. Questions and words come from tools/guest-pages/job_games.py.
 // Nothing a visitor does here is sent, saved or counted. No game has a time limit.
 (() => {
 const box = document.getElementById('job-game');
 if (!box) return;
-const { kind, data: d } = JSON.parse(document.getElementById('job-game-data').textContent);
+const page = JSON.parse(document.getElementById('job-game-data').textContent);
+let d = page.data;
 const area = box.querySelector('.jg-area'), out = box.querySelector('.jg-out');
 const $ = s => area.querySelector(s), all = s => [...area.querySelectorAll(s)];
 const say = t => { out.textContent = t; };
@@ -289,6 +290,23 @@ story() {
     say(s.length === 6 ? 'Six words. Read it out loud. What would you change?' : `${6 - s.length} to go.`); }; draw();
 },
 };
-G[kind]();
+if (!Array.isArray(page)) G[page.kind]();
+else {
+  const id = i => document.getElementById(i), picks = document.querySelector('.g-picks'), left = {};
+  let field = 'all', now;
+  const deal = focus => {
+    // go through a whole shuffled pile before any job comes up twice
+    if (!(left[field] || []).length) left[field] = mix(page.filter(g => (field === 'all' || g.field === field) && g !== now));
+    now = left[field].pop(); d = now.data; say('');
+    box.dataset.field = box.closest('.g-band').dataset.c = now.field;
+    id('jg-h').textContent = now.name; box.querySelector('.jg-q').textContent = now.q;
+    id('jg-more').href = now.href; id('jg-more').textContent = `About this job: ${now.name}`;
+    G[now.kind](); if (focus) id('jg-h').focus();
+  };
+  picks.hidden = false; id('jg-deal').onclick = () => deal(1);
+  picks.querySelectorAll('button').forEach(b => b.onclick = () => { field = b.dataset.field; picks.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); deal(); });
+  const m = id('g-major'), links = JSON.parse(m.dataset.links); m.addEventListener('click', () => { m.href = links[rnd(links.length)]; });
+  deal();
+}
 box.hidden = false;
 })();
