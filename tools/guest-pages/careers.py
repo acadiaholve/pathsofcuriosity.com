@@ -12,6 +12,7 @@ Duties and training come from My Next Move and O*NET OnLine (U.S. Department of 
 Pay, schooling and outlook are in career_facts.json: run fetch_career_facts.py once a year, then the build.
 """
 import html, json, pathlib, re, sys
+import connect
 from job_games import GAMES
 HERE = pathlib.Path(__file__).resolve().parent
 e = html.escape
@@ -518,11 +519,13 @@ def hourly(f): return "." in f["pay"]
 def guest_section(g):
     """The "Jobs like these" block on a guest page."""
     li = "".join(f'<li><a href="{href(c, "../")}">{e(c["name"])}</a> <span>{SCHOOL[c["school"]]}</span></li>' for c in for_guest(g["slug"]))
+    m = connect.for_guest(g["slug"])
+    maj = f'<h3 class="mj-h">Majors that fit this episode</h3>{connect.chips(m, "../")}' if m else ""
     return f'''<section class="band alt" aria-labelledby="jobs"><div class="wrap">
   <h2 id="jobs">Jobs from this conversation</h2>
   <p>Work {e(g["short"])} does, has done or talked about.</p>
-  <ul class="job-links">{li}</ul>
-  <div class="btns"><a class="btn" href="../careers.html">See the whole career library</a></div>
+  <ul class="job-links">{li}</ul>{maj}
+  <div class="btns"><a class="btn" href="../careers.html">All {len(CAREERS)} jobs</a><a class="btn" href="../majors.html">All 100 majors</a></div>
 </div></section>'''
 
 # ---------- pages ----------
@@ -590,6 +593,8 @@ def career_body(c, gs, qr):
     rel = "".join(f'<li><a href="{x["slug"]}.html">{e(x["name"])}</a> <span>{SCHOOL[x["school"]]}</span></li>' for x in same)
     note = f'<p class="fine">{e(c["note"])}</p>' if c["note"] else ""
     stamp = f'<p class="fine">Pay is for {f["pay_year"]}, United States. Source: U.S. Bureau of Labor Statistics, shown on O*NET OnLine and My Next Move by the U.S. Department of Labor, Employment and Training Administration (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). We shortened the wording. Checked {nice(FACTS["checked"])}.</p>' if f else ""
+    m = connect.for_job(c["slug"])
+    maj = f'<h3 class="mj-h">{"Majors, if you go to college" if c["school"] in ("none", "some") else "Majors that can lead here"}</h3>{connect.chips(m, up)}' if m else ""
     return f'''<main id="main" class="career">
 <div class="hero"><div class="wrap">
   <p class="eyebrow"><a href="../careers.html" style="color:inherit">Career library</a> \u00b7 {e(field)}</p>
@@ -602,7 +607,7 @@ def career_body(c, gs, qr):
   <div><h2>The facts</h2><dl class="c-facts">{pay_block(c)}</dl>{note}{stamp}</div>
 </div></section>
 <section class="band alt" aria-labelledby="in"><div class="wrap">
-  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>
+  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>{maj}
 </div></section>
 {who}{ai}
 <section aria-labelledby="try"><div class="wrap">

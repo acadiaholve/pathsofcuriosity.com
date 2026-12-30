@@ -60,9 +60,16 @@
     el.hidden = false; list.appendChild(el); return el;
   }
   function putBack() {
-    document.querySelectorAll('#cq-result [data-guest], #cq-result [data-job]').forEach(function (el) {
-      el.hidden = true; store.children[el.hasAttribute('data-guest') ? 0 : 1].appendChild(el);
+    document.querySelectorAll('#cq-result [data-guest], #cq-result [data-job], #cq-result [data-major]').forEach(function (el) {
+      el.hidden = true; store.children[el.hasAttribute('data-guest') ? 0 : el.hasAttribute('data-job') ? 1 : 2].appendChild(el);
     });
+  }
+  // Majors that lead to the suggested jobs: one from each job first, then a second one. None if the answer about school was "no college".
+  function majorsFor(jobs) {
+    var school = data.school[picks()[data.answers.length]], out = [];
+    if (!/any|college|grad/.test(school)) return out;
+    for (var n = 0; n < 3; n++) jobs.forEach(function (j) { var g = (data.majors[j] || [])[n]; if (g && out.length < 5 && out.indexOf(g) === -1) out.push(g); });
+    return out;
   }
   function show(focus) {
     var m = match(data, picks());
@@ -79,6 +86,9 @@
     });
     m.guests.forEach(function (g, i) { if (take('guest', g, i ? $('cq-more') : $('cq-first')).hasAttribute('data-family')) family = true; });
     m.jobs.forEach(function (j) { take('job', j, $('cq-jobs')); });
+    var majors = majorsFor(m.jobs);
+    majors.forEach(function (g) { take('major', g, $('cq-majors')); });
+    $('cq-majors-box').hidden = !majors.length;
     $('family-note').hidden = !family;
     $('cq-mix').hidden = !m.mix;
     quiz.hidden = true; result.hidden = false;

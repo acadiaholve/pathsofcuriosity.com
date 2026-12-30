@@ -31,6 +31,7 @@
 .jg-slot { padding: 8px 0; border-top: 1px solid #33418c; } .jg-slot:first-child { border: 0; padding-top: 0; } .jg-slot .jg-row { margin-top: 6px; gap: 6px; } .jg-slot .jg-b { min-width: 44px; padding: 8px 11px; text-align: center; }
 .jg-n { min-width: 78px; text-align: center; color: #fff; } .jg-slot span { color: #fff; font-size: 15px; margin-left: 6px; }
 .jg-t { width: 100%; border-collapse: collapse; color: #fff; font-size: 15px; } .jg-t th, .jg-t td { padding: 6px 8px; text-align: right; border-bottom: 1px solid #33418c; } .jg-t th:first-child { text-align: left; } .jg-t thead th { color: var(--c); }
+@media (max-width: 400px) { .jg-t { font-size: 13px; } .jg-t th, .jg-t td { padding: 6px 2px; } }
 .jg-pad { display: grid; place-items: center; width: 150px; height: 150px; margin: 4px auto; border-radius: 50%; border: 5px solid var(--c); background: #16215f; color: #fff; font: 700 20px/1 'DM Sans', Arial, sans-serif; cursor: pointer; touch-action: manipulation; }
 .jg-pad:active { transform: scale(.94); } .jg-pad.lit { background: var(--c); color: var(--ink); }
 .jg-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
