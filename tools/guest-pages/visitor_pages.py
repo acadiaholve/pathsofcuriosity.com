@@ -3,21 +3,16 @@
 PAGES: file name -> title, description, body, and the scripts it needs. build_site.py writes them.
 Printouts: python3 tools/guest-pages/visitor_pages.py .   makes teach/visitors/*.pdf (black on white, one page each),
 then run tools/a11y/fix_pdf_tags.py on them.
-Guest quotes must match the transcript word for word: said() stops the build if one doesn't.
+Guest quotes must match the transcript word for word: said() in guest_quotes.py stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
 import majors
+from guest_quotes import said
 from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 e = html.escape
 PDF = "teach/visitors/"
-
-def said(slug, quote, who, href="guests/"):
-    text = next((HERE / "transcripts").glob(f"q*-{slug}.txt")).read_text(encoding="utf-8")
-    flat = lambda s: s.replace("\u2019", "'").replace("\u201c", '"').replace("\u201d", '"')
-    if flat(quote) not in flat(text): sys.exit(f"visitor_pages.py: not word for word in {slug}'s transcript: {quote}")
-    return f'<div class="v-say"><blockquote><p>\u201c{"\u2026" if quote[0].islower() else ""}{e(quote, quote=False)}\u201d</p></blockquote>\n  <p>{who.replace("[", f"""<a href="{href}{slug}.html">""").replace("]", "</a>")}</p></div>'
 
 def hero(eyebrow, h1, lede, art):
     return f'''<div class="hero"><div class="wrap"><div class="txt">
@@ -164,6 +159,7 @@ def teacher_page():
   <h2 id="guess">Guess together</h2>
   <p>Who does this today: AI, a person or both?</p>
   <div id="v-rounds">{rs}<div class="v-step" id="v-step" hidden><p id="v-at" role="status"></p><button type="button" class="btn" id="v-next">Next one</button></div></div>
+  {said("julia-adler-milstein", "that\u2019s actually something that\u2019s really hard for humans to do in general: to look at something that\u2019s right most of the time and catch the few instances when it\u2019s not right.", "[Dr. Julia Adler-Milstein], who studies AI in hospitals, on catching its mistakes")}
 </section>
 <section class="wide tint" aria-labelledby="print">
   <h2 id="print">Handouts</h2>
@@ -235,6 +231,7 @@ def advisor_page():
   {plan(st)}
   <h3 style="margin-top:12px">Small tests to choose from</h3>
   <ul class="v-list" style="margin-top:6px">{tests}</ul>
+  {said("jennifer-leonard", "I actually think it\u2019s as important to know what you don\u2019t want to do as it is to know what you do want to do.", "[Jennifer Leonard], lawyer and founder of Creative Lawyers")}
   {pdf_link("Undecided_Workshop_low-ink.pdf", "Print the plan and student sheet (PDF)")}
 </section>
 <section aria-labelledby="say">
@@ -311,6 +308,7 @@ def parent_page():
 <section aria-labelledby="swap">
   <h2 id="swap">Say it another way</h2>
   <ul class="v-swap">{sw}</ul>
+  {said("syon-bhanot", "those moments that get you on a path, and help you develop and figure out what you want to do, can happen well after college, in some cases into your 30s and sometimes even your 40s.", "[Dr. Syon Bhanot], economist")}
 </section>
 <section class="tint" aria-labelledby="turn">
   <h2 id="turn">Now let them interview you</h2>

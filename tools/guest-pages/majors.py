@@ -7,6 +7,7 @@ build_site.py makes the pages; tools/handouts/render_majors.js makes the low-ink
 """
 import functools, html, json, pathlib, re, sys
 import majors_text
+from guest_quotes import said
 
 HERE = pathlib.Path(__file__).resolve().parent / "majors"
 SITE = "https://pathsofcuriosity.com"
@@ -209,7 +210,7 @@ def hub_body():
 <div class="two3"><a href="majors/challenge.html"><b>Take the three-major challenge</b><span>Pick three, vote, and print a card to show a counselor.</span></a><a href="majors/compare.html"><b>Compare two majors</b><span>See them side by side.</span></a></div>
 <h2 id="lk">What do you like?</h2><div class="chips" role="group" aria-labelledby="lk" hidden>{chips}</div>
 <p class="sr-only" role="status" id="st"></p><h2 class="kh" id="kh">Or pick a color to jump to that group</h2><ul class="key" aria-labelledby="kh">{key}</ul><div class="wall" id="tb">{wall}</div></div></div>
-<section class="three" aria-label="What we noticed"><div class="w"><div><strong>1 in 3</strong><p>or so. That\u2019s how many bachelor\u2019s students change majors within three years. You\u2019re allowed to change your mind.</p></div><div><strong>17%</strong><p>worse on the exam. That\u2019s how students did after practicing math with a plain chatbot. Learn it first.</p></div><div><strong>0</strong><p>people know which majors are \u201csafe.\u201d Pick work you\u2019d enjoy.</p></div></div></section>
+<section class="three" aria-label="What we noticed"><div class="w"><div><strong>1 in 3</strong><p>or so. That\u2019s how many bachelor\u2019s students change majors within three years. You\u2019re allowed to change your mind.</p></div><div><strong>17%</strong><p>worse on the exam. That\u2019s how students did after practicing math with a plain chatbot. Learn it first.</p></div><div><strong>0</strong><p>people know which majors are \u201csafe.\u201d Pick work you\u2019d enjoy.</p></div>{said("jathan-sadowski", "If I want to take more philosophy classes, I just have to change my major.", "[Dr. Jathan Sadowski], who switched from chemistry to philosophy")}</div></section>
 <div class="w links"><a href="{COUNSELORS}">For counselors</a><a href="careers.html#no-degree">Jobs without a four-year degree</a><a href="{METHOD}">How we made this guide</a></div>
 {_fold("neighbor", cant, blocks(link_neighbors(s[cant])))}{_fold("print", "Printable copies", prints)}{_src([["Students who changed majors within three years (US Department of Education)", "https://nces.ed.gov/pubs2018/2018434.pdf"], ["Math practice with a chatbot: a study of high school students", "https://doi.org/10.1073/pnas.2422633122", "A version that gave hints instead of answers mostly avoided the problem."]], "We used AI tools to research and write this guide. Every fact links to where we found it. Free to share: CC BY-NC-SA 4.0.")}
 <script type="application/json" id="major-data">{_json(dict(hook=T))}</script></main>"""
