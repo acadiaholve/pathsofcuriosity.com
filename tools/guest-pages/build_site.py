@@ -290,6 +290,7 @@ def soon_btn(name, ep, cls):
 
 def listen_btns(ep, cls="btn", short=False):
     # short: "Apple" on the small cards, so all three buttons fit on one line
+    if ep.get("expected") and not ep["listen"]: return f'<span class="{cls} soon">Coming soon</span>'  # no firm date yet: one label, not three
     text = lambda n: n.replace(" Podcasts", '<span class="sr-only"> Podcasts</span>') if short else n
     return "".join(
         f'<a class="{cls}" href="{e(ep["listen"][n])}" data-ep="{e(ep["data_ep"])}" data-platform="{k}">{text(n)}</a>' if n in ep["listen"]

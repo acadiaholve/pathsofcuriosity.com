@@ -122,7 +122,7 @@ def body(series, gs, q_icon, guest_href):
 </div></section>
 <section aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
-  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class with cards, roles and a decision to argue about. <strong>Path Finders</strong> are 4 \u00d7 6 cards that show each guest\u2019s path from college to today. <strong>Spark quizzes</strong> help students pick a guest, and <strong>lessons</strong> are full class plans for one interview.</p>
+  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class. <strong>Path Finders</strong> are cards that show each guest\u2019s path from college to today. <strong>Spark quizzes</strong> help students pick a guest.</p>
   <ul class="kits">{rows}</ul>
 </div></section>
 <section class="band alt" aria-labelledby="plan"><div class="wrap">
