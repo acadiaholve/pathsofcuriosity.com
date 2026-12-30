@@ -17,6 +17,7 @@ GROUPS = [
         ("Short clips", "A few minutes from each interview", "clip-guide.html")]),
     ("Try something", [
         ("Games", "Do a small part of a real job", "games.html"),
+        ("Three-major challenge", "Pick three, then print a card", "majors/challenge.html"),
         ("Email someone", "Write to a person whose job you like", "email-someone.html"),
         ("Free resources", "Maps, quizzes and guides to print", "index.html#resources")]),
 ]
