@@ -3,7 +3,7 @@
 Generated pages: `guests/`, `path-finder/`, `series/`, `topics/`, `episodes.html`, `bookshelf.html`, `year-1.html`, `about.html`, `teach-this.html`, `feedback.html`, `transcripts.html`, `transcripts/`, and the part of `index.html` between the `home-season` markers.
 
 To add or change a guest:
-1. Edit the guest's entry in `guests_q1.py` to `guests_q4.py` (quotes must be word for word from the transcript).
+1. Edit the guest's entry in `guests_q1.py` to `guests_q4.py` (quotes must be word for word from the transcript). Path labels are Spark, Fork, Turn and Leap: never "Detour" or "wrong turn", because every step is part of the guest's own path.
 2. `python3 tools/guest-pages/build_site.py .` (needs `pip install qrcode`)
 3. `node tools/guest-pages/render_pdfs.js .` (needs Playwright) to make the 4x6 color and low-ink PDFs; it reports any card text that overflows.
 
