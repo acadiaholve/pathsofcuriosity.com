@@ -131,3 +131,92 @@ h1:focus{outline:none}
 @media print{.toy,.mh svg,.links,.like,.hook,.src{display:none!important}body,.mh,.cd,.cards .cd,.bub,.bub:nth-child(2),.three,.top{background:none!important}.mj *,.top *,.three *{color:#000!important}.cd,.bub{border:1px solid #000;break-inside:avoid}.mh .w{display:block}}
 .cd .pay li p+p{margin-top:2px}.cd .avg{line-height:1.4;font-size:14px;margin-top:12px;max-width:none}
 .cr li a{display:inline-block;padding:3px 0}.toy .c+.out{margin-top:10px}
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] { --health: #e5f5f1; --science: #ebf4e6; --computing: #e9f2ff; --engineering: #faf0e3; --business: #fdf5dc; --society: #f1edfc; --education: #f3ede4; --humanities: #e3f3f6; --arts: #f0eef6; color-scheme: light; }
+html[data-view="light"] .hook .btn.f { background: #0a1140; color: #fff; }
+html[data-view="light"] .hook .btn:hover { background: rgba(10,17,64,.05); }
+html[data-view="light"] .hook .btn.f:hover { background: #fffdf9; }
+html[data-view="light"] .chips .btn[aria-pressed=true] { border-color: #0a1140; }
+html[data-view="light"] .key a:focus-visible, html[data-view="light"] .ms a:focus-visible { outline-color: #0a1140; }
+html[data-view="light"] .like h2.kh { color: #0a1140; }
+html[data-view="light"] .grp h3 { color: #0a1140; }
+html[data-view="light"] .grp:target, html[data-view="light"] .grp.on { background: rgba(10,17,64,0.06); box-shadow: 0 0 0 14px #d5d2c8; }
+html[data-view="light"] .src a, html[data-view="light"] .links a { color: #0f38a0; }
+html[data-view="light"] .src summary:focus-visible { outline-color: #d5d2c8; }
+html[data-view="light"] .g { background: #fffdf9; }
+html[data-view="light"] .g .a { color: #0a1140; }
+html[data-view="light"] .g .a b { color: #0a1140; }
+html[data-view="light"] .try { background: #fdf5dc; }
+html[data-view="light"] .try .btn.f { background: #0a1140; color: #fff; }
+html[data-view="light"] .toy { background: #0a1140; color: #fff; }
+html[data-view="light"] .toy p { color: #0a1140; }
+html[data-view="light"] .toy .btn { border-color: #0a1140; color: #0a1140; }
+html[data-view="light"] .code button { background: #fffdf9; color: #0a1140; border-color: #66749c; }
+html[data-view="light"] .code button:hover { background: #dfe9fb; }
+html[data-view="light"] .seq button { background: #fffdf9; }
+html[data-view="light"] .seq .lit { outline-color: #0a1140; }
+html[data-view="light"] .fit li { color: #0a1140; }
+html[data-view="light"] .pay .m { color: #0a1140; }
+html[data-view="light"] .say a { color: #0a1140; }
+html[data-view="light"] .tq { color: #0a1140; }
+html[data-view="light"] .opt { background: #fffdf9; color: #0a1140; border-color: #66749c; }
+html[data-view="light"] .opt:hover { background: #dfe9fb; }
+html[data-view="light"] .bits button { background: #fffdf9; border-color: #66749c; color: #0a1140; }
+html[data-view="light"] .grid i { background: #fffdf9; }
+html[data-view="light"] .toy .pt[aria-pressed=true] { outline-color: #0a1140; }
+html[data-view="light"] .blob { background: #dfe3f3; }
+html[data-view="light"] .try .lk:hover { background: rgba(10,17,64,.05); }
+html[data-view="light"] .grp.on, html[data-view="light"] .grp:target { box-shadow: 0 0 0 6px #d5d2c8; }
+html[data-view="light"] .cd { background: #fffdf9; }
+html[data-view="light"] .g h3 { color: #0a1140; }
+html[data-view="light"] .g .o button { color: #0a1140; border-color: #66749c; }
+html[data-view="light"] .g .o button:hover { background: #dfe9fb; }
+html[data-view="light"] .cd.toy { background: #fffdf9; }
+html[data-view="light"] .cd.try { background: #fdf5dc; }
+html[data-view="light"] .pay a { color: #0a1140; }
+html[data-view="light"] .ep .sn>span:first-child { color: #0a1140; }
+html[data-view="light"] .hist { border-bottom-color: #0a1140; }
+html[data-view="light"] .drs button { border-color: #66749c; background: #fffdf9; color: #0a1140; }
+html[data-view="light"] .circ button { background: #fffdf9; border-color: #66749c; }
+html[data-view="light"] .circ button.on { background: #c9d8fb; }
+html[data-view="light"] .cupw { border-color: #0a1140; }
+html[data-view="light"] .src strong { color: #0a1140; }
+html[data-view="light"] .mh .btn.f { background: #0a1140; color: #fff; border-color: var(--ink); }
+html[data-view="light"] .doc strong { color: #0a1140; }
+html[data-view="light"] .doc a { color: #0f38a0; }
+html[data-view="light"] .cant a { color: #0f38a0; }
+html[data-view="light"] .bod [data-m] { stroke: #0f38a0; }
+html[data-view="light"] .bod .on { stroke: #0a1140; }
+html[data-view="light"] .dna .s2 { color: #0a1140 !important; }
+html[data-view="light"] .fz { border-color: #66749c; }
+html[data-view="light"] .dot:focus-visible { outline-color: #0a1140; }
+html[data-view="light"] .pk { fill: #0f38a0; }
+html[data-view="light"] .pk.nw { fill: #0a1140; }
+html[data-view="light"] .fd button { background: #fffdf9; border-color: #66749c; }
+html[data-view="light"] .fd button:hover { background: #c9d8fb; }
+html[data-view="light"] .find label, html[data-view="light"] .sel label, html[data-view="light"] .st>label, html[data-view="light"] .st legend { color: #0a1140; }
+html[data-view="light"] .find input, html[data-view="light"] .sel select, html[data-view="light"] .st select, html[data-view="light"] .st input[type=text] { border-color: #66749c; }
+html[data-view="light"] .find input::placeholder { color: #0f38a0; }
+html[data-view="light"] .two3 a { background: #fffdf9; border-color: #66749c; }
+html[data-view="light"] .two3 a:hover { background: #fffdf9; }
+html[data-view="light"] .two3 b { color: #0a1140; }
+html[data-view="light"] .tool .btn.f { border-color: #0a1140; }
+html[data-view="light"] .cr .cc>div { background: #fffdf9; }
+html[data-view="light"] .cr b { color: #0a1140; }
+html[data-view="light"] .cr a { color: #0f38a0; }
+html[data-view="light"] .cb { color: #0a1140; }
+html[data-view="light"] .st { background: #fffdf9; border-top-color: var(--c,#0a1140); }
+html[data-view="light"] .st fieldset label { color: #0a1140; }
+html[data-view="light"] #cs { color: #0a1140; }
+html[data-view="light"] .key a, html[data-view="light"] .ms a { box-shadow: inset 0 0 0 1px rgba(10,17,64,.14); }
+html[data-view="light"] .toy svg, html[data-view="light"] .toy p.ink, html[data-view="light"] .toy .fz { background: #0a1140; border-radius: 10px; }
+html[data-view="light"] .cd.toy { color: #0a1140; }
+html[data-view="light"] .seq button[aria-pressed=true] { background: #b9cdf5; border-color: #0f38a0; }
+html[data-view="light"] .bub:nth-child(2) { background: #efece3; }
+html[data-view="light"] .bub:nth-child(2) h3, html[data-view="light"] .bub:nth-child(2) p { color: #0a1140; }
+html[data-view="light"] .toy .fz .btn { color: #fff; border-color: #fff; }
+html[data-view="light"] .toy .btn.f { background: #0a1140; border-color: #0a1140; color: #fff; }
+
+}
+/* END LIGHT VIEW */

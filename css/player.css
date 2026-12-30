@@ -22,3 +22,14 @@
 .pl-status:not(:empty) { margin-top: 10px; color: var(--white); }
 @media (forced-colors: active) { .pl-seek { -webkit-appearance: auto; appearance: auto; } .pl-play { border: 1px solid; } }
 @media print { .player { display: none; } }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] .pl-play { background: #0a1140; color: #fff; }
+html[data-view="light"] .pl-play:hover { background: #2c345a; }
+html[data-view="light"] .pl-play:focus-visible { outline-color: #0a1140; }
+html[data-view="light"] .pl-seek::-moz-range-progress { background: #fdf5dc; }
+html[data-view="light"] .pl-seek::-webkit-slider-thumb { background: #fdf5dc; }
+html[data-view="light"] .pl-seek::-moz-range-thumb { background: #fdf5dc; }
+
+}
+/* END LIGHT VIEW */
