@@ -15,4 +15,5 @@ BEFORE = {
     (3, 2): "Talks about divorce, bankruptcy and discrimination in lending, with some current politics.",
     (3, 4): "A strong point of view on tech companies, capitalism and school surveillance.",
     (3, 5): "Critical of some tech leaders and companies by name, and of how AI may be used.",
+    (3, 6): "Briefly uses jail as an example, including punishing people for crimes they haven\u2019t committed.",
 }

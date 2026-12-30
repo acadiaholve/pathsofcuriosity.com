@@ -15,7 +15,7 @@ Acadia [1:23]: Every institution that governs your life, the courts, employers, 
 
 Alora [1:44]: Which means there's a gap.
 
-Acadia [1:46]: A real one. And what struck me across all six conversations is that none of these guests are anti-technology. Every single one said the problem isn't the tool. It's the absence of accountability around that tool. Nathan Fried Wessler made a point that reframes everything that follows.
+Acadia [1:46]: A real one. And what struck me across all six conversations is that none of these guests are anti-technology. Every single one said the problem isn't the tool. It's the absence of accountability around that tool. Nathan Freed Wessler made a point that reframes everything that follows.
 
 Mr. Wessler [2:07]: There were just practical impediments that meant it was very hard to violate lots of people's privacy at scale. Of course, there have been terrible abuses of police power throughout this country's history, so I'm not trying to minimize that, but it was very hard to do it in a kind of truly dragnet way. Now, these digital-age technologies mean that police can collect those kinds of details on a person's life and so much more literally at the press of a button.
 
@@ -113,7 +113,7 @@ Acadia [14:03]: AI policy counsel, algorithmic auditor, legal AI strategist: tho
 
 Alora [14:24]: Let's go through the guests, because how they got there matters as much as where they ended up. None of these paths were straight.
 
-Acadia [14:32]: Nathan Fried Wessler: not sure about law school, took a job as a field organizer at the ACLU, watched lawyers in courtrooms, went to law school planning post-9/11 cases. There wasn't a permanent job in that area when his fellowship ended. Took an opening in speech, privacy, and technology. Political science major. No technical background.
+Acadia [14:32]: Nathan Freed Wessler: not sure about law school, took a job as a field organizer at the ACLU, watched lawyers in courtrooms, went to law school planning post-9/11 cases. There wasn't a permanent job in that area when his fellowship ended. Took an opening in speech, privacy, and technology. Political science major. No technical background.
 
 Alora [14:56]: Veena Dubal.
 
@@ -187,7 +187,7 @@ Dr. Srinivasan [23:54]: Just go study abroad. It's a great thing to do. Do indep
 
 Alora [24:45]: That's not about tourism. That's about breaking your default assumptions.
 
-I want to end with something Nathan Fried Wessler said that I've been sitting with since episode 1.
+I want to end with something Nathan Freed Wessler said that I've been sitting with since episode 1.
 
 Acadia [24:58]: Tell me.
 

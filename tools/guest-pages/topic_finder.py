@@ -8,6 +8,7 @@ Searching happens in the visitor's browser. What someone types is never sent any
 """
 import html, json, pathlib, sys
 import clip_guide, transcripts
+from site_data import SERIES
 e = html.escape
 HERE = pathlib.Path(__file__).resolve().parent
 INDEX = "js/topic-index.json"
@@ -54,8 +55,8 @@ def _dots(s):
     """Show where a quote starts or stops partway through a sentence"""
     return ("\u2026 " if s[0].islower() else "") + s + ("" if s[-1] in ".?!\"" else " \u2026")
 
-def _family(gs):
-    note = next(g["family"] for g in gs if g["family"])
+def _family():
+    note = SERIES[1]["family"]
     return f'<p class="note" id="family-note">* {e(note)}</p>'
 
 def body(questions, ver):
@@ -69,7 +70,8 @@ def body(questions, ver):
   <p class="eyebrow">From our interviews</p>
   <h1>Topic finder</h1>
   <p class="lede">Got a question about AI? See what each guest said about it, in their own words, with a link to that spot in the transcript.</p>
-  <form class="tf-form" id="tf-form" role="search" hidden>
+  <noscript><style>#tf-form {{ display: none; }}</style></noscript>
+  <form class="tf-form" id="tf-form" role="search">
     <label for="tf-q">Search all 24 interviews</label>
     <div class="tf-row"><input id="tf-q" type="search" autocomplete="off" maxlength="200" aria-describedby="tf-help"/><button class="btn gold" type="submit">Search</button></div>
     <p class="fine" id="tf-help">Type a question or a few words, like \u201cCan AI be fair?\u201d or \u201cblack holes.\u201d The search runs on your device. We never see what you type.</p>
@@ -109,7 +111,7 @@ def question_body(q, questions, gs):
   <h2 id="said">What {len(q["quotes"])} guests said</h2>
   <p class="fine">Short parts of longer answers, lightly edited for reading. Open the transcript for everything the guest said.</p>
   <ul class="tf-list">{items}</ul>
-  {_family(gs) if family else ""}
+  {_family() if family else ""}
 </div></section>
 <section class="band alt" aria-labelledby="talk"><div class="wrap">
   <h2 id="talk">Think or talk about it</h2>

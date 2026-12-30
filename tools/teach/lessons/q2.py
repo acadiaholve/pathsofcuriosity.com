@@ -95,7 +95,7 @@ dict(slug="veena-dubal", title="Same ride, different pay", sub="A lesson on apps
        ("Leaving and coming back", "So along the road, there's been a lot of self-doubt, a lot of questioning, and a lot of uncertainty about what the future holds.", "She left graduate school and later went back. Is stopping the same as quitting?", "A pause can teach you what you want.")],
  facts=["**What a study found:** Oxford researchers and drivers looked at 1.5 million trips by 258 Uber drivers in the UK. After the app moved to changing prices, drivers' pay per hour fell, Uber's share of fares rose and pay became harder to predict. The drivers chose to give their data, so they may not stand for everyone.",
         "**The company's side:** an Uber spokesperson said drivers \"have full control\" and can see an offer before they decide if it is worth their time.",
-        "**Car costs are real:** the IRS rate for business driving is 76 cents a mile for July to December 2026. Our 75 cents is close to that.",
+        "**Car costs are real:** the IRS rate for business driving is 76.5 cents a mile for 2027. Our 75 cents is close to that.",
         "**80% of the work:** Dr. Dubal says most of Uber's work is done by full-time drivers. Companies often say most drivers are part-time. Both can be true, because full-time drivers do many more trips.",
         "**Some places set a floor:** New York City, for example, has a minimum pay rule for app drivers."],
  sources=["Binns and others (2025), arxiv.org/abs/2506.15278", "San Francisco Public Press, sfpublicpress.org/drivers-protest-ubers-black-box-fare-system", "IRS mileage rates, irs.gov/tax-professionals/standard-mileage-rates"],

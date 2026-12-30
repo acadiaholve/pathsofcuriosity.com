@@ -253,7 +253,7 @@ Alora [23:00]: And his own experiment surprised him.
 
 Acadia [23:03]: Completely. People made predictions for real money. Some watched an algorithm work first, some did not. He expected the people who saw it perform well would use it, and those who did not would opt not to. But the opposite thing happened. The people who never saw it just assumed it was great and used it. The people who watched it work saw it miss a bunch, decided it looked bad, and trusted themselves instead, even when the algorithm was still more accurate than the human.
 
-Dr. Dietvorst [23:36]: Even though the algorithm was better than people, it still made tons of mistakes all the time. And another handful would be close to right, and all the rest would be way off. And it turns out that's way better than the participants did themselves, and that would earn more money than they would, but it just didn't look very good. And so, people, once they saw that's how well the algorithm performed, they just decided, "I don't want to use that. That doesn't look good enough."
+Dr. Dietvorst [23:36]: Even though the algorithm was better than people, it still made tons of mistakes all the time. So, for example, if it was making 20 predictions, it would only get a couple completely right, and another handful would be close to right, and all the rest would be way off. And it turns out that's way better than the participants did themselves, and that would earn more money than they would, but it just didn't look very good. And so, people, once they saw that's how well the algorithm performed, they just decided, "I don't want to use that. That doesn't look good enough."
 
 Alora [24:10]: They gave up money to avoid watching something be imperfect.
 
