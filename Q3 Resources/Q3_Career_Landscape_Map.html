@@ -594,6 +594,8 @@
   /* Tighter print (Dec 2026): let big sections flow across pages, keep each role and card whole */
   @media print {
     .cluster, .cluster-full { break-inside: auto !important; }
+    .cluster-full { break-before: page; }
+    .path-section { padding: 8px 0 !important; margin-bottom: 8px !important; } .paths-grid { gap: 8px !important; } .path-card { padding: 10px !important; } .path-card p { line-height: 1.4 !important; } .cluster-full { margin-bottom: 10px !important; } .footer { padding-top: 10px !important; } .footer-left p { line-height: 1.45 !important; }
     .question-block { margin-bottom: 8px !important; }
     .option { padding: 7px 12px !important; }
     .footer { margin-top: 12px !important; }
@@ -685,7 +687,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
   <!-- INTRO ROW -->
   <div class="intro-row">
     <div class="intro-box">
-      <p>Data now shapes what we see, who gets a loan, how workers are managed, and even how we behave. The people who study, build, and question these systems come from economics, psychology, anthropology, computer science, law, and more. This map shows the jobs, what they take and how to start.</p>
+      <p>Data shapes what we see, who gets a loan and how workers are managed. The people who study these systems come from economics, psychology, computer science, law and more. This map shows the jobs, what they take and how to start.</p>
     </div>
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
@@ -720,7 +722,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/syon-bhanot.html" title="Syon Bhanot: field experiments on nudges and behavior" aria-label="Guest 1, Syon Bhanot: field experiments on nudges and behavior">1</a>
           </div>
           </div>
-          <div class="role-desc">Designs and runs real-world experiments to learn which small design choices (defaults, reminders, framing) change what people do, from saving water to using health programs.</div>
+          <div class="role-desc">Runs real-world tests to see which small changes, like a reminder, affect what people do.</div>
           <div class="role-meta">
             <span class="role-tag">Economics / Research</span>
             <span class="role-tag skills">Statistics + experiment design + curiosity</span>
@@ -734,7 +736,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/berkeley-dietvorst.html" title="Berkeley Dietvorst: algorithm aversion and decision-making" aria-label="Guest 6, Berkeley Dietvorst: algorithm aversion and decision-making">6</a>
           </div>
           </div>
-          <div class="role-desc">Studies how people make decisions and why they trust or reject advice from algorithms, helping organizations design tools that people will actually use.</div>
+          <div class="role-desc">Studies how people make decisions, and why they trust or ignore advice from a computer.</div>
           <div class="role-meta">
             <span class="role-tag">Psychology / Marketing</span>
             <span class="role-tag skills">Experiments + statistics + psychology</span>
@@ -761,7 +763,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/aaron-klein.html" title="Aaron Klein: fintech, lending, and fairness; Brookings Institution" aria-label="Guest 2, Aaron Klein: fintech, lending, and fairness; Brookings Institution">2</a>
           </div>
           </div>
-          <div class="role-desc">Helps regulators and lawmakers understand how technology changes who gets loans and mortgages, and shapes rules that expand access without hiding unfair treatment.</div>
+          <div class="role-desc">Shows lawmakers how technology changes who gets a loan, and helps write fair rules.</div>
           <div class="role-meta">
             <span class="role-tag">Policy / Finance</span>
             <span class="role-tag skills">Economics + writing + law</span>
@@ -775,7 +777,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/aaron-klein.html" title="Aaron Klein: how biased data can quietly close doors" aria-label="Guest 2, Aaron Klein: how biased data can quietly close doors">2</a>
           </div>
           </div>
-          <div class="role-desc">Tests lending, hiring, and pricing models for hidden bias, checking whether the data they learned from is leading to unfair results for some groups.</div>
+          <div class="role-desc">Tests lending, hiring and pricing software for hidden bias against some groups.</div>
           <div class="role-meta">
             <span class="role-tag">Data Science / Compliance</span>
             <span class="role-tag skills">Statistics + ethics + domain knowledge</span>
@@ -802,7 +804,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/alex-rosenblat.html" title="Alex Rosenblat: four years riding with Uber drivers; author of Uberland" aria-label="Guest 3, Alex Rosenblat: four years riding with Uber drivers; author of Uberland">3</a>
           </div>
           </div>
-          <div class="role-desc">Spends time with workers and users to understand how technology really works in daily life, and where the story a company tells differs from what people experience.</div>
+          <div class="role-desc">Spends time with workers and users to see how technology really works, not just how a company says it does.</div>
           <div class="role-meta">
             <span class="role-tag">Anthropology / Sociology</span>
             <span class="role-tag skills">Interviewing + observation + writing</span>
@@ -816,7 +818,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/alex-rosenblat.html" title="Alex Rosenblat: what algorithms really do to workers" aria-label="Guest 3, Alex Rosenblat: what algorithms really do to workers">3</a>
           </div>
           </div>
-          <div class="role-desc">Turns field research on gig and platform work into evidence that policymakers, unions, and companies can use to improve how algorithmic management works.</div>
+          <div class="role-desc">Studies gig work up close, then gives lawmakers, unions and companies evidence to improve it.</div>
           <div class="role-meta">
             <span class="role-tag">Policy / Labor</span>
             <span class="role-tag skills">Research + data + communication</span>
@@ -843,7 +845,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/jathan-sadowski.html" title="Jathan Sadowski: how data and automated systems concentrate control" aria-label="Guest 4, Jathan Sadowski: how data and automated systems concentrate control">4</a>
           </div>
           </div>
-          <div class="role-desc">Studies how data collection and "smart" systems shift power between companies, governments, and people, and asks who benefits when everything gets measured.</div>
+          <div class="role-desc">Studies who gains power, and who loses it, when companies and governments collect data.</div>
           <div class="role-meta">
             <span class="role-tag">Social Science / Tech Studies</span>
             <span class="role-tag skills">Critical thinking + research + writing</span>
@@ -857,7 +859,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/kentaro-toyama.html" title="Kentaro Toyama: technology, poverty, and community information" aria-label="Guest 5, Kentaro Toyama: technology, poverty, and community information">5</a>
           </div>
           </div>
-          <div class="role-desc">Works out when technology can genuinely help communities and when the real need is stronger people and institutions, then designs programs accordingly.</div>
+          <div class="role-desc">Works out when technology can help a community, and when people and strong local groups matter more.</div>
           <div class="role-meta">
             <span class="role-tag">Development / Public Interest</span>
             <span class="role-tag skills">Systems thinking + humility + data</span>
@@ -887,7 +889,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
           <a class="guest-tag" href="../guests/berkeley-dietvorst.html" title="Berkeley Dietvorst: what it takes for people to trust an algorithm" aria-label="Guest 6, Berkeley Dietvorst: what it takes for people to trust an algorithm">6</a>
         </div>
         </div>
-        <div class="role-desc">Designs products and algorithms around how people actually behave and what they trust, using interviews, testing, and data to make tools that get used well.</div>
+        <div class="role-desc">Designs products around how people really behave, using interviews and tests.</div>
         <div class="role-meta">
           <span class="role-tag">Design / HCI</span>
           <span class="role-tag skills">Research + empathy + prototyping</span>
@@ -902,7 +904,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
           <a class="guest-tag" href="../guests/berkeley-dietvorst.html" title="Berkeley Dietvorst: when to let data make the call" aria-label="Guest 6, Berkeley Dietvorst: when to let data make the call">6</a>
         </div>
         </div>
-        <div class="role-desc">Turns data and experiments into products and decisions inside organizations, deciding what to measure, what to test, and when to trust the numbers.</div>
+        <div class="role-desc">Uses data and tests to guide decisions: what to measure, what to try, and when to trust the numbers.</div>
         <div class="role-meta">
           <span class="role-tag">Product / Analytics</span>
           <span class="role-tag skills">Statistics + communication + judgment</span>
@@ -914,7 +916,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
           <div class="role-name" role="heading" aria-level="3">Data &amp; Society Communicator<br><span style="font-weight:400;font-size:11.5px;color:#8892b0">Author / Journalist / Educator</span></div>
           <div class="guest-tags"></div>
         </div>
-        <div class="role-desc">Translates research on data, behavior, and technology into clear, honest stories for the public, closing the gap between what researchers know and what people understand.</div>
+        <div class="role-desc">Turns research on data and technology into clear, honest stories for the public.</div>
         <div class="role-meta">
           <span class="role-tag">Media / Education</span>
           <span class="role-tag skills">Writing + curiosity + data literacy</span>

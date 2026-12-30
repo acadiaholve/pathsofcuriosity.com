@@ -111,7 +111,7 @@ footer.site a { display: inline-block; padding: 6px 2px; }
 .t-list li { display: flex; flex-wrap: wrap; align-items: center; column-gap: 14px; padding: 4px 0; border-bottom: 1px solid var(--line); }
 .t-list a { font-weight: 600; color: #fff; display: inline-flex; align-items: center; min-height: 44px; }
 .t-list span { font-size: 15px; color: var(--gray); }
-[hidden] { display: none !important; }
+[hidden]:not([hidden="until-found"]) { display: none !important; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 @media print {
   body { background: #fff; color: #000; }
@@ -537,6 +537,12 @@ blockquote.paste { margin-top: 16px; font-family: 'DM Sans', Arial, sans-serif; 
 .g-band .v-say, .g-band .v-say :is(blockquote, p, a) { color: #0a1140; border-color: rgba(10,17,64,.3); }
 .three .v-say { grid-column: 1 / -1; margin-top: 0; border-color: rgba(10,17,64,.3); } .three .v-say blockquote { color: #0a1140; } .three .v-say a { color: #0f38a0; }
 @media print { .v-say .hear { display: none; } }
+/* One series at a time on long pages: js/pages.js. Paper always gets everything. */
+.fold-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; }
+.fold-row h2, .fold-row h3 { margin-bottom: 0; } .fold-row .fold-b { flex: none; }
+.fold-row + .meta { margin-top: 6px; } .fold-row + ul { margin-top: 14px; }
+@media screen { .fold-shut:not([hidden="until-found"]) { display: none !important; } .fold-shut[hidden="until-found"] { margin: 0; } }
+@media print { .fold-shut { content-visibility: visible !important; } .fold-b { display: none; } }
 /* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
 @media screen {
 html[data-view="light"] { --white: #0a1140; --text: #2c345a; --gray: #4a5578; --gold: #0f38a0; --cobalt-light: #0f38a0; --navy: #e9f2ff; --panel: #fffdf9; --line: #d5d2c8; --focus: #0f38a0; color-scheme: light; }

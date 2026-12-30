@@ -594,6 +594,8 @@
   /* Tighter print (Dec 2026): let big sections flow across pages, keep each role and card whole */
   @media print {
     .cluster, .cluster-full { break-inside: auto !important; }
+    .cluster-full { break-before: page; }
+    .path-section { padding: 8px 0 !important; margin-bottom: 8px !important; } .paths-grid { gap: 8px !important; } .path-card { padding: 10px !important; } .path-card p { line-height: 1.4 !important; } .cluster-full { margin-bottom: 10px !important; } .footer { padding-top: 10px !important; } .footer-left p { line-height: 1.45 !important; }
     .question-block { margin-bottom: 8px !important; }
     .option { padding: 7px 12px !important; }
     .footer { margin-top: 12px !important; }
@@ -685,7 +687,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
   <!-- INTRO ROW -->
   <div class="intro-row">
     <div class="intro-box">
-      <p>AI is changing what lawyers, advocates, and public servants do, and raising new questions about rights, power, and fairness. It may replace some of their jobs and create others. People who can think across law, technology, and human impact may have an edge. This map shows the jobs, what they take and how to start.</p>
+      <p>AI is changing work in law and government, and raising new questions about rights and fairness. It may replace some jobs and create others. People who understand both law and technology may have an edge. This map shows the jobs, what they take and how to start.</p>
     </div>
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
@@ -721,7 +723,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/clarence-okoh.html" title="Clarence Okoh: fighting machine-made decisions through civil rights law" aria-label="Guest 5, Clarence Okoh: fighting machine-made decisions through civil rights law">5</a>
           </div>
           </div>
-          <div class="role-desc">Brings cases that test how constitutional rights apply to surveillance, location tracking, facial recognition, and other data collection, in courtrooms and in public debate.</div>
+          <div class="role-desc">Brings cases about privacy and rights, such as location tracking and facial recognition.</div>
           <div class="role-meta">
             <span class="role-tag">Law / Constitutional Law</span>
             <span class="role-tag skills">Writing + argument + tech literacy</span>
@@ -735,7 +737,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/clarence-okoh.html" title="Clarence Okoh: racial equity and AI policy advocacy" aria-label="Guest 5, Clarence Okoh: racial equity and AI policy advocacy">5</a>
           </div>
           </div>
-          <div class="role-desc">Challenges automated decisions in lending, hiring, and criminal justice that treat people unfairly, working through courts, regulators, and public advocacy.</div>
+          <div class="role-desc">Fights unfair decisions made by software in lending, hiring and criminal justice.</div>
           <div class="role-meta">
             <span class="role-tag">Law / Civil Rights</span>
             <span class="role-tag skills">Law + data literacy + empathy</span>
@@ -762,7 +764,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/veena-dubal.html" title="Veena Dubal: law and the algorithmic management of workers" aria-label="Guest 2, Veena Dubal: law and the algorithmic management of workers">2</a>
           </div>
           </div>
-          <div class="role-desc">Studies how pay, scheduling, and firing decisions made by apps are covered (or not) by the law, and proposes how workplace rules should change.</div>
+          <div class="role-desc">Studies what the law says when an app sets pay, schedules or firing, and how the rules should change.</div>
           <div class="role-meta">
             <span class="role-tag">Law / Labor Studies</span>
             <span class="role-tag skills">Research + legal reasoning</span>
@@ -776,7 +778,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/veena-dubal.html" title="Veena Dubal: what the law says when the boss is an algorithm" aria-label="Guest 2, Veena Dubal: what the law says when the boss is an algorithm">2</a>
           </div>
           </div>
-          <div class="role-desc">Helps workers understand and challenge decisions made by apps and automated systems, and pushes for rules that give workers a voice in how those systems are used.</div>
+          <div class="role-desc">Helps workers understand and challenge decisions made by apps, and pushes for a say in how they’re used.</div>
           <div class="role-meta">
             <span class="role-tag">Advocacy / Labor</span>
             <span class="role-tag skills">Organizing + communication</span>
@@ -803,7 +805,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/maura-grossman.html" title="Maura Grossman: helped write the playbook for responsible AI-assisted document review" aria-label="Guest 3, Maura Grossman: helped write the playbook for responsible AI-assisted document review">3</a>
           </div>
           </div>
-          <div class="role-desc">Uses AI tools to search millions of documents for evidence, and designs the checks that make sure the results are accurate, defensible, and fair to both sides.</div>
+          <div class="role-desc">Uses AI to search millions of documents for evidence, and checks that the results are accurate and fair.</div>
           <div class="role-meta">
             <span class="role-tag">Law / Legal Tech</span>
             <span class="role-tag skills">Data skills + legal process</span>
@@ -817,7 +819,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/jennifer-leonard.html" title="Jennifer Leonard: Founder, Creative Lawyers" aria-label="Guest 6, Jennifer Leonard: Founder, Creative Lawyers">6</a>
           </div>
           </div>
-          <div class="role-desc">Helps law firms, courts, and legal departments adopt new tools and rethink how legal work gets done, and what lawyers should be trained to do.</div>
+          <div class="role-desc">Helps law firms and courts use new tools, and rethinks how legal work gets done.</div>
           <div class="role-meta">
             <span class="role-tag">Law / Management</span>
             <span class="role-tag skills">Strategy + change management</span>
@@ -845,7 +847,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/clarence-okoh.html" title="Clarence Okoh: AI policy advocacy" aria-label="Guest 5, Clarence Okoh: AI policy advocacy">5</a>
           </div>
           </div>
-          <div class="role-desc">Researches how technology affects communities and drafts recommendations for lawmakers, regulators, and companies on how to govern it responsibly.</div>
+          <div class="role-desc">Studies how technology affects communities, and advises lawmakers and companies on the rules.</div>
           <div class="role-meta">
             <span class="role-tag">Policy / Government</span>
             <span class="role-tag skills">Research + writing + data literacy</span>
@@ -859,7 +861,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
             <a class="guest-tag" href="../guests/ramesh-srinivasan.html" title="Ramesh Srinivasan: who controls the internet and who gets left out" aria-label="Guest 4, Ramesh Srinivasan: who controls the internet and who gets left out">4</a>
           </div>
           </div>
-          <div class="role-desc">Studies who controls digital infrastructure and platforms, and works with communities around the world so that more voices shape the technology that affects them.</div>
+          <div class="role-desc">Studies who controls the internet, and works with communities around the world to give more people a say.</div>
           <div class="role-meta">
             <span class="role-tag">Social Science / Policy</span>
             <span class="role-tag skills">Listening + interviewing + analysis</span>
@@ -889,7 +891,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
           <a class="guest-tag" href="../guests/maura-grossman.html" title="Maura Grossman: Research Professor, University of Waterloo" aria-label="Guest 3, Maura Grossman: Research Professor, University of Waterloo">3</a>
         </div>
         </div>
-        <div class="role-desc">Teaches future lawyers, publishes research on how law applies to new technology, and informs courts and lawmakers with evidence.</div>
+        <div class="role-desc">Teaches future lawyers. Studies how the law applies to new technology, and shares the evidence with courts and lawmakers.</div>
         <div class="role-meta">
           <span class="role-tag">Academia / Law</span>
           <span class="role-tag skills">Research + teaching</span>
@@ -903,7 +905,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
           <a class="guest-tag" href="../guests/jennifer-leonard.html" title="Jennifer Leonard: what law students should be learning to do" aria-label="Guest 6, Jennifer Leonard: what law students should be learning to do">6</a>
         </div>
         </div>
-        <div class="role-desc">Rethinks what law students and professionals need to learn as AI handles routine research and drafting, building skills like judgment, ethics, and client trust.</div>
+        <div class="role-desc">Rethinks what lawyers need to learn as AI does more routine work: judgment, ethics and earning trust.</div>
         <div class="role-meta">
           <span class="role-tag">Education / Professional Training</span>
           <span class="role-tag skills">Teaching + program design</span>
@@ -915,7 +917,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
           <div class="role-name" role="heading" aria-level="3">Civic Tech Communicator<br><span style="font-weight:400;font-size:11.5px;color:#8892b0">Journalist / Author / Public Educator</span></div>
           <div class="guest-tags"></div>
         </div>
-        <div class="role-desc">Explains laws, rights, and technology to the public in clear, honest language, so people know when a decision about their life is being made by a machine.</div>
+        <div class="role-desc">Explains laws, rights and technology in plain words, so people know when a machine is deciding about them.</div>
         <div class="role-meta">
           <span class="role-tag">Media / Civic Education</span>
           <span class="role-tag skills">Writing + curiosity + legal literacy</span>
