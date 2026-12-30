@@ -28,7 +28,7 @@ STEPS = [
     ("Find your spark", "<a href=\"career-quiz.html\">Take the career quiz</a>. Your result names a guest to hear first and jobs to look up."),
     ("Hear from someone who does it", "<a href=\"year-1.html#guests\">Pick a guest</a> and play their episode."),
     ("See how they got there", "On the same page, read the guest\u2019s Path Finder: the turns from college to today, detours included."),
-    ("Keep going", "Look up a job in the <a href=\"careers.html\">career library</a>, or pick a book from the <a href=\"bookshelf.html\">Guest Bookshelf</a>."),
+    ("Keep going", "Look up a job in the <a href=\"careers.html\">career library</a>, <a href=\"games.html\">play a game</a>, or pick a book from the <a href=\"bookshelf.html\">Guest Bookshelf</a>."),
 ]
 
 def body(series, q_icon):

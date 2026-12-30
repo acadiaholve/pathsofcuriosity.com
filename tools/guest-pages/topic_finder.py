@@ -7,6 +7,7 @@ is corrected, correct the quote too. "words" are extra search words that should 
 Searching happens in the visitor's browser. What someone types is never sent anywhere or counted.
 """
 import html, json, pathlib, sys
+import connect
 import clip_guide, transcripts
 from site_data import SERIES
 e = html.escape
@@ -115,7 +116,7 @@ def question_body(q, questions, gs):
 </div></section>
 <section class="band alt" aria-labelledby="talk"><div class="wrap">
   <h2 id="talk">Think or talk about it</h2>
-  <p class="lede">{e(q["talk"])}</p>
+  <p class="lede">{e(q["talk"])}</p>{connect.next_links(q["slug"], "../")}
 </div></section>
 <section aria-labelledby="more"><div class="wrap">
   <h2 id="more">More questions</h2>

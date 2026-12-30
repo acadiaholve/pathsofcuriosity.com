@@ -509,3 +509,10 @@ blockquote.paste { margin-top: 16px; font-family: 'DM Sans', Arial, sans-serif; 
 
 /* Guest pages: transcript and lesson links share one line */
 .hero .t-link:not(.clip-link) { display: inline-block; margin: 6px 24px 0 0; }
+/* Links to the majors guide on job, guest and quiz pages, in the guide's own colors. The repeated class outranks the link color of .band.alt */
+.mj-h { margin: 26px 0 10px; }
+.mj-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.mj-chips.mj-chips.mj-chips.mj-chips li a { display: flex; align-items: center; min-height: 40px; padding: 5px 14px; border-radius: 8px; background: var(--m, #fff); color: #0a1140; font-weight: 600; font-size: 15px; line-height: 1.2; text-decoration: none; }
+.mj-chips.mj-chips.mj-chips.mj-chips li a:hover { background: #fff; text-decoration: underline; } .mj-chips a:focus-visible { outline-color: #fff; }
+.mj-health { --m: #ffc4bb; } .mj-science { --m: #cbf2b6; } .mj-computing { --m: #c0e0ff; } .mj-engineering { --m: #ffd09c; } .mj-business { --m: #fff4ae; } .mj-society { --m: #e0d4ff; } .mj-education { --m: #ecdfce; } .mj-humanities { --m: #b0f1e8; } .mj-arts { --m: #ffd0ee; }
+@media print { .mj-chips.mj-chips.mj-chips.mj-chips li a { background: none; color: #000; min-height: 0; padding: 0 10px 0 0; } }
