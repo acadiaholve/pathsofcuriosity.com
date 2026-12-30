@@ -6,6 +6,7 @@ arg|AI wrote half of it. Who owns it?|You do|You had the idea and shaped it.|It 
 fit|Reading|Finding the right word|Making things up
 try|Learn a poem by heart|Say it to someone. Then write one page in the same style about your own street.|Pick a poem|0
 pick|Which line shows you she’s nervous?|She was very nervous.=That tells you. Can you see it?|*She folded the ticket until it wouldn’t fold anymore.=Yes. You can see her hands.|She was super, super nervous.=More words, same problem.
+play|trim|This opening is slow. Cut the four lines it doesn’t need.|Now read what’s left. Nobody told you how she feels, and you know anyway.|She stood on the platform.~Keep it. We need to know where she is.|*She was very nervous.~That tells us. The ticket will show us.|She folded her ticket in half, then in half again, until it wouldn’t fold.~Keep it. This is how we know she’s nervous.|*The ticket was made of paper.~We know what tickets are made of.|The train came.~Keep it. Something has to happen.|*It was a train she had to make a decision about.~Let the reader wonder.|She didn’t move.~Keep it. It’s the best line here.|*She just couldn’t decide.~The line before it already said so, and said it better.
 say|jennifer-leonard|The ability to take complex facts and tell stories about them|a liberal arts major who became a lawyer, on what will stay valuable
 near|journalism|history|philosophy|communication-and-media-studies
 @history
@@ -26,6 +27,7 @@ arg|Is learning a language still worth it?|Why bother|An app can translate your 
 fit|Travel|Talking to people|Music and movies from everywhere
 try|Translate a song|Do it yourself, then run it through an app. Where does it lose the joke or the feeling?
 pick|In Spanish, “tomar el pelo” means “to take the hair.” What is it really saying?|To get a haircut=An app might think so too.|*To tease someone=Yes. In English, we pull your leg instead. Also strange!|To be bald=No, but good guess.
+play|rounds|Word for word, it makes no sense. What does it really mean?|A dictionary gives you the words. Knowing people gives you the meaning.|Spanish: “tomar el pelo,” to take the hair~To tease someone~To cut it short~To worry a lot~In English, we pull your leg instead.|Japanese: “neko no te mo karitai,” to want to borrow a cat’s paws~To be very, very busy~To be good with animals~To want a rest~You’d take help from anyone, even a cat.|German: “Tomaten auf den Augen haben,” to have tomatoes on your eyes~To miss something obvious~To be very hungry~To feel embarrassed~Everyone else can see it.|Portuguese: “pagar o pato,” to pay the duck~To take the blame for someone else~To spend too much money~To make a bad trade~You didn’t do it, but you pay for it.
 near|linguistics|international-relations|hospitality-and-tourism|secondary-education
 @philosophy
 b|Give advice about right and wrong|Americans rated an AI’s advice slightly more moral than a newspaper ethics expert’s. That doesn’t make it right.
@@ -46,6 +48,7 @@ arg|Should you ask AI about faith?|To look things up|It can find a passage fast.
 fit|What people believe|Big questions|Listening with respect
 try|Visit, with permission|Go to a service or open house of a faith you don’t know. Bring a friend. Write down three questions and ask one.
 pick|You’re visiting a place of worship and you’re not sure what to do. Best move?|Copy everyone exactly=Some parts may be just for members.|*Ask someone quietly=Yes. People are usually glad you asked.|Take lots of photos=Ask first. It may not be allowed.
+play|rounds|One idea, four traditions. Where is each line from?|Hard to tell apart, isn’t it? Scholars ask why so many people came to the same idea.|“What is hateful to you, do not do to your fellow.”~Judaism: Rabbi Hillel~Christianity: Jesus~Buddhism: the Udanavarga~Hillel said the rest is explanation.|“Hurt not others in ways that you yourself would find hurtful.”~Buddhism: the Udanavarga~Judaism: Rabbi Hillel~Islam: the Prophet Muhammad~It’s from an early collection of Buddhist verses.|“In everything do to others as you would have them do to you.”~Christianity: Jesus~Islam: the Prophet Muhammad~Confucian teaching: Confucius~It’s in the Gospel of Matthew.|“What you do not wish for yourself, do not do to others.”~Confucian teaching: Confucius~Christianity: Jesus~Judaism: Rabbi Hillel~It’s in the Analects, a book of his sayings.
 near|philosophy|anthropology|history|social-work
 @ethnic-and-gender-studies
 b|Judge people by how they talk|AI does it too. It judged speakers of African American English more harshly for the same ideas.
@@ -55,6 +58,7 @@ arg|Can AI be made fair?|We can fix it|Researchers are looking for better ways.|
 fit|Fairness|People’s stories|Asking who’s missing
 try|Ask, then check|Ask an older relative about a time they were treated unfairly. Does your history textbook cover it?
 pick|Your history book has 40 people in it. Three are women. Why?|Women did less=Think about who wrote the book.|*Someone chose who to put in=Yes. Every history leaves people out. Who else is missing?|There were fewer women=There were not!
+play|page|You’re writing the page on the first Moon landing. There’s room for three people. Who goes in?|Tap three names.|Neil Armstrong~was the first person to walk on the Moon.|Michael Collins~flew the ship around the Moon, alone, while the others landed.|Katherine Johnson~worked out flight paths and checked the math.|Margaret Hamilton~led the team that wrote the ship’s software.|Farouk El-Baz~helped choose where to land and trained the crews to read the Moon from above.|Hazel Fellows~sewed the spacesuits with a team of seamstresses. Each one had 21 thin layers.|The memory weavers~wove the computer’s memory by hand, wire by wire.|John Houbolt~pushed the plan for how to land when others said no.
 near|sociology|history|political-science|communication-and-media-studies
 @linguistics
 b|Test a theory about language|Linguists asked if AI could learn languages no human could. In one study it struggled, a bit as people would.
@@ -64,4 +68,5 @@ arg|Do chatbots explain how language works?|Yes|One linguist says they beat the 
 fit|Word games|Languages|Codes and patterns
 try|Crack a language|Solve a puzzle in a language you’ve never seen. You don’t need to speak it.|NACLO puzzles|0
 pick|In a made-up language, “bilu” is cat and “bilumo” is cats. “Tano” is dog. What’s “dogs”?|Bitano=Look at what changed at the end.|*Tanomo=Yes. You just worked out a grammar rule.|Motano=Close! Which end does it go on?
+play|build|These words are Turkish. Work out how they’re built, then make new ones.|Tap the pieces in order.
 near|world-languages|speech-language-and-hearing-sciences|cognitive-science|computer-science

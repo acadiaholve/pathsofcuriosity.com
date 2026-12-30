@@ -148,9 +148,48 @@
   }
   function clock(s) { return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
 
+  // Spelling help: a word nobody used and no page has is swapped for the closest word we do have ("psycology" finds psychology)
+  var words;
+  function far(a, b, max) { // letters to add, drop, change or swap to turn a into b
+    var p2, p = [], c, i, j; if (Math.abs(a.length - b.length) > max) return 9;
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      c = [i];
+      for (j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], p2[j - 2] + 1);
+      }
+      p2 = p; p = c;
+    }
+    return p[b.length];
+  }
+  function spelled(d, q) {
+    if (!words) {
+      words = {};
+      d.guests.forEach(function (g) { g.p.forEach(function (x) { split(x[2]).forEach(function (w) { words[w] = (words[w] || 0) + 1; }); }); split(g.name).forEach(function (w) { words[w] = (words[w] || 0) + 50; }); });
+      d.site.forEach(function (r) { [r[1], r[2], r[4]].forEach(function (t, i) { split(t).forEach(function (w) { words[w] = (words[w] || 0) + (i ? 5 : 50); }); }); });
+    }
+    var stems = {}; Object.keys(words).forEach(function (w) { stems[stem(w)] = 1; });
+    var changed = false, list = split(q).map(function (w) {
+      if (w.length < 4 || STOP[w] || /\d/.test(w) || stems[stem(w)] || alike[stem(w)] || ALSO[stem(w)]) return w;
+      if (Object.keys(words).some(function (x) { return x.indexOf(w) === 0; })) return w; // the start of a word we have
+      var max = w.length > 6 ? 2 : 1, best = '', by = 0;
+      Object.keys(words).forEach(function (x) {
+        if (x.length < 4) return;
+        var n = far(w, x, max); if (n > max) return;
+        var s = (max + 1 - n) * 1000 + (x[0] === w[0] ? 500 : 0) + Math.min(words[x], 400); if (s > by) { by = s; best = x; }
+      });
+      if (!best) return w; changed = true; return best;
+    });
+    return changed ? list.join(' ') : '';
+  }
+
   function show(d, q) {
+    var other = spelled(d, q), said = q;
+    if (other) q = other;
     var look = plan(q), typed = terms(q), rare = 0, title = q.length > 80 ? q.slice(0, 80) + '\u2026' : q;
     out.textContent = '';
+    if (other) out.appendChild(el('p', 'fine', 'We didn\u2019t find \u201c' + (said.length > 80 ? said.slice(0, 80) + '\u2026' : said) + '\u201d, so these are for \u201c' + title + '.\u201d'));
     typed.forEach(function (t) { rare += idf(t); });
     var questions = d.questions.map(function (x) {
       var w = {}, own = {}, s = 0, close = false;
@@ -223,6 +262,7 @@
       head.textContent = 'Nothing found for \u201c' + title + '\u201d';
       var p = el('p', '', 'Try one or two main words, like \u201cprivacy\u201d or \u201ccollege,\u201d or pick a question below. If no guest has talked about it yet, ');
       p.appendChild(link('index.html#ask', 'send us your question')); p.appendChild(document.createTextNode(' for a future interview.')); out.appendChild(p);
+      var j = el('p', '', 'Looking for a job we don\u2019t have a page for? '); j.appendChild(link('https://www.mynextmove.org/', 'Search every job on My Next Move')); j.appendChild(document.createTextNode(', free from the US Department of Labor.')); out.appendChild(j);
     }
   }
 
