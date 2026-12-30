@@ -39,10 +39,56 @@
           it.hidden = !on;
           if (on && it.matches('li, article')) shown++;
         });
+        if (window.foldOpen) window.foldOpen(q);
         if (status) { var noun = status.getAttribute('data-noun') || 'items'; status.textContent = 'Showing ' + shown + ' ' + (shown === 1 ? noun.replace(/s$/, '') : noun) + '.'; }
       });
     });
   }
+
+  // Long pages show one series at a time (clip guide, lessons, All episodes). Without this script, and on paper, everything shows.
+  (function () {
+    var blocks = [].slice.call(document.querySelectorAll('[data-fold]')), found = 'onbeforematch' in document;
+    if (blocks.length < 2) return;
+    var folds = blocks.map(function (el, i) {
+      var h = el.querySelector('h2, h3'), list = el.querySelector('ul'), row = document.createElement('div'), b = document.createElement('button');
+      var F = { el: el, list: list, b: b, name: h.textContent.trim(), n: el.getAttribute('data-fold') };
+      list.id = list.id || 'fold-' + (i + 1); row.className = 'fold-row'; b.type = 'button'; b.className = 'btn fold-b'; b.setAttribute('aria-controls', list.id);
+      h.parentNode.insertBefore(row, h); row.appendChild(h); row.appendChild(b);
+      b.addEventListener('click', function () {
+        var y = b.getBoundingClientRect().top;
+        if (F.on) set(F, false); else only(F);
+        scrollBy({ top: b.getBoundingClientRect().top - y, behavior: 'instant' }); // the button stays under the finger
+      });
+      // the browser's own "find on page" opens the series it finds a word in
+      list.addEventListener('beforematch', function () { set(F, true); });
+      return F;
+    });
+    function set(F, on) {
+      F.on = on; F.b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      F.b.innerHTML = on ? 'Hide' : 'Show ' + F.n; var s = document.createElement('span'); s.className = 'sr-only'; s.textContent = ': ' + F.name; F.b.appendChild(s);
+      F.list.classList.toggle('fold-shut', !on);
+      if (on) F.list.removeAttribute('hidden'); else if (found) F.list.setAttribute('hidden', 'until-found');
+    }
+    function only(F) { folds.forEach(function (x) { set(x, x === F); }); }
+    function go(hash) {
+      var t = hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1))), F = t && folds.filter(function (x) { return x.el.contains(t); })[0];
+      if (F) { if (!F.on) only(F); t.scrollIntoView(); }
+      return F;
+    }
+    window.foldOpen = function (q) { folds.forEach(function (x) { set(x, q === 'all' || x.el.getAttribute('data-q') === q); }); };
+    // start with the first series that has something to play or open
+    only(folds.filter(function (x) { return x.list.querySelector('.btns a, a.btn, .lesson-files a'); })[0] || folds[0]);
+    var all = document.querySelector('.filters [data-filter="all"]'), st = document.getElementById('filter-status');
+    if (all) { all.setAttribute('aria-pressed', 'false'); st.textContent = st.textContent.replace('Showing ', '').replace('.', '') + ' in ' + folds.length + ' series. Pick one, or open them all with \u201cAll topics\u201d.'; }
+    var jump = document.querySelector('.qnav');
+    if (jump) { var o = document.createElement('button'); o.type = 'button'; o.className = 'btn'; o.textContent = 'Open all'; o.addEventListener('click', function () { window.foldOpen('all'); }); jump.appendChild(o); }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a && a.hash === location.hash) go(a.hash);
+    });
+    window.addEventListener('hashchange', function () { go(location.hash); });
+    if (go(location.hash)) window.addEventListener('load', function () { go(location.hash); });
+  })();
 
   // Phone menu (same behavior as the home page)
   var nav = document.querySelector('.site-nav'), btn = document.querySelector('.nav-toggle');

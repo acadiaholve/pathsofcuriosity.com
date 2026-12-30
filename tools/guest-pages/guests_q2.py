@@ -14,7 +14,7 @@ G = [
    "He wasn\u2019t sure law school was for him. After college he did election organizing, then became an ACLU field organizer, helping ordinary people contact their elected officials about civil liberties."),
   ("Fork", "fork", "Watching ACLU lawyers in court, he realized: \u201cOh, actually, I want to go to law school.\u201d",
    "Seeing ACLU lawyers in the courts, he realized, \u201cOh, actually, I want to go to law school. That\u2019s the set of skills I really want.\u201d After law school he worked for a year as a law clerk, helping a judge research and write decisions."),
-  ("Detour", "detour", "His fellowship ended with no job on his issue, so he took a digital privacy role instead.",
+  ("Turn", "detour", "His fellowship ended with no job on his issue, so he took a digital privacy role instead.",
    "He came to the ACLU on a one-year fellowship. When it ended there was no permanent job on those issues, but there was one on privacy and technology, which he had no experience in. \u201cThe stars aligned for me. I got the job, and I grew into it.\u201d"),
   ("Today", "today", "Won Carpenter v. United States at the Supreme Court. Leads ACLU privacy work.", None),
  ],
@@ -40,7 +40,7 @@ G = [
  "stops": [
   ("Spark", "spark", "In college: \u201cI want to make the world a more just and equal place.\u201d She didn\u2019t know how yet.",
    "As a student she had no clear plan, only a purpose: \u201cI want to make the world a more just and equal place.\u201d A mentor told her things fall into place if you follow your passion and work with integrity."),
-  ("Detour", "detour", "Took a break from grad school to work as a public interest lawyer.",
+  ("Turn", "detour", "Took a break from grad school to work as a public interest lawyer.",
    "In graduate school she wondered, \u201cOh my gosh, I don\u2019t know if I want to be an academic.\u201d So she took a break from school to work as a public interest lawyer, using the law to help people and communities, and later went back."),
   ("Leap", "leap", "Went back to academia unsure she\u2019d make it. She TA\u2019d her way through law school debt-free.",
    "Going back, she wasn\u2019t sure she would succeed. She worked as a teaching assistant and won fellowships, so she finished law school without debt."),
@@ -55,7 +55,7 @@ G = [
  "recommended_note": "Dr. Dubal called Labor Notes \u201ca wonderful resource for news about what\u2019s going on with law and organizing in the country.\u201d She described The Dig as \u201cvery academic\u201d but full of good information about political economy.",
  "recommended": [
   {"kind": "Website and podcast", "title": "Labor Notes", "meta": "News on labor law and organizing", "url": "https://labornotes.org/"},
-  {"kind": "Podcast", "title": "The Dig", "meta": "Podcast on politics and political economy", "url": "https://www.thedigradio.com/"},
+  {"kind": "Podcast", "title": "The Dig", "meta": "Politics and political economy", "url": "https://www.thedigradio.com/"},
  ],
 },
 {
@@ -71,7 +71,7 @@ G = [
    "At Brown University she \u201chad no idea what I wanted to be when I grew up.\u201d She had a talent for art, hated math, and her family wanted doctors and lawyers."),
   ("Fork", "fork", "Became a clinical psychologist for almost ten years, like her mother.",
    "Inspired by her mother, she became a clinical psychologist and practiced for close to a decade. But she found she was \u201cneither a great listener nor a very patient person.\u201d"),
-  ("Detour", "detour", "In her 30s, went back to law school and lived in a dorm. Then became a trial lawyer in New York.",
+  ("Turn", "detour", "In her 30s, went back to law school and lived in a dorm. Then became a trial lawyer in New York.",
    "In her 30s she went back to law school full-time and lived in a dorm. She became a litigator, a lawyer who handles lawsuits, at a top New York firm, and when cases held millions of emails, she turned to AI to find the ones that mattered."),
   ("Today", "today", "Computer science professor who helps courts use AI fairly, from evidence to deepfakes.", None),
  ],
@@ -95,7 +95,7 @@ G = [
    "At Stanford in the late \u201990s he was a college radio DJ and played in bands. Hip-hop and punk culture taught him to look at everything in terms of who does or doesn\u2019t have a voice."),
   ("Fork", "fork", "Studied engineering (\u201cmy parents kind of made me\u201d) plus anthropology, literature and more.",
    "He studied engineering because \u201cmy parents kind of made me do engineering,\u201d and he\u2019s glad he did. He also took comparative literature, anthropology, sociology, geography and economics."),
-  ("Detour", "detour", "Moved to Amsterdam to work at an AI startup, and DJed for a pirate radio station on the side.", None),
+  ("Turn", "detour", "Moved to Amsterdam to work at an AI startup, and DJed for a pirate radio station on the side.", None),
   ("Today", "today", "UCLA professor, author and podcaster asking who technology really serves.", None),
  ],
  "advice_label": "What he wishes he\u2019d known",
@@ -120,7 +120,7 @@ G = [
  "now": "National Director of Civil Rights and Technology, TechTonic Justice",
  "bio": [
   "Clarence Okoh is a civil rights attorney who works with communities facing injustice from AI and other new technologies. When we recorded, he was senior attorney for civil rights and technology at TechTonic Justice, a national organization focused on how AI affects low-income communities.",
-  "He co-founded the NOTICE Coalition (No Tech Criminalization in Education), was an inaugural Just Tech Fellow at the Social Science Research Council, and was a civil rights litigator and Equal Justice Works Fellow at the NAACP Legal Defense Fund. An Alabama native, he traces his life\u2019s work to his family\u2019s history of racial injustice in the Deep South.",
+  "He co-founded the NOTICE Coalition (No Tech Criminalization in Education), was an inaugural Just Tech Fellow at the Social Science Research Council, and was a civil rights litigator and Equal Justice Works Fellow at the NAACP Legal Defense Fund. An Alabama native, he traces his life\u2019s work to his family\u2019s experience of racial injustice in the Deep South.",
  ],
  "key_quote": "AI is not going to define the future. Our communities will.",
  "stops": [
@@ -155,7 +155,7 @@ G = [
  "stops": [
   ("Spark", "spark", "A liberal arts major who went to law school because \u201cyou could do anything with a law degree.\u201d",
    "She graduated from college at the end of the \u201990s, when many liberal arts majors went to law school because \u201cyou could do anything with a law degree.\u201d She found law school very stressful."),
-  ("Detour", "detour", "Left a big law firm quickly for Philadelphia\u2019s Law Department, \u201cthe emergency room for lawyers.\u201d", None),
+  ("Turn", "detour", "Left a big law firm quickly for Philadelphia\u2019s Law Department, \u201cthe emergency room for lawyers.\u201d", None),
   ("Leap", "leap", "Built Penn Law\u2019s first professional development program and became its chief innovation officer.", None),
   ("Today", "today", "After COVID, she took the leap and started Creative Lawyers, helping law adapt to AI.", None),
  ],

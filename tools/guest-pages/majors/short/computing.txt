@@ -1,0 +1,141 @@
+@information-technology-and-information-systems
+b|Answer a help desk question|One company gave 5,172 support agents an AI helper. They solved 15% more problems an hour on average.
+b|Sort through security alerts|AI can do it. A review found big gaps in testing these tools in real workplaces.
+p|Calm someone locked out before a deadline|That takes patience, and a person.
+arg|Will there be fewer support jobs?|Maybe|AI can take the easy questions.|Maybe not|When one company gave its help desk an AI helper, newer workers improved the most.|It could go either way.
+fit|Fixing things|Being the one people call|Computers
+try|Map your network|Draw every device on your home Wi-Fi (ask first). Which could you turn off without anyone noticing?|Safety tips|0
+pick|The Wi-Fi is down for everyone in the house. What do you check first?|Your phone=If it’s down for everyone, your phone isn’t the problem.|*The router=Yes. Look at the thing everyone shares.|The weather=Rarely. Start closer to home.
+play|fix|A website won’t open on your laptop. You get two checks. What’s broken?|Choose the checks that tell you the most.|2|My laptop~The router~The internet company~That website|Try it on your phone, same Wi-Fi~It opens.~Nothing opens.~Nothing opens.~Other sites open. This one doesn’t.|Look at the router’s lights~All normal.~All off.~The internet light is red.~All normal.|Ask a neighbor with the same internet company~Theirs works.~Theirs works.~Theirs is out too.~Theirs works, except that site.|Restart the laptop~It opens now.~No change.~No change.~No change.
+near|cybersecurity|computer-science|business-administration|health-information-and-informatics
+@mathematics
+a|Win gold at a math contest|In 2025, Google’s AI solved five of six problems at the International Mathematical Olympiad.
+b|Crack an open problem|A chatbot paired with a strict checker found better answers to a well-known one.
+p|Decide which questions matter|Someone has to choose the problem, then explain the answer so others get it.
+arg|Is AI really reasoning?|Looks like it|Newer systems keep getting better.|Maybe it’s a shortcut|One 2025 study found right answers often came from patterns instead of sound proofs.|People still argue about it.
+fit|Puzzles|Patterns|Proving you’re right
+try|Prove it|Two odd numbers always add up to an even one. Show why with a drawing. Then ask a chatbot. Did it skip a step?
+monty|Three doors, one car. Pick a door. Then decide: stay or switch?
+say|shohini-ghose|What are the reasons it happens?|quantum physicist, on what to ask when AI hands you an equation
+near|statistics|physics|actuarial-science|computer-science
+@chemistry
+b|Pick the next experiment|Some labs join robots with AI that chooses what to try next.
+b|Ace a chemistry test|On more than 2,700 questions, the best AI beat the best human chemists in the study on average. It also failed some basic tasks.
+p|Know what might explode|Someone in the room has to.
+arg|AI finds a new molecule. Who owns it?|The AI’s owner?|They built the tool.|A person?|Patent laws recognize only human inventors.|It isn’t settled.
+fit|Mixing things|Being careful|Asking what stuff is made of
+try|Cabbage chemistry|Soak red cabbage in hot water. Add a little to vinegar, baking soda and lemon juice. Watch the colors.|Why it works|0
+ph|Cabbage water changes color. Drop something in.
+near|biochemistry-and-molecular-biology|materials-science-and-engineering|chemical-engineering|food-science
+@cybersecurity
+a|Write a scam email with no spelling mistakes|AI can do this now, so “look for typos” doesn’t work anymore.
+b|Find a hole in a system|A team of AI programs did up to 4.3 times better than earlier ones on test copies of real systems.
+p|Decide what’s right|Testing a system without permission is a crime, even if you mean well.
+arg|Who gains more from AI?|The attackers|Better scams, faster.|The defenders|The same tools can find the holes first.|Experts disagree, and it may keep changing.
+fit|Thinking like a burglar|Puzzles|Keeping people safe
+try|Play Bandit|It’s a free game that teaches security one level at a time. Only practice on systems that invite you in.|Start level 0|0
+cipher|A secret message! Slide until you can read it.|PHHW PH DW WKH OLEUDUB
+near|computer-science|information-technology-and-information-systems|criminal-justice-and-criminology|mathematics
+@information-science
+b|Catch a chatbot making things up|Researchers built a method that warns when one is probably inventing an answer.
+p|Work out what someone is really asking|It’s often not the first thing they say.
+p|Decide what to keep and what to share|That’s about privacy and fairness.
+arg|Does AI search make us better informed?|It’s fast|You get an answer in seconds.|From where?|It can hide where the answer came from.|Try it both ways and compare.
+fit|Finding things|Helping people|Asking where that came from
+try|Check its homework|Ask a chatbot about your town’s history and ask for sources. Look up each one. How many are real?
+pick|Two websites disagree. What should you do first?|Pick the nicer-looking one=Looks are cheap.|Pick the first result=First doesn’t mean right.|*See who wrote each one=Yes. Then look for a third source.
+play|spot|Follow one story from the study to your phone. Tap the line where it stops being true.|Study: “In a group of 30 students, those who ate chocolate scored slightly higher on one quiz.”=0=Small and careful. That’s how a study should sound.|News: “Chocolate eaters did a little better on a quiz, small study finds.”=0=Shorter, but still fair.|Blog: “Chocolate makes you smarter, study shows.”=1=Yes. The study saw two things happen together. It never showed that one caused the other.|Post: “Eat chocolate before every test!”=0=Bad advice, but it only repeats a mistake that was already there. Go back one step.
+near|history|data-science-and-analytics|human-computer-interaction|communication-and-media-studies
+@physics
+a|Decide in 50 billionths of a second|Particle smashers make too much data to keep. One team’s AI flags the odd events that fast.
+b|Do physics homework|In a small study, students used ChatGPT. Nearly half the time, they believed an answer that was wrong.
+p|Build the experiment|Someone still has to turn the screws.
+arg|AI finds a pattern nobody understands. Is that physics?|Yes|It works, so use it.|No|If no one knows why, are we done?|Physicists are arguing about this one.
+fit|Asking why, a lot|Math|Taking things apart
+try|Bounce a ball|Drop it from five heights and measure each bounce. Can you predict a sixth?|Try a simulation|0
+pick|Drop a hammer and a feather on the Moon. Which lands first?|The hammer=On Earth, yes, because of air. The Moon has none.|The feather=Not even there.|*They tie=Yes. An astronaut tried it in 1971.
+play|drop|Drop a hammer and a feather. Which lands first?
+say|noah-kurinsky|Having something that can do more CAD is great, but you still need a really flat surface that doesn’t have rust on it and a really good screw.|who builds dark matter detectors
+near|astronomy-and-astrophysics|mathematics|electrical-engineering|music
+@statistics
+b|Run the numbers|In a small test, ChatGPT earned about 86% of the points. It needed very exact instructions.
+p|Say what the numbers really mean|ChatGPT, Gemini and Claude all repeated a mistake statisticians warn about.
+p|Plan the study|No program can rescue data that was collected badly.
+arg|AI lets anyone run an analysis. Good news?|Yes|More people can ask questions with data.|Uh oh|There could be more bad analysis to clean up.|It could mean less work for statisticians, or more.
+fit|Games of chance|Doubting headlines|Patterns
+try|Flip a coin|Flip it 20 times and count the heads. Do that ten times. How often did you get exactly 10?|Play with real data|0
+coins|Flip 20 coins. How often do you get exactly 10 heads?
+near|mathematics|data-science-and-analytics|actuarial-science|public-health
+@data-science-and-analytics
+b|Clean up messy data|Teams tested 26 AI models on data work. They found real strengths and clear weaknesses.
+b|Explain a chart|Chatbots sometimes give wrong explanations, and the answer can change.
+p|Ask who is missing|The data can’t tell you who was never counted.
+arg|Will AI do the whole job?|Maybe|It can do many of the steps.|Not the first step|Somebody has to know what the city or company needs.|Doing one step well isn’t the whole job.
+fit|Patterns|Drawing charts|Being a bit nosy
+try|Lie with a chart|Track your sleep for a week. Draw one fair chart and one that misleads. What did you change?|See great charts|0
+axis|Same numbers, different chart. Drag where the chart starts.
+say|noah-kurinsky|how do I know that what the LLM gave me is doing the right thing?|physicist, on checking AI’s work
+near|statistics|computer-science|marketing|economics
+@software-engineering
+b|Write the code|Developers with AI finished 26% more tasks in one set of experiments. Experienced ones were 19% slower in another.
+p|Make sure it’s safe|In one test, 56% of AI’s security-sensitive code had a weakness. Someone has to catch it.
+p|Answer for it when it fails|If software breaks in a hospital or a plane, a person is responsible.
+arg|What will a beginner’s first job look like?|Different|AI can write the simple parts now.|Still needed|Someone has to check it, and learn how.|Nobody can say for sure.
+fit|Building with a team|Fixing it again|Making things people use
+try|Program a sandwich|Write exact instructions. A friend follows them word for word. What went wrong?|Build with Scratch|0
+pick|Your app crashes for one user. What’s your first question?|“Is it your fault?”=They’ll love that. Try again.|*“What did you do just before?”=Yes. If you can make it happen again, you can fix it.|“Can you use another app?”=Tempting!
+play|bisect|Version 1 works. Version 100 crashes. Which version broke it?|Find it in as few tests as you can.
+near|computer-science|game-design|computer-engineering|human-computer-interaction
+@game-design
+b|Write side stories for a role-playing game|Researchers built AI that does it, with checks to keep the characters consistent.
+p|Find out if it’s fun|The only way is to watch people play.
+p|Win the players over|In 508,192 reviews, games that said they used generative AI got fewer recommendations.
+arg|Should studios use AI at all?|Some do|It can help fill a big world.|Some won’t|New developers in one study worried about what it does to other artists.|Where would you draw the line?
+fit|Making up rules|Art and code|Watching people play
+try|One die, ten coins|Invent a game with rules that fit on an index card. Watch two people play. Don’t explain anything.|Make it digital|0
+pick|Players keep quitting at level 3. What do you try first?|Tell them to try harder=They already left.|*Watch someone play it=Yes. You’ll see the exact moment it stops being fun.|Delete level 3=Maybe. Find out why first.
+play|tune|This level is losing players. Set it so at least 60 of 100 keep playing.|Right now it’s fast, with one life. Try it on 100 players.
+near|animation|computer-science|graphic-design|english-literature-and-writing
+@actuarial-science
+b|Predict how long people live|Newer AI can beat the usual method when it’s set up carefully.
+b|Set the price of insurance|One study found prices could work against an ethnic group without ever using ethnicity.
+p|Tell the boss there isn’t enough money|Actuaries decide how much to set aside to keep promises years from now.
+arg|Can you use a model nobody can explain?|If it works|Better guesses could mean better prices.|Not without reasons|Many regulators want them, and some AI can’t give any.|What would you want to know about your own bill?
+fit|Math with money in it|“What if?”|Planning ahead
+try|Insure a water bottle|How often do they get lost at your school? What do they cost? What would you charge?|About the job|0
+pick|100 students each risk losing a $20 bottle. About 10 will. What’s the least you can charge each and break even?|$20=You’d make a fortune. Nobody would buy it.|*$2=Yes. 10 bottles × $20 = $200, split 100 ways.|20 cents=You’d run out of money fast.
+play|insure|Run a water bottle insurance company. What will you charge each student?
+near|mathematics|finance|statistics|economics
+@astronomy-and-astrophysics
+a|Sort millions of alerts from the sky|The Rubin Observatory in Chile expects to send up to seven million a night. Software, including AI, will sort them.
+b|Spot galaxies that crashed|AI found 96% of them in one test. An older method found 76%.
+p|Choose where to point the telescope|That starts with somebody wondering.
+arg|Can AI find something truly new?|Maybe|It never gets tired of looking.|It has blind spots|It learns from what we already know.|Researchers are studying what it might miss.
+fit|The night sky|Math and code|Really big questions
+try|Sort real galaxies|Your answers help scientists. When one is hard to label, write down why.|Galaxy Zoo|0
+order|Closest to farthest from Earth?|Right. The nearest star after the Sun is over four light-years away.|Space Station|Moon|Mars|Jupiter|Next star over
+play|spot|Each row is one star’s brightness, night after night. Which star has a planet crossing in front of it?|100, 99, 100, 100, 100, 98, 100, 100=0=It dips twice, but not by the same amount. That could be noise.|100, 98, 96, 94, 96, 98, 100, 98=0=It fades and brightens slowly. The star itself is changing.|100, 100, 99, 100, 100, 99, 100, 100=1=Yes. The same tiny dip, every three nights. A big planet blocks only about 1% of a star’s light.|100, 60, 100, 100, 60, 100, 100, 60=0=It’s regular, but far too deep for a planet. That’s probably another star.
+say|michael-zevin|they can work together in really magical ways|who works with volunteers on black hole data, about people and AI
+near|physics|mathematics|computer-science|aerospace-engineering
+@human-computer-interaction
+b|Describe a photo to someone who can’t see it|Many blind people use AI for this. A study found it opens doors, and that it’s hard to check.
+a|Pretend to be a thousand users|Researchers built AI that does. Designers liked the idea and worried about its future.
+p|Watch someone get confused, and not blame them|If they’re stuck, it’s the design.
+arg|How human should AI sound?|Friendly|A warm voice can help.|Careful|It can also mislead you.|Which would you design?
+fit|People-watching|Design|Fixing annoying apps
+try|Don’t help|Ask someone to do one task in your favorite app while thinking out loud. Where do they stop?|Test a website|0
+pick|Everyone pushes a door that says PULL. What’s the problem?|The people=All of them? Really?|*The door=Yes. A good door needs no sign.|The sign is too small=A bigger sign won’t fix a confusing handle.
+play|fitts|Tap the dots as fast as you can.
+say|kentaro-toyama|one of the challenges with AI is how easily we tend to think of it as something human-like.|who studies technology and people
+near|psychology|graphic-design|computer-science|cognitive-science
+@artificial-intelligence
+b|Catch another AI making things up|Researchers found a way to spot when a chatbot is likely inventing an answer.
+p|Choose the goal|AI does what it’s built to do, whether or not that’s good for people.
+p|Test it with the people it will affect|They’ll notice what you missed.
+arg|Major in AI, or in computer science?|AI|It’s the thing itself.|Computer science|Colleges gave only about 115 AI degrees in 2023–24, so it’s very new.|Compare the classes, not the names.
+fit|Math|Code|Asking “should we?”
+try|Train your own AI|Teach it two objects with your camera. Then try to fool it. What did it really learn?|Teachable Machine|0
+pick|You trained an AI on photos of dogs on grass. What might it call a cat on grass?|Cat=It has never been told about cats.|*Dog=Yes. It may have learned “grass.”|Nothing=It will usually guess something.
+play|train|Train an AI to tell cats from dogs.|Choose the photos it learns from. Then test it.
+say|shohini-ghose|I’d love to think of AI as another member of the research team.|quantum physicist
+near|computer-science|mathematics|philosophy|cognitive-science

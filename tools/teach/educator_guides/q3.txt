@@ -1,30 +1,30 @@
-title: Data, Behavior & Human Systems: Your Future Jobs
+title: Data, Behavior & Human Systems
 line: Quarter 3 Mini-Series • Paths of Curiosity in an AI World
 
 # ABOUT THIS GUIDE
-This guide accompanies the third mini-series of Paths of Curiosity in an AI World, a student-created podcast exploring how AI is reshaping real careers. Six researchers and practitioners in behavioral science, finance, technology ethnography, and data studies share how data and automated systems shape what people do, think, and become, and what it takes to study, build, and question them.
+Six experts in behavioral science, finance, technology and data share how automated systems shape what people do, and what it takes to study, build and question them.
 Designed for: Advisory periods • College & career counseling • Economics, psychology & statistics electives • Data science • Early undergraduate
 Series format: 6 guest episodes plus a quarter recap, about 20 to 50 minutes each
 
 # HOW TO USE THIS GUIDE
-Each episode can be used independently or as a full six-part unit. Suggested uses:
-- Play an episode (or a 5–10 min clip) before a class discussion
-- Assign one episode per week as homework with a brief reflection
-- Use the career map handout alongside this guide for small-group exploration
-- Pair with the discussion prompts below for advisory or homeroom sessions
+Use one episode on its own or all six as a unit.
+- Play an episode, or a 5 to 10 minute clip, before a class discussion
+- Assign one episode a week as homework with a short reflection
+- Use the career map for small-group work
+- Use the discussion prompts below in advisory or homeroom
 - Hand out the one-page Listening Sheet, which works with any episode (pathsofcuriosity.com/teach-this)
-- Use the final reflection activity as a capstone after all six episodes
+- End with the final reflection after all six episodes
 
 # LEARNING OBJECTIVES
-After engaging with this series, students will be able to:
-- Describe at least three careers that study, build, or oversee data-driven systems
-- Explain how small design choices, like defaults and nudges, can change behavior at scale
-- Evaluate how biased data can lead to unfair outcomes in areas like lending and hiring
-- Explain why people sometimes distrust algorithms that outperform human experts
-- Connect their own interests to at least one emerging career pathway
+Students will be able to:
+- Describe at least three careers that study, build or oversee data-driven systems
+- Explain how small design choices, like defaults and nudges, change what many people do
+- Explain how biased data can lead to unfair outcomes in lending and hiring
+- Explain why people sometimes distrust algorithms that do better than experts
+- Connect their own interests to at least one career
 
 # CURRICULUM CONNECTIONS
-This series connects naturally to existing coursework in:
+This series fits:
 - Economics & Behavioral Science: nudges, defaults, field experiments
 - Psychology: decision-making, trust, algorithm aversion
 - Statistics & Data Science: experiments, sampling, bias in data
@@ -77,18 +77,18 @@ Focus: Acadia and Alora pull the six conversations together and ask what it mean
 # CLASSROOM ACTIVITIES
 
 ## Activity 1: Career Spark (15 min)
-After listening to one episode, students write for 5 minutes on: What surprised me. What I'm still wondering. One career from the map that now seems more interesting. Share in pairs, then open to full group.
+After one episode, students write for 5 minutes: What surprised me? What am I still wondering? Which career on the map looks more interesting now? They share in pairs, then with the class.
 
 ## Activity 2: The Nudge Test (20 min)
-Present a scenario: your school wants more students to use the library. In small groups, students design two different nudges, predict which will work better, and plan a quick test. Then discuss: Is either nudge unfair to anyone? How would you know if it worked? Connects to Episodes 1 and 6.
+Read this out: Your school wants more students to use the library. In small groups, students design two different nudges, predict which will work better, and plan a quick test. Then discuss: Is either nudge unfair to anyone? How would you know if it worked? Connects to Episodes 1 and 6.
 
 ## Activity 3: Design the Job (25 min)
-Students pick one career from the job map and redesign it for 2035. What tasks does AI handle? What does the human do? What new skills are required? What new ethical questions arise? Present to class in 2 minutes.
+Students pick one career from the job map and redesign it for 2035. What does AI do? What does the person do? Which new skills and new ethical questions come up? Each group presents for 2 minutes.
 
 ## Final Reflection (After all 6 episodes)
-Students write 1 page on: Which guest's work most surprised you and why? What's one thing you'll think about differently the next time an app recommends something to you or a system makes a decision about you? What question do you still have that none of the guests answered?
+Students write one page: Which guest's work most surprised you and why? What's one thing you'll think about differently the next time an app recommends something to you or a system makes a decision about you? What question did none of the guests answer?
 
 # ABOUT THE PODCAST
-Paths of Curiosity in an AI World is a student-created podcast built to help students, families, and advisors understand how AI is reshaping real careers, before students ever walk across a graduation stage. Created and hosted by two sisters, the show releases one focused mini-series per quarter, each covering a different professional domain.
-Also available: Q1 Mind, Body & Living Systems • Q2 Power, Law & Civic Life • Q4 Science & Discovery. Each quarter has its own Career Landscape Map, "What's Your Spark?" quiz, and educator guide.
+Two sisters, Acadia and Alora Holve, created and host this podcast about how AI is changing real careers. It is made for students, families and advisors. Each quarter is one mini-series on one field.
+Also available: Q1 Mind, Body & Living Systems • Q2 Power, Law & Civic Life • Q4 Science & Discovery. Each has its own career map, "What's Your Spark?" quiz and educator guide.
 Find the podcast: [Apple Podcasts](https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577) • [Spotify](https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A) • [YouTube](https://www.youtube.com/@PathsofCuriosity) • [pathsofcuriosity.com](https://pathsofcuriosity.com)

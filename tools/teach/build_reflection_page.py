@@ -89,7 +89,7 @@ await p.pdf({ path: out, preferCSSPageSize: true, printBackground: true, tagged:
 console.log(JSON.stringify(await p.evaluate(() => [...document.querySelectorAll('[data-field]')].map(d => { const r = d.getBoundingClientRect(); return [d.dataset.field, r.left, r.top, r.right, r.bottom]; }))));
 await b.close(); })();"""
 
-def add_fields(flat, rects):
+def add_fields(flat, rects, out=OUT, title="Student Reflection Page: Paths of Curiosity in an AI World", size=12):
     """Put a text field on every line and box, and a Form tag right after its label."""
     with pdfplumber.open(flat) as pdf:
         assert len(pdf.pages) == 1, "must stay one page"
@@ -119,7 +119,7 @@ def add_fields(flat, rects):
                 walk(k)
     walk(tree)
     font = w._add_object(DictionaryObject({N("/Type"): N("/Font"), N("/Subtype"): N("/Type1"), N("/BaseFont"): N("/Helvetica"), N("/Encoding"): N("/WinAnsiEncoding")}))
-    fonts = DictionaryObject({N("/Helv"): font}); da = T("/Helv 12 Tf 0.04 0.07 0.16 rg")
+    fonts = DictionaryObject({N("/Helv"): font}); da = T(f"/Helv {size} Tf 0.04 0.07 0.16 rg")
     parents = tree["/ParentTree"].get_object(); nums = parents["/Nums"].get_object() if "/Nums" in parents else None
     assert nums is not None, "expected a flat parent tree"
     nxt = max(int(nums[i]) for i in range(0, len(nums), 2)) + 1
@@ -149,8 +149,8 @@ def add_fields(flat, rects):
     pg[N("/Annots")] = annots; pg[N("/Tabs")] = N("/S")
     root[N("/AcroForm")] = w._add_object(DictionaryObject({N("/Fields"): refs, N("/DA"): da, N("/DR"): DictionaryObject({N("/Font"): fonts})}))
     root[N("/Lang")] = T("en-US"); root[N("/ViewerPreferences")] = DictionaryObject({N("/DisplayDocTitle"): BooleanObject(True)})
-    w.add_metadata({"/Title": "Student Reflection Page: Paths of Curiosity in an AI World", "/Author": "Paths of Curiosity in an AI World"})
-    w.pdf_header = "%PDF-1.7"; w.write(str(OUT))
+    w.add_metadata({"/Title": title, "/Author": "Paths of Curiosity in an AI World"})
+    w.pdf_header = "%PDF-1.7"; w.write(str(out))
 
 if __name__ == "__main__":
     src, flat = BUILD / "reflection_page.html", BUILD / "reflection_page.pdf"

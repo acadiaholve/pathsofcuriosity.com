@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,6 +19,7 @@
 <meta name="twitter:card" content="summary_large_image"/>
 <!-- link preview:end -->
 <link rel="stylesheet" href="../fonts/fonts.css"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <style>
   :root {
     --teal: #255ff1;
@@ -593,6 +594,8 @@
   /* Tighter print (Dec 2026): let big sections flow across pages, keep each role and card whole */
   @media print {
     .cluster, .cluster-full { break-inside: auto !important; }
+    .cluster-full { break-before: page; }
+    .path-section { padding: 8px 0 !important; margin-bottom: 8px !important; } .paths-grid { gap: 8px !important; } .path-card { padding: 10px !important; } .path-card p { line-height: 1.4 !important; } .cluster-full { margin-bottom: 10px !important; } .footer { padding-top: 10px !important; } .footer-left p { line-height: 1.45 !important; }
     .question-block { margin-bottom: 8px !important; }
     .option { padding: 7px 12px !important; }
     .footer { margin-top: 12px !important; }
@@ -615,10 +618,52 @@
   .quarter-label a:hover, .footer .site a:hover { text-decoration: underline; }
   @media (max-width: 700px) { .site-bar .home { flex-basis: 100%; } }
   @media print { .site-bar { display: none !important; } }
+ .view-btn { display: none; order: 2; margin-left: 0; flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #8fb0ff; background: none; color: #fff; font: 600 14px/1 'DM Sans', Arial, sans-serif; white-space: nowrap; cursor: pointer; } html[data-js] .view-btn { display: inline-flex; align-items: center; } .view-btn:hover { background: rgba(143,176,255,0.2); } .view-btn .to-dark, html[data-view="light"] .view-btn .to-light { display: none; } html[data-view="light"] .view-btn .to-dark { display: inline; } html[data-view="light"] .view-btn { color: #0a1140; border-color: #0f38a0; } @media print { .view-btn { display: none !important; } }
+/* Bigger words on screen. Printed pages keep their size. */
+@media screen { .header-left .eyebrow, .podcast-badge, .header-right .quarter-label, .guest-legend .legend-title, .guest-pill, .guest-dot, .guest-tag, .role-tag, .path-section-title, .path-card h3, .path-card p, .footer-left p, .footer-right .site, .footer-right .tagline, .print-btn, .qr-caption { font-size: 13px; } .cluster-subtitle, .role-desc, .print-notice-text { font-size: 14px; } }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] { --white: #0a1140; --gray: #4a5578; --gold: #0f38a0; --teal-light: #0f38a0; --teal-pale: #fffdf9; --teal-mid: #c9d8fb; --gray-light: #f7f4ed; --gold-light: #fdf5dc; color-scheme: light; }
+html[data-view="light"] { --guest-bg: #fffdf9; }
+html[data-view="light"] body { background: #f7f4ed; }
+html[data-view="light"] .page { background: #fffdf9; }
+html[data-view="light"] .podcast-badge { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .guest-pill { background: #fffdf9; }
+html[data-view="light"] .guest-dot { background: #fdf5dc; }
+html[data-view="light"] .cluster-header { background: #e9f2ff; }
+html[data-view="light"] .cluster-number { background: #fffdf9; color: #0a1140; }
+html[data-view="light"] .cluster-title { color: #0a1140; }
+html[data-view="light"] .cluster-subtitle { color: #2c345a; }
+html[data-view="light"] .cluster-body { background: #fffdf9; }
+html[data-view="light"] a.guest-tag:hover { box-shadow: 0 0 0 2px #0a1140; }
+html[data-view="light"] .guest-tag { background: #fdf5dc; }
+html[data-view="light"] .role-desc { color: #4a5578; }
+html[data-view="light"] .role-tag.skills { color: #0f38a0; background: #fffdf9; }
+html[data-view="light"] .role-tag.spark { color: #0b6557; background: #e5f5f1; }
+html[data-view="light"] .cluster-full .cluster-header { background: #fffdf9; }
+html[data-view="light"] .cluster-full .cluster-body { background: #fffdf9; }
+html[data-view="light"] .path-card { background: #fffdf9; }
+html[data-view="light"] .path-card p { color: #4a5578; }
+html[data-view="light"] .print-notice-text { color: #0f38a0; }
+html[data-view="light"] .print-notice-text strong { color: #0f38a0; }
+html[data-view="light"] .print-btn { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .print-btn:hover { background: #e9f2ff; }
+html[data-view="light"] :focus-visible { outline-color: #d5d2c8 !important; }
+html[data-view="light"] .option:focus-within { outline-color: #d5d2c8; }
+html[data-view="light"] .cluster-subtitle, html[data-view="light"] .spark-subtitle { color: #2c345a !important; }
+html[data-view="light"] .site-bar { background: #fffdf9; }
+html[data-view="light"] .site-bar a { color: #0a1140; }
+html[data-view="light"] .site-bar .home span { color: #0f38a0; }
+html[data-view="light"] .site-bar a:focus-visible, html[data-view="light"] .next-links a:focus-visible, html[data-view="light"] .copy-btn:focus-visible, html[data-view="light"] .quarter-label a:focus-visible { outline-color: #d5d2c8; }
+html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
+html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"] { color: #4a5578 !important; }
+}
+/* END LIGHT VIEW */
 </style>
+<link rel="stylesheet" href="../css/explore.css?v=bf93988654"/>
 </head>
 <body>
-<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q3.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a></nav>
+<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q3.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a><!-- explore:start (made by explore.py) --><details class="xp"><summary>Explore</summary><div class="xp-panel"><div class="xp-g"><p class="xp-h" id="xp-1">Find your path</p><ul aria-labelledby="xp-1"><li><a class="xp-a" href="../career-quiz.html"><b>Career quiz</b> <span>Seven questions, then jobs to look up</span></a></li><li><a class="xp-a" href="../majors.html"><b>100 college majors</b> <span>How AI is changing each one</span></a></li><li><a class="xp-a" href="../majors/compare.html"><b>Compare two majors</b> <span>See them side by side</span></a></li><li><a class="xp-a" href="../careers.html"><b>Career library</b> <span>What jobs pay, and ways in</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-2">Hear from our guests</p><ul aria-labelledby="xp-2"><li><a class="xp-a" href="../bookshelf.html"><b>Guest Bookshelf</b> <span>Books they wrote and recommend</span></a></li><li><a class="xp-a" href="../topic-finder.html#questions"><b>Big questions</b> <span>Can AI be fair? See what they said</span></a></li><li><a class="xp-a" href="../clip-guide.html"><b>Short clips</b> <span>A few minutes from each interview</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-3">Try something</p><ul aria-labelledby="xp-3"><li><a class="xp-a" href="../games.html"><b>Games</b> <span>Do a small part of a real job</span></a></li><li><a class="xp-a" href="../majors/challenge.html"><b>Three-major challenge</b> <span>Pick three, then print a card</span></a></li><li><a class="xp-a" href="../email-someone.html"><b>Email someone</b> <span>Write to a person whose job you like</span></a></li><li><a class="xp-a" href="../index.html#resources"><b>Free resources</b> <span>Maps, quizzes and guides to print</span></a></li></ul></div></div></details><!-- explore:end --><button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button></nav>
 <main class="page">
 
   <!-- PRINT NOTICE -->
@@ -643,7 +688,7 @@
   <!-- INTRO ROW -->
   <div class="intro-row">
     <div class="intro-box">
-      <p>Data now shapes what we see, who gets a loan, how workers are managed, and even how we behave. The people who study, build, and question these systems come from economics, psychology, anthropology, computer science, law, and more. This map shows where those careers live, what they require, and how to start exploring them now.</p>
+      <p>Data shapes what we see, who gets a loan and how workers are managed. The people who study these systems come from economics, psychology, computer science, law and more. This map shows the jobs, what they take and how to start.</p>
     </div>
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
@@ -678,7 +723,7 @@
             <a class="guest-tag" href="../guests/syon-bhanot.html" title="Syon Bhanot: field experiments on nudges and behavior" aria-label="Guest 1, Syon Bhanot: field experiments on nudges and behavior">1</a>
           </div>
           </div>
-          <div class="role-desc">Designs and runs real-world experiments to learn which small design choices (defaults, reminders, framing) change what people do, from saving water to using health programs.</div>
+          <div class="role-desc">Runs real-world tests to see which small changes, like a reminder, affect what people do.</div>
           <div class="role-meta">
             <span class="role-tag">Economics / Research</span>
             <span class="role-tag skills">Statistics + experiment design + curiosity</span>
@@ -692,7 +737,7 @@
             <a class="guest-tag" href="../guests/berkeley-dietvorst.html" title="Berkeley Dietvorst: algorithm aversion and decision-making" aria-label="Guest 6, Berkeley Dietvorst: algorithm aversion and decision-making">6</a>
           </div>
           </div>
-          <div class="role-desc">Studies how people make decisions and why they trust or reject advice from algorithms, helping organizations design tools that people will actually use.</div>
+          <div class="role-desc">Studies how people make decisions, and why they trust or ignore advice from a computer.</div>
           <div class="role-meta">
             <span class="role-tag">Psychology / Marketing</span>
             <span class="role-tag skills">Experiments + statistics + psychology</span>
@@ -719,7 +764,7 @@
             <a class="guest-tag" href="../guests/aaron-klein.html" title="Aaron Klein: fintech, lending, and fairness; Brookings Institution" aria-label="Guest 2, Aaron Klein: fintech, lending, and fairness; Brookings Institution">2</a>
           </div>
           </div>
-          <div class="role-desc">Helps regulators and lawmakers understand how technology changes who gets loans and mortgages, and shapes rules that expand access without hiding unfair treatment.</div>
+          <div class="role-desc">Shows lawmakers how technology changes who gets a loan, and helps write fair rules.</div>
           <div class="role-meta">
             <span class="role-tag">Policy / Finance</span>
             <span class="role-tag skills">Economics + writing + law</span>
@@ -733,7 +778,7 @@
             <a class="guest-tag" href="../guests/aaron-klein.html" title="Aaron Klein: how biased data can quietly close doors" aria-label="Guest 2, Aaron Klein: how biased data can quietly close doors">2</a>
           </div>
           </div>
-          <div class="role-desc">Tests lending, hiring, and pricing models for hidden bias, checking whether the data they learned from is leading to unfair results for some groups.</div>
+          <div class="role-desc">Tests lending, hiring and pricing software for hidden bias against some groups.</div>
           <div class="role-meta">
             <span class="role-tag">Data Science / Compliance</span>
             <span class="role-tag skills">Statistics + ethics + domain knowledge</span>
@@ -760,7 +805,7 @@
             <a class="guest-tag" href="../guests/alex-rosenblat.html" title="Alex Rosenblat: four years riding with Uber drivers; author of Uberland" aria-label="Guest 3, Alex Rosenblat: four years riding with Uber drivers; author of Uberland">3</a>
           </div>
           </div>
-          <div class="role-desc">Spends time with workers and users to understand how technology really works in daily life, and where the story a company tells differs from what people experience.</div>
+          <div class="role-desc">Spends time with workers and users to see how technology really works, not just how a company says it does.</div>
           <div class="role-meta">
             <span class="role-tag">Anthropology / Sociology</span>
             <span class="role-tag skills">Interviewing + observation + writing</span>
@@ -774,7 +819,7 @@
             <a class="guest-tag" href="../guests/alex-rosenblat.html" title="Alex Rosenblat: what algorithms really do to workers" aria-label="Guest 3, Alex Rosenblat: what algorithms really do to workers">3</a>
           </div>
           </div>
-          <div class="role-desc">Turns field research on gig and platform work into evidence that policymakers, unions, and companies can use to improve how algorithmic management works.</div>
+          <div class="role-desc">Studies gig work up close, then gives lawmakers, unions and companies evidence to improve it.</div>
           <div class="role-meta">
             <span class="role-tag">Policy / Labor</span>
             <span class="role-tag skills">Research + data + communication</span>
@@ -801,7 +846,7 @@
             <a class="guest-tag" href="../guests/jathan-sadowski.html" title="Jathan Sadowski: how data and automated systems concentrate control" aria-label="Guest 4, Jathan Sadowski: how data and automated systems concentrate control">4</a>
           </div>
           </div>
-          <div class="role-desc">Studies how data collection and "smart" systems shift power between companies, governments, and people, and asks who benefits when everything gets measured.</div>
+          <div class="role-desc">Studies who gains power, and who loses it, when companies and governments collect data.</div>
           <div class="role-meta">
             <span class="role-tag">Social Science / Tech Studies</span>
             <span class="role-tag skills">Critical thinking + research + writing</span>
@@ -815,7 +860,7 @@
             <a class="guest-tag" href="../guests/kentaro-toyama.html" title="Kentaro Toyama: technology, poverty, and community information" aria-label="Guest 5, Kentaro Toyama: technology, poverty, and community information">5</a>
           </div>
           </div>
-          <div class="role-desc">Works out when technology can genuinely help communities and when the real need is stronger people and institutions, then designs programs accordingly.</div>
+          <div class="role-desc">Works out when technology can help a community, and when people and strong local groups matter more.</div>
           <div class="role-meta">
             <span class="role-tag">Development / Public Interest</span>
             <span class="role-tag skills">Systems thinking + humility + data</span>
@@ -845,7 +890,7 @@
           <a class="guest-tag" href="../guests/berkeley-dietvorst.html" title="Berkeley Dietvorst: what it takes for people to trust an algorithm" aria-label="Guest 6, Berkeley Dietvorst: what it takes for people to trust an algorithm">6</a>
         </div>
         </div>
-        <div class="role-desc">Designs products and algorithms around how people actually behave and what they trust, using interviews, testing, and data to make tools that get used well.</div>
+        <div class="role-desc">Designs products around how people really behave, using interviews and tests.</div>
         <div class="role-meta">
           <span class="role-tag">Design / HCI</span>
           <span class="role-tag skills">Research + empathy + prototyping</span>
@@ -860,7 +905,7 @@
           <a class="guest-tag" href="../guests/berkeley-dietvorst.html" title="Berkeley Dietvorst: when to let data make the call" aria-label="Guest 6, Berkeley Dietvorst: when to let data make the call">6</a>
         </div>
         </div>
-        <div class="role-desc">Turns data and experiments into products and decisions inside organizations, deciding what to measure, what to test, and when to trust the numbers.</div>
+        <div class="role-desc">Uses data and tests to guide decisions: what to measure, what to try, and when to trust the numbers.</div>
         <div class="role-meta">
           <span class="role-tag">Product / Analytics</span>
           <span class="role-tag skills">Statistics + communication + judgment</span>
@@ -872,7 +917,7 @@
           <div class="role-name" role="heading" aria-level="3">Data &amp; Society Communicator<br><span style="font-weight:400;font-size:11.5px;color:#8892b0">Author / Journalist / Educator</span></div>
           <div class="guest-tags"></div>
         </div>
-        <div class="role-desc">Translates research on data, behavior, and technology into clear, honest stories for the public, closing the gap between what researchers know and what people understand.</div>
+        <div class="role-desc">Turns research on data and technology into clear, honest stories for the public.</div>
         <div class="role-meta">
           <span class="role-tag">Media / Education</span>
           <span class="role-tag skills">Writing + curiosity + data literacy</span>
@@ -925,5 +970,7 @@
   </div>
 
 </main>
+<script src="../js/light-view.js"></script>
+<script src="../js/explore.js?v=1e447e5f4f"></script>
 </body>
 </html>

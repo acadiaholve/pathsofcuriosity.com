@@ -1,6 +1,7 @@
 """The Teach This page (teach-this.html): guides, one-class plan, episodes by school subject."""
 import html
 import clip_guide
+from guest_quotes import said
 e = html.escape
 
 # Minutes per episode, from Apple Podcasts. Add new episodes here when they come out (episode 7 is the recap).
@@ -64,13 +65,14 @@ def body(series, gs, q_icon, guest_href):
         pdf, word = next(h for t, h in r.items() if "(PDF)" in t), next(h for t, h in r.items() if "docx" in t)
         sr = f'<span class="sr-only"> for {e(s["title"])}</span>'
         k, ksr = f"teach/Q{q}_Activity", f'<span class="sr-only"> for {e(act)}</span>'
-        rows += f'''<li class="kit">
+        rows += f'''<li class="kit" id="q{q}">
       <span class="q-tile" aria-hidden="true">{q_icon(q, 30)}</span>
       <div class="kit-text"><h3>{e(s["title"])}</h3><p class="kit-fits">{e(fits)}</p>
 <div class="kit-act"><p class="kit-kind">Activity kit \u00b7 45 min</p><p><strong>{e(act)}</strong> {e(KITS[q][1])}</p>
           <p><a href="{k}_Kit.pdf" data-track="Activity Kit Q{q}|view">Open the kit{ksr}</a> <a href="{k}_Slides.html" data-track="Activity Slides Q{q}|view">Slides with timers{ksr}</a> <a href="{pdf}#page={page}" data-track="{name}|view-activity">{mins}-minute version{ksr}</a></p></div></div>
       <div class="kit-links">
         <p class="kit-main"><a class="btn solid" href="{pdf}" data-track="{name}|view">Open the guide{sr}</a><span><a href="teach/Class_Slides_Q{q}.pptx" download data-track="Class Slides Q{q}|download">Class slides{sr}</a></span></p>
+        <p class="kit-more"><span>From the interviews:</span> <a href="lessons.html#q{q}">Lessons{sr}</a> <a href="clip-guide.html#q{q}">Short clips{sr}</a></p>
         <p class="kit-more"><span>For students:</span> <a href="{quiz}" data-track="{pre}Whats Your Spark|view">Spark quiz{sr}</a> <a href="{cmap}" data-track="{pre}Career Landscape Map|view">Career map{sr}</a> <a href="teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">Path Finders{sr}</a></p>
         <details class="more-facts kit-formats"><summary>Word, PDF and low-ink copies{sr}</summary>
           <p class="kit-more"><span>Guide:</span> <a href="{word}" download data-track="{name}|download"><span class="sr-only">Guide in </span>Word{sr}</a> <a href="{pdf.replace(".pdf", "_low-ink.pdf")}" data-track="{name}|download-lowink">Low-ink<span class="sr-only"> guide</span>{sr}</a></p>
@@ -114,14 +116,15 @@ def body(series, gs, q_icon, guest_href):
   <dl class="know-list by-time">
     <dt>10 minutes</dt><dd>Play a <a href="clip-guide.html">short clip</a> and ask one question.</dd>
     <dt>20 minutes</dt><dd>Take a <a href="#guides">Spark quiz</a>, then read one Path Finder with a partner.</dd>
-    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, or <a href="#plan">play a full episode</a>.</dd>
+    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, try <a href="who-does-the-job.html">Who does the job?</a> with the majors guide, or <a href="#plan">play a full episode</a>.</dd>
     <dt>Two weeks or more</dt><dd>Assign episodes as homework, talk about them in class, and finish with the <a href="#guides">guide\u2019s</a> reflection.</dd>
   </dl>
   <p class="alt-plan"><strong>The lessons and kits are new.</strong> No class has tried them yet, so the timings are our best guess.</p>
+  {said("natalie-pageler", "it\u2019s important not only to teach people about the newest tools, but to teach people how to constantly learn.", "[Dr. Natalie Pageler], children\u2019s doctor")}
 </div></section>
 <section aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
-  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class with cards, roles and a decision to argue about. <strong>Path Finders</strong> are 4 \u00d7 6 cards that show each guest\u2019s path from college to today. <strong>Spark quizzes</strong> help students pick a guest, and <strong>lessons</strong> are full class plans for one interview.</p>
+  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class. <strong>Path Finders</strong> are cards that show each guest\u2019s path from college to today. <strong>Spark quizzes</strong> help students pick a guest.</p>
   <ul class="kits">{rows}</ul>
 </div></section>
 <section class="band alt" aria-labelledby="plan"><div class="wrap">
@@ -149,14 +152,14 @@ def body(series, gs, q_icon, guest_href):
   <p>For high school and early college readers. It\u2019s all free to print and share.</p>
   <div class="ways">
     <div><h3>Make a display</h3><p>Pick titles from the <a href="bookshelf.html">Guest Bookshelf</a> and put a Path Finder next to each guest\u2019s book. Print all six cards for {sets}.</p></div>
-    <div><h3>Host a meetup</h3><p>Use the <a href="#lead">40-minute session plan</a>. A student can lead it.</p></div>
+    <div><h3>Host a meetup</h3><p>Use the <a href="#lead">40-minute session plan</a>. A student can lead it. For a bigger event, there\u2019s <a href="counselors.html#career-day">Career Day in a Box</a>.</p></div>
     <div><h3>Help one student</h3><p>Start with the <a href="career-quiz.html">career quiz</a>, then look up a job in the <a href="careers.html">career library</a>.</p></div>
   </div>
 </div></section>
 <section class="band alt" aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
   <div class="ways">
-    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one and a 25-minute group lesson.</p></div>
+    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one, a 25-minute group lesson and <a href="counselors.html#career-day">Career Day in a Box</a>.</p></div>
     <div><h3>Families</h3><p>The <a href="families.html">families page</a> has a first episode to try and questions to ask. A full series also works as a homeschool unit.</p></div>
   </div>
   <h3 class="know">Good to know</h3>

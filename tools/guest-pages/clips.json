@@ -55,7 +55,7 @@
   "title": "What could your earbuds tell your doctor?",
   "about": "Dr. Goel says we barely use what our watches already measure. His lab is testing whether earbuds and watches can show a doctor how a child with hyperactivity moves in class, without a camera.",
   "question": "Would you be OK with your earbuds telling a doctor how you sit and move in math class? What rules would you want first?",
-  "heads_up": "Mentions children with hyperactivity.",
+  "heads_up": "",
   "start": 419,
   "stop": 762
  },
@@ -95,7 +95,7 @@
   "title": "Two students, two feeds, two realities",
   "about": "Two people sitting side by side on the same app can see worlds that don’t overlap. Dr. Srinivasan explains why that is a problem for democracy, and how the internet was meant to work.",
   "question": "Open the same app as the person next to you, or picture doing it. What is on your feed that isn’t on theirs, and who decided that?",
-  "heads_up": "Kept short on purpose. Just before and just after this part, the talk turns to current politics, so stop on time.",
+  "heads_up": "The full interview also covers current politics. This clip ends before that.",
   "start": 1055,
   "stop": 1292
  },
@@ -225,7 +225,7 @@
   "title": "Looking for a donut in the dark",
   "about": "If dark matter hits this camera, one kind should show up as a donut. Dr. Kurinsky explains how to tell a real signal from a glow, and tells how an AI gave him a confident answer that broke a law of physics.",
   "question": "The AI’s answer was wrong, but its explanation sounded great. How could you catch that in a subject you are still learning?",
-  "heads_up": "The hardest science of the 24. Best after students know the word “qubit”.",
+  "heads_up": "Good to know first: what a qubit is.",
   "start": 644,
   "stop": 992
  },

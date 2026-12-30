@@ -7,7 +7,7 @@ DATA = "math/data-scientists"
 EXTRAS = {
  1: dict(
   behind="Skip “Share,” and let students finish writing at home. That saves up to 8 minutes.",
-  heads="Dr. Wardi talks about people dying of sepsis.", other="Dr. Mayank Goel’s episode (20 minutes). It mentions children with hyperactivity.",
+  heads="Dr. Wardi talks about people dying of sepsis.", other="Dr. Mayank Goel’s episode (20 minutes).",
   twist=("Patient 6 is worse", ["Patient 6 has just gotten much sicker. The alarm would have rung for him only at line 40.", "Two nurses also had to go home. For the next hour, your team can answer only <strong>four</strong> alarms."], "Can you keep your line? What are you giving up?"),
   twist_note="It makes the middle harder to choose. Line 60 misses Patient 6 and still rings five times. No line solves both problems.",
   jobs=[J("Medical assistant", "Checks patients in, takes their numbers and helps the doctor", "Certificate after high school", "$45,690", "healthcare/medical-assistants"),

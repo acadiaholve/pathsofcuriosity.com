@@ -1,3 +1,4 @@
+import light_view
 """Build guest pages, Path Finders, series pages, All episodes and Guest Bookshelf into the site repo.
 
 Usage: python3 -I build_site.py /path/to/repo
@@ -9,7 +10,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests, next_guests
 from quarter_icons import icon as q_icon
-import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz
+import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
+import explore, games, visitor_pages
 from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
@@ -216,6 +218,9 @@ def card_html(g, lowink):
 </section>{CARD_JS}</body></html>'''
 
 # ---------- shared page chrome ----------
+LIGHT_HEAD = """<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>\n"""
+VIEW_BTN = '<button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>'
+
 def fit_title(title, most=65):
     """Search results cut long titles, so a title that is too long drops the show's name."""
     for end in (" \u00b7 Paths of Curiosity in an AI World", SUFFIX):
@@ -227,7 +232,7 @@ def fit_title(title, most=65):
 def head(title, desc, up, page, extra=""):
     title = fit_title(title)
     return f'''<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -235,28 +240,30 @@ def head(title, desc, up, page, extra=""):
 <meta name="description" content="{e(desc)}"/>
 {extra}<link rel="icon" href="{up}favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png"/>
-<link rel="stylesheet" href="{up}fonts/fonts.css"/>
+{LIGHT_HEAD}<link rel="stylesheet" href="{up}fonts/fonts.css"/>
 <link rel="stylesheet" href="{up}css/pages.css?v={ver("css/pages.css")}"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
-.nav-links{{display:flex;align-items:center;list-style:none;margin:0;padding:0}}
-@media (max-width:1240px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
-</head>
+.nav-links{{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}}
+@media (max-width:1180px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
+{explore.css(up, ver)}</head>
 <body data-page="{e(page)}">
 <a class="skip-link" href="#main">Skip to main content</a>
 '''
 
 def header(up, current=None):
     # Same menu as the home page (Acadia, Dec 20): logo mark, same links, Contact button, phone menu
-    items = [("Episodes", f"{up}episodes.html", "episodes"), ("2027 Season", f"{up}index.html#about", "roadmap"),
-             ("Resources", f"{up}index.html#resources", "res"), ("Bookshelf", f"{up}bookshelf.html", "bookshelf"),
-             ("Students", f"{up}start-here.html", "start"), ("Teach This", f"{up}teach-this.html", "teach"),
-             ("Counselors", f"{up}counselors.html", "counselors"), ("Families", f"{up}families.html", "families"), ("About Us", f"{up}about.html", "about"),
-             ("Press", f"{up}press.html", "press")]
+    # Short on purpose (Acadia, Dec 30): one link per kind of visitor. Everything else is in the footer
+    items = [("Episodes", f"{up}episodes.html", "episodes"), ("Students", f"{up}start-here.html", "start"), ("Teachers", f"{up}teach-this.html", "teach"),
+             ("Counselors", f"{up}counselors.html", "counselors"), ("Families", f"{up}families.html", "families"), ("About", f"{up}about.html", "about")]
     if current in ("series", "topics", "guest"):
         current = "episodes"
     links = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a></li>' for t, h, k in items)
+    first, rest = links.split("</li>", 1)
+    links = f"{first}</li><li>{explore.menu(up)}</li>{rest}"
     return f'''<header class="site"><nav class="site-nav" aria-label="Main">
   <a href="{up}index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P\u2197C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  {VIEW_BTN}
+  <a href="{up}topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">{links}<li><a href="{up}index.html#contact" class="nav-cta">Contact</a></li></ul>
 </nav></header>
@@ -269,11 +276,12 @@ def footer(up):
     <p>{FOOT_LICENSE}</p>
     <p>Follow the show on <a href="https://www.instagram.com/pathsofcuriositypod/">Instagram</a> and <a href="https://www.tiktok.com/@pathsofcuriositypod">TikTok</a></p>
   </div>
-  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Topic finder</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}career-quiz.html">Career quiz</a><a href="{up}careers.html">Career library</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
+  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Search</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}career-quiz.html">Career quiz</a><a href="{up}games.html">Games</a><a href="{up}careers.html">Career library</a><a href="{up}majors.html">100 college majors</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}how-we-make-it.html">How we make it</a><a href="{up}be-a-guest.html">Be a guest</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
-</body>
+<script src="{up}js/light-view.js?v={ver("js/light-view.js")}"></script>
+{explore.js(up, ver)}</body>
 </html>
 '''
 
@@ -288,6 +296,7 @@ def soon_btn(name, ep, cls):
 
 def listen_btns(ep, cls="btn", short=False):
     # short: "Apple" on the small cards, so all three buttons fit on one line
+    if ep.get("expected") and not ep["listen"]: return f'<span class="{cls} soon">Coming soon</span>'  # no firm date yet: one label, not three
     text = lambda n: n.replace(" Podcasts", '<span class="sr-only"> Podcasts</span>') if short else n
     return "".join(
         f'<a class="{cls}" href="{e(ep["listen"][n])}" data-ep="{e(ep["data_ep"])}" data-platform="{k}">{text(n)}</a>' if n in ep["listen"]
@@ -366,7 +375,7 @@ def guest_page(g, all_guests):
     clip = CLIPS.get(spot); clip_line = ""
     if clip:
         # The clip's own heads-up shows only when the full-episode note doesn't already prepare the listener
-        heads = f' Heads-up: {e(clip["heads_up"][0].lower() + clip["heads_up"][1:])}' if clip["heads_up"] and spot not in BEFORE else ""
+        heads = (f' {e(clip["heads_up"])}' if clip["heads_up"].startswith("Good to know") else f' Heads-up: {e(clip["heads_up"][0].lower() + clip["heads_up"][1:])}') if clip["heads_up"] and spot not in BEFORE else ""
         end = "" if clip["title"][-1] in ".?!" else "."
         clip_line = f'''<p class="t-link clip-link"><a href="{e(clip_guide.video(ep, clip["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Short on time? Play a {clip_guide.minutes(clip)}-minute clip<span class="sr-only"> on YouTube</span></a><span>{e(clip["title"])}{end} Stop at {clip_guide.clock(clip["stop"])}.{heads}</span></p>'''
     before = f'<p class="before"><strong>Before you listen:</strong> {e(BEFORE[spot])}</p>' if spot in BEFORE else ""
@@ -477,6 +486,7 @@ def series_page(q, eps, gs):
     qnav = "".join(f'<a class="btn" href="{YEAR}-q{n}.html"{" aria-current=\"page\"" if n == q else ""}>Q{n} \u00b7 {e(SERIES[n]["short"])}</a>' for n in SERIES)
     qnav += f'<a class="btn" href="{NEXT_YEAR}-q{NEXT["q"]}.html">{NEXT_YEAR} \u00b7 {e(NEXT["title"])}</a>'
     res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in s["res"])
+    res += f'<li><a class="btn" href="../teach-this.html#q{q}">Lessons, activity kit, slides and clips</a></li>'
     pf = [g for g in gs if g["q"] == q and g["has_pf"]]
     pfl = "".join(f'<li><a class="btn" href="../path-finder/{pf_stem(g)}.pdf" data-track="Path Finder {num(g)}|download-color">Episode {g['ep']}: {e(g["name"])}</a></li>' for g in pf)
     pf_block = (f'''<h3 style="margin-top:28px">Path Finders: collect all six</h3><p>Printable 4 \u00d7 6 cards that trace each guest\u2019s path from college to today.</p><ul class="btns" style="list-style:none">{pfl}</ul><p style="margin-top:12px">Printing for a class? <a href="../teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">Get all six in one low-ink PDF</a>.</p>'''
@@ -488,7 +498,7 @@ def series_page(q, eps, gs):
         f'''<main id="main">
 <div class="hero"><div class="wrap">
   <div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div>
-  <p class="eyebrow"><a href="../year-1.html" style="color:inherit">Year 1</a> \u00b7 Q{q} {YEAR} \u00b7 {e(s['status'])}</p>
+  <p class="eyebrow"><a href="../year-1.html" style="color:inherit">Year 1</a> \u00b7 Q{q} {YEAR}</p>
   <h1>{e(s['title'])}</h1>
   <p class="lede">{e(s['sub'])}. {e(s['desc'])}</p>
   {fam}
@@ -512,7 +522,8 @@ def episodes_page(eps, gs, nxt, ngs):
     blocks = ""
     for q, s in SERIES.items():
         cards = "".join(ep_card(ep, by.get((q, ep["ep"])), up, True) for ep in eps if ep["q"] == q)
-        blocks += f'''<div class="series-block" data-q="q{q}"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span><a href="{series_href(q)}">Q{q} \u00b7 {e(s['title'])}</a></h3><p class="meta" style="color:var(--gray)">{e(s['sub'])}</p><ul class="grid">{cards}</ul></div>'''
+        n = cards.count('<li class="card"')
+        blocks += f'''<div class="series-block" data-q="q{q}" data-fold="{n} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span><a href="{series_href(q)}">Q{q} \u00b7 {e(s['title'])}</a></h3><p class="meta" style="color:var(--gray)">{e(s['sub'])}</p><ul class="grid">{cards}</ul></div>'''
     filt = '<button class="btn" type="button" data-filter="all" aria-pressed="true">All topics</button>' + "".join(
         f'<button class="btn" type="button" data-filter="q{q}" aria-pressed="false">{e(s["title"])}</button>' for q, s in SERIES.items())
     filt += f'<button class="btn" type="button" data-filter="{NEXT["key"]}" aria-pressed="false">{e(NEXT["title"])}</button>'
@@ -530,7 +541,7 @@ def episodes_page(eps, gs, nxt, ngs):
 <section aria-labelledby="y2"><div class="wrap">
   <h2 id="y2">Year 2 \u00b7 {NEXT_YEAR} season</h2>
   <p>New episodes come out on the first and third Tuesday of each month.</p>
-  <div class="series-block" data-q="{NEXT['key']}"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(NEXT['icon'], 22)}</span><a href="{next_href()}">Q{NEXT['q']} \u00b7 {e(NEXT['title'])}</a></h3><ul class="grid">{y2}</ul></div>
+  <div class="series-block" data-q="{NEXT['key']}" data-fold="{y2.count('<li class="card"')} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(NEXT['icon'], 22)}</span><a href="{next_href()}">Q{NEXT['q']} \u00b7 {e(NEXT['title'])}</a></h3><ul class="grid">{y2}</ul></div>
 </div></section>
 <section aria-labelledby="y1"><div class="wrap">
   <h2 id="y1"><a href="year-1.html" style="color:inherit">Year 1 \u00b7 {YEAR} season</a></h2>
@@ -552,8 +563,9 @@ def topic_page(q, eps, gs):
         ss = SERIES[qq]
         cards = "".join(ep_card(ep, by.get((qq, ep["ep"])), up) for ep in eps if ep["q"] == qq)
         res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in ss["res"])
+        res += f'<li><a class="btn" href="../teach-this.html#q{qq}">Lessons, activity kit, slides and clips</a></li>'
         sections += f'''<section aria-labelledby="run-{yr}-q{qq}"><div class="wrap">
-  <p class="eyebrow">{yr} \u00b7 Q{qq} \u00b7 {e(ss['status'])}</p>
+  <p class="eyebrow">{yr} \u00b7 Q{qq}</p>
   <h2 id="run-{yr}-q{qq}">{e(ss['sub'])}</h2>
   <p>{e(ss['desc'])} <a href="../{series_href(qq)}">Series page with Path Finders</a></p>
   <ul class="grid">{cards}</ul>
@@ -609,7 +621,7 @@ def guest_items(gs, q):
         for g in sorted((g for g in gs if g["q"] == q), key=lambda g: g["ep"]))
 
 def year1_page(gs):
-    cards = "".join(f'''<li class="card"><div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div><p class="num">Q{q} \u00b7 {e(s['status'])}</p><h3><a href="{series_href(q)}">{e(s['title'])}</a></h3><p class="meta">{e(s['sub'])}</p><p>{e(s['desc'])}</p></li>''' for q, s in SERIES.items())
+    cards = "".join(f'''<li class="card"><div class="q-tile" aria-hidden="true">{q_icon(q, 30)}</div><p class="num">Q{q}</p><h3><a href="{series_href(q)}">{e(s['title'])}</a></h3><p class="meta">{e(s['sub'])}</p><p>{e(s['desc'])}</p></li>''' for q, s in SERIES.items())
     cols = "".join(f'<li class="card"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>Q{q} \u00b7 {e(s["short"])}</h3><ul class="guest-list">{guest_items(gs, q)}</ul></li>' for q, s in SERIES.items())
     topics = "".join(f'<li><a class="btn" href="{topic_href(q)}">{e(s["title"])}</a></li>' for q, s in SERIES.items())
     return "".join([head(f"Year 1: the {YEAR} season \u00b7 Paths of Curiosity in an AI World", f"The {YEAR} season of Paths of Curiosity in an AI World: four series and {len(gs)} guests on how AI is changing their careers.", "", "Year 1"),
@@ -645,12 +657,13 @@ def about_page():
 </div></div>
 <section aria-label="About the hosts and the show"><div class="wrap">
 {(HERE / "about_body.html").read_text(encoding="utf-8")}
-  <ul class="btns" style="list-style:none"><li><a class="btn gold" href="index.html#contact">Contact us</a></li><li><a class="btn" href="press.html">Press</a></li></ul>
+  <ul class="btns" style="list-style:none"><li><a class="btn gold" href="index.html#contact">Contact us</a></li><li><a class="btn" href="how-we-make-it.html">How we make it</a></li><li><a class="btn" href="be-a-guest.html">Be a guest</a></li><li><a class="btn" href="press.html">Press</a></li></ul>
 </div></section>
 </main>''', footer("")])
 
 # ---------- Press, Privacy and Accessibility (text lives in press_body.html etc.; first lines hold title, desc, lede) ----------
-DOC_PAGES = {"press": "For reporters", "privacy": "Your privacy", "accessibility": "For everyone"}
+DOC_PAGES = {"press": "For reporters", "privacy": "Your privacy", "accessibility": "For everyone",
+             "be-a-guest": "For guests", "how-we-make-it": "Behind the show"}
 
 def doc_page(name):
     src = (HERE / f"{name}_body.html").read_text(encoding="utf-8")
@@ -677,10 +690,13 @@ def teach_page(gs):
     return "".join([head(f"Teach AI and careers: free classroom guides{SUFFIX}", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
         header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href), footer("")])
 
-def career_page(title, desc, up, page, body, extra=""):
+def career_page(title, desc, up, page, body, extra="", game=False):
     # Same page frame as the rest of the site, plus the library's own stylesheet and script
     top = head(title, desc, up, page, extra).replace("</head>", f'<link rel="stylesheet" href="{up}css/careers.css?v={ver("css/careers.css")}"/>\n</head>', 1)
     end = footer(up).replace("</body>", f'<script src="{up}js/careers.js?v={ver("js/careers.js")}"></script>\n</body>', 1)
+    if game:
+        top = top.replace("</head>", f'<link rel="stylesheet" href="{up}css/job-games.css?v={ver("css/job-games.css")}"/>\n</head>', 1)
+        end = end.replace("</body>", f'<script src="{up}js/job-games.js?v={ver("js/job-games.js")}"></script>\n</body>', 1)
     return "".join([top, header(up, "start"), body, end])
 
 def career_pages(gs):
@@ -690,13 +706,40 @@ def career_pages(gs):
     for c in careers.CAREERS:
         out[careers.href(c)] = career_page(f"{c['name']} career: pay, schooling and daily work{SUFFIX}", f"{c['what']} Pay, ways in and what our guests said.",
                                            "../", f"Career {c['name']}", careers.career_body(c, by, qr_svg(f"{SITE}/{careers.href(c)}?src=qr")),
-                                           search_text.crumbs(("Career library", "careers.html"), (c["name"], careers.href(c))))
+                                           search_text.crumbs(("Career library", "careers.html"), (c["name"], careers.href(c))), game=True)
     return out
+
+def games_page(gs):
+    top, end = head(f"Career games for teens: try {len(careers.CAREERS)} jobs{SUFFIX}", "Free one-minute games for students: spot the broken bone, light the LED, judge a case or plan a hospital shift. No sign-up, nothing saved.", "", "Games"), footer("")
+    for c in ("job-games", "games"): top = top.replace("</head>", f'<link rel="stylesheet" href="css/{c}.css?v={ver(f"css/{c}.css")}"/>\n</head>', 1)
+    return "".join([top, header("", "start"), games.body(gs), end.replace("</body>", f'<script src="js/job-games.js?v={ver("js/job-games.js")}"></script>\n<script src="js/games.js?v={ver("js/games.js")}"></script>\n</body>', 1)])
+
+def visitor_page(rel):
+    v = visitor_pages.PAGES[rel]
+    top = head(v["title"], v["desc"], "", v["name"]).replace("</head>", f'<link rel="stylesheet" href="css/visitors.css?v={ver("css/visitors.css")}"/>\n</head>', 1)
+    end = footer("").replace("</body>", "".join(f'<script src="js/{j}.js?v={ver(f"js/{j}.js")}"></script>\n' for j in v["js"]) + "</body>", 1)
+    return "".join([top, header("", v["nav"]), v["body"](), end])
 
 def quiz_page(gs):
     top = head(f"Career quiz for teens: find a job and an episode to try{SUFFIX}", "A seven-question career quiz for students. Get a podcast episode to start with, two more guests to hear and five jobs to look up.", "", "Career quiz")
     return "".join([top.replace("</head>", f'<link rel="stylesheet" href="css/career-quiz.css?v={ver("css/career-quiz.css")}"/>\n</head>', 1), header("", "start"), career_quiz.body(SERIES, gs, qr_svg(f"{SITE}/career-quiz.html?src=qr")),
         footer("").replace("</body>", f'<script src="js/career-quiz.js?v={ver("js/career-quiz.js")}"></script>\n</body>', 1)])
+
+def major_pages():
+    def page(title, desc, up, name, body, crumb="", js=("majors",)):
+        css = "".join(f'<link rel="stylesheet" href="{up}css/{c}.css?v={ver(f"css/{c}.css")}"/>\n' for c in ("majors",))
+        return "".join([head(title, desc, up, name, crumb).replace("</head>", css + "</head>", 1), header(up, "start"), body,
+                        footer(up).replace("</body>", "".join(f'<script src="{up}js/{j}.js?v={ver(f"js/{j}.js")}"></script>\n' for j in js) + "</body>", 1)])
+    crumb = lambda n, h: search_text.crumbs(("100 college majors", "majors.html"), (n, h))
+    out = {"majors.html": page(f"How AI is changing 100 college majors{SUFFIX}", "A free guide for students who haven\u2019t chosen a major. Guess who does each job, play a quick game, see what it pays and find one free thing to try.", "", "Majors guide", majors.hub_body(), js=("majors", "majors-tools")),
+           majors.COMPARE: page(f"Compare two college majors side by side{SUFFIX}", "Put two of 100 college majors side by side: what you study, what AI is doing, the jobs, the pay and one free thing to try.", "../", "Compare two majors", majors.compare_body(), crumb("Compare two majors", majors.COMPARE), js=("majors-tools",)),
+           majors.CHALLENGE: page(f"The three-major challenge{SUFFIX}", "Pick one college major you like, one you\u2019re curious about and one you\u2019ve never heard of. Then print a card to show your counselor.", "../", "Three-major challenge", majors.challenge_body(), crumb("Three-major challenge", majors.CHALLENGE), js=("majors-tools",)),
+           majors.COUNSELORS: page(f"AI and college majors: one page for counselors{SUFFIX}", "For school counselors: a 15-minute conversation about AI and choosing a major, and what to watch for.", "../", "Majors guide for counselors", majors.counselors_body(), crumb("For counselors", majors.COUNSELORS)),
+           majors.METHOD: page(f"How we made the guide to 100 majors{SUFFIX}", "Where the facts in our guide to AI and college majors come from, and what to be careful about.", "../", "Majors guide method", majors.method_body(), crumb("How we made this guide", majors.METHOD))}
+    for m in majors.all_majors():
+        out[majors.href(m)] = page(f"{m['name']} major: AI, careers and pay{SUFFIX}", f"{majors.plain_text(m['take'])} A guessing game, what the jobs pay and one free thing to try.", "../", f"Major {m['name']}",
+                                   majors.major_body(m), crumb(m["name"], majors.href(m)))
+    return out
 
 def guest_desc(g, ep):
     n = teach_this.length(ep)
@@ -794,7 +837,6 @@ def home_season_block(eps, gs, nxt, ngs):
         <span class="series-q"><span class="series-icon" aria-hidden="true">{q_icon(q, 20)}</span>Q{q} \u00b7 {YEAR}</span>
         <span class="series-title">{e(s["title"])}</span>
         <span class="series-sub">{e(s["sub"])}</span>
-        <span class="series-status">{e(s["status"])}</span>
       </a>''' for q, s in SERIES.items())
     return f'''<section id="about">
   <div class="section-inner season-grid">
@@ -802,8 +844,7 @@ def home_season_block(eps, gs, nxt, ngs):
       <div class="section-label">Year 2 \u00b7 {NEXT_YEAR} season</div>
       <h2>{e(first)} <em>{e(rest)}</em></h2>
       <div class="section-divider"></div>
-      <p class="section-desc">{e(NEXT["desc"])} New episodes come out on the first and third Tuesday of each month.</p>
-      <p class="section-desc" style="margin-top:16px;">Each quarter, six people who work in one field tell us what their jobs are like and how AI is changing them.</p>
+      <p class="section-desc">Six people in one field tell us what their jobs are like and how AI is changing them. New episodes come out on the first and third Tuesday of each month.</p>
       <div class="roadmap-subscribe-row">
         <a href="https://open.spotify.com/show/58n7fUm5FexHf7BQMmlQ4A" class="btn-listen btn-spotify" target="_blank" onclick="trackEvent('Main Series','follow-spotify')">\u266b Follow on Spotify</a>
         <a href="https://podcasts.apple.com/us/podcast/paths-of-curiosity-in-an-ai-world/id1867335577" class="btn-listen btn-apple" target="_blank" onclick="trackEvent('Main Series','subscribe-apple')">\u266b Follow on Apple</a>
@@ -841,9 +882,11 @@ if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes(); ngs = next_guests()
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
+    explore.sync(OUT, ver)
+    light_view.run(OUT)  # the light view's colors, at the end of each style sheet
     listed = list(link_previews.cards())
     before = {rel: plain((OUT / rel).read_text(encoding="utf-8")) for rel in listed if (OUT / rel).exists()}
-    for d in ("guests", "path-finder", "series", "topics", "transcripts", "careers", "questions"): (OUT / d).mkdir(exist_ok=True)
+    for d in ("guests", "path-finder", "series", "topics", "transcripts", "careers", "questions", "majors"): (OUT / d).mkdir(exist_ok=True)
     for g in gs + ngs:
         (OUT / "guests" / f"{g['slug']}.html").write_text(guest_page(g, gs + ngs), encoding="utf-8")
         if transcripts.has(g):
@@ -877,10 +920,13 @@ if __name__ == "__main__":
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:
         (OUT / f"{name}.html").write_text(doc_page(name), encoding="utf-8")
-    pages = career_pages(gs)
+    pages = {**career_pages(gs), **major_pages()}
     for rel, page in pages.items():
         (OUT / rel).write_text(page, encoding="utf-8")
+    (OUT / majors.WORDS).write_text(majors.words_json(), encoding="utf-8")
     (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")
+    for rel in visitor_pages.PAGES: (OUT / rel).write_text(visitor_page(rel), encoding="utf-8")
+    (OUT / "games.html").write_text(games_page(gs), encoding="utf-8")
     update_home(eps, gs, nxt, ngs)
     link_previews.add_tags(OUT, ver)
     update_sitemap(listed, before)

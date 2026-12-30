@@ -10,6 +10,7 @@ After any change run  node tools/guest-pages/check_quiz.js .  to see that every 
 Answers never leave the page: the privacy page promises it. Don't put them in the address, save them or count them.
 """
 import html, json, re, sys
+import connect
 import careers, teach_this
 from listening_notes import BEFORE
 e = html.escape
@@ -112,7 +113,7 @@ def data():
     """What the page's script needs. Words shown to students are in the page itself."""
     missing = [c["slug"] for c in careers.CAREERS if c["slug"] not in JOBS]
     if missing: print("CAREER QUIZ: add these jobs to JOBS in career_quiz.py:", ", ".join(missing))
-    return {"topics": TOPICS, "ways": WAYS, "answers": [[tags(t) for _, t in qs] for _, qs in QUESTIONS], "school": [s for _, s in SCHOOL_Q[1]],
+    return {"topics": TOPICS, "ways": WAYS, "answers": [[tags(t) for _, t in qs] for _, qs in QUESTIONS], "school": [s for _, s in SCHOOL_Q[1]], "majors": connect.quiz_majors(JOBS)[0],
             "guests": {s: tags(t) for s, t in GUESTS.items()},
             "jobs": {s: {"tags": tags(t), "school": careers.BY[s]["school"], "guests": careers.guests_of(careers.BY[s])} for s, t in JOBS.items()}}
 
@@ -167,12 +168,14 @@ def body(series, gs, qr):
   <h3 class="cq-h">Jobs to look up</h3>
   <p class="cq-mix" id="cq-mix" hidden>You weren\u2019t sure about school, so this list has a mix.</p>
   <ul class="cq-list jobs" id="cq-jobs"></ul>
+  <div id="cq-majors-box" hidden><h3 class="cq-h">Majors to explore</h3>
+  <ul class="mj-chips" id="cq-majors"></ul></div>
   <p class="note" id="family-note" hidden>* {e(fam)}</p>
   <div class="btns"><button class="btn" type="button" id="cq-print">Print my results</button><button class="btn" type="button" id="cq-change">Change my answers</button><button class="btn" type="button" id="cq-again">Start over</button><a class="btn" href="careers.html">See all {len(careers.CAREERS)} jobs</a></div>
   <p class="fine">Want a tested career assessment? Try the U.S. Department of Labor\u2019s free <a href="https://www.mynextmove.org/explore/ip">O*NET Interest Profiler</a>.</p>
   <div class="cq-print"><div class="cq-qr" aria-hidden="true">{qr}</div><p>Paths of Curiosity in an AI World, a free podcast about careers and AI.<br/>pathsofcuriosity.com/career-quiz.html</p></div>
 </div></section>
-<div id="cq-store" hidden><ul>{"".join(_guest(g) for g in gs if g["slug"] in GUESTS)}</ul><ul>{"".join(_job(careers.BY[s]) for s in JOBS)}</ul></div>
+<div id="cq-store" hidden><ul>{"".join(_guest(g) for g in gs if g["slug"] in GUESTS)}</ul><ul>{"".join(_job(careers.BY[s]) for s in JOBS)}</ul><ul>{connect.quiz_majors(JOBS)[1]}</ul></div>
 </main>
 <script type="application/json" id="cq-data">{blob}</script>
 '''

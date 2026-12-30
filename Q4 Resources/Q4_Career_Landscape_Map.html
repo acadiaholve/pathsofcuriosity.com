@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,6 +19,7 @@
 <meta name="twitter:card" content="summary_large_image"/>
 <!-- link preview:end -->
 <link rel="stylesheet" href="../fonts/fonts.css"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <style>
   :root {
     --teal: #255ff1;
@@ -615,6 +616,8 @@
   /* Tighter print (Dec 2026): let big sections flow across pages, keep each role and card whole */
   @media print {
     .cluster, .cluster-full { break-inside: auto !important; }
+    .cluster-full { break-before: page; }
+    .path-section { padding: 8px 0 !important; margin-bottom: 8px !important; } .paths-grid { gap: 8px !important; } .path-card { padding: 10px !important; } .path-card p { line-height: 1.4 !important; } .cluster-full { margin-bottom: 10px !important; } .footer { padding-top: 10px !important; } .footer-left p { line-height: 1.45 !important; }
     .question-block { margin-bottom: 8px !important; }
     .option { padding: 7px 12px !important; }
     .footer { margin-top: 12px !important; }
@@ -631,10 +634,52 @@
   .quarter-label a:hover, .footer .site a:hover { text-decoration: underline; }
   @media (max-width: 700px) { .site-bar .home { flex-basis: 100%; } }
   @media print { .site-bar { display: none !important; } }
+ .view-btn { display: none; order: 2; margin-left: 0; flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #8fb0ff; background: none; color: #fff; font: 600 14px/1 'DM Sans', Arial, sans-serif; white-space: nowrap; cursor: pointer; } html[data-js] .view-btn { display: inline-flex; align-items: center; } .view-btn:hover { background: rgba(143,176,255,0.2); } .view-btn .to-dark, html[data-view="light"] .view-btn .to-light { display: none; } html[data-view="light"] .view-btn .to-dark { display: inline; } html[data-view="light"] .view-btn { color: #0a1140; border-color: #0f38a0; } @media print { .view-btn { display: none !important; } }
+/* Bigger words on screen. Printed pages keep their size. */
+@media screen { .header-left .eyebrow, .podcast-badge, .header-right .quarter-label, .guest-legend .legend-title, .guest-pill, .guest-dot, .guest-tag, .role-tag, .path-section-title, .path-card h3, .path-card p, .footer-left p, .footer-right .site, .footer-right .tagline, .print-btn, .qr-caption { font-size: 13px; } .cluster-subtitle, .role-desc, .print-notice-text { font-size: 14px; } }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] { --white: #0a1140; --gray: #4a5578; --gold: #0f38a0; --teal-light: #0f38a0; --teal-pale: #fffdf9; --teal-mid: #c9d8fb; --gray-light: #f7f4ed; --gold-light: #fdf5dc; color-scheme: light; }
+html[data-view="light"] { --guest-bg: #fffdf9; }
+html[data-view="light"] body { background: #f7f4ed; }
+html[data-view="light"] .page { background: #fffdf9; }
+html[data-view="light"] .podcast-badge { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .guest-pill { background: #fffdf9; }
+html[data-view="light"] .guest-dot { background: #fdf5dc; }
+html[data-view="light"] .cluster-header { background: #e9f2ff; }
+html[data-view="light"] .cluster-number { background: #fffdf9; color: #0a1140; }
+html[data-view="light"] .cluster-title { color: #0a1140; }
+html[data-view="light"] .cluster-subtitle { color: #2c345a; }
+html[data-view="light"] .cluster-body { background: #fffdf9; }
+html[data-view="light"] a.guest-tag:hover { box-shadow: 0 0 0 2px #0a1140; }
+html[data-view="light"] .guest-tag { background: #fdf5dc; }
+html[data-view="light"] .role-desc { color: #4a5578; }
+html[data-view="light"] .role-tag.skills { color: #0f38a0; background: #fffdf9; }
+html[data-view="light"] .role-tag.spark { color: #0b6557; background: #e5f5f1; }
+html[data-view="light"] .cluster-full .cluster-header { background: #fffdf9; }
+html[data-view="light"] .cluster-full .cluster-body { background: #fffdf9; }
+html[data-view="light"] .path-card { background: #fffdf9; }
+html[data-view="light"] .path-card p { color: #4a5578; }
+html[data-view="light"] .print-notice-text { color: #0f38a0; }
+html[data-view="light"] .print-notice-text strong { color: #0f38a0; }
+html[data-view="light"] .print-btn { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .print-btn:hover { background: #e9f2ff; }
+html[data-view="light"] :focus-visible { outline-color: #d5d2c8 !important; }
+html[data-view="light"] .option:focus-within { outline-color: #d5d2c8; }
+html[data-view="light"] .cluster-subtitle, html[data-view="light"] .spark-subtitle { color: #2c345a !important; }
+html[data-view="light"] .site-bar { background: #fffdf9; }
+html[data-view="light"] .site-bar a { color: #0a1140; }
+html[data-view="light"] .site-bar .home span { color: #0f38a0; }
+html[data-view="light"] .site-bar a:focus-visible, html[data-view="light"] .next-links a:focus-visible, html[data-view="light"] .copy-btn:focus-visible, html[data-view="light"] .quarter-label a:focus-visible { outline-color: #d5d2c8; }
+html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
+html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"] { color: #4a5578 !important; }
+}
+/* END LIGHT VIEW */
 </style>
+<link rel="stylesheet" href="../css/explore.css?v=bf93988654"/>
 </head>
 <body>
-<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q4.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a></nav>
+<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q4.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a><!-- explore:start (made by explore.py) --><details class="xp"><summary>Explore</summary><div class="xp-panel"><div class="xp-g"><p class="xp-h" id="xp-1">Find your path</p><ul aria-labelledby="xp-1"><li><a class="xp-a" href="../career-quiz.html"><b>Career quiz</b> <span>Seven questions, then jobs to look up</span></a></li><li><a class="xp-a" href="../majors.html"><b>100 college majors</b> <span>How AI is changing each one</span></a></li><li><a class="xp-a" href="../majors/compare.html"><b>Compare two majors</b> <span>See them side by side</span></a></li><li><a class="xp-a" href="../careers.html"><b>Career library</b> <span>What jobs pay, and ways in</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-2">Hear from our guests</p><ul aria-labelledby="xp-2"><li><a class="xp-a" href="../bookshelf.html"><b>Guest Bookshelf</b> <span>Books they wrote and recommend</span></a></li><li><a class="xp-a" href="../topic-finder.html#questions"><b>Big questions</b> <span>Can AI be fair? See what they said</span></a></li><li><a class="xp-a" href="../clip-guide.html"><b>Short clips</b> <span>A few minutes from each interview</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-3">Try something</p><ul aria-labelledby="xp-3"><li><a class="xp-a" href="../games.html"><b>Games</b> <span>Do a small part of a real job</span></a></li><li><a class="xp-a" href="../majors/challenge.html"><b>Three-major challenge</b> <span>Pick three, then print a card</span></a></li><li><a class="xp-a" href="../email-someone.html"><b>Email someone</b> <span>Write to a person whose job you like</span></a></li><li><a class="xp-a" href="../index.html#resources"><b>Free resources</b> <span>Maps, quizzes and guides to print</span></a></li></ul></div></div></details><!-- explore:end --><button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button></nav>
 <main class="page">
 
   <!-- PRINT NOTICE -->
@@ -659,7 +704,7 @@
   <!-- INTRO ROW -->
   <div class="intro-row">
     <div class="intro-box">
-      <p>Most of the universe is still unexplained. The people working on it hunt for particles no one has caught, recreate nuclei that last a fraction of a second, listen for black holes colliding, grow galaxies inside supercomputers, and turn quantum chips into detectors. AI now sorts their data, writes some of their code, and flags signals, but people still decide which questions matter and whether an answer is real. This map shows where those careers live, what they require, and how to start exploring them now.</p>
+      <p>Most of the universe is still unexplained. The people working on it hunt for new particles, listen for black holes colliding and grow galaxies inside supercomputers. AI sorts their data and writes some of their code. People still decide which questions matter and whether an answer is real. This map shows the jobs, what they take and how to start.</p>
     </div>
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
@@ -694,7 +739,7 @@
             <a class="guest-tag" href="../guests/daniel-whiteson.html" title="Daniel Whiteson: searching for new particles with the ATLAS experiment at CERN" aria-label="Guest 1, Daniel Whiteson: searching for new particles with the ATLAS experiment at CERN">1</a>
           </div>
           </div>
-          <div class="role-desc">Works on giant collider experiments, searching billions of collisions for signs of new particles or dark matter, and cross-checks every "discovery" until it either holds up or falls apart.</div>
+          <div class="role-desc">Smashes particles together and searches billions of collisions for something new. Checks each “discovery” until it holds up or falls apart.</div>
           <div class="role-meta">
             <span class="role-tag">Physics / Research</span>
             <span class="role-tag skills">Physics + statistics + coding</span>
@@ -708,7 +753,7 @@
             <a class="guest-tag" href="../guests/artemis-spyrou.html" title="Artemis Spyrou: recreating the nuclear reactions inside stars at FRIB" aria-label="Guest 2, Artemis Spyrou: recreating the nuclear reactions inside stars at FRIB">2</a>
           </div>
           </div>
-          <div class="role-desc">Makes short-lived nuclei with particle accelerators to learn how stars, and stars that exploded or collided, made the elements, from the iron in your blood to the gold in a ring.</div>
+          <div class="role-desc">Makes rare, short-lived nuclei to learn how stars made the elements, from the iron in your blood to the gold in a ring.</div>
           <div class="role-meta">
             <span class="role-tag">Physics / Astronomy</span>
             <span class="role-tag skills">Physics + math + lab work</span>
@@ -735,7 +780,7 @@
             <a class="guest-tag" href="../guests/michael-zevin.html" title="Michael Zevin: what colliding black holes reveal about how massive stars live and die" aria-label="Guest 3, Michael Zevin: what colliding black holes reveal about how massive stars live and die">3</a>
           </div>
           </div>
-          <div class="role-desc">Uses ripples in spacetime, picked up by detectors like LIGO, to learn how black holes and neutron stars form, and separates real signals from the noise of wind, traffic, and earthquakes.</div>
+          <div class="role-desc">Studies ripples in space to learn how black holes and neutron stars form. Sorts real signals from noise like wind and traffic.</div>
           <div class="role-meta">
             <span class="role-tag">Astronomy / Physics</span>
             <span class="role-tag skills">Physics + data analysis + patience</span>
@@ -749,7 +794,7 @@
             <a class="guest-tag" href="../guests/michael-zevin.html" title="Michael Zevin: astronomer at the Adler Planetarium and former science educator" aria-label="Guest 3, Michael Zevin: astronomer at the Adler Planetarium and former science educator">3</a>
           </div>
           </div>
-          <div class="role-desc">Does research and shares it with the public at the same time, building exhibits, shows, and programs that let visitors take part in real science.</div>
+          <div class="role-desc">Does research and shares it, with exhibits and shows that let visitors take part in real science.</div>
           <div class="role-meta">
             <span class="role-tag">Astronomy / Education</span>
             <span class="role-tag skills">Science + teaching + storytelling</span>
@@ -776,7 +821,7 @@
             <a class="guest-tag" href="../guests/brian-oshea.html" title="Brian O’Shea: simulating how galaxies form over billions of years" aria-label="Guest 4, Brian O’Shea: simulating how galaxies form over billions of years">4</a>
           </div>
           </div>
-          <div class="role-desc">Builds simulated universes that start just after the Big Bang and run forward billions of years, then checks whether the galaxies they grow match what telescopes actually see.</div>
+          <div class="role-desc">Builds model universes on a computer, then checks whether their galaxies match what telescopes see.</div>
           <div class="role-meta">
             <span class="role-tag">Physics / Computing</span>
             <span class="role-tag skills">Math + programming + physics</span>
@@ -790,7 +835,7 @@
             <a class="guest-tag" href="../guests/brian-oshea.html" title="Brian O’Shea: directs MSU’s Institute for Cyber-Enabled Research" aria-label="Guest 4, Brian O’Shea: directs MSU’s Institute for Cyber-Enabled Research">4</a>
           </div>
           </div>
-          <div class="role-desc">Runs the supercomputers and GPU clusters that scientists depend on, helping researchers scale up their code as AI changes what they ask these machines to do.</div>
+          <div class="role-desc">Runs the supercomputers scientists depend on, and helps them run bigger projects.</div>
           <div class="role-meta">
             <span class="role-tag">Engineering / IT</span>
             <span class="role-tag skills">Linux + hardware + problem solving</span>
@@ -817,7 +862,7 @@
             <a class="guest-tag" href="../guests/noah-kurinsky.html" title="Noah Kurinsky: turning qubits into dark matter detectors at SLAC" aria-label="Guest 5, Noah Kurinsky: turning qubits into dark matter detectors at SLAC">5</a>
           </div>
           </div>
-          <div class="role-desc">Designs ultra-sensitive instruments, including ones built from quantum computer chips, to catch things nothing else can, like a possible particle of dark matter.</div>
+          <div class="role-desc">Builds very sensitive instruments, some from quantum computer chips, to catch things like a possible dark matter particle.</div>
           <div class="role-meta">
             <span class="role-tag">Physics / Engineering</span>
             <span class="role-tag skills">Physics + electronics + coding</span>
@@ -831,7 +876,7 @@
             <a class="guest-tag" href="../guests/shohini-ghose.html" title="Shohini Ghose: how quantum laws could power new computing and communication" aria-label="Guest 6, Shohini Ghose: how quantum laws could power new computing and communication">6</a>
           </div>
           </div>
-          <div class="role-desc">Works out how the rules of quantum physics, such as a particle being in more than one state at once, can be used for new kinds of computing, secure communication, and sensing.</div>
+          <div class="role-desc">Uses the strange rules of quantum physics to build new kinds of computers, secure messages and sensors.</div>
           <div class="role-meta">
             <span class="role-tag">Physics / Computer Science</span>
             <span class="role-tag skills">Math + physics + logic</span>
@@ -861,7 +906,7 @@
           <a class="guest-tag" href="../guests/noah-kurinsky.html" title="Noah Kurinsky: building quantum sensors" aria-label="Guest 5, Noah Kurinsky: building quantum sensors">5</a>
         </div>
         </div>
-        <div class="role-desc">Designs and keeps running the machines of big science: accelerators, magnets, cryogenics, electronics, and detectors that must work for years at extreme precision.</div>
+        <div class="role-desc">Builds the machines of big science, like magnets and detectors, and keeps them exact for years.</div>
         <div class="role-meta">
           <span class="role-tag">Engineering</span>
           <span class="role-tag skills">Physics + electronics + design</span>
@@ -877,7 +922,7 @@
           <a class="guest-tag" href="../guests/noah-kurinsky.html" title="Noah Kurinsky: why AI-built analysis tools must be checked" aria-label="Guest 5, Noah Kurinsky: why AI-built analysis tools must be checked">5</a>
         </div>
         </div>
-        <div class="role-desc">Builds AI tools that sort huge scientific datasets, spot rare signals, and speed up analysis, and tests whether the model's answers actually obey the laws of physics.</div>
+        <div class="role-desc">Builds AI that spots rare signals in huge amounts of data, and tests whether its answers obey the laws of physics.</div>
         <div class="role-meta">
           <span class="role-tag">Computer Science / Data</span>
           <span class="role-tag skills">Python + statistics + skepticism</span>
@@ -892,7 +937,7 @@
           <a class="guest-tag" href="../guests/shohini-ghose.html" title="Shohini Ghose: author of Her Space, Her Time" aria-label="Guest 6, Shohini Ghose: author of Her Space, Her Time">6</a>
         </div>
         </div>
-        <div class="role-desc">Turns the hardest ideas in physics into books, podcasts, videos, and lessons, helping the public understand what scientists know and what they still have no idea about.</div>
+        <div class="role-desc">Turns hard ideas in physics into books, podcasts and videos, including what scientists still don’t know.</div>
         <div class="role-meta">
           <span class="role-tag">Media / Education</span>
           <span class="role-tag skills">Writing + curiosity + science literacy</span>
@@ -944,5 +989,7 @@
   </div>
 
 </main>
+<script src="../js/light-view.js"></script>
+<script src="../js/explore.js?v=1e447e5f4f"></script>
 </body>
 </html>

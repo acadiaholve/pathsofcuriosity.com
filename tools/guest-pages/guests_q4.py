@@ -12,7 +12,7 @@ G = [
  "stops": [
   ("Spark", "spark", "Grew up in Los Alamos, where an AP Physics teacher who loved his job got him hooked.",
    "He grew up in Los Alamos, where his parents worked for the lab. His AP Physics teacher, Antonio Redondo, taught high school in the morning before his full-time job as a physicist. “I could see that he was having fun.”"),
-  ("Detour", "detour", "Tried plasma physics, then lasers. Neither was fun for him, so he kept hunting.",
+  ("Turn", "detour", "Tried plasma physics, then lasers. Neither was fun for him, so he kept hunting.",
    "He spent two summers in plasma physics labs and one summer fixing a broken laser at Texas Tech, and found he didn’t enjoy either. “Research is very personal. Do you find it fun or not?”"),
   ("Fork", "fork", "A particle physics class: “Wow, this is the stuff.” He chose physics over computer science.",
    "After a particle physics class and a summer of research, “five minutes in, I could tell this was my thing.” He picked physics over computer science to be “a tool user instead of a tool builder.”"),
@@ -50,7 +50,7 @@ G = [
    "In high school she “didn’t even know this profession existed.” She liked math and physics and liked to explain things, so she planned to become a high school physics or math teacher."),
   ("Fork", "fork", "In college in Greece, she found nuclear astrophysics: “this is where I want to be.”",
    "At the Aristotle University of Thessaloniki she loved atomic physics, lab work and astrophysics. Near the end of college she found a field that combined them all, nuclear astrophysics: “Okay, this is where I want to be.”"),
-  ("Detour", "detour", "A class trip to a hospital to explore nuclear medicine. She almost passed out.",
+  ("Turn", "detour", "A class trip to a hospital to explore nuclear medicine. She almost passed out.",
    "She was also curious about nuclear medicine, but on a class field trip to a hospital, “I almost passed out.” That settled it: astrophysics."),
   ("Today", "today", "MSU professor recreating the nuclear reactions inside stars at FRIB.", None),
  ],
@@ -75,7 +75,7 @@ G = [
  "stops": [
   ("Spark", "spark", "Loved dinosaurs as a kid, and questions that don’t have a clear answer.",
    "He loved dinosaurs as a kid, and he has always loved astronomy, where “every time you answer something, you open up a whole new box of questions.”"),
-  ("Detour", "detour", "Worked as a science educator for a couple of years before grad school.",
+  ("Turn", "detour", "Worked as a science educator for a couple of years before grad school.",
    "After studying physics and astronomy in college, he worked as a science educator for a couple of years, then started a PhD at Northwestern University."),
   ("Leap", "leap", "Tried gravitational waves in grad school. Within a year, LIGO detected the first one.",
    "As a new grad student he tried gravitational waves because “it sounded interesting.” Within his first year, LIGO detected the first gravitational-wave event, a discovery that won the 2017 Nobel Prize."),

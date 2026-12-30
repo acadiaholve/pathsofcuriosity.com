@@ -11,7 +11,7 @@ FIRST = [((1, 6), "Likes gadgets, sports or health", "What your earbuds could on
 
 QUESTIONS = ["What part of that job sounded fun, and what part sounded hard?",
              "What did AI do in that job, and what still needed a person?",
-             "How did the guest end up there? What would you have done at that turn?"]
+             "How did the guest get there? What would you have done at that turn?"]
 
 def body(series, gs, guest_href):
     by = {(g["q"], g["ep"]): g for g in gs}
@@ -23,7 +23,7 @@ def body(series, gs, guest_href):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For parents and families</p>
   <h1>Listen together</h1>
-  <p class="lede">A free podcast where students ask people how AI is changing their jobs. You don\u2019t need to know anything about AI to enjoy it together.</p>
+  <p class="lede">Students ask people how AI is changing their jobs. It\u2019s free, and you don\u2019t need to know anything about AI.</p>
   <nav class="qnav" aria-label="On this page"><a class="btn" href="#first">First episode</a><a class="btn" href="#talk">Questions to ask</a><a class="btn" href="#know">Good to know</a><a class="btn" href="#before">Before you listen</a></nav>
 </div></div>
 <section aria-labelledby="first"><div class="wrap">
@@ -35,6 +35,7 @@ def body(series, gs, guest_href):
 <section class="band alt" aria-labelledby="talk"><div class="wrap">
   <h2 id="talk">Three questions for the car or the dinner table</h2>
   <ol class="talk">{ask}</ol>
+  <p class="alt-plan"><strong>Want more?</strong> Here are <a href="talk-at-home.html">12 questions to ask at home</a>, and they print as cards.</p>
   <p class="alt-plan"><strong>Want to go further?</strong> Look up a job in the <a href="careers.html">career library</a>. It has official pay figures and <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>.</p>
 </div></section>
 <section aria-labelledby="know"><div class="wrap">
@@ -44,7 +45,7 @@ def body(series, gs, guest_href):
     <dt>Length</dt><dd>Interviews run from {min(lengths)} to {max(lengths)} minutes. Each one also has a <a href="clip-guide.html">short clip</a> and a <a href="transcripts.html">transcript</a>.</dd>
     <dt>Privacy</dt><dd>Your student never has to give us a name or email, and the site sets no cookies. See our <a href="privacy.html">privacy page</a>.</dd>
     <dt>Age</dt><dd>High school and early college. Younger listeners may like it with an adult.</dd>
-    <dt>Who makes it</dt><dd>Two sisters, Acadia and Alora Holve. <a href="about.html">Read our story</a>.</dd>
+    <dt>Who makes it</dt><dd>Two sisters, Acadia and Alora Holve. <a href="about.html">Meet them</a>.</dd>
   </dl>
 </div></section>
 <section class="band alt" aria-labelledby="before"><div class="wrap">
