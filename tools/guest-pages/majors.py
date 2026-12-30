@@ -143,6 +143,8 @@ def _src(rows, note):
     return f'<div class="src"><div class="w"><details><summary>Sources</summary><ul>{li}</ul><p class="fine">{note}</p></details></div></div>'
 PAY_NOTE = 'Pay is the midpoint for May 2025, and job growth is a government estimate for 2025 to 2035. Both are from the US Bureau of Labor Statistics. O*NET information is from the US Department of Labor, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.'
 
+LEAD_NOTE = "This is the schooling people usually need. Bachelor\u2019s: about 4 years. Master\u2019s: about 6 in all. Doctorate: often 7 or more. Job growth is a government estimate, and the average for all US jobs is 3%."
+
 def major_body(m):
     t = next(x for x in tiles() if x["g"] == m["slug"]); d = short()[m["slug"]]; by = {x["g"]: x for x in tiles()}
     opts = "".join(f'<button type="button" data-o="{k}">{v}</button>' for k, v in OPT.items())
@@ -160,7 +162,7 @@ def major_body(m):
 <section class="cd toy" id="toy" aria-label="Quick game"><noscript><p>This small game needs JavaScript. Everything else on the page works without it.</p></noscript></section>
 <section class="cd arg" aria-labelledby="ar"><h2 id="ar">{_t(a[0])}</h2><div class="two">{"".join(f'<div class="bub"><h3>{_t(x[0])}</h3><p>{_t(x[1])}</p></div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p></section>
 <section class="cd try" aria-labelledby="ty"><h2 id="ty">{_t(d['tt'])}</h2><p>{_t(d['tp'])}{link}</p><h3 class="lv">You might love it if you like</h3><ul class="fit">{"".join(f"<li>{_t(x)}</li>" for x in d['fit'])}</ul></section>
-<section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul><p class="avg">“Average” is all US jobs together, expected to grow 3% from 2025 to 2035. These are government estimates, not promises.</p></section>
+<section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul><p class="avg">{LEAD_NOTE}</p></section>
 {heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul></section></div>
 <div class="w links"><a href="../majors.html">All 100 majors</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(d['src'], PAY_NOTE)}</div>
@@ -203,7 +205,7 @@ h3 { font: 700 14pt/1.2 "Playfair Display", Georgia, serif; margin-top: 13pt; } 
 .major, .doc { break-before: page; } .major:first-child, .doc:first-child { break-before: auto; } .part { font-size: 10pt; margin: 0; } .take { font-size: 13pt; padding-bottom: 8pt; border-bottom: 1.5pt solid #000; }
 .t { width: 100%; border-collapse: collapse; margin-top: 4pt; } .t th { text-align: left; font-weight: 500; padding: 3pt 8pt 3pt 0; } .t td { width: 15%; font-size: 11pt; white-space: nowrap; } .t tr { border-bottom: .75pt solid #000; } .box { display: inline-block; width: 10pt; height: 10pt; border: 1pt solid #000; border-radius: 50%; margin-right: 4pt; vertical-align: -1pt; } .sq { border-radius: 2pt; } .num { width: 20pt; border-radius: 2pt; height: 13pt; vertical-align: -3pt; margin-right: 6pt; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; margin-top: 5pt; } .two div, .try { border: 1pt solid #000; border-radius: 6pt; padding: 6pt 9pt 8pt; } .two b { display: block; } .end { font-weight: 600; }
-.try { border-width: 1.75pt; margin-top: 13pt; } .try h3 { margin: 0; } .opts { list-style: none; padding: 0; columns: 2; margin-top: 3pt; } .c { width: 100%; border-collapse: collapse; font-size: 10pt; line-height: 1.22; margin-top: 2pt; } .c th, .c td { text-align: left; vertical-align: top; padding: 2pt 8pt 2pt 0; border-bottom: .75pt solid #000; } .c tbody th { width: 27%; } .c td:nth-child(2) { width: 13%; } .c td:nth-child(3) { width: 31%; } .c td:last-child { padding-right: 0; }
+.try { border-width: 1.75pt; margin-top: 13pt; } .try h3 { margin: 0; } .opts { list-style: none; padding: 0; columns: 2; margin-top: 3pt; } .c { width: 100%; border-collapse: collapse; font-size: 10pt; line-height: 1.22; margin-top: 2pt; } .c th, .c td { text-align: left; vertical-align: top; padding: 2pt 8pt 2pt 0; border-bottom: .75pt solid #000; } .c tbody th { width: 27%; } .c td:nth-child(2) { width: 13%; } .c td:nth-child(3) { width: 40%; } .c td:last-child { padding-right: 0; }
 .major { font-size: 11pt; line-height: 1.29; } .major h3 { font-size: 13pt; margin-top: 8pt; } .major p { margin-top: 3pt; } .major li { margin-top: 2pt; } .major { position: relative; } .major .part { position: absolute; right: 0; top: 0; margin: 0; font-size: 9pt; } .major .t th { padding: 2pt 8pt 2pt 0; } .major .take { font-size: 12pt; padding-bottom: 6pt; } .major .try { margin-top: 10pt; } .major .try h3 { margin: 0; } .tight { font-size: 10.5pt; line-height: 1.2; } .tight h2 { font-size: 21pt; } .major.tight .take { padding-bottom: 4pt; } .major.tight .end { margin-top: 1pt; } .tight .c { line-height: 1.15; } .tight .ans { line-height: 1.2; margin-top: 6pt; } .tight .c th, .tight .c td { padding: 1pt 8pt 1pt 0; } .major.tight h3 { margin-top: 6pt; } .major.tight .try { margin-top: 7pt; } .major.tight .try h3 { margin: 0; }
 .ans { font-size: 10pt; line-height: 1.27; margin-top: 8pt; padding-top: 4pt; border-top: .75pt solid #000; } .src { font-size: 10pt; margin-top: 4pt; }
 .intro { font-size: 11pt; line-height: 1.3; } .intro h3 { margin-top: 10pt; } .intro li { margin-top: 2pt; } .toc h3 { margin-top: 8pt; } .toc p { margin-top: 1pt; font-size: 11pt; } .cols { columns: 2; } .sheet { font-size: 12pt; line-height: 1.33; } .sheet h3 { margin-top: 11pt; }
@@ -232,14 +234,8 @@ def _major_print(m):
 <h3>Who does it today? Take a guess.</h3><table class="t"><caption class="sr-only">Who does each task: AI, a person or both</caption><tbody>{rows}</tbody></table>
 {game}<h3>{_t(a[0])}</h3><div class="two">{"".join(f'<div><b>{_t(x[0])}</b>{_t(x[1])}</div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p>
 <div class="try"><h3>{_t(d['tt'])}</h3><p>{_t(d['tp'])}</p><p><b>You might love it if you like:</b> {_t("; ".join([d['fit'][0]] + [x[0].lower() + x[1:] if not re.match(r"[A-Z]{2}|I |English|Legos|Lego", x) else x for x in d['fit'][1:]]))}.</p></div>
-<h3>Where it can lead</h3><table class="c"><thead><tr><th scope="col">Job</th><th scope="col">Typical pay</th><th scope="col">Schooling</th><th scope="col">Jobs expected by 2035</th></tr></thead><tbody>{"".join(f'<tr><th scope="row">{_t(p[0])}</th><td><b>{f"${p[1]:,}" if p[1] else "No yearly figure"}</b></td><td>{_t(_paper(p[2][0]))}</td><td>{_t(_paper(p[2][1]))}{" " + _t(p[2][2]) if p[2][2] else ""}</td></tr>' for p in d['pay'])}</tbody></table>
-{f"<h3>Hear it on our show</h3><ul class='cols'>{hear}</ul>" if hear else ""}<div class="ans"><p><b>Answers.</b> {ans}</p><p class="src">Pay is for a year, and new graduates often start lower. A bachelor’s degree takes about 4 years, a master’s about 6 in all, a doctorate often 7 or more. Job numbers are government estimates for 2025 to 2035. The average for all jobs is 3% growth. <b>Sources and links:</b> pathsofcuriosity.com/{href(m)}</p></div></section>"""
-
-def _paper(x):
-    """The table's headings say "schooling" and "expected number of jobs", so the cells can be shorter. The years are in the note below."""
-    x = re.sub(r"^The number of jobs is expected to (.+?)(?: (?:by|through) 2035)?((?:, .+)?)\.$", lambda m: m[1][0].upper() + m[1][1:] + m[2].replace("much ", ""), x)
-    x = re.sub(r"^Usually needs (?:an? )?(.)", lambda m: m[1].upper(), re.sub(r" \((?:about|often) .+? (?:years|in all)\)", "", x))
-    return x.rstrip(".") if x.count(". ") == 0 else x
+<h3>Where it can lead</h3><table class="c"><thead><tr><th scope="col">Job</th><th scope="col">Typical pay</th><th scope="col">Schooling</th><th scope="col">Jobs by 2035</th></tr></thead><tbody>{"".join(f'<tr><th scope="row">{_t(p[0])}</th><td><b>{f"${p[1]:,}" if p[1] else "No yearly figure"}</b></td><td>{_t(p[2][0])}</td><td>{_t(p[2][1].replace("Jobs ", "").replace(" by 2035", "").capitalize())}{". " + _t(p[2][2]) if p[2][2] else ""}</td></tr>' for p in d['pay'])}</tbody></table>
+{f"<h3>Hear it on our show</h3><ul class='cols'>{hear}</ul>" if hear else ""}<div class="ans"><p><b>Answers.</b> {ans}</p><p class="src">Pay is for a year, and new graduates often start lower. {LEAD_NOTE} <b>Sources and links:</b> pathsofcuriosity.com/{href(m)}</p></div></section>"""
 
 def hash_order(x):
     import hashlib
