@@ -1,0 +1,66 @@
+@english-literature-and-writing
+a|Write a poem people can’t tell is AI|In one study, people who weren’t poetry experts couldn’t pick it out, and often liked it more.
+b|Come up with story ideas|Writers who got ideas from AI were rated more creative. Their stories were also more alike.
+p|Sound like you|Writers revise until it says what they mean.
+arg|AI wrote half of it. Who owns it?|You do|You had the idea and shaped it.|It depends|US copyright needs human creativity. How much is decided case by case.|So keep your drafts.
+fit|Reading|Finding the right word|Making things up
+try|Learn a poem by heart|Say it to someone. Then write one page in the same style about your own street.|Pick a poem|0
+pick|Which line shows you she’s nervous?|She was very nervous.=That tells you. Can you see it?|*She folded the ticket until it wouldn’t fold anymore.=Yes. You can see her hands.|She was super, super nervous.=More words, same problem.
+say|jennifer-leonard|The ability to take complex facts and tell stories about them|a liberal arts major who became a lawyer, on what will stay valuable
+near|journalism|history|philosophy|communication-and-media-studies
+@history
+b|Read very old handwriting|Chatbots that checked each other’s work got close to human accuracy on old English documents.
+b|Fill in a broken Roman sign|An AI called Aeneas suggests the missing words. Historians found its leads useful 90% of the time.
+p|Decide if a letter is real|Historians judge the evidence and what it’s worth.
+arg|Will AI show us the whole past?|More of it|Teams are using it to read burned scrolls without opening them.|Not all|Many people’s lives were never written down or scanned.|Whose story is missing?
+fit|Detective work|Old stuff|A good story
+try|Read a real letter|Pick an old one from the National Archives. Write down five questions about it.|Citizen Archivist|0
+order|Which came first? Tap from oldest to newest.|Right. Your great-grandparents may have been around for the last three.|Printing press|Telephone|Moon landing|World Wide Web|ChatGPT
+say|jathan-sadowski|my book is really trying to recover the original meaning of who the Luddites were.|who studies technology and power, on the workers who smashed machines 200 years ago
+near|political-science|anthropology|english-literature-and-writing|legal-studies
+@world-languages
+b|Translate hospital instructions|AI was about as good as professionals in Spanish and Portuguese. It made more serious errors in Haitian Creole.
+b|Get hired to translate online|On a large freelance site, requests for human translators fell after ChatGPT came out.
+p|Get the joke|Jokes, manners and silence don’t translate word for word.
+arg|Is learning a language still worth it?|Why bother|An app can translate your words.|Yes|It can’t make you part of the conversation.|What do you think?
+fit|Travel|Talking to people|Music and movies from everywhere
+try|Translate a song|Do it yourself, then run it through an app. Where does it lose the joke or the feeling?
+pick|In Spanish, “tomar el pelo” means “to take the hair.” What is it really saying?|To get a haircut=An app might think so too.|*To tease someone=Yes. In English, we pull your leg instead. Also strange!|To be bald=No, but good guess.
+near|linguistics|international-relations|hospitality-and-tourism|secondary-education
+@philosophy
+b|Give advice about right and wrong|Americans rated an AI’s advice slightly more moral than a newspaper ethics expert’s. That doesn’t make it right.
+b|Change your mind|ChatGPT gave different answers to the same moral question. It still swayed people, more than they realized.
+p|Decide what matters|Data can help. It can’t choose for you.
+arg|Could a machine ever be conscious?|Maybe|In 2023, a group of experts said no AI was, but saw no clear barrier.|Who knows?|Another philosopher says the science is too young to tell.|Welcome to philosophy.
+fit|Big questions|Arguing for fun|“But why?”
+try|Three sentences|Read one short essay. Explain it to a friend in three sentences. Then say why it might be wrong.|Pick an essay|0
+pick|You replace every part of a ship, one at a time. Is it still the same ship?|Yes=Then what if someone rebuilds the old parts into a second ship?|No=Then which piece was the one that changed it?|It depends what “same” means=Now you’re doing philosophy.
+say|jathan-sadowski|I think the single most important skill is critical reasoning: being able to ask hard questions.|who switched from chemistry to philosophy after one class
+near|legal-studies|cognitive-science|religious-studies|mathematics
+@religious-studies
+b|Give a sermon|Some temples let robots try. Listeners found them less believable than human preachers.
+b|Find a passage in seconds|AI can. Many believers say guidance has to come from a person.
+p|Be there at a wedding or a funeral|Clergy lead people through the biggest days of their lives.
+arg|Should you ask AI about faith?|To look things up|It can find a passage fast.|Not for guidance|Many people want that from someone who knows them.|In 2025 the Vatican wrote a long note about AI.
+fit|What people believe|Big questions|Listening with respect
+try|Visit, with permission|Go to a service or open house of a faith you don’t know. Bring a friend. Write down three questions and ask one.
+pick|You’re visiting a place of worship and you’re not sure what to do. Best move?|Copy everyone exactly=Some parts may be just for members.|*Ask someone quietly=Yes. People are usually glad you asked.|Take lots of photos=Ask first. It may not be allowed.
+near|philosophy|anthropology|history|social-work
+@ethnic-and-gender-studies
+b|Judge people by how they talk|AI does it too. It judged speakers of African American English more harshly for the same ideas.
+b|Keep a language alive|Māori, Inuktitut and other communities are working with AI. Some projects helped. Some took without asking.
+p|Go find who was left out|Someone has to notice first.
+arg|Can AI be made fair?|We can fix it|Researchers are looking for better ways.|It’s hiding|In one study, common fixes hid the bias instead of removing it.|It’s still a hard problem.
+fit|Fairness|People’s stories|Asking who’s missing
+try|Ask, then check|Ask an older relative about a time they were treated unfairly. Does your history textbook cover it?
+pick|Your history book has 40 people in it. Three are women. Why?|Women did less=Think about who wrote the book.|*Someone chose who to put in=Yes. Every history leaves people out. Who else is missing?|There were fewer women=There were not!
+near|sociology|history|political-science|communication-and-media-studies
+@linguistics
+b|Test a theory about language|Linguists asked if AI could learn languages no human could. In one study it struggled, a bit as people would.
+b|Listen to whales|With computer help, researchers found that sperm whale clicks are far more structured than anyone knew.
+p|Record a language before it’s gone|When few speakers are left, it takes trust and time.
+arg|Do chatbots explain how language works?|Yes|One linguist says they beat the theorists.|No way|Many others strongly disagree.|This one gets loud.
+fit|Word games|Languages|Codes and patterns
+try|Crack a language|Solve a puzzle in a language you’ve never seen. You don’t need to speak it.|NACLO puzzles|0
+pick|In a made-up language, “bilu” is cat and “bilumo” is cats. “Tano” is dog. What’s “dogs”?|Bitano=Look at what changed at the end.|*Tanomo=Yes. You just worked out a grammar rule.|Motano=Close! Which end does it go on?
+near|world-languages|speech-language-and-hearing-sciences|cognitive-science|computer-science

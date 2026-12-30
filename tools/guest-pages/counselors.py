@@ -41,7 +41,7 @@ def body(series, eps, gs, guest_href):
   <h2 id="one">With one student: 15 minutes</h2>
   <p>Take a quiz, open the career map, read one guest\u2019s Path Finder and choose a next step. The one-page guide has the timing.</p>
   <p>If college isn\u2019t the plan, or isn\u2019t the plan yet, open the <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>. Each page prints for a student to take home.</p>
-  <div class="btns"><a class="btn gold" href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">Counselor guide (PDF)</a><a class="btn" href="careers.html">Career library</a><a class="btn" href="teach-this.html#guides">Maps and Path Finders</a></div>
+  <div class="btns"><a class="btn gold" href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">Counselor guide (PDF)</a><a class="btn" href="careers.html">Career library</a><a class="btn" href="majors.html">AI and 100 college majors</a><a class="btn" href="teach-this.html#guides">Maps and Path Finders</a></div>
 </div></section>
 <section class="band alt" aria-labelledby="group"><div class="wrap">
   <h2 id="group">With a group: 25 minutes</h2>

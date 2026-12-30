@@ -1,0 +1,127 @@
+@biology
+b|Work out the shape of a protein|AlphaFold can predict it, and its makers shared the 2024 Nobel Prize in Chemistry.
+b|Sort a million wildlife photos|Researchers trained AI on 1.3 million camera photos to tell 24 kinds of mammals apart.
+p|Wonder about something new|AI finds patterns in data people already have. Someone still has to ask the question.
+arg|Does AlphaFold understand proteins?|It’s amazing|It changed how scientists work.|It may just remember|A 2024 study found it caught only one of seven shape-shifting proteins it hadn’t trained on.|Scientists are still arguing.
+fit|Being outside|Asking why|Trying again when it fails
+try|One square of ground|Mark off a patch the size of a pizza box. List everything alive in it for 15 minutes. Come back in a week.|Read about ecology|0
+order|Who eats whom? Start with the plant and tap your way up.|Right. That’s a food chain. Take out the frogs and see what happens to the snakes.|Grass|Grasshopper|Frog|Snake|Hawk
+near|microbiology|environmental-science-and-studies|neuroscience|bioinformatics
+@environmental-science-and-studies
+b|Warn a town about a flood|AI can predict floods on rivers with no measuring stations. It feeds a free warning system.
+b|Find a methane leak from space|AI reading satellite pictures sent 2,776 alerts to 25 countries. Six lasting leaks were fixed.
+p|Test the water in your creek|Technicians go out and collect samples of air, soil and water.
+arg|Does AI help or hurt the planet?|Help|It finds floods and leaks.|Hurt|One estimate put its carbon pollution at 33 to 80 million tons for 2025.|Companies don’t share enough data to say exactly.
+fit|Being outdoors|Chemistry|Fixing what’s broken
+try|Search your town|Pick one site near you. What is it allowed to release? Who checks?|Envirofacts|0
+num|An AI flood warning system went worldwide. How many countries did it cover when the study came out?|80|5|200||More than 80.
+near|biology|geology-and-earth-science|urban-planning|environmental-engineering
+@biochemistry-and-molecular-biology
+b|Hunt for a germ-killing protein|Machine learning listed nearly a million that might work. Scientists made 100, and 79 were active in the lab.
+p|Prove the design works|A design is a guess until someone builds it and measures it.
+b|Design a protein from scratch|One lab tried 30 AI designs on six targets and got usable results for just one target.
+arg|Can AI predict how proteins move?|Getting closer|Predicting shapes helped win the 2024 Nobel Prize in Chemistry.|Still hard|A study of shape-changing proteins found clear limits.|There’s a lot left to find.
+fit|Chemistry|Tiny things|Neat notebooks
+try|Look up insulin|The colors show how sure the AI is about each part. Where is it unsure?|AlphaFold database|0
+pick|Why does an egg turn white when you cook it?|It dries out=A little. Something bigger happens.|*Its proteins change shape=Yes. Heat unfolds them and they tangle together.|It freezes=Wrong direction!
+near|chemistry|microbiology|pharmaceutical-sciences|bioinformatics
+@neuroscience
+b|Help a man with paralysis speak|A brain implant turned his tries at speech into about 56 words a minute. He said 92% of the sentences came out mostly right.
+b|Spot a seizure in brain waves|Programs can look for them. One lost a lot of accuracy with a new hospital’s data.
+p|Earn a patient’s trust|People share something very personal in these studies.
+arg|Could a machine read thoughts you didn’t mean to share?|A little|In a study of four people, researchers picked up some inner speech.|It can be blocked|They also showed ways to stop it.|People are still debating the rules.
+fit|How minds work|Biology and code|Big questions
+try|Catch the ruler|A friend drops it and you catch it. Ten times with each hand. Which hand wins?|3D brain|0
+react|Wait for the circle to turn yellow. Then tap it as fast as you can.
+near|psychology|cognitive-science|biology|biomedical-engineering
+@animal-and-veterinary-science
+b|Read a dog’s X-ray|In one study AI was almost as good as the best animal radiologist. In another, six services often missed problems.
+b|Guess what a cow weighs|Researchers use cameras and AI to estimate it, and to look for sick animals.
+p|Find where it hurts|The patient can’t say. A vet has to look, feel and listen.
+arg|Should your vet use AI?|It can help|It was good at spotting normal X-rays.|Not alone|One set of authors said none of the services they tested seemed ready for the clinic.|Both studies are new.
+fit|Animals, even the smelly ones|Biology|Noticing small things
+try|Watch one animal|Twenty minutes. Every 30 seconds, write down what it’s doing. What did you miss in between?
+pick|Your cat hides and stops eating. What is it telling you?|It’s being rude=Cats are polite in their own way. Try again.|*It may be sick=Yes. Many animals hide when they feel bad. Call the vet.|It wants a toy=Probably not.
+near|biology|agribusiness|forestry-wildlife-and-natural-resources|marine-biology
+@forestry-wildlife-and-natural-resources
+b|Name the animal in the photo|One system, tested on 120,000 pictures of 24 kinds of mammals, scored 96%.
+p|Check it still works in a new forest|AI trained in one place may do worse in another. Scientists still check samples by hand.
+p|Walk the forest|Foresters inspect the trees, plan harvests and work out deals with landowners.
+arg|There are too many elk. Who decides what to do?|Look at the data|It can show how many there are.|Ask the people|Ranchers, hunters, tribes and hikers want different things.|Data can’t settle that one.
+fit|Trees|Maps|Mud on your boots
+try|Meet a tree|Pick one you pass often. Learn its name. Measure around its trunk. Who visits it in a week?|See iNaturalist|0
+pick|How can you count fish in a lake you can’t see into?|Ask a fisher=They’ll add a few inches and a few fish.|*Tag some, then catch more=Yes. If few of the new catch have tags, there are a lot of fish.|Drain it=It works once.
+near|environmental-science-and-studies|animal-and-veterinary-science|geography-and-mapping|biology
+@agribusiness
+b|Predict the harvest|Many research teams use machine learning on weather, soil and plant data.
+b|Decide how much fertilizer to use|Software can suggest it. In one study, farmers leaned more on people they trust.
+p|Save a crop in a drought|Farm managers respond when no plan covers it.
+arg|Will small farms win or lose?|Win|New tools could help anyone.|Lose|New machines cost a lot, so size matters.|A lot depends on the price of the machine.
+fit|Running things|Food and land|Making a deal
+try|Chart a crop|Pick one from your state and chart its price over ten years. What caused the biggest jump?|Quick Stats|0
+pick|Corn prices just doubled. Who’s unhappy?|Corn farmers=They’re doing fine today.|*Cattle ranchers=Yes. Cows eat corn, so feeding them just got expensive.|Nobody=Somebody always pays.
+say|jathan-sadowski|They’re computers on wheels.|who studies technology and power, on modern tractors
+near|business-administration|plant-and-soil-sciences|supply-chain-and-logistics|economics
+@geology-and-earth-science
+b|Hear earthquakes nobody felt|On Vancouver Island, AI found nearly 3,000 small quakes in 16 days. An older list showed one event.
+b|Choose where to look for minerals|In a Canadian study, AI cut the search area by 87% on average for one type of deposit.
+p|Explain a hazard map to a town|Someone has to say what it means and what it leaves out.
+arg|Can AI predict the next big earthquake?|It can find quakes|Even tiny ones, after they happen.|That’s different|Finding small ones afterward isn’t predicting big ones.|So don’t throw out your emergency kit.
+fit|Rocks|Being outdoors|Thinking in 3D
+try|Three days of quakes|Mark every one on your own sketch of the world. What pattern do you see?|Live quake map|0
+order|Which came first? Tap from oldest to newest.|Right. People showed up very, very late.|First life|First dinosaurs|Dinosaurs die out|First people|The last ice age ends
+near|environmental-science-and-studies|geography-and-mapping|civil-engineering|physics
+@microbiology
+b|Search for a new antibiotic|A team used machine learning to list 863,498 possible germ fighters. Of 100 they made, 63 worked in the lab.
+b|Choose a drug that will work|For one hard-to-treat germ, AI could read its DNA and predict which medicines would fail.
+p|Keep the germs alive (and in the dish)|It takes training and care that can’t be skipped.
+arg|Will this bring new medicines soon?|Looks promising|Killing germs in a dish is a real first step.|Not so fast|A dish is a long way from a person.|Most ideas fail somewhere along the way.
+fit|Things too small to see|Chemistry|Very clean hands
+try|Yeast vs. balloon|Mix yeast, warm water and sugar in a jar. Skip the sugar in a second jar. Put a balloon on each. Which one grows?|Find out why|0
+double|One germ splits in two every 20 minutes. How many are there after eight splits?
+near|biology|medical-laboratory-science|biochemistry-and-molecular-biology|food-science
+@plant-and-soil-sciences
+b|Name what’s wrong with a leaf|Many tools can do it from a photo. Messy real life can still throw them off.
+b|Tell a weed from a crop|Cameras and AI got it right 89% to 98% of the time in one study, so farmers could spray less.
+p|Dig in and find out why|Soil and plant scientists run field tests and chase problems a photo can’t show.
+arg|Will farmers use it?|If it works|Accuracy matters.|If they trust it|Studies find trust and clear design matter just as much.|Would you?
+fit|Growing things|Dirt|Fair tests
+try|Bean race|Plant five beans in soil from outside and five in potting mix. Measure them for two weeks.|Look up your soil|0
+order|Put a plant’s life in order.|Right. And inside the fruit? More seeds.|Seed|Roots|Leaves|Flower|Fruit
+near|agribusiness|biology|food-science|environmental-science-and-studies
+@marine-biology
+b|Hear a whale|AI can pick out the calls of rare right whales and help work out where they are.
+b|Check a coral reef from tourists’ photos|Its totals were close to the experts’. But it called bleached coral healthy about a third of the time.
+p|Go out and look|Wildlife biologists study animals where they live.
+arg|The recorder heard no whales. Are they gone?|Maybe|No sound could mean no whales.|Maybe they’re quiet|A recorder can’t tell the difference.|That’s why people still go.
+fit|The ocean|Statistics (really)|Cold, wet mornings
+try|Dive from your couch|Watch a deep-sea dive. Pause it ten times. List what’s alive in each frame. How sure are you?|NOAA dives|0
+pick|Which of these is an animal?|Kelp=That’s a giant algae.|*Coral=Yes. Tiny animals build the reef.|Seagrass=A real plant, with flowers.
+near|biology|environmental-science-and-studies|animal-and-veterinary-science|geology-and-earth-science
+@food-science
+b|Spot a bad potato|Food makers are testing AI that finds flaws with cameras and other sensors.
+b|Invent a flavor|AI can search huge lists of flavor chemicals and suggest combinations to try.
+p|Say if it tastes good|Companies still ask people. Taste depends on memory and culture.
+arg|An AI invents a new flavor. Would you eat it?|Yes!|It might suggest something nobody has thought of.|Is it safe?|Even scientists who welcome AI here ask that.|People have to check before it reaches you.
+fit|Cooking|Chemistry|Snacks
+try|Blind taste test|Get two versions of one food. Ask five people which is which. Ask about allergies first.|Check the numbers|0
+pick|Why does bread rise?|The oven blows it up=The heat finishes the job. Something starts it.|*Yeast makes gas=Yes. Tiny living things breathe bubbles into the dough.|The flour melts=Flour doesn’t melt.
+near|nutrition-and-dietetics|chemistry|microbiology|hospitality-and-tourism
+@atmospheric-science-and-meteorology
+b|Forecast tomorrow|In one comparison, an AI model called GraphCast beat two leading physics models on many measures.
+b|See a record storm coming|In a 2026 study, physics models did better on record heat, cold and wind.
+p|Get people to leave before the hurricane|A perfect forecast fails if nobody believes it.
+arg|Can we trust AI with storm warnings?|It’s fast and good|Most days, it does very well.|Records are different|AI learns from the past, and a record has never happened before.|Scientists say it needs more testing first.
+fit|Watching the sky|Math|Explaining “maybe”
+try|Beat the weather app|Write your own forecast every evening for ten days. Who did better?|Weather Service|0
+pick|The forecast says 30% chance of rain. It rains. Was it wrong?|Yes=Not so fast. 30% isn’t zero.|*You can’t tell from one day=Yes. Look at many 30% days. It should rain on about 3 in 10.|No, never=It could be. Check many days.
+near|physics|environmental-science-and-studies|data-science-and-analytics|mathematics
+@bioinformatics
+b|Write code for a biology problem|In a 2024 test, the best chatbots got about half the tasks right. Newer ones may do better.
+b|Predict what happens when you change a gene|One test found big AI models gave no steady improvement over simple methods.
+p|Know if the answer makes sense|A computer can give a clean answer to the wrong question.
+arg|Will AI replace the coding part?|Some of it|It already writes some of the code.|The job just moves|More checking, and better questions.|Either way, learn the biology.
+fit|Biology and code|Patterns|Puzzles
+try|Solve one on paper|Pick an early puzzle and work it out with a pencil. You can read them without an account.|Rosalind puzzles|0
+pick|DNA pairs A with T, and C with G. What pairs with A C G T?|A C G T=That’s the same strand. Swap each letter.|*T G C A=Yes. You just did bioinformatics.|G T A C=Check the first letter. What goes with A?
+near|biology|computer-science|statistics|data-science-and-analytics

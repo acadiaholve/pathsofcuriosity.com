@@ -1,0 +1,135 @@
+@psychology
+b|Help someone with depression|In a trial, symptoms fell by about half with a chatbot called Therabot. Nobody compared it with a human therapist.
+b|Predict what people will choose|A model trained on more than 10 million choices can do it. Experts argue about what it really learned.
+p|Wait until someone is ready to talk|People open up at their own speed.
+arg|Can a chatbot be your therapist?|It has promise|That trial had good results.|Not alone|Its first author said no AI is ready to work on its own in mental health.|The APA says it shouldn’t replace a professional.
+fit|Why people do what they do|Listening|Testing ideas fairly
+try|Watch and count|Pick a busy spot and one small habit, like holding the door. Guess first, then count for 20 minutes. No names, no photos.|How scientists do it|0
+pick|People who eat breakfast get better grades. So does breakfast raise grades?|Yes=Maybe. Or something else causes both.|*We can’t tell yet=Yes. Sleep, money or family could be behind both.|No=We don’t know that either.
+say|maura-grossman|You have to let them tell you what their problems are, and those problems unfold at their own rate, so you need a lot of patience.|who was a clinical psychologist before turning to law and computer science
+near|cognitive-science|social-work|sociology|neuroscience
+pay|1|2|3|4
+@criminal-justice-and-criminology
+b|Match a face to a photo|It can be wrong. Detroit police wrongly arrested Robert Williams in 2020 after a bad match.
+b|Write the police report|AI can draft it from body-camera sound. A trial with 85 officers found no time saved.
+p|Keep a scared person calm|Officers respond in person, and give first aid.
+arg|Should police use face matching?|Yes|Supporters say it helps solve crimes.|No|Critics say the mistakes fall hardest on people of color.|In Detroit, a match alone is no longer enough to arrest someone.
+fit|Fairness|Staying calm|Asking what really happened
+try|Go to court|Many hearings are open to anyone. Who speaks? Who decides? Where could a computer’s mistake change a life?
+pick|Three people saw the same bike thief. They describe three different jackets. Who’s lying?|The first one=Maybe nobody.|*Maybe nobody=Yes. Memory makes mistakes. That’s why evidence matters.|All of them=Probably none of them.
+say|nathan-wessler|no matter what, this technology is sometimes going to get it wrong, for various reasons.|privacy lawyer at the ACLU, on face matching
+near|forensic-science|legal-studies|sociology|psychology
+pay|1|2|3|5
+@political-science
+b|Change your mind about an issue|In experiments with 76,977 people, chatbots did. The more persuasive ones were also less accurate.
+b|Sort thousands of speeches|One study found AI up to 95% accurate on short texts, and weaker on long articles.
+p|Get two sides to trust each other|That happens between people.
+arg|Will AI change elections?|It could|Some experiments moved people by 10 points or more.|Real life is noisy|Most voters may never have that chat.|Ask who made the chatbot.
+fit|Debating|The news|Changing the rules
+try|Watch a meeting|City council or school board. Who spoke? Who had power and stayed quiet? Argue the side you disagree with.
+vote|Nine friends vote on lunch. Same votes, three ways to count.
+near|public-policy-and-administration|international-relations|legal-studies|history
+@economics
+b|Do some of the work young people get hired for|A US study found jobs for some young workers 19% below where they would have been. One in Denmark found almost no effect.
+p|Prove what caused it|People in jobs open to AI take longer to find work now. That could have other causes, like remote work.
+p|Decide if the trade is worth it|Numbers show the trade-off. People choose.
+arg|How much will AI grow the economy?|A lot|Others expect far more than a little.|A little|One Nobel Prize winner’s estimate is under 1% over ten years.|They can’t both be right.
+fit|Why people choose what they choose|Math|Big arguments
+try|Cheat or cooperate?|Play this free half-hour game. Then find the same thing going on at your school.|Evolution of Trust|0
+trust|You and a machine each choose at the same time. Both share: 2 points each. One steals: 3 for the thief, 0 for the other. Both steal: 0. Play five rounds.
+say|syon-bhanot|people are people, and our irrationalities shine through.|economist, on how we really choose
+near|finance|mathematics|political-science|psychology
+@sociology
+a|Pretend to be a thousand Americans|ChatGPT’s averages looked right. But its answers were too alike, and they changed from month to month.
+b|Sort big piles of interviews|Researchers tested 13 AI models. They can help, as partners.
+p|Get people to tell you the truth|It takes time and trust.
+arg|Will AI make life more equal?|It could|It might help people with less training catch up.|Or less|It might leave them further behind.|There’s evidence for both.
+fit|People-watching|Fairness|“Why does everyone do that?”
+try|Find a secret rule|Watch a cafeteria for 20 minutes. What rules does everyone follow without saying them? No names, no photos.
+pick|You get in an elevator and face the back wall. What happens?|Someone calls the police=Not yet.|*People get uncomfortable=Yes. You broke a rule nobody ever said out loud.|Nothing=Try it. Watch their faces.
+say|alex-rosenblat|not everything can be measured in a way that gives you the right proportions|who rode along with ride-hail drivers
+near|anthropology|social-work|psychology|ethnic-and-gender-studies
+@social-work
+b|Write up a home visit|Some UK social workers use AI. It helped with paperwork, but false statements could end up in people’s records.
+b|Help decide which reports to look into|A Pennsylvania county uses a computer score. One study found it narrowed gaps between Black and white children.
+p|Stand up for someone in a crisis|You have to be there.
+arg|Should a score help decide about a family?|It can help|The numbers in that study looked good.|It’s a family|Many people object, whatever the numbers say.|What would you want if it were yours?
+fit|Helping people|Listening|Standing up for someone
+try|Make a help list|A food bank, a shelter, a free clinic, a crisis line. Check every number. Ask your counselor if they’d like to post it.
+pick|A friend tells you something hard. What helps most?|“At least it’s not worse.”=You mean well. It can feel like you’re not listening.|*“That sounds really hard. I’m here.”=Yes. If they might be in danger, get an adult you trust.|“Here’s what I’d do.”=Later, maybe. Listen first.
+near|psychology|human-development-and-family-studies|sociology|public-health
+@human-development-and-family-studies
+b|Listen to a teen who feels down|In a national survey, 12% of US teens said they’d used a chatbot for support. Most had not.
+b|Keep an older person company|In a small study, a robot pet brought joy to many. Others said it wasn’t for them.
+p|Help a whole family talk|Family therapists ask questions that help people name what they feel.
+arg|Do AI friends help or hurt?|Help|They’re always there.|Hurt|Common Sense Media says no one under 18 should use AI companions.|These tools are too new to know what they do over many years.
+fit|Families|How people grow up|Listening
+try|Ask someone older|Someone at least 40 years older. What scared parents when they were your age? What turned out to matter?
+pick|A baby drops a spoon. You pick it up. They drop it again. Why?|To annoy you=It feels that way.|*They’re testing it=Yes. Will it fall again? Will you come back? It’s science.|Weak hands=Their grip is great.
+near|early-childhood-education|social-work|psychology|elementary-education
+@anthropology
+b|Find ancient drawings in the desert|With AI helping, a team in Peru nearly doubled the number of known Nazca picture drawings.
+p|Ask why someone drew them|AI can find a drawing. It can’t ask that.
+p|Be invited in|Anthropologists learn by watching and talking. That takes trust.
+arg|Who owns old stories?|Everyone|They’re part of human history.|The people they came from|Many communities want a say in how they’re used.|Ask first.
+fit|How people live|Old things|Being a guest
+try|One object, three stories|Pick something in your home with a history. Ask three relatives about it, separately. Where do they disagree?|Dig deeper|0
+pick|You dig up an old trash pile. Good news or bad?|Bad, it’s garbage=That’s the best part!|*Great news=Yes. People lie about what they do. Their trash doesn’t.|Put it back=Not before you look.
+say|alex-rosenblat|I’m an ethnographer, which is someone who immerses themselves in different areas to experience them firsthand|who studies technology at work
+near|sociology|history|linguistics|geography-and-mapping
+@international-relations
+p|Keep a crisis from getting worse|Researchers let five AI models run countries in a game. All of them sometimes made things worse.
+b|Choose a target|Weapons that pick their own are already being developed and used, says the Red Cross.
+p|Earn the other side’s trust|Agreements depend on knowing what they need and fear.
+arg|Should weapons that choose their own targets be banned?|Yes|The UN’s leader says so.|Not yet|In November 2026, countries agreed to keep talking for two more years.|There are no binding rules so far.
+fit|World news|Languages|Making peace
+try|Two sides, one story|Pick news about two countries. Read a source from each. What do both say? What does only one say?
+pick|Two people want the last orange. One wants juice, one wants the peel for a cake. Best deal?|Cut it in half=Both lose half of what they want.|Flip a coin=Someone goes home sad.|*Ask why they want it=Yes. One takes the juice, one takes the peel. Everybody wins.
+near|political-science|world-languages|history|economics
+@legal-studies
+b|Look up the law|Special AI tools for lawyers made things up 17% to 33% of the time in one careful test.
+b|Write a first draft|Law students using AI worked faster. It helped quality most for those who started out weakest.
+p|Take the blame for a fake case|If a lawyer files it, the lawyer is responsible.
+arg|Can AI help people who can’t afford a lawyer?|It might|Some help beats no help.|It might hurt|It can give bad advice with great confidence.|A careful person still has to check it.
+fit|Arguing (nicely)|Reading closely|What’s fair
+try|Argue both sides|Take a mock case. Argue one side, then switch. Which was harder?|Mock cases|0
+pick|The sign says “No vehicles in the park.” What about a kid’s bike?|It’s a vehicle, so no=Then what about a stroller? A wheelchair?|It’s fine, obviously=Then what about an electric bike?|*What was the rule for?=Now you sound like a lawyer. If it’s about safety, that helps you decide.
+say|maura-grossman|it became very easy to make fake evidence on a computer, for free, in under five minutes|lawyer and computer science professor
+near|political-science|criminal-justice-and-criminology|philosophy|english-literature-and-writing
+@public-policy-and-administration
+b|Save time at the office|In a UK trial, staff said an AI helper saved them about 26 minutes a day. That was their own guess.
+b|Answer questions for a city|In 2024, reporters found New York City’s chatbot giving business owners advice that broke the law.
+p|Choose between buses and parks|There’s never enough money for both.
+arg|Should a computer help decide who gets benefits?|It’s faster|It can check many cases.|Remember the Netherlands|A system meant to find fraud ended up harming families.|Someone has to be watching it.
+fit|Fixing your town|Making a plan|Hearing everyone out
+try|Read a budget|Find your town’s online. What costs the most? What would you change, and what would you cut?|The US budget|0
+order|How does an idea become a US law?|Right. Most ideas never make it past step two.|Someone has an idea|It’s written as a bill|Congress votes yes|The president signs|It’s the law
+say|erin-holve|All research and all policy is about paying attention to what’s happening in your own life and to those around you|health researcher
+near|political-science|urban-planning|economics|social-work
+@geography-and-mapping
+b|Make a map when you ask for one|An AI helper did well on easy and medium tasks. Hard ones still needed a person.
+b|Figure out what’s next to what|A leading 2024 chatbot got fewer than one in four spatial questions right without extra help.
+p|Find out the bridge is closed|A photo from space can’t tell you that.
+arg|Should anyone be able to see everything on a map?|Yes|Maps help in an emergency.|No|Maps built from phones raise privacy questions.|Every map leaves something out. Who decides?
+fit|Maps|Exploring|Places and people
+try|Fix the map|Find your street on a free map built by volunteers. Walk around. What’s missing or wrong?|OpenStreetMap|0
+pick|On most wall maps, Greenland looks as big as Africa. Which is bigger?|Greenland=The map fooled you. Africa is about 14 times bigger.|They’re the same=The map fooled you. Africa is about 14 times bigger.|*Africa, by a lot=Yes. About 14 times bigger. You can’t flatten a ball without stretching it.
+near|urban-planning|environmental-science-and-studies|geology-and-earth-science|anthropology
+@cognitive-science
+b|Predict your next choice|An AI trained on 10 million choices did it better than older models.
+b|Guess what someone else is thinking|Some AI does as well as people on certain tests. Change the test a little and it can stumble.
+p|Design a test that settles the argument|That takes a clever person.
+arg|If AI can predict you, does it understand you?|Maybe|What else is there to understand?|No|Critics say it knows what you’ll do, and not why.|There’s no agreed test for a mind.
+fit|How minds work|Tricks and illusions|Code and people
+try|Fool your friends|Time five friends on this. Then invent a harder version. Why is it harder?|Stroop test|0
+stroop|Tap the color of the ink. Ignore the word!
+near|psychology|neuroscience|human-computer-interaction|philosophy
+@forensic-science
+b|Match two fingerprints|AI found that prints from different fingers of one person are alike. Experts had long believed they weren’t.
+b|Look over a crime scene photo|Chatbots gave useful first looks in a small test. They had trouble picking out evidence.
+p|Explain it to a jury|Technicians have to stand up and make it clear.
+arg|AI says it’s a match, but can’t say why. Good enough for court?|If it’s right|It could help solve a case.|No way|Someone’s freedom may depend on it.|The rules are still being written.
+fit|Mysteries|Lab work|Being very careful
+try|Lift your own prints|Rub your fingertips on pencil lead. Lift each print with clear tape. Compare all ten.
+order|You find a shoe print in the mud. What do you do?|Right. Touch it before the photo and it’s ruined.|Take a photo|Make a cast|Label it|Test it in the lab|Explain it in court
+near|chemistry|biology|criminal-justice-and-criminology|medical-laboratory-science

@@ -1,0 +1,140 @@
+@mechanical-engineering
+b|Hear a machine wearing out|Sensors and AI can warn you. Cost and messy data still get in the way.
+b|Design a part that won’t break|Researchers run AI’s designs through simulations, because one that reads well may not work.
+p|Sign off that it’s safe|A person does that when a failure could hurt someone.
+arg|Can AI design a machine on its own?|Someday?|Researchers are building tests to find out.|Not proven|Nobody has shown that it can be trusted to.|Would you ride in it?
+fit|Taking things apart|Physics|Making it move
+try|Spaghetti bridge|Use 20 dry sticks and tape. Guess where it will break. Add weight until it does.|Test forces first|0
+lever|The kid weighs 60 pounds. The bear weighs 300. Move the bear until it balances.
+say|noah-kurinsky|a lot of the skills that aren’t changing are about how you make something really well.|physicist who learned from machinists
+near|aerospace-engineering|robotics-and-mechatronics|industrial-engineering|physics
+@electrical-engineering
+b|Help run the power grid|A national lab described an AI helper that suggests actions. In its design, people make the decisions.
+b|Write the code for a chip|In a hard 2026 test, even a top model got only about 31% of the tasks right.
+p|Work around high voltage|Carefully, with real equipment.
+arg|How much of the grid should AI run?|More of it|It can test ideas in a simulation first.|Careful|One wrong move could leave a city in the dark.|Experts are cautious.
+fit|Circuits|Math|Finding the loose wire
+try|Light two bulbs|Build it in a free simulator. Make them equally bright. Now make one brighter. What changed?|Circuit kit|0
+circuit|Tap a bulb to pull it out. Which kind of circuit keeps the others lit?
+say|noah-kurinsky|there are parts of what I do that are like building with Legos, and parts that are more like trying to make a new type of Lego, I guess.|who designs devices from superconductors
+near|computer-engineering|physics|robotics-and-mechatronics|mechanical-engineering
+@civil-engineering
+b|Check that a structure will hold|With engineering software attached, new chatbots solved every problem in a small test. An older one got 30%.
+p|Climb out and look at the bridge|Civil engineers visit the site to check safety and progress.
+p|Listen to the people who live next to it|They’ll use that road for decades.
+arg|AI makes a mistake in a bridge plan. Who’s responsible?|The engineer|A person approved it.|The toolmaker?|In a survey, people’s top worry was AI making things up.|It’s still being worked out.
+fit|Building big|Being outdoors|Physics
+try|Hunt for cracks|Sketch five cracks in a sidewalk from a safe spot. Which look old? What caused each one?|Play with forces|0
+pick|Why do bridges have small gaps in the road?|Someone ran out of road=Nice try.|*Bridges grow in the heat=Yes. The gaps leave room.|To let rain through=Drains do that.
+near|environmental-engineering|construction-management|urban-planning|geology-and-earth-science
+@computer-engineering
+b|Fit AI inside a tiny sensor|Engineers build chips that do it. They trade speed against energy.
+b|Help design the next chip|Results are mixed. Models that aced older tests did poorly on a harder one.
+p|Find out if it’s the code, the chip or the wire|You need real parts, and patience.
+arg|Will AI speed up chip design a lot?|It could|It can write some of the code.|Checking is slow|Most of the care goes there, and one error is costly.|So the checkers matter most.
+fit|Hardware and code|Tiny things|Stubborn problems
+try|Build a computer|This free game starts with one switch and ends with a working processor. How far can you get in an hour?|Play Nandgame|0
+bits|Computers count with switches. Flip them to make
+near|computer-science|electrical-engineering|robotics-and-mechatronics|cybersecurity
+@biomedical-engineering
+b|Turn thoughts of speech into words|A brain implant helped a man with paralysis write about 56 words a minute.
+p|Make sure a device is safe|Of 903 cleared AI devices, those with no public patient studies were more likely to be recalled.
+p|Ask the nurse if anyone will use it|Nurses and patients know what really gets used.
+arg|How much proof should a new device need?|More|Less testing means more risk.|Less|More testing means people wait.|Experts disagree on the balance.
+fit|Building things|Bodies|Helping someone you know
+try|Fix one thing|Who do you know who struggles to open jars or remember pills? Interview them. Build a fix out of cardboard.
+pick|You built a gadget for your grandpa. He never uses it. Now what?|Explain it again=He heard you the first time.|Make it blue=It might help. Ask first.|*Ask him to show you his day=Yes. Watch first, then redesign.
+say|mayank-goel|Usually the biggest challenge is the sensors, or the data we need to collect.|who builds health sensors
+near|mechanical-engineering|biology|electrical-engineering|medical-imaging-and-radiation-therapy
+@chemical-engineering
+b|Find something that speeds up a reaction|One team used AI to choose what to test and found a promising new way to split water.
+b|Run experiments all night|Robot labs that choose their own next experiment are already in use.
+p|Keep a small mistake from becoming a fire|Chemical engineers write the safety steps.
+arg|It works in the test tube. Will it work in a factory?|Hopefully|AI can find good ideas sooner.|Not always|What works in a tube can fail in a tank.|That’s why someone tries it at medium size first.
+fit|Chemistry|Making lots of something|Staying safe
+try|Sugar race|Dissolve sugar in cold, warm and hot water. Time each one. Now imagine doing it with 10,000 gallons.|Why heat helps|0
+pick|You’re cooking for 100 instead of 4. What goes wrong first?|Nothing, just multiply=If only.|*The middle stays cold=Yes. Heat takes longer to reach the center of a big pot.|The recipe expires=Recipes are patient.
+near|chemistry|materials-science-and-engineering|environmental-engineering|food-science
+@aviation
+p|Land when something goes wrong|Airline pilots respond as a crew.
+p|Certify that the plane is fixed|Mechanics inspect the parts and sign for the work.
+b|Help fly the plane|Automation already does part of the job. The FAA has a plan for making sure AI in aircraft is safe.
+arg|Would you board a plane with no pilot?|Someday|Automation already does a lot.|No thanks|In a survey of 42 company pilots, most distrusted AI for important decisions.|How would you feel up there?
+fit|Airplanes|Staying calm|Checklists
+try|Paper plane test|Fold three that differ in one way, like wing width. Fly each ten times. Which design wins?|How lift works|0
+pick|Why do pilots read a checklist they already know by heart?|They forgot=They could say it in their sleep.|*Everyone skips a step sometimes=Yes. The list never gets tired.|To look busy=The plane is busy enough.
+near|aerospace-engineering|physics|hospitality-and-tourism|atmospheric-science-and-meteorology
+@aerospace-engineering
+b|Plan a drive on Mars|In December 2025, NASA’s Perseverance rover made its first drives on a route planned by AI.
+b|Work out what ice does to a tail|An AI shortcut did it with thousands of times less computing. It’s good enough for early designs.
+p|Say “don’t launch”|Someone decides when a risk is too big.
+arg|How do you prove AI is safe enough to fly?|Test it|Engineers stress every part.|The usual way won’t do|The FAA says its normal proofs are hard to apply to AI.|New rules are on the way.
+fit|Space|Math|Testing until it breaks
+try|Parachute test|Use a plastic bag, string and a washer. Change the size. Which one falls slowest?|Find out why|0
+pick|Why can’t you drive a Mars rover like a remote-control car?|No gas stations=It runs on nuclear power.|*Your signal takes minutes to arrive=Yes. By then, it could be in a hole.|Mars has traffic=Not yet.
+near|mechanical-engineering|aviation|astronomy-and-astrophysics|robotics-and-mechatronics
+@construction-management
+b|Watch the site through a camera|That’s mostly how AI is used in building today: reading pictures and text.
+p|Fix a wall that’s in the wrong place|On the spot, before the next crew shows up.
+p|Keep all the crews in the right order|Managers plan the work, check quality and follow the building codes.
+arg|Cameras watch workers all day. OK?|Yes|They can protect people.|No|They also track people.|Where would you put them?
+fit|Being in charge|Building things|Plans that change
+try|Plan a small job|Clean a garage or build a shelf. List every step and how long it takes. Then do it. Where was your plan wrong?
+order|Build a house. What goes first?|Right. Do it out of order and you’ll be tearing out walls.|Foundation|Frame|Pipes and wires|Walls|Paint
+near|civil-engineering|architecture-and-landscape-architecture|business-administration|supply-chain-and-logistics
+@industrial-engineering
+b|Spot a flaw on the line|Cameras with AI can. In a 2026 review, 77% of the systems were still tests or prototypes.
+b|Fix a machine before it breaks|AI can predict failures. It’s hard to show how much money that saves.
+p|Ask the workers what’s wrong|They usually know.
+arg|You can make the line faster, but it wears people out. Do it?|Yes|More gets made.|No|Tired people get hurt and quit.|It depends on what you choose to measure.
+fit|Making things run better|Numbers|“There must be a faster way”
+try|Time your morning|Time each step for three days. What makes you wait? Change one thing and time it again.
+pick|Two checkout lines, or one line that feeds two cashiers?|Two lines=You’ll always pick the slow one.|*One line=Yes. Nobody gets stuck behind the person with 300 coupons.|It’s the same=Watch a store for ten minutes.
+say|christopher-longhurst|I think systems thinking, systems design, or systems engineering is a critical skill.|hospital leader
+near|supply-chain-and-logistics|mechanical-engineering|business-administration|health-care-administration
+@architecture-and-landscape-architecture
+b|Come up with early ideas|In one study, some AI tools helped new designers with ideas. Others helped them rethink the problem.
+b|Draw a building from 1850|Teachers tried it. The pictures have to be checked for accuracy.
+p|Make sure it won’t hurt anyone|That’s why architects need a license.
+arg|What happens to beginners’ drawing jobs?|They shrink|AI can make a picture fast.|They change|Somebody has to check it and make it buildable.|So learn what makes a building work.
+fit|Drawing|Buildings and parks|How a room makes you feel
+try|Redesign your room|Measure it and draw it to scale. Now make it work for someone in a wheelchair. What moves?|Try it in 3D|0
+pick|Everyone cuts across the grass. What do you do?|Put up a fence=They’ll go around it.|*Build the path there=Yes. People already showed you the best route.|Put up a sign=Nobody reads it.
+near|interior-design|urban-planning|civil-engineering|studio-art
+@environmental-engineering
+b|Clean water with fewer chemicals|At one plant, a simulation suggested AI could cut a chemical by 32% to 51%.
+b|Estimate who’s drinking lead|Researchers did this for young children in Chicago. They found big gaps by race.
+p|Go test the water|A prediction doesn’t replace a test.
+arg|It saved money on the computer. Will it in real life?|Probably|The math looks good.|Prove it|Real plants are messier.|That needs trials.
+fit|Clean water|Chemistry|Fixing big messes
+try|Build a filter|Use a cut bottle, gravel, sand and cotton. Pour in muddy water. (Don’t drink it!)|Look up your water|0
+pick|The water looks perfectly clear. Is it safe?|Yes=Germs and lead are invisible.|No=You don’t know that either.|*You can’t tell by looking=Yes. That’s why someone tests it.
+near|civil-engineering|environmental-science-and-studies|chemical-engineering|public-health
+@urban-planning
+b|Read thousands of comments|Planners in New Zealand tried ChatGPT. It helped, but it overgeneralized and sometimes missed details.
+b|Time the traffic lights|A model of streets in Amman, Jordan, suggested AI could cut fuel use and pollution.
+p|Get angry neighbors to agree|Planners bring everyone into the same room.
+arg|Can a chatbot give planning advice?|Good answers|In one study, experts liked its answers better than planners’ answers.|Your town?|A good general answer doesn’t know your rules.|Whose voice is missing?
+fit|Maps|Cities|Fairness
+try|Walk one block|Mark every spot that would be hard for a wheelchair, a child or an older adult.|See your block|0
+pick|A road is always jammed. You add a lane. What often happens?|No more traffic=For a while.|*It fills up again=Yes. More road invites more driving.|People slow down=Not for long.
+near|geography-and-mapping|architecture-and-landscape-architecture|civil-engineering|public-policy-and-administration
+@materials-science-and-engineering
+b|Dream up 2.2 million new crystals|Google’s AI predicted that many. Scientists had already made 736 of them.
+b|Choose what to put in a battery|Teams use AI to pick which ingredients to test.
+p|Notice when a crystal is nonsense|Two chemists who checked the list found little that was new, believable and useful.
+arg|Was the giant list a breakthrough?|Yes|Nobody had a list like that before.|Not really|You still have to make the stuff.|The people who make materials need to be involved.
+fit|What things are made of|Chemistry|Breaking stuff on purpose
+try|Kill a paper clip|Bend one back and forth until it breaks. Count. Now bend another only half as far. How much longer does it last?|Build a molecule|0
+pick|A diamond and pencil lead are made of the same thing. What?|Lead=There’s no lead in a pencil.|*Carbon=Yes. The atoms are just stacked differently.|Glass=Glass is mostly sand.
+near|chemistry|mechanical-engineering|chemical-engineering|physics
+@robotics-and-mechatronics
+b|Learn a new trick from five examples|One AI system taught a two-armed robot new skills from just one to five.
+p|Tidy a real kitchen|Robots succeed at only 12% of real household tasks, says Stanford’s 2026 AI Index.
+p|Fix the robot|Technicians test, repair and adjust it.
+arg|When will a robot do your chores?|Soon|That’s what the companies say.|Not yet|Independent reviewers say most household tasks aren’t ready.|Delivery and warehouse robots already work.
+fit|Building things|Code|Making it move
+try|Be the robot|Close your eyes. A friend guides you to a cup using only commands like “left two inches.”
+bot|Get the robot to the cup. Plan every step, then press Go.
+say|mayank-goel|humans are able to do so much with their senses.|who builds sensing systems
+near|mechanical-engineering|computer-science|electrical-engineering|aerospace-engineering

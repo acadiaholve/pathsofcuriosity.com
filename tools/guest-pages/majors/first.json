@@ -1,0 +1,362 @@
+{
+ "nursing": {
+  "q": [
+   [
+    "Spot a patient who is getting worse",
+    "b",
+    "One hospital’s AI watched patient data and warned the staff. Unexpected deaths fell from 2.1% to 1.6%. Other changes may have helped."
+   ],
+   [
+    "Write up the visit",
+    "b",
+    "AI can draft the notes. In one health system it saved less than a minute per visit, and drafts still need checking."
+   ],
+   [
+    "Give medicine and watch for a reaction",
+    "p",
+    "That is a core part of a nurse’s job, right there at the bedside."
+   ]
+  ],
+  "arg": [
+   "An alarm goes off. Do you trust it?",
+   [
+    "Always",
+    "Then you chase alarms that are wrong."
+   ],
+   [
+    "Not always",
+    "Then one day you miss a real one."
+   ],
+   "Nobody has the perfect answer yet."
+  ],
+  "fit": [
+   "Staying calm when others can’t",
+   "Biology",
+   "Speaking up"
+  ],
+  "toy": "beat",
+  "tt": "Teach your pulse",
+  "tp": "Show someone in your family how to find their own pulse. Compare numbers after a walk. Whose heart settles fastest?",
+  "link": [
+   "Read about the heart",
+   "https://openstax.org/details/books/anatomy-and-physiology-2e"
+  ],
+  "pay": [
+   [
+    "Registered nurse",
+    97550,
+    "Two- or four-year degree and a license. 6% more jobs by 2035.",
+    "registered-nurse"
+   ],
+   [
+    "Nurse practitioner",
+    132300,
+    "Master’s and a license. 41% more jobs.",
+    "nurse-practitioner"
+   ],
+   [
+    "Physician assistant",
+    135880,
+    "Master’s and a license. 21% more jobs.",
+    "physician-assistant"
+   ],
+   [
+    "Health services manager",
+    123860,
+    "Bachelor’s. 24% more jobs.",
+    "hospital-manager"
+   ]
+  ],
+  "say": [
+   "The computer’s telling me to do this. It may be right. So even though I would’ve done something else, the computer must be right.",
+   "natalie-pageler",
+   "Dr. Natalie Pageler",
+   "children’s doctor, on a habit to watch for"
+  ],
+  "near": [
+   "respiratory-care",
+   "public-health",
+   "biology",
+   "social-work"
+  ],
+  "src": [
+   [
+    "AI warnings in a Canadian hospital",
+    "https://doi.org/10.1503/cmaj.240132",
+    "Not a randomized trial. Deaths are for that ward, before and after."
+   ],
+   [
+    "Time saved by AI notes, a California health system",
+    "https://doi.org/10.1001/jamanetworkopen.2025.8614"
+   ],
+   [
+    "Mistakes in AI notes: a trial with 238 doctors",
+    "https://doi.org/10.1056/aioa2501000"
+   ],
+   [
+    "What nurses do",
+    "https://www.onetonline.org/link/summary/29-1141.00"
+   ],
+   [
+    "Pay and outlook: registered nurses",
+    "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+   ],
+   [
+    "Nurse practitioners",
+    "https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm"
+   ],
+   [
+    "Physician assistants",
+    "https://www.bls.gov/ooh/healthcare/physician-assistants.htm"
+   ],
+   [
+    "Health services managers",
+    "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm"
+   ]
+  ],
+  "td": [
+   "Take your pulse",
+   "Find the beat in your wrist or neck. Tap the circle each time you feel it. Then climb some stairs and try again."
+  ],
+  "svg": "<svg viewBox=\"0 0 560 420\" aria-hidden=\"true\"><rect y=\"352\" width=\"560\" height=\"68\" fill=\"#0a1140\"/><rect x=\"318\" y=\"34\" width=\"206\" height=\"138\" rx=\"14\" fill=\"#0a1140\"/><path d=\"M421 172v50\" stroke=\"#0a1140\" stroke-width=\"12\"/><path class=\"ecg\" d=\"M336 108h44l10-14 12 14h12l12-50 16 88 12-38h12l10-12 10 12h20\" fill=\"none\" stroke=\"#74d99f\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<rect x=\"206\" y=\"292\" width=\"330\" height=\"28\" rx=\"10\" fill=\"#0f38a0\"/><path d=\"M232 320v34M514 320v34\" stroke=\"#0a1140\" stroke-width=\"12\"/><path d=\"M514 210v112\" stroke=\"#0a1140\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"420\" y=\"246\" width=\"92\" height=\"46\" rx=\"20\" fill=\"#fff\"/><path d=\"M216 292c0-46 40-62 92-60 60 2 116 4 130 60z\" fill=\"#f3d35e\"/><path d=\"M216 292c0-46 40-62 92-60l26 60z\" fill=\"#fff\" opacity=\".35\"/><circle cx=\"452\" cy=\"224\" r=\"33\" fill=\"#a5663f\"/><path d=\"M424 208c4-26 52-32 60 4 2 12-2 20-6 24 0-22-20-32-54-28z\" fill=\"#0a1140\"/><path d=\"M438 228q5 5 10 0M458 230q-2 8-9 8\" fill=\"none\" stroke=\"#0a1140\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n<path d=\"M84 352l8-120c4-48 100-48 106 0l8 120z\" fill=\"#0f8f8a\"/><path d=\"M92 420v-68h46v68zM152 420v-68h46v68z\" fill=\"#0b6f6c\"/><rect x=\"132\" y=\"150\" width=\"28\" height=\"42\" rx=\"12\" fill=\"#e9b08c\"/><path d=\"M126 192l20 30 20-30z\" fill=\"#e9b08c\"/><circle cx=\"148\" cy=\"124\" r=\"42\" fill=\"#e9b08c\"/><path d=\"M106 126c-8-60 88-72 88-10-24 2-44-8-54-20-6 14-20 24-34 30z\" fill=\"#5b2a1c\"/><circle cx=\"108\" cy=\"82\" r=\"20\" fill=\"#5b2a1c\"/><path d=\"M152 126q5 5 10 0M172 126q5 5 10 0M158 144q10 8 20-2\" fill=\"none\" stroke=\"#0a1140\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M120 196c-4 46 50 46 50 0\" fill=\"none\" stroke=\"#0a1140\" stroke-width=\"6\"/><path d=\"M146 232v24\" stroke=\"#0a1140\" stroke-width=\"6\"/><circle cx=\"146\" cy=\"264\" r=\"10\" fill=\"#fff\" stroke=\"#0a1140\" stroke-width=\"5\"/>\n<path d=\"M184 222c36 6 62 30 96 34\" fill=\"none\" stroke=\"#0f8f8a\" stroke-width=\"32\" stroke-linecap=\"round\"/><path d=\"M280 256l34 2\" stroke=\"#e9b08c\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M420 262c-30 2-60 4-94 0\" stroke=\"#a5663f\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/></svg>"
+ },
+ "computer-science": {
+  "q": [
+   [
+    "Write a chunk of code",
+    "b",
+    "With AI help, coders finished 26% more tasks in one set of studies. In another, experts took 19% longer and thought they’d been faster."
+   ],
+   [
+    "Work out what people need the app to do",
+    "p",
+    "Developers do this before anyone writes a line of code."
+   ],
+   [
+    "Do the learning for you",
+    "p",
+    "Only you can. In one big beginner course, students who copied from AI and other sources tended to learn less."
+   ]
+  ],
+  "arg": [
+   "Will AI take the first jobs?",
+   [
+    "It looks that way",
+    "In fields most open to AI, a US study found jobs for 22- to 25-year-olds 19% below where they might have been."
+   ],
+   [
+    "Not so fast",
+    "A study in Denmark found almost no effect on pay or hours."
+   ],
+   "Nobody knows yet, and anyone who says they do is guessing."
+  ],
+  "fit": [
+   "Logic puzzles",
+   "Taking things apart",
+   "Fixing it one more time"
+  ],
+  "toy": "bug",
+  "tt": "Be the computer",
+  "tp": "Write a tiny program on paper that decides if a number is even. A friend follows it word for word. Then watch a real first class.",
+  "link": [
+   "CS50, free from Harvard",
+   "https://cs50.harvard.edu/x/"
+  ],
+  "pay": [
+   [
+    "Software developer",
+    135980,
+    "Bachelor’s. 10% more jobs by 2035.",
+    "software-developer"
+   ],
+   [
+    "Computer research scientist",
+    140300,
+    "Master’s. 22% more jobs.",
+    "computer-scientist"
+   ],
+   [
+    "Information security analyst",
+    129180,
+    "Bachelor’s. 21% more jobs.",
+    "information-security-analyst"
+   ],
+   [
+    "Data scientist",
+    120230,
+    "Bachelor’s. 35% more jobs."
+   ]
+  ],
+  "say": [
+   "basic sciences are definitely the most important thing, because those are the things that don’t change",
+   "mayank-goel",
+   "Dr. Mayank Goel",
+   "who builds health tools from everyday devices"
+  ],
+  "near": [
+   "cybersecurity",
+   "game-design",
+   "mathematics",
+   "robotics-and-mechatronics"
+  ],
+  "src": [
+   [
+    "26% more tasks: 4,867 developers in three experiments",
+    "https://doi.org/10.1287/mnsc.2025.00535"
+   ],
+   [
+    "19% longer: 16 experienced developers, early 2025 tools",
+    "https://arxiv.org/abs/2507.09089"
+   ],
+   [
+    "Copying and learning in a beginner course",
+    "https://doi.org/10.1145/3657604.3662046"
+   ],
+   [
+    "Jobs for young workers, US payroll records (Stanford)",
+    "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
+   ],
+   [
+    "Pay and hours in Denmark",
+    "https://www.nber.org/papers/w33777"
+   ],
+   [
+    "What developers do",
+    "https://www.onetonline.org/link/summary/15-1252.00"
+   ],
+   [
+    "Pay and outlook: developers and testers",
+    "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+   ],
+   [
+    "Research scientists",
+    "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm"
+   ],
+   [
+    "Security analysts",
+    "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+   ],
+   [
+    "Data scientists",
+    "https://www.bls.gov/ooh/math/data-scientists.htm"
+   ]
+  ],
+  "td": [
+   "Find the bug",
+   "This little program should say whether a number is even or odd. One line is wrong. Test it with 7, then tap the bad line."
+  ],
+  "svg": "<svg viewBox=\"0 0 560 420\" aria-hidden=\"true\"><path d=\"M20 388h520l-34-46H54z\" fill=\"#0a1140\"/><rect x=\"74\" y=\"56\" width=\"412\" height=\"290\" rx=\"18\" fill=\"#0a1140\"/><rect x=\"92\" y=\"74\" width=\"376\" height=\"254\" rx=\"8\" fill=\"#13206a\"/><g stroke-width=\"15\" stroke-linecap=\"round\"><path d=\"M120 108h70\" stroke=\"#f391ee\"/><path d=\"M214 108h120\" stroke=\"#fff\"/><path d=\"M148 144h52\" stroke=\"#f3d35e\"/><path d=\"M224 144h170\" stroke=\"#76baff\"/><path d=\"M148 180h110\" stroke=\"#fff\"/><path d=\"M176 216h90\" stroke=\"#74d99f\"/><path d=\"M176 252h64\" stroke=\"#76baff\"/><path d=\"M148 288h96\" stroke=\"#f391ee\"/></g>\n<path d=\"M428 324l74 72\" stroke=\"#0a1140\" stroke-width=\"38\" stroke-linecap=\"round\"/><path d=\"M430 326l70 68\" stroke=\"#f3d35e\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"366\" cy=\"258\" r=\"92\" fill=\"#fff\" stroke=\"#0a1140\" stroke-width=\"16\"/><g stroke=\"#0a1140\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M330 236l-28-16M326 262h-34M332 286l-24 20M402 236l28-16M406 262h34M400 286l24 20M352 206l-12-20M380 206l12-20\"/></g><ellipse cx=\"366\" cy=\"264\" rx=\"41\" ry=\"48\" fill=\"#ff6f59\"/><path d=\"M366 222v90\" stroke=\"#0a1140\" stroke-width=\"6\"/><path d=\"M334 236a34 34 0 0 1 64 0z\" fill=\"#0a1140\"/><circle cx=\"350\" cy=\"262\" r=\"7\" fill=\"#0a1140\"/><circle cx=\"383\" cy=\"258\" r=\"7\" fill=\"#0a1140\"/><circle cx=\"347\" cy=\"286\" r=\"6\" fill=\"#0a1140\"/><circle cx=\"384\" cy=\"284\" r=\"6\" fill=\"#0a1140\"/><circle cx=\"354\" cy=\"222\" r=\"4\" fill=\"#fff\"/><circle cx=\"378\" cy=\"222\" r=\"4\" fill=\"#fff\"/></svg>"
+ },
+ "music": {
+  "q": [
+   [
+    "Flood a streaming service with new songs",
+    "a",
+    "Deezer says about 44% of the songs uploaded there in spring 2026 were made with AI."
+   ],
+   [
+    "Get people to press play",
+    "p",
+    "Those AI songs got only 1% to 3% of the listening."
+   ],
+   [
+    "Play live for a crowd",
+    "p",
+    "Musicians practice together, then get up and perform."
+   ]
+  ],
+  "arg": [
+   "Does it matter who made the song?",
+   [
+    "Your ears say no",
+    "In blind tests, most listeners couldn’t tell AI songs from human ones."
+   ],
+   [
+    "Your heart says yes",
+    "Once people were told a song used AI, they liked it less and would pay less."
+   ],
+   "What about you?"
+  ],
+  "fit": [
+   "Practicing when nobody is watching",
+   "Listening closely",
+   "Playing with others"
+  ],
+  "toy": "seq",
+  "tt": "Give it to a friend",
+  "tp": "Write out your tune for a person to play or sing. What did they add that the computer didn’t?",
+  "link": [
+   "Free Song Maker",
+   "https://musiclab.chromeexperiments.com/"
+  ],
+  "pay": [
+   [
+    "Musician or singer",
+    0,
+    "No set schooling. About as many jobs by 2035. Many play part-time and also teach.",
+    "musician"
+   ],
+   [
+    "Music director or composer",
+    73710,
+    "Bachelor’s. 1% more jobs."
+   ],
+   [
+    "Sound technician",
+    73130,
+    "Certificate. 3% fewer jobs."
+   ],
+   [
+    "High school music teacher",
+    72040,
+    "Bachelor’s and a license. About as many jobs.",
+    "high-school-teacher"
+   ]
+  ],
+  "near": [
+   "theatre",
+   "film-and-video-production",
+   "secondary-education",
+   "physics"
+  ],
+  "src": [
+   [
+    "AI songs on Deezer (the company’s own numbers)",
+    "https://mixmag.net/read/almost-half-all-music-uploaded-deezer-daily-ai-generated-news"
+   ],
+   [
+    "Blind tests of AI songs, studies in German",
+    "https://doi.org/10.65864/037zzswq22"
+   ],
+   [
+    "What musicians do",
+    "https://www.onetonline.org/link/summary/27-2042.00"
+   ],
+   [
+    "Pay and outlook: musicians",
+    "https://www.bls.gov/ooh/entertainment-and-sports/musicians-and-singers.htm"
+   ],
+   [
+    "Directors and composers",
+    "https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
+   ],
+   [
+    "Sound technicians",
+    "https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm"
+   ],
+   [
+    "High school teachers",
+    "https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm"
+   ],
+   [
+    "Professors",
+    "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+   ]
+  ],
+  "td": [
+   "Make a tune",
+   "Tap squares to add notes, then press play. It loops until you stop it."
+  ],
+  "svg": "<svg viewBox=\"0 0 560 420\" aria-hidden=\"true\"><path d=\"M250 0L60 420h460L330 0z\" fill=\"#fff\" opacity=\".42\"/><ellipse cx=\"290\" cy=\"392\" rx=\"240\" ry=\"26\" fill=\"#0a1140\"/>\n<path d=\"M150 384c-6-60 14-150 96-150 74 0 78 70 62 150z\" fill=\"#0f38a0\"/><rect x=\"222\" y=\"190\" width=\"34\" height=\"56\" rx=\"14\" fill=\"#8a4f30\"/><circle cx=\"240\" cy=\"154\" r=\"50\" fill=\"#8a4f30\"/><g fill=\"#0a1140\"><circle cx=\"202\" cy=\"126\" r=\"25\"/><circle cx=\"226\" cy=\"104\" r=\"27\"/><circle cx=\"258\" cy=\"104\" r=\"26\"/><circle cx=\"282\" cy=\"126\" r=\"22\"/><circle cx=\"196\" cy=\"154\" r=\"19\"/></g><path d=\"M232 154q6 6 12 0M260 154q6 6 12 0\" stroke=\"#0a1140\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"256\" cy=\"180\" rx=\"10\" ry=\"8\" fill=\"#0a1140\"/>\n<g transform=\"rotate(-20 270 310)\"><circle cx=\"232\" cy=\"312\" r=\"60\" fill=\"#ffb25c\"/><circle cx=\"300\" cy=\"312\" r=\"46\" fill=\"#ffb25c\"/><circle cx=\"270\" cy=\"312\" r=\"22\" fill=\"#0a1140\"/><rect x=\"292\" y=\"303\" width=\"190\" height=\"18\" rx=\"4\" fill=\"#5b2a1c\"/><rect x=\"478\" y=\"296\" width=\"40\" height=\"32\" rx=\"7\" fill=\"#0a1140\"/><path d=\"M196 308h286M196 316h286\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"196\" y=\"298\" width=\"9\" height=\"28\" fill=\"#0a1140\"/></g>\n<path d=\"M166 268c-34 40 14 72 82 48\" fill=\"none\" stroke=\"#0f38a0\" stroke-width=\"32\" stroke-linecap=\"round\"/><circle cx=\"258\" cy=\"314\" r=\"16\" fill=\"#8a4f30\"/><path d=\"M306 262c42 40 74 28 98 6\" fill=\"none\" stroke=\"#0f38a0\" stroke-width=\"30\" stroke-linecap=\"round\"/><circle cx=\"412\" cy=\"262\" r=\"16\" fill=\"#8a4f30\"/>\n<g fill=\"#0a1140\"><ellipse cx=\"392\" cy=\"112\" rx=\"18\" ry=\"14\" transform=\"rotate(-18 392 112)\"/><path d=\"M403 108V40l48-12v66h-8V52l-32 8v48z\"/><ellipse cx=\"434\" cy=\"98\" rx=\"18\" ry=\"14\" transform=\"rotate(-18 434 98)\"/><ellipse cx=\"92\" cy=\"128\" rx=\"18\" ry=\"14\" transform=\"rotate(-18 92 128)\"/><path d=\"M103 124V56h8c2 22 26 22 24 50-6-14-14-18-24-20v38z\"/><ellipse cx=\"478\" cy=\"196\" rx=\"14\" ry=\"11\"/><path d=\"M485 192v-54h7v54z\"/></g></svg>"
+ }
+}
