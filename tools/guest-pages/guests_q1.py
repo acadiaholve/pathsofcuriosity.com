@@ -59,8 +59,8 @@ G = [
  ],
  "key_quote": "I didn\u2019t know anyone who worked in a hospital. I just asked to volunteer there, and it worked out quite well.",
  "stops": [
-  ("Spark", "spark", "Studied biomedical engineering at Georgia Tech, where a lab mate suggested medicine.",
-   "He studied biomedical engineering at Georgia Tech and did a lot of signal processing. Someone he worked with in a lab suggested he look at medicine."),
+  ("Spark", "spark", "Studied biomedical engineering at Georgia Tech, but felt it wasn’t his calling. A lab mate suggested medicine.",
+   "He studied biomedical engineering at Georgia Tech and did a lot of signal processing, but felt engineering wasn’t his calling. Someone he worked with in a lab suggested he look at medicine."),
   ("Fork", "fork", "Volunteered in an Atlanta emergency department, handing out blankets. Medicine clicked.",
    "His first hospital volunteer job was in an emergency department in Atlanta, giving people blankets and answering questions. That busy, kind place set his idea of what medicine was."),
   ("Leap", "leap", "As an ER doctor, he saw sepsis was a \u201csneaky diagnosis\u201d and turned to data to catch it.",

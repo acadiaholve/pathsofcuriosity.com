@@ -25,7 +25,7 @@ P = {
   ("studied", "Spark", "AB in human biology, Stanford", ""),
   ("job", "Fork", "Health care consultant, Accenture", ""),
   ("job", "Turn", "Research job at a big health system", "\u201cOh, I **really love research**.\u201d"),
-  ("studied", "", "PhD in health policy, Harvard", "Her topic was so new that she **forged her own path**."),
+  ("studied", "", "PhD in health policy, Harvard", "No program fit her topic, so she **forged her own path**."),
   ("job", "", "Professor, University of Michigan", ""),
   ("today", "", "Chief of clinical informatics, UCSF", "Studies how AI changes doctors\u2019 work."),
  ],
@@ -33,7 +33,7 @@ P = {
  site=("https://profiles.ucsf.edu/julia.adler-milstein", "Her UCSF profile")),
 "gabriel-wardi": dict(
  stops=[
-  ("studied", "Spark", "BS in biomedical engineering, Georgia Tech", "A lab mate suggested he **look at medicine**."),
+  ("studied", "Spark", "BS in biomedical engineering, Georgia Tech", "Felt it **wasn’t his calling**. A lab mate suggested medicine."),
   ("job", "Fork", "Emergency room volunteer, Atlanta", ""),
   ("studied", "", "MD and MPH, in Atlanta", ""),
   ("job", "", "Emergency medicine resident, UC San Diego", ""),
@@ -79,7 +79,7 @@ P = {
   ("job", "Spark", "Election organizer, then ACLU organizer", ""),
   ("studied", "Fork", "JD, NYU School of Law", "\u201cOh, actually, I want to go to law school.\u201d"),
   ("job", "", "Law clerk for a federal judge", ""),
-  ("job", "Turn", "ACLU fellow, then privacy lawyer", "**Learned the technology** on the job."),
+  ("job", "Turn", "ACLU fellow, then privacy lawyer", "No technical background, so he **learned on the job**."),
   ("today", "", "Deputy director, ACLU", "Won a Supreme Court case on phone privacy."),
  ],
  about="He works on free speech and privacy in the digital age. His Supreme Court win means police generally need a warrant to get your cell phone location history.",
@@ -88,8 +88,8 @@ P = {
  stops=[
   ("studied", "Spark", "BA, Stanford", "Wanted \u201cto have purpose in life.\u201d"),
   ("studied", "", "JD, UC Berkeley", "TA jobs and fellowships: **no law school debt**."),
-  ("job", "Turn", "Public interest lawyer, Asian Law Caucus", "**Practiced law** before finishing her PhD."),
-  ("studied", "Leap", "PhD, UC Berkeley", "Came back and studied San Francisco\u2019s taxi drivers."),
+  ("job", "Turn", "Public interest lawyer, Asian Law Caucus", "**Wasn’t sure** about being a professor, so she practiced law."),
+  ("studied", "Leap", "PhD, UC Berkeley", "Came back, **unsure she\u2019d succeed**, and finished."),
   ("job", "", "Postdoctoral fellow, Stanford", ""),
   ("today", "", "Law professor, UC Irvine", "Studies gig workers and the apps that manage them."),
  ],
@@ -98,7 +98,7 @@ P = {
  try_this="Find a free labor law syllabus online. Pick one reading that looks interesting and start there."),
 "maura-grossman": dict(
  stops=[
-  ("studied", "Spark", "AB, Brown University", "Loved art and was still exploring."),
+  ("studied", "Spark", "AB, Brown University", "**Hated math**, loved art, and was still exploring."),
   ("studied", "", "MA and PhD in psychology, Adelphi", "Following her mom\u2019s path."),
   ("job", "", "Clinical psychologist", "**Close to a decade** treating patients."),
   ("studied", "Turn", "JD, Georgetown Law", "Went **back to school** and lived in a dorm."),
@@ -131,7 +131,7 @@ P = {
 "jennifer-leonard": dict(
  stops=[
   ("studied", "Spark", "Liberal arts major in college", "\u201cYou could do anything with a law degree.\u201d"),
-  ("studied", "", "JD, Penn Law", "Would **come back later** to build a program for students."),
+  ("studied", "", "JD, Penn Law", "Found it **very stressful**. Came back later to help students."),
   ("job", "", "Lawyer at a big law firm", "Her first job as a lawyer."),
   ("job", "Turn", "City of Philadelphia Law Department", "\u201cThe emergency room for lawyers.\u201d"),
   ("job", "Leap", "Back at Penn Law", "Built a student career program, then became its **first innovation chief**."),
@@ -142,7 +142,7 @@ P = {
 "syon-bhanot": dict(
  stops=[
   ("studied", "Spark", "BA, Princeton", "Interested in foreign policy and diplomacy."),
-  ("job", "Turn", "A year of work in Kenya", "Including at a refugee camp. It showed him **where his strengths were**."),
+  ("job", "Turn", "A year of work in Kenya", "Including at a refugee camp. Good work, but he wanted to find what he’d be **best at**."),
   ("studied", "Fork", "MPP and PhD, Harvard Kennedy School", "\u201c**Stumbled into**\u201d the study of decision-making."),
   ("today", "", "Economics professor, Swarthmore", "Runs field experiments with governments around the world."),
  ],
@@ -186,7 +186,7 @@ P = {
   ("studied", "", "PhD in computer science, Yale", ""),
   ("job", "", "Computer vision researcher, Microsoft", ""),
   ("job", "", "Math teacher in Ghana", ""),
-  ("job", "Turn", "Co-founder, Microsoft Research India", "Saw that **technology alone** doesn’t make things better."),
+  ("job", "Turn", "Co-founder, Microsoft Research India", "Tools that worked in tests **hit problems** in real life. He asked why."),
   ("today", "", "Professor, University of Michigan", "Studies how technology affects marginalized communities."),
  ],
  about="In 2025 he was inducted into the ACM SIGCHI Academy and won a SIGCHI Societal Impact Award. He is also a fellow of the Dalai Lama Center for Ethics and Transformative Values at MIT.",
@@ -204,7 +204,7 @@ P = {
  stops=[
   ("moment", "Spark", "Grew up in Los Alamos", "His physics teacher was also a working physicist."),
   ("studied", "", "BA in physics and computer science, Rice", "A **double major**."),
-  ("job", "Turn", "Summer lab jobs", "**Tried plasma physics and lasers** to see what was fun."),
+  ("job", "Turn", "Summer lab jobs", "Plasma physics, then lasers. **Neither was fun**, so he kept looking."),
   ("studied", "", "Fulbright fellow, Copenhagen", ""),
   ("studied", "Fork", "PhD in physics, UC Berkeley", "Particle physics: \u201cthis was my thing.\u201d"),
   ("today", "", "Professor, UC Irvine", "Uses machine learning to hunt for new particles at CERN."),
@@ -245,7 +245,7 @@ P = {
  site=("https://web.pa.msu.edu/people/osheabr/", "His Michigan State website")),
 "noah-kurinsky": dict(
  stops=[
-  ("moment", "Spark", "A high school research project", "Discovered he **loved research**."),
+  ("moment", "Spark", "A high school research project", "He **didn’t finish it**, but found he loved research."),
   ("studied", "Fork", "Engineering physics and astrophysics, Tufts", "Learned C++ \u201cinstead of taking more French.\u201d"),
   ("studied", "Leap", "PhD, Stanford", "Got **obsessed with dark matter**."),
   ("job", "", "Lederman Fellow, Fermilab", "Saw qubits were like his detectors."),

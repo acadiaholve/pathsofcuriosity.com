@@ -40,7 +40,7 @@ G = [
  "stops": [
   ("Spark", "spark", "In college: \u201cI want to make the world a more just and equal place.\u201d She didn\u2019t know how yet.",
    "As a student she had no clear plan, only a purpose: \u201cI want to make the world a more just and equal place.\u201d A mentor told her things fall into place if you follow your passion and work with integrity."),
-  ("Turn", "detour", "Worked as a public interest lawyer before finishing grad school.",
+  ("Turn", "detour", "Wasn’t sure she wanted to be a professor, so she worked as a public interest lawyer, then went back.",
    "In graduate school she wondered, \u201cOh my gosh, I don\u2019t know if I want to be an academic.\u201d So she took a break from school to work as a public interest lawyer, using the law to help people and communities, and later went back."),
   ("Leap", "leap", "Went back to academia unsure she\u2019d make it. She TA\u2019d her way through law school debt-free.",
    "Going back, she wasn\u2019t sure she would succeed. She worked as a teaching assistant and won fellowships, so she finished law school without debt."),
@@ -67,8 +67,8 @@ G = [
  ],
  "key_quote": "My career has been nonlinear. I have followed my interests rather than a specific path, so I could never predict the next step from the last one.",
  "stops": [
-  ("Spark", "spark", "At Brown she had \u201cno idea what I wanted to be.\u201d She loved art.",
-   "At Brown University she \u201chad no idea what I wanted to be when I grew up.\u201d She had a talent for art, and her family wanted doctors and lawyers."),
+  ("Spark", "spark", "At Brown she had \u201cno idea what I wanted to be.\u201d She hated math and loved art. Now she’s a computer science professor.",
+   "At Brown University she \u201chad no idea what I wanted to be when I grew up.\u201d She had a talent for art, hated math, and her family wanted doctors and lawyers."),
   ("Fork", "fork", "Became a clinical psychologist for almost ten years, like her mother.",
    "Inspired by her mother, she became a clinical psychologist and practiced for close to a decade. But she found she was \u201cneither a great listener nor a very patient person.\u201d"),
   ("Turn", "detour", "In her 30s, went back to law school and lived in a dorm. Then became a trial lawyer in New York.",
