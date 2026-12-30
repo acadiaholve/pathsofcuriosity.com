@@ -193,7 +193,7 @@ split() {
 },
 notice() {
   const dogs = 2 + rnd(2), clock = rnd(3), um = ['red', 'yellow', 'blue'][rnd(3)], C = [['\ud83d\udd52', '3:00'], ['\ud83d\udd55', '6:00'], ['\ud83d\udd58', '9:00']][clock];
-  const things = mix([...Array(dogs).fill(['\ud83d\udc15', 'a dog']), [C[0], `a clock showing ${C[1]}`], [`<i class="um" style="background:${{ red: '#ff7b6b', yellow: '#ffe04a', blue: '#76baff' }[um]}"></i>`, `a ${um} umbrella`], ['\ud83d\udc69\u200d\ud83d\udcbb', 'a woman on a laptop'], ['\ud83d\udc74', 'an older man, alone'], ['\u2615', 'a coffee'], ['\ud83e\uddc1', 'a cupcake'], ['\ud83d\udc76', 'a baby']]);
+  const things = mix([...Array(dogs).fill(['\ud83d\udc15', 'a dog']), [C[0], `a clock showing ${C[1]}`], [`<i class="um" style="background:${{ red: '#d9473a', yellow: '#f2c500', blue: '#2f74d0' }[um]}"></i>`, `a ${um} umbrella`], ['\ud83d\udc69\u200d\ud83d\udcbb', 'a woman on a laptop'], ['\ud83d\udc74', 'an older man, alone'], ['\u2615', 'a coffee'], ['\ud83e\uddc1', 'a cupcake'], ['\ud83d\udc76', 'a baby']]);
   html(`<div class="jg-scene">${things.map(t => `<span role="img" aria-label="${t[1]}">${t[0]}</span>`).join('')}</div>${row(btn('I\u2019ve seen enough', 'f'))}`); say('');
   const Q = [['How many dogs?', ['1', '2', '3', '4'], '' + dogs], ['What time was it?', ['3:00', '6:00', '9:00'], C[1]], ['What color was the umbrella?', ['red', 'yellow', 'blue'], um]]; let k = 0, ok = 0;
   const ask = () => { html(`<p class="jg-card">${Q[k][0]}</p>${row(Q[k][1].map(o => btn(o)).join(''))}`); all('.jg-b').forEach(b => b.onclick = () => { const y = b.textContent === Q[k][2]; ok += y; const m = y ? 'Yes.' : `It was ${Q[k][2]}.`; k++; if (k < 3) { say(m); ask(); $('.jg-b').focus(); } else { html(`<p class="jg-card">${ok} of 3</p>`); say(`${m} Memory slips fast. That\u2019s why ethnographers write everything down.`); again(G.notice); } }); };
@@ -301,7 +301,7 @@ else {
     // go through a whole shuffled pile before any job comes up twice
     if (!(left[field] || []).length) left[field] = mix(page.filter(g => (field === 'all' || g.field === field) && g !== now));
     now = left[field].pop(); d = now.data; say('');
-    box.dataset.field = box.closest('.g-band').dataset.c = now.field;
+    box.dataset.field = now.field;
     id('jg-h').textContent = now.name; box.querySelector('.jg-q').textContent = now.q;
     id('jg-more').href = now.href; id('jg-more').textContent = `About this job: ${now.name}`;
     G[now.kind](); if (focus) id('jg-h').focus();
