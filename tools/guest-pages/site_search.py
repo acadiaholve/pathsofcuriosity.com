@@ -8,6 +8,8 @@ plain = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s or "")).replace("**", "
 PAGES = [
     ("Career quiz", "Seven questions, then an episode and jobs to look up.", "career-quiz.html", "test match which job right for me unsure"),
     ("Games", "Try a small part of 51 jobs.", "games.html", "play fun bored"),
+    ("Teach the feed", "Can an app learn what you like in six taps?", "games.html#feed", "game algorithm social media tiktok recommend scroll"),
+    ("Where did they end up?", "Guess a guest\u2019s job from the turns they took.", "games.html#paths", "game path guess"),
     ("Career library", "51 jobs: the work, the pay and the ways in.", "careers.html", "jobs salary list"),
     ("Jobs without a four-year degree", "Trades and other ways in.", "careers.html#no-degree", "no college trade apprenticeship certificate"),
     ("100 college majors", "How AI is changing each one.", "majors.html", "college degree list choose"),
