@@ -28,7 +28,7 @@ ART = {
  "letter": _svg('<path d="M30 70 125 18l95 52v80H30z" fill="#0f38a0"/><rect x="52" y="30" width="146" height="110" rx="5" fill="#fff"/><path d="M70 52h64M70 68h108M70 82h108M70 96h72" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M30 70l95 56 95-56v80H30z" fill="#2f62d9"/><path d="M30 150l78-34M220 150l-78-34" stroke="#0f38a0" stroke-width="3"/><circle cx="178" cy="50" r="13" fill="#f2c14e"/>'),
  "signs": _svg('<g stroke="#0a1140" stroke-width="7" stroke-linecap="round"><path d="M48 80v70M125 66v84M202 80v70"/></g><rect x="14" y="36" width="68" height="50" rx="9" fill="#0f38a0"/><rect x="84" y="16" width="82" height="58" rx="9" fill="#fff"/><rect x="168" y="36" width="68" height="50" rx="9" fill="#139a83"/><g font-family="Georgia,serif" font-weight="700" text-anchor="middle"><text x="48" y="70" font-size="26" fill="#fff">AI</text><text x="125" y="53" font-size="24" fill="#0a1140">both</text></g><circle cx="202" cy="53" r="8" fill="#fff"/><path d="M186 78c0-20 32-20 32 0z" fill="#fff"/>'),
  "cards": _svg('<g transform="rotate(-9 62 100)"><rect x="24" y="40" width="70" height="100" rx="9" fill="#fff"/><path d="M40 62h38M40 76h28" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M34 52l50 76M84 52l-50 76" stroke="#d8453a" stroke-width="7" stroke-linecap="round"/></g><rect x="92" y="28" width="70" height="108" rx="9" fill="#0f38a0"/><path d="M108 52h38M108 66h26" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><circle cx="127" cy="102" r="15" fill="#f2c14e"/><g transform="rotate(9 200 100)"><rect x="164" y="40" width="70" height="100" rx="9" fill="#139a83"/><path d="M180 62h38M180 76h28" stroke="#d6f5ef" stroke-width="6" stroke-linecap="round"/><path d="M186 118l14-26 14 26z" fill="#fff"/></g>'),
- "talk": _svg('<path d="M18 22h112a12 12 0 0 1 12 12v42a12 12 0 0 1-12 12H62l-24 22V88H18A12 12 0 0 1 6 76V34a12 12 0 0 1 12-12z" fill="#0f38a0"/><path d="M30 46h84M30 62h54" stroke="#c9d8fb" stroke-width="7" stroke-linecap="round"/><path d="M120 66h112a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12h-14v22l-26-22h-72a12 12 0 0 1-12-12V78a12 12 0 0 1 12-12z" fill="#fff"/><circle cx="150" cy="95" r="7" fill="#d8453a"/><circle cx="176" cy="95" r="7" fill="#f2c14e"/><circle cx="202" cy="95" r="7" fill="#139a83"/>'),
+ "talk": _svg('<path d="M18 22h112a12 12 0 0 1 12 12v42a12 12 0 0 1-12 12H62l-24 22V88H18A12 12 0 0 1 6 76V34a12 12 0 0 1 12-12z" fill="#0f38a0"/><path d="M30 46h84M30 62h54" stroke="#c9d8fb" stroke-width="7" stroke-linecap="round"/><path d="M120 66h112a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12h-14v22l-26-22h-72a12 12 0 0 1-12-12V78a12 12 0 0 1 12-12z" fill="#fff" stroke="#0a1140" stroke-width="2.5"/><circle cx="150" cy="95" r="7" fill="#d8453a"/><circle cx="176" cy="95" r="7" fill="#f2c14e"/><circle cx="202" cy="95" r="7" fill="#139a83"/>'),
 }
 
 # ---------- Students: email someone whose job you like ----------
@@ -51,7 +51,7 @@ def email_page():
     m = lambda i, eg: f'<mark data-f="{i}">{e(eg)}</mark>'
     return f'''<main id="main" class="v">
 {hero("For students", "Email someone whose job you like", "A few sentences can get you a real answer. Write yours here.", "letter")}
-<section class="wide white" aria-labelledby="write">
+<section class="wide" aria-labelledby="write">
   <h2 id="write">Write your email</h2>
   <p>Nothing you type is sent, saved or counted. You copy it and send it yourself.</p>
   <div class="v-mail plain" id="v-mail">
@@ -155,13 +155,13 @@ def teacher_page():
          (10, "Make a case", "<p>One minute each. What surprised your group? Which of the two sides do you take, and what\u2019s your evidence?</p>"),
          (5, "Look back", "<p>Read your warm-up again. What would you change now, and why?</p>")])}
 </section>
-<section class="wide dark" aria-labelledby="guess">
+<section class="wide tint" aria-labelledby="guess">
   <h2 id="guess">Guess together</h2>
   <p>Who does this today: AI, a person or both?</p>
   <div id="v-rounds">{rs}<div class="v-step" id="v-step" hidden><p id="v-at" role="status"></p><button type="button" class="btn" id="v-next">Next one</button></div></div>
   {said("julia-adler-milstein", "that\u2019s actually something that\u2019s really hard for humans to do in general: to look at something that\u2019s right most of the time and catch the few instances when it\u2019s not right.", "[Dr. Julia Adler-Milstein], who studies AI in hospitals, on catching its mistakes")}
 </section>
-<section class="wide tint" aria-labelledby="print">
+<section class="wide" aria-labelledby="print">
   <h2 id="print">Handouts</h2>
   <ul class="v-cols across">
     <li><h3><a href="{PDF}Who_Does_the_Job_low-ink.pdf" data-track="Who Does the Job|view">Plan and student sheet (PDF)</a></h3><p>Two pages, black on white. The answers are on yours.</p></li>
@@ -231,18 +231,18 @@ def advisor_page():
   {plan(st)}
   <h3 style="margin-top:12px">Small tests to choose from</h3>
   <ul class="v-list" style="margin-top:6px">{tests}</ul>
-  {said("jennifer-leonard", "I actually think it\u2019s as important to know what you don\u2019t want to do as it is to know what you do want to do.", "[Jennifer Leonard], lawyer and founder of Creative Lawyers")}
   {pdf_link("Undecided_Workshop_low-ink.pdf", "Print the plan and student sheet (PDF)")}
 </section>
 <section aria-labelledby="say">
   <h2 id="say">When they say\u2026</h2>
   <ul class="v-swap">{"".join(f"""<li><span class="no">{a}</span><span class="yes">{b}</span></li>""" for a, b in TELL)}</ul>
 </section>
-<section class="tint" aria-labelledby="after">
+<section aria-labelledby="after">
   <h2 id="after">Two weeks later</h2>
   <p>Send them this:</p>
   <div class="v-say"><blockquote><p>\u201cWhat did you try? What did it rule out? Come by if you\u2019d like to pick the next one.\u201d</p></blockquote></div>
   <p class="v-print">One student at a time? Use the <a href="majors/for-counselors.html">15-minute conversation</a>.</p>
+  {said("jennifer-leonard", "I actually think it\u2019s as important to know what you don\u2019t want to do as it is to know what you do want to do.", "[Jennifer Leonard], lawyer and founder of Creative Lawyers")}
 </section>
 <section class="wide" aria-labelledby="turns">
   <h2 id="turns">Three paths with a turn</h2>
@@ -295,7 +295,7 @@ def parent_page():
     sw = "".join(f'<li><span class="no">Instead of \u201c{e(a)}\u201d</span><span class="yes"><span class="sr-only">Try: </span><span>{e(b)}</span>{f" {c}" if c else ""}</span></li>' for a, b, c in INSTEAD)
     return f"""<main id="main" class="v rose">
 {hero("For parents and families", "Questions to ask at home", "Skip \u201cWhat do you want to do with your life?\u201d Start small.", "talk")}
-<section class="wide dark" aria-labelledby="one">
+<section class="wide tint" aria-labelledby="one">
   <h2 id="one">Ask one tonight</h2>
   <div class="v-deal" id="v-deal" hidden><div aria-live="polite"><span id="v-when"></span><p id="v-card"></p></div><button type="button" class="btn soft" id="v-more">Another question</button></div>
   <noscript><p>Pick any question below.</p></noscript>
@@ -308,12 +308,12 @@ def parent_page():
 <section aria-labelledby="swap">
   <h2 id="swap">Say it another way</h2>
   <ul class="v-swap">{sw}</ul>
-  {said("syon-bhanot", "those moments that get you on a path, and help you develop and figure out what you want to do, can happen well after college, in some cases into your 30s and sometimes even your 40s.", "[Dr. Syon Bhanot], economist")}
 </section>
-<section class="tint" aria-labelledby="turn">
+<section aria-labelledby="turn">
   <h2 id="turn">Now let them interview you</h2>
   <p>Any work counts, paid or not.</p>
   <ol class="v-list">{"".join(f"<li>{e(q)}</li>" for q in TURN)}</ol>
+  {said("syon-bhanot", "those moments that get you on a path, and help you develop and figure out what you want to do, can happen well after college, in some cases into your 30s and sometimes even your 40s.", "[Dr. Syon Bhanot], economist")}
 </section>
 <section class="wide" aria-labelledby="more">
   <h2 id="more">Next step together</h2>
