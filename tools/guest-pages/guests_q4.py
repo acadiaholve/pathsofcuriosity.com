@@ -12,8 +12,8 @@ G = [
  "stops": [
   ("Spark", "spark", "Grew up in Los Alamos, where an AP Physics teacher who loved his job got him hooked.",
    "He grew up in Los Alamos, where his parents worked for the lab. His AP Physics teacher, Antonio Redondo, taught high school in the morning before his full-time job as a physicist. “I could see that he was having fun.”"),
-  ("Turn", "detour", "Tried plasma physics, then lasers. Neither was fun for him, so he kept hunting.",
-   "He spent two summers in plasma physics labs and one summer fixing a broken laser at Texas Tech, and found he didn’t enjoy either. “Research is very personal. Do you find it fun or not?”"),
+  ("Turn", "detour", "Tried plasma physics, then lasers. Neither was fun for him, so he kept looking.",
+   "He spent two summers in plasma physics labs and one summer fixing a broken laser at Texas Tech, and didn’t enjoy either, so he kept looking. “Research is very personal. Do you find it fun or not?”"),
   ("Fork", "fork", "A particle physics class: “Wow, this is the stuff.” He chose physics over computer science.",
    "After a particle physics class and a summer of research, “five minutes in, I could tell this was my thing.” He picked physics over computer science to be “a tool user instead of a tool builder.”"),
   ("Today", "today", "UC Irvine professor using machine learning to hunt for new particles at CERN.", None),

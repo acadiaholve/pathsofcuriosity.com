@@ -297,7 +297,7 @@ You learn to [run a farm or a food business](https://nces.ed.gov/ipeds/cipcode/c
 ### Where experts disagree, or nobody knows yet
 
 - **Who should control farm data?** Researchers are still [arguing about the benefits and downsides](https://doi.org/10.3389/fsufs.2024.1456991) of digital farming, and trust in tech companies is a big part of it.
-- **Will small farms gain or lose?** Nobody knows. New machines cost a lot, so size matters.
+- **Will AI help small farms?** Nobody knows. New machines cost a lot, so size matters.
 
 ### What still depends on people
 

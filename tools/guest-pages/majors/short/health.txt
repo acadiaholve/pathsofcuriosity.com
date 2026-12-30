@@ -64,7 +64,7 @@ near|food-science|kinesiology-and-exercise-science|biology|public-health
 b|Look for germs under a microscope|A 2026 review found AI microscopes about as accurate as the standard methods for several tests in small labs.
 p|Notice the tube has the wrong name on it|A mislabeled tube can fool software.
 p|Make sure the result is right|Lab workers check the findings and keep the machines running.
-arg|If machines count the cells, are there fewer jobs?|Maybe|That’s one task off the list.|Maybe not|People may spend more time on strange samples and on checking the machines.|Would you trust a count with no person behind it?
+arg|If machines count the cells, what will people do?|Count less|That’s one task off the list.|Check more|People may spend more time on strange samples and on checking the machines.|Would you trust a count with no person behind it?
 fit|Puzzles with real stakes|Following steps exactly|Chemistry
 try|Sort real cells|Scientists need volunteers to sort microscope pictures. Find a project with cells.|Zooniverse|0
 order|Your blood test has five steps. Tap them in order.|Right. A mix-up at any step ruins the rest.|Take the blood|Label the tube|Run the test|Check the result|Tell the doctor

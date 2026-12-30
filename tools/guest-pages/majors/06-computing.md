@@ -70,7 +70,7 @@ You learn to [choose, build and run the technology an organization depends on](h
 
 ### Where experts disagree, or nobody knows yet
 
-- **Will there be fewer support jobs?** It could go either way. BLS builds some effects of AI into its estimates, but says the effect is [very uncertain](https://www.bls.gov/emp/factsheets/si-impacts.htm).
+- **How will support jobs change?** It could go either way. BLS builds some effects of AI into its estimates, but says the effect is [very uncertain](https://www.bls.gov/emp/factsheets/si-impacts.htm).
 - **How do beginners learn** if AI takes the easy questions? Companies are still figuring that out.
 
 ### What still depends on people

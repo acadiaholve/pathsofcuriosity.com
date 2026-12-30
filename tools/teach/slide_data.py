@@ -144,7 +144,7 @@ GUEST_SLIDES = {
    "open": "If an AI gives you an explanation that sounds right but breaks a law of physics, how would you even notice?",
    "setup": "Dr. Kurinsky says the real skill is knowing which few of a million approaches are worth trying.",
    "talk": "How can you practice that skill now, in any subject?",
-   "tip": "This is the hardest science in the series. It helps if students already know that a qubit is the basic unit of a quantum computer."},
+   "tip": "It helps if students already know that a qubit is the basic unit of a quantum computer."},
  "shohini-ghose": {"name": "Dr. Shohini Ghose", "role": "Professor of Physics and Computer Science, Wilfrid Laurier University",
    "hook": "Wrote Her Space, Her Time, about women whose work changed physics and astronomy.",
    "open": "If a particle can be in more than one state at once, what could we build with that?",

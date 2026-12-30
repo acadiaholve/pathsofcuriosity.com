@@ -348,7 +348,7 @@ You learn to [explain ideas with words, pictures, color and layout](https://nces
 
 ### Where experts disagree, or nobody knows yet
 
-- **How much will the job shrink?** BLS expects [a small drop](https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm) through 2035, with thousands of openings each year. AI could change that in either direction.
+- **What’s ahead for designers?** BLS expects [a small drop](https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm) through 2035, with thousands of openings each year. AI could change that in either direction.
 - **Who owns a design made with AI?** In the US, copyright protects [the human part](https://www.copyright.gov/newsnet/2025/1060.html).
 
 ### What still depends on people
@@ -436,7 +436,7 @@ You learn to [make things move](https://nces.ed.gov/ipeds/cipcode/cipdetail.aspx
 
 ### Where experts disagree, or nobody knows yet
 
-- **Will there be fewer beginner jobs?** Animators worry about it. A color designer told a reporter, ["Animation deserves to remain a viable career."](https://laist.com/news/arts-and-entertainment/ai-is-again-at-the-center-of-hollywood-labor-negotiations-animators) Nobody has solid numbers yet.
+- **What will first jobs look like?** Animators worry about it. A color designer told a reporter, ["Animation deserves to remain a viable career."](https://laist.com/news/arts-and-entertainment/ai-is-again-at-the-center-of-hollywood-labor-negotiations-animators) Nobody has solid numbers yet.
 - **Whose style is it?** AI can copy the look of an artist who never agreed.
 
 ### What still depends on people

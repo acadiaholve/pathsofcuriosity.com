@@ -12,7 +12,7 @@
  {
   "q": 1,
   "ep": 2,
-  "title": "Are people any good at catching AI’s mistakes?",
+  "title": "Can people catch AI’s mistakes?",
   "about": "It is hard for anyone to catch a rare mistake in something that is usually right. Dr. Adler-Milstein asks whether doctors are being set up to fail, and describes using one AI to check another.",
   "question": "Think of a tool you trust because it is usually right. How would you notice the one time it was wrong?",
   "heads_up": "",
@@ -163,7 +163,7 @@
   "q": 3,
   "ep": 5,
   "title": "Five students, one computer, five mice",
-  "about": "A clever idea let five children share one computer. It worked in tests, then failed in many schools. Dr. Toyama learned that technology makes more of whatever is already there, good or bad.",
+  "about": "A clever idea let five children share one computer. It worked in tests, then ran into trouble in many schools. Dr. Toyama learned that technology makes more of whatever is already there, good or bad.",
   "question": "Pick an app you know well. What good thing in people does it make bigger, and what bad thing?",
   "heads_up": "",
   "start": 109,
