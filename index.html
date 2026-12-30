@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
 <link rel="preload" href="fonts/PlayfairDisplay-normal-latin-7.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="fonts/DMSans-normal-latin-1.woff2" as="font" type="font/woff2" crossorigin/>
-<script>/* Light view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=light(&|$)/.test(location.search))document.documentElement.setAttribute('data-view','light')</script>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <link rel="stylesheet" href="fonts/fonts.css"/>
 <style>
   :root {
