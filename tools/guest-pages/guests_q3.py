@@ -70,8 +70,8 @@ G = [
  ],
  "key_quote": "Doing qualitative research gives you a grounding in how big promises actually land on the people affected by them.",
  "stops": [
-  ("Spark", "spark", "A sociologist, not an engineer, who joined Data & Society when it had only a couple of staff.",
-   "She started as a sociologist, not an engineer. She joined the Data & Society Research Institute when it had only a couple of employees, focused on the social impact of new technology."),
+  ("Spark", "spark", "A sociologist who joined Data & Society when it had only a couple of staff.",
+   "She started as a sociologist. She joined the Data & Society Research Institute when it had only a couple of employees, focused on the social impact of new technology."),
   ("Fork", "fork", "Rode 5,000+ miles with Uber drivers in 25 cities and wrote Uberland.", None),
   ("Turn", "detour", "Went inside Uber for three years to lead marketplace policy, fairness and research.",
    "She spent three years inside the company she had studied, which gave her \u201ca new perspective and appreciation for the complexities of that world.\u201d"),

@@ -111,7 +111,7 @@ On our site: [High school teacher](https://pathsofcuriosity.com/careers/high-sch
 
 ## World languages
 
-**Translation apps are fast and free. They are weakest exactly where a mistake hurts most.**
+**Translation apps are fast and free. When a mistake could hurt someone, people who know both languages matter most.**
 
 ### What you study
 
@@ -125,7 +125,7 @@ You learn to [speak, read and write another language](https://nces.ed.gov/ipeds/
 ### Where experts disagree, or nobody knows yet
 
 - **What will happen to translators?** US areas that used Google Translate more [saw translator jobs decline](https://www.oxfordmartin.ox.ac.uk/publications/lost-in-translation-ais-impact-on-translators-and-foreign-language-skills). Even so, BLS expects [a little growth](https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm) through 2035.
-- **Is learning a language still worth it?** People disagree. An app can translate your words. It can’t make you part of the conversation.
+- **Why learn a language when there’s an app?** An app can translate your words. It can’t make you part of the conversation.
 
 ### What still depends on people
 

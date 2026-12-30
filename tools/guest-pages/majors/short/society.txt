@@ -95,7 +95,7 @@ play|deal|Two countries share a border. Make a deal both sides will sign.|You wa
 near|political-science|world-languages|history|economics
 @legal-studies
 b|Look up the law|Special AI tools for lawyers made things up 17% to 33% of the time in one careful test.
-b|Write a first draft|Law students using AI worked faster. It helped quality most for those who started out weakest.
+b|Write a first draft|Law students using AI worked faster. It helped quality most for those with the most room to grow.
 p|Take the blame for a fake case|If a lawyer files it, the lawyer is responsible.
 arg|Can AI help people who can’t afford a lawyer?|It might|Some help beats no help.|It might hurt|It can give bad advice with great confidence.|A careful person still has to check it.
 fit|Arguing (nicely)|Reading closely|What’s fair

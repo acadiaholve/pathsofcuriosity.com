@@ -2,7 +2,7 @@
 b|Answer a help desk question|One company gave 5,172 support agents an AI helper. They solved 15% more problems an hour on average.
 b|Sort through security alerts|AI can do it. A review found big gaps in testing these tools in real workplaces.
 p|Calm someone locked out before a deadline|That takes patience, and a person.
-arg|Will there be fewer support jobs?|Maybe|AI can take the easy questions.|Maybe not|When one company gave its help desk an AI helper, newer workers improved the most.|It could go either way.
+arg|How will support jobs change?|Fewer easy questions|AI can take many of those.|A faster start|When one company gave its help desk an AI helper, newer workers improved the most.|It could go either way.
 fit|Fixing things|Being the one people call|Computers
 try|Map your network|Draw every device on your home Wi-Fi (ask first). Which could you turn off without anyone noticing?|Safety tips|0
 pick|The Wi-Fi is down for everyone in the house. What do you check first?|Your phone=If it’s down for everyone, your phone isn’t the problem.|*The router=Yes. Look at the thing everyone shares.|The weather=Rarely. Start closer to home.
@@ -71,7 +71,7 @@ b|Clean up messy data|Teams tested 26 AI models on data work. They found real st
 b|Explain a chart|Chatbots sometimes give wrong explanations, and the answer can change.
 p|Ask who is missing|The data can’t tell you who was never counted.
 arg|Will AI do the whole job?|Maybe|It can do many of the steps.|Not the first step|Somebody has to know what the city or company needs.|Doing one step well isn’t the whole job.
-fit|Patterns|Drawing charts|Being a bit nosy
+fit|Patterns|Drawing charts|Asking lots of questions
 try|Lie with a chart|Track your sleep for a week. Draw one fair chart and one that misleads. What did you change?|See great charts|0
 axis|Same numbers, different chart. Drag where the chart starts.
 say|noah-kurinsky|how do I know that what the LLM gave me is doing the right thing?|physicist, on checking AI’s work
