@@ -194,7 +194,7 @@ split() {
 notice() {
   const dogs = 2 + rnd(2), um = ['red', 'yellow', 'blue'][rnd(3)], C = ['', ['3:00', '6:00', '9:00'][rnd(3)]];
   const things = mix([...['A dog under a table', 'A dog tied up outside', 'A dog on someone\u2019s lap'].slice(0, dogs), `The wall clock says ${C[1]}`, `A ${um} umbrella by the door`, 'A woman on a laptop', 'An older man, alone', 'A full cup of coffee, gone cold', 'A sign: cash only', 'A baby, asleep']);
-  html(`<ul class="jg-scene" style="list-style:none;font-size:16px;line-height:1.35">${things.map(t => `<li>${t}</li>`).join('')}</ul>${row(btn('I\u2019ve seen enough', 'f'))}`); say('');
+  html(`<ul class="jg-scene" style="list-style:none;font-size:16px;line-height:1.35;color:#0a1140">${things.map(t => `<li>${t}</li>`).join('')}</ul>${row(btn('I\u2019ve seen enough', 'f'))}`); say('');
   const Q = [['How many dogs?', ['1', '2', '3', '4'], '' + dogs], ['What time was it?', ['3:00', '6:00', '9:00'], C[1]], ['What color was the umbrella?', ['red', 'yellow', 'blue'], um]]; let k = 0, ok = 0;
   const ask = () => { html(`<p class="jg-card">${Q[k][0]}</p>${row(Q[k][1].map(o => btn(o)).join(''))}`); all('.jg-b').forEach(b => b.onclick = () => { const y = b.textContent === Q[k][2]; ok += y; const m = y ? 'Yes.' : `It was ${Q[k][2]}.`; k++; if (k < 3) { say(m); ask(); $('.jg-b').focus(); } else { html(`<p class="jg-card">${ok} of 3</p>`); say(`${m} Memory slips fast. That\u2019s why ethnographers write everything down.`); again(G.notice); } }); };
   $('.f').onclick = () => { ask(); $('.jg-b').focus(); };
