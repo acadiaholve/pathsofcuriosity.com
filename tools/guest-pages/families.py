@@ -11,7 +11,7 @@ FIRST = [((1, 6), "Likes gadgets, sports or health", "What your earbuds could on
 
 QUESTIONS = ["What part of that job sounded fun, and what part sounded hard?",
              "What did AI do in that job, and what still needed a person?",
-             "How did the guest end up there? What would you have done at that turn?"]
+             "How did the guest get there? What would you have done at that turn?"]
 
 def body(series, gs, guest_href):
     by = {(g["q"], g["ep"]): g for g in gs}

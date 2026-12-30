@@ -126,7 +126,7 @@ main { padding:.26in .6in .3in; flex:1; display:flex; flex-direction:column; } h
 """ + LOW
 form.FIELDS.update({"cd_date": ("Date", "Career Day date"), "cd_time": ("Time", "Career Day time"), "cd_place": ("Place", "Career Day place")})
 def poster(low):
-    meet = "".join(f'<p><b>{e(a)}</b> {e(b)}</p>' for a, b in [("A children\u2019s doctor", "who studied engineering first"), ("A civil rights lawyer", "who checks how AI treats people"), ("An astronomer", "who took time off to play music"), ("A computer scientist", "who found that people matter more")])
+    meet = "".join(f'<p><b>{e(a)}</b> {e(b)}</p>' for a, b in [("A children\u2019s doctor", "who studied engineering first"), ("A civil rights lawyer", "who checks how AI treats people"), ("An astronomer", "who played music before his PhD"), ("A computer scientist", "who found that people matter more")])
     f = "".join(f'<div class="f"><p class="lab">{form.FIELDS[k][0]}</p><div class="line" data-field="{k}"></div></div>' for k in ("cd_date", "cd_time", "cd_place"))
     body = f'''<div class="pg"><div class="band"><div class="id"><img src="../../../img/{"logo-print" if low else "logo"}.webp" alt="Paths of Curiosity logo"/><p>Paths of Curiosity in an AI World</p></div><h1>Career Day</h1><p class="sub gold">Meet people whose jobs AI is changing, on video. Then find one you might like.</p></div>
 <main><h2>Hear from</h2><div class="meet">{meet}</div><div class="two"><div class="when"><h2>Join us</h2>{f}</div><div class="scan">{qr("https://pathsofcuriosity.com/start-here.html?src=qr", "QR code to the student start page")}<p><b>Can\u2019t wait?</b><br/>Take a five-minute quiz at<br/>{SITE}<br/>/start-here</p></div></div>

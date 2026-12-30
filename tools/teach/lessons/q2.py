@@ -164,7 +164,7 @@ dict(slug="ramesh-srinivasan", title="Two feeds, one classroom", sub="A lesson o
  fits="Media literacy, civics, sociology, computer science, English",
  big="Two students open the same app and see different worlds. Who decided that, and does it matter?",
  can=["Explain what an algorithm is, using the idea of a recipe.", "Run a simple feed recipe by hand for two people and compare the results.", "Show how one small change to a recipe changes what everyone sees.", "Argue, with evidence, what a feed should be built to do."],
- warn="The full interview has strong views on current politics. These clips leave most of that out. Start and stop on time.", warn_read="Dr. Srinivasan shares his own opinions in these clips. You can disagree with him.",
+ warn="The full interview has strong views on current politics. These clips leave most of that out, so use the start and stop times.", warn_read="Dr. Srinivasan shares his own opinions in these clips. You can disagree with him.",
  clips=[("Say you and I were both at UCLA", "even though I'm sitting right next to you."), ("What we do know is that a lot of the social media algorithms", "a set of rules applied to a body of data."), ("I often think about policy in terms of three levers.", "we should be able to audit them.")],
  words=[("Demographically similar", "alike in things such as age and gender."), ("Optimized", "set up to get as much as possible of one thing."), ("Opt out", "to choose not to take part."), ("Audit", "to check carefully how something works.")],
  opener="\"What was the first thing in your feed today? Would the person next to you have seen it?\" Students who don't use social media can think of the first news they heard.",

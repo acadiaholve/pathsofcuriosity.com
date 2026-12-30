@@ -1,4 +1,4 @@
-"""The "Where did they end up?" game on games.html: real turns from paths.py, then a guess at the job today.
+"""The "Where did their path lead?" game on games.html: real turns from paths.py, then a guess at the job today.
 
 Only the answer and three wrong guesses are written here. A new guest is left out until they have a line.
 Wrong guesses should include the answer's own kind of work (another professor, another physicist),

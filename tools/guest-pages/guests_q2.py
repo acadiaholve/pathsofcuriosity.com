@@ -120,7 +120,7 @@ G = [
  "now": "National Director of Civil Rights and Technology, TechTonic Justice",
  "bio": [
   "Clarence Okoh is a civil rights attorney who works with communities facing injustice from AI and other new technologies. When we recorded, he was senior attorney for civil rights and technology at TechTonic Justice, a national organization focused on how AI affects low-income communities.",
-  "He co-founded the NOTICE Coalition (No Tech Criminalization in Education), was an inaugural Just Tech Fellow at the Social Science Research Council, and was a civil rights litigator and Equal Justice Works Fellow at the NAACP Legal Defense Fund. An Alabama native, he traces his life\u2019s work to his family\u2019s history of racial injustice in the Deep South.",
+  "He co-founded the NOTICE Coalition (No Tech Criminalization in Education), was an inaugural Just Tech Fellow at the Social Science Research Council, and was a civil rights litigator and Equal Justice Works Fellow at the NAACP Legal Defense Fund. An Alabama native, he traces his life\u2019s work to his family\u2019s experience of racial injustice in the Deep South.",
  ],
  "key_quote": "AI is not going to define the future. Our communities will.",
  "stops": [

@@ -1,4 +1,4 @@
-// "Teach the feed" and "Where did they end up?" on games.html. Words come from tools/guest-pages/games.py and path_game.py.
+// "Teach the feed" and "Where did their path lead?" on games.html. Words come from tools/guest-pages/games.py and path_game.py.
 // Nothing a visitor does here is sent, saved or counted.
 (() => {
 const id = i => document.getElementById(i), rnd = n => Math.floor(Math.random() * n);
@@ -44,7 +44,7 @@ const voice = box => { const p = document.createElement('p'); p.className = 'sr-
   start(); box.hidden = false;
 })();
 
-// ----- Where did they end up? Five guests a round, and everyone comes up before anyone comes back. -----
+// ----- Where did their path lead? Five guests a round, and everyone comes up before anyone comes back. -----
 (() => {
   const all = read('path-data'), box = id('path-game'), tell = voice(box), ROUND = 5;
   let pile = [], n = 0, first = 0, p, shown, done, opts, wrong;

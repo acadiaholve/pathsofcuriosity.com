@@ -32,7 +32,7 @@ TABLES = [
     job="Astronomer, Adler Planetarium in Chicago", note="",
     about="A detector that listens for black holes also picks up wind, cars and earthquakes. Volunteers help an AI sort out the noise.",
     ask="What are people still better at than AI in this project? Name another job where you would want both.",
-    path=["Loved dinosaurs as a kid", "Studied astronomy and physics, with a minor in music", "Took time off to play music and teach at a planetarium", "Went back for a PhD. Now an astronomer at that same planetarium"],
+    path=["Loved dinosaurs as a kid", "Studied astronomy and physics, with a minor in music", "Played music and taught at a planetarium", "Went back for a PhD. Now an astronomer at that same planetarium"],
     jobs=["project-manager", "software-developer", "information-security-analyst", "electrical-engineer", "computer-scientist", "astronomer"]),
  dict(n=5, name="Hands-on and creative work", slug=None, title="Which parts of a job can AI do?",
     about="You don\u2019t need a four-year degree for any of these. Pick one and look it up, or use this sign.",
