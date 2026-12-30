@@ -147,7 +147,7 @@ def major_body(m):
     t = next(x for x in tiles() if x["g"] == m["slug"]); d = short()[m["slug"]]; by = {x["g"]: x for x in tiles()}
     opts = "".join(f'<button type="button" data-o="{k}">{v}</button>' for k, v in OPT.items())
     qs = "".join(f'<div class="g"><h3 id="q{i}">{_t(q[0])}</h3><div class="o" role="group" aria-labelledby="q{i}">{opts}</div><p class="a" role="status"></p><noscript><p class="a"><b>{OPT[q[1]]}.</b> {_t(q[2])}</p></noscript></div>' for i, q in enumerate(d["q"]))
-    pays = "".join(f'<li><h3>{f"""<a href="../careers/{p[3]}.html">{_t(p[0])}</a>""" if len(p) > 3 else _t(p[0])}</h3><span class="m">{f"${p[1]:,}" if p[1] else "No yearly figure"}</span><p>{_t(p[2])}</p></li>' for p in d["pay"])
+    pays = "".join(f'<li><h3>{f"""<a href="../careers/{p[3]}.html">{_t(p[0])}</a>""" if len(p) > 3 else _t(p[0])}</h3><span class="m">{f"${p[1]:,}" if p[1] else "No yearly figure"}</span>{"".join(f"<p>{_t(x)}</p>" for x in p[2] if x)}</li>' for p in d["pay"])
     ep = "".join(f'<li><div class="sn"><span aria-hidden="true">\u25f7</span><span><b>{_t(h[2])}</b> {_t(h[1])}. Coming {h[4]}</span></div></li>' if h[4] else
                  f'<li><a href="../guests/{h[0]}.html"><span aria-hidden="true">\u25b6</span><span><b>{_t(h[2])}</b> {_t(h[1])}, {h[3]} minutes</span></a></li>' for h in d["hear"])
     say = f'<div><blockquote>\u201c{_t(d["say"][0])}\u201d</blockquote><p>{_t(d["say"][2])}, {_t(d["say"][3])}</p></div>' if "say" in d else ""
@@ -160,7 +160,7 @@ def major_body(m):
 <section class="cd toy" id="toy" aria-label="Quick game"><noscript><p>This small game needs JavaScript. Everything else on the page works without it.</p></noscript></section>
 <section class="cd arg" aria-labelledby="ar"><h2 id="ar">{_t(a[0])}</h2><div class="two">{"".join(f'<div class="bub"><h3>{_t(x[0])}</h3><p>{_t(x[1])}</p></div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p></section>
 <section class="cd try" aria-labelledby="ty"><h2 id="ty">{_t(d['tt'])}</h2><p>{_t(d['tp'])}{link}</p><h3 class="lv">You might love it if you like</h3><ul class="fit">{"".join(f"<li>{_t(x)}</li>" for x in d['fit'])}</ul></section>
-<section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul></section>
+<section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul><p class="avg">“Average” is all US jobs together, expected to grow 3% from 2025 to 2035. These are government estimates, not promises.</p></section>
 {heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul></section></div>
 <div class="w links"><a href="../majors.html">All 100 majors</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(d['src'], PAY_NOTE)}</div>
@@ -203,8 +203,8 @@ h3 { font: 700 14pt/1.2 "Playfair Display", Georgia, serif; margin-top: 13pt; } 
 .major, .doc { break-before: page; } .major:first-child, .doc:first-child { break-before: auto; } .part { font-size: 10pt; margin: 0; } .take { font-size: 13pt; padding-bottom: 8pt; border-bottom: 1.5pt solid #000; }
 .t { width: 100%; border-collapse: collapse; margin-top: 4pt; } .t th { text-align: left; font-weight: 500; padding: 3pt 8pt 3pt 0; } .t td { width: 15%; font-size: 11pt; white-space: nowrap; } .t tr { border-bottom: .75pt solid #000; } .box { display: inline-block; width: 10pt; height: 10pt; border: 1pt solid #000; border-radius: 50%; margin-right: 4pt; vertical-align: -1pt; } .sq { border-radius: 2pt; } .num { width: 20pt; border-radius: 2pt; height: 13pt; vertical-align: -3pt; margin-right: 6pt; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; margin-top: 5pt; } .two div, .try { border: 1pt solid #000; border-radius: 6pt; padding: 6pt 9pt 8pt; } .two b { display: block; } .end { font-weight: 600; }
-.try { border-width: 1.75pt; margin-top: 13pt; } .try h3 { margin: 0; } .opts { list-style: none; padding: 0; columns: 2; margin-top: 3pt; } .pay { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10pt; margin-top: 4pt; font-size: 10.5pt; line-height: 1.25; } .pay b, .pay strong { display: block; } .pay strong { font: 900 15pt/1.3 "Playfair Display", Georgia, serif; }
-.major { font-size: 11pt; line-height: 1.29; } .major h3 { font-size: 13pt; margin-top: 8pt; } .major p { margin-top: 3pt; } .major li { margin-top: 2pt; } .major .part { margin: 0; } .major .take { font-size: 12pt; padding-bottom: 6pt; } .major .try { margin-top: 10pt; } .major .try h3 { margin: 0; } .tight { font-size: 10.5pt; line-height: 1.24; } .tight h2 { font-size: 22pt; } .major.tight h3 { margin-top: 6pt; } .major.tight .try { margin-top: 7pt; } .major.tight .try h3 { margin: 0; }
+.try { border-width: 1.75pt; margin-top: 13pt; } .try h3 { margin: 0; } .opts { list-style: none; padding: 0; columns: 2; margin-top: 3pt; } .c { width: 100%; border-collapse: collapse; font-size: 10pt; line-height: 1.22; margin-top: 2pt; } .c th, .c td { text-align: left; vertical-align: top; padding: 2pt 8pt 2pt 0; border-bottom: .75pt solid #000; } .c tbody th { width: 27%; } .c td:nth-child(2) { width: 13%; } .c td:nth-child(3) { width: 31%; } .c td:last-child { padding-right: 0; }
+.major { font-size: 11pt; line-height: 1.29; } .major h3 { font-size: 13pt; margin-top: 8pt; } .major p { margin-top: 3pt; } .major li { margin-top: 2pt; } .major { position: relative; } .major .part { position: absolute; right: 0; top: 0; margin: 0; font-size: 9pt; } .major .t th { padding: 2pt 8pt 2pt 0; } .major .take { font-size: 12pt; padding-bottom: 6pt; } .major .try { margin-top: 10pt; } .major .try h3 { margin: 0; } .tight { font-size: 10.5pt; line-height: 1.2; } .tight h2 { font-size: 21pt; } .major.tight .take { padding-bottom: 4pt; } .major.tight .end { margin-top: 1pt; } .tight .c { line-height: 1.15; } .tight .ans { line-height: 1.2; margin-top: 6pt; } .tight .c th, .tight .c td { padding: 1pt 8pt 1pt 0; } .major.tight h3 { margin-top: 6pt; } .major.tight .try { margin-top: 7pt; } .major.tight .try h3 { margin: 0; }
 .ans { font-size: 10pt; line-height: 1.27; margin-top: 8pt; padding-top: 4pt; border-top: .75pt solid #000; } .src { font-size: 10pt; margin-top: 4pt; }
 .intro { font-size: 11pt; line-height: 1.3; } .intro h3 { margin-top: 10pt; } .intro li { margin-top: 2pt; } .toc h3 { margin-top: 8pt; } .toc p { margin-top: 1pt; font-size: 11pt; } .cols { columns: 2; } .sheet { font-size: 12pt; line-height: 1.33; } .sheet h3 { margin-top: 11pt; }
 .m-k { display: none; } .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }"""
@@ -214,7 +214,7 @@ def _doc(name, title, cls="doc"):
     return f'<section class="{cls}"><h2>{e(title)}</h2>{blocks(top, links=False) if top else ""}' + "".join(f"<h3>{_t(k)}</h3>{blocks(v, links=False)}" for k, v in s.items()) + "</section>"
 
 # These need slightly smaller type to stay on one page. render_majors.js says so if another one gets too long.
-LONG = {"biology", "psychology", "health-care-administration", "criminal-justice-and-criminology", "international-relations", "business-administration"}
+LONG = {"biology", "psychology", "health-care-administration", "criminal-justice-and-criminology", "international-relations", "business-administration", "health-information-and-informatics", "information-technology-and-information-systems", "ethnic-and-gender-studies", "astronomy-and-astrophysics", "anthropology", "biochemistry-and-molecular-biology", "animal-and-veterinary-science", "forestry-wildlife-and-natural-resources", "biomedical-engineering", "philosophy", "health-sciences", "sociology", "social-work", "human-resources", "public-policy-and-administration", "english-literature-and-writing"}
 
 def _major_print(m):
     d = short()[m["slug"]]; t = next(x for x in tiles() if x["g"] == m["slug"]); box = '<span class="box" aria-hidden="true"></span>'
@@ -226,14 +226,20 @@ def _major_print(m):
         ans += f' <b>The order:</b> {_t(", then ".join(x[0].lower() + x[1:] if not re.match(r"[A-Z]{2}|I ", x) else x for x in d["td"][2:]))}.'
     elif d["toy"] == "pick":
         game = f'<h3>{_t(d["td"][0])}</h3><ul class="opts">' + "".join(f'<li>{box}{_t(o[0])}</li>' for o in d["td"][1]) + "</ul>"; right = [o for o in d["td"][1] if o[1]]
-        ans += f' <b>{_t(d["td"][0])}</b> ' + " ".join(f'{_t(o[0])}{"" if o[0][-1] in ".?!" else "."} {_t(o[2])}' for o in right or d["td"][1])
+        ans += " <b>Quick question:</b> " + " ".join(f'{_t(o[0])}{"" if o[0][-1] in ".?!" else "."} {_t(o[2])}' for o in right or d["td"][1])
     a = d["arg"]; hear = "".join(f'<li><b>{_t(h[2])}</b> {_t(h[1])}{f", out {h[4]}, 2027" if h[4] else f", {h[3]} minutes"}</li>' for h in d["hear"])
-    return f"""<section class="major{" tight" if m["slug"] in LONG else ""}"><p class="part">{F[t['f']]}</p><h2>{e(t['full'])}</h2><p class="take">{_t(t['a'])} <b>{_t(t['b'])}</b></p>
+    return f"""<section class="major{" tight" if m["slug"] in LONG else ""}">{f'<p class="part">{F[t["f"]]}</p>' if len(t['full']) < 34 else ''}<h2>{e(t['full'])}</h2><p class="take">{_t(t['a'])} <b>{_t(t['b'])}</b></p>
 <h3>Who does it today? Take a guess.</h3><table class="t"><caption class="sr-only">Who does each task: AI, a person or both</caption><tbody>{rows}</tbody></table>
 {game}<h3>{_t(a[0])}</h3><div class="two">{"".join(f'<div><b>{_t(x[0])}</b>{_t(x[1])}</div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p>
 <div class="try"><h3>{_t(d['tt'])}</h3><p>{_t(d['tp'])}</p><p><b>You might love it if you like:</b> {_t("; ".join([d['fit'][0]] + [x[0].lower() + x[1:] if not re.match(r"[A-Z]{2}|I |English|Legos|Lego", x) else x for x in d['fit'][1:]]))}.</p></div>
-<h3>Where it can lead</h3><ul class="pay">{"".join(f'<li><b>{_t(p[0])}</b><strong>{f"${p[1]:,}" if p[1] else "No yearly figure"}</strong>{_t(p[2])}</li>' for p in d['pay'])}</ul>
-{f"<h3>Hear it on our show</h3><ul class='cols'>{hear}</ul>" if hear else ""}<div class="ans"><p><b>Answers.</b> {ans}</p><p class="src">Typical US pay for a year, May 2025. New graduates often start lower. <b>Sources and links:</b> pathsofcuriosity.com/{href(m)}</p></div></section>"""
+<h3>Where it can lead</h3><table class="c"><thead><tr><th scope="col">Job</th><th scope="col">Typical pay</th><th scope="col">Schooling</th><th scope="col">Jobs expected by 2035</th></tr></thead><tbody>{"".join(f'<tr><th scope="row">{_t(p[0])}</th><td><b>{f"${p[1]:,}" if p[1] else "No yearly figure"}</b></td><td>{_t(_paper(p[2][0]))}</td><td>{_t(_paper(p[2][1]))}{" " + _t(p[2][2]) if p[2][2] else ""}</td></tr>' for p in d['pay'])}</tbody></table>
+{f"<h3>Hear it on our show</h3><ul class='cols'>{hear}</ul>" if hear else ""}<div class="ans"><p><b>Answers.</b> {ans}</p><p class="src">Pay is for a year, and new graduates often start lower. A bachelor’s degree takes about 4 years, a master’s about 6 in all, a doctorate often 7 or more. Job numbers are government estimates for 2025 to 2035. The average for all jobs is 3% growth. <b>Sources and links:</b> pathsofcuriosity.com/{href(m)}</p></div></section>"""
+
+def _paper(x):
+    """The table's headings say "schooling" and "expected number of jobs", so the cells can be shorter. The years are in the note below."""
+    x = re.sub(r"^The number of jobs is expected to (.+?)(?: (?:by|through) 2035)?((?:, .+)?)\.$", lambda m: m[1][0].upper() + m[1][1:] + m[2].replace("much ", ""), x)
+    x = re.sub(r"^Usually needs (?:an? )?(.)", lambda m: m[1].upper(), re.sub(r" \((?:about|often) .+? (?:years|in all)\)", "", x))
+    return x.rstrip(".") if x.count(". ") == 0 else x
 
 def hash_order(x):
     import hashlib
