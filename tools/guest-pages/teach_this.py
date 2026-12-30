@@ -113,7 +113,7 @@ def body(series, gs, q_icon, guest_href):
   <dl class="know-list by-time">
     <dt>10 minutes</dt><dd>Play a <a href="clip-guide.html">short clip</a> and ask one question.</dd>
     <dt>20 minutes</dt><dd>Take a <a href="#guides">Spark quiz</a>, then read one Path Finder with a partner.</dd>
-    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, or <a href="#plan">play a full episode</a>.</dd>
+    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, try <a href="who-does-the-job.html">Who does the job?</a> with the majors guide, or <a href="#plan">play a full episode</a>.</dd>
     <dt>Two weeks or more</dt><dd>Assign episodes as homework, talk about them in class, and finish with the <a href="#guides">guide\u2019s</a> reflection.</dd>
   </dl>
   <p class="alt-plan"><strong>The lessons and kits are new.</strong> No class has tried them yet, so the timings are our best guess.</p>

@@ -6,6 +6,8 @@ then run tools/a11y/fix_pdf_tags.py on them.
 Guest quotes must match the transcript word for word: said() stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
+import majors
+from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 e = html.escape
@@ -119,14 +121,237 @@ def email_print():
 <h2>Then what?</h2>
 <p><strong>They answer:</strong> say thank you within a day. <strong>A week goes by:</strong> send one short reminder. <strong>Still nothing:</strong> it happens to everyone. Write to someone else.</p>'''
 
+def plan(steps):
+    return '<ol class="v-plan">' + "".join(f'<li><span class="m">{m} min</span><h3>{t}</h3><div>{d}</div></li>' for m, t, d in steps) + "</ol>"
+
+def pdf_link(f, text): return f'<p class="v-print"><a href="{PDF}{f}" data-track="{f[:-12].replace("_", " ")}|view">{text}</a></p>'
+
+# ---------- Teachers: a class built on the majors guide and the games ----------
+# Guesses for the whole class: (major, start of the task). The words, answers and sources are the majors guide's own.
+ROUNDS = [("music", "Flood a streaming"), ("nursing", "Spot a patient"), ("robotics-and-mechatronics", "Tidy a real"), ("elementary-education", "Plan next week"), ("theatre", "Save the show")]
+GROUPS = ["nursing", "computer-science", "robotics-and-mechatronics", "accounting", "elementary-education", "music"]
+ANSWER = {"a": "AI", "b": "Both", "p": "A person"}
+STD = __import__("runpy").run_path(str(ROOT / "tools/teach/lessons/standards.py"))["BANK"]
+major = {m["slug"]: m["name"] for m in majors.all_majors()}
+page_no = {m["slug"]: i + 4 for i, m in enumerate(majors.all_majors())}  # page in Majors_Guide_low-ink.pdf: nursing is page 4
+
+def rounds():
+    for m, start in ROUNDS:
+        yield (m,) + tuple(next(q for q in majors.short()[m]["q"] if q[0].startswith(start)))
+
+def teacher_page():
+    rs = "".join(f'<details class="v-round"><summary>{e(t, quote=False)}</summary><p class="a"><strong>{ANSWER[a]}</strong>{e(w, quote=False)}</p><p class="w">Source on the <a href="majors/{m}.html">{e(major[m])}</a> page</p></details>' for m, t, a, w in rounds())
+    gs = "".join(f'<li><a href="majors/{g}.html">{e(major[g])}</a></li>' for g in GROUPS)
+    return f"""<main id="main" class="v">
+{hero("For teachers", "One class: who does the job?", "Students guess what AI does at work, then argue about it. 45 minutes, for grades 9 to 12.", [("plan", "The plan"), ("guess", "Guess together"), ("print", "Handouts")])}
+<section class="v-band sun" aria-labelledby="plan"><div class="wrap">
+  <h2 id="plan">The plan</h2>
+  <p>You need one screen, and a phone or a printed page for each group.</p>
+  {plan([(5, "Warm up", "<p>Think of a job you know well. Write down one part you\u2019d let AI do, and one part you\u2019d keep for a person.</p>"),
+         (10, "Guess together", '<p>Show the <a href="#guess">five tasks below</a>. Students point to a corner: AI, a person or both. Ask one student why, then show the answer.</p>'),
+         (15, "Dig in, in groups", f'<p>Each group takes one major. They guess who does each job, play the game, and read \u201cTwo sides.\u201d</p><ul class="mj-chips" style="margin-top:10px">{gs}</ul><p>Or let them pick from <a href="majors.html">all 100</a>.</p>'),
+         (10, "Make a case", "<p>One minute each. What surprised your group? Which of the two sides do you take, and what\u2019s your evidence?</p>"),
+         (5, "Look back", "<p>Read your warm-up again. What would you change now, and why?</p>")])}
+</div></section>
+<section class="v-band leaf" aria-labelledby="guess"><div class="wrap">
+  <h2 id="guess">Guess together</h2>
+  <p>Who does this today: AI, a person or both?</p>
+  <div class="v-rounds" id="v-rounds">{rs}<div class="v-step" id="v-step" hidden><p id="v-at" role="status"></p><button type="button" id="v-next">Next one</button></div></div>
+</div></section>
+<section class="v-band" aria-labelledby="print"><div class="wrap">
+  <h2 id="print">Handouts</h2>
+  <ul class="v-cols">
+    <li><h3><a href="{PDF}Who_Does_the_Job_low-ink.pdf" data-track="Who Does the Job|view">Plan and student sheet (PDF)</a></h3><p>Two pages, black on white. The answers are on yours.</p></li>
+    <li><h3><a href="teach/majors/Majors_Guide_low-ink.pdf" data-track="Majors Guide|view">All 100 majors (PDF)</a></h3><p>No phones? Print one page per group. The answers are at the bottom, so fold them under.</p></li>
+  </ul>
+</div></section>
+<section aria-labelledby="change"><div class="wrap">
+  <h2 id="change">Make it fit</h2>
+  <dl class="know-list">
+    <dt>20 minutes</dt><dd>Warm up, guess together, look back.</dd>
+    <dt>Homework</dt><dd>The <a href="majors/challenge.html">three-major challenge</a>: pick three, vote and print a card.</dd>
+    <dt>Early finishers</dt><dd><a href="games.html">Try a small part of 51 jobs</a>.</dd>
+    <dt>\u201cWill AI take my job?\u201d</dt><dd>\u201cNobody knows yet\u201d is an honest answer. Here is <a href="majors/for-counselors.html">what two studies found</a>.</dd>
+    <dt>Standards</dt><dd>Common Core ELA {STD["sl1"][1]} (discussion) and {STD["sl4"][1]} (presenting evidence). We matched these ourselves.</dd>
+  </dl>
+  <p class="alt-plan"><strong>This class is new.</strong> Nobody has taught it yet, so the timing is our best guess. <a href="feedback.html">Tell us how it went</a>.</p>
+</div></section>
+</main>"""
+
+def teacher_print():
+    key = "".join(f"<tr><td>{i}. {e(t, quote=False)}</td><td><strong>{ANSWER[a]}.</strong> {e(w, quote=False)}</td></tr>" for i, (m, t, a, w) in enumerate(rounds(), 1))
+    blank = '<span class="ln full"></span>'
+    return f"""<h1>Who does the job?</h1><p class="sub">One 45-minute class about AI and work. Teacher\u2019s page.</p>
+<table><thead><tr><th style="width:.8in">Time</th><th>What to do</th></tr></thead><tbody>
+<tr><td>5 min</td><td><strong>Warm up.</strong> Students think of a job they know well and do part 1 of the sheet.</td></tr>
+<tr><td>10 min</td><td><strong>Guess together.</strong> Read out the five tasks below. Students point to a corner: AI, a person or both. Ask one student why, then share the answer.</td></tr>
+<tr><td>15 min</td><td><strong>Dig in.</strong> Each group takes one major at pathsofcuriosity.com/majors and does part 2.</td></tr>
+<tr><td>10 min</td><td><strong>Make a case.</strong> One minute per group: what surprised you, and which side do you take?</td></tr>
+<tr><td>5 min</td><td><strong>Look back.</strong> Students do part 3.</td></tr></tbody></table>
+<h2>Guess together: tasks and answers</h2>
+<table><thead><tr><th style="width:2.4in">Task</th><th>Who does it today</th></tr></thead><tbody>{key}</tbody></table>
+<h2>No phones?</h2>
+<p>Print one page per group from the 100-majors PDF on the same website. The answers are at the bottom of each page, so fold them under. Try {", ".join(f"{major[g].lower()} (page {page_no[g]})" for g in GROUPS[:-1])} and {major[GROUPS[-1]].lower()} (page {page_no[GROUPS[-1]]}).</p>
+<h2>If someone asks, \u201cWill AI take my job?\u201d</h2>
+<p>\u201cNobody knows yet\u201d is an honest answer. Ask which part of the job they\u2019d want to do themselves.</p>
+<section class="new"><h1>Who does the job?</h1><p class="sub">Name: <span class="ln"></span></p>
+<h2>1. Before</h2><p>A job I know well: <span class="ln"></span></p><p>One part I\u2019d let AI do:</p>{blank}<p>One part I\u2019d keep for a person:</p>{blank}
+<h2>2. With your group</h2><p>Our major: <span class="ln"></span></p>
+<table class="tall"><thead><tr><th>Task on the page</th><th style="width:1.5in">Our guess</th><th style="width:1.5in">The answer</th></tr></thead><tbody>{"<tr><td>&nbsp;</td><td></td><td></td></tr>" * 3}</tbody></table>
+<p>What surprised us:</p>{blank}<p>The side we take in \u201cTwo sides,\u201d and our evidence:</p>{blank}{blank}
+<h2>3. After</h2><p>Look at part 1 again. What would you change now, and why?</p>{blank}{blank}</section>"""
+
+# ---------- College advisors: a workshop for undecided students ----------
+STAY = [("maura-grossman", "Maura Grossman", (1, 2, 3, 5)), ("jathan-sadowski", "Jathan Sadowski", (0, 1, 3)), ("michael-zevin", "Michael Zevin", (1, 2, 5))]
+TELL = [("\u201cWhich major is safe?\u201d", "Nobody knows. Which work would you still like if the tools changed?"),
+        ("\u201cEveryone else has decided.\u201d", 'Plenty will change. <a href="https://nces.ed.gov/pubs2018/2018434.pdf">About a third of bachelor\u2019s students switch majors</a> within three years.'),
+        ("\u201cMy family wants me to pick this one.\u201d", "What do they hope it gives you? Let\u2019s find every major that could.")]
+ADV_STEPS = [(5, "Guess", "Play two rounds of", "Read each turn out loud and let the room shout out a job."),
+             (5, "Cross one out", "", "Write three majors you\u2019ve thought about. Cross out one, and say why. That\u2019s progress."),
+             (10, "Compare the other two", "", "In pairs, ask: What would you study most days? Which jobs surprised you? What would you miss?"),
+             (10, "Plan one small test", "", "Pick something you can do in two weeks. Decide now what a yes and a no would look like.")]
+TESTS = ["Sit in on one class", "Do the free activity on the major\u2019s page", "Ask a student in that major what their week is like", "Email someone who does the job"]
+
+def advisor_page():
+    clean = lambda s: s.replace("**", "")
+    cols = "".join(f'<li><h3><a href="guests/{s}.html">{n}</a></h3><ol class="v-turns">' + "".join(f'<li>{e(clean(P[s]["stops"][i][2]), quote=False)}</li>' for i in at) + "</ol></li>" for s, n, at in STAY)
+    st = [(5, "Guess", f'<p>Play two rounds of <a href="games.html#paths">Where did they end up?</a> on one screen. {ADV_STEPS[0][3]}</p>'),
+          (5, ADV_STEPS[1][1], f"<p>{ADV_STEPS[1][3]}</p>"),
+          (10, ADV_STEPS[2][1], f'<p>Put them <a href="majors/compare.html">side by side</a>. {ADV_STEPS[2][3]}</p>'),
+          (10, ADV_STEPS[3][1], f"<p>{ADV_STEPS[3][3]}</p>")]
+    tests = "".join(f"<li>{t}</li>" for t in [TESTS[0], TESTS[1], TESTS[2], '<a href="email-someone.html">Email someone who does the job</a>'])
+    return f"""<main id="main" class="v">
+{hero("For college advisors", "Undecided? Cross one out", "A 30-minute workshop for a group of undecided students. Each one leaves with one small test to run.", [("plan", "The plan"), ("say", "What to say"), ("turns", "Three paths with a turn")])}
+<section class="v-band lilac" aria-labelledby="plan"><div class="wrap">
+  <h2 id="plan">The plan</h2>
+  <p>Works in a first-year seminar, a residence hall or online. You need one screen, and a phone or laptop for each pair.</p>
+  {plan(st)}
+  <h3 style="margin-top:20px">Small tests to choose from</h3>
+  <ul class="v-list" style="margin-top:6px">{tests}</ul>
+  {pdf_link("Undecided_Workshop_low-ink.pdf", "Print the plan and student sheet (PDF)")}
+</div></section>
+<section aria-labelledby="say"><div class="wrap">
+  <h2 id="say">When they say\u2026</h2>
+  <dl class="know-list wide">{"".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in TELL)}</dl>
+</div></section>
+<section class="v-band sun" aria-labelledby="turns"><div class="wrap">
+  <h2 id="turns">Three paths with a turn</h2>
+  <ul class="v-cols">{cols}</ul>
+  <p>A few turns from each path. Their pages have the rest.</p>
+</div></section>
+<section class="v-band mint" aria-labelledby="after"><div class="wrap">
+  <h2 id="after">Two weeks later</h2>
+  <p>Send them this:</p>
+  <blockquote style="margin-top:12px"><p>What did you try? What did it rule out? Come by if you\u2019d like to pick the next one.</p></blockquote>
+  <p class="v-print" style="padding-left:0">One student at a time? Use the <a href="majors/for-counselors.html">15-minute conversation</a>.</p>
+</div></section>
+<section aria-labelledby="note"><div class="wrap">
+  <h2 id="note">Good to know</h2>
+  <p>Use your own catalog for requirements and deadlines. Pay and job figures here are for the whole US. This workshop is new, and nobody has run it yet. <a href="feedback.html">Tell us how it went</a>.</p>
+</div></section>
+</main>"""
+
+def advisor_print():
+    ln = '<span class="ln full"></span>'
+    strip = lambda s: re.sub(r"<[^>]+>", "", s)
+    return f"""<h1>Undecided? Cross one out</h1><p class="sub">A 30-minute workshop for undecided students. Advisor\u2019s page.</p>
+<table><thead><tr><th style="width:.8in">Time</th><th>What to do</th></tr></thead><tbody>
+<tr><td>5 min</td><td><strong>Guess.</strong> Play two rounds of \u201cWhere did they end up?\u201d at pathsofcuriosity.com/games. {ADV_STEPS[0][3]}</td></tr>
+<tr><td>5 min</td><td><strong>Cross one out.</strong> {ADV_STEPS[1][3]}</td></tr>
+<tr><td>10 min</td><td><strong>Compare the other two</strong> at pathsofcuriosity.com/majors/compare. {ADV_STEPS[2][3]}</td></tr>
+<tr><td>10 min</td><td><strong>Plan one small test.</strong> {ADV_STEPS[3][3]}</td></tr></tbody></table>
+<h2>When they say\u2026</h2>
+<table><thead><tr><th style="width:2.6in">They say</th><th>You could say</th></tr></thead><tbody>{"".join(f"<tr><td>{a}</td><td>{strip(b)}</td></tr>" for a, b in TELL)}</tbody></table>
+<p class="sub" style="font-size:9pt">Switching majors: US National Center for Education Statistics, NCES 2018-434.</p>
+<h2>Two weeks later, send them this</h2>
+<p>\u201cWhat did you try? What did it rule out? Come by if you\u2019d like to pick the next one.\u201d</p>
+<h2>Good to know</h2>
+<p>Use your own catalog for requirements and deadlines. This workshop is new, and nobody has run it yet.</p>
+<section class="new"><h1>Cross one out</h1><p class="sub">Name: <span class="ln"></span></p>
+<h2>1. Three majors I\u2019ve thought about</h2><p>Cross out one.</p>{ln}{ln}{ln}<p>Why I crossed it out:</p>{ln}
+<h2>2. The two that are left</h2>
+<table class="tall"><thead><tr><th style="width:2.2in">Question</th><th>First major</th><th>Second major</th></tr></thead><tbody>{"".join(f"<tr><td>{q}</td><td></td><td></td></tr>" for q in ("What would I study most days?", "Which jobs surprised me?", "What would I miss if I didn\u2019t pick it?"))}</tbody></table>
+<h2>3. My small test</h2>
+<ul class="boxes">{"".join(f"<li>{t}</li>" for t in TESTS)}<li>Something else: <span class="ln"></span></li></ul>
+<p>I\u2019ll do it by: <span class="ln"></span></p><p>It\u2019s a yes if:</p>{ln}<p>It\u2019s a no if:</p>{ln}</section>"""
+
+# ---------- Parents: questions for home ----------
+ASKS = [("In the car", ["If you could watch any job for a day, which one?", "What did you see AI do this week? Was it any good?", "What do your friends come to you for help with?"]),
+        ("At dinner", ["What should AI never be allowed to do?", "When did you last lose track of time?", "What\u2019s something you\u2019d like to be good at, even if nobody paid you?"]),
+        ("After an episode", ["Would you want that person\u2019s Tuesday?", "What would you have asked them?", "What did they have to learn the hard way?"]),
+        ("When they\u2019re worried", ["Which part worries you most?", "Who do we know who does that job?", "What\u2019s one thing we could find out this week?"])]
+INSTEAD = [("What do you want to be?", "What do you want to try next?", ""),
+           ("AI will take that job.", "Which parts would still need you?", ""),
+           ("Is there any money in that?", "Let\u2019s look up what it pays.", '<a href="careers.html">Career library</a>'),
+           ("You\u2019ll grow out of it.", "Show me what you like about it.", "")]
+TURN = ["What did you want to be at my age?", "What was the worst job you ever had?", "What has AI changed in your day, if anything?", "What would you do differently?"]
+
+def parent_page():
+    asks = "".join(f'<div><h3>{h}</h3><ul>{"".join(f"<li>{e(q)}</li>" for q in qs)}</ul></div>' for h, qs in ASKS)
+    sw = "".join(f'<li><span class="no"><span class="k">Instead of</span><span>{e(a)}</span></span><span class="yes"><span class="k">Try</span><span>{e(b)}</span>{f"""<span class="k">{c}</span>""" if c else ""}</span></li>' for a, b, c in INSTEAD)
+    return f"""<main id="main" class="v">
+{hero("For parents and families", "Questions to ask at home", "Skip \u201cWhat do you want to do with your life?\u201d Start small.")}
+<section class="v-band rose" aria-labelledby="one"><div class="wrap">
+  <h2 id="one">Ask one tonight</h2>
+  <div class="v-deal" id="v-deal" hidden><div aria-live="polite"><span id="v-when"></span><p id="v-card"></p></div><button type="button" id="v-more">Another question</button></div>
+  <noscript><p>Pick any question below.</p></noscript>
+  {pdf_link("Questions_at_Home_low-ink.pdf", "Print all 12 as cards (PDF)")}
+</div></section>
+<section aria-labelledby="all"><div class="wrap">
+  <h2 id="all">All 12</h2>
+  <div class="v-asks">{asks}</div>
+</div></section>
+<section class="v-band sun" aria-labelledby="swap"><div class="wrap">
+  <h2 id="swap">Say it another way</h2>
+  <ul class="v-swap">{sw}</ul>
+</div></section>
+<section class="v-band leaf" aria-labelledby="turn"><div class="wrap">
+  <h2 id="turn">Now let them interview you</h2>
+  <p>Any work counts, paid or not.</p>
+  <ol class="v-list">{"".join(f"<li>{e(q)}</li>" for q in TURN)}</ol>
+</div></section>
+<section class="v-band" aria-labelledby="more"><div class="wrap">
+  <h2 id="more">Next step together</h2>
+  <ul class="v-cols">
+    <li><h3><a href="families.html">Listen to an episode</a></h3><p>Pick one that fits your student.</p></li>
+    <li><h3><a href="games.html">Play a game</a></h3><p>Try a small part of 51 jobs.</p></li>
+    <li><h3><a href="email-someone.html">Email someone</a></h3><p>Read it with them before they send it.</p></li>
+  </ul>
+</div></section>
+</main>"""
+
+def parent_print():
+    cells = [(h, q) for h, qs in ASKS for q in qs]
+    return f"""<h1>Questions to ask at home</h1><p class="sub">Cut these out and keep them in the car or by the table.</p>
+<ul class="cut">{"".join(f"<li><span>{h}</span><strong>{e(q)}</strong></li>" for h, q in cells)}</ul>
+<h2>Now let them interview you</h2><ol>{"".join(f"<li>{e(q)}</li>" for q in TURN)}</ol>"""
+
 PAGES = {
  "email-someone.html": dict(name="Email someone", title="How to email someone whose job you like \u00b7 Paths of Curiosity",
     desc="Write a short email to someone whose job you like: fill in five blanks, ask one good question, stay safe, and know what to do if nobody answers.",
     body=email_page, js=("email-helper",), nav="start",
     card=("email-someone", "For students", "Email Someone Whose Job You Like", "Fill in five blanks and ask one good question", "mail"),
     search=("Email someone whose job you like", "Fill in five blanks and copy your email.", "write letter contact professional mentor network informational interview reach out shadow volunteer")),
+ "who-does-the-job.html": dict(name="Who does the job", title="AI and jobs: a 45-minute class plan \u00b7 Paths of Curiosity",
+    desc="A free, ready-to-teach class: students guess what AI does at work, dig into one college major in groups, and argue a side. Plan, answers and student sheet.",
+    body=teacher_page, js=("visitors",), nav="teach",
+    card=("who-does-the-job", "For teachers", "One Class: Who Does the Job?", "Students guess what AI does at work, then argue about it", "board"),
+    search=("One class: who does the job?", "A 45-minute class about AI and work.", "teacher lesson plan majors debate activity sub plan advisory")),
+ "undecided.html": dict(name="Undecided workshop", title="A workshop for undecided college students \u00b7 Paths of Curiosity",
+    desc="A free 30-minute workshop for college advisors: undecided students cross out a major, compare two and leave with one small test to run.",
+    body=advisor_page, js=(), nav="",
+    card=("undecided", "For college advisors", "Undecided? Cross One Out", "A 30-minute workshop for undecided students", "compass"),
+    search=("Workshop for undecided students", "30 minutes, for college advisors.", "academic advisor adviser undeclared major choose first-year seminar switch change")),
+ "talk-at-home.html": dict(name="Questions at home", title="12 questions to ask your teen about work and AI \u00b7 Paths of Curiosity",
+    desc="Twelve small questions for the car or the dinner table, better ways to say the usual ones, and four your teen can ask you. Prints as cards.",
+    body=parent_page, js=("visitors",), nav="",
+    card=("talk-at-home", "For families", "Questions to Ask at Home", "Twelve small ones, for the car or the dinner table", "home"),
+    search=("Questions to ask at home", "Twelve, for the car or the dinner table.", "parent family mom dad conversation dinner talk teen worried")),
 }
-PRINTS = {"Email_Someone_low-ink.pdf": ("Email someone whose job you like", "email-someone.html", email_print)}
+PRINTS = {"Email_Someone_low-ink.pdf": ("Email someone whose job you like", "email-someone.html", email_print),
+ "Who_Does_the_Job_low-ink.pdf": ("Who does the job? A 45-minute class", "who-does-the-job.html", teacher_print),
+ "Undecided_Workshop_low-ink.pdf": ("Undecided? Cross one out: a 30-minute workshop", "undecided.html", advisor_print),
+ "Questions_at_Home_low-ink.pdf": ("Questions to ask at home", "talk-at-home.html", parent_print)}
 
 PRINT_CSS = """@page{size:letter;margin:.6in .75in .55in}*{box-sizing:border-box;margin:0;padding:0}
 body{font:12pt/1.38 'DM Sans',Arial,sans-serif;color:#000}
@@ -136,7 +361,8 @@ h1{font:900 23pt/1.1 'Playfair Display',Georgia,serif}h2{font:700 14.5pt/1.2 'Pl
 .ln{display:inline-block;width:3.6in;border-bottom:1pt solid #000;height:14pt;vertical-align:baseline}.ln.full{width:100%}
 table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:2.5pt 8pt 2.5pt 0;border-bottom:.75pt solid #777}
 .foot{display:flex;gap:10pt;align-items:center;margin-top:7pt;padding-top:5pt;border-top:1pt solid #000;font-size:9pt;break-inside:avoid}.foot svg{width:.62in;height:.62in;flex:none}
-.new{break-before:page}"""
+.new{break-before:page}.ln.full{height:20pt}.tall td{height:36pt}.boxes{list-style:none;padding:0}.boxes li::before{content:"";display:inline-block;width:10pt;height:10pt;border:1.2pt solid #000;margin-right:7pt}
+.cut{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr 1fr;border:1pt dashed #000;border-width:1pt 0 0 1pt;margin-top:6pt}.cut li{margin:0;height:1.45in;padding:9pt 11pt;border:1pt dashed #000;border-width:0 1pt 1pt 0;display:flex;flex-direction:column;gap:5pt}.cut span{font-size:10pt}.cut strong{font:700 14pt/1.25 "Playfair Display",Georgia,serif}"""
 
 def make_prints(repo):
     import qrcode, qrcode.image.svg

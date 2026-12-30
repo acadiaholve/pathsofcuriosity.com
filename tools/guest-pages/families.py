@@ -35,6 +35,7 @@ def body(series, gs, guest_href):
 <section class="band alt" aria-labelledby="talk"><div class="wrap">
   <h2 id="talk">Three questions for the car or the dinner table</h2>
   <ol class="talk">{ask}</ol>
+  <p class="alt-plan"><strong>Want more?</strong> Here are <a href="talk-at-home.html">12 questions to ask at home</a>, and they print as cards.</p>
   <p class="alt-plan"><strong>Want to go further?</strong> Look up a job in the <a href="careers.html">career library</a>. It has official pay figures and <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>.</p>
 </div></section>
 <section aria-labelledby="know"><div class="wrap">

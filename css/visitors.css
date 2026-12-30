@@ -36,3 +36,33 @@ main.v > section.v-band { border-bottom: 0; }
 .v-list { margin: 14px 0 0 20px; display: grid; gap: 8px; max-width: 62ch; font-size: 17px; } .v-list li::marker { color: var(--gold); font-weight: 700; } .v-band .v-list li::marker { color: #0a1140; }
 .v-print { font-size: 16px; margin-top: 18px; }
 @media print { .v-band { background: none; padding: 10pt 0; } .v-letter { box-shadow: none; border: 1pt solid #000; } .v-mail form, .v-copy { display: none; } }
+/* Plans with minutes: who-does-the-job.html and undecided.html */
+.v-plan { list-style: none; margin-top: 16px; max-width: 900px; }
+.v-plan > li { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 2px 20px; padding: 16px 0; border-top: 1.5px solid rgba(10,17,64,.35); }
+.v-plan .m { font: 700 19px/1.4 'Playfair Display', Georgia, serif; grid-row: span 2; }
+.v-plan h3 { font-size: 19px; } .v-plan p + p { margin-top: 6px; }
+@media (max-width: 520px) { .v-plan > li { grid-template-columns: 1fr; } .v-plan .m { grid-row: auto; } }
+.v-need { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+/* Guess together: big enough to read from the back of the room. Plain fold-outs without JavaScript */
+.v-rounds { margin-top: 18px; background: #050a2b; border-radius: 18px; padding: 28px 30px; max-width: 900px; }
+.v-round { border-bottom: 1px solid #33418c; padding: 10px 0; }
+.v-round summary { cursor: pointer; font: 700 24px/1.3 'Playfair Display', Georgia, serif; color: #fff; padding: 6px 0; }
+.v-round p.a { color: #fff; font-size: 18px; } .v-round p.a strong { display: block; font: 900 32px/1.2 'Playfair Display', Georgia, serif; color: #cbf2b6; }
+.v-round p.w { font-size: 15px; margin-top: 8px; } .v-band .v-round p.w, .v-band .v-round p.w a { color: #d5ddf5; }
+.v-band .v-rounds p.a { color: #fff; }
+.v-rounds.live .v-round { border: 0; min-height: 250px; padding: 0; } .v-rounds.live .v-round summary { list-style: none; font-size: clamp(28px, 4.6vw, 44px); line-height: 1.15; }
+.v-rounds.live .v-round summary::-webkit-details-marker { display: none; }
+.v-rounds.live .v-round summary::after { content: "Show the answer"; display: table; font: 600 16px/1.2 'DM Sans', Arial, sans-serif; margin-top: 18px; padding: 13px 22px; border-radius: 999px; background: #cbf2b6; color: #0a1140; }
+.v-rounds.live .v-round[open] summary::after { content: "Hide the answer"; background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px #fff; }
+.v-rounds.live p.a { margin-top: 18px; }
+.v-band .v-round summary:focus-visible, .v-band .v-step button:focus-visible, .v-round a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.v-step { display: flex; align-items: center; justify-content: space-between; gap: 14px; border-top: 1px solid #33418c; padding-top: 16px; margin-top: 16px; } .v-band .v-step p { color: #d5ddf5; font-size: 16px; }
+.v-step button { font: 600 16px/1.2 'DM Sans', Arial, sans-serif; min-height: 44px; padding: 10px 20px; border-radius: 999px; border: 1.5px solid #fff; background: transparent; color: #fff; cursor: pointer; } .v-step button:hover { background: #22307c; }
+/* Turns in a life */
+.v-turns { list-style: none; margin-top: 10px; } .v-turns li { position: relative; padding: 0 0 12px 26px; } .v-turns li::before { content: ""; position: absolute; left: 1px; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: #0a1140; }
+.v-turns li:not(:last-child)::after { content: ""; position: absolute; left: 7px; top: 22px; bottom: -3px; border-left: 2px dotted #0a1140; } .v-turns li:last-child { font-weight: 700; }
+/* Question cards at home */
+.v-deal { background: #0a1140; border-radius: 20px; padding: 30px 32px; margin-top: 18px; max-width: 760px; min-height: 230px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; }
+.v-band .v-deal p { color: #fff; font: 700 clamp(26px, 4.4vw, 38px)/1.2 'Playfair Display', Georgia, serif; } .v-deal span { display: block; color: #fff4ae; font-weight: 600; margin-bottom: 8px; } .v-deal button { align-self: flex-start; font: 600 16px/1.2 'DM Sans', Arial, sans-serif; min-height: 46px; padding: 10px 24px; border: 0; border-radius: 999px; background: #fff4ae; color: #0a1140; cursor: pointer; } .v-deal button:hover { background: #fff; } .v-band .v-deal button:focus-visible { outline-color: #fff; }
+.v-asks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 24px 56px; margin-top: 18px; } .v-asks h3 { font-size: 19px; } .v-asks ul { list-style: none; margin-top: 4px; } .v-asks li { font-size: 17px; line-height: 1.45; padding: 11px 0; border-top: 1px solid var(--line); color: var(--white); }
+@media print { .v-rounds, .v-deal { background: none; border: 1pt solid #000; } .v-round summary, .v-round p.a, .v-round p.a strong, .v-band .v-deal p, .v-asks li { color: #000 !important; } .v-step, .v-deal button { display: none; } }
