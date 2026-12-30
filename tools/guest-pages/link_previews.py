@@ -10,7 +10,7 @@ Cards use words and line icons only: no guest photos.
 import hashlib, html, json, pathlib, re, sys, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, guests
-import transcripts, careers
+import transcripts, careers, majors, visitor_pages
 from quarter_icons import ICONS, SITE_ICONS
 
 SITE = "https://pathsofcuriosity.com"
@@ -53,11 +53,20 @@ def cards():
     add("year-1.html", "year-1", f"Year 1 \u00b7 {YEAR}", f"The {YEAR} Season", "Four series and 24 guests on how AI is changing their work", MIC)
     add("episodes.html", "episodes", "Listen", "All Episodes", "Every conversation, by year and topic", MIC)
     add("about.html", "about", "The hosts", "Meet Acadia and Alora", "The two sisters behind the podcast", MIC)
+    add("be-a-guest.html", "be-a-guest", "For guests", "Be a Guest", "What we talk about and what happens to your interview", MIC)
+    add("how-we-make-it.html", "how-we-make-it", "Behind the show", "How We Make It", "Who does what, how we check it, and where AI helps", MIC)
     add("feedback.html", "feedback", "For educators", "Used it with students?", "Tell us how it went", SITE_ICONS["mail"])
     add("press.html", "press", "Press kit", "Press", "Fact sheet, story ideas, guest list and photos", SITE_ICONS["mail"])
     add("careers.html", "careers", "For students", "Career Library", "What the work is like, what it pays and how people get in", SITE_ICONS["compass"])
+    add("career-quiz.html", "career-quiz", "For students", "Career Quiz", "Find an episode to start with and jobs to look up", SITE_ICONS["spark"])
+    add("games.html", "games", "For students", "Play a Game", "Try a small part of 51 jobs", SITE_ICONS["spark"])
+    for rel, v in visitor_pages.PAGES.items():
+        img, *words, icon = v["card"]; add(rel, img, *words, SITE_ICONS[icon])
     # Each job page shares the library's picture
     for j in careers.CAREERS: c[careers.href(j)] = dict(c["careers.html"], desc=None)
+    add("majors.html", "majors", "For students", "100 College Majors", "How AI is changing each one, and one free thing to try", SITE_ICONS["compass"])
+    # Every page of the majors guide shares its picture
+    for rel in [majors.COUNSELORS, majors.METHOD, majors.COMPARE, majors.CHALLENGE] + [majors.href(m) for m in majors.all_majors()]: c[rel] = dict(c["majors.html"], desc=None)
     add("topic-finder.html", "topic-finder", "Search our interviews", "Topic Finder", "Ask a question about AI and see what each guest said", SITE_ICONS["compass"])
     # The question pages share the topic finder's picture
     for q in json.loads((pathlib.Path(__file__).resolve().parent / "topic_questions.json").read_text(encoding="utf-8")):
@@ -65,7 +74,9 @@ def cards():
     # Transcripts share the guest's picture, and their list shares the home picture
     for g in guests():
         if transcripts.has(g): c[transcripts.href(g)] = dict(c[f"guests/{g['slug']}.html"], desc=None)
+    for r in transcripts.recaps([dict(q=q, ep=7) for q in SERIES], SERIES): c[transcripts.href(r)] = dict(c[f"series/{YEAR}-q{r['q']}.html"], desc=None)
     c["transcripts.html"] = c["index.html"]
+    c["start-here.html"] = c["index.html"]
     # Policy pages share the home picture
     for p in ("privacy.html", "accessibility.html"): c[p] = c["index.html"]
     maps = {1: "Q1 Resources/Career_Landscape_Map_-_AI_in_Healthcare (1).html"}
@@ -108,7 +119,7 @@ def sheet(repo):
 def tags(rel, title, desc, card, ver):
     e = html.escape
     url = f"{SITE}/" + ("" if rel == "index.html" else urllib.parse.quote(rel))
-    short = title.replace(f" \u00b7 {SITE_NAME}", "").replace(f" | {SITE_NAME}", "")
+    short = title.replace(f" \u00b7 {SITE_NAME}", "").replace(f" | {SITE_NAME}", "").removesuffix(" \u00b7 Paths of Curiosity")
     meta = [("og:type", "website"), ("og:site_name", SITE_NAME), ("og:title", short), ("og:description", card["desc"] or desc), ("og:url", url),
             ("og:image", f"{SITE}/{card['img']}?v={ver(card['img'])}"), ("og:image:width", "1200"), ("og:image:height", "630"), ("og:image:alt", card["alt"])]
     return "\n".join([START, f'<link rel="canonical" href="{e(url)}"/>'] + [f'<meta property="{k}" content="{e(v)}"/>' for k, v in meta]

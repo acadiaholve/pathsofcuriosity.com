@@ -92,7 +92,7 @@ def save(L, doc, title, blocks, path):
             p = fmt(d.add_paragraph(), 3, 6); r = p.add_run("Name "+"_"*36+"  Date "+"_"*12+"  Class "+"_"*12); r.bold = True
         elif k == "talk":
             _, i, t, quote, at, ask, hear = b
-            p = d.add_heading(smart(f"{i}. {t}"), 3)
+            p = d.add_heading("", 2); p.add_run(smart(f"{i}. {t}")).font.size = Pt(11.5); p.paragraph_format.space_before = Pt(7); p.paragraph_format.space_after = Pt(1)
             x = fmt(rich(d.add_paragraph(), quote, italic=True), 0, 2, True); r = x.add_run("  "+smart(at)); r.font.size = Pt(9)
             fmt(rich(d.add_paragraph(), "**Ask:** "+ask), 0, 2, True); fmt(rich(d.add_paragraph(), "**Listen for:** "+hear, 10), 0, 3)
         if p is not None and nxt == "table": p.paragraph_format.keep_with_next = True

@@ -130,10 +130,10 @@ G = [
 },
 {
  "slug": "mayank-goel", "q": 1, "ep": 6, "name": "Mayank Goel", "short": "Dr. Goel", "he": "he",
- "role_short": "Professor, Carnegie Mellon University",
+ "role_short": "Associate Professor, Carnegie Mellon University",
  "bio": [
-  "Dr. Mayank Goel is a professor in the Human-Computer Interaction Institute and the Software and Societal Systems Department at Carnegie Mellon University. He has never treated a patient, but his work could change how millions of people check on their health every day.",
-  "His lab has built earbuds that measure blood pressure, smartwatches that detect medication levels through the skin, and sensors that can catch early signs of illness days before you feel sick. He earned his PhD at the University of Washington, and his work has won multiple best paper awards at venues like CHI, UbiComp and MobiCom.",
+  "Dr. Mayank Goel is an associate professor in the Human-Computer Interaction Institute and the Software and Societal Systems Department at Carnegie Mellon University. He has never treated a patient, but his work could change how millions of people check on their health every day.",
+  "His lab is testing ways for earbuds and watches to track health. He earned his PhD at the University of Washington, and his work has won multiple best paper awards at venues like CHI, UbiComp and MobiCom.",
  ],
  "key_quote": "If you ask someone and they say no, go ask someone else.",
  "stops": [

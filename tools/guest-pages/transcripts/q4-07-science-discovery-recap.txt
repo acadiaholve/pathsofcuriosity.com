@@ -1,0 +1,346 @@
+Paths of Curiosity in an AI World
+Episode Transcript: Engineering, Science & Discovery Recap
+
+[Recap]
+
+Acadia [0:04]: Welcome to Paths of Curiosity in an AI World, where we explore tomorrow's careers through the lens of AI.
+
+Acadia [0:19]: Every atom of gold on Earth was made somewhere else, not on our planet and not in our sun. It was forged inside a star or in one of the most violent explosions in the universe.
+
+Alora [0:32]: And someone studies how that happens.
+
+Acadia [0:37]: Dr. Artemis Spyrou, our guest in episode two. The problem is that the atoms she needs to study only exist in those explosions. When her lab makes them on Earth, some of them last less than a second.
+
+Alora [0:51]: So how do you study something that disappears almost as soon as it exists?
+
+Acadia [0:57]: I asked her a version of that question, and she answered with a football.
+
+Dr. Spyrou [1:02]: So if let's say we have a wall and it's a very soft wall, so we can actually put an imprint on it. And if you get, I don't know, a football and you shoot it at the wall, then it will leave an imprint and the football comes out of the wall, it doesn't stay there, but you can see that there's a hole, a football-shaped hole. So you don't need to see the football itself to know what it looks like, how big it is, what its shape is.
+
+Alora [1:35]: You don't need to see the ball. You need to be able to read the mark it leaves behind.
+
+Acadia [1:40]: And that ended up describing every conversation this quarter. Each of our guests studies something you cannot look at directly: dark matter, the inside of an atom, black holes, a galaxy that takes a billion years to form, two particles that stay connected across any distance. So each of them had to learn how to read the mark and how to make sure they were reading it correctly.
+
+Alora [2:08]: Over the last several months, Acadia sat down with six physicists working at the edge of what we can observe.
+
+Acadia [2:17]: A particle physicist at the Large Hadron Collider who has spent his career searching for dark matter. A nuclear physicist who recreates the reactions that build the elements. An astronomer who studies colliding black holes and calls himself a stellar paleontologist. A computational astrophysicist who simulates the universe inside a supercomputer. A physicist who builds dark matter detectors out of quantum computer chips. And lastly, a quantum physicist who studies entanglement, one of the strangest ideas in all of science.
+
+Alora [2:56]: I'm Alora.
+
+Acadia [2:59]: And I'm Acadia. And this is the Engineering, Science, and Discovery mini-series recap.
+
+Alora [3:09]: Before we get into the guests, give me a summary. These six people study very different things. What connects them?
+
+Acadia [3:17]: None of them can observe their subject directly. Each of them works from evidence that something leaves behind, like a ripple in space or a pattern on a detector. That is true for most of modern physics, and I didn't really appreciate it until this quarter.
+
+Alora [3:37]: That sounds like it'd make it easy to get things wrong.
+
+Acadia [3:40]: That is exactly the second thing that came up in every episode. When you are working from indirect evidence, it is very easy to convince yourself you've found something you haven't. So I asked each guest two questions: How do you see what you study? And how do you know you aren't fooling yourself?
+
+Alora [4:01]: And AI fits into both.
+
+Acadia [4:03]: It does. AI is extremely good at sorting through enormous amounts of evidence quickly. But every guest also had a story about where it can go wrong. We'll take a look at them in episode order.
+
+Alora [4:16]: Episode one: Dr. Daniel Whiteson, professor of physics and astronomy at UC Irvine and a member of the ATLAS collaboration at CERN's Large Hadron Collider. He is also the co-author of a book called We Have No Idea.
+
+Acadia [4:32]: The title is serious. He believes most of what humans will ever understand about the universe hasn't been discovered yet. His main subject is dark matter, which makes up more than 80% of the matter in the universe. Nobody has ever directly detected it.
+
+Alora [4:51]: So how do we know it exists?
+
+Acadia [4:53]: He compared it to the wind. You can't see the wind, but you can feel it pushing on you. Dark matter pushes on things through gravity. Galaxies spin fast enough that they should fly apart, and something we can't see is holding them together. Scientists see that effect in around 10 independent ways.
+
+Alora [5:16]: And at the collider, he is trying to make new particles.
+
+Acadia [5:20]: Right, but even those he never sees directly. A new particle exists for a tiny fraction of a second and then breaks apart into debris. Physicists study the pattern of that debris, and sometimes the pattern can be misleading. He told me about a time a student brought him data that looked exactly like a new particle. They spent six months trying to find another explanation and couldn't, but they had deliberately set aside half of their data.
+
+Dr. Whiteson [5:52]: We opened the box, and the second half of the data, it was untouched and we were hoping to see a similar pile of events in just the same way in the new data, which would tell us, buy a ticket to Stockholm, you just discovered something. But instead, there was nothing there.
+
+Alora [6:08]: So the first result was chance.
+
+Acadia [6:12]: It was chance. He compared it to flipping a coin 100 times. You expect about 50 heads, but every once in a while you get 75. And nothing is wrong with the coin. That's why particle physicists use the term three sigma and five sigma. They describe how likely it is that random noise produces the result. A discovery is only claimed when the likelihood is around one in a million.
+
+Alora [6:40]: And part of his research uses machine learning to search for those patterns.
+
+Acadia [6:46]: It does. I asked him whether a pattern found by a machine would still count as physics. He said if AI found Bigfoot, scientists would still need to study Bigfoot to understand it. Finding something and understanding it are separate steps. He also said that the code that used to take him weeks to write now takes an afternoon. Six months earlier, the results were unreliable. Now he can check them and they hold up.
+
+Alora [7:16]: Episode two: Dr. Artemis Spyrou, Professor of Physics at Michigan State University and the Facility for Rare Isotope Beams known as FRIB. She is the guest from our cold open.
+
+Acadia [7:31]: Her question is where the elements come from. After the Big Bang, the universe was almost entirely hydrogen and helium. Stars fused into heavier elements up to iron. Elements heavier than iron, including gold, require far more extreme conditions.
+
+Alora [7:50]: And FRIB recreates some of those conditions.
+
+Acadia [7:54]: FRIB is a large particle accelerator. It takes ordinary atoms, accelerates them to about half the speed of light, and then smashes them into a target so they break apart. A powerful filter then isolates one rare isotope her team wants to study. Many of those isotopes can't be found naturally on Earth, and some last only a fraction of a second.
+
+Alora [8:20]: That's where the football comes in.
+
+Acadia [8:22]: Right. Her team often can't observe the nucleus directly, so they fire particles at it and study what comes out, the same way the hole in the wall reveals the shape of the ball. Then I asked how she can trust the result when a new experiment might produce only a handful of atoms in an entire week.
+
+Dr. Spyrou [8:43]: When you only measure very few, then you better calibrate and confirm and validate your experimental setup very well. So we will always, for an experiment, especially a new discovery experiment where you expect maybe a handful of nuclei in a week, then at the same time, we will also measure a lot of other nuclei that we know their properties and we know what to expect about them.
+
+Alora [9:13]: So they test the equipment on atoms they already understand before trusting it on the new ones.
+
+Acadia [9:21]: Exactly. She also explained why 2017 was such an important year for her field. Astronomers observed two neutron stars colliding, and it confirmed for the first time a place where heavier elements like gold were actually made. But she said it raised as many questions as it answered. It is probably not the only source, and nobody yet knows how much each source contributes. Scientists have been working on this question since 1950, and it is still open.
+
+Alora [9:54]: And AI?
+
+Acadia [9:56]: I asked her whether machines are getting better than physicists at predicting the properties of nuclei that have never been measured. Her answer was no, not at this point. Where AI helps is with the programming. Her students are trained to become nuclear physicists, not computer scientists, and AI lets them spend more of their time on the physics. They still have to check everything it produces though.
+
+Alora [10:23]: Episode three: Dr. Michael Zevin, astronomer at the Adler Planetarium in Chicago and one of the lead researchers on a project called Gravity Spy.
+
+Acadia [10:34]: He described his job in a really interesting way.
+
+Dr. Zevin [10:38]: I guess I would say that I'm a stellar paleontologist. So I was very into the idea of paleontology as a kid. I loved dinosaurs. And in some senses, I'm doing a similar thing today because I'm interested in learning about the fossils that stars leave behind, things like black holes and neutron stars.
+
+Alora [10:58]: And black holes do not give off any light.
+
+Acadia [11:02]: None. But when two black holes spiral into each other, they send ripples through space itself, called gravitational waves. Dr. Zevin works with LIGO, which detects those ripples using lasers sent down two arms that are each about two and a half miles long. A typical signal stretches and squeezes the entire Earth by roughly the width of a proton.
+
+Alora [11:27]: It's really hard to even imagine something that small.
+
+Acadia [11:32]: The challenge is that an instrument this sensitive also picks up everything else, including wind, passing cars, and earthquakes on the other side of the planet. Those disturbances are called glitches, and LIGO records far more glitches than real signals.
+
+Alora [11:49]: Which is what Gravity Spy is for.
+
+Acadia [11:52]: He helped start it as a graduate student. The glitches are turned into images and neural networks sort them quickly. Volunteers from around the world sort them as well. The volunteers have identified entirely new types of glitches that the machine had never been trained to recognize. So I asked him whether AI is getting better than people at this kind of work.
+
+Dr. Zevin [12:15]: I don't think that they're getting better than people. They're getting better at different tasks. So I still think there is a lot of room for both human classification and AI, and they can work together in really magical ways. But I think that AI still isn't able to really capture the human intuition and pattern recognition and anomaly identification that human brains can right now.
+
+Alora [12:46]: The machine handles the volume, and the people notice what doesn't fit. Episode four: Dr. Brian O'Shea, professor at Michigan State University, where he directs the Institute for Cyber-Enabled Research.
+
+Acadia [13:01]: What he can't observe is time. A galaxy takes billions of years to form, so no one can watch it happen. Instead, he starts the simulated universe shortly after the Big Bang inside a supercomputer and runs it forward.
+
+Alora [13:17]: But a computer can't track every star.
+
+Acadia [13:20]: No, he has to decide what matters most and approximate the rest. Ordinary matter is treated as fluid, using the same kind of equations you would use to describe coffee in a cup, adjusted for an expanding universe.
+
+Alora [13:38]: So how does he know the simulation is accurate?
+
+Acadia [13:41]: He compares it to what telescopes actually see, and not just one galaxy.
+
+Dr. O'Shea [13:47]: It's relatively easy to match the behavior of one galaxy, but matching a simulation of a population of galaxies to observations of a population of galaxies is a much more challenging thing. And so it gives you a lot more confidence that you're doing things correctly if you manage to do that.
+
+Alora [14:07]: One match could be a coincidence. Thousands of matches is strong evidence. What did he say about AI?
+
+Acadia [14:15]: His group uses AI coding agents. He said they are pretty good at writing code, but not that great. They need very clear instructions and a lot of testing. Overall, they have helped, but only with careful supervision. And he was clear about where he draws the line.
+
+Dr. O'Shea [14:35]: Things that I would never let AI do are formulate actual research questions and interpret results. And that's sort of the crucial part of the research process.
+
+Alora [14:50]: Episode five: Dr. Noah Kurinsky, a scientist at the SLAC National Accelerator Laboratory.
+
+Acadia [14:58]: Dr. Kurinsky builds dark matter detectors out of qubits, the same components used in quantum computers. A qubit behaves like an atom with only two energy states and it can register extremely small amounts of energy. Quantum computing researchers have spent years perfecting that sensitivity, and he uses it to search for dark matter.
+
+Alora [15:22]: But quantum computers are designed to block out disturbances.
+
+Acadia [15:27]: Which is why his research group works on both sides. It's called DMQIS, which stands for Dark Matter and Quantum Information Science. If an experiment shows that a qubit is sensitive to particles, that's a problem for quantum computers, but useful for dark matter detection. The same experiment can help both fields.
+
+Alora [15:50]: Though qubits are disturbed by heat and radiation all the time. How would he know a signal came from dark matter?
+
+Acadia [15:58]: He designs the experiment so that the dark matter would leave a distinct shape.
+
+Dr. Kurinsky [16:04]: A background would just look like a flat background, right? So it wouldn't have any shapes. It would just be sort of like turning the lights on a little bit. You just see a dim glow. One of the candidates called the axion in this certain experiment instead would produce something that looks like a donut.
+
+Alora [16:20]: So a ring would point to dark matter, and a general glow would not.
+
+Acadia [16:24]: Right. The ring appears because that particle has mass and is moving. Ordinary light doesn't produce it. When we talk about AI, he describes something that has stayed with me.
+
+Dr. Kurinsky [16:37]: I recently asked it a question about a model, and it returned to me something where I know from my experience that it violates energy conservation, but it had a great explanation, and so that was a pretty hard thing to see if you didn't have as much experience.
+
+Alora [16:50]: The answer was convincing and still wrong.
+
+Acadia [16:54]: And he only caught it because he already understood the physics. He said, AI lets researchers try many more ideas much more quickly, but you still need to confirm that an algorithm is doing what you think it is.
+
+Alora [17:08]: Episode six: Dr. Shohini Ghose, Professor of Physics and Computer Science at Wilfrid Laurier University in Canada. She and her colleagues were the first to observe a link between chaos and quantum entanglement.
+
+Acadia [17:24]: She called entanglement her favorite idea in all of science. A qubit can be a mix of zeros and ones at the same time. When two qubits interact they can share a single combined state. If one is measured as zero, the other will be zero too, even if they are on opposite sides of the universe.
+
+Alora [17:46]: That's very hard to picture.
+
+Acadia [17:48]: She offered a comparison that helped.
+
+Dr. Ghose [17:51]: Like, if you mix two colors of paint or something, you can't really separate out the paint. And yet, you know, they work together as one type of paint, but on the other hand, they also have individual properties. So it's kind of a weird thing. It's quantum paint.
+
+Alora [18:08]: How do scientists prove two particles are entangled if they cannot see it?
+
+Acadia [18:14]: She used a pair of gloves to explain. A left glove and a right glove are connected, because if you find one you know what the other is. But they aren't entangled because each glove was always left or right.
+
+Dr. Ghose [18:28]: That's exactly what scientists have come up with, the mathematical way of describing non-entangled pairs, and then say that when we violate those kinds of properties, then we know that there is entanglement. Very recently, there was even a Nobel Prize awarded for the scientists who started testing entanglement and, in fact, doing exactly what you're asking, which is observing and measuring entanglement in this way.
+
+Alora [18:56]: What did she say about AI?
+
+Acadia [18:59]: I asked whether an algorithm that worked but no one could explain would still count as physics. She described an alien that measures thousands of falling objects and writes the equation that fits them perfectly. That equation is a pattern. Physics, in her view, is the explanation for why the pattern exists.
+
+Dr. Ghose [19:22]: If it answered by saying it's because I theorize that it's the planet that's causing that to happen, and I'm going to call that cause a force, and I'm going to call that force gravity, then it's really done physics. But once they really clearly start doing that, where they provide explanations for what the patterns are, or at least theories, maybe they might be wrong theories, but once they start providing theories, they are behaving like scientists. And then it becomes science.
+
+Alora [19:52]: So she is not ruling out machines doing science someday.
+
+Acadia [19:55]: No. She said she would like AI to be another member of her research team. She designs the questions, AI helps build and test the answers, and she evaluates whether the results mean something.
+
+Alora [20:10]: Looking across all six, where does AI fit in?
+
+Acadia [20:14]: Collision data for Dr. Whiteson, glitch images for Dr. Zevin, code for Dr. O'Shea and Dr. Spyrou's students. Every guest uses it, and every guest said it would make their work faster.
+
+Alora [20:28]: But they also describe how they check their results.
+
+Acadia [20:31]: That was the most consistent thread. Dr. Whiteson held back half of his data. Dr. Zevin relies on volunteers to catch what the algorithm misses. Dr. O'Shea compares whole populations of galaxies. Dr. Kurinsky uses controlled data. And Dr. Ghose defines what an ordinary pair can do and looks for something beyond it.
+
+Alora [20:55]: And for now, deciding whether evidence is real is still a human job. So that's the science. Next, the people doing it because none of them took a straight path to get here.
+
+Let's talk about careers. A lot of people picture a physics career as one fixed path: a physics degree, a PhD, and then a professorship.
+
+Acadia [21:24]: Several of our guests show how different it can be. A few of them entered their fields at the exact moment those fields were taking shape.
+
+Alora [21:32]: So who's the clearest example?
+
+Acadia [21:35]: Dr. Zevin, the astronomer who studies black holes. He started graduate school and chose gravitational waves mostly because the topic sounded interesting. Within about a year, LIGO detected the first gravitational wave ever recorded. That discovery won the Nobel Prize in 2017.
+
+Alora [21:56]: So he joined right before the field's biggest moment.
+
+Acadia [22:01]: Dr. Ghose had a similar experience. She finished her PhD just as researchers began connecting quantum physics with computing. Before that they were treating it as separate fields. She described growing up alongside the field and today she helps shape Canada's national quantum strategy. And Dr. Spyrou told us that in high school she didn't know her field existed at all. The job you end up doing may not have a clear name yet.
+
+Alora [22:32]: Let's go through each guest's path in the same order as the episodes.
+
+Acadia [22:38]: Dr. Whiteson, the particle physicist, grew up in Los Alamos. His AP Physics teacher taught at his high school in the mornings and then worked as a physicist at the national lab. In college, Dr. Whiteson spent two summers in plasma physics and found he didn't enjoy it. He spent another summer working with lasers and didn't really enjoy that either. He said that was not a judgment on those fields. He compared it to preferring dark chocolate over white chocolate. Then he took a particle physics class and within five minutes of starting research in it, he knew it was the right fit. He has followed the world's largest particle colliders ever since.
+
+Alora [23:21]: Dr. Spyrou?
+
+Acadia [23:22]: Dr. Spyrou planned to teach high school. She became interested in atomic physics, lab work and astrophysics, and then discovered nuclear astrophysics, a field that combined all three. She also considered nuclear medicine until a class trip to the hospital where she nearly fainted.
+
+Alora [23:43]: That made the decision for her.
+
+Acadia [23:46]: It did. Dr. Zevin loved dinosaurs as a child, studied physics and astronomy, and then worked as a science educator for a couple years before graduate school.
+
+Alora [23:58]: Dr. O'Shea, the astrophysicist who simulates galaxies.
+
+Acadia [24:02]: A physics professor he admired inspired him to switch to engineering physics. Then he attended a talk at a supercomputing center, went up to the speaker afterwards, and offered to work for him for free. He ended up doing research with that professor for two years and said it was the most exciting thing he has ever done.
+
+Alora [24:23]: Dr. Kurinsky?
+
+Acadia [24:26]: In high school he had a chance to do an independent research project. He never finished it, but he loved the process of searching for answers. He studied engineering physics in college, which meant more engineering and programming courses.
+
+Dr. Kurinsky [24:41]: I always tell people my foreign language was C++.
+
+Acadia [24:44]: As an undergraduate he studied how galaxies evolve and decided to make dark matter his focus.
+
+Alora [24:51]: And Dr. Ghose.
+
+Acadia [24:54]: Dr. Ghose was born and raised in India and was a curious child who loved puzzles and mysteries. She double majored in physics and mathematics in the United States, and a summer research project introduced her to quantum physics. She said she didn't fully understand what she was doing at that time, but she knew she could calculate things.
+
+Alora [25:15]: Dr. Whiteson also had advice about choosing a field for the right reasons.
+
+Dr. Whiteson [25:21]: Even if we discover nothing, it's a good time. So that's why it's so important for students to figure out not just what field seems like it's asking fun big questions, but what field involves work that you enjoy doing day to day, right? You can't hate the work because you can't rely on the big discoveries.
+
+Alora [25:39]: That's an important point for anyone choosing a field because it sounds exciting.
+
+Acadia [25:44]: Dr. Ghose talked about a different kind of fit. She was often the only woman in her class and workplaces, and often the only woman of color. She said that at some point almost everyone feels like they don't belong. She describes it as the one group we all belong to. And she shared a question she would ask herself.
+
+Dr. Ghose [26:06]: I would feel like I don't belong because I'm the only girl in my class, right? And then I asked myself: does it have anything to do with me being a girl? Turns out no, right? Because gravity works the same whether or not I'm a girl. So in physics, it doesn't matter. So, and that helped me to realize that has more to do with everybody else rather than me.
+
+Alora [26:26]: Gravity works the same whether or not I'm a girl. That's going to stay with me.
+
+Acadia [26:31]: Her advice was to ask whether the feeling comes from a skill you can build or from the environment. If it's the environment, find other people who are a little different too. When enough of them come together, you are no longer the minority.
+
+Alora [26:50]: You asked every guest what their work requires that most people would never guess. I assumed most of them would say math, programming, or other things of that sort.
+
+Acadia [27:03]: Almost none of them did. Most of their answers were about communicating and working with other people.
+
+Alora [27:09]: Start with Dr. O'Shea.
+
+Acadia [27:12]: Dr. O'Shea, who runs the galaxy simulation, said that as a physicist he does a shocking amount of writing: grant proposals, journal articles and presentations. He said many people go into physics for the math and then discover that in some way it is a public speaking career. Science depends on sharing your work so others can build on it.
+
+Alora [27:38]: Dr. Spyrou said collaboration.
+
+Dr. Spyrou [27:41]: I have never in my life run an experiment by myself or even just with my own research group. We always collaborate with different groups and even disagreeing with each other, that's also a skill to learn that you can disagree and it's still okay as long as you have the reasons and you can justify and you can communicate.
+
+Acadia [28:01]: Dr. Zevin said public engagement. As an astronomer at a planetarium, he explains complicated science to the public, gives news interviews, and once worked with a chef at a Michelin-star restaurant to design a space-themed menu. Dr. Whiteson said that being a professor includes teaching, managing budgets and mentoring students, and no one trained him for any of it.
+
+Alora [28:28]: And Dr. Ghose said talking with people outside your own field.
+
+Acadia [28:33]: She said your career won't follow a single track, and people who seem unrelated to your work often end up being important to it. Dr. Kurinsky had a different take. His answer was about building things by hand.
+
+Dr. Kurinsky [28:48]: A lot of the skills that aren't changing are like how do you make something really well? And in that context, like having something that can do more CAD is great, but you still need a really flat surface that doesn't have rust on it and a really good screw.
+
+Alora [29:02]: His students have to learn screw sizes.
+
+Acadia [29:06]: They do. If you look up a picture of a quantum computer, most of what you see is cables and steel tubes. A lot of the work involves machining. So the list is writing, communication, collaboration, and knowing how to build something well.
+
+Alora [29:24]: This is the one topic where our guests clearly disagree, and I think it's one of the most useful parts of this quarter.
+
+Acadia [29:33]: Dr. Kurinsky thinks the role of programming is changing.
+
+Dr. Kurinsky [29:37]: I think the days that people need to understand computing languages are over, and I think some people are upset about that. I'm not particularly upset about that.
+
+Acadia [29:47]: He compares AI to a universal translator, something that lets more people take part. Dr. Spyrou leaned in a similar direction. She said that five years ago she would have told students to learn programming. Now she would tell them to focus on curiosity, because that is the part a machine cannot provide.
+
+Alora [30:09]: And the other side?
+
+Acadia [30:10]: Dr. O'Shea disagreed strongly.
+
+Dr. O'Shea [30:14]: And so, I have seen a lot of software written by people who are not programmers and do not really understand what computers can and can't do. And fundamentally, what happens when that is done is the AI agent writes something that sort of is superficially plausible for a little while, but you don't know how to extend it when it produces the wrong results or when it doesn't work at all.
+
+Acadia [30:45]: Dr. Ghose agreed with him and explained it with a comparison.
+
+Dr. Ghose [30:50]: Even if we have self-driving cars, I hope we all are still forced to get our own driver's license, because imagine if we didn't know and something happened, right?
+
+Alora [31:00]: So who's right?
+
+Acadia [31:01]: I think they agree more than it first sounds. None of them said students should memorize programming syntax. All of them said you need to understand what the computer is doing well enough to notice when it's wrong. Dr. Zevin took a middle position: learn to code and learn how to use AI tools to help you code. The real disagreement is about how you build that understanding.
+
+Alora [31:28]: Let's make this concrete. What should someone do if this sparked their interest?
+
+Acadia [31:33]: Dr. O'Shea said, learn as much math, physics, and programming as you can. Aim to take AP calculus, taking a programming class at school or online through a site like Coursera, and get involved in research as early as possible.
+
+Dr. O'Shea [31:50]: That's fundamentally the difference between classroom work and research is like anything you do in a physics class, like you know what the answer is. And anything you're doing for research, it's fundamentally unknown.
+
+Alora [32:04]: Dr. Ghose recommended the IBM Quantum, where you can run a program on a real quantum computer. She also said you don't need a PhD in quantum physics to work in the quantum industry. It needs project managers, engineers, and people in the trades like electrical work and plumbing.
+
+Acadia [32:23]: Dr. Kurinsky suggested a way to learn with AI. Ask it about a problem you find interesting and then ask it to recommend a good book or article on the subject. That way you learn the science and how to use the tool responsibly at the same time.
+
+Alora [32:40]: Dr. Whiteson said to try many different things: lab work, computing, theory, and different fields. Then pay close attention to whether you actually enjoy the work.
+
+Acadia [32:53]: Dr. Ghose suggested starting with something you already care about, such as health or even sports, and look for how it connects to science. She said there is almost always a connection.
+
+Alora [33:05]: There are more ways into this work than people would assume. Physics and math are part of it, but so are engineering, computer science, machining, writing, teaching and the trades. The students who succeed won't necessarily be the ones who know most about AI today. They will be the ones who stay curious, communicate clearly, and understand their tools well enough to recognize when they're wrong.
+
+Acadia [33:31]: And if you're looking for anything more on these episodes, we have free resources at pathsofcuriosity.com.
+
+Alora [33:39]: And now for the books, podcasts, and other resources our guests recommended.
+
+Acadia [33:46]: Dr. Whiteson recommended his own podcast, Daniel and Kelly's Extraordinary Universe, as well as Sean Carroll's Mindscape and The Joy of Why from Quanta.
+
+Alora [33:57]: Dr. Spyrou pointed to the educational materials on the FRIB website and offered to send additional links for the show notes.
+
+Acadia [34:06]: Dr. Zevin recommended Astrobites, a blog that explains a new astronomy research paper every day, and Bill Bryson's A Short History of Nearly Everything.
+
+Alora [34:18]: Dr. O'Shea recommended Carl Sagan and Brian Greene, and said some of the most thoughtful writing about AI is on Substack.
+
+Acadia [34:28]: Dr. Kurinsky recommended Dan Hooper's popular science books and Jim Al-Khalili's books on science during the Islamic Golden Age. He also said that when he's having a hard week, he still watches Cosmos.
+
+Alora [34:44]: And Dr. Ghose recommended the Perimeter Institute's Quantum 101 videos, her ten minute TED talk on quantum computing, and the quantum resources from IBM and Harvard. So now I want to end with a question Acadia asked almost every single guest: What is the one question in your field you most wish you could answer?
+
+Acadia [35:06]: Dr. Whiteson wants to know what everything is made of at the most basic level, or whether there is a most basic level at all.
+
+Alora [35:15]: Dr. Spyrou wants to understand exactly where the heavy elements come from, a question her field has been working on for more than 70 years.
+
+Acadia [35:24]: Dr. Zevin named some of the biggest questions in astronomy: whether there is life elsewhere in the universe, and what happened before the Big Bang.
+
+Alora [35:35]: Dr. O'Shea's hope was that within a decade AI could take over most of the debugging, so he and his students could spend more of their time thinking about galaxies.
+
+Acadia [35:47]: Dr. Kurinsky still wants to know what dark matter is. He said discovering it wouldn't give us a new energy source, but it would tell us what is missing from our understanding of physics.
+
+Alora [36:01]: And Dr. Ghose said her question has always been the same. What really is entanglement?
+
+Acadia [36:08]: None of them said AI was about to answer their question, though they did say it could help them in their search.
+
+Alora [36:16]: Which means most of what there is to know about the universe is still waiting to be found by people who learn to read what's been left behind.
+
+Acadia [36:25]: Dr. Whiteson explained why he titled his book We Have No Idea.
+
+Dr. Whiteson [36:31]: I sincerely believe that most of the answers to how the universe works are in our future, that the bigger fraction of human knowledge is yet to be discovered.
+
+Alora [36:42]: All six episodes are linked in the show notes. If you're not sure where to start, pick the guest whose work connects to something you already care about.
+
+Acadia [36:53]: And for our listeners, you can find all of the episodes and more free resources at pathsofcuriosity.com. And we want to hear from you. If something this season sparked a question, if you reached out to a scientist, or if you signed up for a programming class, let us know. That's the whole point.
+
+Alora [37:13]: This has been Paths of Curiosity in an AI World. I'm Alora.
+
+Acadia [37:18]: And I'm Acadia. Until next time, stay curious.

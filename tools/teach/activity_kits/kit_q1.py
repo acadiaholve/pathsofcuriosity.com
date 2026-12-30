@@ -26,7 +26,7 @@ KIT = dict(q=1, title="The Trust Question", series="Mind, Body & Living Systems"
  goals=["Weigh two kinds of mistakes: a missed case and a false alarm", "Use evidence to choose where an alarm should be set", "Explain what a person can notice that an AI can’t"],
  case_name="The situation", card_name="Patient cards", before="Play the video clip once. It mentions patients dying, so think about whether anyone in class needs a heads-up.",
  standards="CCSS ELA SL.9-10.1, SL.11-12.1, SL.9-10.3 and SL.11-12.3 · ASCA M 6, B-LS 1 and B-LS 7",
- steps=[(6, "Watch", "Play Dr. Gabriel Wardi on sepsis and the AI his hospital uses. Start at 6:14 and stop at 11:28."),
+ steps=[(6, "Watch", "Play Dr. Gabriel Wardi on sepsis and the AI his hospital uses. Start at 6:18 and stop at 11:28."),
   (3, "Read the situation", "Hand it out and read it together. Check that everyone can explain a missed case and a false alarm."),
   (7, "Choose four", "Give each group the 12 patient cards. The nurses can check only four patients right now. Groups choose which four and mark them on the student sheet."),
   (6, "Check the AI", "Write the AI’s scores on the board from page 3, then read out who had sepsis. Groups fill in the table for alarm lines 40, 60 and 80."),
@@ -36,7 +36,7 @@ KIT = dict(q=1, title="The Trust Question", series="Mind, Body & Living Systems"
   (6, "Talk and write", "Use two questions from page 4. Students finish the last part of their sheet.")],
  short="Skip the video and the sort. Read the situation, share the finished table from page 3, then go straight to the team meeting.",
  homework="assign Dr. Gabriel Wardi’s episode (32 minutes). He studied engineering before he became an emergency doctor.",
- video=("VB8JRA4FoAQ", 374),
+ video=("VB8JRA4FoAQ", 378),
  answers=table(["Card", "AI score", "Sepsis?", "Why"], [[i, c[3], "<strong>Yes</strong>" if c[4] else "No", c[5]] for i, c in enumerate(CARDS, 1)], "key") +
   '<h3>The finished table</h3>' + table(["Alarm rings at", "Alarms", "Sick patients caught", "False alarms", "Missed"], [[f"{l} or higher", *at(l)] for l in (40, 60, 80)]) +
   '''<h3>What it shows</h3><ul><li>There is no perfect line. A low line catches everyone but rings nine times for four sick patients. A high line is quiet but misses three.</li>

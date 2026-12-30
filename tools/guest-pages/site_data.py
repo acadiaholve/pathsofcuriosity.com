@@ -10,7 +10,7 @@ SERIES = {
  1: {"title": "Mind, Body & Living Systems", "sub": "People, Data & Decisions", "short": "Mind & Body",
      "desc": "Six healthcare leaders on what it means to practice medicine, research and policy when AI is in the room.",
      "topic": "mind-body-living-systems", "areas": "Health, biology, environment, cognitive science", "status": "Complete",
-     "family": "Erin Holve and Chris Longhurst are our aunt and uncle. Every other guest came through outreach.",
+     "family": "Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.",
      "res": [("Career Landscape Map", "Q1%20Resources/Career_Landscape_Map_-_AI_in_Healthcare%20(1).html", "Career Landscape Map"),
              ("What\u2019s Your Spark? quiz", "Q1%20Resources/whats_your_spark_quiz.html", "Whats Your Spark"),
              ("Teach This educator guide (PDF)", "Q1%20Resources/Q1_Educator_Guide.pdf", "Teach This"),
@@ -31,7 +31,7 @@ SERIES = {
              ("Teach This educator guide (.docx)", "Q3%20Resources/Q3_Educator_Guide.docx", "Q3 Teach This")]},
  4: {"title": "Science & Discovery", "sub": "From the Smallest Particles to the Universe", "short": "Science & Discovery",
      "desc": "Six physicists and astronomers on how AI is changing discovery, from particles to galaxies.",
-     "topic": "science-discovery", "areas": "Physics, astronomy, computing, discovery", "status": "Now airing",
+     "topic": "science-discovery", "areas": "Physics, astronomy, computing, discovery", "status": "Complete",
      "res": [("Career Landscape Map", "Q4%20Resources/Q4_Career_Landscape_Map.html", "Q4 Career Landscape Map"),
              ("What\u2019s Your Spark? quiz", "Q4%20Resources/Q4_Whats_Your_Spark_Quiz.html", "Q4 Whats Your Spark"),
              ("Teach This educator guide (PDF)", "Q4%20Resources/Q4_Educator_Guide.pdf", "Q4 Teach This"),
@@ -44,6 +44,8 @@ DATA_EP_FIX = {(1, 7): "Episode 07", (2, 1): "Episode 08", (2, 3): "Episode 10",
 # ---------- Year 2 (2027) ----------
 # The season on top of the home page. Add only guests who are confirmed.
 # "release": date shown on the buttons until the links are in ("YouTube \u00b7 Jan 5"). Leave it out for "Coming soon".
+# "expected": True while the date could still move: the card reads "Expected March 2, 2027" with no episode number,
+# and the buttons read "Coming soon". Remove it once the date is firm.
 # On release day paste the links into "links" and rebuild: the buttons turn into normal ones everywhere.
 NEXT_YEAR = 2027
 NEXT = {"q": 1, "key": "y2q1", "title": "Life, Decoded", "icon": 1, "starts": "January 5, 2027",
@@ -53,6 +55,14 @@ NEXT = {"q": 1, "key": "y2q1", "title": "Life, Decoded", "icon": 1, "starts": "J
              "title": "Associate Professor of Computing Science, Simon Fraser University",
              "focus": "Your genome is a very long string of letters, and most of it is still hard to read. Prof. Libbrecht builds machine learning tools that help work out what each part does and how genes get switched on and off.",
              "tag": "Genomics & Machine Learning", "release": "2027-01-05", "links": [], "data_ep": "Episode 29"},
+            {"q": 1, "ep": 5, "key": "y2q1", "guest": "Elodie Mandel-Briefer, PhD",
+             "title": "Associate Professor of Biology, University of Copenhagen",
+             "focus": "A pig’s grunt can hint at how the pig feels. Dr. Mandel-Briefer records animals from goats to horses, and her team trains computers to tell pleasant calls from unpleasant ones.",
+             "tag": "Animal Behavior & Bioacoustics", "release": "2027-03-02", "expected": True, "links": [], "data_ep": "Episode 33"},
+            {"q": 1, "ep": 6, "key": "y2q1", "guest": "Kate Adamala, PhD",
+             "title": "Associate Professor of Genetics, Cell Biology and Development, University of Minnesota",
+             "focus": "How does chemistry become life? Dr. Adamala’s lab builds cells from parts that aren’t alive. One of them, SpudCell, can grow and divide.",
+             "tag": "Synthetic Biology", "release": "2027-03-16", "expected": True, "links": [], "data_ep": "Episode 34"},
         ]}
 
 def _add_listen(eps):

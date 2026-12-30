@@ -1,6 +1,6 @@
 /* Career library: careers.html and careers/*.html (uses pages.css for everything else) */
 .job-lib { padding-top: 32px; padding-bottom: 48px; }
-.job-tools { scroll-margin-top: 92px; }
+.job-tools { scroll-margin-top: 24px; }
 .job-tools label { display: block; font-weight: 600; color: var(--white); margin-bottom: 8px; }
 .job-tools input { width: 100%; max-width: 460px; min-height: 48px; padding: 0 16px; border-radius: 10px; border: 1.5px solid var(--cobalt-light); background: #0a1238; color: var(--white); font: inherit; }
 .job-tools input::placeholder { color: var(--gray); opacity: 1; }
@@ -14,6 +14,9 @@
 .job p { font-size: 15px; margin-top: 2px; }
 .job .job-pay { color: var(--white); font-weight: 600; margin-top: 8px; }
 .job .job-school { font-size: 14px; color: #f1cf7e; }
+.job .fn { display: inline-block; min-width: 24px; min-height: 24px; padding: 0; margin: -4px 0; line-height: 24px; font-size: 1em; text-align: left; vertical-align: top; color: #f1cf7e; }
+.job-lib .note { margin-top: 28px; scroll-margin-top: 24px; }
+.job-lib .note a { color: #cdd8ff; }
 .job-links { list-style: none; margin-top: 14px; }
 .job-links li { display: flex; flex-wrap: wrap; align-items: center; column-gap: 14px; padding: 4px 0; border-bottom: 1px solid var(--line); }
 .job-links a { font-weight: 600; color: #fff; display: inline-flex; align-items: center; min-height: 40px; }
@@ -51,10 +54,24 @@
   .c-quote blockquote { font-size: 16px; } .c-fact { padding: 6px 0; } .c-quote + .c-quote { margin-top: 14px; }
   .c-print { display: flex; align-items: center; gap: 14px; margin-top: 14px; break-inside: avoid; } .c-print p { color: #000; font-size: 14px; }
   .c-qr { width: 78px; flex: none; } .c-qr svg { width: 100%; height: auto; display: block; }
-  .c-fact dt, .c-fact dd, .c-fact dd strong, .c-day, .job-links a, .job-links span, .job h3 a, .job p, .job .job-pay, .job .job-school,
+  .c-fact dt, .c-fact dd, .c-fact dd strong, .c-day, .job-links a, .job-links span, .job h3 a, .job p, .job .job-pay, .job .job-school, .job .fn, .job-lib .note a,
   .c-quote figcaption, .c-quote figcaption > a, .c-quote figcaption span, .c-quote figcaption span a { color: #000; }
   .c-quote, .job, .c-fact, .c-paths li, .c-try { break-inside: avoid; }
   .c-two { grid-template-columns: 1fr 1fr; gap: 12px 28px; }
   .c-try .pf-lbl { color: #000; }
   .tag { border: 1px solid #000; }
 }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] .job-tools input { background: #fff; }
+html[data-view="light"] .job-filters button[aria-pressed="true"] { background: #0a1140; color: #fff; border-color: #0a1140; }
+html[data-view="light"] .job .job-school { color: #0f38a0; }
+html[data-view="light"] .job .fn { color: #0f38a0; }
+html[data-view="light"] .job-lib .note a { color: #0f38a0; }
+html[data-view="light"] .job-links a { color: #0a1140; }
+html[data-view="light"] .c-fact dd strong { color: #0a1140; }
+html[data-view="light"] .c-quote figcaption > a { color: #0a1140; }
+html[data-view="light"] .c-quote figcaption span a { color: #0f38a0; }
+
+}
+/* END LIGHT VIEW */

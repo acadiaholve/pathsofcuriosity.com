@@ -1,0 +1,260 @@
+Paths of Curiosity in an AI World
+Episode Transcript: AI in Healthcare Recap
+
+[Recap]
+
+Acadia [0:05]: This is Paths of Curiosity in an AI World, where we explore the careers being built right now at the intersection of AI and the real world. Five lives a month. That's what one algorithm is saving right now in a single emergency department in San Diego.
+
+Alora [0:32]: Five lives per month from one hospital.
+
+Acadia [0:36]: One hospital, and the doctor who built it said something I keep thinking about: those are five people who would not have walked out of the hospital before. Now they make it home.
+
+Alora [0:52]: That's not a research finding. That's someone's parent.
+
+Acadia [0:56]: Or someone's kid. Over the last several months, I've sat down with six people working at the intersection of AI and healthcare: a hospital CEO, an emergency physician, a Stanford pediatrician, a policy researcher who helped write federal privacy law, a UCSF professor who studies whether AI tools actually work once they're in the real world, and a Carnegie Mellon engineer who has never once treated a patient, and whose work might just end up in your AirPods.
+
+Alora [1:35]: I'm Alora,
+
+Acadia [1:37]: and I'm Acadia, and this is the AI in Healthcare mini-series recap.
+
+Alora [1:49]: Before we get into the guests, give me the honest version, because AI in healthcare could mean almost anything. What is actually happening?
+
+Acadia [2:00]: The short version: hospitals have been digitizing everything for about 25 years. Every patient visit, every lab result, every prescription, every doctor's note, all of it turned into data. Infrastructure, regulation, sheer volume. For most of that time, it was collected and not used to anywhere near its potential. But now, AI can process that data in real time at a scale that wasn't possible before. And that changes what's actually achievable.
+
+Dr. Chris Longhurst: he's now the CEO of Seattle Children's Hospital, and before that, he led digital health at UC San Diego for years. He made a point that reframes the whole conversation for me.
+
+Dr. Longhurst [2:56]: And so I'd say one of the most exciting things about AI is restoring humanism in medicine. The ability to take an AI recording, have it smartly transcribed, not just word for word, but actually put together an intelligent clinician note that saves the doctor that time at the keyboard, might even tee up orders, make them more efficient, and ultimately improves the patient experience because you're restoring humanism that we've taken away as we've tried to digitize and make care safer.
+
+Alora [3:30]: So the argument is that digitizing medicine actually made it less human, and AI might fix a problem that earlier technology created.
+
+Acadia [3:42]: Which is the opposite of how most people frame it. Most people assume AI is the threat to human connection in medicine. He's arguing it might be the restoration of it.
+
+Alora [3:55]: What does that look like day to day?
+
+Acadia [3:58]: Doctors finishing their notes before they leave the building instead of staying up until midnight. Being able to make eye contact during an appointment instead of staring at a keyboard. He runs a hospital that operates almost like a NASA command center. Walls of screens showing every patient, every bed, every staff movement in real time, with an AI layer on top to help route patients, flag risks, and catch things early before they become emergencies.
+
+Alora [4:33]: That sounds like a television show.
+
+Acadia [4:36]: It kind of is, except when it catches something the doctors would have missed at two in the morning. The stakes are very real.
+
+Alora [4:49]: Let's talk about the emergency department because that's where the number from the cold open comes from.
+
+Acadia [4:56]: Episode 3. Dr. Gabriel Wardi, emergency and critical care physician at UC San Diego. He works in both the ER and the ICU. And his entry into medicine is worth noting for students because it was not planned. He was studying biomedical engineering at Georgia Tech, sophomore year, and someone said, "You should look at medicine." He volunteered at a hospital in Atlanta with no connections, no family in the field, just walked in and asked.
+
+Alora [5:31]: And that was it?
+
+Acadia [5:34]: Now he's one of the people leading AI implementation in emergency care. The condition he focused on is sepsis, which I think most people underestimate.
+
+Alora [5:48]: Explain it for the people who haven't heard the episodes.
+
+Acadia [5:54]: Sepsis is what happens when your body gets an infection and your own immune system starts attacking your organs, your heart, your lungs, your kidneys. It kills about 350,000 people a year in the United States alone. Globally, it's closer to 10 million. And the reason it's so hard to catch is that it doesn't have one obvious symptom. There's no moment like a heart attack where someone clutches their chest. It creeps in, and by the time it's obvious, serious damage is already done.
+
+Alora [6:32]: So timing is everything.
+
+Acadia [6:36]: His team built a machine learning model that feeds in patients' vitals, their labs, their demographics, their history, and flags someone as likely developing sepsis four to six hours before a doctor would otherwise catch it. They deployed it and they measured the outcomes.
+
+Dr. Wardi [6:57]: We had about a 17% relative reduction in sepsis mortality. Now, to put that in terms of lives saved, that's about five lives a month that come through the emergency department at UCSD between both our EDs. And that to me is very, very significant.
+
+Alora [7:11]: That's not a simulation. That's a measured result from a real hospital.
+
+Acadia [7:17]: And he was honest about what could go wrong because he's seen it. The failure mode isn't usually the algorithm, it's the implementation. He said it plainly: "A fool with a tool is still a fool." You have to have a clear problem and see how the tool can fix it. AI doesn't rescue a broken process. It speeds it up.
+
+Alora [7:42]: So knowing how to use the tool isn't the skill. Knowing when not to trust it is.
+
+Acadia [7:49]: And he's genuinely worried the next generation of doctors won't develop their own clinical reasoning if they outsource too much of their thinking to AI. The comparison he made was using an AI tool to do your homework. You might get the right answer, but you haven't built the thinking. In medicine, when the AI is wrong, you need something to fall back on.
+
+Alora [8:16]: Which is probably true in every field right now, not just in medicine.
+
+Episode 2 felt less dramatic than the ER, but honestly stuck with me just as much.
+
+Acadia [8:32]: Dr. Julia Adler-Milstein at UCSF. She studies whether AI tools actually work once they're in the real health system with real patients and real clinicians under pressure, not in a controlled lab. And her research is surfacing something uncomfortable about the assumption behind most AI deployment right now.
+
+Alora [8:56]: Which is that a human will catch it when AI is wrong.
+
+Acadia [9:01]: Right, the safety net in most systems is the doctor reviews the AI output and intervenes if something's off. But she's been researching whether humans are actually capable of doing that reliably. And the evidence is not reassuring.
+
+Dr. Adler-Milstein [9:19]: What we expect is that our clinicians who are using these tools will be able to identify when a hallucination has happened or when a tool is otherwise inaccurate or imperfect. And that's actually something that's really hard for humans to do in general.
+
+Alora [9:35]: The field is actively working on this, which feels important to say out loud.
+
+Acadia [9:40]: She was very clear about that. It's called automation bias, and Dr. Pageler named the mirror problem too, automation neglect, where experienced physicians dismiss what the AI flags because they trust their own instincts more. Both directions create risk. And somewhat comically, her leading solution is using AI to check the AI, one model acting as a judge of another model's output. Not perfect, but neither is a tired clinician at the end of a long shift.
+
+Alora [10:17]: The people building these systems are not pretending they're flawless, and honestly, that makes me trust the field more, not less.
+
+Episode 4 brought in a dimension that I don't think gets nearly enough attention in these conversations.
+
+Acadia [10:35]: Dr. Natalie Pageler at Stanford, pediatric intensivist and clinical informaticist, meaning she spent years in pediatric ICUs and now runs the clinical informatics division. AI in pediatrics is not just a scaled-down version of AI in adult medicine. It's genuinely different.
+
+Alora [10:57]: Because kids are not just small adults.
+
+Acadia [11:01]: Not even close. The data problem alone is significant. Kids are healthier than adults generally, so there is far less clinical data to train models on. And within pediatrics, a six-month-old and a fifteen-year-old are physiologically so different that a model trained on one age group can fail completely on another. She gave this example. The Apple Watch can detect abnormal heart rhythms, but it was designed and tested on adults. Now, teenagers are walking into clinics with arrhythmia alerts on their watches, and the clinicians have to figure out whether that signal is meaningful for that age. Which is happening constantly right now. But the bigger point she kept returning to is the timeline. For pediatrics, a decision made when someone is eight years old can affect their health at 40. This raises the stakes on getting it wrong, but it also means the upside is enormous.
+
+Dr. Pageler [12:08]: Interventions that we make in childhood can last a lifetime, and so you have to think about it cautiously because it could potentially negatively affect a lifetime, but also it's a huge opportunity. So if we make interventions in childhood, that could lead to years of healthier and more productive lives.
+
+Alora [12:31]: She also had that example about the appointment no-show model that I keep coming back to.
+
+Acadia [12:38]: It's the clearest illustration of how identical AI tools can produce completely opposite outcomes depending on how you choose to use them. Some health systems built a model that predicts which patients are likely to miss appointments, and use it to overbook their clinical schedules, keeping things efficient.
+
+Alora [13:02]: Which sounds reasonable until you ask who is most likely to miss the appointment.
+
+Acadia [13:09]: Families with the most barriers to access, transportation problems, work schedules without flexibility, childcare issues. So you've taken an AI model and used it to make care harder to access for exactly the people who already have the least. At Stanford Children's, they took the same model and flipped it. They call those families and ask what's in the way. Can we convert this to a telehealth visit? Can we help with transportation?
+
+Alora [13:41]: Same data. Completely different impact depending on the values behind the design decision.
+
+Acadia [13:50]: And someone has to make that decision. It's not a technology question. That's a people question. And that person could be a student listening to this right now.
+
+Alora [14:05]: There is one more piece of this that I don't think we can skip because it's the most tangible thing in the whole series for a student right now.
+
+Acadia [14:15]: Dr. Mayank Goel at Carnegie Mellon. He's never treated a patient. He's a computer scientist whose entire career is about turning consumer devices into medical tools. And his honest assessment of where wearables are right now is a little deflating. He said most people stop looking at their step count within a few months. The heart rate data sits unused. There is enormous potential in the devices we already carry, and we are barely using it.
+
+Alora [14:49]: So, what is actually possible with what already exists?
+
+Acadia [14:56]: His lab has built earbuds that measure blood pressure from just behind the ear, a smartwatch that detects medication levels through your skin, sensors that catch early signs of illness before you feel any symptoms. And right now, he's working on using AirPods and smartwatches to monitor children with ADHD during school. Not cameras, just movement and posture data, giving doctors a real window into what's actually happening in a classroom.
+
+Alora [15:26]: No cameras. The privacy constraint shapes the whole design.
+
+Acadia [15:32]: That constraint comes up everywhere in this field. Health data is inherently private, which means sharing it across research labs to build better models is genuinely difficult. There are labs all over the world working on nearly identical problems, and very little data flows between them. It's one of the biggest bottlenecks right now.
+
+Dr. Goel [15:56]: "If you can give me a 24/7 measure of blood pressure, I am certain we can cure most of the illnesses that humans face." So, because we knew that there is a champion in the field, a practitioner who believes that there is value in solving this problem, we didn't have a solution at that point, but we had some interesting ideas. And then we just ran with that.
+
+Alora [16:20]: Fifteen years running towards a problem you don't have a solution to yet. That's a different kind of motivation than anything we've heard from the clinical guests.
+
+Acadia [16:31]: And there's one more guest, Dr. Erin Holve. She spent decades building the data system and writing the policy frameworks that make everything we just described possible. She helped write the laws protecting your medical records. We'll get to her later. Her path and what she says about skills is some of the most practical advice in the entire series.
+
+Alora [16:56]: So that's what's happening right now. The question is, who's doing it? And none of the answers look like what you'd expect.
+
+Let's talk careers, because I think this is where most people have the biggest blind spots.
+
+Acadia [17:18]: Some of you might end up doing a job that doesn't exist yet.
+
+Alora [17:23]: What do you mean?
+
+Acadia [17:25]: Well, Dr. Longhurst and Dr. Pageler are both in a field called clinical informatics. The first board certification exam was in 2013. Before that, the field didn't officially exist. They didn't pick it from a list of options. It emerged, and they were ready for it.
+
+Alora [17:46]: And that's still happening right now.
+
+Acadia [17:51]: AI governance: people hired specifically to oversee whether AI tools are working fairly across different patients. That role barely existed five years ago. Nobody planned for that career at seventeen.
+
+Alora [18:08]: Which means there are fields being defined right now that will be fully established by the time students in high school today reach mid-career.
+
+Acadia [18:18]: That's the thing I most want students to sit with. This specific job you might end up doing in 35 years may not have a clear title today. That is not a reason to panic. It's a reason to build a broad, adaptable foundation rather than optimizing for a single track.
+
+Alora [18:39]: And what does that foundation actually look like? Let's go through the guests, because how they got there matters as much as where they ended up. None of these paths were straight.
+
+Acadia [18:54]: Dr. Longhurst: a pediatrician who took a year off between his third and fourth year of medical school to get a master's in healthcare informatics. His school had just started the program. He found a door that had just been unlocked and walked through it. He didn't know it would define his career.
+
+Alora [19:17]: Dr. Adler-Milstein.
+
+Acadia [19:21]: Started in management consulting, knew she cared about healthcare, but couldn't have told you what that meant as a job. Ended up at a health system in a research group almost by accident, realized she loved the research, went back for a PhD in a field that didn't have a graduate program specifically for what she wanted to study. She built the path as she walked it.
+
+Alora [19:49]: Dr. Wardi.
+
+Acadia [19:53]: Biomedical engineer who didn't feel engineering was his calling, volunteered at a hospital with no connections and fell in love with emergency medicine. His engineering background turned out to be exactly what he needed to build the AI models he's now known for. He just didn't know that when he made those earlier choices.
+
+Alora [20:16]: And that's the thing about this field: people in it know each other. Longhurst and Pageler trained in overlapping worlds. Dr. Wardi's engineering background put him in the same research circles as the people building the tools. Networks form early, and getting into them matters.
+
+Acadia [20:37]: More than most students realize, which is why the volunteer ask, the cold email, the "I'll help with whatever you need": that's not desperation. That's how this field actually works.
+
+Alora [20:53]: Dr. Erin Holve.
+
+Acadia [20:57]: Health Services Researcher. She helped write HIPAA, the federal law governing your medical privacy. But she started in high school being drawn to what she calls "big, messy questions", things that don't resolve cleanly. She worked in environmental policy, moved towards public health, and spent decades at the intersection of data, research, and legislation. She described her core skill as translation. She can talk to highly technical people and highly non-technical people and help them understand each other.
+
+Alora [21:34]: That is almost impossible to automate.
+
+Acadia [21:42]: She made exactly that point. And Dr. Goel, episode 6, has never treated a patient. He's a computer scientist and engineer at Carnegie Mellon. His entire career is about turning consumer devices into medical tools.
+
+Dr. Goel [21:58]: As far as I can recall, even in middle school, the projects I used to do were always about doing more from less. Instead of learning something new, what I always wanted to do was whatever I know so far, what's the best way I can use this to solve an interesting problem?
+
+Alora [22:16]: That framing applies to the whole field. These are people who looked at what already existed and asked better questions about it.
+
+Acadia [22:26]: The earbuds already exist. The smartwatches already exist. The electronic health record already exists. The question is, what are you doing with what's already there?
+
+Alora [22:41]: Which is actually a useful frame for students who don't know where to start. You don't need to invent the device. You need to ask a better question about one you already have.
+
+Acadia [22:53]: And his career advice for anyone at the beginning of this: if a problem excites you and you don't have the solution yet, keep it in your back pocket. When the technical breakthrough comes, whether it comes to you or to someone you know, you're already thinking about it.
+
+Which brings us to the main question for someone listening to this right now.
+
+Alora [23:27]: Concrete skills. What do you actually need to build for this field?
+
+Acadia [23:33]: And some of the answers surprised me. Dr. Goel said physics, not AI, not machine learning, not a specific coding language. Physics. And Dr. Erin Holve said reading, not a subject, not a tool, just the practice of reading carefully and thinking critically about what you've read. His reasoning is worth understanding. Physics is the part that doesn't change. The tools change, the frameworks change, the languages change. But the physical principles that allow you to measure blood pressure from sound waves, or detect medication levels through the skin, those are grounded in physics established a century ago. If you understand why two things are related, you can find that relationship in data regardless of what tools exist. If you only know how to run the current algorithm, you're depending on whoever designs the next one.
+
+Alora [24:37]: And Dr. Holve's answer, reading critically, is about something similar. If you can assess whether a source is credible, notice when a claim is oversimplified, evaluate whether the evidence actually supports the conclusion, that skill applies everywhere, including AI outputs.
+
+Dr. Holve [24:58]: Read a lot. Be a critical thinker. There's just no substitute for reading. I know you've joked about the fact that I'm a big reader, right? You see those books that I bring with me everywhere, digital books, right? And so if you read primary sources, if you are really engaged in what you're hearing and learning about, it's a lot easier to discern or understand some of the things that might come out of an AI summary.
+
+Alora [25:24]: Dr. Adler-Milstein named writing, which surprised me in a technical field.
+
+Acadia [25:31]: She was emphatic about it. The ability to get a research grant, publish in a significant journal, make your ideas matter beyond your own desk. All of it depends on whether you can write clearly. She said it's the most underappreciated skill in research careers, and has spent a significant portion of her doctoral training on it.
+
+Alora [25:56]: Dr. Longhurst talked about systems thinking.
+
+Acadia [26:01]: He said medicine trains people to treat the individual in front of them, which remains essential. But healthcare increasingly needs people who can design processes that produce good outcomes across entire populations. Not just "How do I treat this patient?" but "How do I build the system so every patient gets treated well?" He said new medical students are building this into their curriculum explicitly because they see the gap, and it connects directly to what Dr. Pageler does. She described her shift from treating one patient at a time to redesigning the system so every pediatrician can provide better care.
+
+Alora [26:45]: None of these are technical skills in the narrow sense.
+
+Acadia [26:50]: Physics, writing, critical reading, and systems thinking.
+
+Alora [26:56]: Tools are changing too fast for any specific technical skill to be the whole answer. What doesn't change is the ability to understand why something works, communicate it clearly, and see how it fits into a larger system.
+
+I want to name something before we get to the action piece, because I don't want students, parents, or counselors walking away thinking this field is purely exciting. There are real tensions here that show up across almost every conversation.
+
+Acadia [27:30]: Go ahead.
+
+Alora [27:33]: Privacy. Your health data is some of the most sensitive information that exists about you. And the more powerful AI gets at using this data, the more valuable it becomes to researchers, to health systems, and to companies. Dr. Holve helped write the regulations meant to protect it. But she raised something that I think is genuinely underappreciated.
+
+Acadia [27:59]: The chatbot problem.
+
+Alora [28:03]: Right. If you enter your health information into a commercial AI product, a chatbot, an app, a large language model, that information may not be protected by HIPAA because you chose to put it there. The law protecting your medical records at a doctor's office does not automatically follow you into a consumer application.
+
+Acadia [28:26]: This is happening right now. People are using these tools for health questions constantly. It's not just a hypothetical future risk.
+
+Alora [28:37]: And then there's the equity issue. Dr. Pageler's no-show model is the clearest example, but it came up everywhere. The same AI tool can widen disparities in care or close them, depending entirely on what the people using it chose to do with it. That is not a technology question. It's a values question, and someone has to answer it.
+
+Acadia [29:00]: Dr. Wardi made a related point. The hospitals most likely to successfully implement AI are also the most resourced to do it carefully, to measure outcomes, to have physicians involved in design, to catch problems and correct them. The hospitals serving communities with the greatest need are often the least equipped to do all of that. So the technology exists. Whether it reaches everyone equitably is a separate problem, and that problem needs people who understand both the technology and the policy.
+
+Alora [29:40]: All right, concrete. What do you actually do if this has sparked something?
+
+Acadia [29:46]: I asked every guest some version of this, and I want to frame it as a real progression, not a list of vague suggestions. Dr. Wardi walked into a hospital with no connections and asked to volunteer. That is still the most direct way to find out whether the clinical environment is somewhere you want to spend your time. And it is the start of building a network that will matter later. Don't wait for a formal program to exist. Find a hospital, a clinic, a research lab, and ask. He said explicitly: if someone doesn't respond, don't read that as a rejection. Everyone in medicine is overwhelmed. Try again, ask someone else, keep going.
+
+Alora [30:34]: Dr. Holve's version of that for research and policy is to start noticing problems in your own environment. What is inefficient, inequitable, or broken at your school, your community, or your neighborhood. What would you want to understand better? Research careers begin with a habit of noticing things and wanting to know why.
+
+Acadia [30:58]: Dr. Pageler's advice was about breadth. She had an engineering background, went to medical school, and found intersections she never anticipated. Don't prune your interests too early. The combination that feels random right now may be exactly what makes you valuable later.
+
+Alora [31:19]: And for anyone who's already in a degree and worried they chose wrong, every single person we spoke to made at least one major pivot. None of them started where they ended up.
+
+Acadia [31:30]: That's not a consolation. That's the pattern.
+
+Alora [31:37]: And Dr. Goel's advice is the one I keep thinking about.
+
+Dr. Goel [31:42]: Build more bridges, learn more from others, and then see when you do that, you are able to amplify the kind of impact you can have, the kind of solutions you can build. And that is something that I learned more in grad school and after coming to CMU, I would have ideally liked to learn that slightly sooner.
+
+Alora [31:59]: The work that matters in this field is almost never done alone. It's done at the seams between disciplines.
+
+Acadia [32:08]: Policy researchers working with engineers, data scientists working with ethicists. The people doing the most interesting work are the ones who know how to move between those worlds.
+
+Alora [32:25]: The entry points into this field are genuinely diverse. Computer science, biology, public health, writing, law, ethics, and nursing. There is meaningful work at every one of those intersections. The students who will do well here are not necessarily the ones who know the most about AI right now. They're the ones who are curious, who can communicate across disciplines, and who have built enough of a foundation in science, in writing, in systems thinking, that they can keep learning as the tools change.
+
+Acadia [33:02]: And if you're an educator building curriculum around any of this, or a counselor helping students navigate it, we have free resources at pathsofcuriosity.com. Guides built around every episode of this series, ready to be used in a classroom or advisory session.
+
+Dr. Longhurst said something that I think is worth ending on for this section.
+
+Dr. Longhurst [33:30]: Think about the arc of your entire career, which will be 30 or 40 years. It's really impossible to predict where things are going. And so in that kind of context, what's more important is not thinking about what might make you more useful or give you the skills you'll need, because that might work for three years or five years, but we all have to be constant learners. We're all picking up new skills and new experiences all the time, right? I think what's much more important is being driven by that passion and curiosity. And so as your high school counselor would say, I think the most important thing is choosing something that you love. Go into it for the right reasons, not because your parents tell you or because you think you might be interested, but explore it. And whatever it is that you love so much that you would do it for free, if you can figure out how to get paid to do that, then you'll be a happy camper your whole career.
+
+Alora [34:25]: I want to end with something Dr. Adler-Milstein said that I've been sitting with since her episode. She was talking about where AI in healthcare is ultimately headed. And she said the biggest question isn't what AI can do. It's about who the decision maker is. Right now, humans are still the gatekeepers. AI helps them do their jobs better. But the real transformation, the version that changes healthcare fundamentally, is when AI operates at a scale no individual human can manage. Running a health system, thinking across an entire population. And our question was: are we ready for that? Do we have the governance structures, the ethical frameworks, the policy tools to manage that responsibly?
+
+Acadia [35:16]: And the honest answer right now is: not entirely.
+
+Alora [35:20]: Which means the people who build those structures are either in school right now or just starting their careers. That's not abstract. That's a real opening.
+
+Acadia [35:31]: That's the thing that stayed with me most across all six conversations. It's not just that the field is exciting, it's that it's genuinely unfinished. The most important work hasn't been done yet.
+
+All six episodes of the AI and Healthcare mini-series are linked in the show notes. If you're not sure where to start, pick the guest whose work connects with something you already care about. Clinical medicine? Start with Dr. Wardi or Dr. Longhurst. Policy and data? Dr. Adler-Milstein or Dr. Holve. Building the technology? Dr. Goel. Pediatrics or system design? Dr. Pageler.
+
+Alora [36:17]: And everything we mentioned today: the Career Landscape Map, What's Your Spark?, Real Path Cards for all six guests, First Steps, and Teach This for our educators. All of it is free at pathsofcuriosity.com. Every link is now in the show notes.
+
+Acadia [36:36]: We also want to hear from you. If something in this series sparked a question, if you reached out to someone, if you signed up to volunteer somewhere, let us know. That's the whole point.
+
+Alora [36:53]: This has been Paths of Curiosity in an AI World. I'm Alora,
+
+Acadia [36:59]: and I'm Acadia. Until then, stay curious.

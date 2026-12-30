@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>What's Your Spark? | Paths of Curiosity in an AI World</title>
+  <title>What's Your Spark? Science &amp; Discovery</title>
 <meta name="description" content="A free quiz for students: find out which corner of Science &amp; Discovery fits how you think."/>
 <!-- link preview:start -->
 <link rel="canonical" href="https://pathsofcuriosity.com/Q4%20Resources/Q4_Whats_Your_Spark_Quiz.html"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Paths of Curiosity in an AI World"/>
-<meta property="og:title" content="What&#x27;s Your Spark?"/>
+<meta property="og:title" content="What&#x27;s Your Spark? Science &amp; Discovery"/>
 <meta property="og:description" content="A free quiz for students: find out which corner of Science &amp; Discovery fits how you think."/>
 <meta property="og:url" content="https://pathsofcuriosity.com/Q4%20Resources/Q4_Whats_Your_Spark_Quiz.html"/>
 <meta property="og:image" content="https://pathsofcuriosity.com/img/share/quiz-q4.jpg?v=f76a577190"/>
@@ -19,7 +19,8 @@
 <meta name="twitter:card" content="summary_large_image"/>
 <!-- link preview:end -->
   <link rel="stylesheet" href="../fonts/fonts.css"/>
-  <style>
+  <script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
+<style>
     :root {
       --teal: #255ff1;
       --teal-light: #5b87f5;
@@ -159,7 +160,7 @@
     .q-number {
       width: 26px;
       height: 26px;
-      background: rgba(255,255,255,0.2);
+      background: rgba(8,30,106,0.6);
       border-radius: 50%;
       font-size: 12px;
       font-weight: 700;
@@ -764,10 +765,74 @@
   .copy-note { font-size: 14px; margin: 8px 0 0; min-height: 1.4em; }
   @media (max-width: 700px) { .site-bar .home { flex-basis: 100%; } }
   @media print { .site-bar { display: none !important; } }
+ .view-btn { display: none; order: 2; margin-left: 0; flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #8fb0ff; background: none; color: #fff; font: 600 14px/1 'DM Sans', Arial, sans-serif; white-space: nowrap; cursor: pointer; } html[data-js] .view-btn { display: inline-flex; align-items: center; } .view-btn:hover { background: rgba(143,176,255,0.2); } .view-btn .to-dark, html[data-view="light"] .view-btn .to-light { display: none; } html[data-view="light"] .view-btn .to-dark { display: inline; } html[data-view="light"] .view-btn { color: #0a1140; border-color: #0f38a0; } @media print { .view-btn { display: none !important; } }
+/* Bigger words on screen. Printed pages keep their size. */
+@media screen { .eyebrow, .podcast-badge, .quarter-label, .instructions, .q-number, .section-title, .spark-title, .spark-card-body p, .cluster-pill, .score-title, .score-label, .score-tally, .series-note-title, .series-row, .series-tag, .footer-left p, .footer-right .site, .footer-right .tagline, .calc-btn, .print-btn, .qr-caption { font-size: 13px; } .spark-subtitle, .start-action, .series-sub, .print-notice-text { font-size: 14px; } }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] { --white: #0a1140; --gray: #4a5578; --gold: #0f38a0; --teal-light: #0f38a0; --teal-pale: #fffdf9; --teal-mid: #c9d8fb; --gray-light: #f7f4ed; --gold-pale: #fdf5dc; --gold-light: #fdf5dc; color-scheme: light; }
+html[data-view="light"] body { background: #f7f4ed; }
+html[data-view="light"] .page { background: #fffdf9; }
+html[data-view="light"] .podcast-badge { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .question-header { background: #e9f2ff; }
+html[data-view="light"] .q-number { background: #fffdf9; color: #0a1140; }
+html[data-view="light"] .question-text { color: #0a1140; }
+html[data-view="light"] .options-grid { background: #fffdf9; }
+html[data-view="light"] .option:hover { background: #fffdf9; }
+html[data-view="light"] .spark-card-header.teal { background: #e9f2ff; }
+html[data-view="light"] .spark-card-header.dark { background: #fffdf9; }
+html[data-view="light"] .spark-card-header.teal-light { background: #e9f2ff; }
+html[data-view="light"] .spark-title { color: #0a1140; }
+html[data-view="light"] .spark-subtitle { color: #2c345a; }
+html[data-view="light"] .spark-card-body { background: #fffdf9; }
+html[data-view="light"] .score-col { background: #fffdf9; }
+html[data-view="light"] .score-col.gold-top { border-top-color: #d5d2c8; }
+html[data-view="light"] .score-col.dark-top { border-top-color: #66749c; }
+html[data-view="light"] .score-tally { color: #0f38a0; }
+html[data-view="light"] .score-tally.dark { color: #0f38a0; }
+html[data-view="light"] .series-tag { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .series-tag.coming { background: #fdf5dc; }
+html[data-view="light"] .calc-btn { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .calc-btn:hover { background: #e9f2ff; }
+html[data-view="light"] .print-notice-text { color: #0f38a0; }
+html[data-view="light"] .print-notice-text strong { color: #0f38a0; }
+html[data-view="light"] .print-btn { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .print-btn:hover { background: #e9f2ff; }
+html[data-view="light"] :focus-visible { outline-color: #d5d2c8 !important; }
+html[data-view="light"] .option:focus-within { outline-color: #d5d2c8; }
+html[data-view="light"] .cluster-subtitle, html[data-view="light"] .spark-subtitle { color: #2c345a !important; }
+html[data-view="light"] .spark-letter { background: #f7f4ed; color: #2c345a; }
+html[data-view="light"] .spark-card-header.teal { background: #e9f2ff; }
+html[data-view="light"] .spark-card-header.gold { background: #fdf5dc; }
+html[data-view="light"] .spark-card-header.teal .spark-title, html[data-view="light"] .spark-card-header.teal .spark-subtitle { color: #2c345a !important; }
+html[data-view="light"] .spark-c .cluster-pill { color: #8a2a1c; background: #fffdf9; }
+html[data-view="light"] .spark-d .cluster-pill { color: #0f38a0; background: #fffdf9; }
+html[data-view="light"] .spark-c .start-action strong { color: #8a2a1c; }
+html[data-view="light"] .spark-d .start-action strong { color: #0f38a0; }
+html[data-view="light"] .score-col.gold-top { border-top-color: #d5d2c8; }
+html[data-view="light"] .score-tally { color: #0f38a0; }
+html[data-view="light"] .score-tally.gold { color: #0f38a0; }
+html[data-view="light"] .score-tally.dark { color: #8a2a1c; }
+html[data-view="light"] .score-tally.teal-light { color: #0f38a0; }
+html[data-view="light"] .site-bar { background: #fffdf9; }
+html[data-view="light"] .site-bar a { color: #0a1140; }
+html[data-view="light"] .site-bar .home span { color: #0f38a0; }
+html[data-view="light"] .site-bar a:focus-visible, html[data-view="light"] .next-links a:focus-visible, html[data-view="light"] .copy-btn:focus-visible, html[data-view="light"] .quarter-label a:focus-visible { outline-color: #d5d2c8; }
+html[data-view="light"] .next-links a { color: #0f38a0; }
+html[data-view="light"] .copy-btn { border-color: #66749c; color: #0a1140; }
+html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
+html[data-view="light"] .start-action { font-style: normal; color: #2c345a; }
+html[data-view="light"] .start-action.start-action strong { color: #0f38a0; }
+html[data-view="light"] .spark-card .cluster-pill.cluster-pill { background: #e9f2ff; color: #0f38a0; border-color: #c9d8fb; }
+html[data-view="light"] .calc-btn, html[data-view="light"] .calc-btn:hover { background: #0a1140; color: #fff; }
+html[data-view="light"] [style="font-size:11px;color:#666;margin-top:10px;"] { color: #2c345a !important; }
+}
+/* END LIGHT VIEW */
 </style>
+<link rel="stylesheet" href="../css/explore.css?v=bf93988654"/>
 </head>
 <body>
-<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q4.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a></nav>
+<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q4.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a><!-- explore:start (made by explore.py) --><details class="xp"><summary>Explore</summary><div class="xp-panel"><div class="xp-g"><p class="xp-h" id="xp-1">Find your path</p><ul aria-labelledby="xp-1"><li><a class="xp-a" href="../career-quiz.html"><b>Career quiz</b> <span>Seven questions, then jobs to look up</span></a></li><li><a class="xp-a" href="../majors.html"><b>100 college majors</b> <span>How AI is changing each one</span></a></li><li><a class="xp-a" href="../majors/compare.html"><b>Compare two majors</b> <span>See them side by side</span></a></li><li><a class="xp-a" href="../careers.html"><b>Career library</b> <span>What jobs pay, and ways in</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-2">Hear from our guests</p><ul aria-labelledby="xp-2"><li><a class="xp-a" href="../bookshelf.html"><b>Guest Bookshelf</b> <span>Books they wrote and recommend</span></a></li><li><a class="xp-a" href="../topic-finder.html#questions"><b>Big questions</b> <span>Can AI be fair? See what they said</span></a></li><li><a class="xp-a" href="../clip-guide.html"><b>Short clips</b> <span>A few minutes from each interview</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-3">Try something</p><ul aria-labelledby="xp-3"><li><a class="xp-a" href="../games.html"><b>Games</b> <span>Do a small part of a real job</span></a></li><li><a class="xp-a" href="../majors/challenge.html"><b>Three-major challenge</b> <span>Pick three, then print a card</span></a></li><li><a class="xp-a" href="../email-someone.html"><b>Email someone</b> <span>Write to a person whose job you like</span></a></li><li><a class="xp-a" href="../index.html#resources"><b>Free resources</b> <span>Maps, quizzes and guides to print</span></a></li></ul></div></div></details><!-- explore:end --><button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button></nav>
 <main class="page">
 
   <!-- PRINT NOTICE -->
@@ -791,7 +856,7 @@
 
   <!-- INTRO -->
   <div class="intro-box">
-    <p>Science and engineering aren't one thing, and neither are the careers inside them. Some people want to <strong>find out what everything is made of.</strong> Others want to <strong>read the signals coming from space.</strong> Some want to <strong>build models and simulations</strong> of things no one can watch happen. Others want to <strong>build the instruments</strong> that make discovery possible. All of these matter, and AI is changing every one of them. This quiz helps you figure out where <em>you</em> might fit.</p>
+    <p>There are many ways to do science. Some people <strong>find out what everything is made of.</strong> Some <strong>read the signals coming from space.</strong> Some <strong>build models and simulations.</strong> Some <strong>build the instruments.</strong> Which sounds like <em>you?</em></p>
   </div>
 
   <div class="instructions web-only">→ Pick one answer per question, then tap See My Spark.</div>
@@ -1043,9 +1108,9 @@
     <div class="series-row">
       <span class="series-tag">Q4</span>
       <span class="series-desc">Science &amp; Discovery</span>
-      <span class="series-sub">— 6 episodes · the series this quiz goes with</span>
+      <span class="series-sub">— 6 episodes + recap · the series this quiz goes with</span>
     </div>
-    <p style="font-size:11.5px;color:var(--gray);margin-top:10px;">Each mini-series connects your spark to a new field. Your Spark C in science might look like Spark B in data and behavior: the same curiosity, a different domain. Take the quiz for every quarter and see what stays the same.</p>
+    <p style="font-size:11.5px;color:var(--gray);margin-top:10px;">Take the quiz for every quarter and see what stays the same.</p>
   </div>
 
   <!-- FOOTER -->
@@ -1118,6 +1183,7 @@
       const box = document.getElementById('resultBox');
       box.style.display = 'block';
       box.innerHTML = `<h3>Almost there!</h3><p>Answer at least 6 questions to see your result.</p>`;
+      box.focus({preventScroll: true});
       return;
     }
 
@@ -1151,5 +1217,7 @@
     box.focus({preventScroll: true});
   }
 </script>
+<script src="../js/light-view.js"></script>
+<script src="../js/explore.js?v=1e447e5f4f"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -20,18 +20,22 @@
 <!-- link preview:end -->
 <link rel="icon" href="favicon.png" type="image/png"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <link rel="stylesheet" href="fonts/fonts.css"/>
-<link rel="stylesheet" href="css/pages.css?v=f417e543e2"/>
+<link rel="stylesheet" href="css/pages.css?v=a3a6591c37"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
-.nav-links{display:flex;align-items:center;list-style:none;margin:0;padding:0}
-@media (max-width:900px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
+.nav-links{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}
+@media (max-width:1180px){.nav-links{display:none}.site-nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:flex-start}}</style>
+<link rel="stylesheet" href="css/explore.css?v=bf93988654"/>
 </head>
 <body data-page="Accessibility">
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site"><nav class="site-nav" aria-label="Main">
   <a href="index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P↗C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
+  <button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button>
+  <a href="topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="nav-links"><li><a href="episodes.html">Episodes</a></li><li><a href="index.html#about">2027 Season</a></li><li><a href="index.html#resources">Resources</a></li><li><a href="bookshelf.html">Bookshelf</a></li><li><a href="start-here.html">Students</a></li><li><a href="teach-this.html">Teach This</a></li><li><a href="about.html">About Us</a></li><li><a href="press.html">Press</a></li><li><a href="index.html#contact" class="nav-cta">Contact</a></li></ul>
+  <ul class="nav-links" id="nav-links"><li><a href="episodes.html">Episodes</a></li><li><details class="xp"><summary>Explore</summary><div class="xp-panel"><div class="xp-g"><p class="xp-h" id="xp-1">Find your path</p><ul aria-labelledby="xp-1"><li><a class="xp-a" href="career-quiz.html"><b>Career quiz</b> <span>Seven questions, then jobs to look up</span></a></li><li><a class="xp-a" href="majors.html"><b>100 college majors</b> <span>How AI is changing each one</span></a></li><li><a class="xp-a" href="majors/compare.html"><b>Compare two majors</b> <span>See them side by side</span></a></li><li><a class="xp-a" href="careers.html"><b>Career library</b> <span>What jobs pay, and ways in</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-2">Hear from our guests</p><ul aria-labelledby="xp-2"><li><a class="xp-a" href="bookshelf.html"><b>Guest Bookshelf</b> <span>Books they wrote and recommend</span></a></li><li><a class="xp-a" href="topic-finder.html#questions"><b>Big questions</b> <span>Can AI be fair? See what they said</span></a></li><li><a class="xp-a" href="clip-guide.html"><b>Short clips</b> <span>A few minutes from each interview</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-3">Try something</p><ul aria-labelledby="xp-3"><li><a class="xp-a" href="games.html"><b>Games</b> <span>Do a small part of a real job</span></a></li><li><a class="xp-a" href="majors/challenge.html"><b>Three-major challenge</b> <span>Pick three, then print a card</span></a></li><li><a class="xp-a" href="email-someone.html"><b>Email someone</b> <span>Write to a person whose job you like</span></a></li><li><a class="xp-a" href="index.html#resources"><b>Free resources</b> <span>Maps, quizzes and guides to print</span></a></li></ul></div></div></details></li><li><a href="start-here.html">Students</a></li><li><a href="teach-this.html">Teachers</a></li><li><a href="counselors.html">Counselors</a></li><li><a href="families.html">Families</a></li><li><a href="about.html">About</a></li><li><a href="index.html#contact" class="nav-cta">Contact</a></li></ul>
 </nav></header>
 <main id="main">
 <div class="hero"><div class="wrap">
@@ -42,20 +46,20 @@
 <section aria-label="Accessibility"><div class="wrap doc">
 <h2>What we’ve done</h2>
   <ul>
-    <li>Every Year 1 interview has a full <a href="transcripts.html">transcript</a>.</li>
+    <li>Every Year 1 interview has a full <a href="transcripts.html">transcript</a> and corrected captions on YouTube.</li>
     <li>Text and buttons meet WCAG contrast ratios, and every page works with a keyboard, with a visible focus outline.</li>
     <li>A “Skip to main content” link, labelled form fields, and headings and landmarks that screen readers can follow.</li>
     <li>The episode lists and resource tabs tell screen readers whether they are open, and the resource tabs work with the arrow keys.</li>
     <li>Animations switch off if your device is set to reduce motion.</li>
-    <li>The page works on phones and when zoomed to 200%, with a menu on small screens.</li>
+    <li>Pages work on phones and when zoomed to 400%, with a menu on small screens.</li>
+    <li>PDFs have a title, a language, headings, table headings, picture descriptions and link descriptions that screen readers can use.</li>
     <li>Every resource is free to download, so it can be used with your own assistive tools.</li>
   </ul>
 
   <h2>What isn’t fully accessible yet</h2>
   <ul>
-    <li><strong>Captions on YouTube:</strong> we’ve made corrected captions for every Year 1 interview and are adding them to the videos. Until a video has them, YouTube shows its automatic captions.</li>
-    <li><strong>Word and PDF files:</strong> the downloadable guides haven’t been fully checked with screen readers.</li>
-    <li><strong>Career Landscape Maps and quizzes:</strong> these pages haven’t yet been tested to the same standard as the main site.</li>
+    <li><strong>Word and PDF files:</strong> we’ve checked these with automated tools, but nobody has read them all the way through with a screen reader yet.</li>
+    <li><strong>Small print:</strong> parts of the Educator Guides use small type (8.5 point). You can make it bigger in the Word version.</li>
   </ul>
   <p>We’re working on these. If you need any resource in another format, such as plain text or large print, email us and we’ll make it for you.</p>
 
@@ -63,7 +67,7 @@
   <p>If something on this site doesn’t work for you, please write to <a href="mailto:pathsofcuriosity@gmail.com">pathsofcuriosity@gmail.com</a> and say which page and what happened. We aim to reply within one week.</p>
 
   <h2>How we checked</h2>
-  <p>We reviewed the site ourselves against WCAG 2.2 AA in December 2026, including contrast measurements, keyboard-only use and a phone-sized screen. This is a self-assessment, not an outside audit.</p>
+  <p>We checked every page and download ourselves against WCAG 2.2 AA in December 2026. We used automated tools (axe for web pages, veraPDF for PDFs), measured contrast, and tested the main page types with only a keyboard, on a phone-sized screen and with wider text spacing. Automated tools can’t find every problem, and we haven’t yet tested with people who use screen readers or other assistive tools. This is a self-assessment, not an outside audit.</p>
 
   <p class="updated">Last updated: December 2026</p>
 </div></section>
@@ -71,10 +75,13 @@
   <div class="footer-left">
     <p class="footer-title">Paths of <span>Curiosity</span> in an AI World</p>
     <p>© <span data-year>2026</span> Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · CC BY-NC-SA 4.0</p>
+    <p>Follow the show on <a href="https://www.instagram.com/pathsofcuriositypod/">Instagram</a> and <a href="https://www.tiktok.com/@pathsofcuriositypod">TikTok</a></p>
   </div>
-  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="episodes.html">All episodes</a><a href="index.html#about">2027 season</a><a href="year-1.html">2026 season</a><a href="topic-finder.html">Topic finder</a><a href="transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="start-here.html">Start here</a><a href="careers.html">Career library</a><a href="bookshelf.html">Guest Bookshelf</a><a href="families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="teach-this.html">Teach This</a><a href="lessons.html">Lessons</a><a href="index.html#resources">Resources</a><a href="counselors.html">Counselors</a><a href="feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="about.html">About us</a><a href="press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></div></div>
+  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="episodes.html">All episodes</a><a href="index.html#about">2027 season</a><a href="year-1.html">2026 season</a><a href="topic-finder.html">Search</a><a href="transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="start-here.html">Start here</a><a href="career-quiz.html">Career quiz</a><a href="games.html">Games</a><a href="careers.html">Career library</a><a href="majors.html">100 college majors</a><a href="bookshelf.html">Guest Bookshelf</a><a href="families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="teach-this.html">Teach This</a><a href="lessons.html">Lessons</a><a href="index.html#resources">Resources</a><a href="counselors.html">Counselors</a><a href="feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="about.html">About us</a><a href="how-we-make-it.html">How we make it</a><a href="be-a-guest.html">Be a guest</a><a href="press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></div></div>
 </div></footer>
 <script src="js/site.js?v=48c273f7e8"></script>
-<script src="js/pages.js?v=4a4c1bf6bf"></script>
+<script src="js/pages.js?v=53e418ed8e"></script>
+<script src="js/light-view.js?v=5f2177f573"></script>
+<script src="js/explore.js?v=1e447e5f4f"></script>
 </body>
 </html>
