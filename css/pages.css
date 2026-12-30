@@ -524,3 +524,12 @@ blockquote.paste { margin-top: 16px; font-family: 'DM Sans', Arial, sans-serif; 
 .sf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 8px 36px; }
 .sf ul { list-style: none; margin-top: 6px; } .sf li { border-top: 1px solid var(--line); padding: 8px 0 10px; }
 .sf a { font-weight: 700; color: #fff; display: inline-block; padding: 4px 0; } .sf span { display: block; font-size: 15px; line-height: 1.45; color: var(--text); }
+
+/* One guest quote with a link to the episode: said() in tools/guest-pages/guest_quotes.py */
+.v-say { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.v-say blockquote { border: 0; padding: 0; margin: 0; max-width: 42em; color: inherit; font-size: 19px; line-height: 1.35; } .v-say blockquote p { font-size: 19px; line-height: 1.35; color: inherit; }
+.v-say blockquote + p { padding: 0; margin-top: 4px; font-size: 15px; max-width: none; } .v-say .hear { display: inline-block; font-weight: 600; }
+.wrap > .v-say { margin-top: 28px; } .band .v-say, .wrap > .v-say blockquote { color: var(--white); }
+.g-band .v-say, .g-band .v-say :is(blockquote, p, a) { color: #0a1140; border-color: rgba(10,17,64,.3); }
+.three .v-say { grid-column: 1 / -1; margin-top: 0; border-color: rgba(10,17,64,.3); } .three .v-say blockquote { color: #0a1140; } .three .v-say a { color: #0f38a0; }
+@media print { .v-say .hear { display: none; } }

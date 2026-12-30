@@ -13,6 +13,7 @@ Pay, schooling and outlook are in career_facts.json: run fetch_career_facts.py o
 """
 import html, json, pathlib, re, sys
 import connect
+from guest_quotes import said
 from job_games import GAMES
 HERE = pathlib.Path(__file__).resolve().parent
 e = html.escape
@@ -662,6 +663,7 @@ def library_body(gs):
     <div class="job-filters" role="group" aria-label="How much school">{btn}</div>
     <p class="fine" id="job-status" role="status"></p>
   </div>
+  {said("clarence-okoh", "a lot of the jobs I\u2019ve done didn\u2019t actually exist when I was a kid.", "[Clarence Okoh], civil rights lawyer")}
   {groups}
   <p class="note" id="pay-note" tabindex="-1"><span aria-hidden="true">* </span>Pay is the {year} U.S. midpoint, and pay, schooling and outlook come from the Department of Labor (<a href="https://www.mynextmove.org/">My Next Move</a> and <a href="https://www.onetonline.org/">O*NET OnLine</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, wording shortened). Pay where you live may differ, so check your own state. \u201cNo four-year degree needed\u201d jobs may still take training, a license or a two-year degree. Quotes are from our interviews. <a href="index.html?page=careers.html#mistake">Spot a mistake? Tell us.</a></p>
 </div>

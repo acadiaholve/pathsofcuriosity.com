@@ -5,6 +5,7 @@ for students: each page shows pay, education and job outlook. Codes checked Dec 
 Add careers here when a new series comes out; each needs at least one series number.
 """
 import html
+from guest_quotes import said
 e = html.escape
 
 ONET = "https://www.mynextmove.org/profile/summary/"
@@ -59,6 +60,7 @@ def body(series, q_icon):
   <h2 id="quiz">Take a quiz</h2>
   <p>Not sure what you like yet? Start with the career quiz.</p>
   <div class="btns"><a class="btn solid" href="career-quiz.html">Take the career quiz</a></div>
+  {said("maura-grossman", "When I was at Brown University, I had no idea what I wanted to be when I grew up.", "[Dr. Maura Grossman], who became a psychologist, then a lawyer, then a computer science professor")}
   <p class="alt-plan">Already have a favorite topic? Take its five-minute quiz.</p>
   <ul class="picks">{quizzes}</ul>
 </div></section>

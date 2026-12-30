@@ -4,6 +4,7 @@ The job games themselves are in job_games.py and js/job-games.js. The page only 
 """
 import html, json
 import careers, majors, path_game
+from guest_quotes import said
 from job_games import GAMES
 e = html.escape
 SHORT = {"health": "Health", "law": "Law", "people": "People and money", "science": "Science", "trades": "Hands-on", "arts": "Arts"}
@@ -41,6 +42,7 @@ def body(gs):
     <div class="jg-row jg-next"><button type="button" class="jg-b f" id="jg-deal">Try another job</button><a id="jg-more" href="careers.html"></a></div>
     <script type="application/json" id="job-game-data">{blob}</script></div>
   <p><a href="careers.html">See all {len(deck)} jobs</a></p>
+  {said("daniel-whiteson", "how do you know you don\u2019t want something until you try it?", "[Dr. Daniel Whiteson], physicist")}
 </div></section>
 <section class="g-band" id="feed" aria-labelledby="g-feed" data-c="feed"><div class="wrap">
   <h2 id="g-feed">Teach the feed</h2>
