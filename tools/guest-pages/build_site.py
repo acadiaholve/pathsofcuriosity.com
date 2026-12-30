@@ -478,6 +478,7 @@ def series_page(q, eps, gs):
     qnav = "".join(f'<a class="btn" href="{YEAR}-q{n}.html"{" aria-current=\"page\"" if n == q else ""}>Q{n} \u00b7 {e(SERIES[n]["short"])}</a>' for n in SERIES)
     qnav += f'<a class="btn" href="{NEXT_YEAR}-q{NEXT["q"]}.html">{NEXT_YEAR} \u00b7 {e(NEXT["title"])}</a>'
     res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in s["res"])
+    res += f'<li><a class="btn" href="../teach-this.html#q{q}">Lessons, activity kit, slides and clips</a></li>'
     pf = [g for g in gs if g["q"] == q and g["has_pf"]]
     pfl = "".join(f'<li><a class="btn" href="../path-finder/{pf_stem(g)}.pdf" data-track="Path Finder {num(g)}|download-color">Episode {g['ep']}: {e(g["name"])}</a></li>' for g in pf)
     pf_block = (f'''<h3 style="margin-top:28px">Path Finders: collect all six</h3><p>Printable 4 \u00d7 6 cards that trace each guest\u2019s path from college to today.</p><ul class="btns" style="list-style:none">{pfl}</ul><p style="margin-top:12px">Printing for a class? <a href="../teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">Get all six in one low-ink PDF</a>.</p>'''
@@ -553,6 +554,7 @@ def topic_page(q, eps, gs):
         ss = SERIES[qq]
         cards = "".join(ep_card(ep, by.get((qq, ep["ep"])), up) for ep in eps if ep["q"] == qq)
         res = "".join(f'<li><a class="btn" href="../{h}" data-track="{e(n)}|view">{e(t)}</a></li>' for t, h, n in ss["res"])
+        res += f'<li><a class="btn" href="../teach-this.html#q{qq}">Lessons, activity kit, slides and clips</a></li>'
         sections += f'''<section aria-labelledby="run-{yr}-q{qq}"><div class="wrap">
   <p class="eyebrow">{yr} \u00b7 Q{qq}</p>
   <h2 id="run-{yr}-q{qq}">{e(ss['sub'])}</h2>
