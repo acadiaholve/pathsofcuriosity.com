@@ -69,9 +69,9 @@ P = {
   ("studied", "Spark", "BTech in computer science, GGSIP University, India", "Always about \u201c**doing more with less**.\u201d"),
   ("studied", "", "MS in computer science, Georgia Tech", ""),
   ("studied", "Fork", "PhD, University of Washington", "His advisors worked on health and on places with few resources."),
-  ("today", "", "Professor, Carnegie Mellon", "\u201cI talk more to **doctors** at this point than to computer scientists.\u201d"),
+  ("today", "", "Associate Professor, Carnegie Mellon", "\u201cI talk more to **doctors** at this point than to computer scientists.\u201d"),
  ],
- about="His lab has built earbuds that measure blood pressure, smartwatches that detect medication levels through the skin, and sensors that catch early signs of illness. His work has won best paper awards at CHI, UbiComp and MobiCom.",
+ about="His lab is testing ways for earbuds and watches to track health. His work has won best paper awards at CHI, UbiComp and MobiCom.",
  site=("https://www.hcii.cmu.edu/people/mayank-goel", "His Carnegie Mellon page")),
 "nathan-wessler": dict(
  stops=[
@@ -256,7 +256,7 @@ P = {
 "shohini-ghose": dict(
  stops=[
   ("moment", "Spark", "A curious kid in India", "Loved mysteries, puzzles and the unknown."),
-  ("studied", "Fork", "Physics and math, Miami University", "A **double major**. First quantum research one summer."),
+  ("studied", "Fork", "Physics and math, Miami University (Ohio)", "A **double major**. First quantum research one summer."),
   ("studied", "Leap", "PhD in physics, University of New Mexico", "Finished **just as quantum computing took off**."),
   ("today", "", "Professor, Wilfrid Laurier University", "Founded its Centre for Women in Science."),
  ],

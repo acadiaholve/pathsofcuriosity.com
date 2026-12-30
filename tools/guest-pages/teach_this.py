@@ -93,12 +93,14 @@ def body(series, gs, q_icon, guest_href):
     vid = clip_guide.video(tg["episode"], c["start"])
     missing = set(by) - {k for _, it in SUBJECTS for k, _ in it}
     if missing: raise SystemExit(f"teach_this.py: add these episodes to SUBJECTS: {sorted(missing)}")
+    link = [f'<a href="teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">{e(s["title"])}</a>' for q, s in series.items()]
+    sets = ", ".join(link[:-1]) + " or " + link[-1]
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For teachers</p>
   <h1>Teach This</h1>
   <p class="lede">Free lessons, guides and handouts, ready for your next class. No account needed.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#time">Choose by time</a><a class="btn" href="#guides">Guides and kits</a><a class="btn" href="lessons.html">Lessons</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#lead">For student leaders</a></nav>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#time">Choose by time</a><a class="btn" href="#guides">Guides and kits</a><a class="btn" href="lessons.html">Lessons</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#librarians">For librarians</a><a class="btn" href="#lead">For student leaders</a></nav>
 </div></div>
 <section class="try-first" aria-labelledby="first"><div class="wrap">
   <h2 id="first">New here? Try this first</h2>
@@ -118,7 +120,7 @@ def body(series, gs, q_icon, guest_href):
 </div></section>
 <section aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
-  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class with cards, roles and a decision to argue about. <strong>Path Finders</strong> are 4 \u00d7 6 cards that show each guest\u2019s path from college to today.</p>
+  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class with cards, roles and a decision to argue about. <strong>Path Finders</strong> are 4 \u00d7 6 cards that show each guest\u2019s path from college to today. <strong>Spark quizzes</strong> help students pick a guest, and <strong>lessons</strong> are full class plans for one interview.</p>
   <ul class="kits">{rows}</ul>
 </div></section>
 <section class="band alt" aria-labelledby="plan"><div class="wrap">
@@ -141,11 +143,19 @@ def body(series, gs, q_icon, guest_href):
   <ol class="plan lead">{lead}</ol>
   <p class="alt-plan"><strong>Got a question you can\u2019t answer?</strong> Look it up together, or <a href="index.html#ask">send it to us</a> for a future guest.</p>
 </div></section>
-<section aria-labelledby="more"><div class="wrap">
+<section aria-labelledby="librarians"><div class="wrap">
+  <h2 id="librarians">For librarians</h2>
+  <p>For high school and early college readers. It\u2019s all free to print and share.</p>
+  <div class="ways">
+    <div><h3>Make a display</h3><p>Pick titles from the <a href="bookshelf.html">Guest Bookshelf</a> and put a Path Finder next to each guest\u2019s book. Print all six cards for {sets}.</p></div>
+    <div><h3>Host a meetup</h3><p>Use the <a href="#lead">40-minute session plan</a>. A student can lead it.</p></div>
+    <div><h3>Help one student</h3><p>Start with the <a href="career-quiz.html">career quiz</a>, then look up a job in the <a href="careers.html">career library</a>.</p></div>
+  </div>
+</div></section>
+<section class="band alt" aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
   <div class="ways">
     <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one and a 25-minute group lesson.</p></div>
-    <div><h3>Librarians</h3><p>Build a display from the <a href="bookshelf.html">Guest Bookshelf</a>, with a Path Finder next to each guest\u2019s book.</p></div>
     <div><h3>Families</h3><p>The <a href="families.html">families page</a> has a first episode to try and questions to ask. A full series also works as a homeschool unit.</p></div>
   </div>
   <h3 class="know">Good to know</h3>
@@ -155,7 +165,7 @@ def body(series, gs, q_icon, guest_href):
     <dt>Sharing</dt><dd>Copy it, post it for your class or change it, as long as it stays free and keeps our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</dd>
   </dl>
 </div></section>
-<section class="band alt" aria-labelledby="tell"><div class="wrap">
+<section aria-labelledby="tell"><div class="wrap">
   <h2 id="tell">Used it with students?</h2>
   <p>Two minutes of feedback tells us what to make next.</p>
   <div class="btns"><a class="btn gold" href="feedback.html">Tell us how it went</a><a class="btn" href="index.html#contact">Get in touch</a></div>

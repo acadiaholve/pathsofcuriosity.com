@@ -171,7 +171,7 @@
         li.appendChild(go); list.appendChild(li);
       });
       out.appendChild(list);
-      if (family) { var n = el('p', 'note', '* Erin Holve and Chris Longhurst are our aunt and uncle. Every other guest came through outreach.'); n.id = 'family-note'; out.appendChild(n); }
+      if (family) { var n = el('p', 'note', '* Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.'); n.id = 'family-note'; out.appendChild(n); }
       head.textContent = hits.length + (hits.length === 1 ? ' guest' : ' guests') + ' on \u201c' + title + '\u201d';
     } else if (questions.length || named.length) {
       head.textContent = 'Results for \u201c' + title + '\u201d';

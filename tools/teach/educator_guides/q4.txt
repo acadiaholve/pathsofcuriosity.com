@@ -74,7 +74,7 @@ Focus: What quantum entanglement is, how it could power new kinds of computing a
 Opening Question: If a particle can be in more than one state at once, what could we build with that?
 Discussion Prompt: Dr. Ghose says a formula that fits the data isn't enough: it becomes physics when you can say why it works. If an AI found a formula that was always right but nobody could explain, would you call that science?
 
-## Episode 7: Quarter 4 Recap
+## Episode 7: Quarter 4 Recap · 37 min
 Focus: Acadia and Alora pull the six conversations together and ask what it means to build a career in science and engineering when AI is changing how discovery happens. A good wrap-up before the final reflection.
 
 # CLASSROOM ACTIVITIES
