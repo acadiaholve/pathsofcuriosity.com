@@ -10,7 +10,7 @@ from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
 import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
-import games
+import games, visitor_pages
 from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
@@ -693,6 +693,12 @@ def games_page(gs):
     for c in ("job-games", "games"): top = top.replace("</head>", f'<link rel="stylesheet" href="css/{c}.css?v={ver(f"css/{c}.css")}"/>\n</head>', 1)
     return "".join([top, header("", "start"), games.body(gs), end.replace("</body>", f'<script src="js/job-games.js?v={ver("js/job-games.js")}"></script>\n<script src="js/games.js?v={ver("js/games.js")}"></script>\n</body>', 1)])
 
+def visitor_page(rel):
+    v = visitor_pages.PAGES[rel]
+    top = head(v["title"], v["desc"], "", v["name"]).replace("</head>", f'<link rel="stylesheet" href="css/visitors.css?v={ver("css/visitors.css")}"/>\n</head>', 1)
+    end = footer("").replace("</body>", "".join(f'<script src="js/{j}.js?v={ver(f"js/{j}.js")}"></script>\n' for j in v["js"]) + "</body>", 1)
+    return "".join([top, header("", v["nav"]), v["body"](), end])
+
 def quiz_page(gs):
     top = head(f"Career quiz for teens: find a job and an episode to try{SUFFIX}", "A seven-question career quiz for students. Get a podcast episode to start with, two more guests to hear and five jobs to look up.", "", "Career quiz")
     return "".join([top.replace("</head>", f'<link rel="stylesheet" href="css/career-quiz.css?v={ver("css/career-quiz.css")}"/>\n</head>', 1), header("", "start"), career_quiz.body(SERIES, gs, qr_svg(f"{SITE}/career-quiz.html?src=qr")),
@@ -897,6 +903,7 @@ if __name__ == "__main__":
         (OUT / rel).write_text(page, encoding="utf-8")
     (OUT / majors.WORDS).write_text(majors.words_json(), encoding="utf-8")
     (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")
+    for rel in visitor_pages.PAGES: (OUT / rel).write_text(visitor_page(rel), encoding="utf-8")
     (OUT / "games.html").write_text(games_page(gs), encoding="utf-8")
     update_home(eps, gs, nxt)
     link_previews.add_tags(OUT, ver)

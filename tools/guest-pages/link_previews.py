@@ -10,7 +10,7 @@ Cards use words and line icons only: no guest photos.
 import hashlib, html, json, pathlib, re, sys, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, guests
-import transcripts, careers, majors
+import transcripts, careers, majors, visitor_pages
 from quarter_icons import ICONS, SITE_ICONS
 
 SITE = "https://pathsofcuriosity.com"
@@ -58,6 +58,8 @@ def cards():
     add("careers.html", "careers", "For students", "Career Library", "What the work is like, what it pays and how people get in", SITE_ICONS["compass"])
     add("career-quiz.html", "career-quiz", "For students", "Career Quiz", "Find an episode to start with and jobs to look up", SITE_ICONS["spark"])
     add("games.html", "games", "For students", "Play a Game", "Try a small part of 51 jobs", SITE_ICONS["spark"])
+    for rel, v in visitor_pages.PAGES.items():
+        img, *words, icon = v["card"]; add(rel, img, *words, SITE_ICONS[icon])
     # Each job page shares the library's picture
     for j in careers.CAREERS: c[careers.href(j)] = dict(c["careers.html"], desc=None)
     add("majors.html", "majors", "For students", "100 College Majors", "How AI is changing each one, and one free thing to try", SITE_ICONS["compass"])
