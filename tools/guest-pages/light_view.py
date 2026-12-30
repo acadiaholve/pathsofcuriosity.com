@@ -16,7 +16,7 @@ The button and its script are in js/light-view.js. The choice travels in the pag
 import pathlib, re, sys
 A, B = "/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */", "/* END LIGHT VIEW */"
 ON = 'html[data-view="light"]'
-SKIP = {"job-games.css", "visitors.css", "games.css"}
+SKIP = {"job-games.css", "visitors.css", "games.css", "majors-lab.css"}
 INLINE = ["index.html", "404.html"] + [f"Q{q} Resources/{f}" for q, fs in {
     1: ("Career_Landscape_Map_-_AI_in_Healthcare (1).html", "whats_your_spark_quiz.html"), 2: ("Q2_Career_Landscape_Map.html", "Q2_Whats_Your_Spark_Quiz.html"),
     3: ("Q3_Career_Landscape_Map.html", "Q3_Whats_Your_Spark_Quiz.html"), 4: ("Q4_Career_Landscape_Map.html", "Q4_Whats_Your_Spark_Quiz.html")}.items() for f in fs]
@@ -42,7 +42,7 @@ GOLDEN = re.compile(r"var\(--gold\)|#e8b84b|#f1cf7e", re.I); PRESS = re.compile(
 
 # Selectors left alone in both views
 KEEP = {"bookshelf.css": r"\.(cover|c\d|s\d|thing|plate|guest|open-book|page-|part|hard|lines|kind)\b|^\.js ",
-        "majors.css": r"\.(bub|lake|mars|days|sign|film|beat)\b|#card",
+        "majors.css": r"\.(toy|bub|lake|mars|days|sign|film|beat|code|seq|lit|tq|opt|bits|grid|blob|hist|drs|circ|cupw|bod|dna|s2|fz|dot|pk|fd|pt)\b|#card",
         "pages.css": r"\.(feedback|g-band|three|back)\b",
         "index.html": r"\.(contact-form|form-group|ask-note|logo-container|nav-logo-mark)\b"}
 THIN = "box-shadow: inset 0 0 0 1px rgba(10,17,64,.14);"
@@ -57,7 +57,7 @@ footer.site { background: #efece3; border-color: #d5d2c8; } .mj-chips.mj-chips.m
 .cover.podcast { background: #e4ddf5; color: #0a1140; } .cover.podcast i { background: radial-gradient(circle, #0a1140 0 2px, transparent 2.4px) 0 0/11px 11px; } .say .kind { color: #0f38a0; } .shelves { border-color: #d9ceb8; background: #fffdf9; } .guest { background: none; } .guest h3 { background: #d9ceb8; border-top-color: #efe6d4; box-shadow: 0 4px 6px rgba(10,17,64,.14); } .say::before { background: #efe6d4; border-bottom-color: #d9ceb8; }
 .js .plate[aria-expanded="true"] { background: #0a1140; color: #fff; } .thing, .cover { box-shadow: 0 2px 5px rgba(10,17,64,.16), inset 0 0 0 1px rgba(10,17,64,.12); } .start { background: #fffdf9; } .thing:focus-visible, .plate:focus-visible { outline-color: #0f38a0; }
 """,
-"majors.css": ".key a, .ms a { " + THIN + " } .toy svg, .toy p.ink, .toy .fz { background: #0a1140; border-radius: 10px; } .cd.toy { color: #0a1140; } .seq button[aria-pressed=true] { background: #b9cdf5; border-color: #0f38a0; } .bub:nth-child(2) { background: #efece3; } .bub:nth-child(2) h3, .bub:nth-child(2) p { color: #0a1140; } .toy .fz .btn { color: #fff; border-color: #fff; } .toy .btn.f { background: #0a1140; border-color: #0a1140; color: #fff; }",
+"majors.css": ".key a, .ms a { " + THIN + " }",
 "index.html": """
 body { background: #fffdf9; } nav { background: rgba(255,253,249,.98); border-color: #d5d2c8; } .nav-search { color: #0a1140; } .hero-glow, .hero-glow-2 { display: none; }
 h1 em { background: none; color: #0f38a0; -webkit-text-fill-color: #0f38a0; } .res-tab.active, .res-tab.active * { color: #fff; opacity: 1; } .hero-do a { """ + THIN + """ }
