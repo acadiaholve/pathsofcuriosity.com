@@ -211,7 +211,7 @@ TESTS = ["Sit in on one class", "Do the free activity on the major\u2019s page",
 def advisor_page():
     clean = lambda s: s.replace("**", "")
     cols = "".join(f'<li><h3><a href="guests/{s}.html">{n}</a></h3><ol class="v-turns">' + "".join(f'<li>{e(clean(P[s]["stops"][i][2]), quote=False)}</li>' for i in at) + "</ol></li>" for s, n, at in STAY)
-    st = [(5, "Guess", f'<p>Play two rounds of <a href="games.html#paths">Where did they end up?</a> on one screen. {ADV_STEPS[0][3]}</p>'),
+    st = [(5, "Guess", f'<p>Play two rounds of <a href="games.html#paths">Where did their path lead?</a> on one screen. {ADV_STEPS[0][3]}</p>'),
           (5, ADV_STEPS[1][1], f"<p>{ADV_STEPS[1][3]}</p>"),
           (10, ADV_STEPS[2][1], f'<p>Put them <a href="majors/compare.html">side by side</a>. {ADV_STEPS[2][3]}</p>'),
           (10, ADV_STEPS[3][1], f"<p>{ADV_STEPS[3][3]}</p>")]
@@ -253,7 +253,7 @@ def advisor_print():
     strip = lambda s: re.sub(r"<[^>]+>", "", s)
     return f"""<h1>Undecided? Cross one out</h1><p class="sub">A 30-minute workshop for undecided students. Advisor\u2019s page.</p>
 <table><thead><tr><th style="width:.8in">Time</th><th>What to do</th></tr></thead><tbody>
-<tr><td>5 min</td><td><strong>Guess.</strong> Play two rounds of \u201cWhere did they end up?\u201d at pathsofcuriosity.com/games. {ADV_STEPS[0][3]}</td></tr>
+<tr><td>5 min</td><td><strong>Guess.</strong> Play two rounds of \u201cWhere did their path lead?\u201d at pathsofcuriosity.com/games. {ADV_STEPS[0][3]}</td></tr>
 <tr><td>5 min</td><td><strong>Cross one out.</strong> {ADV_STEPS[1][3]}</td></tr>
 <tr><td>10 min</td><td><strong>Compare the other two</strong> at pathsofcuriosity.com/majors/compare. {ADV_STEPS[2][3]}</td></tr>
 <tr><td>10 min</td><td><strong>Plan one small test.</strong> {ADV_STEPS[3][3]}</td></tr></tbody></table>
@@ -281,7 +281,7 @@ INSTEAD = [("What do you want to be?", "What do you want to try next?", ""),
            ("AI will take that job.", "Which parts would still need you?", ""),
            ("Is there any money in that?", "Let\u2019s look up what it pays.", '<a href="careers.html">Career library</a>'),
            ("You\u2019ll grow out of it.", "Show me what you like about it.", "")]
-TURN = ["What did you want to be at my age?", "What was the worst job you ever had?", "What has AI changed in your day, if anything?", "What would you do differently?"]
+TURN = ["What did you want to be at my age?", "Which job taught you the most?", "What has AI changed in your day, if anything?", "What are you glad you tried?"]
 
 def parent_page():
     asks = "".join(f'<li><h3 class="m">{h}</h3><ul>{"".join(f"<li>{e(q)}</li>" for q in qs)}</ul></li>' for h, qs in ASKS)

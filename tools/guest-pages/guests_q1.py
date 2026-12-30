@@ -33,7 +33,7 @@ G = [
   "Dr. Julia Adler-Milstein is the founding chief of the University of California, San Francisco\u2019s Division of Clinical Informatics and Digital Transformation, and a professor of medicine.",
   "She is a national leader at the intersection of health policy and health informatics, with more than 250 peer-reviewed publications shaping federal and state policy, especially around AI governance. She was elected to the National Academy of Medicine in 2019, one of its youngest members, and has partnered with UCSF Health to pioneer ways of monitoring AI tools.",
  ],
- "key_quote": "Not everyone loves to do research. … So I really only recommend investing in a research career if you really think you want to do the research.",
+ "key_quote": "I think the advice is really to figure out what part of that world you are passionate about.",
  "stops": [
   ("Spark", "spark", "Her teenage self \u201chad no idea that my career existed.\u201d She just knew she liked healthcare.",
    "As a teenager she thought careers meant \u201cdoctor, lawyer.\u201d Her teenage self \u201chad no idea that my career existed,\u201d but she knew she was interested in healthcare."),
@@ -132,7 +132,7 @@ G = [
  "slug": "mayank-goel", "q": 1, "ep": 6, "name": "Mayank Goel", "short": "Dr. Goel", "he": "he",
  "role_short": "Associate Professor, Carnegie Mellon University",
  "bio": [
-  "Dr. Mayank Goel is an associate professor in the Human-Computer Interaction Institute and the Software and Societal Systems Department at Carnegie Mellon University. He has never treated a patient, but his work could change how millions of people check on their health every day.",
+  "Dr. Mayank Goel is an associate professor in the Human-Computer Interaction Institute and the Software and Societal Systems Department at Carnegie Mellon University. He talks more with doctors than with computer scientists, and his work could change how millions of people check on their health every day.",
   "His lab is testing ways for earbuds and watches to track health. He earned his PhD at the University of Washington, and his work has won multiple best paper awards at venues like CHI, UbiComp and MobiCom.",
  ],
  "key_quote": "If you ask someone and they say no, go ask someone else.",

@@ -31,7 +31,7 @@ def body(gs):
   <h1>Play a game</h1>
   <p class="lede">Each one takes a minute or two. Nothing you do here is saved or sent.</p>
   <noscript><p class="lede">The games need JavaScript.</p></noscript>
-  <div class="btns"><a class="btn" href="#jobs">Try a job</a><a class="btn" href="#feed">Teach the feed</a><a class="btn" href="#paths">Where did they end up?</a><a class="btn" href="#majors">Try a major</a></div>
+  <div class="btns"><a class="btn" href="#jobs">Try a job</a><a class="btn" href="#feed">Teach the feed</a><a class="btn" href="#paths">Where did their path lead?</a><a class="btn" href="#majors">Try a major</a></div>
 </div></div>
 <section class="g-band" id="jobs" aria-labelledby="g-jobs"><div class="wrap">
   <h2 id="g-jobs">Try a job</h2>
@@ -51,7 +51,7 @@ def body(gs):
   <script type="application/json" id="feed-data">{_blob({k: p for k, p in FEED.items()})}</script>
 </div></section>
 <section class="g-band" id="paths" aria-labelledby="g-paths"><div class="wrap">
-  <h2 id="g-paths">Where did they end up?</h2>
+  <h2 id="g-paths">Where did their path lead?</h2>
   <p>Real turns from our guests\u2019 lives. Guess early if you dare.</p>
   <div class="jg" id="path-game" role="group" aria-labelledby="g-paths" hidden></div>
   <script type="application/json" id="path-data">{_blob(path_game.people(gs))}</script>

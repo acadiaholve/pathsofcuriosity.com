@@ -50,10 +50,9 @@ GUEST_SLIDES = {
    "open": "If you could direct $1 billion in health research toward one problem AI might solve, what would it be and why?",
    "talk": "Who gets to decide which health problems AI should solve? What happens when research priorities don\u2019t match patient needs?"},
  "mayank-goel": {"name": "Dr. Mayank Goel", "role": "Associate Professor, Carnegie Mellon University",
-   "hook": "Has never treated a patient, but his lab is testing earbuds that measure blood pressure.",
+   "hook": "Talks more with doctors than with computer scientists. His lab is testing earbuds that measure blood pressure.",
    "open": "If your device could predict a health problem weeks early, would you want to know? Who else should?",
-   "talk": "Should your phone or laptop be able to detect if you\u2019re getting sick before you feel it? Who owns that data?",
-   "know": "children with hyperactivity"},
+   "talk": "Should your phone or laptop be able to detect if you\u2019re getting sick before you feel it? Who owns that data?"},
 
  "nathan-wessler": {"name": "Nathan Wessler", "role": "Deputy Director, ACLU Speech, Privacy, and Technology Project",
    "hook": "Won Carpenter v. United States at the Supreme Court. Police now generally need a warrant to get your phone\u2019s location history.",

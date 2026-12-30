@@ -51,7 +51,7 @@ def body(series, eps, gs, guest_href):
   <h2 id="one">With one student: 15 minutes</h2>
   <p>Take a quiz, open the career map, read one guest\u2019s Path Finder and choose a next step. The one-page guide has the timing.</p>
   <p>College isn\u2019t the plan? Open the <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>. Each page prints.</p>
-  <p>Can\u2019t pick a major? Ask for a <a href="majors/challenge.html">three-major challenge</a> card, then put two of them <a href="majors/compare.html">side by side</a>.</p>
+  <p>Thinking about more than one major? Ask for a <a href="majors/challenge.html">three-major challenge</a> card, then put two of them <a href="majors/compare.html">side by side</a>.</p>
   <div class="btns"><a class="btn gold" href="teach/Counselor_Guide.pdf" data-track="Counselor Guide|view">Counselor guide (PDF)</a><a class="btn" href="careers.html">Career library</a><a class="btn" href="majors.html">AI and 100 college majors</a><a class="btn" href="teach-this.html#guides">Maps and Path Finders</a></div>
   {said("nathan-wessler", "What has served me best is to make the best decision I can when that decision is in front of me.", "[Nathan Wessler], ACLU lawyer")}
 </div></section>

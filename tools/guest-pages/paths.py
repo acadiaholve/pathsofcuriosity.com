@@ -75,11 +75,11 @@ P = {
  site=("https://www.hcii.cmu.edu/people/mayank-goel", "His Carnegie Mellon page")),
 "nathan-wessler": dict(
  stops=[
-  ("studied", "", "BA in political science, Swarthmore", "**No tech background** yet."),
+  ("studied", "", "BA in political science, Swarthmore", ""),
   ("job", "Spark", "Election organizer, then ACLU organizer", ""),
   ("studied", "Fork", "JD, NYU School of Law", "\u201cOh, actually, I want to go to law school.\u201d"),
   ("job", "", "Law clerk for a federal judge", ""),
-  ("job", "Turn", "ACLU fellow, then privacy lawyer", "A tech job **he had no experience in**."),
+  ("job", "Turn", "ACLU fellow, then privacy lawyer", "**Learned the technology** on the job."),
   ("today", "", "Deputy director, ACLU", "Won a Supreme Court case on phone privacy."),
  ],
  about="He works on free speech and privacy in the digital age. His Supreme Court win means police generally need a warrant to get your cell phone location history.",
@@ -101,7 +101,7 @@ P = {
   ("studied", "Spark", "AB, Brown University", "Loved art, hated math, and had no plan yet."),
   ("studied", "", "MA and PhD in psychology, Adelphi", "Following her mom\u2019s path."),
   ("job", "", "Clinical psychologist", "**Close to a decade** treating patients."),
-  ("studied", "Turn", "JD, Georgetown Law", "Back to school **in her 30s**, living in a dorm."),
+  ("studied", "Turn", "JD, Georgetown Law", "Went **back to school** and lived in a dorm."),
   ("job", "Leap", "Lawyer at a top New York firm", "17 years. Millions of emails led her to AI."),
   ("today", "", "Computer science professor, Waterloo", "Helps courts use AI fairly."),
  ],
@@ -126,13 +126,13 @@ P = {
   ("job", "Leap", "Civil rights lawyer, NAACP Legal Defense Fund", "Challenged police surveillance."),
   ("today", "", "Civil rights lawyer, TechTonic Justice", "Fighting **harmful AI** in schools, courts and hiring."),
  ],
- about="He co-founded the NOTICE Coalition (No Tech Criminalization in Education) and was an inaugural Just Tech Fellow at the Social Science Research Council. An Alabama native, he traces his life\u2019s work to his family\u2019s history of racial injustice in the Deep South.",
+ about="He co-founded the NOTICE Coalition (No Tech Criminalization in Education) and was an inaugural Just Tech Fellow at the Social Science Research Council. An Alabama native, he traces his life\u2019s work to his family\u2019s experience of racial injustice in the Deep South.",
  site=None),
 "jennifer-leonard": dict(
  stops=[
   ("studied", "Spark", "Liberal arts major in college", "\u201cYou could do anything with a law degree.\u201d"),
-  ("studied", "", "JD, Penn Law", "She **didn\u2019t thrive** in law school."),
-  ("job", "", "Lawyer at a big law firm", "Left pretty quickly."),
+  ("studied", "", "JD, Penn Law", "Would **come back later** to build a program for students."),
+  ("job", "", "Lawyer at a big law firm", "Her first job as a lawyer."),
   ("job", "Turn", "City of Philadelphia Law Department", "\u201cThe emergency room for lawyers.\u201d"),
   ("job", "Leap", "Back at Penn Law", "Built a student career program, then became its **first innovation chief**."),
   ("today", "", "Founder, Creative Lawyers", "Helping the legal world adapt to AI."),
@@ -142,7 +142,7 @@ P = {
 "syon-bhanot": dict(
  stops=[
   ("studied", "Spark", "BA, Princeton", "Interested in foreign policy and diplomacy."),
-  ("job", "Turn", "A year of work in Kenya", "Including at a refugee camp. Good work, but **not his best fit**."),
+  ("job", "Turn", "A year of work in Kenya", "Including at a refugee camp. It showed him **where his strengths were**."),
   ("studied", "Fork", "MPP and PhD, Harvard Kennedy School", "\u201c**Stumbled into**\u201d the study of decision-making."),
   ("today", "", "Economics professor, Swarthmore", "Runs field experiments with governments around the world."),
  ],
@@ -186,7 +186,7 @@ P = {
   ("studied", "", "PhD in computer science, Yale", ""),
   ("job", "", "Computer vision researcher, Microsoft", ""),
   ("job", "", "Math teacher in Ghana", ""),
-  ("job", "Turn", "Co-founder, Microsoft Research India", "Lab ideas failed in real life, so he **turned to people**."),
+  ("job", "Turn", "Co-founder, Microsoft Research India", "Saw that **technology alone** doesn’t make things better."),
   ("today", "", "Professor, University of Michigan", "Studies how technology affects marginalized communities."),
  ],
  about="In 2025 he was inducted into the ACM SIGCHI Academy and won a SIGCHI Societal Impact Award. He is also a fellow of the Dalai Lama Center for Ethics and Transformative Values at MIT.",
@@ -225,7 +225,7 @@ P = {
  stops=[
   ("moment", "Spark", "Loved dinosaurs as a kid", ""),
   ("studied", "", "BS in astronomy and physics, Illinois", "Plus a **minor in music performance**."),
-  ("job", "Turn", "Musician and planetarium educator", "Took a couple of years off school."),
+  ("job", "Turn", "Musician and planetarium educator", "**Played music** and taught science."),
   ("studied", "Leap", "PhD, Northwestern", "LIGO\u2019s first discovery came in his first year."),
   ("job", "", "NASA Hubble Fellow, University of Chicago", ""),
   ("today", "", "Astronomer, Adler Planetarium", "**Back at the planetarium** where he once taught."),
@@ -245,7 +245,7 @@ P = {
  site=("https://web.pa.msu.edu/people/osheabr/", "His Michigan State website")),
 "noah-kurinsky": dict(
  stops=[
-  ("moment", "Spark", "A high school research project", "He didn\u2019t finish it, but **loved researching**."),
+  ("moment", "Spark", "A high school research project", "Discovered he **loved research**."),
   ("studied", "Fork", "Engineering physics and astrophysics, Tufts", "Learned C++ \u201cinstead of taking more French.\u201d"),
   ("studied", "Leap", "PhD, Stanford", "Got **obsessed with dark matter**."),
   ("job", "", "Lederman Fellow, Fermilab", "Saw qubits were like his detectors."),

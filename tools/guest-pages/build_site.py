@@ -369,7 +369,7 @@ def guest_page(g, all_guests):
     clip = CLIPS.get((q, g["ep"])); clip_line = ""
     if clip:
         # The clip's own heads-up shows only when the full-episode note doesn't already prepare the listener
-        heads = f' Heads-up: {e(clip["heads_up"][0].lower() + clip["heads_up"][1:])}' if clip["heads_up"] and (q, g["ep"]) not in BEFORE else ""
+        heads = (f' {e(clip["heads_up"])}' if clip["heads_up"].startswith("Good to know") else f' Heads-up: {e(clip["heads_up"][0].lower() + clip["heads_up"][1:])}') if clip["heads_up"] and (q, g["ep"]) not in BEFORE else ""
         end = "" if clip["title"][-1] in ".?!" else "."
         clip_line = f'''<p class="t-link clip-link"><a href="{e(clip_guide.video(ep, clip["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Short on time? Play a {clip_guide.minutes(clip)}-minute clip<span class="sr-only"> on YouTube</span></a><span>{e(clip["title"])}{end} Stop at {clip_guide.clock(clip["stop"])}.{heads}</span></p>'''
     before = f'<p class="before"><strong>Before you listen:</strong> {e(BEFORE[(q, g["ep"])])}</p>' if (q, g["ep"]) in BEFORE else ""
