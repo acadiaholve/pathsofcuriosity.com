@@ -16,7 +16,7 @@ The button and its script are in js/light-view.js. The choice travels in the pag
 import pathlib, re, sys
 A, B = "/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */", "/* END LIGHT VIEW */"
 ON = 'html[data-view="light"]'
-SKIP = {"job-games.css", "visitors.css", "games.css", "majors-lab.css"}
+SKIP = {"job-games.css", "visitors.css", "games.css", "majors-lab.css", "explore.css"}
 INLINE = ["index.html", "404.html"] + [f"Q{q} Resources/{f}" for q, fs in {
     1: ("Career_Landscape_Map_-_AI_in_Healthcare (1).html", "whats_your_spark_quiz.html"), 2: ("Q2_Career_Landscape_Map.html", "Q2_Whats_Your_Spark_Quiz.html"),
     3: ("Q3_Career_Landscape_Map.html", "Q3_Whats_Your_Spark_Quiz.html"), 4: ("Q4_Career_Landscape_Map.html", "Q4_Whats_Your_Spark_Quiz.html")}.items() for f in fs]

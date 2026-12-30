@@ -11,7 +11,7 @@ from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
 import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
-import games, visitor_pages
+import explore, games, visitor_pages
 from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
@@ -240,8 +240,8 @@ def head(title, desc, up, page, extra=""):
 <link rel="stylesheet" href="{up}css/pages.css?v={ver("css/pages.css")}"/>
 <style>/* Menu layout inline too, so it never depends on a cached stylesheet */
 .nav-links{{display:flex;align-items:center;list-style:none;margin:0 0 0 auto;padding:0}}
-@media (max-width:1100px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
-</head>
+@media (max-width:1180px){{.nav-links{{display:none}}.site-nav.menu-open .nav-links{{display:flex;flex-direction:column;align-items:flex-start}}}}</style>
+{explore.css(up, ver)}</head>
 <body data-page="{e(page)}">
 <a class="skip-link" href="#main">Skip to main content</a>
 '''
@@ -254,6 +254,8 @@ def header(up, current=None):
     if current in ("series", "topics", "guest"):
         current = "episodes"
     links = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a></li>' for t, h, k in items)
+    first, rest = links.split("</li>", 1)
+    links = f"{first}</li><li>{explore.menu(up)}</li>{rest}"
     return f'''<header class="site"><nav class="site-nav" aria-label="Main">
   <a href="{up}index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">P\u2197C</span><span class="nav-title">Paths of <span>Curiosity</span></span></a>
   {VIEW_BTN}
@@ -275,7 +277,7 @@ def footer(up):
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
 <script src="{up}js/light-view.js?v={ver("js/light-view.js")}"></script>
-</body>
+{explore.js(up, ver)}</body>
 </html>
 '''
 
@@ -867,6 +869,7 @@ if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes()
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
+    explore.sync(OUT, ver)
     light_view.run(OUT)  # the light view's colors, at the end of each style sheet
     listed = list(link_previews.cards())
     before = {rel: plain((OUT / rel).read_text(encoding="utf-8")) for rel in listed if (OUT / rel).exists()}

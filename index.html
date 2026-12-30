@@ -374,12 +374,12 @@
   .nav-links { margin-left: auto; } .nav-search { order: 3; margin-left: 6px; width: 40px; height: 40px; flex: none; display: grid; place-items: center; color: #fff; border-radius: 8px; } .nav-search:hover { color: var(--cobalt-light); }
   .nav-toggle { display: none; background: none; border: 1px solid rgba(91,135,245,0.4); border-radius: 8px; width: 42px; height: 38px; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
   .nav-toggle span { display: block; width: 18px; height: 2px; background: var(--white); border-radius: 2px; }
-  @media (max-width: 1100px) {
+  @media (max-width: 1180px) {
     .view-btn { order: 0; margin: 0 4px 0 auto; } .nav-links { margin-left: 0; } .nav-search { order: 0; margin: 0 8px 0 0; }
     nav { padding: 0 20px; }
     .nav-links { display: none; }
     .nav-toggle { display: flex; }
-    nav.menu-open .nav-links { display: flex; flex-direction: column; gap: 0; position: absolute; top: 68px; left: 0; right: 0; background: rgba(1,5,20,0.98); border-bottom: 1px solid rgba(37,95,241,0.2); padding: 8px 20px 20px; }
+    nav.menu-open .nav-links { display: flex; flex-direction: column; align-items: flex-start; gap: 0; position: absolute; top: 68px; left: 0; right: 0; background: #010514; border-bottom: 1px solid rgba(37,95,241,0.2); padding: 8px 20px 20px; max-height: calc(100vh - 68px); overflow-y: auto; }
     nav.menu-open .nav-links a { display: block; padding: 14px 0; font-size: 15px; }
     nav.menu-open .nav-links .nav-cta { display: inline-block; margin-top: 8px; padding: 10px 20px; }
   }
@@ -576,7 +576,7 @@ html[data-view="light"] .guests-col li span { color: #4a5578; }
 html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
 html[data-view="light"] .nav-search { color: #0a1140; }
 html[data-view="light"] .nav-toggle span { background: #0a1140; }
-@media (max-width: 1100px) {
+@media (max-width: 1180px) {
 html[data-view="light"] nav.menu-open .nav-links { background: #fffdf9; }
 }
 html[data-view="light"] .newsletter { background: #0a1140; }
@@ -621,6 +621,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
 }
 /* END LIGHT VIEW */
 </style>
+<link rel="stylesheet" href="css/explore.css?v=bf93988654"/>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -635,6 +636,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">
     <li><a href="episodes.html">Episodes</a></li>
+    <li><!-- explore:start (made by explore.py) --><details class="xp"><summary>Explore</summary><div class="xp-panel"><div class="xp-g"><p class="xp-h" id="xp-1">Find your path</p><ul aria-labelledby="xp-1"><li><a class="xp-a" href="career-quiz.html"><b>Career quiz</b> <span>Seven questions, then jobs to look up</span></a></li><li><a class="xp-a" href="majors.html"><b>100 college majors</b> <span>How AI is changing each one</span></a></li><li><a class="xp-a" href="majors/compare.html"><b>Compare two majors</b> <span>See them side by side</span></a></li><li><a class="xp-a" href="careers.html"><b>Career library</b> <span>What jobs pay, and ways in</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-2">Hear from our guests</p><ul aria-labelledby="xp-2"><li><a class="xp-a" href="bookshelf.html"><b>Guest Bookshelf</b> <span>Books they wrote and recommend</span></a></li><li><a class="xp-a" href="topic-finder.html#questions"><b>Big questions</b> <span>Can AI be fair? See what they said</span></a></li><li><a class="xp-a" href="clip-guide.html"><b>Short clips</b> <span>A few minutes from each interview</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-3">Try something</p><ul aria-labelledby="xp-3"><li><a class="xp-a" href="games.html"><b>Games</b> <span>Do a small part of a real job</span></a></li><li><a class="xp-a" href="email-someone.html"><b>Email someone</b> <span>Write to a person whose job you like</span></a></li><li><a class="xp-a" href="#resources"><b>Free resources</b> <span>Maps, quizzes and guides to print</span></a></li></ul></div></div></details><!-- explore:end --></li>
     <li><a href="start-here.html">Students</a></li>
     <li><a href="teach-this.html">Teachers</a></li>
     <li><a href="counselors.html">Counselors</a></li>
@@ -1284,3 +1286,4 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
     f.addEventListener('submit', function (e) { e.preventDefault(); var q = document.getElementById('home-q').value.trim(); location.href = window.viewLink('topic-finder.html') + (q ? '#q=' + encodeURIComponent(q) : ''); });
   })();
 </script>
+<script src="js/explore.js?v=1e447e5f4f"></script>

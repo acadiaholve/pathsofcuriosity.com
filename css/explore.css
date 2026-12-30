@@ -1,0 +1,37 @@
+/* The Explore menu, on every page. Words and links: tools/guest-pages/explore.py. Has its own light colors, so light_view.py skips it. */
+.xp { --xp-text: #fff; --xp-soft: #cdd6ee; --xp-head: #f1cf7e; --xp-bg: #0b1330; --xp-line: rgba(143,176,255,.4); --xp-over: rgba(143,176,255,.18); --xp-focus: #e8b84b; font-family: 'DM Sans', Arial, sans-serif; }
+html[data-view="light"] .xp { --xp-text: #0a1140; --xp-soft: #2c345a; --xp-head: #0f38a0; --xp-bg: #fffdf9; --xp-line: #d5d2c8; --xp-over: #e9f2ff; --xp-focus: #0f38a0; }
+.xp summary { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; cursor: pointer; list-style: none; white-space: nowrap; font-size: 15px; font-weight: 500; line-height: 1.2; color: var(--xp-text); }
+.xp summary::-webkit-details-marker { display: none; }
+.xp summary::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.xp[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+.xp summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+.xp summary:focus-visible, nav .xp .xp-panel .xp-a:focus-visible { outline: 3px solid var(--xp-focus); outline-offset: 2px; border-radius: 6px; }
+.xp .xp-panel { position: absolute; top: 100%; right: 40px; z-index: 90; width: min(860px, calc(100% - 40px)); box-sizing: border-box; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 20px; padding: 20px 16px; text-align: left; white-space: normal; background: var(--xp-bg); border: 1px solid var(--xp-line); border-radius: 0 0 14px 14px; box-shadow: 0 16px 34px rgba(10,17,64,.16); }
+.xp .xp-panel .xp-h { margin: 0; padding: 0 10px 6px; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: 0; color: var(--xp-head); }
+.xp .xp-panel ul { display: block; list-style: none; margin: 0; padding: 0; }
+.xp .xp-panel li { display: block; margin: 0; padding: 0; }
+nav .xp .xp-panel .xp-a { display: block; margin: 0; min-height: 44px; box-sizing: border-box; padding: 8px 10px; border: 0; border-radius: 8px; background: none; color: var(--xp-text); font-size: 16px; font-weight: 400; line-height: 1.35; white-space: normal; text-decoration: none; }
+nav .xp .xp-panel .xp-a b { display: block; font-weight: 600; color: inherit; }
+nav .xp .xp-panel .xp-a span { display: block; font-size: 14px; color: var(--xp-soft); }
+nav .xp .xp-panel .xp-a:hover, nav .xp .xp-panel .xp-a[aria-current] { background: var(--xp-over); }
+nav .xp .xp-panel .xp-a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+/* Quizzes and career maps */
+.site-bar { position: relative; z-index: 60; } .site-bar .xp .xp-panel { right: 20px; }
+/* Page not found */
+.xp-404 { position: absolute; top: 10px; left: 16px; right: 16px; z-index: 60; } .xp-404 .xp .xp-panel { left: 0; right: auto; border-radius: 14px; width: min(860px, 100%); }
+@media (max-width: 1180px) {
+  /* Inside the phone menu it opens in place */
+  .nav-links .xp { width: 100%; } .nav-links li:has(> .xp) { width: 100%; }
+  .nav-links .xp summary { min-height: 48px; width: 100%; }
+  .nav-links .xp .xp-panel { position: static; width: auto; padding: 4px 0 10px; border: 0; border-radius: 0; box-shadow: none; background: none; }
+}
+@media (max-width: 760px) {
+  .xp .xp-panel { grid-template-columns: 1fr; gap: 14px; }
+  .site-bar .xp .xp-panel { left: 0; right: 0; width: 100%; border-radius: 0 0 14px 14px; padding: 16px 10px; }
+}
+@media (forced-colors: active) { .xp .xp-panel { border: 1px solid CanvasText; } }
+@media print { .xp { display: none !important; } }
+/* Smallest phones: room for a full-size menu button */
+.nav-toggle { flex: none; }
+@media (max-width: 360px) { nav.site-nav, nav:has(> .nav-toggle) { padding: 0 12px; } .nav-logo { gap: 8px; } nav > .view-btn { padding: 0 8px; font-size: 13px; } nav .nav-search { margin-right: 4px; } }
