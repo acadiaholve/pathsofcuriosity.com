@@ -123,30 +123,48 @@ def sources(sec):
                 if 'onetonline' in u or 'mynextmove' in u: lab='What they do: '+a
                 S.append([lab,u]+(['Not yet reviewed by other scientists when we read it.'] if re.search('not been reviewed',l) else []))
     return S
-# The schooling words in the careers tables, as a sentence a student can read without a key.
-_B, _M, _D, _P, _A = "a bachelor\u2019s degree (about 4 years)", "a master\u2019s degree (about 6 years in all)", "a doctorate (often 7 or more years in all)", "a doctorate or professional degree (often 7 or more years in all)", "an associate degree (about 2 years)"
+# The schooling words in the careers tables, written so a student can read them without a key. What they mean is said once under the jobs (LEAD_NOTE in majors.py).
 SCHOOL = {
-    "Bachelor\u2019s": f"Usually needs {_B}.", "Master\u2019s": f"Usually needs {_M}.", "Doctorate": f"Usually needs {_D}.", "Doctorate or professional degree": f"Usually needs {_P}.", "Associate degree": f"Usually needs {_A}.",
-    "Associate degree or certificate": f"Usually needs {_A} or a certificate.", "Associate or bachelor\u2019s, and usually a license": "Usually needs an associate or bachelor\u2019s degree (2 to 4 years) and a license.",
-    "Bachelor\u2019s and a license": f"Usually needs {_B} and a license.", "Bachelor\u2019s and a state license": f"Usually needs {_B} and a state license.", "Bachelor\u2019s or associate degree, and a license": "Usually needs an associate or bachelor\u2019s degree (2 to 4 years) and a license.",
-    "Two- or four-year degree and a license": "Usually needs a two- or four-year degree and a license.", "Bachelor\u2019s or higher, and usually a license": f"Usually needs at least {_B}, and often a license.",
-    "Bachelor\u2019s or master\u2019s, and a license": "Usually needs a bachelor\u2019s or master\u2019s degree (4 to 6 years) and a license.", "Bachelor\u2019s plus experience": f"Usually needs {_B} and work experience.",
-    "Bachelor\u2019s, and some states need a license": f"Usually needs {_B}. Some states also need a license.", "Bachelor\u2019s, flight training and licenses": f"Usually needs {_B}, flight training and licenses.",
-    "Certificate after high school": "Usually needs a certificate after high school.", "Certificate": "Usually needs a certificate after high school.", "Doctorate and a license": f"Usually needs {_D} and a license.", "Doctorate and license": f"Usually needs {_D} and a license.",
-    "Flight training": "Needs flight training.", "High school diploma": "Usually needs a high school diploma.", "High school diploma or more, plus experience": "Usually needs a high school diploma or more, plus work experience.",
-    "Master\u2019s and a license": f"Usually needs {_M} and a license.", "Master\u2019s and usually a license": f"Usually needs {_M}, and often a license.", "Master\u2019s plus experience": f"Usually needs {_M} and work experience.",
-    "Master\u2019s; public schools need a state credential": f"Usually needs {_M}. Public schools also need a state license.", "Usually a master\u2019s; mental health counselors need a license": f"Usually needs {_M}. Mental health counselors also need a license.",
-    "No set schooling": "No set schooling.", "Police experience": "Usually needs police experience.", "Professional degree and a license": "Usually needs a professional degree (often 7 or more years in all) and a license.",
-    "Some college": "Usually needs some college, but not a degree.", "Special federal training": "Needs special federal training.", "Varies, from a diploma to a bachelor\u2019s": "Schooling varies, from a high school diploma to a bachelor\u2019s degree.",
+    "Bachelor’s": "Bachelor’s degree",
+    "Master’s": "Master’s degree",
+    "Doctorate": "Doctorate",
+    "Doctorate or professional degree": "Doctorate or professional degree",
+    "Associate degree": "Associate degree",
+    "Associate degree or certificate": "Associate degree or certificate",
+    "Associate or bachelor’s, and usually a license": "Associate or bachelor’s degree and a license",
+    "Bachelor’s and a license": "Bachelor’s degree and a license",
+    "Bachelor’s and a state license": "Bachelor’s degree and a state license",
+    "Bachelor’s or associate degree, and a license": "Associate or bachelor’s degree and a license",
+    "Two- or four-year degree and a license": "Two- or four-year degree and a license",
+    "Bachelor’s or higher, and usually a license": "Bachelor’s degree or higher, and often a license",
+    "Bachelor’s or master’s, and a license": "Bachelor’s or master’s degree and a license",
+    "Bachelor’s plus experience": "Bachelor’s degree and work experience",
+    "Bachelor’s, and some states need a license": "Bachelor’s degree (some states also need a license)",
+    "Bachelor’s, flight training and licenses": "Bachelor’s degree, flight training and licenses",
+    "Certificate after high school": "Certificate after high school",
+    "Certificate": "Certificate after high school",
+    "Doctorate and a license": "Doctorate and a license",
+    "Doctorate and license": "Doctorate and a license",
+    "Flight training": "Flight training",
+    "High school diploma": "High school diploma",
+    "High school diploma or more, plus experience": "High school diploma or more, plus work experience",
+    "Master’s and a license": "Master’s degree and a license",
+    "Master’s and usually a license": "Master’s degree, and often a license",
+    "Master’s plus experience": "Master’s degree and work experience",
+    "Master’s; public schools need a state credential": "Master’s degree (public schools also need a state license)",
+    "Usually a master’s; mental health counselors need a license": "Master’s degree (mental health counselors also need a license)",
+    "No set schooling": "No set schooling",
+    "Police experience": "Police experience",
+    "Professional degree and a license": "Professional degree and a license",
+    "Some college": "Some college, but not a degree",
+    "Special federal training": "Special federal training",
+    "Varies, from a diploma to a bachelor’s": "High school diploma to bachelor’s degree",
 }
 def plain(note):
-    """"Bachelor's. 21% more jobs." -> [the schooling, the change in jobs, anything else], in whole sentences"""
+    """"Bachelor's. 21% more jobs." -> [the schooling, the change in jobs, anything else]"""
     m = re.match(r"(.+?)\. (?:([\d.]+)% (more|fewer) jobs|About as many jobs)(?: by 2035)?\.(?: (.+))?$", note)
     if not m or m[1] not in SCHOOL: sys.exit(f"majors: add schooling words to SCHOOL in majors_text.py for: {note}")
-    n = float(m[2] or 0)
-    if m[3] == "more": jobs = f"The number of jobs is expected to grow {m[2]}% by 2035, {'much faster than' if n >= 7 else 'faster than' if n >= 5 else 'about' if n >= 3 else 'slower than'} average."
-    elif m[3]: jobs = f"The number of jobs is expected to shrink {m[2]}% by 2035."
-    else: jobs = "The number of jobs is expected to stay about the same through 2035."
+    jobs = f"Jobs {'growing' if m[3] == 'more' else 'shrinking'} {m[2]}% by 2035" if m[3] else "Jobs staying about the same"
     return [SCHOOL[m[1]], jobs, m[4] or ""]
 
 def load(majors):
