@@ -83,7 +83,7 @@ near|sociology|history|linguistics|geography-and-mapping
 p|Keep a crisis from getting worse|Researchers let five AI models run countries in a game. All of them sometimes made things worse.
 b|Choose a target|Weapons that pick their own are already being developed and used, says the Red Cross.
 p|Earn the other side’s trust|Agreements depend on knowing what they need and fear.
-arg|Should weapons that choose their own targets be banned?|Yes|The UN’s leader says so.|Not yet|In November 2026, countries agreed to keep talking for two more years.|There are no binding rules so far.
+arg|Should weapons that choose their own targets be banned?|Yes|The UN’s leader called for it in 2025.|Not yet|In November 2026, countries agreed to keep talking for two more years.|There are no binding rules so far.
 fit|World news|Languages|Making peace
 try|Two sides, one story|Pick news about two countries. Read a source from each. What do both say? What does only one say?
 pick|Two people want the last orange. One wants juice, one wants the peel for a cake. Best deal?|Cut it in half=Both lose half of what they want.|Flip a coin=Someone goes home sad.|*Ask why they want it=Yes. One takes the juice, one takes the peel. Everybody wins.

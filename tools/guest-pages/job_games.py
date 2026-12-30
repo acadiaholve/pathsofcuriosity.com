@@ -5,6 +5,7 @@ GAMES[slug] = (kind, question, data). `kind` is a function in js/job-games.js; t
   sort   bins, items: [words, bin number (None = no right answer), why], end
   order  items in the right order, end
   ask    tests: [label, result], guesses: [label, right?, reply], most (tests allowed), then
+         word: what each test is called ("look" if left out)
   keep   items: [label, cost, keep it?, why], cap, unit, end
   slots  rows: [name, note, allowed slot numbers], slots, end
 Rules: short, hands-on, no pay or job promises, numbers inside a game are made up unless a source is given here.
@@ -28,10 +29,10 @@ GAMES = {
 "pediatrician": ("growth", "The dots are checkups. Which child needs a closer look?", {}),
 "emergency-physician": ("order", "Four people walk in. Tap them in the order you\u2019d see them.", dict(items=["Can\u2019t catch her breath, lips turning blue", "Crushing chest pain and sweating", "Broken wrist", "Sore throat for three days"],
     end="Breathing first. The sore throat waits, even if it got here first.")),
-"nurse-practitioner": ("ask", "\u201cI\u2019m always tired.\u201d You have time for three questions.", dict(most=3, tests=[["Sleep?", "\u201cBed at 11. I\u2019m on my phone until 2.\u201d"], ["Food?", "\u201cThree meals. I love breakfast.\u201d"], ["Mood?", "\u201cGood! Just sleepy.\u201d"], ["New medicine?", "\u201cNope.\u201d"], ["Exercise?", "\u201cSoccer twice a week.\u201d"]],
+"nurse-practitioner": ("ask", "\u201cI\u2019m always tired.\u201d You have time for three questions.", dict(most=3, word="question", tests=[["Sleep?", "\u201cBed at 11. I\u2019m on my phone until 2.\u201d"], ["Food?", "\u201cThree meals. I love breakfast.\u201d"], ["Mood?", "\u201cGood! Just sleepy.\u201d"], ["New medicine?", "\u201cNope.\u201d"], ["Exercise?", "\u201cSoccer twice a week.\u201d"]],
     then="What do you talk about first?", guesses=[["Putting the phone away at night", 1, "Yes. A cheap fix to try first, and a visit in two weeks to see if it worked."], ["Eating more", 0, "Nothing points to food."], ["Quitting soccer", 0, "Nothing says soccer is the problem."]])),
 "physician-assistant": ("xray", "Tap the broken bone.", {}),
-"veterinarian": ("ask", "Biscuit won\u2019t walk, and dogs can\u2019t say why. You can check three spots.", dict(most=3, tests=[["Ears", "Clean. He wags."], ["Teeth", "Fine. He licks you."], ["Belly", "Soft. No fuss."], ["Front paws", "Fine. He offers you one."], ["Back paws", "He pulls one away fast. Something small and sharp is in there."]],
+"veterinarian": ("ask", "Biscuit won\u2019t walk, and dogs can\u2019t say why. You can check three spots.", dict(most=3, word="check", tests=[["Ears", "Clean. He wags."], ["Teeth", "Fine. He licks you."], ["Belly", "Soft. No fuss."], ["Front paws", "Fine. He offers you one."], ["Back paws", "He pulls one away fast. Something small and sharp is in there."]],
     then="What do you do?", guesses=[["Take out a thorn", 1, "Out it comes. Biscuit walks, then steals a treat."], ["Clean his teeth", 0, "His teeth weren\u2019t the problem."], ["Change his food", 0, "His belly seemed fine. Look for where it hurts."]])),
 "health-informatics-specialist": ("keep", "Nurses get so many pop-ups that they click past them all. Keep only three.", dict(cap=3, unit="pop-ups", items=[["Patient is allergic to this drug", 1, 1, "Turning off the allergy warning could hurt someone."], ["Your password expires in 30 days", 1, 0, "The password one can wait."], ["This dose is ten times the usual", 1, 1, "Nobody saw the giant dose."], ["Try our new color theme!", 1, 0, "Nobody needs a color theme mid-shift."], ["Two patients have the same name", 1, 1, "Two Maria Garcias got mixed up."], ["Rate this software", 1, 0, "The survey can go."]],
     end="Three that matter. Now people will read them.")),
@@ -80,7 +81,7 @@ GAMES = {
 "electrician": ("probe", "The lamp is dead. The wire is broken somewhere. Test points until you know where.", {}),
 "plumber": ("pipes", "Tap the pipes to turn them. Get water to the tap.", {}),
 "machinist": ("lathe", "Cut this rod to 10.00 mm. You can\u2019t put metal back.", {}),
-"farm-equipment-mechanic": ("ask", "The tractor clicks but won\u2019t start, and rain is coming. Make three checks.", dict(most=3, tests=[["Fuel", "Half a tank."], ["Battery", "Strong. The lights are bright."], ["Battery cable", "Loose, and covered in crust."], ["Tires", "Fine."], ["Error screen", "\u201cLow voltage at starter.\u201d"]],
+"farm-equipment-mechanic": ("ask", "The tractor clicks but won\u2019t start, and rain is coming. Make three checks.", dict(most=3, word="check", tests=[["Fuel", "Half a tank."], ["Battery", "Strong. The lights are bright."], ["Battery cable", "Loose, and covered in crust."], ["Tires", "Fine."], ["Error screen", "\u201cLow voltage at starter.\u201d"]],
     then="What do you fix?", guesses=[["Put in a new battery", 0, "It costs plenty, and the old one is strong."], ["Clean and tighten the cable", 1, "Vroom. Five minutes, no new parts."], ["Add fuel", 0, "There\u2019s half a tank."]])),
 "farmer": ("farm", "Plant 10 fields. You don\u2019t get to pick the weather.", {}),
 "chef": ("timers", "Dinner for four. Start each dish so everything is hot at the same time.", {}),

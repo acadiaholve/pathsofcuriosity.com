@@ -453,7 +453,7 @@ job("writer", "Writer or author", "arts", "27-3043.00", "college",
 
 # Extra words the search box should find, for topics that aren't in a job's own text
 TAGS = {
-    "astronomer": "space stars", "physicist": "space quantum particles math", "veterinarian": "pets animals", "musician": "music band singing", "cartoonist": "art drawing comics",
+    "astronomer": "space stars", "physicist": "space quantum particles math", "veterinarian": "vet pets animals", "musician": "music band singing", "cartoonist": "art drawing comics",
     "podcast-producer": "audio radio sound", "chef": "food cooking restaurant", "farmer": "food animals outdoors", "farm-equipment-mechanic": "cars engines repair tractor", "rideshare-driver": "uber lyft car",
     "electrician": "construction building trade apprentice", "plumber": "construction building trade apprentice", "machinist": "metal manufacturing trade apprentice", "software-developer": "coding programming games apps",
     "computer-scientist": "coding programming ai machine learning", "information-security-analyst": "cybersecurity hacking privacy", "financial-analyst": "money investing stocks banking", "bank-loan-officer": "money banking",

@@ -11,11 +11,14 @@ const say = t => { out.textContent = t; };
 const html = t => { area.innerHTML = t; };
 const btn = (t, c = '', x = '') => `<button type="button" class="jg-b ${c}" ${x}>${t}</button>`;
 const row = t => `<div class="jg-row">${t}</div>`;
+const num = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const rnd = n => Math.floor(Math.random() * n);
 const mix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const money = n => (n < 0 ? '\u2212$' : '$') + Math.abs(Math.round(n)).toLocaleString('en-US');
 const off = b => b.setAttribute('aria-disabled', 'true'), isOff = b => b.getAttribute('aria-disabled') === 'true';
-const again = f => { const b = document.createElement('button'); b.type = 'button'; b.className = 'jg-b f'; b.textContent = 'Play again'; const r = document.createElement('div'); r.className = 'jg-row'; r.append(b); area.append(r); b.onclick = () => { say(''); f(); const x = $('button,input'); if (x) x.focus(); }; };
+const again = f => { const b = document.createElement('button'); b.type = 'button'; b.className = 'jg-b f'; b.textContent = 'Play again'; const r = document.createElement('div'); r.className = 'jg-row'; r.append(b); area.append(r);
+  if (document.activeElement === document.body) b.focus({ preventScroll: true }); // the button just pressed is gone
+  b.onclick = () => { say(''); f(); const x = $('button,input,[tabindex]'); if (x) x.focus(); }; };
 const range = (id, label, min, max, val, step = 1) => `<label class="jg-l" for="${id}">${label}</label><input type="range" id="${id}" min="${min}" max="${max}" step="${step}" value="${val}">`;
 // a shape in a drawing that works like a button
 const hot = (n, f) => { n.addEventListener('click', f); n.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }); };
@@ -39,7 +42,7 @@ sort() {
   const show = () => { $('.jg-card').textContent = items[i][0]; };
   all('.jg-b').forEach((b, k) => b.onclick = () => {
     if (i >= items.length) return; const [, a, why] = items[i], ok = a === k; right += ok;
-    let t = open ? why : `${ok ? 'Yes.' : `No: ${d.bins[a].toLowerCase()}.`} ${why}`;
+    let t = open ? why : `${ok ? 'Yes.' : `No: ${d.bins[a] === 'Congress' ? d.bins[a] : d.bins[a].toLowerCase()}.`} ${why}`;
     if (++i < items.length) show(); else { $('.jg-card').textContent = open ? 'That\u2019s all five.' : `${right} of ${items.length}`; all('.jg-b').forEach(off); t += ' ' + d.end; again(G.sort); }
     say(t);
   });
@@ -56,15 +59,15 @@ order() {
   });
 },
 ask() {
-  let left = d.most; const tests = mix(d.tests), gs = mix(d.guesses);
+  let left = d.most; const word = d.word || 'look', tests = mix(d.tests), gs = mix(d.guesses);
   html(`${row(tests.map(t => btn(t[0], 't')).join(''))}<ul class="jg-log" aria-live="polite"></ul><p class="jg-then">${d.then}</p><div class="jg-list">${gs.map(g => btn(g[0], 'g')).join('')}</div>`);
-  say(`${left} looks left.`);
+  say(`${num(left, word)} left.`);
   all('.t').forEach((b, i) => b.onclick = () => {
     if (isOff(b) || !left) return; left--; off(b); $('.jg-log').insertAdjacentHTML('beforeend', `<li><b>${tests[i][0]}:</b> ${tests[i][1]}</li>`);
-    say(left ? `${left} look${left > 1 ? 's' : ''} left.` : 'Time to decide.'); if (!left) all('.t').forEach(off);
+    say(left ? `${num(left, word)} left.` : 'Time to decide.'); if (!left) all('.t').forEach(off);
   });
   all('.g').forEach((b, i) => b.onclick = () => {
-    if (isOff(b)) return; if (left === d.most) { say('Look first, then decide.'); return; }
+    if (isOff(b)) return; if (left === d.most) { say(word === 'question' ? 'Ask first, then decide.' : 'Look first, then decide.'); return; }
     say(gs[i][2]); off(b); b.classList.add(gs[i][1] ? 'ok' : 'bad'); if (gs[i][1]) { all('.jg-b').forEach(off); again(G.ask); }
   });
 },
@@ -136,9 +139,9 @@ xray() {
 },
 alloc() {
   const U = [['Intensive care', 6, 2], ['Emergency room', 8, 4], ['Main ward', 20, 5]], n = [3, 3, 3]; let crash = 0;
-  const draw = () => { html(`${U.map((u, i) => { const ok = n[i] * u[2] >= u[1]; return `<div class="jg-slot"><p><b>${u[0]}</b> ${u[1]} patients, ${u[2]} for each nurse</p><div class="jg-row">${btn('\u2212', 'q', `data-i="${i}" data-s="-1" aria-label="One nurse fewer in ${u[0]}"`)}<b class="jg-n">${n[i]} nurses</b>${btn('+', 'q', `data-i="${i}" data-s="1" aria-label="One more nurse in ${u[0]}"`)}<span>${ok ? 'Covered' : `${u[1] - n[i] * u[2]} waiting`}</span></div></div>`; }).join('')}`);
+  const draw = () => { html(`${U.map((u, i) => { const ok = n[i] * u[2] >= u[1]; return `<div class="jg-slot"><p><b>${u[0]}</b> ${u[1]} patients, ${u[2]} for each nurse</p><div class="jg-row">${btn('\u2212', 'q', `data-i="${i}" data-s="-1" aria-label="One nurse fewer in ${u[0]}"`)}<b class="jg-n">${num(n[i], 'nurse')}</b>${btn('+', 'q', `data-i="${i}" data-s="1" aria-label="One more nurse in ${u[0]}"`)}<span>${ok ? 'Covered' : `${u[1] - n[i] * u[2]} waiting`}</span></div></div>`; }).join('')}`);
     all('.q').forEach(b => b.onclick = () => { const i = +b.dataset.i, s = +b.dataset.s, sum = n.reduce((a, x) => a + x, 0); if (s > 0 && sum === 9) { say('No spare nurses. Take one from another unit first.'); return; } if (n[i] + s < 0) return; n[i] += s; draw(); $(`[data-i="${i}"][data-s="${s}"]`).focus();
-      const fine = U.every((u, k) => n[k] * u[2] >= u[1]); if (fine && !crash) { crash = 1; U[1][1] = 16; draw(); $(`[data-i="${i}"][data-s="${s}"]`).focus(); say('All covered! Then a bus crashes, and eight more people reach the emergency room.'); } else if (crash) say(U[1][1] <= n[1] * U[1][2] ? 'The emergency room is covered, but another unit is short. Time to call in extra staff. That happens a lot.' : 'You can\u2019t cover everyone. Who can wait?'); else say(`${9 - n.reduce((a, x) => a + x, 0)} nurses free.`); }); };
+      const fine = U.every((u, k) => n[k] * u[2] >= u[1]); if (fine && !crash) { crash = 1; U[1][1] = 16; draw(); $(`[data-i="${i}"][data-s="${s}"]`).focus(); say('All covered! Then a bus crashes, and eight more people reach the emergency room.'); } else if (crash) say(U[1][1] <= n[1] * U[1][2] ? 'The emergency room is covered, but another unit is short. Time to call in extra staff. That happens a lot.' : 'You can\u2019t cover everyone. Who can wait?'); else say(`${num(9 - n.reduce((a, x) => a + x, 0), 'nurse')} free.`); }); };
   draw(); say('Three nurses each isn\u2019t working.');
 },
 luck() {
@@ -263,10 +266,10 @@ lathe() {
 },
 farm() {
   const C = [['Corn', [9, 6, -5]], ['Sorghum', [2, 4, 6]], ['Hay', [3, 3, 3]]], W = ['a wet year', 'a normal year', 'a dry year'], n = [10, 0, 0];
-  const draw = () => { html(`${C.map((c, i) => `<div class="jg-slot"><p><b>${c[0]}</b> ${['Loves rain, hates drought', 'Handles dry years', 'Steady, never exciting'][i]}</p><div class="jg-row">${btn('\u2212', 'q', `data-i="${i}" data-s="-1" aria-label="One field less of ${c[0]}"`)}<b class="jg-n">${n[i]} fields</b>${btn('+', 'q', `data-i="${i}" data-s="1" aria-label="One more field of ${c[0]}"`)}</div></div>`).join('')}${row(btn('Grow one year', 'f y') + btn('Grow ten years', 'f t'))}`);
-    all('.q').forEach(b => b.onclick = () => { const i = +b.dataset.i, s = +b.dataset.s; if (s > 0 && n.reduce((a, x) => a + x, 0) === 10) { say('All 10 fields are planted. Take one away first.'); return; } if (n[i] + s < 0) return; n[i] += s; draw(); $(`[data-i="${i}"][data-s="${s}"]`).focus(); say(`${10 - n.reduce((a, x) => a + x, 0)} empty fields.`); });
-    const year = () => { const w = rnd(3); return [w, C.reduce((a, c, i) => a + c[1][w] * n[i] * 1000, 0)]; };
-    $('.y').onclick = () => { const [w, v] = year(); say(`${W[w][0].toUpperCase() + W[w].slice(1)}: you ${v < 0 ? 'lost' : 'made'} ${money(Math.abs(v))}.`); }; $('.t').onclick = () => { const y = Array.from({ length: 10 }, year).map(x => x[1]), lo = Math.min(...y); say(`Best year ${money(Math.max(...y))}, worst ${money(lo)}, total ${money(y.reduce((a, b) => a + b, 0))}. ` + (lo < 0 ? 'Could you survive that worst year?' : 'No year sinks you. That\u2019s why farmers mix crops.')); }; };
+  const draw = () => { html(`${C.map((c, i) => `<div class="jg-slot"><p><b>${c[0]}</b> ${['Loves rain, hates drought', 'Handles dry years', 'Steady, never exciting'][i]}</p><div class="jg-row">${btn('\u2212', 'q', `data-i="${i}" data-s="-1" aria-label="One field less of ${c[0]}"`)}<b class="jg-n">${num(n[i], 'field')}</b>${btn('+', 'q', `data-i="${i}" data-s="1" aria-label="One more field of ${c[0]}"`)}</div></div>`).join('')}${row(btn('Grow one year', 'f y') + btn('Grow ten years', 'f t'))}`);
+    all('.q').forEach(b => b.onclick = () => { const i = +b.dataset.i, s = +b.dataset.s; if (s > 0 && n.reduce((a, x) => a + x, 0) === 10) { say('All 10 fields are planted. Take one away first.'); return; } if (n[i] + s < 0) return; n[i] += s; draw(); $(`[data-i="${i}"][data-s="${s}"]`).focus(); say(`${num(10 - n.reduce((a, x) => a + x, 0), 'empty field')}.`); });
+    const bare = () => !n.some(Boolean) && (say('Plant something first.'), 1), year = () => { const w = rnd(3); return [w, C.reduce((a, c, i) => a + c[1][w] * n[i] * 1000, 0)]; };
+    $('.y').onclick = () => { if (bare()) return; const [w, v] = year(); say(`${W[w][0].toUpperCase() + W[w].slice(1)}: you ${v < 0 ? 'lost' : 'made'} ${money(Math.abs(v))}.`); }; $('.t').onclick = () => { if (bare()) return; const y = Array.from({ length: 10 }, year).map(x => x[1]), lo = Math.min(...y); say(`Best year ${money(Math.max(...y))}, worst ${money(lo)}, total ${money(y.reduce((a, b) => a + b, 0))}. ` + (lo < 0 ? 'Could you survive that worst year?' : n.filter(Boolean).length > 1 ? 'No year sinks you. That\u2019s why farmers mix crops.' : 'No year sinks you. Could a mix do better?')); }; };
   draw(); say('Right now it\u2019s all corn.');
 },
 timers() {

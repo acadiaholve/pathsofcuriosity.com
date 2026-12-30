@@ -419,7 +419,7 @@ You study [how countries deal with each other](https://nces.ed.gov/ipeds/cipcode
 
 ### Where experts disagree, or nobody knows yet
 
-- **Should such weapons be banned?** The UN’s leader [says yes](https://news.un.org/en/story/2025/05/1163256). In November 2026, countries [agreed to keep talking for two more years](https://www.kuow.org/npr-news/2026-11-21/nations-at-un-talks-on-ai-killer-robots-agree-to-more-talks-but-no-firm-commitment-to-rein-them-in) without promising binding rules.
+- **Should such weapons be banned?** The UN’s leader [said yes in 2025](https://news.un.org/en/story/2025/05/1163256). In November 2026, countries [agreed to keep talking for two more years](https://www.kuow.org/npr-news/2026-11-21/nations-at-un-talks-on-ai-killer-robots-agree-to-more-talks-but-no-firm-commitment-to-rein-them-in) without promising binding rules.
 
 ### What still depends on people
 
