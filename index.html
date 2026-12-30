@@ -79,6 +79,10 @@
   .hero-do { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
   .hero-do a { background: #c0e0ff; color: #0a1140; font-weight: 600; font-size: 15px; padding: 12px 18px; border-radius: 999px; text-decoration: none; }
   .hero-do a:nth-child(2) { background: #ffd0ee; } .hero-do a:nth-child(3) { background: #cbf2b6; } .hero-do a:hover { background: #fff; }
+  .hero-find { display: flex; max-width: 460px; margin-top: 24px; } .hero-find[hidden] { display: none; }
+  .hero-find input { flex: 1; min-width: 0; min-height: 48px; padding: 0 16px; border: 0; border-radius: 10px 0 0 10px; background: #fff; color: #0a1140; font: inherit; font-size: 16px; } .hero-find input::placeholder { color: #4a5578; opacity: 1; }
+  .hero-find button { border: 0; border-radius: 0 10px 10px 0; background: var(--gold); color: #07090f; font: inherit; font-size: 15px; font-weight: 700; padding: 0 20px; cursor: pointer; } .hero-find button:hover { background: #fff; }
+  .hero-find input:focus-visible, .hero-find button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
   @media (max-width: 480px) { .hero-do { gap: 7px; } .hero-do a { font-size: 14px; padding: 12px 10px; } }
   .btn-primary { background: var(--cobalt); color: white; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; transition: all 0.2s; border: 1px solid transparent; }
   .btn-primary:hover { background: var(--royal); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(37,95,241,0.4); }
@@ -359,9 +363,11 @@
 
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   /* ── PHONE MENU ── */
+  .nav-search { order: 3; margin-left: 14px; width: 40px; height: 40px; flex: none; display: grid; place-items: center; color: #fff; border-radius: 8px; } .nav-search:hover { color: var(--cobalt-light); }
   .nav-toggle { display: none; background: none; border: 1px solid rgba(91,135,245,0.4); border-radius: 8px; width: 42px; height: 38px; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
   .nav-toggle span { display: block; width: 18px; height: 2px; background: var(--white); border-radius: 2px; }
   @media (max-width: 1240px) {
+    .nav-search { order: 0; margin: 0 8px 0 auto; }
     nav { padding: 0 20px; }
     .nav-links { display: none; }
     .nav-toggle { display: flex; }
@@ -465,6 +471,7 @@
     <div class="nav-logo-mark" aria-hidden="true">P↗C</div>
     <div class="nav-title">Paths of <span>Curiosity</span></div>
   </a>
+  <a href="topic-finder.html" class="nav-search" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">
     <li><a href="episodes.html">Episodes</a></li>
@@ -495,6 +502,10 @@
         <a href="guests/mayank-goel.html" class="btn-primary">Start Listening</a>
         <a href="#resources" class="btn-outline">Free Resources</a>
       </div>
+      <form class="hero-find" id="home-find" role="search" hidden>
+        <label class="sr-only" for="home-q">Search jobs, majors and episodes</label>
+        <input id="home-q" type="search" autocomplete="off" maxlength="200" placeholder="Try climate or money"/><button type="submit">Search</button>
+      </form>
       <div class="hero-do"><a href="career-quiz.html">Take the quiz</a><a href="games.html">Play a game</a><a href="#ask">Ask a question</a></div>
 
     </div>
@@ -855,7 +866,7 @@
       <div class="nav-title" style="font-size:15px; color:white;">Paths of <span style="color:var(--cobalt-light);">Curiosity</span> in an AI World</div>
       <p>© <span data-year>2026</span> Paths of Curiosity in an AI World · Created by Acadia &amp; Alora Holve · CC BY-NC-SA 4.0</p>
     </div>
-    <div class="footer-links"><div><p class="foot-h">Listen</p><a href="episodes.html">All episodes</a><a href="#about">2027 season</a><a href="year-1.html">2026 season</a><a href="topic-finder.html">Topic finder</a><a href="transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="start-here.html">Start here</a><a href="career-quiz.html">Career quiz</a><a href="games.html">Games</a><a href="careers.html">Career library</a><a href="majors.html">100 college majors</a><a href="bookshelf.html">Guest Bookshelf</a><a href="families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="teach-this.html">Teach This</a><a href="lessons.html">Lessons</a><a href="#resources">Resources</a><a href="counselors.html">Counselors</a><a href="feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="about.html">About us</a><a href="press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></div></div>
+    <div class="footer-links"><div><p class="foot-h">Listen</p><a href="episodes.html">All episodes</a><a href="#about">2027 season</a><a href="year-1.html">2026 season</a><a href="topic-finder.html">Search</a><a href="transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="start-here.html">Start here</a><a href="career-quiz.html">Career quiz</a><a href="games.html">Games</a><a href="careers.html">Career library</a><a href="majors.html">100 college majors</a><a href="bookshelf.html">Guest Bookshelf</a><a href="families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="teach-this.html">Teach This</a><a href="lessons.html">Lessons</a><a href="#resources">Resources</a><a href="counselors.html">Counselors</a><a href="feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="about.html">About us</a><a href="press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></div></div>
     <div class="footer-social">
       <a href="https://x.com/PathsCuriosity" class="social-btn" aria-label="X" target="_blank">𝕏</a>
       <a href="https://www.linkedin.com/in/paths-of-curiosity-in-an-ai-world-2117803aa/" rel="noopener" class="social-btn" target="_blank">in<span class="sr-only"> LinkedIn</span></a>
@@ -1116,4 +1127,11 @@
     });
   })();
 
+</script>
+<script>
+  // Search box: opens the search page. What you type goes after the # in the address, which is never sent to any website.
+  (function () {
+    var f = document.getElementById('home-find'); f.hidden = false;
+    f.addEventListener('submit', function (e) { e.preventDefault(); var q = document.getElementById('home-q').value.trim(); location.href = 'topic-finder.html' + (q ? '#q=' + encodeURIComponent(q) : ''); });
+  })();
 </script>

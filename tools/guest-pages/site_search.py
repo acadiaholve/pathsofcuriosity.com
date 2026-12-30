@@ -1,0 +1,43 @@
+"""Everything besides the interviews that the site's search box finds: jobs, majors, episodes and other pages.
+topic_finder.py puts this list in js/topic-index.json. Each row is [kind, name, one line, address, other words people type]."""
+import html, pathlib, re
+import careers, majors
+HERE = pathlib.Path(__file__).resolve().parent
+plain = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s or "")).replace("**", "")
+
+PAGES = [
+    ("Career quiz", "Seven questions, then an episode and jobs to look up.", "career-quiz.html", "test match which job right for me unsure"),
+    ("Games", "Try a small part of 51 jobs.", "games.html", "play fun bored"),
+    ("Career library", "51 jobs: the work, the pay and the ways in.", "careers.html", "jobs salary list"),
+    ("Jobs without a four-year degree", "Trades and other ways in.", "careers.html#no-degree", "no college trade apprenticeship certificate"),
+    ("100 college majors", "How AI is changing each one.", "majors.html", "college degree list choose"),
+    ("Compare two majors", "See them side by side.", "majors/compare.html", "difference between versus vs"),
+    ("Three-major challenge", "Pick three, vote and print a card.", "majors/challenge.html", "undecided undeclared"),
+    ("Guest Bookshelf", "Books our guests wrote and recommend.", "bookshelf.html", "book reading read author"),
+    ("Start here", "Four steps for students.", "start-here.html", "new begin student"),
+    ("Teach This", "Free guides, handouts and slides for class.", "teach-this.html", "teacher educator classroom activity kit worksheet slides librarian printable download"),
+    ("Lessons", "A lesson for every interview.", "lessons.html", "teacher educator classroom plan worksheet"),
+    ("For counselors", "A 15-minute one-on-one and a group lesson.", "counselors.html", "counselor advisor asca"),
+    ("For families", "A first episode to try and questions to ask.", "families.html", "parent mom dad family teen"),
+    ("All episodes", "Every conversation, by year and topic.", "episodes.html", "listen podcast spotify apple youtube"),
+    ("Transcripts", "Every interview, in writing.", "transcripts.html", "transcript captions read"),
+    ("Meet Acadia and Alora", "The two sisters behind the podcast.", "about.html", "host hosts acadia alora holve sisters who"),
+    ("Press", "Fact sheet, story ideas and photos.", "press.html", "media reporter news interview"),
+    ("Contact us", "Send a message or a question for a guest.", "index.html#contact", "email contact message guest ask"),
+    ("Privacy", "What we collect, and what we don\u2019t.", "privacy.html", "privacy cookies data"),
+]
+
+def major_words():
+    f = HERE / "majors" / "search.txt"  # kept by the majors guide
+    if not f.exists(): return {t["g"]: " ".join(majors.short()[t["g"]]["fit"]) for t in majors.tiles()}
+    return dict(l.split("|", 1) for l in f.read_text(encoding="utf-8").strip().split("\n"))
+
+def rows(gs):
+    W = major_words(); out = []
+    for c in careers.CAREERS:
+        out.append(["Job", c["name"], plain(c["what"]), careers.href(c), careers.TAGS.get(c["slug"], "")])
+    for t in majors.tiles():
+        out.append(["Major", t["full"], plain(t["a"]), f'majors/{t["g"]}.html', W[t["g"]].lower()])
+    for g in gs:
+        out.append(["Episode", g["name"], g["role_short"], f'guests/{g["slug"]}.html', plain(g["episode"]["focus"]).lower()])
+    return out + [["Page", *p] for p in PAGES]

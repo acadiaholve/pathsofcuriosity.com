@@ -7,7 +7,7 @@ is corrected, correct the quote too. "words" are extra search words that should 
 Searching happens in the visitor's browser. What someone types is never sent anywhere or counted.
 """
 import html, json, pathlib, sys
-import connect
+import connect, site_search
 import clip_guide, transcripts
 from site_data import SERIES
 e = html.escape
@@ -42,7 +42,8 @@ def index(gs, questions):
     gs = [g for g in gs if transcripts.has(g)]
     at = {g["slug"]: i for i, g in enumerate(gs)}
     out = {"guests": [], "questions": [{"url": href(q), "q": q["question"], "words": q["words"],
-                                         "quotes": [[at[x["guest"]], x["pid"], _dots(x["quote"]), x.get("about", "")] for x in q["quotes"]]} for q in questions]}
+                                         "quotes": [[at[x["guest"]], x["pid"], _dots(x["quote"]), x.get("about", "")] for x in q["quotes"]]} for q in questions],
+           "site": site_search.rows(gs)}
     for g in gs:
         rows = [[pid, _seconds(at), text, asked] for pid, at, text, asked in _answers(g)]
         out["guests"].append({"slug": g["slug"], "name": g["name"], "role": g["role_short"], "tag": f"Q{g['q']} \u00b7 Episode {g['ep']}",
@@ -68,14 +69,15 @@ def body(questions, ver):
                     for name, qs in groups.items())
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
-  <p class="eyebrow">From our interviews</p>
-  <h1>Topic finder</h1>
-  <p class="lede">Got a question about AI? See what each guest said about it, in their own words, with a link to that spot in the transcript.</p>
+  <p class="eyebrow">Topic finder</p>
+  <h1>What are you curious about?</h1>
+  <p class="lede">One search for every job, major and episode, and for what our guests said in their own words.</p>
   <noscript><style>#tf-form {{ display: none; }}</style></noscript>
   <form class="tf-form" id="tf-form" role="search">
-    <label for="tf-q">Search all 24 interviews</label>
+    <label for="tf-q">Type a word or a question</label>
     <div class="tf-row"><input id="tf-q" type="search" autocomplete="off" maxlength="200" aria-describedby="tf-help"/><button class="btn gold" type="submit">Search</button></div>
-    <p class="fine" id="tf-help">Type a question or a few words, like \u201cCan AI be fair?\u201d or \u201cblack holes.\u201d The search runs on your device. We never see what you type.</p>
+    <p class="fine" id="tf-help">The search runs on your device. We never see what you type.</p>
+    <div class="sf-try" role="group" aria-label="Searches to try">{"".join(f'<button type="button">{w}</button>' for w in ("Climate", "Animals", "Money", "Can AI be fair?", "Art"))}</div>
   </form>
   <noscript><p class="note">Search needs JavaScript. Every question below works without it.</p></noscript>
 </div></div>
@@ -121,6 +123,6 @@ def question_body(q, questions, gs):
 <section aria-labelledby="more"><div class="wrap">
   <h2 id="more">More questions</h2>
   <ul class="t-list">{more}</ul>
-  <div class="btns"><a class="btn gold" href="../topic-finder.html">Search all 24 interviews</a></div>
+  <div class="btns"><a class="btn gold" href="../topic-finder.html">Search for something else</a></div>
 </div></section>
 </main>'''
