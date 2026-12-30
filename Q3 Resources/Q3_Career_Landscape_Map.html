@@ -617,6 +617,8 @@
   @media (max-width: 700px) { .site-bar .home { flex-basis: 100%; } }
   @media print { .site-bar { display: none !important; } }
  .view-btn { display: none; order: 2; margin-left: 0; flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #8fb0ff; background: none; color: #fff; font: 600 14px/1 'DM Sans', Arial, sans-serif; white-space: nowrap; cursor: pointer; } html[data-js] .view-btn { display: inline-flex; align-items: center; } .view-btn:hover { background: rgba(143,176,255,0.2); } .view-btn .to-dark, html[data-view="light"] .view-btn .to-light { display: none; } html[data-view="light"] .view-btn .to-dark { display: inline; } html[data-view="light"] .view-btn { color: #0a1140; border-color: #0f38a0; } @media print { .view-btn { display: none !important; } }
+/* Bigger words on screen. Printed pages keep their size. */
+@media screen { .header-left .eyebrow, .podcast-badge, .header-right .quarter-label, .guest-legend .legend-title, .guest-pill, .guest-dot, .guest-tag, .role-tag, .path-section-title, .path-card h3, .path-card p, .footer-left p, .footer-right .site, .footer-right .tagline, .print-btn, .qr-caption { font-size: 13px; } .cluster-subtitle, .role-desc, .print-notice-text { font-size: 14px; } }
 /* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
 @media screen {
 html[data-view="light"] { --white: #0a1140; --gray: #4a5578; --gold: #0f38a0; --teal-light: #0f38a0; --teal-pale: #fffdf9; --teal-mid: #c9d8fb; --gray-light: #f7f4ed; --gold-light: #fdf5dc; color-scheme: light; }
@@ -683,7 +685,7 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
   <!-- INTRO ROW -->
   <div class="intro-row">
     <div class="intro-box">
-      <p>Data now shapes what we see, who gets a loan, how workers are managed, and even how we behave. The people who study, build, and question these systems come from economics, psychology, anthropology, computer science, law, and more. This map shows where those careers live, what they require, and how to start exploring them now.</p>
+      <p>Data now shapes what we see, who gets a loan, how workers are managed, and even how we behave. The people who study, build, and question these systems come from economics, psychology, anthropology, computer science, law, and more. This map shows the jobs, what they take and how to start.</p>
     </div>
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>

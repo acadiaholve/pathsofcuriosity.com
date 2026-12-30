@@ -1,5 +1,5 @@
 /* Guide to 100 college majors: majors.html and majors/*.html (after pages.css) */
-:root{--ink:#0a1140;--health:#ffc4bb;--science:#cbf2b6;--computing:#c0e0ff;--engineering:#ffd09c;--business:#fff4ae;--society:#e0d4ff;--education:#ecdfce;--humanities:#b0f1e8;--arts:#ffd0ee}
+:root{--ink:#0a1140;--health:#e5f5f1;--science:#ebf4e6;--computing:#e9f2ff;--engineering:#faf0e3;--business:#fdf5dc;--society:#f1edfc;--education:#f3ede4;--humanities:#e3f3f6;--arts:#f0eef6}
 body{color-scheme:dark}
 .w{max-width:1160px;margin:0 auto;padding:0 24px}
 h1:focus{outline:none}

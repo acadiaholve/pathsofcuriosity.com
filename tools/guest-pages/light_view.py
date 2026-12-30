@@ -57,6 +57,7 @@ footer.site { background: #efece3; border-color: #d5d2c8; } .mj-chips.mj-chips.m
 .cover.podcast { background: #e4ddf5; color: #0a1140; } .cover.podcast i { background: radial-gradient(circle, #0a1140 0 2px, transparent 2.4px) 0 0/11px 11px; } .say .kind { color: #0f38a0; } .shelves { border-color: #d9ceb8; background: #fffdf9; } .guest { background: none; } .guest h3 { background: #d9ceb8; border-top-color: #efe6d4; box-shadow: 0 4px 6px rgba(10,17,64,.14); } .say::before { background: #efe6d4; border-bottom-color: #d9ceb8; }
 .js .plate[aria-expanded="true"] { background: #0a1140; color: #fff; } .thing, .cover { box-shadow: 0 2px 5px rgba(10,17,64,.16), inset 0 0 0 1px rgba(10,17,64,.12); } .start { background: #fffdf9; } .thing:focus-visible, .plate:focus-visible { outline-color: #0f38a0; }
 """,
+"spark": ".calc-btn, .calc-btn:hover { background: #0a1140; color: #fff; }",
 "majors.css": ".key a, .ms a { " + THIN + " }",
 "index.html": """
 body { background: #fffdf9; } nav { background: rgba(255,253,249,.98); border-color: #d5d2c8; } .nav-search { color: #0a1140; } .hero-glow, .hero-glow-2 { display: none; }
