@@ -101,7 +101,7 @@ def question_body(q, questions, gs):
         about = f'<p class="tf-about">{e(x["about"])}</p>' if x.get("about") else ""
         items += f'''<li>{about}<blockquote><p>{e(_dots(x["quote"]))}</p></blockquote>
 <p class="tf-who"><a href="../guests/{g["slug"]}.html">{name}</a>{clip_guide._fn(g)} <span>{e(g["role_short"])} \u00b7 Q{g["q"]} \u00b7 Episode {g["ep"]}</span></p>
-<p class="tf-go"><a href="{transcripts.href(g, "../")}#{x["pid"]}" data-track="Topic finder|transcript">Read it in the transcript<span class="sr-only">: {name}</span></a><a href="{e(clip_guide.video(g["episode"], _seconds(x["at"])))}" data-track="Topic finder|play">Hear this answer on YouTube<span class="sr-only">: {name}</span> <span>(starts at {x["at"]})</span></a></p></li>
+<p class="tf-go"><a href="{transcripts.href(g, "../")}#{x["pid"]}" data-track="Topic finder|transcript">Transcript<span class="sr-only">: {name}</span></a><a href="{e(clip_guide.video(g["episode"], _seconds(x["at"])))}" data-track="Topic finder|play">Hear it on YouTube<span class="sr-only">: {name}</span> <span>at {x["at"]}</span></a></p></li>
 '''
     more = "".join(f'<li><a href="{r["slug"]}.html">{e(r["question"])}</a><span>{len(r["quotes"])} guests</span></li>' for r in questions if r["group"] == q["group"] and r is not q)
     return f'''<main id="main">
