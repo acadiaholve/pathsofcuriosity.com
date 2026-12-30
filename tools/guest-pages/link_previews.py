@@ -53,6 +53,8 @@ def cards():
     add("year-1.html", "year-1", f"Year 1 \u00b7 {YEAR}", f"The {YEAR} Season", "Four series and 24 guests on how AI is changing their work", MIC)
     add("episodes.html", "episodes", "Listen", "All Episodes", "Every conversation, by year and topic", MIC)
     add("about.html", "about", "The hosts", "Meet Acadia and Alora", "The two sisters behind the podcast", MIC)
+    add("be-a-guest.html", "be-a-guest", "For guests", "Be a Guest", "What we talk about and what happens to your interview", MIC)
+    add("how-we-make-it.html", "how-we-make-it", "Behind the show", "How We Make It", "Who does what, how we check it, and where AI helps", MIC)
     add("feedback.html", "feedback", "For educators", "Used it with students?", "Tell us how it went", SITE_ICONS["mail"])
     add("press.html", "press", "Press kit", "Press", "Fact sheet, story ideas, guest list and photos", SITE_ICONS["mail"])
     add("careers.html", "careers", "For students", "Career Library", "What the work is like, what it pays and how people get in", SITE_ICONS["compass"])

@@ -32,10 +32,10 @@ def body(series, eps, gs, guest_href):
     quizzes = "".join(f'<li><a class="btn" href="{next(h for t, h, n in s["res"] if "quiz" in t)}" data-track="{"" if q == 1 else f"Q{q} "}Whats Your Spark|view">{e(s["title"])}</a></li>' for q, s in series.items())
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
-  <p class="eyebrow">For school counselors</p>
+  <p class="eyebrow">For school counselors and college advisors</p>
   <h1>Counselors</h1>
   <p class="lede">Free ways to help a student picture a career they haven\u2019t met yet.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a></nav>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#undecided">Undecided students</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a></nav>
 </div></div>
 <section aria-labelledby="one"><div class="wrap">
   <h2 id="one">With one student: 15 minutes</h2>
@@ -55,12 +55,23 @@ def body(series, eps, gs, guest_href):
   <p class="alt-plan"><strong>Did it help?</strong> Ask the same question at the start and the end: \u201cName a job you\u2019d like to know more about, and say why.\u201d Compare the two answers.</p>
   <p class="alt-plan"><strong>About the quiz:</strong> it starts a conversation, but it isn\u2019t a tested career assessment. For one, try the U.S. Department of Labor\u2019s free <a href="https://www.mynextmove.org/explore/ip">O*NET Interest Profiler</a>.</p>
 </div></section>
-<section aria-labelledby="standards"><div class="wrap">
+<section aria-labelledby="undecided"><div class="wrap doc">
+  <h2 id="undecided">College advisors: undecided students</h2>
+  <p>Before you meet, ask the student to do the <a href="majors/challenge.html">three-major challenge</a> and bring the card. Then:</p>
+  <ul>
+    <li><strong>Compare.</strong> Put two of the three <a href="majors/compare.html">side by side</a>: what you study, the jobs and the pay.</li>
+    <li><strong>Hear from someone who switched.</strong> One elective changed <a href="guests/jathan-sadowski.html">Jathan Sadowski</a>’s major, and one physics class changed <a href="guests/brian-oshea.html">Brian O’Shea</a>’s.</li>
+    <li><strong>Try before choosing.</strong> Each major’s page has one free thing to do. Pick one, and one class to look at next term.</li>
+  </ul>
+  <p>Use your own school’s catalog for requirements and deadlines. We only cover the majors themselves.</p>
+  <div class="btns"><a class="btn gold" href="majors/for-counselors.html">A 15-minute conversation about majors</a></div>
+</div></section>
+<section class="band alt" aria-labelledby="standards"><div class="wrap">
   <h2 id="standards">Standards it supports</h2>
   <p>From the <a href="{ASCA_PDF}">ASCA Student Standards: Mindsets &amp; Behaviors for Student Success (PDF)</a>. We matched these ourselves, and ASCA hasn\u2019t reviewed them.</p>
   <dl class="know-list">{asca}</dl>
 </div></section>
-<section class="band alt" aria-labelledby="send"><div class="wrap">
+<section aria-labelledby="send"><div class="wrap">
   <h2 id="send">A note for families</h2>
   <p>Copy this into your newsletter or an email home.</p>
   <blockquote class="paste"><p>Wondering how AI will change the jobs your student is thinking about? Paths of Curiosity in an AI World is a free podcast made by two students. They ask doctors, lawyers, physicists and others what their work is like and how they got there. Every series has a five-minute quiz and a career map. There is no account to make. Start with the page for families: pathsofcuriosity.com/families</p></blockquote>
