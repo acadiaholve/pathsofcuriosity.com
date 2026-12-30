@@ -2,7 +2,7 @@
 b|Help someone with depression|In a trial, symptoms fell by about half with a chatbot called Therabot. Nobody compared it with a human therapist.
 b|Predict what people will choose|A model trained on more than 10 million choices can do it. Experts argue about what it really learned.
 p|Wait until someone is ready to talk|People open up at their own speed.
-arg|Can a chatbot be your therapist?|It has promise|In a trial, people with depression felt better with one.|Not alone|The scientist who led that trial said no AI is ready to work on its own in mental health.|The APA says it shouldn’t replace a professional.
+arg|Can a chatbot be your therapist?|It has promise|In a trial, people with depression felt better with one.|Not alone|The scientist who led that trial said no AI is ready to work on its own in mental health.|Psychologists’ main US group says it shouldn’t replace a professional.
 fit|Why people do what they do|Listening|Testing ideas fairly
 try|Watch and count|Pick a busy spot and one small habit, like holding the door. Guess first, then count for 20 minutes. No names, no photos.|How scientists do it|0
 pick|People who eat breakfast get better grades. So does breakfast raise grades?|Yes=Maybe. Or something else causes both.|*We can’t tell yet=Yes. Sleep, money or family could be behind both.|No=We don’t know that either.
@@ -131,7 +131,7 @@ b|Guess what someone else is thinking|Some AI does as well as people on certain 
 p|Design a test that settles the argument|That takes a clever person.
 arg|If AI can predict you, does it understand you?|Maybe|What else is there to understand?|No|Critics say it knows what you’ll do, and not why.|There’s no agreed test for a mind.
 fit|How minds work|Tricks and illusions|Code and people
-try|Fool your friends|Time five friends on this. Then invent a harder version. Why is it harder?|Stroop test|0
+try|Fool your friends|Time five friends on the Stroop test. Then invent a harder version. Why is it harder?|Stroop test|0
 stroop|Tap the color of the ink. Ignore the word!
 near|psychology|neuroscience|human-computer-interaction|philosophy
 @forensic-science

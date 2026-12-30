@@ -55,7 +55,7 @@ G = [
  "recommended_note": "Dr. Dubal called Labor Notes \u201ca wonderful resource for news about what\u2019s going on with law and organizing in the country.\u201d She described The Dig as \u201cvery academic\u201d but full of good information about political economy.",
  "recommended": [
   {"kind": "Website and podcast", "title": "Labor Notes", "meta": "News on labor law and organizing", "url": "https://labornotes.org/"},
-  {"kind": "Podcast", "title": "The Dig", "meta": "Podcast on politics and political economy", "url": "https://www.thedigradio.com/"},
+  {"kind": "Podcast", "title": "The Dig", "meta": "Politics and political economy", "url": "https://www.thedigradio.com/"},
  ],
 },
 {

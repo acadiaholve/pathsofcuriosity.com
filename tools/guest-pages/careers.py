@@ -168,7 +168,7 @@ job("community-organizer", "Community organizer", "law", None, "none",
     [(WE, "There are also ways to be an organizer or political activist on these issues that don't require a law degree or any advanced degree."),
      (WE, "My job was to go out and organize ordinary people to contact their elected officials on key issues around free speech, civil rights, civil liberties, and other kinds of rights violations.")],
     "Pick one rule at school you\u2019d change. Find ten people who agree and ask who has the power to change it.",
-    note="We have no pay figure to show. The Labor Department doesn\u2019t track organizers as a job of their own.", guests=(KL, OK), edu="No set requirement")
+    note="The Labor Department doesn\u2019t track pay for organizers.", guests=(KL, OK), edu="No set requirement")
 job("lawyer", "Lawyer", "law", "23-1011.00", "grad",
     "Lawyers explain the law, solve disputes and speak for their clients. Most spend far more time writing than in court.",
     ["Research past cases and laws", "Write briefs, contracts and letters", "Advise clients, and sometimes argue in court"],
@@ -208,7 +208,7 @@ job("ai-auditor", "AI auditor", "law", None, "some",
     [(LE, "AI auditors, who go in and verify the outputs of AI, almost like fact-checkers", "On new jobs she expects to see:"),
      (RO, "auditing these intake systems and asking, \"When it says you can restrict how your data will be used or shared, how do you actually do that?\"", "On her own project, which audits the forms patients sign:")],
     "Ask an AI tool ten questions you already know the answers to. Score it, and look for a pattern in what it gets wrong.",
-    note="There is no official pay figure or outlook yet, because the Labor Department doesn\u2019t track this job.", guests=(OK, GR), edu="No set requirement yet")
+    note="The Labor Department doesn\u2019t track this job yet.", guests=(OK, GR), edu="No set requirement yet")
 job("journalist", "Journalist", "arts", "27-3023.00", "some",
     "Journalists find out what is true and tell people about it, in writing, sound, pictures or video.",
     ["Interview people and check what they say", "Dig through records and data", "Write or record a story on deadline"],
@@ -229,7 +229,7 @@ job("clinical-psychologist", "Clinical psychologist", "health", "19-3033.00", "g
 job("rideshare-driver", "Rideshare or taxi driver", "people", "53-3054.00", "none",
     "Drivers take people where they need to go. App drivers use their own cars and choose their hours, but the app sets much of the rest.",
     ["Pick up riders and find the best route", "Keep the car clean, safe and running", "Track costs such as gas and insurance"],
-    [("Getting started", "You need a driver\u2019s license, and there is no school requirement. Some places also ask for a taxi or limousine license.")],
+    [("Getting started", "You need a driver\u2019s license. Some places also ask for a taxi or limousine license.")],
     [(RO, "For some people, it was a full-time job, and some came out of the transportation industry already."),
      (DU, "you subtract your expenses: insurance costs, gas, vehicle depreciation.", "On working out what you really earned:")],
     "Do the math on one trip: the fare, minus the company\u2019s share, gas and wear on the car. What is the hourly pay?",
@@ -583,7 +583,7 @@ def career_body(c, gs, qr):
   <h2 id="ai">What AI is changing</h2>{inner}
 </div></section>'''
     app = '<li><a href="https://www.apprenticeship.gov/apprenticeship-job-finder">Find paid apprenticeships</a> <span>Apprenticeship.gov, U.S. Department of Labor</span></li>' if c["field"] == "trades" and c["slug"] in ("electrician", "plumber", "machinist", "farm-equipment-mechanic", "chef") else ""
-    src = f'''<li><a href="{MNM}{c["onet"]}">{e(f["title"])} on My Next Move</a> <span>pay in your state, skills and a short video or word cloud</span></li>
+    src = f'''<li><a href="{MNM}{c["onet"]}">{e(f["title"])} on My Next Move</a> <span>pay in your state, skills and more</span></li>
 <li><a href="{ONETL}{c["onet"]}">{e(f["title"])} on O*NET OnLine</a> <span>the full details</span></li>''' if f else '<li><a href="https://www.mynextmove.org/">Search My Next Move</a> <span>the U.S. Department of Labor\u2019s free career site for students</span></li>'
     heard = [gs[s] for s in guests_of(c)]
     listen = "".join(f'<li><a class="btn" href="{up}guests/{g["slug"]}.html">{e(g["name"])}</a></li>' for g in heard)

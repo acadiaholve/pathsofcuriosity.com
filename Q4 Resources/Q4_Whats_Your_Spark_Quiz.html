@@ -766,6 +766,8 @@
   @media (max-width: 700px) { .site-bar .home { flex-basis: 100%; } }
   @media print { .site-bar { display: none !important; } }
  .view-btn { display: none; order: 2; margin-left: 0; flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #8fb0ff; background: none; color: #fff; font: 600 14px/1 'DM Sans', Arial, sans-serif; white-space: nowrap; cursor: pointer; } html[data-js] .view-btn { display: inline-flex; align-items: center; } .view-btn:hover { background: rgba(143,176,255,0.2); } .view-btn .to-dark, html[data-view="light"] .view-btn .to-light { display: none; } html[data-view="light"] .view-btn .to-dark { display: inline; } html[data-view="light"] .view-btn { color: #0a1140; border-color: #0f38a0; } @media print { .view-btn { display: none !important; } }
+/* Bigger words on screen. Printed pages keep their size. */
+@media screen { .eyebrow, .podcast-badge, .quarter-label, .instructions, .q-number, .section-title, .spark-title, .spark-card-body p, .cluster-pill, .score-title, .score-label, .score-tally, .series-note-title, .series-row, .series-tag, .footer-left p, .footer-right .site, .footer-right .tagline, .calc-btn, .print-btn, .qr-caption { font-size: 13px; } .spark-subtitle, .start-action, .series-sub, .print-notice-text { font-size: 14px; } }
 /* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
 @media screen {
 html[data-view="light"] { --white: #0a1140; --gray: #4a5578; --gold: #0f38a0; --teal-light: #0f38a0; --teal-pale: #fffdf9; --teal-mid: #c9d8fb; --gray-light: #f7f4ed; --gold-pale: #fdf5dc; --gold-light: #fdf5dc; color-scheme: light; }
@@ -819,6 +821,7 @@ html[data-view="light"] .site-bar a:focus-visible, html[data-view="light"] .next
 html[data-view="light"] .next-links a { color: #0f38a0; }
 html[data-view="light"] .copy-btn { border-color: #66749c; color: #0a1140; }
 html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
+html[data-view="light"] .calc-btn, html[data-view="light"] .calc-btn:hover { background: #0a1140; color: #fff; }
 html[data-view="light"] [style="font-size:11px;color:#666;margin-top:10px;"] { color: #2c345a !important; }
 }
 /* END LIGHT VIEW */
@@ -849,7 +852,7 @@ html[data-view="light"] [style="font-size:11px;color:#666;margin-top:10px;"] { c
 
   <!-- INTRO -->
   <div class="intro-box">
-    <p>Science and engineering aren't one thing, and neither are the careers inside them. Some people want to <strong>find out what everything is made of.</strong> Others want to <strong>read the signals coming from space.</strong> Some want to <strong>build models and simulations</strong> of things no one can watch happen. Others want to <strong>build the instruments</strong> that make discovery possible. All of these matter, and AI is changing every one of them. This quiz helps you figure out where <em>you</em> might fit.</p>
+    <p>There are many ways to do science. Some people <strong>find out what everything is made of.</strong> Some <strong>read the signals coming from space.</strong> Some <strong>build models and simulations.</strong> Some <strong>build the instruments.</strong> Which sounds like <em>you?</em></p>
   </div>
 
   <div class="instructions web-only">→ Pick one answer per question, then tap See My Spark.</div>
@@ -1103,7 +1106,7 @@ html[data-view="light"] [style="font-size:11px;color:#666;margin-top:10px;"] { c
       <span class="series-desc">Science &amp; Discovery</span>
       <span class="series-sub">— 6 episodes + recap · the series this quiz goes with</span>
     </div>
-    <p style="font-size:11.5px;color:var(--gray);margin-top:10px;">Each mini-series connects your spark to a new field. Your Spark C in science might look like Spark B in data and behavior: the same curiosity, a different domain. Take the quiz for every quarter and see what stays the same.</p>
+    <p style="font-size:11.5px;color:var(--gray);margin-top:10px;">Take the quiz for every quarter and see what stays the same.</p>
   </div>
 
   <!-- FOOTER -->
