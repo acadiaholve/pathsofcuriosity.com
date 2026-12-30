@@ -56,7 +56,7 @@ footer.site { background: #efece3; border-color: #d5d2c8; } .mj-chips.mj-chips.m
 .start { background: #fffdf9; } .slot, .display { --ledge: #e6dcc8; --under: #cfc2a8; } .plate { color: #0a1140; } .open-book { border-color: #d5d2c8; }
 .show [aria-pressed="true"], .all[aria-pressed="true"] { background: #0a1140; color: #fff; border-color: #0a1140; }
 """,
-"spark": ".calc-btn, .calc-btn:hover { background: #0a1140; color: #fff; }",
+"spark": ".start-action { font-style: normal; color: #2c345a; } .start-action.start-action strong { color: #0f38a0; } .spark-card .cluster-pill.cluster-pill { background: #e9f2ff; color: #0f38a0; border-color: #c9d8fb; } .calc-btn, .calc-btn:hover { background: #0a1140; color: #fff; }",
 "majors.css": ".key a, .ms a { " + THIN + " }",
 "index.html": """
 body { background: #fffdf9; } nav { background: rgba(255,253,249,.98); border-color: #d5d2c8; } .nav-search { color: #0a1140; } .hero-glow, .hero-glow-2 { display: none; }

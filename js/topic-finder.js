@@ -245,9 +245,9 @@
         who.appendChild(link('guests/' + g.slug + '.html', g.name));
         if (g.family) { family = true; var f = link('#family-note', '*'); f.className = 'fn'; f.setAttribute('aria-label', 'Family member, see note below'); who.appendChild(f); }
         who.appendChild(document.createTextNode(' ')); who.appendChild(el('span', '', g.role + ' \u00b7 ' + g.tag)); li.appendChild(who);
-        go.appendChild(link('transcripts/' + g.slug + '.html#' + h.doc.id, 'Read it in the transcript', ': ' + g.name));
-        var y = link(g.video + '&t=' + h.doc.at + 's', 'Hear this answer on YouTube', ': ' + g.name);
-        y.appendChild(document.createTextNode(' ')); y.appendChild(el('span', '', '(starts at ' + clock(h.doc.at) + ')')); go.appendChild(y);
+        go.appendChild(link('transcripts/' + g.slug + '.html#' + h.doc.id, 'Transcript', ': ' + g.name));
+        var y = link(g.video + '&t=' + h.doc.at + 's', 'Hear it on YouTube', ': ' + g.name);
+        y.appendChild(document.createTextNode(' ')); y.appendChild(el('span', '', 'at ' + clock(h.doc.at))); go.appendChild(y);
         li.appendChild(go); list.appendChild(li);
       });
       out.appendChild(list);
