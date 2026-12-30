@@ -305,8 +305,8 @@ footer.site .footer-links a:hover { color: var(--cobalt-light); }
 .feedback .full { grid-column: 1 / -1; }
 .feedback .check-row { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; color: #33405f; }
 .feedback .check-row input { margin-top: 3px; }
-.feedback button[type=submit] { justify-self: start; background: var(--cobalt); color: white; border: none; border-radius: 8px; padding: 12px 22px; font: inherit; font-weight: 600; cursor: pointer; }
-.feedback .note { font-size: 12px; color: #4a5578; }
+.feedback button[type=submit] { justify-self: start; background: #0a1140; color: white; border: none; border-radius: 8px; padding: 12px 22px; font: inherit; font-weight: 600; cursor: pointer; }
+.feedback .note { font-size: 14px; color: #4a5578; }
 @media (max-width: 900px) { .feedback form { grid-template-columns: 1fr; } }
 
 .feedback { margin-top: 0; }
@@ -520,7 +520,7 @@ blockquote.paste { margin-top: 16px; font-family: 'DM Sans', Arial, sans-serif; 
 .mj-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
 .mj-chips.mj-chips.mj-chips.mj-chips li a { display: flex; align-items: center; min-height: 40px; padding: 5px 14px; border-radius: 8px; background: var(--m, #fff); color: #0a1140; font-weight: 600; font-size: 15px; line-height: 1.2; text-decoration: none; }
 .mj-chips.mj-chips.mj-chips.mj-chips li a:hover { background: #fff; text-decoration: underline; } .mj-chips a:focus-visible { outline-color: #fff; }
-.mj-health { --m: #ffc4bb; } .mj-science { --m: #cbf2b6; } .mj-computing { --m: #c0e0ff; } .mj-engineering { --m: #ffd09c; } .mj-business { --m: #fff4ae; } .mj-society { --m: #e0d4ff; } .mj-education { --m: #ecdfce; } .mj-humanities { --m: #b0f1e8; } .mj-arts { --m: #ffd0ee; }
+.mj-health { --m: #e5f5f1; } .mj-science { --m: #ebf4e6; } .mj-computing { --m: #e9f2ff; } .mj-engineering { --m: #faf0e3; } .mj-business { --m: #fdf5dc; } .mj-society { --m: #f1edfc; } .mj-education { --m: #f3ede4; } .mj-humanities { --m: #e3f3f6; } .mj-arts { --m: #f0eef6; }
 @media print { .mj-chips.mj-chips.mj-chips.mj-chips li a { background: none; color: #000; min-height: 0; padding: 0 10px 0 0; } }
 /* Search results besides the interviews */
 .sf-try { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
@@ -625,15 +625,6 @@ html[data-view="light"] .tf-go a { color: #0f38a0; }
 html[data-view="light"] .more-facts summary { color: #0f38a0; }
 html[data-view="light"] .more-facts summary:focus-visible { outline-color: #d5d2c8; }
 html[data-view="light"] .mj-chips a:focus-visible { outline-color: #0a1140; }
-html[data-view="light"] .mj-health { --m: #e5f5f1; }
-html[data-view="light"] .mj-science { --m: #e5f5f1; }
-html[data-view="light"] .mj-computing { --m: #e9f2ff; }
-html[data-view="light"] .mj-engineering { --m: #faf0e3; }
-html[data-view="light"] .mj-business { --m: #fdf5dc; }
-html[data-view="light"] .mj-society { --m: #f1edfc; }
-html[data-view="light"] .mj-education { --m: #f3ede4; }
-html[data-view="light"] .mj-humanities { --m: #e3f3f6; }
-html[data-view="light"] .mj-arts { --m: #f1edfc; }
 html[data-view="light"] .sf-try button { background: #e9f2ff; }
 html[data-view="light"] .sf-try button:nth-child(2) { background: #e5f5f1; }
 html[data-view="light"] .sf-try button:nth-child(3) { background: #fdf5dc; }
