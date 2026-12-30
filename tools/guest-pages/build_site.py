@@ -270,7 +270,7 @@ def footer(up):
     <p>{FOOT_LICENSE}</p>
     <p>Follow the show on <a href="https://www.instagram.com/pathsofcuriositypod/">Instagram</a> and <a href="https://www.tiktok.com/@pathsofcuriositypod">TikTok</a></p>
   </div>
-  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Search</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}career-quiz.html">Career quiz</a><a href="{up}games.html">Games</a><a href="{up}careers.html">Career library</a><a href="{up}majors.html">100 college majors</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
+  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Search</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}career-quiz.html">Career quiz</a><a href="{up}games.html">Games</a><a href="{up}careers.html">Career library</a><a href="{up}majors.html">100 college majors</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}how-we-make-it.html">How we make it</a><a href="{up}be-a-guest.html">Be a guest</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -642,12 +642,13 @@ def about_page():
 </div></div>
 <section aria-label="About the hosts and the show"><div class="wrap">
 {(HERE / "about_body.html").read_text(encoding="utf-8")}
-  <ul class="btns" style="list-style:none"><li><a class="btn gold" href="index.html#contact">Contact us</a></li><li><a class="btn" href="press.html">Press</a></li></ul>
+  <ul class="btns" style="list-style:none"><li><a class="btn gold" href="index.html#contact">Contact us</a></li><li><a class="btn" href="how-we-make-it.html">How we make it</a></li><li><a class="btn" href="be-a-guest.html">Be a guest</a></li><li><a class="btn" href="press.html">Press</a></li></ul>
 </div></section>
 </main>''', footer("")])
 
 # ---------- Press, Privacy and Accessibility (text lives in press_body.html etc.; first lines hold title, desc, lede) ----------
-DOC_PAGES = {"press": "For reporters", "privacy": "Your privacy", "accessibility": "For everyone"}
+DOC_PAGES = {"press": "For reporters", "privacy": "Your privacy", "accessibility": "For everyone",
+             "be-a-guest": "For guests", "how-we-make-it": "Behind the show"}
 
 def doc_page(name):
     src = (HERE / f"{name}_body.html").read_text(encoding="utf-8")
