@@ -13,7 +13,7 @@ G = [
  "stops": [
   ("Spark", "spark", "In medical school, he wanted to \u201cmarry my interest in computers with my interest in healthcare.\u201d",
    "In medical school, he was looking for a way to \u201cmarry my interest in computers with my interest in healthcare and medicine.\u201d"),
-  ("Detour", "detour", "Took time off medical school at UC Davis for a master\u2019s in health informatics.",
+  ("Turn", "detour", "Took time off medical school at UC Davis for a master\u2019s in health informatics.",
    "His medical school, UC Davis, had just started a graduate program in health informatics, the use of data and computers in health care, so he took time off between his third and fourth years to earn the master\u2019s. His thesis used AI to help diagnose heart murmurs in children."),
   ("Leap", "leap", "Pediatrician and digital health leader at UC San Diego Health, building its mission control.",
    "He became a pediatrician and a national leader in digital health, helping found the Jacobs Center for Health Innovation at UC San Diego Health and building tools like its mission control center."),
@@ -33,13 +33,13 @@ G = [
   "Dr. Julia Adler-Milstein is the founding chief of the University of California, San Francisco\u2019s Division of Clinical Informatics and Digital Transformation, and a professor of medicine.",
   "She is a national leader at the intersection of health policy and health informatics, with more than 250 peer-reviewed publications shaping federal and state policy, especially around AI governance. She was elected to the National Academy of Medicine in 2019, one of its youngest members, and has partnered with UCSF Health to pioneer ways of monitoring AI tools.",
  ],
- "key_quote": "Not everyone loves to do research. … So I really only recommend investing in a research career if you really think you want to do the research.",
+ "key_quote": "I think the advice is really to figure out what part of that world you are passionate about.",
  "stops": [
   ("Spark", "spark", "Her teenage self \u201chad no idea that my career existed.\u201d She just knew she liked healthcare.",
    "As a teenager she thought careers meant \u201cdoctor, lawyer.\u201d Her teenage self \u201chad no idea that my career existed,\u201d but she knew she was interested in healthcare."),
   ("Fork", "fork", "Started in management consulting, then moved to a large health system.",
    "She started in management consulting, which taught her who the big players in healthcare are. Knowing consulting wasn\u2019t her career, she moved to a large health system."),
-  ("Detour", "detour", "A research assistant job showed her: \u201cOh, I really love research.\u201d",
+  ("Turn", "detour", "A research assistant job showed her: \u201cOh, I really love research.\u201d",
    "She \u201cgot lucky\u201d and landed an entry-level research assistant job, and found out, \u201cOh, I really love research.\u201d That led to a PhD, where she had to forge her own path because no program focused on her topic yet."),
   ("Today", "today", "Leads clinical informatics at UCSF and studies how AI changes doctors\u2019 work.", None),
  ],
@@ -88,7 +88,7 @@ G = [
    "She considered medicine as a teenager but didn\u2019t realize how many paths it held. She pictured it as \u201cpurely clinical practice.\u201d"),
   ("Fork", "fork", "Studied engineering in college, then went to medical school. She didn\u2019t think the two aligned.",
    "She had an engineering background in college and then went to medical school. \u201cI didn\u2019t think those two aligned.\u201d"),
-  ("Detour", "detour", "In ICU training, a project on lab test ordering pulled her into a brand-new field: informatics.",
+  ("Turn", "detour", "In ICU training, a project on lab test ordering pulled her into a brand-new field: informatics.",
    "During her pediatric critical care training, her hospital was rolling out electronic health records. A project to improve how ICU lab tests were ordered got her hooked on clinical informatics, using data and computers to improve patient care, a specialty whose first board exams came in 2013."),
   ("Today", "today", "Chief Information Officer at Seattle Children\u2019s, shaping safe AI for kids.", None),
  ],
@@ -130,10 +130,10 @@ G = [
 },
 {
  "slug": "mayank-goel", "q": 1, "ep": 6, "name": "Mayank Goel", "short": "Dr. Goel", "he": "he",
- "role_short": "Professor, Carnegie Mellon University",
+ "role_short": "Associate Professor, Carnegie Mellon University",
  "bio": [
-  "Dr. Mayank Goel is a professor in the Human-Computer Interaction Institute and the Software and Societal Systems Department at Carnegie Mellon University. He has never treated a patient, but his work could change how millions of people check on their health every day.",
-  "His lab has built earbuds that measure blood pressure, smartwatches that detect medication levels through the skin, and sensors that can catch early signs of illness days before you feel sick. He earned his PhD at the University of Washington, and his work has won multiple best paper awards at venues like CHI, UbiComp and MobiCom.",
+  "Dr. Mayank Goel is an associate professor in the Human-Computer Interaction Institute and the Software and Societal Systems Department at Carnegie Mellon University. He talks more with doctors than with computer scientists, and his work could change how millions of people check on their health every day.",
+  "His lab is testing ways for earbuds and watches to track health. He earned his PhD at the University of Washington, and his work has won multiple best paper awards at venues like CHI, UbiComp and MobiCom.",
  ],
  "key_quote": "If you ask someone and they say no, go ask someone else.",
  "stops": [

@@ -225,7 +225,7 @@ def pptx(d):
     theme._blob = re.sub(rb"(<a:(?:hlink|folHlink)><a:srgbClr val=\")\w{6}", rb"\g<1>F7F9FF", theme.blob)  # links sit on blue boxes
     prs.save(OUT / f'Class_Slides_Q{d["q"]}.pptx')
 
-for q in SERIES_SLIDES:
+for q in SERIES_SLIDES if __name__ == "__main__" else ():  # the Career Day kit imports the slide tools above
     d = deck(q); pptx(d)
     for low in (0, 1): (BUILD / f"slides_q{q}{'_low-ink' if low else ''}.html").write_text(page(d, low), encoding="utf-8")
     print(f"Q{q}: {len(d['gs'])} guests, {sum(bool(g['clip']) for g in d['gs'])} with clip times")

@@ -95,7 +95,7 @@ UNITS = {
  3: dict(ask="When a system treats people unfairly, is the problem the tool, the people using it or the rules around it?",
          note="Money and family can be private. Students never have to share their own."),
  4: dict(ask="How sure do you need to be before you tell the world?",
-         note="This unit has the hardest science of the year. The lessons don't expect you or your students to know quantum physics."),
+         note="You don't have to know any quantum physics, and neither do your students."),
 }
 
 KITS = {1: ("The Trust Question", "Students saw this video clip in the Gabriel Wardi lesson. Skip it and use the 6 minutes for a longer team meeting."),
@@ -230,7 +230,7 @@ EPISODE_STEPS = [("Week 5", "Choose", "Pick a job you're curious about and an ad
                  ("Week 17", "Finish", "Make your final version and check it against the scoring guide."),
                  ("Week 18", "Share", "Play it or read it to your group and answer questions.")]
 EPISODE_RUB = [("Good questions", "Questions lead to stories and follow up on answers", "Mostly good questions", "Yes or no questions"),
-               ("The path", "Shows how the person got there, including a turn or a setback", "Says how they got there", "Leaves it out"),
+               ("The path", "Shows how the person got there, including a turn that surprised them, or something hard and what they did next", "Says how they got there", "Leaves it out"),
                ("AI and the job", "Says what AI is changing in this job and what still takes a person, or why it isn't changing", "Covers only one side", "Leaves it out"),
                ("True to the person", "Quotes are exact, and facts were checked", "A small mistake", "Changes what the person said"),
                ("Worth hearing", "Grabs you early and keeps moving", "Interesting in places", "Hard to follow")]

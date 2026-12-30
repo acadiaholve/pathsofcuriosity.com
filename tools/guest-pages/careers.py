@@ -12,6 +12,9 @@ Duties and training come from My Next Move and O*NET OnLine (U.S. Department of 
 Pay, schooling and outlook are in career_facts.json: run fetch_career_facts.py once a year, then the build.
 """
 import html, json, pathlib, re, sys
+import connect
+from guest_quotes import said
+from job_games import GAMES
 HERE = pathlib.Path(__file__).resolve().parent
 e = html.escape
 
@@ -70,7 +73,7 @@ job("medical-scribe", "Medical scribe", "health", "31-9094.00", "none",
     [("Certificate", "Most transcriptionists finish a one-year certificate program or an associate\u2019s degree."),
      ("A step toward medicine", "Some college students have worked as scribes in emergency departments before medical school.")],
     [], "Ask a friend to describe their day for two minutes while you take notes. Then have an AI tool summarize the same words. What did each of you miss?",
-    ai=(WA, "I also think there are probably a lot of former undergraduates now in medical school who are very sad, because they were human scribes in the emergency department and can no longer do that with the ambient AI systems.", "This job is changing fast. Plan on it as a first step, not a last one."),
+    ai=(WA, "I also think there are probably a lot of former undergraduates now in medical school who are very sad, because they were human scribes in the emergency department and can no longer do that with the ambient AI systems.", "This job is changing fast. Ask what the job can lead to."),
     note="The pay and outlook are for medical transcriptionists, the closest job the Labor Department tracks.")
 job("pediatrician", "Pediatrician", "health", "29-1221.00", "grad",
     "Pediatricians are doctors for babies, children and teens. They treat illness and help kids stay well.",
@@ -101,7 +104,7 @@ job("physician-assistant", "Physician assistant", "health", "29-1071.00", "grad"
     ["Examine and treat patients", "Set broken bones or help in surgery", "Order X-rays and blood tests"],
     [("The route", "Finish college, then earn a master\u2019s degree from an approved PA program and get a license.")],
     [(L, COMMUNITY, "On working with nurse practitioners, physician assistants and family doctors in the towns where children live:")],
-    "Ask a PA at your own doctor\u2019s office what made them choose it over medical school.")
+    "Ask a PA at your own doctor\u2019s office what drew them to the job.")
 job("veterinarian", "Veterinarian", "health", "29-1131.00", "grad",
     "Veterinarians look after pets, farm animals and wildlife, and some do research or keep the food supply safe.",
     ["Examine animals and give vaccines", "Do surgery and dental work", "Teach owners how to care for their animals"],
@@ -165,7 +168,7 @@ job("community-organizer", "Community organizer", "law", None, "none",
     [(WE, "There are also ways to be an organizer or political activist on these issues that don't require a law degree or any advanced degree."),
      (WE, "My job was to go out and organize ordinary people to contact their elected officials on key issues around free speech, civil rights, civil liberties, and other kinds of rights violations.")],
     "Pick one rule at school you\u2019d change. Find ten people who agree and ask who has the power to change it.",
-    note="We have no pay figure to show. The Labor Department doesn\u2019t track organizers as a job of their own.", guests=(KL, OK), edu="No set requirement")
+    note="The Labor Department doesn\u2019t track pay for organizers.", guests=(KL, OK), edu="No set requirement")
 job("lawyer", "Lawyer", "law", "23-1011.00", "grad",
     "Lawyers explain the law, solve disputes and speak for their clients. Most spend far more time writing than in court.",
     ["Research past cases and laws", "Write briefs, contracts and letters", "Advise clients, and sometimes argue in court"],
@@ -205,7 +208,7 @@ job("ai-auditor", "AI auditor", "law", None, "some",
     [(LE, "AI auditors, who go in and verify the outputs of AI, almost like fact-checkers", "On new jobs she expects to see:"),
      (RO, "auditing these intake systems and asking, \"When it says you can restrict how your data will be used or shared, how do you actually do that?\"", "On her own project, which audits the forms patients sign:")],
     "Ask an AI tool ten questions you already know the answers to. Score it, and look for a pattern in what it gets wrong.",
-    note="There is no official pay figure or outlook yet, because the Labor Department doesn\u2019t track this job.", guests=(OK, GR), edu="No set requirement yet")
+    note="The Labor Department doesn\u2019t track this job yet.", guests=(OK, GR), edu="No set requirement yet")
 job("journalist", "Journalist", "arts", "27-3023.00", "some",
     "Journalists find out what is true and tell people about it, in writing, sound, pictures or video.",
     ["Interview people and check what they say", "Dig through records and data", "Write or record a story on deadline"],
@@ -226,7 +229,7 @@ job("clinical-psychologist", "Clinical psychologist", "health", "19-3033.00", "g
 job("rideshare-driver", "Rideshare or taxi driver", "people", "53-3054.00", "none",
     "Drivers take people where they need to go. App drivers use their own cars and choose their hours, but the app sets much of the rest.",
     ["Pick up riders and find the best route", "Keep the car clean, safe and running", "Track costs such as gas and insurance"],
-    [("Getting started", "You need a driver\u2019s license, and there is no school requirement. Some places also ask for a taxi or limousine license.")],
+    [("Getting started", "You need a driver\u2019s license. Some places also ask for a taxi or limousine license.")],
     [(RO, "For some people, it was a full-time job, and some came out of the transportation industry already."),
      (DU, "you subtract your expenses: insurance costs, gas, vehicle depreciation.", "On working out what you really earned:")],
     "Do the math on one trip: the fare, minus the company\u2019s share, gas and wear on the car. What is the hourly pay?",
@@ -260,8 +263,9 @@ job("school-counselor", "School or career counselor", "people", "21-1012.00", "g
     "Counselors help people through school, choose a next step and get past what is in the way.",
     ["Meet with students one on one", "Help with classes, college and job plans", "Step in when a student is in crisis"],
     [("The usual route", "School counselors typically need a master\u2019s degree in school counseling and a state license.")],
-    [(LE, "I say this as somebody who was a career counselor for law students: many career counselors are not yet connected with those networks.", "New jobs are appearing quickly, so counselors have to keep learning too:")],
-    "Ask your own counselor what a normal Tuesday looks like.")
+    [],
+    "Ask your own counselor what a normal Tuesday looks like.",
+    ai="New jobs are appearing quickly, so counselors have to keep learning too.", guests=(LE,))
 job("college-professor", "College professor", "people", "25-1054.00", "grad",
     "Professors teach, and most also do research, write and guide younger scholars. More than half of our guests teach at a university.",
     ["Teach classes and mentor students", "Run research projects and apply for money to fund them", "Write papers and books"],
@@ -277,8 +281,8 @@ job("economist", "Economist", "people", "19-3011.00", "grad",
     ["Study data to test an idea", "Run experiments or surveys", "Explain to leaders what a policy might do"],
     [("Start with college", "A bachelor\u2019s degree can lead to some first jobs, especially in government."),
      ("The usual route", "Most economist jobs ask for a master\u2019s degree or a PhD.")],
-    [(BH, "The vast majority of what you're doing isn't that exciting, but the exciting moments can be really great."),
-     (KL, "My time in college also showed me that my mathematical skills would be best used through the tools and framework of economics")],
+    [(KL, "My time in college also showed me that my mathematical skills would be best used through the tools and framework of economics"),
+     (BH, "The vast majority of what you're doing isn't that exciting, but the exciting moments can be really great.")],
     "For a week, write down one choice you made each day and what nudged you: price, time, friends or habit.",
     ai=(BH, "I'm seeing the ways it can replace pretty high-level coding for data analysis."))
 job("ethnographer", "Ethnographer or sociologist", "people", "19-3041.00", "grad",
@@ -293,8 +297,7 @@ job("financial-analyst", "Financial analyst", "people", "13-2051.00", "college",
     ["Read a company\u2019s financial records", "Build models of what might happen next", "Explain a recommendation"],
     [("Four-year route", "A college degree is usually a must, often in finance, economics or math."),
      ("Later on", "Some earn a business degree or become a Chartered Financial Analyst.")],
-    [(DI, "What I thought was really cool about investing was that you could predict which investments were going to go up in value and which were going to go down, and that would help you decide what to invest in."),
-     (KL, "I've never met anyone who said they had a calling to be an investment banker. Those are great jobs, and I'm not putting anything down.")],
+    [(DI, "What I thought was really cool about investing was that you could predict which investments were going to go up in value and which were going to go down, and that would help you decide what to invest in.")],
     "Pick three companies you know. Guess how each will do over the next month, then check. How good were you?", edu="Bachelor\u2019s degree")
 job("management-consultant", "Management consultant", "people", "13-1111.00", "college",
     "Consultants are hired to look at a problem inside an organization with fresh eyes and suggest a fix.",
@@ -450,7 +453,7 @@ job("writer", "Writer or author", "arts", "27-3043.00", "college",
 
 # Extra words the search box should find, for topics that aren't in a job's own text
 TAGS = {
-    "astronomer": "space stars", "physicist": "space quantum particles math", "veterinarian": "pets animals", "musician": "music band singing", "cartoonist": "art drawing comics",
+    "astronomer": "space stars", "physicist": "space quantum particles math", "veterinarian": "vet pets animals", "musician": "music band singing", "cartoonist": "art drawing comics",
     "podcast-producer": "audio radio sound", "chef": "food cooking restaurant", "farmer": "food animals outdoors", "farm-equipment-mechanic": "cars engines repair tractor", "rideshare-driver": "uber lyft car",
     "electrician": "construction building trade apprentice", "plumber": "construction building trade apprentice", "machinist": "metal manufacturing trade apprentice", "software-developer": "coding programming games apps",
     "computer-scientist": "coding programming ai machine learning", "information-security-analyst": "cybersecurity hacking privacy", "financial-analyst": "money investing stocks banking", "bank-loan-officer": "money banking",
@@ -517,11 +520,13 @@ def hourly(f): return "." in f["pay"]
 def guest_section(g):
     """The "Jobs like these" block on a guest page."""
     li = "".join(f'<li><a href="{href(c, "../")}">{e(c["name"])}</a> <span>{SCHOOL[c["school"]]}</span></li>' for c in for_guest(g["slug"]))
+    m = connect.for_guest(g["slug"])
+    maj = f'<h3 class="mj-h">Majors that fit this episode</h3>{connect.chips(m, "../")}' if m else ""
     return f'''<section class="band alt" aria-labelledby="jobs"><div class="wrap">
   <h2 id="jobs">Jobs from this conversation</h2>
-  <p>Work {e(g["short"])} does, has done or talked about. Each page has the pay, the ways in and something to try.</p>
-  <ul class="job-links">{li}</ul>
-  <div class="btns"><a class="btn" href="../careers.html">See the whole career library</a></div>
+  <p>Work {e(g["short"])} does, has done or talked about.</p>
+  <ul class="job-links">{li}</ul>{maj}
+  <div class="btns"><a class="btn" href="../careers.html">All {len(CAREERS)} jobs</a><a class="btn" href="../majors.html">All 100 majors</a></div>
 </div></section>'''
 
 # ---------- pages ----------
@@ -539,7 +544,7 @@ def quote_html(q, gs, up):
     w = ("" if w[0].isupper() else "\u2026") + w + ("" if re.search(r"[.?!][\u201d]?$", w) else "\u2026")
     star = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if slug in FAMILY else ""
     return f'''{f"<p class='c-lead'>{e(lead[0])}</p>" if lead else ""}<figure class="c-quote"><blockquote><p>\u201c{e(w)}\u201d</p></blockquote>
-<figcaption><a href="{up}guests/{slug}.html">{e(g["name"])}</a>{star}, {e(g["role_short"])} <span>at {at}, <a href="{up}transcripts/{slug}.html">transcript</a></span></figcaption></figure>'''
+<figcaption><a href="{up}guests/{slug}.html">{e(g["name"])}</a>{star}, {e(g["role_short"])} <span>answer starts at {at}, <a href="{up}transcripts/{slug}.html">transcript</a></span></figcaption></figure>'''
 
 def pay_block(c):
     f = facts(c)
@@ -553,6 +558,14 @@ def pay_block(c):
 <div class="c-fact"><dt>Usual schooling</dt><dd>{e(schooling(c))}</dd></div>
 <div class="c-fact"><dt>Outlook, {f["years"].replace("-", " to ")}</dt><dd><strong>{growth}</strong> About {f["openings"]} openings a year across the country, counting people who leave or retire.</dd></div>'''
 
+def game(c):
+    """The small game under "What you might do". Hidden until js/job-games.js has drawn it."""
+    kind, q, data = GAMES[c["slug"]]
+    blob = json.dumps({"kind": kind, "data": data}, ensure_ascii=False).replace("</", "<\\/")
+    return f'''<div class="jg" id="job-game" data-field="{c["field"]}" role="group" aria-labelledby="jg-h" hidden>
+    <h2 id="jg-h">Try the job</h2><p class="jg-q">{e(q)}</p><div class="jg-area"></div><p class="jg-out" role="status"></p>
+    <script type="application/json" id="job-game-data">{blob}</script></div>'''
+
 def career_body(c, gs, qr):
     up = "../"; f = facts(c)
     field, q = FIELDS[c["field"]]
@@ -561,6 +574,7 @@ def career_body(c, gs, qr):
     quotes = "".join(quote_html(x, gs, up) for x in c["quotes"])
     who = f'''<section aria-labelledby="heard"><div class="wrap">
   <h2 id="heard">What we heard on the show</h2>{quotes}
+  <p class="fine">Quotes are lightly edited for length and clarity.</p>
 </div></section>''' if quotes else ""
     ai = ""
     if c["ai"]:
@@ -569,17 +583,19 @@ def career_body(c, gs, qr):
   <h2 id="ai">What AI is changing</h2>{inner}
 </div></section>'''
     app = '<li><a href="https://www.apprenticeship.gov/apprenticeship-job-finder">Find paid apprenticeships</a> <span>Apprenticeship.gov, U.S. Department of Labor</span></li>' if c["field"] == "trades" and c["slug"] in ("electrician", "plumber", "machinist", "farm-equipment-mechanic", "chef") else ""
-    src = f'''<li><a href="{MNM}{c["onet"]}">{e(f["title"])} on My Next Move</a> <span>pay in your state, skills and a short video or word cloud</span></li>
+    src = f'''<li><a href="{MNM}{c["onet"]}">{e(f["title"])} on My Next Move</a> <span>pay in your state, skills and more</span></li>
 <li><a href="{ONETL}{c["onet"]}">{e(f["title"])} on O*NET OnLine</a> <span>the full details</span></li>''' if f else '<li><a href="https://www.mynextmove.org/">Search My Next Move</a> <span>the U.S. Department of Labor\u2019s free career site for students</span></li>'
     heard = [gs[s] for s in guests_of(c)]
     listen = "".join(f'<li><a class="btn" href="{up}guests/{g["slug"]}.html">{e(g["name"])}</a></li>' for g in heard)
-    fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Chris Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c)) else ""
+    fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c)) else ""
     same = [x for x in CAREERS if x["field"] == c["field"] and x is not c]
     i = CAREERS.index(c)
     same = sorted(same, key=lambda x: (abs(CAREERS.index(x) - i)))[:5]
     rel = "".join(f'<li><a href="{x["slug"]}.html">{e(x["name"])}</a> <span>{SCHOOL[x["school"]]}</span></li>' for x in same)
     note = f'<p class="fine">{e(c["note"])}</p>' if c["note"] else ""
     stamp = f'<p class="fine">Pay is for {f["pay_year"]}, United States. Source: U.S. Bureau of Labor Statistics, shown on O*NET OnLine and My Next Move by the U.S. Department of Labor, Employment and Training Administration (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). We shortened the wording. Checked {nice(FACTS["checked"])}.</p>' if f else ""
+    m = connect.for_job(c["slug"])
+    maj = f'<h3 class="mj-h">{"Majors, if you go to college" if c["school"] in ("none", "some") else "Majors that can lead here"}</h3>{connect.chips(m, up)}' if m else ""
     return f'''<main id="main" class="career">
 <div class="hero"><div class="wrap">
   <p class="eyebrow"><a href="../careers.html" style="color:inherit">Career library</a> \u00b7 {e(field)}</p>
@@ -588,11 +604,11 @@ def career_body(c, gs, qr):
   <p class="c-school"><span class="tag">{SCHOOL[c["school"]]}</span></p>
 </div></div>
 <section aria-labelledby="like"><div class="wrap c-two">
-  <div><h2 id="like">What you might do</h2><ul class="c-day">{day}</ul></div>
+  <div><h2 id="like">What you might do</h2><ul class="c-day">{day}</ul>{game(c)}</div>
   <div><h2>The facts</h2><dl class="c-facts">{pay_block(c)}</dl>{note}{stamp}</div>
 </div></section>
 <section class="band alt" aria-labelledby="in"><div class="wrap">
-  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>
+  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>{maj}
 </div></section>
 {who}{ai}
 <section aria-labelledby="try"><div class="wrap">
@@ -615,16 +631,21 @@ def blurb(c):
     first = c["what"].split(". ")[0].rstrip(".") + "."
     return first if len(first) > 60 else c["what"]
 
+def star(what):
+    """Asterisk that leads to the note at the bottom of the library."""
+    return f'<a class="fn" href="#pay-note" aria-label="Note about {e(what)}">*</a>'
+
 def library_body(gs):
+    year = max(f["pay_year"] for f in FACTS["jobs"].values())
     n = sum(c["school"] == "none" for c in CAREERS)
     groups = ""
     for key, (title, q) in FIELDS.items():
         cards = ""
         for c in [x for x in CAREERS if x["field"] == key]:
             f = facts(c)
-            pay = f'Typical pay: {money(f["pay"])} {"an hour" if hourly(f) else "a year"}' if f else "No official pay figure yet"
+            pay = f'Typical pay: {money(f["pay"])} {"an hour" if hourly(f) else "a year"}{star("pay for " + c["name"])}' if f else "No official pay figure yet"
             names = " ".join(gs[s]["name"] for s in guests_of(c))
-            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3><p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}</p></li>'''
+            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3><p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}{star("schooling for " + c["name"]) if c["school"] == "none" else ""}</p></li>'''
         groups += f'<section class="job-group" aria-labelledby="f-{key}"><h2 id="f-{key}">{title}</h2><ul class="jobs">{cards}</ul></section>'
     btn = '<button class="btn" type="button" data-school="all" aria-pressed="true">All jobs</button>' + "".join(
         f'<button class="btn" type="button" data-school="{k}" aria-pressed="false">{v}</button>' for k, v in SCHOOL.items())
@@ -632,7 +653,8 @@ def library_body(gs):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For students, families and counselors</p>
   <h1>Career library</h1>
-  <p class="lede">{len(CAREERS)} jobs our guests have done or talked about. Each page tells you what the work is like, what it pays, how people get in and what AI is changing. You can start {n} of them without a four-year degree.</p>
+  <p class="lede">{len(CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, how people get in and what AI is changing. You can start {n} without a four-year degree.</p>
+  <div class="btns"><a class="btn" href="career-quiz.html">Not sure? Take the career quiz</a><a class="btn" href="majors.html">Thinking about college majors?</a></div>
 </div></div>
 <div class="wrap job-lib">
   <div class="job-tools" id="no-degree" role="search" aria-label="Find a job">
@@ -641,10 +663,8 @@ def library_body(gs):
     <div class="job-filters" role="group" aria-label="How much school">{btn}</div>
     <p class="fine" id="job-status" role="status"></p>
   </div>
+  {said("clarence-okoh", "a lot of the jobs I\u2019ve done didn\u2019t actually exist when I was a kid.", "[Clarence Okoh], civil rights lawyer")}
   {groups}
-  <section class="job-group" aria-labelledby="how"><h2 id="how">How we made this</h2>
-  <p>We went through all 24 Year 1 interviews and listed the jobs guests have held, or named as a path or as part of their world. We left out jobs that only came up in passing. The quotes are word for word from our transcripts.</p>
-  <p>Pay, schooling and outlook come from the U.S. Department of Labor and are for the whole country. Pay is for 2025: half of the people in a job earn more than the typical figure, and half earn less. Pay where you live can be quite different, so follow the links to check your state. \u201cNo four-year degree needed\u201d means there is a common way in without one. Many of those jobs still take training, a license or a two-year degree.</p>
-  <p>Found something wrong? <a href="mailto:pathsofcuriosity@gmail.com">Tell us</a> and we\u2019ll fix it.</p></section>
+  <p class="note" id="pay-note" tabindex="-1"><span aria-hidden="true">* </span>Pay is the {year} U.S. midpoint, and pay, schooling and outlook come from the Department of Labor (<a href="https://www.mynextmove.org/">My Next Move</a> and <a href="https://www.onetonline.org/">O*NET OnLine</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, wording shortened). Pay where you live may differ, so check your own state. \u201cNo four-year degree needed\u201d jobs may still take training, a license or a two-year degree. Quotes are from our interviews. <a href="index.html?page=careers.html#mistake">Spot a mistake? Tell us.</a></p>
 </div>
 </main>'''

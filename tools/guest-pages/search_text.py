@@ -12,8 +12,8 @@ SHOW = "Paths of Curiosity in an AI World"
 HOME_TITLE = f"{SHOW}: a career podcast for students"
 
 TOPIC = {
-    "christopher-longhurst": "AI scribes and running a hospital",
-    "julia-adler-milstein": "why AI in health care needs human checks",
+    "christopher-longhurst": "leading a hospital with AI",
+    "julia-adler-milstein": "checking AI in health care",
     "gabriel-wardi": "using AI to catch sepsis early",
     "natalie-pageler": "AI in children\u2019s health care",
     "erin-holve": "HIPAA and health privacy",
@@ -26,11 +26,11 @@ TOPIC = {
     "jennifer-leonard": "how AI is changing law careers",
     "syon-bhanot": "nudges and behavioral economics",
     "aaron-klein": "AI, credit and fair lending",
-    "alex-rosenblat": "Uber drivers and the app that manages them",
+    "alex-rosenblat": "Uber drivers managed by an app",
     "jathan-sadowski": "smart technology and power",
     "kentaro-toyama": "what technology can and can\u2019t fix",
     "berkeley-dietvorst": "algorithm aversion",
-    "daniel-whiteson": "particle physics and machine learning",
+    "daniel-whiteson": "machine learning in physics",
     "artemis-spyrou": "how stars make the elements",
     "michael-zevin": "black holes and gravitational waves",
     "brian-oshea": "simulating the universe",

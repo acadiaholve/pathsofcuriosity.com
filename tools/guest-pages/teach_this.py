@@ -1,14 +1,15 @@
 """The Teach This page (teach-this.html): guides, one-class plan, episodes by school subject."""
 import html
 import clip_guide
+from guest_quotes import said
 e = html.escape
 
 # Minutes per episode, from Apple Podcasts. Add new episodes here when they come out (episode 7 is the recap).
 # Every page that lists episodes shows these. For 2027, use the series key: ("y2q1", 1): 30
 MINUTES = {(1, 1): 24, (1, 2): 19, (1, 3): 32, (1, 4): 31, (1, 5): 33, (1, 6): 20, (1, 7): 37,
-           (2, 1): 38, (2, 2): 39, (2, 3): 35, (2, 4): 44, (2, 5): 38, (2, 6): 41, (2, 7): 27,
+           (2, 1): 38, (2, 2): 39, (2, 3): 35, (2, 4): 44, (2, 5): 38, (2, 6): 41, (2, 7): 26,
            (3, 1): 45, (3, 2): 51, (3, 3): 33, (3, 4): 52, (3, 5): 25, (3, 6): 37, (3, 7): 36,
-           (4, 1): 34, (4, 2): 35, (4, 3): 30, (4, 4): 34, (4, 5): 27, (4, 6): 44}
+           (4, 1): 34, (4, 2): 35, (4, 3): 30, (4, 4): 34, (4, 5): 27, (4, 6): 44, (4, 7): 37}
 
 def length(ep):
     """Minutes for an episode from episodes.json, or None if they aren\u2019t listed yet."""
@@ -27,10 +28,10 @@ KITS = {1: ("The Trust Question", "A hospital AI warns when a patient may have s
         4: ("Signal or Noise?", "Two detectors listen for ripples from space. Students look for a real signal, then decide whether to announce it.")}
 
 # For a student leading other students: about 40 minutes with a clip and one activity
-LEAD = [("Before", "Get ready", "Pick an episode you liked and listen to all of it. Choose its short part in the <a href=\"clip-guide.html\">clip guide</a>. If you\u2019re meeting at a school or library, ask a teacher or librarian first."),
-        ("5 min", "Ask", "Read out the question that goes with the clip. Everyone shares a quick guess."),
+LEAD = [("Before", "Get ready", "Listen to an episode you like and find its <a href=\"clip-guide.html\">short clip</a>. At a school or library, ask permission first."),
+        ("5 min", "Ask", "Read out the clip\u2019s question. Everyone shares a guess."),
         ("6 min", "Play", "Play the clip, then ask who changed their mind."),
-        ("20 min", "Do", "Run the group activity from that series\u2019 <a href=\"#guides\">guide</a>. Keep time, and let the group do most of the talking."),
+        ("20 min", "Do", "Run the group activity from that series\u2019 <a href=\"#guides\">guide</a>."),
         ("10 min", "Wrap up", "Everyone names one job they want to look up. Hand out the <a href=\"teach/Student_Reflection_Page.pdf\" data-track=\"Student Reflection Page|view\">Student Reflection Page</a> to keep.")]
 
 SUBJECTS = [
@@ -47,7 +48,7 @@ SUBJECTS = [
 TRY_FIRST = (1, 2)
 
 PLAN = [(5, "Ask", "Read out the guide\u2019s opening question. Students write a quick guess."),
-        (25, "Play", "Play a short episode or the first 25 minutes. Students fill in the Listening Sheet as they go."),
+        (25, "Play", "Students fill in the Listening Sheet as they go."),
         (10, "Talk", "Use the discussion prompt, first in pairs, then together."),
         (10, "Compare", "Pass out the Path Finder. Which turn surprised you?")]
 
@@ -63,16 +64,19 @@ def body(series, gs, q_icon, guest_href):
         pdf, word = next(h for t, h in r.items() if "(PDF)" in t), next(h for t, h in r.items() if "docx" in t)
         sr = f'<span class="sr-only"> for {e(s["title"])}</span>'
         k, ksr = f"teach/Q{q}_Activity", f'<span class="sr-only"> for {e(act)}</span>'
-        rows += f'''<li class="kit">
+        rows += f'''<li class="kit" id="q{q}">
       <span class="q-tile" aria-hidden="true">{q_icon(q, 30)}</span>
       <div class="kit-text"><h3>{e(s["title"])}</h3><p class="kit-fits">{e(fits)}</p>
 <div class="kit-act"><p class="kit-kind">Activity kit \u00b7 45 min</p><p><strong>{e(act)}</strong> {e(KITS[q][1])}</p>
-          <p><a href="{k}_Kit.pdf" data-track="Activity Kit Q{q}|view">Open the kit{ksr}</a> <a href="{k}_Kit_low-ink.pdf" data-track="Activity Kit Q{q}|download-lowink">Low-ink{ksr}</a> <a href="{k}_Slides.html" data-track="Activity Slides Q{q}|view">Slides with timers{ksr}</a> <a href="{k}_Slides.pdf" data-track="Activity Slides Q{q}|download">Slides PDF{ksr}</a></p>
-          <p>Short on time? <a href="{pdf}#page={page}" data-track="{name}|view-activity">Use the {mins}-minute version<span class="sr-only"> of {e(act)}</span></a> (guide, page {page}).</p></div></div>
+          <p><a href="{k}_Kit.pdf" data-track="Activity Kit Q{q}|view">Open the kit{ksr}</a> <a href="{k}_Slides.html" data-track="Activity Slides Q{q}|view">Slides with timers{ksr}</a> <a href="{pdf}#page={page}" data-track="{name}|view-activity">{mins}-minute version{ksr}</a></p></div></div>
       <div class="kit-links">
-        <p class="kit-main"><a class="btn solid" href="{pdf}" data-track="{name}|view">Open the guide{sr}</a><span><a href="{word}" download data-track="{name}|download">Word<span class="sr-only"> guide{sr}</span></a> <a href="{pdf.replace(".pdf", "_low-ink.pdf")}" data-track="{name}|download-lowink">Low-ink<span class="sr-only"> guide{sr}</span></a></span></p>
-        <p class="kit-more"><span>Class slides:</span> <a href="teach/Class_Slides_Q{q}.pptx" download data-track="Class Slides Q{q}|download">PowerPoint<span class="sr-only"> slides{sr}</span></a> <a href="teach/Class_Slides_Q{q}.pdf" data-track="Class Slides Q{q}|view">PDF<span class="sr-only"> slides{sr}</span></a> <a href="teach/Class_Slides_Q{q}_low-ink.pdf" data-track="Class Slides Q{q}|download-lowink">Low-ink<span class="sr-only"> slides{sr}</span></a></p>
+        <p class="kit-main"><a class="btn solid" href="{pdf}" data-track="{name}|view">Open the guide{sr}</a><span><a href="teach/Class_Slides_Q{q}.pptx" download data-track="Class Slides Q{q}|download">Class slides{sr}</a></span></p>
+        <p class="kit-more"><span>From the interviews:</span> <a href="lessons.html#q{q}">Lessons{sr}</a> <a href="clip-guide.html#q{q}">Short clips{sr}</a></p>
         <p class="kit-more"><span>For students:</span> <a href="{quiz}" data-track="{pre}Whats Your Spark|view">Spark quiz{sr}</a> <a href="{cmap}" data-track="{pre}Career Landscape Map|view">Career map{sr}</a> <a href="teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">Path Finders{sr}</a></p>
+        <details class="more-facts kit-formats"><summary>Word, PDF and low-ink copies{sr}</summary>
+          <p class="kit-more"><span>Guide:</span> <a href="{word}" download data-track="{name}|download"><span class="sr-only">Guide in </span>Word{sr}</a> <a href="{pdf.replace(".pdf", "_low-ink.pdf")}" data-track="{name}|download-lowink">Low-ink<span class="sr-only"> guide</span>{sr}</a></p>
+          <p class="kit-more"><span>Class slides:</span> <a href="teach/Class_Slides_Q{q}.pdf" data-track="Class Slides Q{q}|view">PDF<span class="sr-only"> class slides</span>{sr}</a> <a href="teach/Class_Slides_Q{q}_low-ink.pdf" data-track="Class Slides Q{q}|download-lowink">Low-ink<span class="sr-only"> class slides</span>{sr}</a></p>
+          <p class="kit-more"><span>Activity kit:</span> <a href="{k}_Kit_low-ink.pdf" data-track="Activity Kit Q{q}|download-lowink">Low-ink<span class="sr-only"> kit</span>{ksr}</a> <a href="{k}_Slides.pdf" data-track="Activity Slides Q{q}|download"><span class="sr-only">Kit </span>slides PDF{ksr}</a></p></details>
       </div></li>'''
     steps = "".join(f'<li style="--m:{m}"><span class="min">{m} min</span><h3>{t}</h3><p>{e(d)}</p></li>' for m, t, d in PLAN)
     lead = "".join(f'<li><span class="min">{m}</span><h3>{t}</h3><p>{d}</p></li>' for m, t, d in LEAD)
@@ -91,76 +95,83 @@ def body(series, gs, q_icon, guest_href):
     vid = clip_guide.video(tg["episode"], c["start"])
     missing = set(by) - {k for _, it in SUBJECTS for k, _ in it}
     if missing: raise SystemExit(f"teach_this.py: add these episodes to SUBJECTS: {sorted(missing)}")
+    link = [f'<a href="teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">{e(s["title"])}</a>' for q, s in series.items()]
+    sets = ", ".join(link[:-1]) + " or " + link[-1]
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
-  <p class="eyebrow">For teachers, counselors, librarians, families and student leaders</p>
+  <p class="eyebrow">For teachers</p>
   <h1>Teach This</h1>
-  <p class="lede">Free guides and handouts for every series, ready for your next class. No account, and very little prep.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#time">Choose by time</a><a class="btn" href="#guides">Guides and kits</a><a class="btn" href="lessons.html">Lessons</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#lead">For student leaders</a></nav>
+  <p class="lede">Free lessons, guides and handouts, ready for your next class. No account needed.</p>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#time">Choose by time</a><a class="btn" href="#guides">Guides and kits</a><a class="btn" href="lessons.html">Lessons</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#librarians">For librarians</a><a class="btn" href="#lead">For student leaders</a></nav>
 </div></div>
 <section class="try-first" aria-labelledby="first"><div class="wrap">
   <h2 id="first">New here? Try this first</h2>
-  <p>It takes about 10 minutes and needs one screen. Play {clip_guide.minutes(c)} minutes of <a href="{guest_href(tg)}">{e(tg["name"])}</a>, then ask your class:</p>
+  <p>Ten minutes, one screen. Play {clip_guide.minutes(c)} minutes of <a href="{guest_href(tg)}">{e(tg["name"])}</a>, then ask your class:</p>
   <p class="try-q">{e(c["question"])}</p>
   <div class="btns"><a class="btn solid" href="{e(vid)}" data-track="Clip: {e(tg["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(tg["name"])}</span></a><span class="stop-at">Stop at {clip_guide.clock(c["stop"])}</span><a class="btn" href="clip-guide.html">Pick a different clip</a></div>
 </div></section>
 <section class="band alt" aria-labelledby="time"><div class="wrap">
   <h2 id="time">How much time do you have?</h2>
   <dl class="know-list by-time">
-    <dt>10 minutes</dt><dd>Play a <a href="clip-guide.html">short clip</a> and ask one question. There\u2019s one for every interview.</dd>
-    <dt>20 minutes</dt><dd>Take a Spark quiz, then read one Path Finder and share your result with a partner. Both are with <a href="#guides">each series</a>.</dd>
-    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>. All {len(by)} interviews have one, with a teacher pack, a student worksheet and the clips in print. Prefer something hands-on? Try an <a href="#guides">activity kit</a>. Want the whole interview? Use the <a href="#plan">full-episode plan</a>.</dd>
-    <dt>Two weeks or more</dt><dd>Assign one episode at a time as homework, talk about it in class, and finish with the <a href="#guides">guide\u2019s</a> final reflection.</dd>
+    <dt>10 minutes</dt><dd>Play a <a href="clip-guide.html">short clip</a> and ask one question.</dd>
+    <dt>20 minutes</dt><dd>Take a <a href="#guides">Spark quiz</a>, then read one Path Finder with a partner.</dd>
+    <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, try <a href="who-does-the-job.html">Who does the job?</a> with the majors guide, or <a href="#plan">play a full episode</a>.</dd>
+    <dt>Two weeks or more</dt><dd>Assign episodes as homework, talk about them in class, and finish with the <a href="#guides">guide\u2019s</a> reflection.</dd>
     <dt>A semester</dt><dd>Follow the <a href="course.html">18-week course</a>. It puts the lessons and kits in order and adds four projects, a student interview and scoring guides.</dd>
   </dl>
-  <p class="alt-plan"><strong>The lessons, kits and course are new.</strong> No class has tried them yet, so the timings are our best guess. If you use one, <a href="feedback.html">tell us how it went</a>.</p>
+  <p class="alt-plan"><strong>The lessons, kits and course are new.</strong> No class has tried them yet, so the timings are our best guess.</p>
+  {said("natalie-pageler", "it\u2019s important not only to teach people about the newest tools, but to teach people how to constantly learn.", "[Dr. Natalie Pageler], children\u2019s doctor")}
 </div></section>
 <section aria-labelledby="guides"><div class="wrap">
   <h2 id="guides">Pick a topic</h2>
-  <p>Each guide has discussion prompts for every episode, group activities, learning goals and standards. The class slides have one slide per guest, with a short clip to play and a question to ask.</p>
-  <p id="kits">Each activity kit fills a 45-minute class with a short story, cards to sort, six roles to play and a decision to argue about. It has the teacher plan, answers, a student sheet, a page of real jobs and a note for families.</p>
+  <p><strong>Guides</strong> have discussion prompts, activities and standards. <strong id="kits">Activity kits</strong> fill one class. <strong>Path Finders</strong> are cards that show each guest\u2019s path from college to today. <strong>Spark quizzes</strong> help students pick a guest.</p>
   <ul class="kits">{rows}</ul>
-  <p class="alt-plan"><strong>Want more activities?</strong> Every guide also has Design the Job (25 min), where students redesign a career for 2035. The Science &amp; Discovery guide adds Check the AI (20 min), where students hunt for mistakes in an AI\u2019s answer.</p>
-  <p class="fine">Path Finders are 4 \u00d7 6 cards, one per guest, that show the path from college to today.</p>
 </div></section>
 <section class="band alt" aria-labelledby="plan"><div class="wrap">
   <h2 id="plan">Play a full episode in class</h2>
-  <p>A 50-minute plan. {len(fits_class)} interviews fit the 25-minute play slot whole: {short}. For a longer one, play the first 25 minutes, use its <a href="clip-guide.html">short clip</a>, or have students finish it at home.</p>
+  <p>A 50-minute plan. These interviews fit whole: {short}. For a longer one, play the first 25 minutes.</p>
   <ol class="plan">{steps}</ol>
   <div class="btns"><a class="btn gold" href="teach/Listening_Sheet.pdf" data-track="Listening Sheet|view">Listening Sheet (PDF)</a><a class="btn" href="teach/Listening_Sheet.docx" download data-track="Listening Sheet|download">Listening Sheet (Word)</a></div>
-  <p class="alt-plan"><strong>After listening?</strong> Students fill in the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> on a computer or on paper: what surprised them, a job to learn more about and a next step. It\u2019s theirs to keep or share with you.</p>
-  <p class="alt-plan"><strong>Rather read it?</strong> Every Year 1 interview has a full <a href="transcripts.html">transcript</a>, and the <a href="topic-finder.html">topic finder</a> shows what different guests said about one question.</p>
+  <p class="alt-plan"><strong>After listening?</strong> Students fill in the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to keep.</p>
+  <p class="alt-plan"><strong>Rather read it?</strong> Every interview has a <a href="transcripts.html">transcript</a>, and the <a href="topic-finder.html">topic finder</a> compares what guests said about one question.</p>
 </div></section>
 <section aria-labelledby="subjects"><div class="wrap">
   <h2 id="subjects">What do you teach?</h2>
-  <p>Start with an episode that fits your class. Each guest page has the listen links and that interview\u2019s lesson.</p>
+  <p>Each guest\u2019s page has the episode and its lesson.</p>
   <div class="subjects">{subj}</div>
   <p class="note" id="family-note"><span aria-hidden="true">* </span>{e(series[1]["family"])}</p>
 </div></section>
 <section class="band alt" aria-labelledby="lead"><div class="wrap">
   <h2 id="lead">Students: lead a session</h2>
-  <p>Want to run this for a club, a study group or a library meetup? You don\u2019t need to be an expert. Your job is to ask good questions and make sure everyone gets a turn. This plan takes about 40 minutes.</p>
+  <p>A 40-minute plan for a club, a study group or a library meetup. You don\u2019t need to be an expert.</p>
   <ol class="plan lead">{lead}</ol>
-  <p class="alt-plan"><strong>Nobody talking?</strong> Give pairs one minute to talk first, then ask again.</p>
-  <p class="alt-plan"><strong>Got a question you can\u2019t answer?</strong> Say so, write it down and look it up together. You can also <a href="index.html#ask">send it to us</a> for an upcoming guest.</p>
+  <p class="alt-plan"><strong>Got a question you can\u2019t answer?</strong> Look it up together, or <a href="index.html#ask">send it to us</a> for a future guest.</p>
 </div></section>
-<section aria-labelledby="more"><div class="wrap">
+<section aria-labelledby="librarians"><div class="wrap">
+  <h2 id="librarians">For librarians</h2>
+  <p>For high school and early college readers. It\u2019s all free to print and share.</p>
+  <div class="ways">
+    <div><h3>Make a display</h3><p>Pick titles from the <a href="bookshelf.html">Guest Bookshelf</a> and put a Path Finder next to each guest\u2019s book. Print all six cards for {sets}.</p></div>
+    <div><h3>Host a meetup</h3><p>Use the <a href="#lead">40-minute session plan</a>. A student can lead it. For a bigger event, there\u2019s <a href="counselors.html#career-day">Career Day in a Box</a>.</p></div>
+    <div><h3>Help one student</h3><p>Start with the <a href="career-quiz.html">career quiz</a>, then look up a job in the <a href="careers.html">career library</a>.</p></div>
+  </div>
+</div></section>
+<section class="band alt" aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
   <div class="ways">
-    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one, a 25-minute group lesson and a note for families. The <a href="careers.html">career library</a> has 51 jobs with pay and ways in.</p></div>
-    <div><h3>Librarians</h3><p>Build a display from the <a href="bookshelf.html">Guest Bookshelf</a>, with a Path Finder next to each guest\u2019s book.</p></div>
-    <div><h3>Families</h3><p>The <a href="families.html">families page</a> has first episodes to try, questions to ask and what to know before you listen. A full series also works as a homeschool unit, and the <a href="course.html#home">semester course</a> has a plan for learning at home.</p></div>
+    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one, a 25-minute group lesson and <a href="counselors.html#career-day">Career Day in a Box</a>.</p></div>
+    <div><h3>Families</h3><p>The <a href="families.html">families page</a> has a first episode to try and questions to ask. A full series also works as a homeschool unit, and the <a href="course.html#home">semester course</a> has a plan for learning at home.</p></div>
   </div>
   <h3 class="know">Good to know</h3>
   <dl class="know-list">
-    <dt>Right for students</dt><dd>We have no ads or sponsors, and nobody pays to have a book mentioned. YouTube and podcast apps may show their own ads, so start the video before class. A few episodes cover heavier subjects or share strong opinions: see <a href="families.html#before">what to know before you listen</a>.</dd>
+    <dt>Right for students</dt><dd>A few episodes cover heavier subjects: see <a href="families.html#before">what to know before you listen</a>. We have no ads, but YouTube may show its own, so start the video before class.</dd>
     <dt>Standards</dt><dd>The guides list Common Core speaking and listening standards and the ASCA student standards. Q2 and Q3 add the C3 Framework, and Q4 adds NGSS.</dd>
     <dt>Sharing</dt><dd>Copy it, post it for your class or change it, as long as it stays free and keeps our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</dd>
   </dl>
 </div></section>
-<section class="band alt" aria-labelledby="tell"><div class="wrap">
+<section aria-labelledby="tell"><div class="wrap">
   <h2 id="tell">Used it with students?</h2>
-  <p>Two minutes of feedback tells us what to make next. We\u2019d also love to hear from schools and libraries that want to work with us.</p>
+  <p>Two minutes of feedback tells us what to make next.</p>
   <div class="btns"><a class="btn gold" href="feedback.html">Tell us how it went</a><a class="btn" href="index.html#contact">Get in touch</a></div>
 </div></section>
 </main>'''

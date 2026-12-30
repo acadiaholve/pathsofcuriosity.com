@@ -1,4 +1,4 @@
-// Topic finder search (topic-finder.html). Everything runs in the browser: what someone types is never sent,
+// The search page (topic-finder.html): jobs, majors, episodes and other pages first, then what guests said. Everything runs in the browser: what someone types is never sent,
 // counted or saved. It is kept only after the # in the page address, which browsers do not send to any website,
 // so that the Back button works.
 (function () {
@@ -27,6 +27,7 @@
     'future predict prediction', 'bank loan credit lending', 'democracy vote election', 'race racial skin color'];
 
   function stem(w) {
+    if (/^polic(y|ies)$/.test(w)) return 'pol-icy'; // so that "police" doesn't find policy jobs
     if (w.length > 4 && /ies$/.test(w)) return w.slice(0, -3) + 'y';
     if (w.length > 3 && /[^sui]s$/.test(w) && w !== 'bias') w = w.slice(0, -1);
     if (w.length > 6 && /ness$/.test(w)) w = w.slice(0, -4);
@@ -43,6 +44,36 @@
     var t = g.split(' ').map(stem);
     t.forEach(function (a) { alike[a] = alike[a] || {}; t.forEach(function (b) { if (a !== b) alike[a][b] = 1; }); });
   });
+
+  // The same idea for jobs, majors and pages, one way only: someone who types the first word may want the others
+  var ALSO = {}, also = { climate: 'environmental atmospheric weather', weather: 'atmospheric climate', money: 'finance economist bank loan accounting', ocean: 'marine', sea: 'marine', kid: 'children pediatrician elementary childhood', children: 'pediatrician elementary childhood',
+    baby: 'pediatrician childhood', animal: 'veterinary veterinarian wildlife', pet: 'veterinary veterinarian', dog: 'veterinary veterinarian', cat: 'veterinary veterinarian', doctor: 'physician pediatrician medical', medicine: 'medical physician nurse pharmaceutical', law: 'lawyer legal judge', car: 'mechanical mechanic',
+    space: 'astronomy astronomer aerospace', star: 'astronomy astronomer', cheat: 'homework', sport: 'kinesiology', phone: 'app', art: 'artist studio design cartoonist', draw: 'illustrator animation studio architecture', code: 'software computer', robot: 'robotics mechatronics', therapy: 'psychologist counselor', build: 'construction architecture civil machinist',
+    help: 'social nurse counselor', movie: 'film', food: 'chef nutrition', plant: 'farmer soil forestry', math: 'mathematics statistics actuarial', crime: 'criminology forensic', book: 'bookshelf writer', teacher: 'teach education', deepfake: 'cybersecurity journalist' };
+  Object.keys(also).forEach(function (k) { ALSO[stem(k)] = also[k].split(' ').map(stem); });
+  var KINDS = [['Job', 'Jobs'], ['Major', 'Majors'], ['Episode', 'Episodes'], ['Page', 'On this site']];
+  // Points for a row: most for its name, then the words people type for it, then its one line
+  function rowScore(r, typed) {
+    var s = 0, got = 0;
+    function at(w, part) { return r.t.some(function (x) { return x.f[part] && (x.w === w || (part < 2 && w.length > 3 && x.w.indexOf(w) === 0)); }); }
+    typed.forEach(function (w) {
+      var v = at(w, 0) ? 6 : at(w, 1) ? 4 : at(w, 2) ? 1.5 : 0;
+      (ALSO[w] || []).forEach(function (y) { v = Math.max(v, at(y, 0) ? 3.5 : at(y, 1) ? 1.5 : 0); });
+      s += v; if (v) got++;
+    });
+    return got * 2 >= typed.length ? s * got / typed.length : 0;
+  }
+  function siteHits(d, typed) {
+    if (!typed.length) return [];
+    if (!d.rows) d.rows = d.site.map(function (r) {
+      var seen = {}; [r[1], r[4], r[2]].forEach(function (x, i) { if (i && r[0] === 'Episode') i = 2; terms(x).forEach(function (w) { (seen[w] = seen[w] || {})[i] = 1; }); });
+      return { r: r, t: Object.keys(seen).map(function (w) { return { w: w, f: seen[w] }; }) };
+    });
+    var all = d.rows.map(function (x) { return { r: x.r, s: rowScore(x, typed) }; }).filter(function (x) { return x.s >= 1.5; }).sort(function (a, b) { return b.s - a.s; });
+    return KINDS.map(function (k) {
+      return { name: k[1], rows: all.filter(function (x) { return x.r[0] === k[0] && x.s >= all[0].s * 0.4; }).slice(0, 4) };
+    }).filter(function (k) { return k.rows.length; });
+  }
 
   var data, docs, df, avg;
   function load() {
@@ -117,9 +148,48 @@
   }
   function clock(s) { return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
 
+  // Spelling help: a word nobody used and no page has is swapped for the closest word we do have ("psycology" finds psychology)
+  var words;
+  function far(a, b, max) { // letters to add, drop, change or swap to turn a into b
+    var p2, p = [], c, i, j; if (Math.abs(a.length - b.length) > max) return 9;
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      c = [i];
+      for (j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], p2[j - 2] + 1);
+      }
+      p2 = p; p = c;
+    }
+    return p[b.length];
+  }
+  function spelled(d, q) {
+    if (!words) {
+      words = {};
+      d.guests.forEach(function (g) { g.p.forEach(function (x) { split(x[2]).forEach(function (w) { words[w] = (words[w] || 0) + 1; }); }); split(g.name).forEach(function (w) { words[w] = (words[w] || 0) + 50; }); });
+      d.site.forEach(function (r) { [r[1], r[2], r[4]].forEach(function (t, i) { split(t).forEach(function (w) { words[w] = (words[w] || 0) + (i ? 5 : 50); }); }); });
+    }
+    var stems = {}; Object.keys(words).forEach(function (w) { stems[stem(w)] = 1; });
+    var changed = false, list = split(q).map(function (w) {
+      if (w.length < 4 || STOP[w] || /\d/.test(w) || stems[stem(w)] || alike[stem(w)] || ALSO[stem(w)]) return w;
+      if (Object.keys(words).some(function (x) { return x.indexOf(w) === 0; })) return w; // the start of a word we have
+      var max = w.length > 6 ? 2 : 1, best = '', by = 0;
+      Object.keys(words).forEach(function (x) {
+        if (x.length < 4) return;
+        var n = far(w, x, max); if (n > max) return;
+        var s = (max + 1 - n) * 1000 + (x[0] === w[0] ? 500 : 0) + Math.min(words[x], 400); if (s > by) { by = s; best = x; }
+      });
+      if (!best) return w; changed = true; return best;
+    });
+    return changed ? list.join(' ') : '';
+  }
+
   function show(d, q) {
+    var other = spelled(d, q), said = q;
+    if (other) q = other;
     var look = plan(q), typed = terms(q), rare = 0, title = q.length > 80 ? q.slice(0, 80) + '\u2026' : q;
     out.textContent = '';
+    if (other) out.appendChild(el('p', 'fine', 'We didn\u2019t find \u201c' + (said.length > 80 ? said.slice(0, 80) + '\u2026' : said) + '\u201d, so these are for \u201c' + title + '.\u201d'));
     typed.forEach(function (t) { rare += idf(t); });
     var questions = d.questions.map(function (x) {
       var w = {}, own = {}, s = 0, close = false;
@@ -142,20 +212,30 @@
     }
     hits = hits.slice(0, MAX_GUESTS);
 
+    var site = siteHits(d, typed);
+    if (site.length) {
+      var grid = el('div', 'sf');
+      site.forEach(function (k) {
+        var col = el('div'), l = el('ul'); col.appendChild(el('h3', '', k.name));
+        k.rows.forEach(function (x) { var li = el('li'); li.appendChild(link(x.r[3], x.r[1])); li.appendChild(el('span', '', x.r[2])); l.appendChild(li); });
+        col.appendChild(l); grid.appendChild(col);
+      });
+      out.appendChild(grid);
+    }
     if (questions.length) {
       out.appendChild(el('h3', '', questions.length === 1 ? 'A question we collected answers to' : 'Questions we collected answers to'));
       var ul = el('ul', 't-list');
       questions.forEach(function (r) { var li = el('li'); li.appendChild(link(r.x.url, r.x.q)); li.appendChild(el('span', '', r.x.quotes.length + ' guests')); ul.appendChild(li); });
       out.appendChild(ul);
     }
-    if (named.length) {
+    if (named.length && !site.some(function (k) { return k.name === 'Episodes'; })) {
       out.appendChild(el('h3', '', named.length === 1 ? 'Guest' : 'Guests'));
       var gl = el('ul', 't-list');
       named.forEach(function (g) { var li = el('li'); li.appendChild(link('guests/' + g.slug + '.html', g.name)); li.appendChild(el('span', '', g.role + ' \u00b7 ' + g.tag)); gl.appendChild(li); });
       out.appendChild(gl);
     }
     if (hits.length) {
-      out.appendChild(el('h3', '', 'From the transcripts'));
+      out.appendChild(el('h3', '', 'What guests said'));
       out.appendChild(el('p', 'fine', 'Found by matching words, so a guest may be talking about something a little different. Open the transcript to see the whole answer.'));
       var list = el('ul', 'tf-list'), family = false;
       hits.forEach(function (h) {
@@ -165,15 +245,15 @@
         who.appendChild(link('guests/' + g.slug + '.html', g.name));
         if (g.family) { family = true; var f = link('#family-note', '*'); f.className = 'fn'; f.setAttribute('aria-label', 'Family member, see note below'); who.appendChild(f); }
         who.appendChild(document.createTextNode(' ')); who.appendChild(el('span', '', g.role + ' \u00b7 ' + g.tag)); li.appendChild(who);
-        go.appendChild(link('transcripts/' + g.slug + '.html#' + h.doc.id, 'Read it in the transcript', ': ' + g.name));
-        var y = link(g.video + '&t=' + h.doc.at + 's', 'Hear this answer on YouTube', ': ' + g.name);
-        y.appendChild(document.createTextNode(' ')); y.appendChild(el('span', '', '(starts at ' + clock(h.doc.at) + ')')); go.appendChild(y);
+        go.appendChild(link('transcripts/' + g.slug + '.html#' + h.doc.id, 'Transcript', ': ' + g.name));
+        var y = link(g.video + '&t=' + h.doc.at + 's', 'Hear it on YouTube', ': ' + g.name);
+        y.appendChild(document.createTextNode(' ')); y.appendChild(el('span', '', 'at ' + clock(h.doc.at))); go.appendChild(y);
         li.appendChild(go); list.appendChild(li);
       });
       out.appendChild(list);
-      if (family) { var n = el('p', 'note', '* Erin Holve and Chris Longhurst are our aunt and uncle. Every other guest came through outreach.'); n.id = 'family-note'; out.appendChild(n); }
-      head.textContent = hits.length + (hits.length === 1 ? ' guest' : ' guests') + ' on \u201c' + title + '\u201d';
-    } else if (questions.length || named.length) {
+      if (family) { var n = el('p', 'note', '* Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.'); n.id = 'family-note'; out.appendChild(n); }
+      head.textContent = 'Results for \u201c' + title + '\u201d';
+    } else if (questions.length || named.length || site.length) {
       head.textContent = 'Results for \u201c' + title + '\u201d';
     } else if (!typed.length) {
       head.textContent = 'Try a more specific search';
@@ -182,6 +262,7 @@
       head.textContent = 'Nothing found for \u201c' + title + '\u201d';
       var p = el('p', '', 'Try one or two main words, like \u201cprivacy\u201d or \u201ccollege,\u201d or pick a question below. If no guest has talked about it yet, ');
       p.appendChild(link('index.html#ask', 'send us your question')); p.appendChild(document.createTextNode(' for a future interview.')); out.appendChild(p);
+      var j = el('p', '', 'Looking for a job we don\u2019t have a page for? '); j.appendChild(link('https://www.mynextmove.org/', 'Search every job on My Next Move')); j.appendChild(document.createTextNode(', free from the US Department of Labor.')); out.appendChild(j);
     }
   }
 
@@ -203,10 +284,11 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var q = input.value.trim();
-    history.replaceState(null, '', q ? '#q=' + encodeURIComponent(q) : location.pathname);
+    history.replaceState(null, '', q ? '#q=' + encodeURIComponent(q) : location.pathname + location.search);
     run(q, true);
   });
   input.addEventListener('focus', function () { load().catch(function () {}); });
+  document.querySelectorAll('.sf-try button').forEach(function (b) { b.addEventListener('click', function () { input.value = b.textContent; form.querySelector('[type=submit]').click(); }); });
   if (fromAddress()) { input.value = fromAddress(); run(input.value, false); }
   window.addEventListener('hashchange', function () { if (/^#q=/.test(location.hash)) { input.value = fromAddress(); run(input.value, false); } });
 })();

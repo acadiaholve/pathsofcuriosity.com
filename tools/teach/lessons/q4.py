@@ -136,7 +136,7 @@ dict(slug="michael-zevin", title="Where did these black holes grow up?", sub="A 
  facts=["**A real case like E:** in November 2024, detectors picked up black holes of about 17 and 8 suns. The big one was spinning backward compared with the orbit. Scientists think it may have formed in an earlier merger, probably in a crowded place like a star cluster. The extra page is about it.",
         "**Where the 7 in 100 comes from:** if a spin can point anywhere, the chance that it lands within 30 degrees of straight up is about 7%.",
         "**The clue table is simplified.** Real scientists compare whole groups of events with computer models. The numbers in question 4 are made up."],
- sources=["Caltech, astro.caltech.edu/news/colliding-black-holes-might-have-formed-from-earlier-cosmic-smashups", "Spin chance: our own calculation"],
+ sources=["Caltech, www.astro.caltech.edu/news/colliding-black-holes-might-have-formed-from-earlier-cosmic-smashups", "Spin chance: our own calculation"],
  ifask=[("Could a black hole collision hurt us?", "No. The ones we've detected were hundreds of millions of light-years away or more, and their waves stretch us by far less than an atom."), ("What if the black holes were there from the start of the universe?", "Some scientists study that idea. There may be more than two ways to make a pair, and that's one reason the question is still open.")],
  std=[("cpa4", "Part 2 question 4"), ("rst7", "Part 2, turning a table into an argument"), ("rst9", "Part 4"), ("ngss_data", "Parts 2 and 4"), ("ngss_model", "Part 2")],
  xt="A real case file", xintro="In the fall of 2024, detectors picked up two collisions one month apart. These numbers are real, but rounded.",

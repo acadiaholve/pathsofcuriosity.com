@@ -35,11 +35,10 @@ def body(series, gs, q_icon, guest_href):
       <div class="clip-text"><h3>{e(title)}</h3>
         <p class="clip-who"><a href="{guest_href(g)}">{e(g["name"])}</a>{clip_guide._fn(g)}</p>
         <p class="lesson-fits">{e(L["fits"])}</p>
-        <p>{e(text(L["big"]))}</p>
-        <p class="clip-q"><strong>What students write about</strong>{e(text(L["p4"]))}</p>{warn}</div>
+        <p>{e(text(L["big"]))}</p>{warn}</div>
       <ul class="lesson-files">{links}</ul>
     </li>'''
-        blocks += f'''<section{' class="band alt"' if i % 2 else ""} aria-labelledby="q{q}"><div class="wrap">
+        blocks += f'''<section{' class="band alt"' if i % 2 else ""} aria-labelledby="q{q}"><div class="wrap" data-fold="{li.count('<li class="clip lesson"')} lessons">
   <h2 id="q{q}" class="clip-h"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span>{e(series[q]["title"])}</h2>
   <ul class="clips">{li}</ul>
 </div></section>
@@ -49,21 +48,21 @@ def body(series, gs, q_icon, guest_href):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For teachers</p>
   <h1>Lessons</h1>
-  <p class="lede">One full class for every Year 1 interview. Play three short clips, do an activity and write one paragraph. Free, with nothing to sign up for.</p>
+  <p class="lede">One full class for every Year 1 interview. Play three short clips, do an activity and write one paragraph.</p>
   <nav class="qnav" aria-label="Jump to a series">{nav}</nav>
 </div></div>
 <section aria-labelledby="in"><div class="wrap">
   <h2 id="in">What you get</h2>
   <div class="ways">
-    <div><h3>Teacher pack</h3><p>Plans for 50 and 45 minutes, discussion questions with a quote and its time, the answers, a scoring guide and standards.</p></div>
-    <div><h3>Student worksheet</h3><p>Two sheets, printed on both sides: listening questions, an activity, a short argument and an extra page for early finishers.</p></div>
-    <div><h3>Printed clips</h3><p>The words of all three clips, for a blocked video, an absent student or a substitute.</p></div>
+    <div><h3>Teacher pack</h3><p>A 45 or 50-minute plan, discussion questions, answers, a scoring guide and standards.</p></div>
+    <div><h3>Student worksheet</h3><p>Listening questions, an activity, a short argument and a page for early finishers. Prints on two sheets.</p></div>
+    <div><h3>Printed clips</h3><p>The words of all three clips, in case the video is blocked or a student is absent.</p></div>
   </div>
-  <p class="alt-plan"><strong>These are new.</strong> No class has tried them yet, so the timings are our best guess. If you use one, <a href="feedback.html">tell us how it went</a>.</p>
+  <p class="alt-plan"><strong>These are new.</strong> No class has tried them yet, so the timings are our best guess. Used one? <a href="feedback.html">Tell us how it went</a>.</p>
 </div></section>
 {blocks}<section aria-labelledby="also"><div class="wrap">
   <h2 id="also">Need something shorter or longer?</h2>
-  <p>The <a href="clip-guide.html">clip guide</a> takes ten minutes. An <a href="teach-this.html#kits">activity kit</a> covers a whole series with role cards and slides. The <a href="course.html">semester course</a> puts all 24 lessons in order. Copy the lessons or change them, as long as they stay free and keep our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</p>
+  <p>The <a href="clip-guide.html">clip guide</a> takes ten minutes. An <a href="teach-this.html#kits">activity kit</a> covers a whole series. The <a href="course.html">semester course</a> puts all 24 lessons in order. You can copy or change the lessons, as long as they stay free and keep our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</p>
   <p class="note" id="family-note"><span aria-hidden="true">* </span>{e(series[1]["family"])}</p>
   <div class="btns"><a class="btn" href="teach-this.html">Back to Teach This</a><a class="btn" href="feedback.html">Tell us how it went</a></div>
 </div></section>

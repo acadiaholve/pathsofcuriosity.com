@@ -411,6 +411,10 @@
    {
     "guest": "jathan-sadowski",
     "quote": "It's very rare to set your mind, when you're a student or a young person, on \"This is the thing I'm going to do in my life,\" then go step by step in a linear way and achieve it, and say, \"Okay, I did exactly what I said I was going to do when I was 15, or 18, or 25.\""
+   },
+   {
+    "guest": "kentaro-toyama",
+    "quote": "Although my career has taken a number of twists and turns, at each point I was passionately trying to do the thing I love, and that often opened doors I couldn't have expected beforehand, but which have turned out to be really interesting and fun for me."
    }
   ]
  },
@@ -544,7 +548,7 @@
    },
    {
     "guest": "maura-grossman",
-    "quote": "There will always be a place for people who are analytical, who can solve problems, and who are flexible. Most people are not flexible. Most people are rigid and have a really hard time dealing with change."
+    "quote": "There will always be a place for people who are analytical, who can solve problems, and who are flexible."
    },
    {
     "guest": "noah-kurinsky",
@@ -602,7 +606,7 @@
   "slug": "setbacks",
   "group": "Jobs and finding your path",
   "question": "What if it doesn't work out?",
-  "intro": "Quiet inboxes, failed experiments and wrong turns, from people who kept going.",
+  "intro": "Quiet inboxes, failed experiments and unexpected turns, from people who kept going.",
   "talk": "Think of something that did not work the first time. What did you learn from it?",
   "words": "fail failure failing failed setback setbacks stuck quit quitting give rejected rejection wrong mistake scared afraid risk hard discouraged persistence keep trying nothing",
   "quotes": [
@@ -629,10 +633,6 @@
    {
     "guest": "veena-dubal",
     "quote": "When I went back to the academy, I really wasn't sure if I would succeed, if it was possible, if I could make it. So along the road, there's been a lot of self-doubt, a lot of questioning, and a lot of uncertainty about what the future holds."
-   },
-   {
-    "guest": "kentaro-toyama",
-    "quote": "Although my career has taken a number of twists and turns, at each point I was passionately trying to do the thing I love, and that often opened doors I couldn't have expected beforehand, but which have turned out to be really interesting and fun for me."
    }
   ]
  },

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-view="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,6 +19,7 @@
 <meta name="twitter:card" content="summary_large_image"/>
 <!-- link preview:end -->
 <link rel="stylesheet" href="../fonts/fonts.css"/>
+<script>/* Dark view: read from the address, so nothing is saved */document.documentElement.setAttribute('data-js','');if(/[?&]view=dark(&|$)/.test(location.search))document.documentElement.removeAttribute('data-view')</script>
 <style>
   :root {
     --teal: #255ff1;
@@ -593,6 +594,8 @@
   /* Tighter print (Dec 2026): let big sections flow across pages, keep each role and card whole */
   @media print {
     .cluster, .cluster-full { break-inside: auto !important; }
+    .cluster-full { break-before: page; }
+    .path-section { padding: 8px 0 !important; margin-bottom: 8px !important; } .paths-grid { gap: 8px !important; } .path-card { padding: 10px !important; } .path-card p { line-height: 1.4 !important; } .cluster-full { margin-bottom: 10px !important; } .footer { padding-top: 10px !important; } .footer-left p { line-height: 1.45 !important; }
     .question-block { margin-bottom: 8px !important; }
     .option { padding: 7px 12px !important; }
     .footer { margin-top: 12px !important; }
@@ -615,10 +618,52 @@
   .quarter-label a:hover, .footer .site a:hover { text-decoration: underline; }
   @media (max-width: 700px) { .site-bar .home { flex-basis: 100%; } }
   @media print { .site-bar { display: none !important; } }
+ .view-btn { display: none; order: 2; margin-left: 0; flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #8fb0ff; background: none; color: #fff; font: 600 14px/1 'DM Sans', Arial, sans-serif; white-space: nowrap; cursor: pointer; } html[data-js] .view-btn { display: inline-flex; align-items: center; } .view-btn:hover { background: rgba(143,176,255,0.2); } .view-btn .to-dark, html[data-view="light"] .view-btn .to-light { display: none; } html[data-view="light"] .view-btn .to-dark { display: inline; } html[data-view="light"] .view-btn { color: #0a1140; border-color: #0f38a0; } @media print { .view-btn { display: none !important; } }
+/* Bigger words on screen. Printed pages keep their size. */
+@media screen { .header-left .eyebrow, .podcast-badge, .header-right .quarter-label, .guest-legend .legend-title, .guest-pill, .guest-dot, .guest-tag, .role-tag, .path-section-title, .path-card h3, .path-card p, .footer-left p, .footer-right .site, .footer-right .tagline, .print-btn, .qr-caption { font-size: 13px; } .cluster-subtitle, .role-desc, .print-notice-text { font-size: 14px; } }
+/* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
+@media screen {
+html[data-view="light"] { --white: #0a1140; --gray: #4a5578; --gold: #0f38a0; --teal-light: #0f38a0; --teal-pale: #fffdf9; --teal-mid: #c9d8fb; --gray-light: #f7f4ed; --gold-light: #fdf5dc; color-scheme: light; }
+html[data-view="light"] { --guest-bg: #fffdf9; }
+html[data-view="light"] body { background: #f7f4ed; }
+html[data-view="light"] .page { background: #fffdf9; }
+html[data-view="light"] .podcast-badge { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .guest-pill { background: #fffdf9; }
+html[data-view="light"] .guest-dot { background: #fdf5dc; }
+html[data-view="light"] .cluster-header { background: #e9f2ff; }
+html[data-view="light"] .cluster-number { background: #fffdf9; color: #0a1140; }
+html[data-view="light"] .cluster-title { color: #0a1140; }
+html[data-view="light"] .cluster-subtitle { color: #2c345a; }
+html[data-view="light"] .cluster-body { background: #fffdf9; }
+html[data-view="light"] a.guest-tag:hover { box-shadow: 0 0 0 2px #0a1140; }
+html[data-view="light"] .guest-tag { background: #fdf5dc; }
+html[data-view="light"] .role-desc { color: #4a5578; }
+html[data-view="light"] .role-tag.skills { color: #0f38a0; background: #fffdf9; }
+html[data-view="light"] .role-tag.spark { color: #0b6557; background: #e5f5f1; }
+html[data-view="light"] .cluster-full .cluster-header { background: #fffdf9; }
+html[data-view="light"] .cluster-full .cluster-body { background: #fffdf9; }
+html[data-view="light"] .path-card { background: #fffdf9; }
+html[data-view="light"] .path-card p { color: #4a5578; }
+html[data-view="light"] .print-notice-text { color: #0f38a0; }
+html[data-view="light"] .print-notice-text strong { color: #0f38a0; }
+html[data-view="light"] .print-btn { background: #e9f2ff; color: #0a1140; }
+html[data-view="light"] .print-btn:hover { background: #e9f2ff; }
+html[data-view="light"] :focus-visible { outline-color: #d5d2c8 !important; }
+html[data-view="light"] .option:focus-within { outline-color: #d5d2c8; }
+html[data-view="light"] .cluster-subtitle, html[data-view="light"] .spark-subtitle { color: #2c345a !important; }
+html[data-view="light"] .site-bar { background: #fffdf9; }
+html[data-view="light"] .site-bar a { color: #0a1140; }
+html[data-view="light"] .site-bar .home span { color: #0f38a0; }
+html[data-view="light"] .site-bar a:focus-visible, html[data-view="light"] .next-links a:focus-visible, html[data-view="light"] .copy-btn:focus-visible, html[data-view="light"] .quarter-label a:focus-visible { outline-color: #d5d2c8; }
+html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
+html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"] { color: #4a5578 !important; }
+}
+/* END LIGHT VIEW */
 </style>
+<link rel="stylesheet" href="../css/explore.css?v=bf93988654"/>
 </head>
 <body>
-<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q1.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a></nav>
+<nav class="site-bar" aria-label="Paths of Curiosity website"><a class="home" href="../index.html">Paths of&nbsp;<span>Curiosity</span></a><a href="../start-here.html">Students</a><a href="../series/2026-q1.html">Episodes in this series</a><a href="../teach-this.html">Teach This</a><!-- explore:start (made by explore.py) --><details class="xp"><summary>Explore</summary><div class="xp-panel"><div class="xp-g"><p class="xp-h" id="xp-1">Find your path</p><ul aria-labelledby="xp-1"><li><a class="xp-a" href="../career-quiz.html"><b>Career quiz</b> <span>Seven questions, then jobs to look up</span></a></li><li><a class="xp-a" href="../majors.html"><b>100 college majors</b> <span>How AI is changing each one</span></a></li><li><a class="xp-a" href="../majors/compare.html"><b>Compare two majors</b> <span>See them side by side</span></a></li><li><a class="xp-a" href="../careers.html"><b>Career library</b> <span>What jobs pay, and ways in</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-2">Hear from our guests</p><ul aria-labelledby="xp-2"><li><a class="xp-a" href="../bookshelf.html"><b>Guest Bookshelf</b> <span>Books they wrote and recommend</span></a></li><li><a class="xp-a" href="../topic-finder.html#questions"><b>Big questions</b> <span>Can AI be fair? See what they said</span></a></li><li><a class="xp-a" href="../clip-guide.html"><b>Short clips</b> <span>A few minutes from each interview</span></a></li></ul></div><div class="xp-g"><p class="xp-h" id="xp-3">Try something</p><ul aria-labelledby="xp-3"><li><a class="xp-a" href="../games.html"><b>Games</b> <span>Do a small part of a real job</span></a></li><li><a class="xp-a" href="../majors/challenge.html"><b>Three-major challenge</b> <span>Pick three, then print a card</span></a></li><li><a class="xp-a" href="../email-someone.html"><b>Email someone</b> <span>Write to a person whose job you like</span></a></li><li><a class="xp-a" href="../index.html#resources"><b>Free resources</b> <span>Maps, quizzes and guides to print</span></a></li></ul></div></div></details><!-- explore:end --><button class="view-btn" type="button"><span class="to-light">Light view</span><span class="to-dark">Dark view</span></button></nav>
 <main class="page">
 
   <!-- PRINT NOTICE -->
@@ -643,7 +688,7 @@
   <!-- INTRO ROW -->
   <div class="intro-row">
     <div class="intro-box">
-      <p>AI is changing what healthcare workers do. No one knows yet which jobs will grow the most, but people who can think across data, people, ethics, and systems may have an edge. This map shows where those careers live, what they require, and how to start exploring them now.</p>
+      <p>AI is changing healthcare jobs. No one knows yet which will grow the most. People who understand both patients and data may have an edge. This map shows the jobs, what they take and how to start.</p>
     </div>
     <div class="guest-legend">
       <div class="legend-title" role="heading" aria-level="2">Our Six Podcast Guests — See Where They Appear</div>
@@ -679,7 +724,7 @@
               <a class="guest-tag" href="../guests/gabriel-wardi.html" title="Gabriel Wardi — AI-assisted ICU decision-making" aria-label="Guest 3, Gabriel Wardi — AI-assisted ICU decision-making">3</a>
             </div>
           </div>
-          <div class="role-desc">Delivers hands-on patient care while using AI tools to flag risks, draft notes, and surface patterns — freeing more time for human judgment and connection.</div>
+          <div class="role-desc">Cares for patients in person. AI flags risks and drafts notes, which leaves more time for people.</div>
           <div class="role-meta">
             <span class="role-tag">Medicine / NP / PA</span>
             <span class="role-tag skills">Bio + empathy + ethics</span>
@@ -693,11 +738,11 @@
               <a class="guest-tag" href="../guests/gabriel-wardi.html" title="Gabriel Wardi — predictive models in the ICU" aria-label="Guest 3, Gabriel Wardi — predictive models in the ICU">3</a>
             </div>
           </div>
-          <div class="role-desc">Uses predictive AI models to anticipate patient deterioration hours before it happens, enabling earlier, targeted interventions in high-stakes environments.</div>
+          <div class="role-desc">Treats the sickest patients. Uses AI to spot who may get worse, hours ahead.</div>
           <div class="role-meta">
             <span class="role-tag">Medicine / Critical Care</span>
             <span class="role-tag skills">Physiology + rapid decisions</span>
-            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Study anatomy + statistics</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Take anatomy and statistics</span>
           </div>
         </div>
       </div>
@@ -721,11 +766,11 @@
               <a class="guest-tag" href="../guests/natalie-pageler.html" title="Natalie Pageler — CMIO designing trustworthy AI tools" aria-label="Guest 4, Natalie Pageler — CMIO designing trustworthy AI tools">4</a>
             </div>
           </div>
-          <div class="role-desc">Acts as the translator between clinicians and technology teams — designing health records and AI tools that actually work in real hospitals and earn clinician trust.</div>
+          <div class="role-desc">Works between doctors and tech teams, so health records and AI tools work in real hospitals.</div>
           <div class="role-meta">
             <span class="role-tag">Informatics / Medicine</span>
             <span class="role-tag skills">Systems thinking + communication</span>
-            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Learn SQL + explore public datasets</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Explore a public health dataset</span>
           </div>
         </div>
         <div class="role">
@@ -736,11 +781,11 @@
               <a class="guest-tag" href="../guests/natalie-pageler.html" title="Natalie Pageler — CMIO at Stanford Children's when we recorded, now CIO at Seattle Children's" aria-label="Guest 4, Natalie Pageler — CMIO at Stanford Children's when we recorded, now CIO at Seattle Children's">4</a>
             </div>
           </div>
-          <div class="role-desc">Leads an entire health system's technology strategy, deciding which AI tools to deploy, how to monitor them, and how to protect patients when models behave unexpectedly.</div>
+          <div class="role-desc">Leads technology for a whole health system. Decides which AI tools to use and how to keep patients safe when one fails.</div>
           <div class="role-meta">
             <span class="role-tag">Leadership / Medicine</span>
             <span class="role-tag skills">Strategy + clinical experience</span>
-            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Follow AMIA / ACMI publications</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Read news from AMIA, a health data group</span>
           </div>
         </div>
       </div>
@@ -764,7 +809,7 @@
               <a class="guest-tag" href="../guests/mayank-goel.html" title="Mayank Goel — passive sensing ML research" aria-label="Guest 6, Mayank Goel — passive sensing ML research">6</a>
             </div>
           </div>
-          <div class="role-desc">Builds machine learning models using clinical and environmental data to predict risk, identify patterns, and support diagnostic decisions — with a constant eye on fairness and interpretability.</div>
+          <div class="role-desc">Builds AI that finds patterns in health data and helps predict risk. Checks that it’s fair and can be explained.</div>
           <div class="role-meta">
             <span class="role-tag">Data Science / ML</span>
             <span class="role-tag skills">Python + statistics + curiosity</span>
@@ -778,11 +823,11 @@
               <a class="guest-tag" href="../guests/mayank-goel.html" title="Mayank Goel — using everyday devices to monitor health unobtrusively" aria-label="Guest 6, Mayank Goel — using everyday devices to monitor health unobtrusively">6</a>
             </div>
           </div>
-          <div class="role-desc">Designs AI systems that use everyday devices — phones, laptops, cameras — to monitor health signals without patients actively doing anything, raising powerful questions about privacy and consent.</div>
+          <div class="role-desc">Uses phones, laptops and cameras to notice health changes while people go about their day. Has to think hard about privacy and consent.</div>
           <div class="role-meta">
             <span class="role-tag">HCI / CS Research</span>
             <span class="role-tag skills">Signal processing + ethics</span>
-            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Study HCI + ML fundamentals</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Learn how people use technology</span>
           </div>
         </div>
       </div>
@@ -794,7 +839,7 @@
         <div class="cluster-number">4</div>
         <div>
           <div class="cluster-title" role="heading" aria-level="2">AI Safety, Ethics &amp; Policy</div>
-          <div class="cluster-subtitle">Making sure AI works — for everyone</div>
+          <div class="cluster-subtitle">Making sure AI works for everyone</div>
         </div>
       </div>
       <div class="cluster-body">
@@ -806,7 +851,7 @@
               <a class="guest-tag" href="../guests/erin-holve.html" title="Erin Holve — patient-centered research priorities and equity" aria-label="Guest 5, Erin Holve — patient-centered research priorities and equity">5</a>
             </div>
           </div>
-          <div class="role-desc">Audits AI tools for bias, designs responsible deployment guidelines, and advocates for patients whose needs might be overlooked in model training or health system priorities.</div>
+          <div class="role-desc">Checks AI tools for bias, writes rules for using them, and speaks up for patients who might be overlooked.</div>
           <div class="role-meta">
             <span class="role-tag">Ethics / Policy / AI</span>
             <span class="role-tag skills">Fairness + law + data literacy</span>
@@ -820,11 +865,11 @@
               <a class="guest-tag" href="../guests/erin-holve.html" title="Erin Holve — patient-centered research" aria-label="Guest 5, Erin Holve — patient-centered research">5</a>
             </div>
           </div>
-          <div class="role-desc">Shapes which health problems AI research actually targets — deciding funding priorities, setting evidence standards, and ensuring research reflects what patients actually need.</div>
+          <div class="role-desc">Helps decide which health problems get studied and funded, and what counts as good evidence.</div>
           <div class="role-meta">
             <span class="role-tag">Policy / Public Health</span>
             <span class="role-tag skills">Research design + advocacy</span>
-            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Explore public health + epi</span>
+            <span class="role-tag spark"><svg class="step-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 1.5C3 9 6.5 12 13.5 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10 8.3L13.7 12 10 15.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Read about a public health problem</span>
           </div>
         </div>
       </div>
@@ -849,7 +894,7 @@
             <a class="guest-tag" href="../guests/christopher-longhurst.html" title="Chris Longhurst — health system leadership and operational AI" aria-label="Guest 1, Chris Longhurst — health system leadership and operational AI">1</a>
           </div>
         </div>
-        <div class="role-desc">Uses AI to optimize hospital flow, predict staffing needs, reduce bottlenecks in surgical scheduling, and make health systems run more efficiently — often invisible but high-impact.</div>
+        <div class="role-desc">Uses AI to plan staffing, shorten waits for surgery, and keep a hospital running smoothly.</div>
         <div class="role-meta">
           <span class="role-tag">Operations / Analytics</span>
           <span class="role-tag skills">Excel + Python + logistics</span>
@@ -863,7 +908,7 @@
             <a class="guest-tag" href="../guests/erin-holve.html" title="Erin Holve — population-level health equity and outcomes research" aria-label="Guest 5, Erin Holve — population-level health equity and outcomes research">5</a>
           </div>
         </div>
-        <div class="role-desc">Applies AI to population-level data to identify health disparities, forecast outbreaks, measure access gaps, and translate findings into community-level interventions that reach the most vulnerable.</div>
+        <div class="role-desc">Studies the health of whole communities. Predicts outbreaks and finds who is missing out on care.</div>
         <div class="role-meta">
           <span class="role-tag">Public Health / Epi</span>
           <span class="role-tag skills">Statistics + equity focus</span>
@@ -875,7 +920,7 @@
           <div class="role-name" role="heading" aria-level="3">Health AI Communicator<br><span style="font-weight:400;font-size:11.5px;color:#8892b0">Science Journalist / Podcast Host / Educator</span></div>
           <div class="guest-tags"></div>
         </div>
-        <div class="role-desc">Translates complex AI and medical research into clear, honest, accessible stories for patients, students, policymakers, and the public — closing the gap between what scientists know and what people understand.</div>
+        <div class="role-desc">Turns research on AI and medicine into clear, honest stories for everyone.</div>
         <div class="role-meta">
           <span class="role-tag">Media / Education</span>
           <span class="role-tag skills">Writing + curiosity + science literacy</span>
@@ -928,5 +973,7 @@
   </div>
 
 </main>
+<script src="../js/light-view.js"></script>
+<script src="../js/explore.js?v=1e447e5f4f"></script>
 </body>
 </html>
