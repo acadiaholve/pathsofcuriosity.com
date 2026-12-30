@@ -68,3 +68,7 @@ Quiz printouts: `QN_Whats_Your_Spark_Quiz_low-ink.pdf` is the quiz page printed 
 ## Light view
 
 Every page opens in the light view (Acadia, Dec 30, 2026): its `<html>` tag has `data-view="light"`. The button at the top switches to the dark view, the rules above each marked block. `light_view.py` works out a light color for every dark one and writes it in a marked block at the end of each file in `css/` (and inside `index.html`, `404.html`, the quizzes and the career maps). `build_site.py` runs it, so a new style sheet gets a light version by itself. Never edit the marked blocks. The palette is at the top of `light_view.py`: a cream page, near-white cards, navy text and buttons, blue links and four pale tints. Don't add bright colors. `js/light-view.js` carries the choice in the page address (`?view=dark`), because the privacy page promises that nothing is saved. A script that opens another page should use `viewLink('page.html')`. Check both views after any color change.
+
+## Menu, home row and icons
+
+The menu has one link per kind of visitor (`header()` in `build_site.py`, and `index.html` has its own copy). Everything else goes in the footer. The "I’m a" row under the top of the home page is the `who` block in `index.html`. The line icons on the majors pages are in `majors/icons.json` (Lucide, `majors/icons-license.txt`); `majors_art.py` holds the older cartoon drawings, not used now.
