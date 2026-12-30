@@ -49,6 +49,8 @@ Career quiz: `career_quiz.py` holds the seven questions, the points behind each 
 
 Job games: every job page has a small game. Words are in `job_games.py` (the format is explained at the top), the play is in `js/job-games.js`, looks in `css/job-games.css`. A new job needs a line in GAMES or the build stops. Games never send, save or count anything, and none has a time limit.
 
+Search: the box on `topic-finder.html` (also on the home page and behind the magnifier in the menu) finds jobs, majors, episodes and pages from `site_search.py`, then what guests said. Words people type for a job are `TAGS` in `careers.py`, for a major `majors/search.txt`, for a page `PAGES` in `site_search.py`, and pairs like climate and environmental are `ALSO` in `js/topic-finder.js`. A new page needs a line in `PAGES`.
+
 Games page: `games.html` is built by `games.py`. It deals the job games from `job_games.py` one at a time, so a new job game shows up there by itself.
 
 Links to the majors guide on job, guest, question and quiz result pages come from `connect.py`, which turns the guide's own job and episode links around. Add a missing match in `EXTRA`, or set the whole list in `ONLY` when the automatic one would mislead. A new major or job needs nothing else.

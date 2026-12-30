@@ -1,4 +1,4 @@
-// Topic finder search (topic-finder.html). Everything runs in the browser: what someone types is never sent,
+// The search page (topic-finder.html): jobs, majors, episodes and other pages first, then what guests said. Everything runs in the browser: what someone types is never sent,
 // counted or saved. It is kept only after the # in the page address, which browsers do not send to any website,
 // so that the Back button works.
 (function () {
@@ -43,6 +43,36 @@
     var t = g.split(' ').map(stem);
     t.forEach(function (a) { alike[a] = alike[a] || {}; t.forEach(function (b) { if (a !== b) alike[a][b] = 1; }); });
   });
+
+  // The same idea for jobs, majors and pages, one way only: someone who types the first word may want the others
+  var ALSO = {}, also = { climate: 'environmental atmospheric weather', weather: 'atmospheric climate', money: 'finance economist bank loan accounting', ocean: 'marine', sea: 'marine', kid: 'children pediatrician elementary childhood', children: 'pediatrician elementary childhood',
+    baby: 'pediatrician childhood', animal: 'veterinary veterinarian wildlife', pet: 'veterinary veterinarian', dog: 'veterinary veterinarian', cat: 'veterinary veterinarian', doctor: 'physician pediatrician medical', medicine: 'medical physician nurse pharmaceutical', law: 'lawyer legal judge', car: 'mechanical mechanic',
+    space: 'astronomy astronomer aerospace', star: 'astronomy astronomer', cheat: 'homework', sport: 'kinesiology', phone: 'app', art: 'artist studio design cartoonist', draw: 'illustrator animation studio architecture', code: 'software computer', robot: 'robotics mechatronics', therapy: 'psychologist counselor', build: 'construction architecture civil machinist',
+    help: 'social nurse counselor', movie: 'film', food: 'chef nutrition', plant: 'farmer soil forestry', math: 'mathematics statistics actuarial', crime: 'criminology forensic', book: 'bookshelf writer', teacher: 'teach education', deepfake: 'cybersecurity journalist' };
+  Object.keys(also).forEach(function (k) { ALSO[stem(k)] = also[k].split(' ').map(stem); });
+  var KINDS = [['Job', 'Jobs'], ['Major', 'Majors'], ['Episode', 'Episodes'], ['Page', 'On this site']];
+  // Points for a row: most for its name, then the words people type for it, then its one line
+  function rowScore(r, typed) {
+    var s = 0, got = 0;
+    function at(w, part) { return r.t.some(function (x) { return x.f[part] && (x.w === w || (part < 2 && w.length > 3 && x.w.indexOf(w) === 0)); }); }
+    typed.forEach(function (w) {
+      var v = at(w, 0) ? 6 : at(w, 1) ? 4 : at(w, 2) ? 1.5 : 0;
+      (ALSO[w] || []).forEach(function (y) { v = Math.max(v, at(y, 0) ? 3.5 : at(y, 1) ? 1.5 : 0); });
+      s += v; if (v) got++;
+    });
+    return got * 2 >= typed.length ? s * got / typed.length : 0;
+  }
+  function siteHits(d, typed) {
+    if (!typed.length) return [];
+    if (!d.rows) d.rows = d.site.map(function (r) {
+      var seen = {}; [r[1], r[4], r[2]].forEach(function (x, i) { if (i && r[0] === 'Episode') i = 2; terms(x).forEach(function (w) { (seen[w] = seen[w] || {})[i] = 1; }); });
+      return { r: r, t: Object.keys(seen).map(function (w) { return { w: w, f: seen[w] }; }) };
+    });
+    var all = d.rows.map(function (x) { return { r: x.r, s: rowScore(x, typed) }; }).filter(function (x) { return x.s >= 1.5; }).sort(function (a, b) { return b.s - a.s; });
+    return KINDS.map(function (k) {
+      return { name: k[1], rows: all.filter(function (x) { return x.r[0] === k[0] && x.s >= all[0].s * 0.4; }).slice(0, 4) };
+    }).filter(function (k) { return k.rows.length; });
+  }
 
   var data, docs, df, avg;
   function load() {
@@ -142,20 +172,30 @@
     }
     hits = hits.slice(0, MAX_GUESTS);
 
+    var site = siteHits(d, typed);
+    if (site.length) {
+      var grid = el('div', 'sf');
+      site.forEach(function (k) {
+        var col = el('div'), l = el('ul'); col.appendChild(el('h3', '', k.name));
+        k.rows.forEach(function (x) { var li = el('li'); li.appendChild(link(x.r[3], x.r[1])); li.appendChild(el('span', '', x.r[2])); l.appendChild(li); });
+        col.appendChild(l); grid.appendChild(col);
+      });
+      out.appendChild(grid);
+    }
     if (questions.length) {
       out.appendChild(el('h3', '', questions.length === 1 ? 'A question we collected answers to' : 'Questions we collected answers to'));
       var ul = el('ul', 't-list');
       questions.forEach(function (r) { var li = el('li'); li.appendChild(link(r.x.url, r.x.q)); li.appendChild(el('span', '', r.x.quotes.length + ' guests')); ul.appendChild(li); });
       out.appendChild(ul);
     }
-    if (named.length) {
+    if (named.length && !site.some(function (k) { return k.name === 'Episodes'; })) {
       out.appendChild(el('h3', '', named.length === 1 ? 'Guest' : 'Guests'));
       var gl = el('ul', 't-list');
       named.forEach(function (g) { var li = el('li'); li.appendChild(link('guests/' + g.slug + '.html', g.name)); li.appendChild(el('span', '', g.role + ' \u00b7 ' + g.tag)); gl.appendChild(li); });
       out.appendChild(gl);
     }
     if (hits.length) {
-      out.appendChild(el('h3', '', 'From the transcripts'));
+      out.appendChild(el('h3', '', 'What guests said'));
       out.appendChild(el('p', 'fine', 'Found by matching words, so a guest may be talking about something a little different. Open the transcript to see the whole answer.'));
       var list = el('ul', 'tf-list'), family = false;
       hits.forEach(function (h) {
@@ -172,8 +212,8 @@
       });
       out.appendChild(list);
       if (family) { var n = el('p', 'note', '* Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.'); n.id = 'family-note'; out.appendChild(n); }
-      head.textContent = hits.length + (hits.length === 1 ? ' guest' : ' guests') + ' on \u201c' + title + '\u201d';
-    } else if (questions.length || named.length) {
+      head.textContent = 'Results for \u201c' + title + '\u201d';
+    } else if (questions.length || named.length || site.length) {
       head.textContent = 'Results for \u201c' + title + '\u201d';
     } else if (!typed.length) {
       head.textContent = 'Try a more specific search';
@@ -207,6 +247,7 @@
     run(q, true);
   });
   input.addEventListener('focus', function () { load().catch(function () {}); });
+  document.querySelectorAll('.sf-try button').forEach(function (b) { b.addEventListener('click', function () { input.value = b.textContent; form.querySelector('[type=submit]').click(); }); });
   if (fromAddress()) { input.value = fromAddress(); run(input.value, false); }
   window.addEventListener('hashchange', function () { if (/^#q=/.test(location.hash)) { input.value = fromAddress(); run(input.value, false); } });
 })();
