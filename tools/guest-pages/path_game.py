@@ -1,10 +1,9 @@
 """The "Where did they end up?" game on games.html: real turns from paths.py, then a guess at the job today.
 
-Only the answer and three wrong guesses are written here. A new guest needs a line, or the build stops.
+Only the answer and three wrong guesses are written here. A new guest is left out until they have a line.
 Wrong guesses should include the answer's own kind of work (another professor, another physicist),
 fit the first clue or two, be as long as the answer, and never be a job the guest has had.
 """
-import re, sys
 from paths import P
 
 # guest: (today's job in plain words, three wrong guesses)
@@ -38,9 +37,10 @@ GUESS = {
 def people(gs):
     clean = lambda s: s.replace("**", "")
     missing = {g["slug"] for g in gs} - set(GUESS)
-    if missing: sys.exit(f"path_game.py: add a line for {', '.join(sorted(missing))}")
+    if missing: print(f"path_game.py: left out of the game until they have a line: {', '.join(sorted(missing))}")
     out = []
     for g in gs:
+        if g["slug"] in missing: continue
         stops = P[g["slug"]]["stops"]; a, wrong = GUESS[g["slug"]]
         out.append(dict(name=g["name"], href=f'guests/{g["slug"]}.html', family=bool(g["family"]), a=a, x=wrong,
                         stops=[[clean(s[2]), clean(s[3])] for s in stops if s[0] != "today"], today=clean(stops[-1][2]), line=clean(stops[-1][3])))
