@@ -735,7 +735,7 @@ def guest_desc(g, ep):
     n = teach_this.length(ep)
     parts = ["the guest\u2019s career path"] + (["the transcript"] if transcripts.has(g) else []) + (["a free lesson"] if g["slug"] in lessons.LESSONS else [])
     listed = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
-    return f"{search_text.on_topic(g)}: a {f'{n}-minute ' if n else ''}podcast interview for students, with {listed}."
+    return f"{search_text.on_topic(g)}: {'an' if n in (8, 11, 18) else 'a'} {f'{n}-minute ' if n else ''}podcast interview for students, with {listed}."
 
 def plain(text):
     """A page without its ?v= numbers, so a new stylesheet alone doesn\u2019t count as a change"""

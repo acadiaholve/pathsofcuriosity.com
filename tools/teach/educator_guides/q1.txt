@@ -34,13 +34,13 @@ Supports: CCSS ELA SL.9-10.1 and SL.11-12.1 (discussion) • SL.9-10.3 and SL.11
 
 # EPISODE GUIDE & DISCUSSION PROMPTS
 
-## Episode 1: [Dr. Chris Longhurst](https://pathsofcuriosity.com/guests/christopher-longhurst.html) · 24 min
+## Episode 1: [Dr. Chris Longhurst](https://pathsofcuriosity.com/guests/christopher-longhurst.html) · 21 min
 _ CEO | Seattle Children's Hospital
 Focus: How AI is reducing administrative burden and restoring time for patient care
 Opening Question: What would healthcare look like if doctors spent 80% of their time with patients instead of paperwork?
 Discussion Prompt: If AI can handle notes and scheduling, what should doctors be doing with that extra time? What does 'human' care actually mean?
 
-## Episode 2: [Dr. Julia Adler-Milstein](https://pathsofcuriosity.com/guests/julia-adler-milstein.html) · 19 min
+## Episode 2: [Dr. Julia Adler-Milstein](https://pathsofcuriosity.com/guests/julia-adler-milstein.html) · 18 min
 _ Professor & Health Informatics Leader | UCSF
 Focus: How electronic health records and health data systems are evolving with AI
 Opening Question: Your medical record contains your entire health history. Who should be able to use that data, and for what?
