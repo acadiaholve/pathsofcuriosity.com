@@ -2,8 +2,8 @@
 Clip times are seconds of the YouTube video, cut shorter than the clip guide's so three tables fit in one class period.
 Each clip starts at a question from Acadia and stops just before the next one (times from the transcripts)."""
 
-# The clip everyone watches together. It stops before 12:45, where a claim starts that we don't repeat (see the interview fact-check).
-TOGETHER = dict(slug="jennifer-leonard", start=498, stop=764, title="Weeks of work, done in minutes",
+# The clip everyone watches together. It stops before 11:40, where a claim starts that we don't repeat (see the interview fact-check).
+TOGETHER = dict(slug="jennifer-leonard", start=439, stop=699, title="Weeks of work, done in minutes",
     who="Jennifer Leonard was a new lawyer sorting boxes of paper by hand. Now she helps lawyers adapt to AI.",
     listen="What was the boring part of the job, and what did beginners learn from it?",
     ask="Beginners often learn by doing the boring work. If AI does that work, how should new people learn the job?")
@@ -16,7 +16,7 @@ TABLES = [
     ask="Both clinics used the same prediction. What made one use fair and the other unfair?",
     path=["Studied engineering physics in college", "Went to medical school", "Got hooked on hospital computer systems while training to be a children\u2019s ICU doctor", "Now shapes safe AI for kids"],
     jobs=["registered-nurse", "respiratory-therapist", "medical-receptionist", "pediatrician", "biomedical-engineer", "health-informatics-specialist"]),
- dict(n=2, name="Law and public life", slug="clarence-okoh", start=1149, stop=1348, title="Will a person ever read your application?",
+ dict(n=2, name="Law and public life", slug="clarence-okoh", start=1085, stop=1277, title="Will a person ever read your application?",
     job="Civil rights lawyer, TechTonic Justice", note="",
     about="What AI may do with a job application before any person sees it, from sorting resumes to scoring video interviews.",
     ask="A company uses AI to sort job applications. What should it have to tell you?",

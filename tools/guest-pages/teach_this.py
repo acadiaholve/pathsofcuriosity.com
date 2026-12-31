@@ -7,7 +7,7 @@ e = html.escape
 # Minutes per episode, from Apple Podcasts. Add new episodes here when they come out (episode 7 is the recap).
 # Every page that lists episodes shows these. For 2027, use the series key: ("y2q1", 1): 30
 MINUTES = {(1, 1): 21, (1, 2): 18, (1, 3): 32, (1, 4): 31, (1, 5): 33, (1, 6): 20, (1, 7): 37,
-           (2, 1): 38, (2, 2): 39, (2, 3): 35, (2, 4): 44, (2, 5): 38, (2, 6): 41, (2, 7): 26,
+           (2, 1): 38, (2, 2): 39, (2, 3): 35, (2, 4): 44, (2, 5): 36, (2, 6): 38, (2, 7): 26,
            (3, 1): 45, (3, 2): 51, (3, 3): 33, (3, 4): 52, (3, 5): 25, (3, 6): 37, (3, 7): 36,
            (4, 1): 34, (4, 2): 35, (4, 3): 30, (4, 4): 34, (4, 5): 27, (4, 6): 44, (4, 7): 37}
 

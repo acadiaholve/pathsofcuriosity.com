@@ -59,13 +59,13 @@ Focus: Who controls the internet, and who gets left out of that decision
 Opening Question: Who gets a say in how the technology that shapes your life is built?
 Discussion Prompt: Whose voices are missing from decisions about technology? How could communities be included earlier in the process?
 
-## Episode 5: [Clarence Okoh](https://pathsofcuriosity.com/guests/clarence-okoh.html) · 38 min
+## Episode 5: [Clarence Okoh](https://pathsofcuriosity.com/guests/clarence-okoh.html) · 36 min
 _ Civil Rights Attorney & AI Policy Advocate (at recording) · Now: National Director of Civil Rights and Technology, TechTonic Justice
 Focus: How lawyers challenge decisions made by machines, from loans to hiring to policing
 Opening Question: If an algorithm makes a biased decision and no person chose it, who is responsible?
 Discussion Prompt: How should someone challenge a decision made by a model? What would you want a company or government to be required to explain?
 
-## Episode 6: [Jennifer Leonard](https://pathsofcuriosity.com/guests/jennifer-leonard.html) · 41 min
+## Episode 6: [Jennifer Leonard](https://pathsofcuriosity.com/guests/jennifer-leonard.html) · 38 min
 _ Founder | Creative Lawyers
 Focus: How AI is changing what lawyers do, and what law students need to learn
 Opening Question: If AI can research, draft, and argue, what should a law student actually learn to do?
