@@ -106,8 +106,8 @@
   "about": "Clarence Okoh walks through what AI may do with a job application before any person sees it, from sorting resumes to scoring video interviews, and why unfair choices can be hard to spot.",
   "question": "A company uses AI to sort job applications. What should it have to tell you, and how could you check that it was fair?",
   "heads_up": "",
-  "start": 1149,
-  "stop": 1349
+  "start": 1085,
+  "stop": 1277
  },
  {
   "q": 2,
@@ -116,8 +116,8 @@
   "about": "As a new lawyer, Jennifer Leonard sorted boxes of paper by hand for weeks. AI can now do it in minutes. So how will beginners learn, and will we need fewer lawyers?",
   "question": "Beginners often learn by doing the boring work. If AI does that work, how should new people learn the job?",
   "heads_up": "",
-  "start": 498,
-  "stop": 842
+  "start": 439,
+  "stop": 773
  },
  {
   "q": 3,

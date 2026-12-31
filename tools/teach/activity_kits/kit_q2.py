@@ -23,7 +23,7 @@ KIT = dict(q=2, title="AI in the Courtroom", series="Power, Law & Civic Life", t
  goals=["Measure what a sorting tool finds and what it misses", "Argue one side of a question using evidence", "Write a fair rule for using AI in a decision that matters"],
  case_name="The case", card_name="Message cards", before="Play the video clip once, and check the link works at your school.",
  standards="CCSS ELA SL.9-10.1, SL.11-12.1, SL.9-10.3 and SL.11-12.3 · C3 D2.Civ.12.9-12 and D2.Civ.13.9-12 · ASCA M 6, B-LS 1 and B-LS 7",
- steps=[(5, "Watch", "Play Jennifer Leonard’s story about sorting boxes of paper as a new lawyer. Start at 8:18 and stop at 12:44."),
+ steps=[(5, "Watch", "Play Jennifer Leonard’s story about sorting boxes of paper as a new lawyer. Start at 7:19 and stop at 11:39."),
   (3, "Read the case", "Hand out the case and read it together. Check that everyone can say what the judge has to decide."),
   (8, "Sort", "Give each group the 12 message cards. They make two piles, “hand over” and “leave out,” and mark their choices on the student sheet."),
   (5, "Check the AI", f"Write the AI’s picks on the board: cards {AND(ai)}. Then read out the answers from page 3. Groups count what they found and what the AI found."),
@@ -33,7 +33,7 @@ KIT = dict(q=2, title="AI in the Courtroom", series="Power, Law & Civic Life", t
   (7, "Talk and write", "Use two questions from page 4. Students finish the last part of their sheet.")],
  short="Skip the video and the sort. Read the case, share the AI’s results and the answers, then go straight to the hearing.",
  homework="assign Maura Grossman’s episode (35 minutes). She began using AI to find evidence when her law firm had cases with millions of emails.",
- video=("o-HEVtfv6b8", 498),
+ video=("UF2MQv00REQ", 439),
  answers=table(["Card", "Answer", "The AI", "Why"], [[i, W[c[4]], W[c[5]] + ("" if c[4] == c[5] else " <strong>(wrong)</strong>"), c[6]] for i, c in enumerate(CARDS, 1)], "key") +
   f'''<h3>What the count shows</h3><p>Six messages belong in the “hand over” pile. The AI found four, missed two (cards {AND(missed)}) and picked one by mistake (card {false[0]}).</p>
   <ul><li><strong>Finding</strong> and <strong>picking correctly</strong> are two different scores. A tool that hands over everything misses nothing, but it helps nobody.</li>
