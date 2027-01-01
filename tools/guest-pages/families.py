@@ -4,18 +4,12 @@ from teach_this import MINUTES
 from listening_notes import BEFORE
 e = html.escape
 
-# First episodes to try, by what the student is into
-FIRST = [((1, 6), "Likes gadgets, sports or health", "What your earbuds could one day tell your doctor."),
-         ((3, 6), "Is thinking about college", "The AI says skip your dream school. Should you listen?"),
-         ((4, 2), "Loves space or science", "Where the iron in your blood came from.")]
-
 QUESTIONS = ["What part of that job sounded fun, and what part sounded hard?",
              "What did AI do in that job, and what still needed a person?",
              "How did the guest get there? What would you have done at that turn?"]
 
-def body(series, gs, guest_href):
+def body(series, gs, guest_href, first):
     by = {(g["q"], g["ep"]): g for g in gs}
-    first = "".join(f'<div><h3>{e(who)}</h3><p>{e(about)} <a href="{guest_href(by[k])}">{e(by[k]["name"])}</a>, {MINUTES[k]} minutes.</p></div>' for k, who, about in FIRST)
     ask = "".join(f"<li>{e(q)}</li>" for q in QUESTIONS)
     notes = "".join(f'<dt><a href="{guest_href(by[k])}">{e(by[k]["name"])}</a></dt><dd>{e(t)}</dd>' for k, t in BEFORE.items())
     lengths = [m for (q, ep), m in MINUTES.items() if ep <= 6]
@@ -28,8 +22,8 @@ def body(series, gs, guest_href):
 </div></div>
 <section aria-labelledby="first"><div class="wrap">
   <h2 id="first">Pick a first episode</h2>
-  <p>Try one that fits your student.</p>
-  <div class="ways">{first}</div>
+  <p>Try one that fits your student. The guests change each time you visit.</p>
+  <div class="ways" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))">{first}</div>
   <div class="btns"><a class="btn gold" href="episodes.html">See all episodes</a><a class="btn" href="start-here.html#quiz">Take a five-minute quiz first</a></div>
 </div></section>
 <section class="band alt" aria-labelledby="talk"><div class="wrap">

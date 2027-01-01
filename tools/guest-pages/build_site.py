@@ -781,7 +781,7 @@ def update_sitemap(pages, before):
 
 def families_page(gs):
     return "".join([head(f"Talking with your teen about AI and careers{SUFFIX}", "For parents and families: a first episode to try, three questions to ask, and what to know about cost, ads, privacy and heavier topics.", "", "Families page"),
-        header("", "families"), families.body(SERIES, gs, guest_href), footer("")])
+        header("", "families"), families.body(SERIES, gs, guest_href, guest_pick.by_interest(SERIES, gs, lambda g: teach_this.length(g["episode"]), guest_href, series_href, lambda g: (g["q"], g["ep"]) in BEFORE)), footer("")])
 
 def counselors_page(eps, gs):
     return "".join([head(f"AI and career counseling: free guide for school counselors{SUFFIX}", "For school counselors: a 15-minute one-on-one, a 25-minute group lesson, the ASCA standards they support and a note for families.", "", "Counselors page"),
