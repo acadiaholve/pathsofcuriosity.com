@@ -11,7 +11,7 @@ from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
 import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
-import explore, games, visitor_pages
+import explore, games, visitor_pages, guest_pick
 from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
@@ -672,9 +672,12 @@ def doc_page(name):
 </div></section>
 </main>''', footer("")])
 
-def start_page():
+def pick_line(gs):
+    return guest_pick.line(gs, lambda g: teach_this.length(g["episode"]), guest_href)
+
+def start_page(gs):
     return "".join([head(f"AI and your future career: where students can start{SUFFIX}", "Four steps for students: take a career quiz, hear from someone who does the job, see how they got there, and check the facts on a career.", "", "Start here"),
-        header("", "start"), start_here.body(SERIES, q_icon), footer("")])
+        header("", "start"), start_here.body(SERIES, q_icon, pick_line(gs)), footer("")])
 
 def teach_page(gs):
     return "".join([head(f"Teach AI and careers: free classroom guides{SUFFIX}", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
@@ -848,7 +851,7 @@ def home_season_block(eps, gs, nxt):
   <div class="section-inner">
     <div class="section-label" style="color:var(--cobalt);">Listen now</div>
     <h2>Year 1: the <em>{YEAR} season</em></h2>
-    <p class="explore-desc">Four series and {len(gs)} guests. Not sure where to start? Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
+    <p class="explore-desc">Four series and {len(gs)} guests. Not sure where to start? {pick_line(gs)}</p>
     <div class="series-grid">{cards}
     </div>
     {home_card(last, by.get((last["q"], last["ep"])), "latest", f"{tag} \u00b7 Q{last['q']} {YEAR}")}
@@ -905,7 +908,7 @@ if __name__ == "__main__":
     (OUT / "topic-finder.html").write_text(topic_finder_page(questions), encoding="utf-8")
     for q in questions:
         (OUT / topic_finder.href(q)).write_text(question_page(q, questions, gs), encoding="utf-8")
-    (OUT / "start-here.html").write_text(start_page(), encoding="utf-8")
+    (OUT / "start-here.html").write_text(start_page(gs), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:
         (OUT / f"{name}.html").write_text(doc_page(name), encoding="utf-8")
