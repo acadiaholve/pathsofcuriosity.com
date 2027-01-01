@@ -57,7 +57,7 @@ def release():
 <p>The 2026 season ran in four series: Mind, Body &amp; Living Systems; Power, Law &amp; Civic Life; Data, Behavior &amp; Human Systems; and Science &amp; Discovery. Each series comes with free classroom resources: a Career Landscape Map, a five-minute \u201cWhat\u2019s Your Spark?\u201d quiz, a Teach This educator guide, and a Path Finder card for every guest that traces their path from college to today. Teachers, counselors and librarians can use and share them at no cost.</p>
 {q[q.find("</blockquote>") + 13:]}
 <p>The second year opens January 5, 2027 with a new series, Life, Decoded. The first guest is Maxwell Libbrecht, PhD, Associate Professor of Computing Science at Simon Fraser University, who uses AI to help make sense of the human genome. Later guests in the series include Kate Adamala of the University of Minnesota, who co-led the team that announced the first synthetic cell with a complete life cycle in 2026, and \u00c9lodie Mandel-Briefer of the University of Copenhagen, who uses AI to study emotions in animal calls. New episodes come out on the first and third Tuesday of each month on YouTube, Spotify and Apple Podcasts.</p>
-<div class="box"><strong>By the numbers:</strong> 24 guest interviews in 2026 \u00b7 4 series, each with a free career map, quiz and teacher\u2019s guide \u00b7 2,780 downloads and views from 39 countries and territories, as of December 22, 2026.</div>
+<div class="box"><strong>By the numbers:</strong> 24 guest interviews in 2026 \u00b7 4 series, each with a free career map, quiz and teacher\u2019s guide \u00b7 2,780 downloads and views, with audio downloads in 39 countries and territories, as of December 22, 2026.</div>
 <h2>About Paths of Curiosity in an AI World</h2>
 <p>Paths of Curiosity in an AI World is a free podcast for students about how AI is changing real careers. Sisters Acadia and Alora Holve, homeschooled students from the Lake Tahoe area, make the show and a free career map, quiz and teacher\u2019s guide for every series. Holve is said HOHL-vee.</p>
 <div class="box"><strong>Press contact:</strong> To set up a phone or video interview with Acadia and Alora, email pathsofcuriosity@gmail.com. Fact sheet, guest list and logo: pathsofcuriosity.com/press</div>
@@ -65,7 +65,7 @@ def release():
     return page("Press release: Paths of Curiosity in an AI World", body)
 
 # Example jobs named in the counselor guide; each must be marked "none" in careers.py
-EXAMPLES = ["registered nurse", "respiratory therapist", "electrician", "machinist", "chef"]
+EXAMPLES = ["registered nurse", "medical scribe", "electrician", "machinist", "musician"]
 
 def counselor():
     no_degree = [c for c in careers.CAREERS if c["school"] == "none"]

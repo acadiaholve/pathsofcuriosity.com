@@ -18,22 +18,12 @@ N = None
 GAMES = {
 # ---------- Health ----------
 "registered-nurse": ("watch", "Check on a patient. When do you call for help?", {}),
-"respiratory-therapist": ("pulse", "Your patient can\u2019t breathe alone. Squeeze the bag once every 6 seconds, with no clock.", dict(ms=6000, n=4, label="Squeeze", quiet=0,
-    end="That\u2019s the pace the American Heart Association teaches for adults. Under stress, most people want to go faster.")),
-"medical-receptionist": ("slots", "Four callers, four times. Fit everyone in.", dict(slots=["9:00", "11:00", "2:00", "4:00"], rows=[
-    ["Ana", "In school until 3:15", [3]], ["Mr. Bell", "Ride home leaves at noon", [0, 1]], ["Kai", "Only free after lunch", [2, 3]], ["Rosa", "Must come first, before eating", [0]]],
-    end="Everyone fits! Now the phone rings again.")),
 "medical-scribe": ("spot", "AI wrote this note. Tap the mistakes.", dict(before="The patient said: \u201cMy left knee has hurt since Monday. I took ibuprofen twice. I\u2019m allergic to penicillin.\u201d", lines=[
     ["Pain in the right knee.", 1, "It was the left knee."], ["Started Monday.", 0], ["Took ibuprofen two times.", 0], ["No known allergies.", 1, "Penicillin! Missing that could hurt someone."], ["Patient fell while running.", 1, "Nobody said that. AI made it up."]],
     good="That matches.", end="Clean note. Someone has to catch these.")),
 "pediatrician": ("growth", "The dots are checkups. Which child needs a closer look?", {}),
 "emergency-physician": ("order", "Four people walk in. Tap them in the order you\u2019d see them.", dict(items=["Can\u2019t catch her breath, lips turning blue", "Crushing chest pain and sweating", "Broken wrist", "Sore throat for three days"],
     end="Breathing first. The sore throat waits, even if it got here first.")),
-"nurse-practitioner": ("ask", "\u201cI\u2019m always tired.\u201d You have time for three questions.", dict(most=3, word="question", tests=[["Sleep?", "\u201cBed at 11. I\u2019m on my phone until 2.\u201d"], ["Food?", "\u201cThree meals. I love breakfast.\u201d"], ["Mood?", "\u201cGood! Just sleepy.\u201d"], ["New medicine?", "\u201cNope.\u201d"], ["Exercise?", "\u201cSoccer twice a week.\u201d"]],
-    then="What do you talk about first?", guesses=[["Putting the phone away at night", 1, "Yes. A cheap fix to try first, and a visit in two weeks to see if it worked."], ["Eating more", 0, "Nothing points to food."], ["Quitting soccer", 0, "Nothing says soccer is the problem."]])),
-"physician-assistant": ("xray", "Tap the broken bone.", {}),
-"veterinarian": ("ask", "Biscuit won\u2019t walk, and dogs can\u2019t say why. You can check three spots.", dict(most=3, word="check", tests=[["Ears", "Clean. He wags."], ["Teeth", "Fine. He licks you."], ["Belly", "Soft. No fuss."], ["Front paws", "Fine. He offers you one."], ["Back paws", "He pulls one away fast. Something small and sharp is in there."]],
-    then="What do you do?", guesses=[["Take out a thorn", 1, "Out it comes. Biscuit walks, then steals a treat."], ["Clean his teeth", 0, "His teeth weren\u2019t the problem."], ["Change his food", 0, "His belly seemed fine. Look for where it hurts."]])),
 "health-informatics-specialist": ("keep", "Nurses get so many pop-ups that they click past them all. Keep only three.", dict(cap=3, unit="pop-ups", items=[["Patient is allergic to this drug", 1, 1, "Turning off the allergy warning could hurt someone."], ["Your password expires in 30 days", 1, 0, "The password one can wait."], ["This dose is ten times the usual", 1, 1, "Nobody saw the giant dose."], ["Try our new color theme!", 1, 0, "Nobody needs a color theme mid-shift."], ["Two patients have the same name", 1, 1, "Two Maria Garcias got mixed up."], ["Rate this software", 1, 0, "The survey can go."]],
     end="Three that matter. Now people will read them.")),
 "hospital-manager": ("alloc", "Nine nurses, three units. Cover every patient.", {}),
@@ -41,7 +31,6 @@ GAMES = {
     end="Hackers tried in May. You were back by lunch.")),
 "epidemiologist": ("ask", "Ten people ate at a picnic. Five got sick. Check three foods.", dict(most=3, tests=[["Potato salad", "6 ate it. 5 got sick."], ["Burgers", "8 ate them. 4 got sick."], ["Lemonade", "10 drank it. 5 got sick."], ["Watermelon", "4 ate it. 2 got sick."], ["Chips", "6 ate them. 3 got sick."]],
     then="Which food do you test in the lab?", guesses=[["Burgers", 0, "Half who ate them were fine, and someone who skipped them got sick."], ["Potato salad", 1, "Everyone who got sick ate it, and only one person who ate it was fine."], ["Lemonade", 0, "Everyone drank it, so it can\u2019t tell the sick from the well."]])),
-"biostatistician": ("luck", "This pill does nothing. Can luck make it look good?", {}),
 "biomedical-engineer": ("beats", "Set the line so the watch counts all 8 heartbeats, and nothing else.", {}),
 "clinical-psychologist": ("sort", "A client says, \u201cI bombed my audition.\u201d Would this keep them talking?", dict(bins=["Keeps them talking", "Shuts it down"], items=[["\u201cWhat was that like?\u201d", 0, "An open question lets them choose where to go."], ["\u201cAt least you tried!\u201d", 1, "Kind, but it skips over how they feel."], ["\u201cYou sound really let down.\u201d", 0, "They know you heard the feeling."], ["\u201cYou should practice more.\u201d", 1, "Advice too soon can feel like blame."], ["\u201cThat happened to me once\u2026\u201d", 1, "Now it\u2019s about you."], ["Say nothing for a moment", 0, "Quiet gives people room."]], end="Listening is a skill you can practice.")),
 # ---------- Law and public life ----------
@@ -61,7 +50,7 @@ GAMES = {
     good="That could be true.", end="Clean! Most data starts out messy.")),
 "high-school-teacher": ("mind", "A student wrote this. What will the same student write next?", {}),
 "school-counselor": ("slots", "Build Jo\u2019s day. Every class has to fit.", dict(slots=["1st", "2nd", "3rd", "4th"], rows=[
-    ["Biology", "Taught 1st or 3rd", [0, 2]], ["Math", "Not first thing, please", [1, 2, 3]], ["Band", "Only 3rd", [2]], ["English", "Taught 2nd or 3rd", [1, 2]]], end="It works! Now do 400 more students.")),
+    ["Biology", "Taught 1st or 3rd", [0, 2]], ["Math", "Not first thing, please", [1, 2, 3]], ["Band", "Only 3rd", [2]], ["English", "Taught 2nd or 3rd", [1, 2]]], end="It works! Jo’s day fits, and you made it happen.")),
 "college-professor": ("spot", "\u201cStudy proves music makes you smarter!\u201d Tap the weak spots.", dict(lines=[["We tested six people.", 1, "Six is tiny. Luck could explain it."], ["They were all our friends.", 1, "Friends want to help you be right."], ["Everyone took the same quiz.", 0, "Good. That part is fair."], ["Nobody took it without music.", 1, "Then there\u2019s nothing to compare."], ["We shared all our data.", 0, "Good. Now others can check it."]], good="", end="Send it back with kind notes. Professors do this for each other.")),
 "economist": ("split", "You have $10 to share with a stranger. If they say no, nobody gets anything.", {}),
 "ethnographer": ("notice", "Watch this caf\u00e9 as long as you like. Then see what you noticed.", {}),
@@ -84,7 +73,6 @@ GAMES = {
 "farm-equipment-mechanic": ("ask", "The tractor clicks but won\u2019t start, and rain is coming. Make three checks.", dict(most=3, word="check", tests=[["Fuel", "Half a tank."], ["Battery", "Strong. The lights are bright."], ["Battery cable", "Loose, and covered in crust."], ["Tires", "Fine."], ["Error screen", "\u201cLow voltage at starter.\u201d"]],
     then="What do you fix?", guesses=[["Put in a new battery", 0, "It costs plenty, and the old one is strong."], ["Clean and tighten the cable", 1, "Vroom. Five minutes, no new parts."], ["Add fuel", 0, "There\u2019s half a tank."]])),
 "farmer": ("farm", "Plant 10 fields. You don\u2019t get to pick the weather.", {}),
-"chef": ("timers", "Dinner for four. Start each dish so everything is hot at the same time.", {}),
 # ---------- Arts and media ----------
 "cartoonist": ("face", "Move two lines. How is this character feeling?", {}),
 "musician": ("pulse", "Tap with the light for four beats. Then it stops, and you keep going.", dict(ms=600, n=12, label="Tap", quiet=4, end="Drummers practice this for years.")),

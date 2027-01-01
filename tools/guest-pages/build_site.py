@@ -8,10 +8,10 @@ import datetime, html, json, pathlib, re, sys, urllib.parse
 import qrcode, qrcode.image.svg
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
-from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests, next_guests
+from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests, next_guests, released_next_guests
 from quarter_icons import icon as q_icon
 import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
-import explore, games, visitor_pages
+import explore, games, visitor_pages, guest_pick
 from listening_notes import BEFORE
 from press_quotes import QUOTES
 from bookshelf import bookshelf_page, pub_link
@@ -292,11 +292,19 @@ def soon_btn(name, ep, cls):
     rel = None if ep.get("expected") else ep.get("release")
     when = f"{datetime.date.fromisoformat(rel):%b} {int(rel[8:])}" if rel else "Coming soon"
     data = f' data-release="{rel}"' if rel else ""
-    return f'<span class="{cls} soon"{data}>{name} \u00b7&nbsp;<span class="when">{when}</span></span>'
+    return f'<span class="{cls} soon"{data}><span>{name} \u00b7&nbsp;</span><span class="when">{when}</span></span>'
+
+def soon_line(ep):
+    # Nothing is out yet: one plain line, because gray pills look like buttons that don't work.
+    # js/site.js changes the words to "Coming soon" if the day passes before the links are in.
+    if ep.get("expected"): return ""  # the card already says "Expected March 2, 2027"
+    rel = ep.get("release")
+    if not rel: return '<p class="soon-line">Coming soon</p>'
+    return f'<p class="soon-line soon" data-release="{rel}"><span class="when">On Spotify, Apple<span class="sr-only"> Podcasts</span> and YouTube</span></p>'
 
 def listen_btns(ep, cls="btn", short=False):
     # short: "Apple" on the small cards, so all three buttons fit on one line
-    if ep.get("expected") and not ep["listen"]: return f'<span class="{cls} soon">Coming soon</span>'  # no firm date yet: one label, not three
+    if not ep["listen"]: return soon_line(ep)
     text = lambda n: n.replace(" Podcasts", '<span class="sr-only"> Podcasts</span>') if short else n
     return "".join(
         f'<a class="{cls}" href="{e(ep["listen"][n])}" data-ep="{e(ep["data_ep"])}" data-platform="{k}">{text(n)}</a>' if n in ep["listen"]
@@ -304,6 +312,7 @@ def listen_btns(ep, cls="btn", short=False):
 
 def home_btns(ep):
     # Same buttons in the home page's style
+    if not ep["listen"]: return soon_line(ep)
     look = {"spotify": "\u266b Spotify", "apple": "\u266b Apple", "youtube": "\u25b6 YouTube"}
     return "".join(
         f'<a href="{e(ep["listen"][n])}" class="btn-listen btn-{k} ep-play-btn" data-ep="{e(ep["data_ep"])}" data-platform="{k}" target="_blank">{look[k]}</a>' if n in ep["listen"]
@@ -470,14 +479,22 @@ def ep_card(ep, g, up, show_series=False):
         name += f'<a class="fn" href="{note}" aria-label="Family member, see note">*</a>'
 
     label = f"Q{ep['q']} \u00b7 Episode {ep['ep']}" if show_series else f"Episode {ep['ep']}"
-    if ep.get("release") and not ep["listen"]:
+    if ep.get("expected") and not ep.get("release"): label = f"Q{ep['q']} \u00b7 Date coming soon" if show_series else "Date coming soon"
+    elif ep.get("release") and not ep["listen"]:
         # A date that could still move goes without the episode number, which could move with it
         if ep.get("expected"): label = f"Q{ep['q']} \u00b7 Expected {out_date(ep)}" if show_series else f"Expected {out_date(ep)}"
         else: label += f" \u00b7 Out {out_date(ep)}"
     more = f'<a class="more" href="{guest_href(g, up)}">Guest page{" and Path Finder" if g["has_pf"] else ""}</a>' if g else ""
     for r in transcripts.recaps([ep], SERIES) if not g and ep.get("key") is None else []:
         more = f'<a class="more" href="{transcripts.href(r, up)}">Read the transcript<span class="sr-only"> of the {e(SERIES[r["q"]]["title"])} recap</span></a>'
-    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}{mins(ep)}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep, short=True)}</div></li>'''
+    btns = listen_btns(ep, short=True)
+    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}{mins(ep)}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}{f'<div class="btns">{btns}</div>' if btns else ''}</li>'''
+
+def open_card(when):
+    return f'''<li class="card open"><p class="num">Expected {e(when)}</p><h3>Coming soon</h3><p>We\u2019ll share this guest\u2019s name soon.</p></li>'''
+
+def recap_card():
+    return f'''<li class="card open"><p class="num">End of the series</p><h3>{e(NEXT["title"])} Recap</h3><p>{e(NEXT["recap"])}</p></li>'''
 
 def series_page(q, eps, gs):
     up = "../"; s = SERIES[q]
@@ -506,7 +523,7 @@ def series_page(q, eps, gs):
 </div></div>
 <section aria-labelledby="eps"><div class="wrap">
   <h2 id="eps">Episodes</h2>
-  <ul class="grid">{cards}</ul>
+  <ul class="grid eps">{cards}</ul>
 </div></section>
 <section class="band alt" aria-labelledby="res"><div class="wrap">
   <h2 id="res">Free resources for Q{q}</h2>
@@ -523,7 +540,7 @@ def episodes_page(eps, gs, nxt, ngs):
     for q, s in SERIES.items():
         cards = "".join(ep_card(ep, by.get((q, ep["ep"])), up, True) for ep in eps if ep["q"] == q)
         n = cards.count('<li class="card"')
-        blocks += f'''<div class="series-block" data-q="q{q}" data-fold="{n} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span><a href="{series_href(q)}">Q{q} \u00b7 {e(s['title'])}</a></h3><p class="meta" style="color:var(--gray)">{e(s['sub'])}</p><ul class="grid">{cards}</ul></div>'''
+        blocks += f'''<div class="series-block" data-q="q{q}" data-fold="{n} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span><a href="{series_href(q)}">Q{q} \u00b7 {e(s['title'])}</a></h3><p class="meta" style="color:var(--gray)">{e(s['sub'])}</p><ul class="grid eps">{cards}</ul></div>'''
     filt = '<button class="btn" type="button" data-filter="all" aria-pressed="true">All topics</button>' + "".join(
         f'<button class="btn" type="button" data-filter="q{q}" aria-pressed="false">{e(s["title"])}</button>' for q, s in SERIES.items())
     filt += f'<button class="btn" type="button" data-filter="{NEXT["key"]}" aria-pressed="false">{e(NEXT["title"])}</button>'
@@ -541,7 +558,7 @@ def episodes_page(eps, gs, nxt, ngs):
 <section aria-labelledby="y2"><div class="wrap">
   <h2 id="y2">Year 2 \u00b7 {NEXT_YEAR} season</h2>
   <p>New episodes come out on the first and third Tuesday of each month.</p>
-  <div class="series-block" data-q="{NEXT['key']}" data-fold="{y2.count('<li class="card"')} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(NEXT['icon'], 22)}</span><a href="{next_href()}">Q{NEXT['q']} \u00b7 {e(NEXT['title'])}</a></h3><ul class="grid">{y2}</ul></div>
+  <div class="series-block" data-q="{NEXT['key']}" data-fold="{y2.count('<li class="card"')} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(NEXT['icon'], 22)}</span><a href="{next_href()}">Q{NEXT['q']} \u00b7 {e(NEXT['title'])}</a></h3><ul class="grid eps">{y2}</ul></div>
 </div></section>
 <section aria-labelledby="y1"><div class="wrap">
   <h2 id="y1"><a href="year-1.html" style="color:inherit">Year 1 \u00b7 {YEAR} season</a></h2>
@@ -568,7 +585,7 @@ def topic_page(q, eps, gs):
   <p class="eyebrow">{yr} \u00b7 Q{qq}</p>
   <h2 id="run-{yr}-q{qq}">{e(ss['sub'])}</h2>
   <p>{e(ss['desc'])} <a href="../{series_href(qq)}">Series page with Path Finders</a></p>
-  <ul class="grid">{cards}</ul>
+  <ul class="grid eps">{cards}</ul>
   <h3 style="margin-top:28px">Free resources</h3>
   <ul class="btns" style="list-style:none">{res}</ul>
 </div></section>'''
@@ -594,7 +611,14 @@ def next_href(up=""): return f"{up}series/{NEXT_YEAR}-q{NEXT['q']}.html"
 def next_series_page(nxt, ngs):
     up = "../"
     nby = {(g["q"], g["ep"]): g for g in ngs}
-    cards = "".join(ep_card(ep, nby.get((ep["q"], ep["ep"])), up) for ep in nxt)
+    # The whole lineup: guests in the order of site_data.py, a card for each open spot, then the recap.
+    opens = "".join(open_card(w) for w in NEXT["open"])
+    cards = ""
+    for ep in nxt:
+        # Open spots go before the first episode dated "open_before" or later
+        if opens and ep.get("release", "") >= NEXT["open_before"]: cards += opens; opens = ""
+        cards += ep_card(ep, nby.get((ep["q"], ep["ep"])), up)
+    cards += opens + (recap_card() if NEXT["recap"] else "")
     return "".join([head(f"{NEXT['title']} \u00b7 Paths of Curiosity in an AI World", f"{NEXT['title']}, Q{NEXT['q']} {NEXT_YEAR} of Paths of Curiosity in an AI World. Starts {NEXT['starts']}.", up, f"Series {NEXT_YEAR} Q{NEXT['q']}"),
         header(up, "series"), f'''<main id="main">
 <div class="hero"><div class="wrap">
@@ -607,8 +631,8 @@ def next_series_page(nxt, ngs):
 </div></div>
 <section aria-labelledby="eps"><div class="wrap">
   <h2 id="eps">Episodes</h2>
-  <p>More guests are on the way. Expected dates may change.</p>
-  <ul class="grid">{cards}</ul>
+  <p>Expected dates may change.</p>
+  <ul class="grid eps">{cards}</ul>
 </div></section>
 </main>''', footer(up)])
 
@@ -682,9 +706,12 @@ def doc_page(name):
 </div></section>
 </main>''', footer("")])
 
-def start_page():
+def pick_line(gs):
+    return guest_pick.line(gs, lambda g: teach_this.length(g["episode"]), guest_href)
+
+def start_page(gs):
     return "".join([head(f"AI and your future career: where students can start{SUFFIX}", "Four steps for students: take a career quiz, hear from someone who does the job, see how they got there, and check the facts on a career.", "", "Start here"),
-        header("", "start"), start_here.body(SERIES, q_icon), footer("")])
+        header("", "start"), start_here.body(SERIES, q_icon, pick_line(gs)), footer("")])
 
 def teach_page(gs):
     return "".join([head(f"Teach AI and careers: free classroom guides{SUFFIX}", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
@@ -703,6 +730,8 @@ def career_pages(gs):
     by = {g["slug"]: g for g in gs}
     out = {"careers.html": career_page(f"Career library: {len(careers.CAREERS)} jobs and how AI is changing work{SUFFIX}", f"{len(careers.CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, the ways in and what AI is changing.",
                                        "", "Career library", careers.library_body(by))}
+    for old in careers.LEFT_OUT:
+        out[f"careers/{old}.html"] = f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="UTF-8"/><title>Career library</title><meta name="robots" content="noindex"/>\n<link rel="canonical" href="{SITE}/careers.html"/>\n<meta http-equiv="refresh" content="0; url=../careers.html"/></head>\n<body><p>This page has moved. <a href="../careers.html">Open the career library</a>.</p></body></html>\n'
     for c in careers.CAREERS:
         out[careers.href(c)] = career_page(f"{c['name']} career: pay, schooling and daily work{SUFFIX}", f"{c['what']} Pay, ways in and what our guests said.",
                                            "../", f"Career {c['name']}", careers.career_body(c, by, qr_svg(f"{SITE}/{careers.href(c)}?src=qr")),
@@ -710,7 +739,7 @@ def career_pages(gs):
     return out
 
 def games_page(gs):
-    top, end = head(f"Career games for teens: try {len(careers.CAREERS)} jobs{SUFFIX}", "Free one-minute games for students: spot the broken bone, light the LED, judge a case or plan a hospital shift. No sign-up, nothing saved.", "", "Games"), footer("")
+    top, end = head(f"Career games for teens: try {len(careers.CAREERS)} jobs{SUFFIX}", "Free one-minute games for students: spot the phishing email, light the LED, judge a case or plan a hospital shift. No sign-up, nothing saved.", "", "Games"), footer("")
     for c in ("job-games", "games"): top = top.replace("</head>", f'<link rel="stylesheet" href="css/{c}.css?v={ver(f"css/{c}.css")}"/>\n</head>', 1)
     return "".join([top, header("", "start"), games.body(gs), end.replace("</body>", f'<script src="js/job-games.js?v={ver("js/job-games.js")}"></script>\n<script src="js/games.js?v={ver("js/games.js")}"></script>\n</body>', 1)])
 
@@ -745,7 +774,7 @@ def guest_desc(g, ep):
     n = teach_this.length(ep)
     parts = ["the guest\u2019s career path"] + (["the transcript"] if transcripts.has(g) else []) + (["a free lesson"] if g["slug"] in lessons.LESSONS else [])
     listed = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
-    return f"{search_text.on_topic(g)}: a {f'{n}-minute ' if n else ''}podcast interview for students, with {listed}."
+    return f"{search_text.on_topic(g)}: {'an' if n in (8, 11, 18) else 'a'} {f'{n}-minute ' if n else ''}podcast interview for students, with {listed}."
 
 def plain(text):
     """A page without its ?v= numbers, so a new stylesheet alone doesn\u2019t count as a change"""
@@ -764,7 +793,7 @@ def update_sitemap(pages, before):
 
 def families_page(gs):
     return "".join([head(f"Talking with your teen about AI and careers{SUFFIX}", "For parents and families: a first episode to try, three questions to ask, and what to know about cost, ads, privacy and heavier topics.", "", "Families page"),
-        header("", "families"), families.body(SERIES, gs, guest_href), footer("")])
+        header("", "families"), families.body(SERIES, gs, guest_href, guest_pick.by_interest(SERIES, gs, lambda g: teach_this.length(g["episode"]), guest_href, series_href, lambda g: (g["q"], g["ep"]) in BEFORE)), footer("")])
 
 def counselors_page(eps, gs):
     return "".join([head(f"AI and career counseling: free guide for school counselors{SUFFIX}", "For school counselors: a 15-minute one-on-one, a 25-minute group lesson, the ASCA standards they support and a note for families.", "", "Counselors page"),
@@ -859,7 +888,7 @@ def home_season_block(eps, gs, nxt, ngs):
   <div class="section-inner">
     <div class="section-label" style="color:var(--cobalt);">Listen now</div>
     <h2>Year 1: the <em>{YEAR} season</em></h2>
-    <p class="explore-desc">Four series and {len(gs)} guests. Not sure where to start? Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
+    <p class="explore-desc">Four series and {len(gs)} guests. Not sure where to start? {pick_line(gs)}</p>
     <div class="series-grid">{cards}
     </div>
     {home_card(last, by.get((last["q"], last["ep"])), "latest", f"{tag} \u00b7 Q{last['q']} {YEAR}")}
@@ -880,6 +909,7 @@ def update_home(eps, gs, nxt, ngs):
 
 if __name__ == "__main__":
     eps = episodes(); gs = guests(); nxt = next_episodes(); ngs = next_guests()
+    live = gs + released_next_guests()  # everyone whose episode is out: career library, career quiz and search
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
     explore.sync(OUT, ver)
@@ -912,19 +942,19 @@ if __name__ == "__main__":
     (OUT / "lessons.html").write_text(lessons_page(gs), encoding="utf-8")
     (OUT / "transcripts.html").write_text(transcripts_page(gs, eps), encoding="utf-8")
     questions = topic_finder.load(gs)
-    (OUT / topic_finder.INDEX).write_text(topic_finder.index(gs, questions), encoding="utf-8")
+    (OUT / topic_finder.INDEX).write_text(topic_finder.index(live, questions), encoding="utf-8")
     (OUT / "topic-finder.html").write_text(topic_finder_page(questions), encoding="utf-8")
     for q in questions:
         (OUT / topic_finder.href(q)).write_text(question_page(q, questions, gs), encoding="utf-8")
-    (OUT / "start-here.html").write_text(start_page(), encoding="utf-8")
+    (OUT / "start-here.html").write_text(start_page(gs), encoding="utf-8")
     (OUT / "feedback.html").write_text(feedback_page(), encoding="utf-8")
     for name in DOC_PAGES:
         (OUT / f"{name}.html").write_text(doc_page(name), encoding="utf-8")
-    pages = {**career_pages(gs), **major_pages()}
+    pages = {**career_pages(live), **major_pages()}
     for rel, page in pages.items():
         (OUT / rel).write_text(page, encoding="utf-8")
     (OUT / majors.WORDS).write_text(majors.words_json(), encoding="utf-8")
-    (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")
+    (OUT / "career-quiz.html").write_text(quiz_page(live), encoding="utf-8")
     for rel in visitor_pages.PAGES: (OUT / rel).write_text(visitor_page(rel), encoding="utf-8")
     (OUT / "games.html").write_text(games_page(gs), encoding="utf-8")
     update_home(eps, gs, nxt, ngs)

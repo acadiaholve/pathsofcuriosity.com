@@ -188,7 +188,7 @@ Explore the 3D brain at [BrainFacts](https://www.brainfacts.org/), a free site. 
 
 **Worth knowing:** Many neuroscience careers need graduate or medical school. A bachelor’s degree can also lead to lab, data or health jobs.
 
-On our site: [Physician assistant](https://pathsofcuriosity.com/careers/physician-assistant.html).
+
 
 ## Animal and veterinary science
 
@@ -232,7 +232,7 @@ Watch one animal for 20 minutes: a pet, a squirrel or a bird. Every 30 seconds, 
 | [Farmer, rancher or agricultural manager](https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm) | $89,900 | 3% decline | High school diploma |
 | [Biological technician](https://www.bls.gov/ooh/life-physical-and-social-science/biological-technicians.htm) | $57,510 | 7% growth | Bachelor’s |
 
-On our site: [Veterinarian](https://pathsofcuriosity.com/careers/veterinarian.html), [Farmer](https://pathsofcuriosity.com/careers/farmer.html).
+On our site: [Farmer](https://pathsofcuriosity.com/careers/farmer.html).
 
 ### Hear it from our guests
 
@@ -297,7 +297,7 @@ You learn to [run a farm or a food business](https://nces.ed.gov/ipeds/cipcode/c
 ### Where experts disagree, or nobody knows yet
 
 - **Who should control farm data?** Researchers are still [arguing about the benefits and downsides](https://doi.org/10.3389/fsufs.2024.1456991) of digital farming, and trust in tech companies is a big part of it.
-- **Will small farms gain or lose?** Nobody knows. New machines cost a lot, so size matters.
+- **Will AI help small farms?** Nobody knows. New machines cost a lot, so size matters.
 
 ### What still depends on people
 

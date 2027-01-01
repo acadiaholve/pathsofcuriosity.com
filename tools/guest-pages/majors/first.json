@@ -51,14 +51,12 @@
    [
     "Nurse practitioner",
     132300,
-    "Master’s and a license. 41% more jobs.",
-    "nurse-practitioner"
+    "Master’s and a license. 41% more jobs."
    ],
    [
     "Physician assistant",
     135880,
-    "Master’s and a license. 21% more jobs.",
-    "physician-assistant"
+    "Master’s and a license. 21% more jobs."
    ],
    [
     "Health services manager",
@@ -139,13 +137,13 @@
    ]
   ],
   "arg": [
-   "Will AI take the first jobs?",
+   "How is AI changing first jobs?",
    [
-    "It looks that way",
+    "Fewer of them",
     "In fields most open to AI, a US study found jobs for 22- to 25-year-olds 19% below where they might have been."
    ],
    [
-    "Not so fast",
+    "Hardly at all",
     "A study in Denmark found almost no effect on pay or hours."
    ],
    "Nobody knows yet, and anyone who says they do is guessing."

@@ -461,7 +461,7 @@ You study [law as part of society](https://nces.ed.gov/ipeds/cipcode/cipdetail.a
 ### How AI is used now
 
 - **Legal research.** Special AI tools for lawyers [made things up 17% to 33% of the time](https://doi.org/10.1111/jels.12413) in one careful test. Newer versions may do better.
-- **Drafting.** In a trial, law students using AI [worked faster on legal tasks](https://doi.org/10.24926/265535.4225). It made less difference to quality, except for students who started out weakest.
+- **Drafting.** In a trial, law students using AI [worked faster on legal tasks](https://doi.org/10.24926/265535.4225). It made less difference to quality, except for students with the most room to grow.
 
 ### Where experts disagree, or nobody knows yet
 

@@ -7,7 +7,7 @@ from lib import HERE, LESSONS, norm, turns, words_of
 
 # Clip edges set by hand after a check against the podcast's word-by-word times (Dec 25, 2026), where the caption
 # lines alone cut off a word: (guest, clip number, 0 start or 1 stop) -> second.
-EDGES = {("christopher-longhurst", 3, 0): 1128, ("gabriel-wardi", 1, 1): 688, ("veena-dubal", 1, 1): 1407,
+EDGES = {("gabriel-wardi", 1, 1): 688, ("veena-dubal", 1, 1): 1407,
          ("syon-bhanot", 1, 1): 1315, ("kentaro-toyama", 3, 1): 929, ("brian-oshea", 2, 1): 541}
 
 def srt_words(path):

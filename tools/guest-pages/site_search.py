@@ -7,10 +7,10 @@ plain = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s or "")).replace("**", "
 
 PAGES = [
     ("Career quiz", "Seven questions, then an episode and jobs to look up.", "career-quiz.html", "test match which job right for me unsure"),
-    ("Games", "Try a small part of 51 jobs.", "games.html", "play fun bored"),
+    ("Games", "Try a small part of 44 jobs.", "games.html", "play fun bored"),
     ("Teach the feed", "Can an app learn what you like in six taps?", "games.html#feed", "game algorithm social media tiktok recommend scroll"),
     ("Where did their path lead?", "Guess a guest\u2019s job from the turns they took.", "games.html#paths", "game path guess"),
-    ("Career library", "51 jobs: the work, the pay and the ways in.", "careers.html", "jobs salary list"),
+    ("Career library", "44 jobs: the work, the pay and the ways in.", "careers.html", "jobs salary list"),
     ("Jobs without a four-year degree", "Trades and other ways in.", "careers.html#no-degree", "no college trade apprenticeship certificate"),
     ("100 college majors", "How AI is changing each one.", "majors.html", "college degree list choose"),
     ("Compare two majors", "See them side by side.", "majors/compare.html", "difference between versus vs"),
@@ -29,7 +29,7 @@ PAGES = [
     ("How we make it", "Who does what, and where AI helps.", "how-we-make-it.html", "ai use used chatgpt claude behind the scenes about trust sources process"),
     ("Be a guest", "What we talk about, and how it works.", "be-a-guest.html", "guest speaker interview apply invite expert join"),
     ("Press", "Fact sheet, story ideas and photos.", "press.html", "media reporter news interview photo photos logo newspaper article"),
-    ("Contact us", "Send a message or a question for a guest.", "index.html#contact", "email contact message guest ask speaker"),
+    ("Contact us", "Send a message, or a question for an expert.", "index.html#contact", "email contact message guest ask speaker"),
     ("Privacy", "What we collect, and what we don\u2019t.", "privacy.html", "privacy cookies data"),
 ]
 

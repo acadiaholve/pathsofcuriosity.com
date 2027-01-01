@@ -85,12 +85,13 @@ GUESTS = {
     WE: "law:3 tech argue:3", DU: "law:3 money dig argue:2", GR: "law:3 tech dig:2 care", SR: "tech:2 arts:2 law:2 make care", OK: "law:3 argue:2 care:2", LE: "law:2 learn:3 plan:2",
     BH: "money:3 dig:2 plan", KL: "money:3 law argue:2 numbers", RO: "money:2 tech:2 arts dig make", SA: "tech:3 hands argue:2 make", TO: "learn:3 tech:2 care:2 dig", DI: "money:3 tech numbers:3",
     WH: "space:3 arts:2.5 make:3", SP: "space:3 learn dig:2 fix", ZE: "space:3 learn make care", OS: "space:3 tech numbers:3", KU: "space:3 tech hands fix:3", GH: "space:2 tech:2 hands dig plan make",
+    "maxwell-libbrecht": "health:2 tech:2 learn dig:2 numbers:2",
 }
 JOBS = {
-    "registered-nurse": "health:3 care:3", "respiratory-therapist": "health:3 care:2 fix", "medical-receptionist": "health:3 plan:2 care", "medical-scribe": "health:3 make dig",
-    "pediatrician": "health:3 care:2 dig learn:0.5", "emergency-physician": "health:3 care:2 plan", "nurse-practitioner": "health:3 care:3 dig:0.5", "physician-assistant": "health:3 care:2 fix",
-    "veterinarian": "health:3 care:2 hands fix:0.5", "health-informatics-specialist": "health:3 tech:2 numbers", "hospital-manager": "health:3 plan:3", "chief-information-officer": "tech:3 health plan:3",
-    "epidemiologist": "health:3 dig:3", "biostatistician": "health:3 numbers:3", "biomedical-engineer": "health:2 tech:2 fix:3", "clinical-psychologist": "health:3 care:2 dig learn:0.5",
+    "registered-nurse": "health:3 care:3", "medical-scribe": "health:3 make dig",
+    "pediatrician": "health:3 care:2 dig learn:0.5", "emergency-physician": "health:3 care:2 plan", 
+    "health-informatics-specialist": "health:3 tech:2 numbers", "hospital-manager": "health:3 plan:3", "chief-information-officer": "tech:3 health plan:3",
+    "epidemiologist": "health:3 dig:3", "biomedical-engineer": "health:2 tech:2 fix:3", "clinical-psychologist": "health:3 care:2 dig learn:0.5",
     "community-organizer": "law:3 argue:2 plan:2", "lawyer": "law:3 argue:3", "judge": "law:3 dig argue:2", "judicial-law-clerk": "law:3 dig:2 make", "policy-analyst": "law:3 money dig:2 argue",
     "ai-auditor": "law:2 tech:3 dig:2", "journalist": "arts:2 law:2 dig:2 make:2 argue",
     "rideshare-driver": "money hands:2 care plan", "bank-loan-officer": "money:3 care:2", "research-assistant": "learn:2 health money space dig:3 numbers", "high-school-teacher": "learn:3 care:2 make",
@@ -98,7 +99,7 @@ JOBS = {
     "management-consultant": "money:3 plan:3", "project-manager": "tech:3 plan:3", "software-developer": "tech:3 numbers:3", "information-security-analyst": "tech:3 law:2 dig numbers",
     "computer-scientist": "tech:3 numbers:2 dig:2", "electrical-engineer": "tech:3 space hands fix:3", "chemical-engineer": "tech:2 space:2 fix:2 dig", "physicist": "space:3 dig:3 numbers", "astronomer": "space:3 numbers:2 dig",
     "electrician": "hands:3 tech fix:3", "plumber": "hands:3 fix:3", "machinist": "hands:3 space:2 numbers fix:2", "farm-equipment-mechanic": "hands:3 tech:2 fix:3", "farmer": "hands:3 care plan fix",
-    "chef": "hands:3 arts:2 make:2 plan", "cartoonist": "arts:3 make:3", "musician": "arts:3 make:2 learn", "podcast-producer": "arts:3 tech plan make:2", "writer": "arts:3 dig:2 make:2",
+    "cartoonist": "arts:3 make:3", "musician": "arts:3 make:2 learn", "podcast-producer": "arts:3 tech plan make:2", "writer": "arts:3 dig:2 make:2",
 }
 
 def tags(s):
@@ -109,12 +110,12 @@ def tags(s):
         out[k] = float(n or 1)
     return out
 
-def data():
+def data(out):
     """What the page's script needs. Words shown to students are in the page itself."""
     missing = [c["slug"] for c in careers.CAREERS if c["slug"] not in JOBS]
     if missing: print("CAREER QUIZ: add these jobs to JOBS in career_quiz.py:", ", ".join(missing))
     return {"topics": TOPICS, "ways": WAYS, "answers": [[tags(t) for _, t in qs] for _, qs in QUESTIONS], "school": [s for _, s in SCHOOL_Q[1]], "majors": connect.quiz_majors(JOBS)[0],
-            "guests": {s: tags(t) for s, t in GUESTS.items()},
+            "guests": {s: tags(t) for s, t in GUESTS.items() if s in out},
             "jobs": {s: {"tags": tags(t), "school": careers.BY[s]["school"], "guests": careers.guests_of(careers.BY[s])} for s, t in JOBS.items()}}
 
 def _plain(s): return html.unescape(re.sub(r"<[^>]+>", "", s))
@@ -122,7 +123,7 @@ def _plain(s): return html.unescape(re.sub(r"<[^>]+>", "", s))
 def _guest(g):
     ep = g["episode"]; mins = teach_this.length(ep); name = e(g["name"]); url = f'guests/{g["slug"]}.html'
     star = ' <a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
-    before = BEFORE.get((g["q"], g["ep"]))
+    before = BEFORE.get((g["q"], g["ep"])) if g["year"] == 2026 else None
     note = f'<p class="cq-before"><strong>Before you listen:</strong> {e(before)}</p>' if before else ""
     return (f'<li class="cq-guest" data-guest="{g["slug"]}"{" data-family" if g["family"] else ""} hidden><h4><a href="{url}">{name}</a>{star}</h4><p class="cq-role">{e(g["role_short"])} \u00b7 {mins} minutes</p>'
             f'<p>{e(_plain(ep["focus"]))}</p><p class="cq-why" hidden></p>{note}<p class="cq-go"><a class="btn solid" href="{url}">Hear this episode<span class="sr-only">: {name}</span></a></p></li>')
@@ -141,7 +142,7 @@ def body(series, gs, qr):
         steps += f'<fieldset class="cq-step" {"" if i == 0 else "hidden"}><legend tabindex="-1"><span class="cq-num">Question {i + 1} of {total}</span> {e(q)}</legend><div class="cq-opts">{li}</div></fieldset>\n'
     quizzes = "".join(f'<li><a href="{next(h for t, h, n in s["res"] if "quiz" in t)}">{e(s["title"])}</a></li>' for s in series.values())
     fam = series[1]["family"]
-    blob = json.dumps(data(), ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    blob = json.dumps(data({g["slug"] for g in gs}), ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For students</p>

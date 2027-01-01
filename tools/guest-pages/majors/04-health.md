@@ -46,7 +46,7 @@ Read a chapter on the vital signs or the heart in [Anatomy and Physiology 2e](ht
 | [Physician assistant](https://www.bls.gov/ooh/healthcare/physician-assistants.htm) | $135,880 | 21% growth | Master’s and a license |
 | [Medical or health services manager](https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm) | $123,860 | 24% growth | Bachelor’s |
 
-On our site: [Registered nurse](https://pathsofcuriosity.com/careers/registered-nurse.html), [Nurse practitioner](https://pathsofcuriosity.com/careers/nurse-practitioner.html), [Physician assistant](https://pathsofcuriosity.com/careers/physician-assistant.html), [Hospital manager](https://pathsofcuriosity.com/careers/hospital-manager.html).
+On our site: [Registered nurse](https://pathsofcuriosity.com/careers/registered-nurse.html), [Hospital manager](https://pathsofcuriosity.com/careers/hospital-manager.html).
 
 ### Hear it from our guests
 
@@ -143,7 +143,7 @@ Pick a health claim you saw online this week. Look it up on [MedlinePlus](https:
 
 **Worth knowing:** Because this major is broad, look up the job you want first. Some health jobs need a specific license or a different degree.
 
-On our site: [Hospital manager](https://pathsofcuriosity.com/careers/hospital-manager.html), [Physician assistant](https://pathsofcuriosity.com/careers/physician-assistant.html).
+On our site: [Hospital manager](https://pathsofcuriosity.com/careers/hospital-manager.html).
 
 ## Public health
 
@@ -549,7 +549,7 @@ Read [How the Lungs Work](https://www.nhlbi.nih.gov/health/lungs) from the Natio
 | [Exercise physiologist](https://www.bls.gov/ooh/healthcare/exercise-physiologists.htm) | $59,460 | 13% growth | Bachelor’s |
 | [Diagnostic medical sonographer](https://www.bls.gov/ooh/healthcare/diagnostic-medical-sonographers.htm) | $96,590 | 14% growth | Associate degree |
 
-On our site: [Respiratory therapist](https://pathsofcuriosity.com/careers/respiratory-therapist.html), [Registered nurse](https://pathsofcuriosity.com/careers/registered-nurse.html).
+On our site: [Registered nurse](https://pathsofcuriosity.com/careers/registered-nurse.html).
 
 ### Hear it from our guests
 

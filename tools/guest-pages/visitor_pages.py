@@ -29,6 +29,7 @@ ART = {
  "signs": _svg('<g stroke="#0a1140" stroke-width="7" stroke-linecap="round"><path d="M48 80v70M125 66v84M202 80v70"/></g><rect x="14" y="36" width="68" height="50" rx="9" fill="#0f38a0"/><rect x="84" y="16" width="82" height="58" rx="9" fill="#fff"/><rect x="168" y="36" width="68" height="50" rx="9" fill="#139a83"/><g font-family="Georgia,serif" font-weight="700" text-anchor="middle"><text x="48" y="70" font-size="26" fill="#fff">AI</text><text x="125" y="53" font-size="24" fill="#0a1140">both</text></g><circle cx="202" cy="53" r="8" fill="#fff"/><path d="M186 78c0-20 32-20 32 0z" fill="#fff"/>'),
  "cards": _svg('<g transform="rotate(-9 62 100)"><rect x="24" y="40" width="70" height="100" rx="9" fill="#fff"/><path d="M40 62h38M40 76h28" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M34 52l50 76M84 52l-50 76" stroke="#d8453a" stroke-width="7" stroke-linecap="round"/></g><rect x="92" y="28" width="70" height="108" rx="9" fill="#0f38a0"/><path d="M108 52h38M108 66h26" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><circle cx="127" cy="102" r="15" fill="#f2c14e"/><g transform="rotate(9 200 100)"><rect x="164" y="40" width="70" height="100" rx="9" fill="#139a83"/><path d="M180 62h38M180 76h28" stroke="#d6f5ef" stroke-width="6" stroke-linecap="round"/><path d="M186 118l14-26 14 26z" fill="#fff"/></g>'),
  "talk": _svg('<path d="M20 12h104a13 13 0 0 1 13 13v58a13 13 0 0 1-13 13H62l-25 22V96H20A13 13 0 0 1 7 83V25a13 13 0 0 1 13-13z" fill="#0f38a0"/><path d="M58 42c0-17 28-17 28 0 0 11-14 11-14 22" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="72" cy="79" r="5" fill="#fff"/><path d="M130 62h98a13 13 0 0 1 13 13v36a13 13 0 0 1-13 13h-12v22l-26-22h-60a13 13 0 0 1-13-13V75a13 13 0 0 1 13-13z" fill="#fff" stroke="#0a1140" stroke-width="2.5"/><path d="M136 84h84M136 102h52" stroke="#9db8ea" stroke-width="7" stroke-linecap="round"/>'),
+ "mic": _svg('<rect x="28" y="30" width="150" height="100" rx="10" fill="#0a1140"/><rect x="38" y="40" width="62" height="80" rx="5" fill="#c4f1ea"/><rect x="106" y="40" width="62" height="80" rx="5" fill="#fff3c4"/><circle cx="69" cy="70" r="13" fill="#0f38a0"/><path d="M47 120c0-38 44-38 44 0z" fill="#0f38a0"/><circle cx="137" cy="70" r="13" fill="#139a83"/><path d="M115 120c0-38 44-38 44 0z" fill="#139a83"/><path d="M12 150h182l-12-20H24z" fill="#2f62d9"/><rect x="204" y="46" width="24" height="46" rx="12" fill="#2f62d9"/><path d="M196 74c0 34 40 34 40 0M216 100v50" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
 }
 
 # ---------- Students: email someone whose job you like ----------
@@ -94,7 +95,7 @@ def email_page():
   <ul class="v-plan">{"".join(f'<li><span class="m">{a}</span><h3>{b}</h3><div><p>{c}</p></div></li>' for a, b, c in AFTER)}</ul>
   <div class="v-pair">{said("aaron-klein", "People will respond. You reached out to me, and I didn\u2019t know you.", "[Aaron Klein], economist, on saying yes to our interview")}
   {said("gabriel-wardi", "don\u2019t get discouraged if you reach out to someone you really want to work with and they don\u2019t respond.", "[Dr. Gabriel Wardi], emergency doctor")}</div>
-  <p class="v-print">Is it for one of our guests? <a href="index.html#ask">Send us the question</a>, and we may ask it in an interview.</p>
+  <p class="v-print">Want us to ask an expert for you? <a href="index.html#ask">Send us your question</a>, and we may ask it in a future interview.</p>
   {pdf_link("Email_Someone_low-ink.pdf", "Print a fill-in copy (PDF)")}
 </section>
 </div></main>'''
@@ -166,7 +167,7 @@ def teacher_page():
   <dl class="know-list v-know">
     <dt>20 minutes</dt><dd>Warm up, guess together, look back.</dd>
     <dt>Homework</dt><dd>The <a href="majors/challenge.html">three-major challenge</a>: pick three, vote and print a card.</dd>
-    <dt>Early finishers</dt><dd><a href="games.html">Try a small part of 51 jobs</a>.</dd>
+    <dt>Early finishers</dt><dd><a href="games.html">Try a small part of 44 jobs</a>.</dd>
     <dt>\u201cWill AI take my job?\u201d</dt><dd>\u201cNobody knows yet\u201d is an honest answer. Here is <a href="majors/for-counselors.html">what two studies found</a>.</dd>
     <dt>Standards</dt><dd>Common Core ELA {STD["sl1"][1]} (discussion) and {STD["sl4"][1]} (presenting evidence). We matched these ourselves.</dd>
   </dl>
@@ -275,8 +276,8 @@ def advisor_print():
 # ---------- Parents: questions for home ----------
 ASKS = [("In the car", ["If you could watch any job for a day, which one?", "What did you see AI do this week? Was it any good?", "What do your friends come to you for help with?"]),
         ("At dinner", ["What should AI never be allowed to do?", "When did you last lose track of time?", "What\u2019s something you\u2019d like to be good at, even if nobody paid you?"]),
-        ("After an episode", ["Would you want that person\u2019s Tuesday?", "What would you have asked them?", "What did they have to learn the hard way?"]),
-        ("When they\u2019re worried", ["Which part worries you most?", "Who do we know who does that job?", "What\u2019s one thing we could find out this week?"])]
+        ("After an episode", ["Would you want that person\u2019s Tuesday?", "What would you have asked them?", "What do you think they’re proudest of?"]),
+        ("When they\u2019re worried", ["What would help you feel ready?", "Who do we know who does that job?", "What\u2019s one thing we could find out this week?"])]
 INSTEAD = [("What do you want to be?", "What do you want to try next?", ""),
            ("AI will take that job.", "Which parts would still need you?", ""),
            ("Is there any money in that?", "Let\u2019s look up what it pays.", '<a href="careers.html">Career library</a>'),
@@ -312,7 +313,7 @@ def parent_page():
   <h2 id="more">Next step together</h2>
   <ul class="v-cols across">
     <li><h3><a href="families.html">Listen to an episode</a></h3><p>Pick one that fits your student.</p></li>
-    <li><h3><a href="games.html">Play a game</a></h3><p>Try a small part of 51 jobs.</p></li>
+    <li><h3><a href="games.html">Play a game</a></h3><p>Try a small part of 44 jobs.</p></li>
     <li><h3><a href="email-someone.html">Email someone</a></h3><p>Read it with them before they send it.</p></li>
   </ul>
 </section>
@@ -323,6 +324,30 @@ def parent_print():
     return f"""<h1>Questions to ask at home</h1><p class="sub">Cut these out and keep them in the car or by the table.</p>
 <ul class="cut">{"".join(f"<li><span>{h}</span><strong>{e(q)}</strong></li>" for h, q in cells)}</ul>
 <h2>Now let them interview you</h2><ol>{"".join(f"<li>{e(q)}</li>" for q in TURN)}</ol>"""
+
+# ---------- Guests: what to expect once they say yes (be-a-guest.html is for people still deciding) ----------
+GUEST_BEFORE = [("You see the questions first", "Change them, or add one you wish people asked."), ("Tell us how to introduce you", "How to say your name, and the title you’d like us to use."), ("Think of one story", "An unexpected turn, a first job, a day that changed your mind.")]
+GUEST_DAY = [("Open our link", "We record on SquadCast. It runs in your web browser, and you don’t need an account."), ("Find a quiet spot", "Headphones stop echoes. Any pair works."), ("Talk like you would to a student", "Say what the initials stand for. If an answer goes wrong, stop and start it again.")]
+GUEST_AFTER = [("Check it if you’d like", "Ask, and you can hear the episode before it comes out."), ("Get your own page", 'With a transcript and the path you took, like <a href="guests/artemis-spyrou.html">Artemis Spyrou’s</a>.'), ("Tell us what’s wrong", "If we got something wrong on your page, we’ll fix it.")]
+GUEST_ASKED = ["How would you describe what you do today to your student self?", "Could you walk us through your path?", "How do you use AI in your work, if you do? What still needs a person?", "What could a student do in the next year to move toward this work?", "Which books or podcasts would you recommend?"]
+
+def guest_page():
+    cols = lambda x: f'<ul class="v-cols across">{"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a, b in x)}</ul>'
+    return f"""<main id="main" class="v">
+{hero("For our guests", "What to expect", "Thank you for saying yes. Here’s how it goes, before, during and after.", "mic")}
+<section class="wide" aria-labelledby="before"><h2 id="before">Before</h2>{cols(GUEST_BEFORE)}</section>
+<section class="wide" aria-labelledby="day"><h2 id="day">On the day</h2>{cols(GUEST_DAY)}</section>
+<section class="wide" aria-labelledby="after"><h2 id="after">After</h2>{cols(GUEST_AFTER)}</section>
+<section aria-labelledby="asked">
+  <h2 id="asked">Questions that often come up</h2>
+  <ul class="v-list">{"".join(f"<li>{q}</li>" for q in GUEST_ASKED)}</ul>
+</section>
+<section class="tint" aria-labelledby="who2">
+  <h2 id="who2">Who’s listening</h2>
+  <p>High school and early college students, and the people who help them choose a path. Some may never have met anyone who does your job.</p>
+  <p>Anything else? Write to <a href="mailto:pathsofcuriosity@gmail.com">pathsofcuriosity@gmail.com</a>.</p>
+</section>
+</div></main>"""
 
 PAGES = {
  "email-someone.html": dict(name="Email someone", title="How to email someone whose job you like \u00b7 Paths of Curiosity",
@@ -345,6 +370,11 @@ PAGES = {
     body=parent_page, js=("visitors",), nav="",
     card=("talk-at-home", "For families", "Questions to Ask at Home", "Twelve small ones, for the car or the dinner table", "home"),
     search=("Questions to ask at home", "Twelve, for the car or the dinner table.", "parent family mom dad conversation dinner talk teen worried")),
+ "your-interview.html": dict(name="Your interview", title="What to expect as a guest \u00b7 Paths of Curiosity",
+    desc="What happens before, during and after an interview on Paths of Curiosity in an AI World.",
+    body=guest_page, js=(), nav="",
+    card=("your-interview", "For our guests", "What to Expect", "Before, during and after your interview", "mail"),
+    search=("What to expect as a guest", "Before, during and after your interview.", "guest prepare squadcast recording")),
 }
 PRINTS = {"Email_Someone_low-ink.pdf": ("Email someone whose job you like", "email-someone.html", email_print),
  "Who_Does_the_Job_low-ink.pdf": ("Who does the job? A 45-minute class", "who-does-the-job.html", teacher_print),

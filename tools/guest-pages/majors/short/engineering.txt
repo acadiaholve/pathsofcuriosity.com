@@ -84,7 +84,7 @@ p|Fix a wall that’s in the wrong place|On the spot, before the next crew shows
 p|Keep all the crews in the right order|Managers plan the work, check quality and follow the building codes.
 arg|Cameras watch workers all day. OK?|Yes|They can protect people.|No|They also track people.|Where would you put them?
 fit|Being in charge|Building things|Plans that change
-try|Plan a small job|Clean a garage or build a shelf. List every step and how long it takes. Then do it. Where was your plan wrong?
+try|Plan a small job|Clean a garage or build a shelf. List every step and how long it takes. Then do it. What would you plan differently?
 order|Build a house. What goes first?|Right. Do it out of order and you’ll be tearing out walls.|Foundation|Frame|Pipes and wires|Walls|Paint
 play|sort|The base takes 3 weeks, then the frame 4, the roof 2 and the inside 6. The yard takes 3, any time after the base. Will this make the house late?|Late|Still on time|Builders call it the critical path: the jobs that can’t slip by even a day.|The frame takes an extra week=1=Everything after it waits.|The yard starts two weeks late=2=There’s plenty of slack. It can go on while others work inside.|The roof tiles come three days late=1=Nobody can start inside without a roof.|The yard takes five weeks, not three=2=It still ends long before the inside does.|You hire more people for the yard=2=Nice yard. Same finish date.|The base sets two days slowly=1=It’s the first job, so every other job moves.
 near|civil-engineering|architecture-and-landscape-architecture|business-administration|supply-chain-and-logistics
@@ -103,7 +103,7 @@ near|supply-chain-and-logistics|mechanical-engineering|business-administration|h
 b|Come up with early ideas|In one study, some AI tools helped new designers with ideas. Others helped them rethink the problem.
 b|Draw a building from 1850|Teachers tried AI for this. The pictures have to be checked for accuracy.
 p|Make sure it won’t hurt anyone|That’s why architects need a license.
-arg|What happens to beginners’ drawing jobs?|They shrink|AI can make a picture fast.|They change|Somebody has to check it and make it buildable.|So learn what makes a building work.
+arg|How will beginners’ jobs change?|Less drawing|AI can make a picture fast.|More checking|Somebody has to check it and make it buildable.|So learn what makes a building work.
 fit|Drawing|Buildings and parks|How a room makes you feel
 try|Redesign your room|Measure it and draw it to scale. Now make it work for someone in a wheelchair. What moves?|Try it in 3D|0
 pick|Everyone cuts across the grass. What do you do?|Put up a fence=They’ll go around it.|*Build the path there=Yes. People already showed you the best route.|Put up a sign=Nobody reads it.

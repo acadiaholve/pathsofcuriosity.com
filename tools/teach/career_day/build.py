@@ -130,7 +130,7 @@ def poster(low):
     f = "".join(f'<div class="f"><p class="lab">{form.FIELDS[k][0]}</p><div class="line" data-field="{k}"></div></div>' for k in ("cd_date", "cd_time", "cd_place"))
     body = f'''<div class="pg"><div class="band"><div class="id"><img src="../../../img/{"logo-print" if low else "logo"}.webp" alt="Paths of Curiosity logo"/><p>Paths of Curiosity in an AI World</p></div><h1>Career Day</h1><p class="sub gold">Meet people whose jobs AI is changing, on video. Then find one you might like.</p></div>
 <main><h2>Hear from</h2><div class="meet">{meet}</div><div class="two"><div class="when"><h2>Join us</h2>{f}</div><div class="scan">{qr("https://pathsofcuriosity.com/start-here.html?src=qr", "QR code to the student start page")}<p><b>Can\u2019t wait?</b><br/>Take a five-minute quiz at<br/>{SITE}<br/>/start-here</p></div></div>
-<p style="font-size:16pt;margin-top:.24in;text-wrap:balance">Not planning on a four-year degree, or not sure yet? There\u2019s a table for you too.</p><footer>{FOOT}</footer></main></div>'''
+<p style="font-size:16pt;margin-top:.24in;text-wrap:balance">One table is all jobs you can do without a four-year degree.</p><footer>{FOOT}</footer></main></div>'''
     return doc("Career Day poster" + (" (low-ink)" if low else ""), POSTER, body, low)
 
 SIGN = """@page { size:letter; margin:0; } .pg { width:8.5in; height:11in; display:flex; flex-direction:column; break-after:page; } .pg:last-child { break-after:auto; }

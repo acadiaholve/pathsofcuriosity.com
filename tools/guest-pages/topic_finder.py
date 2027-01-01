@@ -39,11 +39,12 @@ def load(gs):
 
 def index(gs, questions):
     """Search data: each guest's paragraphs, with the question Acadia had just asked"""
+    everyone = gs  # a new guest can be found by name before the transcript is up
     gs = [g for g in gs if transcripts.has(g)]
     at = {g["slug"]: i for i, g in enumerate(gs)}
     out = {"guests": [], "questions": [{"url": href(q), "q": q["question"], "words": q["words"],
                                          "quotes": [[at[x["guest"]], x["pid"], _dots(x["quote"]), x.get("about", "")] for x in q["quotes"]]} for q in questions],
-           "site": site_search.rows(gs)}
+           "site": site_search.rows(everyone)}
     for g in gs:
         rows = [[pid, _seconds(at), text, asked] for pid, at, text, asked in _answers(g)]
         out["guests"].append({"slug": g["slug"], "name": g["name"], "role": g["role_short"], "tag": f"Q{g['q']} \u00b7 Episode {g['ep']}",

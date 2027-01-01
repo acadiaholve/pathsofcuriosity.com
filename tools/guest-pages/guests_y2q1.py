@@ -14,9 +14,17 @@ G = [
  "try_this": "Explain something you learned this week to a friend in one minute. Ask what was confusing, then try again.",
  "recommended_note": "His test for any news source: “look at what they write on some topic that you’re knowledgeable about.”",
  "recommended": [
-  {"kind": "Magazine", "title": "The Economist", "meta": "He likes that its science articles are “both understandable and also accurate”", "url": "https://www.economist.com/science-and-technology"},
-  {"kind": "Video series", "title": "SciShow", "meta": "Science videos from Hank Green, one of his favorites on YouTube", "url": "https://www.youtube.com/@SciShow"},
+  {"kind": "Magazine", "title": "The Economist", "meta": "He likes that its science articles are “both understandable and also accurate”", "url": "https://www.economist.com/science-and-technology",
+   "why": "He thinks it does “a really good job, especially with science.”", "look": "read"},
+  {"kind": "Video series", "title": "SciShow", "meta": "Science videos from Hank Green, one of his favorites on YouTube", "url": "https://www.youtube.com/@SciShow",
+   "why": "“One of my favorites is Hank Green on YouTube.”", "look": "video", "by": "Hank Green"},
  ],
+ # For the rotating guest picks: finishes "Try Maxwell Libbrecht on ..."
+ "hook": "how AI is drawing a kind of Google Maps for our DNA",
+ # Times are seconds in the finished edit (version 5, 34:08). Check them if the edit changes.
+ "clip": {"title": "How does a computer draw a map of our DNA?",
+          "question": "Nobody told the computer the right answers, and it still found patterns. How would you check that the patterns are real?",
+          "start": 588, "stop": 802, "heads_up": ""},
  "jobs": ["computer-scientist", "college-professor", "software-developer"],
 },
 ]

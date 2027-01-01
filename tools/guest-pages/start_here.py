@@ -32,7 +32,7 @@ STEPS = [
     ("Keep going", "Look up a job in the <a href=\"careers.html\">career library</a>, <a href=\"games.html\">play a game</a>, or pick a book from the <a href=\"bookshelf.html\">Guest Bookshelf</a>."),
 ]
 
-def body(series, q_icon):
+def body(series, q_icon, pick):
     quiz = lambda s: next(h for t, h, n in s["res"] if "quiz" in t)
     cmap = lambda s: next(h for t, h, n in s["res"] if t == "Career Landscape Map")
     quizzes = "".join(f'<li><a class="pick" href="{quiz(s)}" data-track="{"" if q == 1 else f"Q{q} "}Whats Your Spark|view"><span class="q-tile" aria-hidden="true">{q_icon(q, 26)}</span><span>{e(s["title"])}</span></a></li>' for q, s in series.items())
@@ -51,7 +51,7 @@ def body(series, q_icon):
 <section aria-labelledby="steps"><div class="wrap">
   <h2 id="steps" class="sr-only">Four steps</h2>
   <ol class="student-steps">{steps}</ol>
-  <p class="alt-plan"><strong>Not sure where to start?</strong> Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
+  <p class="alt-plan"><strong>Not sure where to start?</strong> {pick}</p>
   <p class="alt-plan"><strong>Finished listening?</strong> Use the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to note what surprised you and your next step. It\u2019s yours. Nothing you write is sent to us.</p>
   <p class="alt-plan"><strong>Like someone\u2019s job?</strong> <a href="email-someone.html">Write them a short email</a>. We\u2019ll help you with the words.</p>
   <p class="alt-plan"><strong>Want to share it?</strong> <a href="teach-this.html#lead">Lead a session</a> for a club or study group. It takes 40 minutes.</p>
@@ -66,7 +66,7 @@ def body(series, q_icon):
   <h2 id="questions">Got a question?</h2>
   <div class="ways">
     <div><h3 id="finder">See what our guests said</h3><p>\u201cWill AI take people\u2019s jobs?\u201d \u201cWhat should you study?\u201d Read their answers in the <a href="topic-finder.html">topic finder</a>.</p></div>
-    <div><h3 id="ask">Ask a future guest</h3><p><a href="index.html#ask">Send us your question</a> and we may ask it in an interview. We don\u2019t ask for your name or email.</p></div>
+    <div><h3 id="ask">Ask an expert</h3><p>What would you ask about their job, their path, or AI? <a href="index.html#ask">Send us your question</a>, and we may ask it in a future interview. We don\u2019t ask for your name or email.</p></div>
   </div>
 </div></section>
 <section class="band alt" aria-labelledby="careers"><div class="wrap">

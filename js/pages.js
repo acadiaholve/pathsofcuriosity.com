@@ -5,20 +5,27 @@
   function trackEvent(resource, action) {
     if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
     try { if (localStorage.getItem('poc-count-me-out') === '1') return; } catch (e) {} // our own devices: see count-me-out.html
-    fetch(API_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' },
+    fetch(API_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ resource: resource, action: action }) }).catch(function () {});
   }
   window.trackEvent = trackEvent;
   var page = document.body.getAttribute('data-page') || document.title;
   window.addEventListener('load', function () {
     trackEvent(page, 'arrival');
-    var ok = ['flyer', 'newsletter', 'social', 'qr', 'email', 'youtube', 'linkedin', 'pathfinder'];
+    var ok = ['flyer', 'newsletter', 'social', 'qr', 'email', 'youtube', 'linkedin', 'pathfinder', 'counselor', 'teacher', 'library', 'press', 'instagram', 'tiktok', 'guest'];
     var m = /[?&]src=([a-z0-9-]+)/i.exec(location.search);
     if (m && ok.indexOf(m[1].toLowerCase()) !== -1) trackEvent('Arrival', 'src-' + m[1].toLowerCase());
   });
+  // Links nobody labeled: our own printables and files, and the show's own profiles. So a new file is counted without extra work.
+  function unlabeled(a) {
+    var file = a.origin === location.origin && /([^\/]+)\.(pdf|docx|pptx|zip)$/i.exec(decodeURIComponent(a.pathname));
+    if (file) return [file[1].replace(/_low-ink$/, '').replace(/_/g, ' '), a.hasAttribute('download') || !/pdf/i.test(file[2]) ? 'download' : 'view'];
+    var us = /(instagram|tiktok)\.com\/@?pathsofcuriositypod|(linkedin)\.com\/in\/paths-of-curiosity|(youtube)\.com\/@PathsofCuriosity(?![\w-])|(spotify)\.com\/show\/58n7fUm5FexHf7BQMmlQ4A|(apple)\.com\/.*id1867335577/i.exec(a.href);
+    return us && ['Profile links', 'click-' + (us[1] || us[2] || us[3] || us[4] || us[5]).toLowerCase()];
+  }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('[data-ep], [data-track]');
-    if (!a) return;
+    if (!a) { a = e.target.closest && e.target.closest('a[href]'); var u = a && unlabeled(a); if (u) trackEvent(u[0], u[1]); return; }
     if (a.hasAttribute('data-ep')) trackEvent(a.getAttribute('data-ep'), 'play-' + a.getAttribute('data-platform'));
     else { var t = a.getAttribute('data-track').split('|'); trackEvent(t[0], t[1] || 'click'); }
   });

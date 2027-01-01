@@ -2,9 +2,9 @@
 b|Finish a consultant’s to-do list|In one experiment, people with AI worked 25.1% faster. On a harder task, they were 19% less likely to get it right.
 b|Give a shop owner advice|In Kenya, strong businesses may have gained more than 15% from an AI adviser. Struggling ones did nearly 10% worse.
 p|Know when the advice is wrong for you|When shop owners in Kenya got AI advice, which tips they chose to follow made the difference.
-arg|Who gets the most out of AI at work?|Beginners|At one company’s help desk, the newest workers improved the most.|The best|In a study in Kenya, the strongest businesses gained and struggling ones lost.|Which would you be?
+arg|Who gets the most out of AI at work?|Beginners|At one company’s help desk, the newest workers improved the most.|The best|In a study in Kenya, the strongest businesses gained and struggling ones lost.|It matters which tips you follow.
 fit|Running things|Working with people|Coming up with plans
-try|Plan a real business|What does your town need? Write one page. Then ask a possible customer what you got wrong.|Free guide|0
+try|Plan a real business|What does your town need? Write one page. Then ask a possible customer what they’d change.|Free guide|0
 pick|Your lemonade costs $1 to make and you sell it for $1. You sell 100. How much did you make?|$100=That’s what came in. You also spent $100.|*Nothing=Yes. Busy isn’t the same as making money.|A lot of friends=Probably true!
 play|stock|You run a lemonade stand. How many cups should you make each day?|cups|A cup costs you $1 and sells for $3. You never know how many people will come: anywhere from 30 to 120.
 say|berkeley-dietvorst|algorithms for the predictions and humans for the decisions|who studies why people trust algorithms
