@@ -2,6 +2,7 @@
 import html
 import clip_guide
 from guest_quotes import said
+from guest_pick import INTO, clip, into, spot
 e = html.escape
 
 # About 25 minutes, for an advisory period or a small group
@@ -9,8 +10,6 @@ PLAN = [(6, "Quiz", "Everyone takes one Spark quiz, on a phone or on paper."),
         (4, "Compare", "In pairs: does your result sound like you? What did it miss?"),
         (10, "Play and talk", "Play one short clip, then ask the question that goes with it."),
         (5, "Next step", "Each student writes down one job to look up and one person to ask about it.")]
-
-CLIPS = [((3, 6), "College planning"), ((2, 6), "First jobs"), ((1, 2), "Using AI wisely")]
 
 # Career Day in a Box: made by tools/teach/career_day/build.py
 CAREER_DAY = [("Slides", [("PowerPoint", "Career_Day_Slides.pptx"), ("PDF", "Career_Day_Slides.pdf"), ("Low-ink", "Career_Day_Slides_low-ink.pdf")]),
@@ -27,16 +26,18 @@ ASCA = [("M 6", "Understanding that postsecondary education and life-long learni
         ("B-LS 9", "Decision-making informed by gathering evidence, getting others\u2019 perspectives and recognizing personal bias")]
 ASCA_PDF = "https://www.isbe.net/Documents/mindsets-behaviors-2021.pdf"
 
-def body(series, eps, gs, guest_href):
-    by = {(g["q"], g["ep"]): g for g in gs}
-    ep_by = {(x["q"], x["ep"]): x for x in eps}
-    clip = {(c["q"], c["ep"]): c for c in clip_guide.clips()}
+def body(series, turn, guest_href):
     steps = "".join(f'<li><span class="min">{m} min</span><h3>{t}</h3><p>{e(d)}</p></li>' for m, t, d in PLAN)
     picks = ""
-    for k, topic in CLIPS:
-        c, g = clip[k], by[k]
+    for q, likes in INTO.items():  # one clip under each heading, a different guest on every visit
+      ways = []
+      for g in into(turn, q):
+        c = clip(g)
+        if not c: continue
+        fn = '<a href="year-1.html#family-note" aria-label="Family member, see note">*</a>' if g["family"] else ""
         heads = f' Heads-up: {e(c["heads_up"][0].lower() + c["heads_up"][1:])}' if c["heads_up"] else ""
-        picks += f'<div><h3>{e(topic)}</h3><p><strong>{e(c["title"])}</strong> Guest: <a href="{guest_href(g)}">{e(g["name"])}</a>. <a href="{e(clip_guide.video(ep_by[k], c["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(g["name"])}</span></a>, about {clip_guide.minutes(c)} minutes.{heads}</p></div>'
+        ways.append(f'<strong>{e(c["title"])}</strong> Guest: <a href="{guest_href(g)}">{e(g["name"])}</a>{fn}. <a href="{e(clip_guide.video(g["episode"], c["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(g["name"])}</span></a>, about {clip_guide.minutes(c)} minutes.{heads}')
+      picks += f'<div><h3>{e(likes)}</h3><p>{spot(f"clip-pick-{q}", ways, f'''<a href="clip-guide.html#q{q}">See clips for this interest</a>.''')}</p></div>'
     kit = "".join(f"<dt>{t}</dt><dd>" + " \u00b7 ".join(f'<a href="teach/career-day/{f}" data-track="Career Day {t}|{"view" if f.endswith("pdf") else "download"}"{"" if f.endswith("pdf") else " download"}>{l}<span class="sr-only"> of the {t.lower()}</span></a>' for l, f in fs) + "</dd>" for t, fs in CAREER_DAY)
     asca = "".join(f"<dt>{c}</dt><dd>{e(t)}</dd>" for c, t in ASCA)
     quizzes = "".join(f'<li><a class="btn" href="{next(h for t, h, n in s["res"] if "quiz" in t)}" data-track="{"" if q == 1 else f"Q{q} "}Whats Your Spark|view">{e(s["title"])}</a></li>' for q, s in series.items())
@@ -61,8 +62,9 @@ def body(series, eps, gs, guest_href):
   <h3 class="know">Pick a quiz</h3>
   <p>If students don\u2019t have a topic in mind, use the <a href="career-quiz.html">career quiz</a>. It covers all four series.</p>
   <ul class="btns" style="list-style:none;margin-top:12px">{quizzes}</ul>
-  <h3 class="know">Clips that work well</h3>
-  <div class="ways">{picks}</div>
+  <h3 class="know">Pick a clip</h3>
+  <p>Choose one that fits your students. The guests change each time you visit.</p>
+  <div class="ways" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))">{picks}</div>
   <p class="fine">The clip titles are ours, not quotes. Find one for every guest in the <a href="clip-guide.html">clip guide</a>.</p>
   <p class="alt-plan"><strong>College students?</strong> Run the <a href="undecided.html">30-minute workshop for undecided students</a>.</p>
   <p class="alt-plan"><strong>Did it help?</strong> Ask the same question at the start and the end: \u201cName a job you\u2019d like to know more about, and say why.\u201d Compare the two answers.</p>
