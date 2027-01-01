@@ -32,7 +32,7 @@ STEPS = [
     ("Keep going", "Look up a job in the <a href=\"careers.html\">career library</a>, <a href=\"games.html\">play a game</a>, or pick a book from the <a href=\"bookshelf.html\">Guest Bookshelf</a>."),
 ]
 
-def body(series, q_icon):
+def body(series, q_icon, pick):
     quiz = lambda s: next(h for t, h, n in s["res"] if "quiz" in t)
     cmap = lambda s: next(h for t, h, n in s["res"] if t == "Career Landscape Map")
     quizzes = "".join(f'<li><a class="pick" href="{quiz(s)}" data-track="{"" if q == 1 else f"Q{q} "}Whats Your Spark|view"><span class="q-tile" aria-hidden="true">{q_icon(q, 26)}</span><span>{e(s["title"])}</span></a></li>' for q, s in series.items())
@@ -51,7 +51,7 @@ def body(series, q_icon):
 <section aria-labelledby="steps"><div class="wrap">
   <h2 id="steps" class="sr-only">Four steps</h2>
   <ol class="student-steps">{steps}</ol>
-  <p class="alt-plan"><strong>Not sure where to start?</strong> Try <a href="guests/mayank-goel.html">Mayank Goel</a> on what your earbuds could one day tell your doctor (20 minutes).</p>
+  <p class="alt-plan"><strong>Not sure where to start?</strong> {pick}</p>
   <p class="alt-plan"><strong>Finished listening?</strong> Use the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to note what surprised you and your next step. It\u2019s yours. Nothing you write is sent to us.</p>
   <p class="alt-plan"><strong>Like someone\u2019s job?</strong> <a href="email-someone.html">Write them a short email</a>. We\u2019ll help you with the words.</p>
   <p class="alt-plan"><strong>Want to share it?</strong> <a href="teach-this.html#lead">Lead a session</a> for a club or study group. It takes 40 minutes.</p>

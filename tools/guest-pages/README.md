@@ -49,6 +49,8 @@ Families and Counselors pages: text is in `families.py` and `counselors.py`. Wha
 
 Career library: `careers.py` holds every job (`careers.html`, `careers/`) and the "Jobs from this conversation" block on guest pages. Quotes must be word for word from the transcripts; the build stops if one isn't. Pay, schooling and outlook are in `career_facts.json`: run `python3 tools/guest-pages/fetch_career_facts.py` once a year, or after adding a job, then the build. A new guest needs a line in `OWN` in `careers.py`.
 
+"Not sure where to start?" on the home page and Start here shows a different guest at random on each visit. The one-line reasons are `HOOKS` in `guest_pick.py`; a new guest needs a line there or the build stops. The browser picks, and nothing is saved, sent or counted.
+
 Career quiz: `career_quiz.py` holds the seven questions, the points behind each answer and the tags for every guest and job (`career-quiz.html`, `js/career-quiz.js`, `css/career-quiz.css`). A new guest needs a line in `GUESTS` and a new job a line in `JOBS`; the build says so if one is missing. After a change, build, then run `node tools/guest-pages/check_quiz.js .`, which tries every set of answers. Answers stay on the page: the privacy page says they are never sent, saved or counted.
 
 Job games: every job page has a small game. Words are in `job_games.py` (the format is explained at the top), the play is in `js/job-games.js`, looks in `css/job-games.css`. A new job needs a line in GAMES or the build stops. Games never send, save or count anything, and none has a time limit.
