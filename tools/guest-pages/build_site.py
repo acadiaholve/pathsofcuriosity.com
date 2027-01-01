@@ -288,11 +288,19 @@ def soon_btn(name, ep, cls):
     rel = None if ep.get("expected") else ep.get("release")
     when = f"{datetime.date.fromisoformat(rel):%b} {int(rel[8:])}" if rel else "Coming soon"
     data = f' data-release="{rel}"' if rel else ""
-    return f'<span class="{cls} soon"{data}>{name} \u00b7&nbsp;<span class="when">{when}</span></span>'
+    return f'<span class="{cls} soon"{data}><span>{name} \u00b7&nbsp;</span><span class="when">{when}</span></span>'
+
+def soon_line(ep):
+    # Nothing is out yet: one plain line, because gray pills look like buttons that don't work.
+    # js/site.js changes the words to "Coming soon" if the day passes before the links are in.
+    if ep.get("expected"): return ""  # the card already says "Expected March 2, 2027"
+    rel = ep.get("release")
+    if not rel: return '<p class="soon-line">Coming soon</p>'
+    return f'<p class="soon-line soon" data-release="{rel}"><span class="when">On Spotify, Apple<span class="sr-only"> Podcasts</span> and YouTube</span></p>'
 
 def listen_btns(ep, cls="btn", short=False):
     # short: "Apple" on the small cards, so all three buttons fit on one line
-    if ep.get("expected") and not ep["listen"]: return f'<span class="{cls} soon">Coming soon</span>'  # no firm date yet: one label, not three
+    if not ep["listen"]: return soon_line(ep)
     text = lambda n: n.replace(" Podcasts", '<span class="sr-only"> Podcasts</span>') if short else n
     return "".join(
         f'<a class="{cls}" href="{e(ep["listen"][n])}" data-ep="{e(ep["data_ep"])}" data-platform="{k}">{text(n)}</a>' if n in ep["listen"]
@@ -300,6 +308,7 @@ def listen_btns(ep, cls="btn", short=False):
 
 def home_btns(ep):
     # Same buttons in the home page's style
+    if not ep["listen"]: return soon_line(ep)
     look = {"spotify": "\u266b Spotify", "apple": "\u266b Apple", "youtube": "\u25b6 YouTube"}
     return "".join(
         f'<a href="{e(ep["listen"][n])}" class="btn-listen btn-{k} ep-play-btn" data-ep="{e(ep["data_ep"])}" data-platform="{k}" target="_blank">{look[k]}</a>' if n in ep["listen"]
@@ -462,14 +471,22 @@ def ep_card(ep, g, up, show_series=False):
         name += f'<a class="fn" href="{note}" aria-label="Family member, see note">*</a>'
 
     label = f"Q{ep['q']} \u00b7 Episode {ep['ep']}" if show_series else f"Episode {ep['ep']}"
-    if ep.get("release") and not ep["listen"]:
+    if ep.get("expected") and not ep.get("release"): label = f"Q{ep['q']} \u00b7 Date coming soon" if show_series else "Date coming soon"
+    elif ep.get("release") and not ep["listen"]:
         # A date that could still move goes without the episode number, which could move with it
         if ep.get("expected"): label = f"Q{ep['q']} \u00b7 Expected {out_date(ep)}" if show_series else f"Expected {out_date(ep)}"
         else: label += f" \u00b7 Out {out_date(ep)}"
     more = f'<a class="more" href="{guest_href(g, up)}">Guest page{" and Path Finder" if g["has_pf"] else ""}</a>' if g else ""
     for r in transcripts.recaps([ep], SERIES) if not g and ep.get("key") is None else []:
         more = f'<a class="more" href="{transcripts.href(r, up)}">Read the transcript<span class="sr-only"> of the {e(SERIES[r["q"]]["title"])} recap</span></a>'
-    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}{mins(ep)}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}<div class="btns">{listen_btns(ep, short=True)}</div></li>'''
+    btns = listen_btns(ep, short=True)
+    return f'''<li class="card" data-q="{ep.get('key') or 'q' + str(ep['q'])}"><p class="num">{label}{mins(ep)}</p><h3>{name}</h3><p class="meta">{e(role)}{" (at recording)" if g and g["now"] else ""}</p>{now}<p>{e(strip_tags(ep['focus'] or ''))}</p>{more}{f'<div class="btns">{btns}</div>' if btns else ''}</li>'''
+
+def open_card(when):
+    return f'''<li class="card open"><p class="num">Expected {e(when)}</p><h3>Coming soon</h3><p>We\u2019ll share this guest\u2019s name soon.</p></li>'''
+
+def recap_card():
+    return f'''<li class="card open"><p class="num">End of the series</p><h3>{e(NEXT["title"])} Recap</h3><p>{e(NEXT["recap"])}</p></li>'''
 
 def series_page(q, eps, gs):
     up = "../"; s = SERIES[q]
@@ -584,7 +601,14 @@ def next_href(up=""): return f"{up}series/{NEXT_YEAR}-q{NEXT['q']}.html"
 
 def next_series_page(nxt):
     up = "../"
-    cards = "".join(ep_card(ep, None, up) for ep in nxt)
+    # The whole lineup: guests in the order of site_data.py, a card for each open spot, then the recap.
+    opens = "".join(open_card(w) for w in NEXT["open"])
+    cards = ""
+    for ep in nxt:
+        # Open spots go before the first episode dated "open_before" or later
+        if opens and ep.get("release", "") >= NEXT["open_before"]: cards += opens; opens = ""
+        cards += ep_card(ep, None, up)
+    cards += opens + (recap_card() if NEXT["recap"] else "")
     return "".join([head(f"{NEXT['title']} \u00b7 Paths of Curiosity in an AI World", f"{NEXT['title']}, Q{NEXT['q']} {NEXT_YEAR} of Paths of Curiosity in an AI World. Starts {NEXT['starts']}.", up, f"Series {NEXT_YEAR} Q{NEXT['q']}"),
         header(up, "series"), f'''<main id="main">
 <div class="hero"><div class="wrap">
@@ -597,7 +621,7 @@ def next_series_page(nxt):
 </div></div>
 <section aria-labelledby="eps"><div class="wrap">
   <h2 id="eps">Episodes</h2>
-  <p>More guests are on the way. Expected dates may change.</p>
+  <p>Expected dates may change.</p>
   <ul class="grid">{cards}</ul>
 </div></section>
 </main>''', footer(up)])
