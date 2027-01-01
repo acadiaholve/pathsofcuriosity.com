@@ -13,7 +13,7 @@ SHORT = {"health": "Health", "law": "Law", "people": "People and money", "scienc
 FEED = {
     "Animals": ["Dog meets snow for the first time", "Octopus opens a jar from inside", "Why cats knock things over", "A crow that remembers faces"],
     "Space": ["What a black hole sounds like", "What astronauts eat", "A storm bigger than Earth", "Footprints still on the Moon"],
-    "Sports": ["The longest shot of the season", "How goalies guess", "One trick to run faster", "The race that ended in a tie"],
+    "Sports": ["The longest shot of the season", "How goalies guess where you\u2019ll kick", "One trick to run faster", "The race that ended in a tie"],
     "Food": ["Noodles in four minutes", "The world\u2019s hottest pepper", "Bread, start to finish", "Can you fry ice cream?"],
     "Music": ["One song, ten instruments", "How a beat gets made", "Singer forgets the words", "A guitar made from a shovel"],
     "Building": ["Tiny house, built in a day", "Fixing a 100-year-old clock", "A robot from old toys", "The tallest block tower yet"],
