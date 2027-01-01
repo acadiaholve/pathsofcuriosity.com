@@ -43,9 +43,11 @@ DATA_EP_FIX = {(1, 7): "Episode 07", (2, 1): "Episode 08", (2, 3): "Episode 10",
 
 # ---------- Year 2 (2027) ----------
 # The season on top of the home page. Add only guests who are confirmed.
-# "release": date shown on the buttons until the links are in ("YouTube \u00b7 Jan 5"). Leave it out for "Coming soon".
+# "release": date shown until the links are in ("Out January 5, 2027" with "On Spotify, Apple and YouTube"). Leave it out for "Coming soon".
 # "expected": True while the date could still move: the card reads "Expected March 2, 2027" with no episode number,
-# and the buttons read "Coming soon". Remove it once the date is firm.
+# and no listening line. Remove it once the date is firm.
+# "open": when we expect episodes with no confirmed guest yet; each shows a "Coming soon" card on the season page. When a guest
+# is confirmed, add the episode and delete its entry here. "recap": the last card, until the recap is an episode.
 # On release day paste the links into "links" and rebuild: the buttons turn into normal ones everywhere.
 NEXT_YEAR = 2027
 NEXT = {"q": 1, "key": "y2q1", "title": "Life, Decoded", "icon": 1, "starts": "January 5, 2027",
@@ -55,6 +57,15 @@ NEXT = {"q": 1, "key": "y2q1", "title": "Life, Decoded", "icon": 1, "starts": "J
              "title": "Associate Professor of Computing Science, Simon Fraser University",
              "focus": "Your genome is a very long string of letters, and most of it is still hard to read. Prof. Libbrecht builds machine learning tools that help work out what each part does and how genes get switched on and off.",
              "tag": "Genomics & Machine Learning", "release": "2027-01-05", "links": [], "data_ep": "Episode 29"},
+            {"q": 1, "ep": 2, "key": "y2q1", "guest": "César de la Fuente, PhD",
+             "title": "Presidential Associate Professor, University of Pennsylvania",
+             "focus": "Some germs no longer respond to the medicines we have. Dr. de la Fuente’s lab uses AI to search for new antibiotics, even in the genes of extinct animals. The results so far come from lab and mouse studies.",
+             "tag": "AI & Antibiotic Discovery", "release": "2027-01-19", "expected": True, "links": [], "data_ep": "Episode 30"},
+            # No date yet: "ep" is a stand-in. When the date is set, add "release", "data_ep" and the right "ep".
+            {"q": 1, "ep": 3, "key": "y2q1", "guest": "Elizabeth Spelke, PhD",
+             "title": "Marshall L. Berkman Professor of Psychology, Harvard University",
+             "focus": "How do babies learn so much, so fast? Prof. Spelke studies what infants and young children understand about objects, people and numbers, and what makes human thinking unique.",
+             "tag": "Developmental Psychology", "expected": True, "links": []},
             {"q": 1, "ep": 5, "key": "y2q1", "guest": "Elodie Mandel-Briefer, PhD",
              "title": "Associate Professor of Biology, University of Copenhagen",
              "focus": "A pig’s grunt can hint at how the pig feels. Dr. Mandel-Briefer records animals from goats to horses, and her team trains computers to tell pleasant calls from unpleasant ones.",
@@ -63,7 +74,9 @@ NEXT = {"q": 1, "key": "y2q1", "title": "Life, Decoded", "icon": 1, "starts": "J
              "title": "Associate Professor of Genetics, Cell Biology and Development, University of Minnesota",
              "focus": "How does chemistry become life? Dr. Adamala’s lab builds cells from parts that aren’t alive. One of them, SpudCell, can grow and divide.",
              "tag": "Synthetic Biology", "release": "2027-03-16", "expected": True, "links": [], "data_ep": "Episode 34"},
-        ]}
+        ],
+        "open": ["February 2027"], "open_before": "2027-03-01",
+        "recap": "We look back at what the guests in this series said about their work and how AI is changing it."}
 
 def _add_listen(eps):
     for e in eps:

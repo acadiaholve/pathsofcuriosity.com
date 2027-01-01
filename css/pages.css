@@ -327,6 +327,8 @@ footer.site .footer-links a:hover { color: var(--cobalt-light); }
 .feedback .note { margin: 0; padding: 0; border: 0; background: none; }
 .feedback .check-row input { flex: none; width: 18px; height: 18px; }
 .btn.soon { white-space: nowrap; }
+.card .soon-line { font-size: 14px; font-weight: 600; color: var(--gray); }
+.card.open { background: none; border-style: dashed; }
 
 /* Teach This page */
 .btn.solid { background: var(--gold); border-color: var(--gold); color: #07090f; }
