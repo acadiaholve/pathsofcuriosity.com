@@ -13,9 +13,8 @@ A free guide for students who haven’t chosen yet, and the counselors who help 
 
 Colleges use thousands of names, so look for a close neighbor.
 
-- **Pre-med, pre-vet, pre-law:** these are usually plans, not majors. Law schools ask for [no particular major](https://career.cornell.edu/resources/preparing-for-law-school/). Medical schools want certain science classes, but [about 4 in 10 new students in 2025 majored in something other than biology](https://www.ama-assn.org/medical-students/preparing-medical-school/which-undergrad-majors-are-best-med-school).
+- **Pre-med, pre-law, pre-vet and more:** these are usually plans you add to a major. See [which majors fit each plan](https://pathsofcuriosity.com/majors.html#plans).
 - **Genetics, ecology, physiology:** see Biology.
-- **Physical, occupational or dental care:** see Kinesiology and Health sciences.
 - **Music, art or PE teaching:** see Secondary education.
 - **Business analytics:** see Data science.
 - **International business, entrepreneurship, real estate:** see Business administration and Finance.
@@ -25,7 +24,7 @@ Colleges use thousands of names, so look for a close neighbor.
 - **Industrial or product design:** see Graphic design and Mechanical engineering.
 - **Nuclear engineering:** see Physics and Mechanical engineering.
 - **Fire science, homeland security:** see Criminal justice and Public policy.
-- **General studies or liberal arts:** build your own mix. Pick something that teaches you to use evidence, something that teaches you to write, and something you’d study even without a grade.
+- **Undecided, general studies or liberal arts:** build your own mix. Pick something that teaches you to use evidence, something that teaches you to write, and something you’d study even without a grade.
 
 ## About the pay and job numbers
 

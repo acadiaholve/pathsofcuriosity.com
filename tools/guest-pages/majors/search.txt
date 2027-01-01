@@ -1,33 +1,33 @@
-nursing|nurse, rn, pre-nursing, hospital, medicine
+nursing|nurse, rn, pre-nursing, hospital, medicine, midwife, nurse anesthetist, nurse midwife
 kinesiology-and-exercise-science|exercise science, physical therapy, pre-physical therapy, athletic training, sports medicine, physiology, personal trainer, fitness, gym, occupational therapy, massage, chiropractor
-health-sciences|pre-med, premed, medicine, doctor, physician, medical school, dentist, dental hygiene, pre-dental, allied health, surgeon, paramedic, emt
-public-health|epidemiology, global health, disease, pandemic, community health
+health-sciences|pre-med, premed, medicine, doctor, physician, medical school, dentist, dental hygiene, pre-dental, allied health, surgeon, paramedic, emt, biomedical science, medical assistant, surgical tech, phlebotomy, biomedical sciences
+public-health|epidemiology, global health, disease, pandemic, community health, pre-health
 health-care-administration|healthcare management, hospital administration
-speech-language-and-hearing-sciences|speech therapy, audiology, communication disorders, sign language, deaf studies, hearing
+speech-language-and-hearing-sciences|speech therapy, audiology, communication disorders, sign language, deaf studies, hearing, asl interpreter
 nutrition-and-dietetics|dietitian, diet, healthy eating, sports nutrition, food
 medical-laboratory-science|clinical lab, blood tests, pathology, med tech
 medical-imaging-and-radiation-therapy|radiology, x-ray, mri, ultrasound, sonography, radiation
 pharmaceutical-sciences|pharmacy, pre-pharmacy, pharmacist, pharmacology, medicine, drugs, toxicology
 health-information-and-informatics|medical coding, medical billing, medical records, health it
 respiratory-care|respiratory therapy, lungs, breathing
-biology|genetics, ecology, physiology, botany, zoology, anatomy, life science, pre-med, premed, medicine, doctor, medical school, pre-dental, evolution
-environmental-science-and-studies|environment, climate change, sustainability, ecology, conservation, renewable energy, green
-biochemistry-and-molecular-biology|molecular biology, genetics, dna, biotechnology, pre-med, premed, medical school
+biology|genetics, ecology, physiology, botany, zoology, anatomy, life science, pre-med, premed, medicine, doctor, medical school, pre-dental, evolution, human biology, biomedical science, genetic counseling, zookeeper
+environmental-science-and-studies|environment, climate change, sustainability, ecology, conservation, renewable energy, green, solar
+biochemistry-and-molecular-biology|molecular biology, genetics, dna, biotechnology, pre-med, premed, medical school, genetic counseling
 neuroscience|brain, neurology, nervous system, pre-med
-animal-and-veterinary-science|veterinary, pre-vet, vet, vet tech, animals, zoology, horses, equine, dogs, cats, zoo
-forestry-wildlife-and-natural-resources|wildlife biology, forests, park ranger, conservation, fisheries, hiking, outdoors, animals, zoology
+animal-and-veterinary-science|veterinary, pre-vet, vet, vet tech, animals, zoology, horses, equine, dogs, cats, zoo, zookeeper, game warden
+forestry-wildlife-and-natural-resources|wildlife biology, forests, park ranger, conservation, fisheries, hiking, outdoors, animals, zoology, game warden, parks
 agribusiness|agriculture, farming, ranching, farm
 geology-and-earth-science|earth science, rocks, volcanoes, earthquakes, paleontology, dinosaurs, fossils, mining, oceanography, geophysics
 microbiology|germs, bacteria, viruses, immunology, disease
-plant-and-soil-sciences|agronomy, horticulture, botany, plants, gardening, crops, agriculture, farming, landscaping
+plant-and-soil-sciences|agronomy, horticulture, botany, plants, gardening, crops, agriculture, farming, landscaping, wine, turf, golf course
 marine-biology|ocean, oceanography, fish, whales, sharks, dolphins, aquarium
-food-science|cooking, culinary, baking, chef, flavor, brewing
+food-science|cooking, culinary, baking, chef, flavor, brewing, wine, packaging
 atmospheric-science-and-meteorology|weather, climate, storms, forecasting, climate science
 bioinformatics|computational biology, genomics, genetics, biotechnology
-computer-science|coding, programming, computers, apps, software, tech
+computer-science|coding, programming, computers, apps, software, tech, comp sci, cs, blockchain
 information-technology-and-information-systems|it, information technology, mis, management information systems, computer networks, tech support, computers, tech
-mathematics|math, maths, applied math, numbers, algebra, calculus
-chemistry|chemicals, lab science, pre-med
+mathematics|math, maths, applied math, numbers, algebra, calculus, math teacher
+chemistry|chemicals, lab science, pre-med, cosmetic science
 cybersecurity|hacking, network security, computer security, information security, homeland security
 information-science|library science, librarian, archives, libraries
 physics|nuclear engineering, quantum, astrophysics, engineering physics, optics
@@ -35,66 +35,66 @@ statistics|stats, biostatistics, probability, data, sports analytics
 data-science-and-analytics|business analytics, big data, analytics, data analysis, machine learning, sports analytics
 software-engineering|coding, programming, apps, app development, web development, computers, tech
 game-design|video games, gaming, game development, esports, virtual reality
-actuarial-science|insurance, risk, math, financial math
+actuarial-science|insurance, risk, math, financial math, risk management
 astronomy-and-astrophysics|space, stars, planets, astronaut, nasa, telescope
-human-computer-interaction|ux, ui, user experience, ux design, app design, web design, product design
+human-computer-interaction|ux, ui, user experience, ux design, app design, web design, product design, ui ux
 artificial-intelligence|ai, machine learning, robots, chatbots, deep learning
-mechanical-engineering|cars, automotive, machines, engines, nuclear engineering, product design, industrial design, manufacturing, engineer
-electrical-engineering|electronics, power, circuits, electrician, energy, engineer
-civil-engineering|bridges, roads, structural engineering, transportation, buildings, engineer
+mechanical-engineering|cars, automotive, machines, engines, nuclear engineering, product design, industrial design, manufacturing, engineer, ocean engineering, naval architecture, hvac
+electrical-engineering|electronics, power, circuits, electrician, energy, engineer, solar, renewable energy, ee
+civil-engineering|bridges, roads, structural engineering, transportation, buildings, engineer, ocean engineering
 computer-engineering|hardware, chips, electronics, computers, engineer
-biomedical-engineering|bioengineering, prosthetics, medical devices, biotechnology, engineer
+biomedical-engineering|bioengineering, prosthetics, medical devices, biotechnology, engineer, bme
 chemical-engineering|petroleum engineering, oil, energy, engineer
-aviation|pilot, flying, airplanes, planes, airport, air traffic control, flight, drones
+aviation|pilot, flying, airplanes, planes, airport, air traffic control, flight, drones, flight attendant, air traffic
 aerospace-engineering|space, rockets, airplanes, planes, nasa, satellites, aeronautics, astronaut, engineer
 construction-management|building, contractor, construction, trades, carpentry
 industrial-engineering|manufacturing, systems engineering, engineering management, factory, operations research, engineer
 architecture-and-landscape-architecture|architect, buildings, landscape, houses, drafting
-environmental-engineering|clean water, water, pollution, sustainability, climate change, engineer
+environmental-engineering|clean water, water, pollution, sustainability, climate change, engineer, renewable energy, solar
 urban-planning|city planning, cities, transportation, housing, real estate
 materials-science-and-engineering|metals, plastics, batteries, nanotechnology, engineer
 robotics-and-mechatronics|robots, drones, automation, engineer
-business-administration|business, management, entrepreneurship, entrepreneur, international business, real estate, startups, leadership, ceo, retail, sales
-finance|banking, investing, stocks, wall street, money, real estate, economics, financial planning
+business-administration|business, management, entrepreneurship, entrepreneur, international business, real estate, startups, leadership, ceo, retail, sales, business management, consulting, mba
+finance|banking, investing, stocks, wall street, money, real estate, economics, financial planning, investment banking, fintech, blockchain, risk management
 marketing|advertising, branding, social media, sales, influencer, business analytics
 accounting|cpa, taxes, bookkeeping, money, auditing
-sport-management|sports, sports business, coaching, coach, athletics, recreation, sports analytics
+sport-management|sports, sports business, coaching, coach, athletics, recreation, sports analytics, golf management, sports broadcasting
 human-resources|hr, hiring, management, recruiting
 hospitality-and-tourism|hotels, hotel management, travel, event planning, events, restaurants, culinary, cooking, chef, tourism, wedding planner, cruise
-supply-chain-and-logistics|shipping, logistics, operations management, trucking, warehouse
-psychology|counseling, therapy, therapist, mental health, behavior, neuropsychology, abnormal psychology
+supply-chain-and-logistics|shipping, logistics, operations management, trucking, warehouse, maritime, merchant marine
+psychology|counseling, therapy, therapist, mental health, behavior, neuropsychology, abnormal psychology, psychiatrist
 criminal-justice-and-criminology|police, law enforcement, fbi, homeland security, fire science, firefighter, crime, detective, prison, corrections
-political-science|politics, government, pre-law, prelaw, law school, lawyer, elections
-economics|money, business, markets
-sociology|society, social science, inequality, demographics
+political-science|politics, government, pre-law, prelaw, law school, lawyer, elections, politician, ppe, national security
+economics|money, business, markets, ppe
+sociology|society, social science, inequality, demographics, disability studies
 social-work|human services, counseling, therapist, foster care, helping people, mental health
-human-development-and-family-studies|child development, family, children, family therapy, aging, gerontology, child life
-anthropology|archaeology, archeology, culture, ancient history, museums, bones, fossils
-international-relations|international studies, global studies, diplomacy, diplomat, foreign service, military, peace studies
-legal-studies|law, pre-law, prelaw, law school, lawyer, attorney, paralegal, judge
+human-development-and-family-studies|child development, family, children, family therapy, aging, gerontology, child life, family science, home economics, family and consumer sciences
+anthropology|archaeology, archeology, culture, ancient history, museums, bones, fossils, museum studies
+international-relations|international studies, global studies, diplomacy, diplomat, foreign service, military, peace studies, rotc, national security, latin american studies, ir
+legal-studies|law, pre-law, prelaw, law school, lawyer, attorney, paralegal, judge, court reporter, court
 public-policy-and-administration|government, public administration, politics, nonprofit, city manager, fire science, homeland security, emergency management
 geography-and-mapping|gis, maps, travel, cartography, drones
 cognitive-science|brain, mind, thinking, psychology
-forensic-science|csi, crime lab, crime scene, detective, crime
-elementary-education|teaching, teacher, education, kids, children, school
+forensic-science|csi, crime lab, crime scene, detective, crime, forensics
+elementary-education|teaching, teacher, education, kids, children, school, stem education
 early-childhood-education|preschool, teaching, teacher, education, kids, children, daycare, kindergarten
-special-education|teaching, teacher, education, disabilities, autism, sign language
-secondary-education|teaching, teacher, education, high school teacher, middle school, music education, art education, physical education, pe, math education, coach, health education
-english-literature-and-writing|creative writing, books, reading, author, poetry, literature, pre-law, prelaw, law school, publishing, humanities, liberal arts
-history|museums, ancient history, pre-law, prelaw, law school, classics, humanities, liberal arts, art history
-world-languages|spanish, french, german, chinese, mandarin, japanese, korean, arabic, italian, latin, translation, foreign languages, study abroad, asl
-philosophy|ethics, logic, pre-law, prelaw, law school, humanities, liberal arts
+special-education|teaching, teacher, education, disabilities, autism, sign language, disability, disability studies
+secondary-education|teaching, teacher, education, high school teacher, middle school, music education, art education, physical education, pe, math education, coach, health education, math teacher, stem education, science teacher
+english-literature-and-writing|creative writing, books, reading, author, poetry, literature, pre-law, prelaw, law school, publishing, humanities, liberal arts, technical writing
+history|museums, ancient history, pre-law, prelaw, law school, classics, humanities, liberal arts, art history, museum studies, library and museum
+world-languages|spanish, french, german, chinese, mandarin, japanese, korean, arabic, italian, latin, translation, foreign languages, study abroad, asl, asl interpreter, latin american studies, foreign language
+philosophy|ethics, logic, pre-law, prelaw, law school, humanities, liberal arts, ppe
 religious-studies|theology, religion, ministry, divinity, bible, pastor
 ethnic-and-gender-studies|african american studies, black studies, chicano studies, latino studies, native american studies, asian american studies, women's studies, lgbtq studies, queer studies, american studies, social justice
 linguistics|languages, grammar, translation, sign language
-communication-and-media-studies|communications, digital media, social media, media, public speaking, broadcasting, radio, podcasting, influencer
-studio-art|fine art, art, painting, drawing, photography, art history, sculpture, ceramics, illustration, tattoo, art therapy
+communication-and-media-studies|communications, digital media, social media, media, public speaking, broadcasting, radio, podcasting, influencer, comms, sports broadcasting
+studio-art|fine art, art, painting, drawing, photography, art history, sculpture, ceramics, illustration, tattoo, art therapy, fine arts, jewelry, printing, printmaking
 public-relations-and-advertising|pr, publicity, advertising, social media, influencer, event planning
-music|music production, music education, music business, singing, band, choir, songwriting, dance, dj, music therapy, audio engineering, piano, guitar
-theatre|theater, drama, acting, actor, dance, dancing, musical theatre, musical theater, stage, performing arts, choreography, costume design
+music|music production, music education, music business, singing, band, choir, songwriting, dance, dj, music therapy, audio engineering, piano, guitar, arts management
+theatre|theater, drama, acting, actor, dance, dancing, musical theatre, musical theater, stage, performing arts, choreography, costume design, arts management, stage management
 film-and-video-production|movies, filmmaking, cinema, tv, television, photography, youtube, video editing, director
-journalism|news, reporting, broadcasting, podcasting, magazines, writing, sports journalism
-graphic-design|design, logos, illustration, visual design, web design, industrial design, product design, digital art, typography
+journalism|news, reporting, broadcasting, podcasting, magazines, writing, sports journalism, sports broadcasting, technical writing
+graphic-design|design, logos, illustration, visual design, web design, industrial design, product design, digital art, typography, packaging, toy design, printing
 interior-design|decorating, home design, furniture
 animation|cartoons, anime, 3d, digital art, visual effects, drawing, illustration, pixar
 fashion-design|clothes, fashion merchandising, sewing, textiles, costume design, style, fashion

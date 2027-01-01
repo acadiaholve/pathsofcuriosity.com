@@ -59,6 +59,12 @@ def chips(slugs, up):
     names, field = _all()[:2]
     return '<ul class="mj-chips">' + "".join(f'<li><a class="mj-{field[g]}" href="{up}majors/{g}.html">{e(names[g])}</a></li>' for g in slugs) + "</ul>"
 
+# Jobs that start with a plan like pre-med (plans.py), besides the ones each plan lists itself
+PLANS = {"pediatrician": "pre-med", "judge": "pre-law", "judicial-law-clerk": "pre-law", "nurse-practitioner": "pre-nursing", "school-counselor": "therapist", "biomedical-engineer": "engineering", "electrical-engineer": "engineering", "chemical-engineer": "engineering"}
+def plan_for_job(slug, up):
+    by = {p["id"]: p for p in majors.plan_list()}; i = PLANS.get(slug) or next((p["id"] for p in by.values() if slug in [j[3] for j in p["job"]]), None)
+    return f'<p class="mj-plan" style="margin-top:12px">Just starting to plan? See <a href="{up}majors/{i}.html">{e(by[i]["name"])}: which majors fit and what comes next</a>.</p>' if i else ""
+
 def quiz_majors(job_slugs):
     """What the career quiz needs: majors for each job, and the hidden tiles it picks from."""
     by = {j: for_job(j, 3) for j in job_slugs if for_job(j)}
