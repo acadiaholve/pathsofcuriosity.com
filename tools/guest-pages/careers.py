@@ -529,6 +529,77 @@ def guest_section(g):
   <div class="btns"><a class="btn" href="../careers.html">All {len(CAREERS)} jobs</a><a class="btn" href="../majors.html">All 100 majors</a></div>
 </div></section>'''
 
+# ---------- how each job connects to the show (careers.html) ----------
+# series number -> job slug -> (guest, line). [Name] in the line links to that guest's page. Order is the order on the page:
+# work our guests do or have done comes first. Every line must be true to the transcript or the guest's introduction.
+SHOWN = {
+    1: {
+        "emergency-physician": (WA, "[Dr. Gabriel Wardi] does this job."),
+        "pediatrician": (PA, "[Dr. Natalie Pageler] is a pediatrician who cares for very sick children."),
+        "hospital-manager": (L, "[Dr. Christopher Longhurst]* runs a children\u2019s hospital."),
+        "chief-information-officer": (PA, "[Dr. Natalie Pageler] does this job now."),
+        "health-informatics-specialist": (AM, "[Dr. Julia Adler-Milstein] leads this kind of work at UCSF."),
+        "epidemiologist": (HO, "[Dr. Erin Holve]* calls it \u201cthe science of public health.\u201d"),
+        "computer-scientist": (GO, "[Dr. Mayank Goel] builds health tools that run on phones and watches."),
+        "biomedical-engineer": (WA, "[Dr. Gabriel Wardi] studied this before medical school."),
+        "management-consultant": (AM, "[Dr. Julia Adler-Milstein] started her career in this job."),
+        "research-assistant": (AM, "[Dr. Julia Adler-Milstein] found out she loved research in this job."),
+        "registered-nurse": (L, "[Dr. Christopher Longhurst]* wants AI to give nurses more time with patients."),
+        "medical-scribe": (WA, "[Dr. Gabriel Wardi] talks about how AI is changing this job."),
+    },
+    2: {
+        "lawyer": (WE, "[Nathan Wessler] does this job. He argued a privacy case at the Supreme Court."),
+        "judicial-law-clerk": (WE, "[Nathan Wessler] did this for a year after law school."),
+        "community-organizer": (WE, "[Nathan Wessler] did this before law school."),
+        "judge": (GR, "[Dr. Maura Grossman] says she\u2019d choose this if she started over."),
+        "clinical-psychologist": (GR, "[Dr. Maura Grossman] did this for close to a decade before law school."),
+        "school-counselor": (LE, "[Jennifer Leonard] was a career counselor for law students."),
+        "musician": (SR, "[Dr. Ramesh Srinivasan] played in bands in college. He says it shaped how he sees the world."),
+        "policy-analyst": (OK, "[Clarence Okoh] explains why AI needs people who can write better rules."),
+        "ai-auditor": (LE, "[Jennifer Leonard] expects this to be one of the new jobs AI creates."),
+        "information-security-analyst": (WE, "[Nathan Wessler] talks about the people who keep our messages private."),
+    },
+    3: {
+        "economist": (BH, "[Dr. Syon Bhanot] does this job. So does Aaron Klein."),
+        "ethnographer": (RO, "[Dr. Alex Rosenblat] does this job. She rode along with gig drivers in 25 cities."),
+        "journalist": (RO, "[Dr. Alex Rosenblat] now works in a newsroom."),
+        "financial-analyst": (DI, "[Dr. Berkeley Dietvorst] planned on a job in finance, then got curious about how people predict."),
+        "chemical-engineer": (SA, "[Dr. Jathan Sadowski] was studying for this until one philosophy class."),
+        "rideshare-driver": (RO, "[Dr. Alex Rosenblat] wrote a book about drivers managed by an app."),
+        "bank-loan-officer": (KL, "[Aaron Klein] explains how loans went from a banker\u2019s opinion to a computer score."),
+        "farm-equipment-mechanic": (SA, "[Dr. Jathan Sadowski] calls the mechanic \u201ca role model.\u201d"),
+        "farmer": (SA, "[Dr. Jathan Sadowski] explains why farmers are fighting to fix their own tractors."),
+    },
+    4: {
+        "physicist": (WH, "[Dr. Daniel Whiteson] does this job. So do most of the guests in this series."),
+        "astronomer": (ZE, "[Dr. Michael Zevin] does this job, at a planetarium."),
+        "college-professor": (GH, "[Dr. Shohini Ghose] does this job. So do more than half of our guests."),
+        "writer": (WH, "[Dr. Daniel Whiteson] writes books about space and physics."),
+        "podcast-producer": (WH, "[Dr. Daniel Whiteson] does this too. So do we."),
+        "cartoonist": (WH, "[Dr. Daniel Whiteson] makes his books with cartoonists."),
+        "high-school-teacher": (SP, "[Dr. Artemis Spyrou] planned to do this when she started college."),
+        "electrical-engineer": (OS, "[Dr. Brian O\u2019Shea] started college in this."),
+        "software-developer": (OS, "[Dr. Brian O\u2019Shea] says learning to program is how you understand computers."),
+        "machinist": (KU, "[Dr. Noah Kurinsky] learned from machinists how to build things well."),
+        "electrician": (GH, "[Dr. Shohini Ghose] says quantum computers need this work."),
+        "plumber": (GH, "[Dr. Shohini Ghose] says quantum computers need this work too."),
+        "project-manager": (GH, "[Dr. Shohini Ghose] says the quantum industry needs this skill."),
+    },
+}
+# Left out of careers.html because a guest only named the job in passing
+LEFT_OUT = {"respiratory-therapist", "medical-receptionist", "nurse-practitioner", "physician-assistant", "veterinarian", "biostatistician", "chef"}
+_placed = [s for jobs in SHOWN.values() for s in jobs]
+if len(_placed) != len(set(_placed)) or set(_placed) | LEFT_OUT != set(BY) or set(_placed) & LEFT_OUT:
+    sys.exit("careers.py: every job must be in SHOWN once, or in LEFT_OUT")
+
+def link_line(slug, line):
+    """The line under a job's name that says which guest it came from."""
+    a, rest = line.split("]", 1)
+    fam = ""
+    if rest.startswith("*"): fam, rest = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>', rest[1:]
+    if (slug in FAMILY) != bool(fam): sys.exit(f"careers.py: family asterisk missing or not needed: {line}")
+    return f'<p class="job-from"><a href="guests/{slug}.html">{e(a[1:])}</a>{fam}{e(rest)}</p>'
+
 # ---------- pages ----------
 def schooling(c):
     f = facts(c)
@@ -635,25 +706,27 @@ def star(what):
     """Asterisk that leads to the note at the bottom of the library."""
     return f'<a class="fn" href="#pay-note" aria-label="Note about {e(what)}">*</a>'
 
-def library_body(gs):
+def library_body(gs, series):
     year = max(f["pay_year"] for f in FACTS["jobs"].values())
-    n = sum(c["school"] == "none" for c in CAREERS)
+    shown = [BY[s] for jobs in SHOWN.values() for s in jobs]
+    n = sum(c["school"] == "none" for c in shown)
     groups = ""
-    for key, (title, q) in FIELDS.items():
+    for q, jobs in SHOWN.items():
+        title = series[q]["title"]
         cards = ""
-        for c in [x for x in CAREERS if x["field"] == key]:
-            f = facts(c)
+        for slug, (guest, line) in jobs.items():
+            c = BY[slug]; f = facts(c)
             pay = f'Typical pay: {money(f["pay"])} {"an hour" if hourly(f) else "a year"}{star("pay for " + c["name"])}' if f else "No official pay figure yet"
             names = " ".join(gs[s]["name"] for s in guests_of(c))
-            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3><p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}{star("schooling for " + c["name"]) if c["school"] == "none" else ""}</p></li>'''
-        groups += f'<section class="job-group" aria-labelledby="f-{key}"><h2 id="f-{key}">{title}</h2><ul class="jobs">{cards}</ul></section>'
+            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + FIELDS[c["field"]][0] + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3>{link_line(guest, line)}<p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}{star("schooling for " + c["name"]) if c["school"] == "none" else ""}</p></li>'''
+        groups += f'''<section class="job-group" aria-labelledby="s-{q}"><h2 id="s-{q}">{e(title)}</h2><p class="job-series">Jobs from our {["health", "law", "behavior", "science"][q - 1]} series. <a href="series/2026-q{q}.html">Meet the six guests</a></p><ul class="jobs">{cards}</ul></section>'''
     btn = '<button class="btn" type="button" data-school="all" aria-pressed="true">All jobs</button>' + "".join(
         f'<button class="btn" type="button" data-school="{k}" aria-pressed="false">{v}</button>' for k, v in SCHOOL.items())
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For students, families and counselors</p>
   <h1>Career library</h1>
-  <p class="lede">{len(CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, how people get in and what AI is changing. You can start {n} without a four-year degree.</p>
+  <p class="lede">There are thousands of jobs out there. These {len(shown)} came up in our interviews, and each one shows you who to listen to. You can start {n} without a four-year degree.</p>
   <div class="btns"><a class="btn" href="career-quiz.html">Not sure? Take the career quiz</a><a class="btn" href="majors.html">Thinking about college majors?</a></div>
 </div></div>
 <div class="wrap job-lib">
@@ -665,6 +738,7 @@ def library_body(gs):
   </div>
   {said("clarence-okoh", "a lot of the jobs I\u2019ve done didn\u2019t actually exist when I was a kid.", "[Clarence Okoh], civil rights lawyer")}
   {groups}
+  <p class="note" id="family-note" tabindex="-1"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>
   <p class="note" id="pay-note" tabindex="-1"><span aria-hidden="true">* </span>Pay is the {year} U.S. midpoint, and pay, schooling and outlook come from the Department of Labor (<a href="https://www.mynextmove.org/">My Next Move</a> and <a href="https://www.onetonline.org/">O*NET OnLine</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, wording shortened). Pay where you live may differ, so check your own state. \u201cNo four-year degree needed\u201d jobs may still take training, a license or a two-year degree. Quotes are from our interviews. <a href="index.html?page=careers.html#mistake">Spot a mistake? Tell us.</a></p>
 </div>
 </main>'''

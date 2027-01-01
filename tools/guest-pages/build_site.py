@@ -719,7 +719,7 @@ def career_page(title, desc, up, page, body, extra="", game=False):
 def career_pages(gs):
     by = {g["slug"]: g for g in gs}
     out = {"careers.html": career_page(f"Career library: {len(careers.CAREERS)} jobs and how AI is changing work{SUFFIX}", f"{len(careers.CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, the ways in and what AI is changing.",
-                                       "", "Career library", careers.library_body(by))}
+                                       "", "Career library", careers.library_body(by, SERIES))}
     for c in careers.CAREERS:
         out[careers.href(c)] = career_page(f"{c['name']} career: pay, schooling and daily work{SUFFIX}", f"{c['what']} Pay, ways in and what our guests said.",
                                            "../", f"Career {c['name']}", careers.career_body(c, by, qr_svg(f"{SITE}/{careers.href(c)}?src=qr")),
