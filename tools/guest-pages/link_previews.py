@@ -59,7 +59,7 @@ def cards():
     add("press.html", "press", "Press kit", "Press", "Fact sheet, story ideas, guest list and photos", SITE_ICONS["mail"])
     add("careers.html", "careers", "For students", "Career Library", "What the work is like, what it pays and how people get in", SITE_ICONS["compass"])
     add("career-quiz.html", "career-quiz", "For students", "Career Quiz", "Find an episode to start with and jobs to look up", SITE_ICONS["spark"])
-    add("games.html", "games", "For students", "Play a Game", "Try a small part of 51 jobs", SITE_ICONS["spark"])
+    add("games.html", "games", "For students", "Play a Game", "Try a small part of 44 jobs", SITE_ICONS["spark"])
     for rel, v in visitor_pages.PAGES.items():
         img, *words, icon = v["card"]; add(rel, img, *words, SITE_ICONS[icon])
     # Each job page shares the library's picture

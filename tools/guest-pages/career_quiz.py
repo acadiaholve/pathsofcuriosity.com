@@ -87,10 +87,10 @@ GUESTS = {
     WH: "space:3 arts:2.5 make:3", SP: "space:3 learn dig:2 fix", ZE: "space:3 learn make care", OS: "space:3 tech numbers:3", KU: "space:3 tech hands fix:3", GH: "space:2 tech:2 hands dig plan make",
 }
 JOBS = {
-    "registered-nurse": "health:3 care:3", "respiratory-therapist": "health:3 care:2 fix", "medical-receptionist": "health:3 plan:2 care", "medical-scribe": "health:3 make dig",
-    "pediatrician": "health:3 care:2 dig learn:0.5", "emergency-physician": "health:3 care:2 plan", "nurse-practitioner": "health:3 care:3 dig:0.5", "physician-assistant": "health:3 care:2 fix",
-    "veterinarian": "health:3 care:2 hands fix:0.5", "health-informatics-specialist": "health:3 tech:2 numbers", "hospital-manager": "health:3 plan:3", "chief-information-officer": "tech:3 health plan:3",
-    "epidemiologist": "health:3 dig:3", "biostatistician": "health:3 numbers:3", "biomedical-engineer": "health:2 tech:2 fix:3", "clinical-psychologist": "health:3 care:2 dig learn:0.5",
+    "registered-nurse": "health:3 care:3", "medical-scribe": "health:3 make dig",
+    "pediatrician": "health:3 care:2 dig learn:0.5", "emergency-physician": "health:3 care:2 plan", 
+    "health-informatics-specialist": "health:3 tech:2 numbers", "hospital-manager": "health:3 plan:3", "chief-information-officer": "tech:3 health plan:3",
+    "epidemiologist": "health:3 dig:3", "biomedical-engineer": "health:2 tech:2 fix:3", "clinical-psychologist": "health:3 care:2 dig learn:0.5",
     "community-organizer": "law:3 argue:2 plan:2", "lawyer": "law:3 argue:3", "judge": "law:3 dig argue:2", "judicial-law-clerk": "law:3 dig:2 make", "policy-analyst": "law:3 money dig:2 argue",
     "ai-auditor": "law:2 tech:3 dig:2", "journalist": "arts:2 law:2 dig:2 make:2 argue",
     "rideshare-driver": "money hands:2 care plan", "bank-loan-officer": "money:3 care:2", "research-assistant": "learn:2 health money space dig:3 numbers", "high-school-teacher": "learn:3 care:2 make",
@@ -98,7 +98,7 @@ JOBS = {
     "management-consultant": "money:3 plan:3", "project-manager": "tech:3 plan:3", "software-developer": "tech:3 numbers:3", "information-security-analyst": "tech:3 law:2 dig numbers",
     "computer-scientist": "tech:3 numbers:2 dig:2", "electrical-engineer": "tech:3 space hands fix:3", "chemical-engineer": "tech:2 space:2 fix:2 dig", "physicist": "space:3 dig:3 numbers", "astronomer": "space:3 numbers:2 dig",
     "electrician": "hands:3 tech fix:3", "plumber": "hands:3 fix:3", "machinist": "hands:3 space:2 numbers fix:2", "farm-equipment-mechanic": "hands:3 tech:2 fix:3", "farmer": "hands:3 care plan fix",
-    "chef": "hands:3 arts:2 make:2 plan", "cartoonist": "arts:3 make:3", "musician": "arts:3 make:2 learn", "podcast-producer": "arts:3 tech plan make:2", "writer": "arts:3 dig:2 make:2",
+    "cartoonist": "arts:3 make:3", "musician": "arts:3 make:2 learn", "podcast-producer": "arts:3 tech plan make:2", "writer": "arts:3 dig:2 make:2",
 }
 
 def tags(s):

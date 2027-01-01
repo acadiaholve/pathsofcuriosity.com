@@ -15,6 +15,7 @@ import html, json, pathlib, re, sys
 import connect
 from guest_quotes import said
 from job_games import GAMES
+from site_data import SERIES
 HERE = pathlib.Path(__file__).resolve().parent
 e = html.escape
 
@@ -38,8 +39,6 @@ WE, DU, GR, SR, OK, LE = "nathan-wessler", "veena-dubal", "maura-grossman", "ram
 BH, KL, RO, SA, TO, DI = "syon-bhanot", "aaron-klein", "alex-rosenblat", "jathan-sadowski", "kentaro-toyama", "berkeley-dietvorst"
 WH, SP, ZE, OS, KU, GH = "daniel-whiteson", "artemis-spyrou", "michael-zevin", "brian-oshea", "noah-kurinsky", "shohini-ghose"
 
-COMMUNITY = "partnering with those clinicians in the community is critical."
-CAREGIVERS = "we really need to gain the perspectives of all of our caregivers across the health system, our pediatricians, our nurses, our respiratory therapists, to understand which issues are coming up over and over."
 KEYBOARD = "The reality is that doctors spend more time in front of keyboards, and nurses spend more time in front of keyboards, than they used to."
 QUANTUM_TRADES = "building a quantum computer also needs things like electrical work and plumbing, which don't seem like they'd be quantum, but if those are trades you have experience in, they are absolutely useful."
 
@@ -53,20 +52,6 @@ job("registered-nurse", "Registered nurse", "health", "29-1141.00", "none",
     [(L, "You can go into medical school, veterinary school, or nursing school and help with healthcare.")],
     "Ask a hospital near you about volunteer programs for teens, and find out which community colleges near you offer nursing.",
     ai=(L, KEYBOARD, "Hospitals hope AI note-takers can ease this:"), guests=(PA,), edu="Two-year nursing degree, nursing diploma or bachelor\u2019s degree")
-job("respiratory-therapist", "Respiratory therapist", "health", "29-1126.00", "none",
-    "Respiratory therapists help people breathe, from newborns whose lungs are still growing to patients on a ventilator.",
-    ["Set up and run ventilators and oxygen equipment", "Test how well a patient\u2019s lungs are working", "Work with doctors and nurses when breathing gets worse"],
-    [("Two-year route", "Earn an associate\u2019s degree in respiratory therapy, then get a license to practice."),
-     ("Four-year route", "Some employers prefer a bachelor\u2019s degree.")],
-    [(PA, CAREGIVERS, "On whose voices matter when a hospital changes its technology:")],
-    "Take biology and chemistry, and look up how a ventilator works. Could you explain it to a friend in one minute?")
-job("medical-receptionist", "Medical receptionist", "health", "43-6013.00", "none",
-    "This is often the first person a patient meets. They book visits, handle forms and insurance, and keep the office running.",
-    ["Greet patients and answer calls", "Schedule visits and tests", "Handle insurance forms and records, and keep them private"],
-    [("Start after high school", "Jobs typically ask for a high school diploma and office, computer and English skills."),
-     ("Add a certificate", "Medical offices use their own vocabulary. Most community colleges offer courses that teach it.")],
-    [(RO, "Typically, when a patient registers for an appointment, they either receive a link on their phone or they're handed a tablet, and someone says, \"Please fill this out and hand it back when you're done.\"", "She studies whether patients get a real choice on those screens:")],
-    "Next time you\u2019re handed a form at a clinic, read it. Which parts are required, and which are optional?")
 job("medical-scribe", "Medical scribe", "health", "31-9094.00", "none",
     "Scribes and transcriptionists turn what doctors and patients say into clear medical records.",
     ["Listen to visits or recordings and write them up", "Catch mistakes and missing details", "Learn medical words quickly"],
@@ -92,26 +77,6 @@ job("emergency-physician", "Emergency physician", "health", "29-1214.00", "grad"
      (WA, "I didn't know anyone who worked in a hospital. I just asked to volunteer there, and it worked out quite well.")],
     "Take a first aid and CPR class. Then ask a local hospital about volunteering.",
     ai=(WA, "I think we're probably going to start to see chatbots powered by large language models being used to help triage people, potentially even before they show up to the emergency department."))
-job("nurse-practitioner", "Nurse practitioner", "health", "29-1171.00", "grad",
-    "Nurse practitioners are nurses with extra training. They can examine patients, diagnose illness and prescribe medicine.",
-    ["See patients for checkups and illness", "Order and read tests", "Explain treatment choices, including what they cost"],
-    [("Start as a nurse", "Become a registered nurse first. An associate\u2019s or a bachelor\u2019s degree can get you there."),
-     ("Then a master\u2019s degree", "Nurse practitioners need at least a master\u2019s degree, a nursing license and, in most states, a certification.")],
-    [(L, COMMUNITY, "On working with nurse practitioners, physician assistants and family doctors in the towns where children live:")],
-    "Compare the training for a nurse, a nurse practitioner and a doctor. Put the years side by side.")
-job("physician-assistant", "Physician assistant", "health", "29-1071.00", "grad",
-    "Physician assistants, or PAs, examine patients, diagnose illness and treat it as part of a doctor\u2019s team.",
-    ["Examine and treat patients", "Set broken bones or help in surgery", "Order X-rays and blood tests"],
-    [("The route", "Finish college, then earn a master\u2019s degree from an approved PA program and get a license.")],
-    [(L, COMMUNITY, "On working with nurse practitioners, physician assistants and family doctors in the towns where children live:")],
-    "Ask a PA at your own doctor\u2019s office what drew them to the job.")
-job("veterinarian", "Veterinarian", "health", "29-1131.00", "grad",
-    "Veterinarians look after pets, farm animals and wildlife, and some do research or keep the food supply safe.",
-    ["Examine animals and give vaccines", "Do surgery and dental work", "Teach owners how to care for their animals"],
-    [("The route", "Take plenty of science in college, then earn a Doctor of Veterinary Medicine degree, usually four years, and pass a licensing exam."),
-     ("Start with animals", "Time with animals helps you find out early if you love it. It also helps when you apply, because vet schools are competitive.")],
-    [(L, "I guarantee you that we'll still have veterinarians and doctors and others delivering healthcare in ten years.")],
-    "Volunteer at a shelter, a farm or a wildlife rescue, and write down what the vet does there.")
 job("health-informatics-specialist", "Health informatics specialist", "health", "15-1211.01", "college",
     "Informatics specialists make a hospital\u2019s technology work for the people who use it.",
     ["Redesign the screens nurses and doctors use", "Test new software before it reaches patients", "Protect the privacy of health records"],
@@ -144,12 +109,6 @@ job("epidemiologist", "Epidemiologist", "health", "19-1041.00", "grad",
     [("The usual route", "Most enter with a master\u2019s degree in public health.")],
     [(HO, "I would encourage any of your listeners who find themselves drawn to big, messy questions, things that are not going to get solved in a day and are not easy: take heart.")],
     "Look up your county health department\u2019s data on flu or another illness. What pattern do you see?")
-job("biostatistician", "Biostatistician", "health", "15-2041.01", "grad",
-    "Biostatisticians use math to answer health questions, such as whether a new drug really works.",
-    ["Help design studies", "Analyze results and test whether they could be luck", "Write up what the numbers do and don\u2019t show"],
-    [("The usual route", "Most jobs ask for a master\u2019s degree in statistics or math. Some first jobs are open with a bachelor\u2019s.")],
-    [(HO, "It includes biostatistics, biology, epidemiology, which is really the science of public health, economics, and systems thinking overall.", "On the mix of skills in health research:")],
-    "Take a statistics class. Then find a health headline and look for how many people were in the study.")
 job("biomedical-engineer", "Biomedical engineer", "health", "17-2031.00", "college",
     "Biomedical engineers design things that help people heal, from artificial joints to devices that spot illness early.",
     ["Design and test medical devices", "Work with doctors on what patients need", "Check that equipment is safe"],
@@ -407,13 +366,6 @@ job("farmer", "Farmer or rancher", "trades", "11-9013.00", "none",
     [(SA, "you might own the vehicle, the big hunk of metal and rubber, but you're still licensing, still renting, the software.", "On farmers and the fight over who may repair a tractor:")],
     "Visit a farm or a farmers market and ask what technology changed the work most.", guests=(TO,),
     note="Pay goes up and down a lot from year to year.", edu="It varies")
-job("chef", "Chef", "trades", "35-1011.00", "none",
-    "Chefs lead a kitchen. They create the menu, order the food and keep a busy team working together.",
-    ["Plan dishes and prices", "Train and lead cooks", "Keep the kitchen clean and safe"],
-    [("Learn on the job", "Many cooks start in a kitchen and work up."),
-     ("Culinary school", "Many chefs finish a certificate or a two-year program.")],
-    [(ZE, "Some of the odd things I've done include working with a chef at a Michelin-star restaurant to design a space-themed menu.")],
-    "Cook one meal for your family with a budget. Write down what it cost per person.")
 
 # ---------- Arts and media ----------
 job("cartoonist", "Cartoonist or illustrator", "arts", "27-1013.00", "none",
@@ -453,16 +405,16 @@ job("writer", "Writer or author", "arts", "27-3043.00", "college",
 
 # Extra words the search box should find, for topics that aren't in a job's own text
 TAGS = {
-    "astronomer": "space stars", "physicist": "space quantum particles math", "veterinarian": "vet pets animals", "musician": "music band singing", "cartoonist": "art drawing comics",
-    "podcast-producer": "audio radio sound", "chef": "food cooking restaurant", "farmer": "food animals outdoors", "farm-equipment-mechanic": "cars engines repair tractor", "rideshare-driver": "uber lyft car",
+    "astronomer": "space stars", "physicist": "space quantum particles math", "musician": "music band singing", "cartoonist": "art drawing comics",
+    "podcast-producer": "audio radio sound", "farmer": "food animals outdoors", "farm-equipment-mechanic": "cars engines repair tractor", "rideshare-driver": "uber lyft car",
     "electrician": "construction building trade apprentice", "plumber": "construction building trade apprentice", "machinist": "metal manufacturing trade apprentice", "software-developer": "coding programming games apps",
     "computer-scientist": "coding programming ai machine learning", "information-security-analyst": "cybersecurity hacking privacy", "financial-analyst": "money investing stocks banking", "bank-loan-officer": "money banking",
-    "economist": "money behavior", "clinical-psychologist": "mental health therapy therapist", "biostatistician": "math statistics data", "epidemiologist": "public health data", "emergency-physician": "doctor er hospital",
-    "pediatrician": "doctor children kids", "physician-assistant": "pa doctor", "registered-nurse": "nursing rn hospital", "nurse-practitioner": "nursing", "high-school-teacher": "teaching education", "college-professor": "teaching research",
+    "economist": "money behavior", "clinical-psychologist": "mental health therapy therapist", "epidemiologist": "public health data", "emergency-physician": "doctor er hospital",
+    "pediatrician": "doctor children kids", "registered-nurse": "nursing rn hospital", "high-school-teacher": "teaching education", "college-professor": "teaching research",
     "school-counselor": "education guidance", "lawyer": "attorney court law", "judge": "court law", "judicial-law-clerk": "court law", "policy-analyst": "government politics", "community-organizer": "activism government politics civil rights",
     "ai-auditor": "ethics fairness bias", "journalist": "news writing reporter", "writer": "books author", "research-assistant": "science data", "electrical-engineer": "engineering electronics", "chemical-engineer": "engineering chemistry",
     "biomedical-engineer": "engineering devices", "health-informatics-specialist": "data technology hospital", "chief-information-officer": "technology it", "ethnographer": "people culture anthropology", "management-consultant": "business",
-    "project-manager": "business planning quantum", "hospital-manager": "business leadership", "medical-receptionist": "front desk office",
+    "project-manager": "business planning quantum", "hospital-manager": "business leadership", 
 }
 
 # ---------- checks and lookups ----------
@@ -586,11 +538,11 @@ SHOWN = {
         "project-manager": (GH, "[Dr. Shohini Ghose] says the quantum industry needs this skill."),
     },
 }
-# Left out of careers.html because a guest only named the job in passing
-LEFT_OUT = {"respiratory-therapist", "medical-receptionist", "nurse-practitioner", "physician-assistant", "veterinarian", "biostatistician", "chef"}
+# Jobs a guest only named in passing, taken out Jan 1, 2027 (Acadia). Their old addresses lead to careers.html.
+LEFT_OUT = ("respiratory-therapist", "medical-receptionist", "nurse-practitioner", "physician-assistant", "veterinarian", "biostatistician", "chef")
 _placed = [s for jobs in SHOWN.values() for s in jobs]
-if len(_placed) != len(set(_placed)) or set(_placed) | LEFT_OUT != set(BY) or set(_placed) & LEFT_OUT:
-    sys.exit("careers.py: every job must be in SHOWN once, or in LEFT_OUT")
+if sorted(_placed) != sorted(BY): sys.exit("careers.py: every job must be in SHOWN exactly once")
+SERIES_OF = {s: q for q, jobs in SHOWN.items() for s in jobs}
 
 def link_line(slug, line):
     """The line under a job's name that says which guest it came from."""
@@ -639,7 +591,7 @@ def game(c):
 
 def career_body(c, gs, qr):
     up = "../"; f = facts(c)
-    field, q = FIELDS[c["field"]]
+    q = SERIES_OF[c["slug"]]; field = SERIES[q]["title"]
     day = "".join(f"<li>{e(d)}</li>" for d in c["day"])
     paths = "".join(f"<li><h3>{e(a)}</h3><p>{e(b)}</p></li>" for a, b in c["paths"])
     quotes = "".join(quote_html(x, gs, up) for x in c["quotes"])
@@ -659,9 +611,8 @@ def career_body(c, gs, qr):
     heard = [gs[s] for s in guests_of(c)]
     listen = "".join(f'<li><a class="btn" href="{up}guests/{g["slug"]}.html">{e(g["name"])}</a></li>' for g in heard)
     fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c)) else ""
-    same = [x for x in CAREERS if x["field"] == c["field"] and x is not c]
-    i = CAREERS.index(c)
-    same = sorted(same, key=lambda x: (abs(CAREERS.index(x) - i)))[:5]
+    order = list(SHOWN[q]); i = order.index(c["slug"])
+    same = [BY[s] for s in sorted(order, key=lambda s: abs(order.index(s) - i))[1:6]]
     rel = "".join(f'<li><a href="{x["slug"]}.html">{e(x["name"])}</a> <span>{SCHOOL[x["school"]]}</span></li>' for x in same)
     note = f'<p class="fine">{e(c["note"])}</p>' if c["note"] else ""
     stamp = f'<p class="fine">Pay is for {f["pay_year"]}, United States. Source: U.S. Bureau of Labor Statistics, shown on O*NET OnLine and My Next Move by the U.S. Department of Labor, Employment and Training Administration (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). We shortened the wording. Checked {nice(FACTS["checked"])}.</p>' if f else ""
@@ -689,7 +640,7 @@ def career_body(c, gs, qr):
 <div class="wrap c-print"><div class="c-qr" aria-hidden="true">{qr}</div><p>Paths of Curiosity in an AI World, a free podcast about careers and AI.<br/>pathsofcuriosity.com/{href(c)}</p></div>
 <section class="band alt c-screen" aria-labelledby="listen"><div class="wrap">
   <h2 id="listen">Guests to hear next</h2><ul class="btns c-plain">{listen}</ul>
-  <h2 class="c-gap">More jobs in {e(field[0].lower() + field[1:])}</h2><ul class="job-links">{rel}</ul>
+  <h2 class="c-gap">More jobs from {e(field)}</h2><ul class="job-links">{rel}</ul>
   <div class="btns"><a class="btn gold" href="../careers.html">All {len(CAREERS)} jobs</a><button class="btn" type="button" data-print>Print this page</button></div>{fam}
 </div></section>
 </main>'''
@@ -706,13 +657,12 @@ def star(what):
     """Asterisk that leads to the note at the bottom of the library."""
     return f'<a class="fn" href="#pay-note" aria-label="Note about {e(what)}">*</a>'
 
-def library_body(gs, series):
+def library_body(gs):
     year = max(f["pay_year"] for f in FACTS["jobs"].values())
-    shown = [BY[s] for jobs in SHOWN.values() for s in jobs]
-    n = sum(c["school"] == "none" for c in shown)
+    n = sum(c["school"] == "none" for c in CAREERS)
     groups = ""
     for q, jobs in SHOWN.items():
-        title = series[q]["title"]
+        title = SERIES[q]["title"]
         cards = ""
         for slug, (guest, line) in jobs.items():
             c = BY[slug]; f = facts(c)
@@ -726,7 +676,7 @@ def library_body(gs, series):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For students, families and counselors</p>
   <h1>Career library</h1>
-  <p class="lede">There are thousands of jobs out there. These {len(shown)} came up in our interviews, and each one shows you who to listen to. You can start {n} without a four-year degree.</p>
+  <p class="lede">There are thousands of jobs out there. These {len(CAREERS)} came up in our interviews, and each one shows you who to listen to. You can start {n} without a four-year degree.</p>
   <div class="btns"><a class="btn" href="career-quiz.html">Not sure? Take the career quiz</a><a class="btn" href="majors.html">Thinking about college majors?</a></div>
 </div></div>
 <div class="wrap job-lib">

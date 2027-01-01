@@ -15,7 +15,7 @@ TABLES = [
     about="An AI predicts which families may miss a visit. One clinic books extra patients. Another calls to ask how it can help.",
     ask="Both clinics used the same prediction. What made one use fair and the other unfair?",
     path=["Studied engineering physics in college", "Went to medical school", "Got hooked on hospital computer systems while training to be a children\u2019s ICU doctor", "Now shapes safe AI for kids"],
-    jobs=["registered-nurse", "respiratory-therapist", "medical-receptionist", "pediatrician", "biomedical-engineer", "health-informatics-specialist"]),
+    jobs=["registered-nurse", "medical-scribe", "pediatrician", "emergency-physician", "biomedical-engineer", "health-informatics-specialist"]),
  dict(n=2, name="Law and public life", slug="clarence-okoh", start=1085, stop=1277, title="Will a person ever read your application?",
     job="Civil rights lawyer, TechTonic Justice", note="",
     about="What AI may do with a job application before any person sees it, from sorting resumes to scoring video interviews.",
@@ -37,9 +37,9 @@ TABLES = [
  dict(n=5, name="Hands-on and creative work", slug=None, title="Which parts of a job can AI do?",
     about="You don\u2019t need a four-year degree for any of these. Pick one and look it up, or use this sign.",
     work={"electrician": "Puts in, tests and repairs wiring", "plumber": "Puts in and repairs pipes for water, gas and steam", "machinist": "Makes precise metal parts, from car pistons to science gear",
-          "chef": "Leads a kitchen: the menu, the food orders and the team", "cartoonist": "Tells stories and explains ideas in pictures"},
+          "farm-equipment-mechanic": "Keeps tractors and harvesters running", "cartoonist": "Tells stories and explains ideas in pictures"},
     ask="Which parts of this job could AI help with? Which parts still need a person?",
-    jobs=["electrician", "plumber", "machinist", "chef", "cartoonist"]),
+    jobs=["electrician", "plumber", "machinist", "farm-equipment-mechanic", "cartoonist"]),
 ]
 
 PLAN = [(5, "Start", "Students write their first answer (page 1 of the passport)."),
@@ -49,7 +49,7 @@ PLAN = [(5, "Start", "Students write their first answer (page 1 of the passport)
 ROUND = ["Play the clip on the sign (2 to 4 minutes).", "Talk about the question together.", "Fill in one stop in your passport."]
 OPENING = "Name a job you\u2019d like to know more about. Why that one?"
 NEXT = [("One job to look up", "Find it in the career library."), ("One person to ask", "Who does this job, or knows someone who does?"), ("One thing to try", "A class, a club, a book or a visit.")]
-FACTS = "Training and pay for 51 jobs: pathsofcuriosity.com/careers"
+FACTS = "Training and pay for 44 jobs: pathsofcuriosity.com/careers"
 LICENSE = "Free to share and adapt for non-commercial use (CC BY-NC-SA 4.0)"
 COPY = "\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia & Alora Holve"
 
