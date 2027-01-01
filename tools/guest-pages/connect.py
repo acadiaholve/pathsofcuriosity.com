@@ -12,10 +12,8 @@ EXTRA = {
     "pediatrician": "biology biochemistry-and-molecular-biology health-sciences neuroscience",
     "emergency-physician": "biology biochemistry-and-molecular-biology health-sciences biomedical-engineering",
     "medical-scribe": "health-sciences biology health-information-and-informatics",
-    "medical-receptionist": "health-care-administration health-information-and-informatics",
     "health-informatics-specialist": "health-information-and-informatics nursing information-science",
     "chief-information-officer": "information-technology-and-information-systems computer-science business-administration",
-    "biostatistician": "statistics public-health mathematics",
     "judge": "legal-studies political-science philosophy history",
     "judicial-law-clerk": "legal-studies political-science english-literature-and-writing",
     "policy-analyst": "public-policy-and-administration political-science economics",
@@ -24,18 +22,14 @@ EXTRA = {
     "research-assistant": "psychology statistics data-science-and-analytics",
     "cartoonist": "studio-art animation graphic-design",
     "podcast-producer": "communication-and-media-studies journalism film-and-video-production",
-    "nurse-practitioner": "nursing health-sciences biology",
-    "chef": "hospitality-and-tourism food-science nutrition-and-dietetics",
 }
 
 # These replace what the guide gives, where the guide's own links would mislead
 ONLY = {
     "school-counselor": "psychology human-development-and-family-studies social-work",
     "bank-loan-officer": "finance business-administration economics accounting",
-    "physician-assistant": "health-sciences biology nursing kinesiology-and-exercise-science",
     "high-school-teacher": "secondary-education mathematics english-literature-and-writing history",
     "epidemiologist": "public-health biology statistics",
-    "veterinarian": "animal-and-veterinary-science biology",
     "clinical-psychologist": "psychology neuroscience cognitive-science",
     "journalist": "journalism english-literature-and-writing communication-and-media-studies political-science",
     "astronomer": "astronomy-and-astrophysics physics",
@@ -75,7 +69,7 @@ def quiz_majors(job_slugs):
 NEXT = {
     "study": [("majors.html", "See what AI is doing to 100 majors"), ("career-quiz.html", "Take the career quiz")],
     "not-sure": [("career-quiz.html", "Take the career quiz"), ("majors.html", "Browse 100 majors"), ("careers.html", "Look up a job")],
-    "jobs": [("careers.html", "See what AI is changing in 51 jobs"), ("majors.html", "Browse 100 majors")],
+    "jobs": [("careers.html", "See what AI is changing in 44 jobs"), ("majors.html", "Browse 100 majors")],
     "new-jobs": [("careers/ai-auditor.html", "Try being an AI auditor"), ("careers.html", "Look up more jobs")],
     "coding": [("careers/software-developer.html", "Try being a software developer"), ("majors/computer-science.html", "Computer science as a major")],
     "health-care": [("careers.html", "Look up health jobs"), ("majors.html#group-health", "Health majors")],

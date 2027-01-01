@@ -65,7 +65,7 @@ def release():
     return page("Press release: Paths of Curiosity in an AI World", body)
 
 # Example jobs named in the counselor guide; each must be marked "none" in careers.py
-EXAMPLES = ["registered nurse", "respiratory therapist", "electrician", "machinist", "chef"]
+EXAMPLES = ["registered nurse", "medical scribe", "electrician", "machinist", "musician"]
 
 def counselor():
     no_degree = [c for c in careers.CAREERS if c["school"] == "none"]

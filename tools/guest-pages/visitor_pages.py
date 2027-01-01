@@ -167,7 +167,7 @@ def teacher_page():
   <dl class="know-list v-know">
     <dt>20 minutes</dt><dd>Warm up, guess together, look back.</dd>
     <dt>Homework</dt><dd>The <a href="majors/challenge.html">three-major challenge</a>: pick three, vote and print a card.</dd>
-    <dt>Early finishers</dt><dd><a href="games.html">Try a small part of 51 jobs</a>.</dd>
+    <dt>Early finishers</dt><dd><a href="games.html">Try a small part of 44 jobs</a>.</dd>
     <dt>\u201cWill AI take my job?\u201d</dt><dd>\u201cNobody knows yet\u201d is an honest answer. Here is <a href="majors/for-counselors.html">what two studies found</a>.</dd>
     <dt>Standards</dt><dd>Common Core ELA {STD["sl1"][1]} (discussion) and {STD["sl4"][1]} (presenting evidence). We matched these ourselves.</dd>
   </dl>
@@ -313,7 +313,7 @@ def parent_page():
   <h2 id="more">Next step together</h2>
   <ul class="v-cols across">
     <li><h3><a href="families.html">Listen to an episode</a></h3><p>Pick one that fits your student.</p></li>
-    <li><h3><a href="games.html">Play a game</a></h3><p>Try a small part of 51 jobs.</p></li>
+    <li><h3><a href="games.html">Play a game</a></h3><p>Try a small part of 44 jobs.</p></li>
     <li><h3><a href="email-someone.html">Email someone</a></h3><p>Read it with them before they send it.</p></li>
   </ul>
 </section>

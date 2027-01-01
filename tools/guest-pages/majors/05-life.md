@@ -188,7 +188,7 @@ Explore the 3D brain at [BrainFacts](https://www.brainfacts.org/), a free site. 
 
 **Worth knowing:** Many neuroscience careers need graduate or medical school. A bachelor’s degree can also lead to lab, data or health jobs.
 
-On our site: [Physician assistant](https://pathsofcuriosity.com/careers/physician-assistant.html).
+
 
 ## Animal and veterinary science
 
@@ -232,7 +232,7 @@ Watch one animal for 20 minutes: a pet, a squirrel or a bird. Every 30 seconds, 
 | [Farmer, rancher or agricultural manager](https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm) | $89,900 | 3% decline | High school diploma |
 | [Biological technician](https://www.bls.gov/ooh/life-physical-and-social-science/biological-technicians.htm) | $57,510 | 7% growth | Bachelor’s |
 
-On our site: [Veterinarian](https://pathsofcuriosity.com/careers/veterinarian.html), [Farmer](https://pathsofcuriosity.com/careers/farmer.html).
+On our site: [Farmer](https://pathsofcuriosity.com/careers/farmer.html).
 
 ### Hear it from our guests
 

@@ -720,6 +720,8 @@ def career_pages(gs):
     by = {g["slug"]: g for g in gs}
     out = {"careers.html": career_page(f"Career library: {len(careers.CAREERS)} jobs and how AI is changing work{SUFFIX}", f"{len(careers.CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, the ways in and what AI is changing.",
                                        "", "Career library", careers.library_body(by))}
+    for old in careers.LEFT_OUT:
+        out[f"careers/{old}.html"] = f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="UTF-8"/><title>Career library</title><meta name="robots" content="noindex"/>\n<link rel="canonical" href="{SITE}/careers.html"/>\n<meta http-equiv="refresh" content="0; url=../careers.html"/></head>\n<body><p>This page has moved. <a href="../careers.html">Open the career library</a>.</p></body></html>\n'
     for c in careers.CAREERS:
         out[careers.href(c)] = career_page(f"{c['name']} career: pay, schooling and daily work{SUFFIX}", f"{c['what']} Pay, ways in and what our guests said.",
                                            "../", f"Career {c['name']}", careers.career_body(c, by, qr_svg(f"{SITE}/{careers.href(c)}?src=qr")),
@@ -727,7 +729,7 @@ def career_pages(gs):
     return out
 
 def games_page(gs):
-    top, end = head(f"Career games for teens: try {len(careers.CAREERS)} jobs{SUFFIX}", "Free one-minute games for students: spot the broken bone, light the LED, judge a case or plan a hospital shift. No sign-up, nothing saved.", "", "Games"), footer("")
+    top, end = head(f"Career games for teens: try {len(careers.CAREERS)} jobs{SUFFIX}", "Free one-minute games for students: spot the phishing email, light the LED, judge a case or plan a hospital shift. No sign-up, nothing saved.", "", "Games"), footer("")
     for c in ("job-games", "games"): top = top.replace("</head>", f'<link rel="stylesheet" href="css/{c}.css?v={ver(f"css/{c}.css")}"/>\n</head>', 1)
     return "".join([top, header("", "start"), games.body(gs), end.replace("</body>", f'<script src="js/job-games.js?v={ver("js/job-games.js")}"></script>\n<script src="js/games.js?v={ver("js/games.js")}"></script>\n</body>', 1)])
 
