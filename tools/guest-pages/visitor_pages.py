@@ -95,7 +95,7 @@ def email_page():
   <ul class="v-plan">{"".join(f'<li><span class="m">{a}</span><h3>{b}</h3><div><p>{c}</p></div></li>' for a, b, c in AFTER)}</ul>
   <div class="v-pair">{said("aaron-klein", "People will respond. You reached out to me, and I didn\u2019t know you.", "[Aaron Klein], economist, on saying yes to our interview")}
   {said("gabriel-wardi", "don\u2019t get discouraged if you reach out to someone you really want to work with and they don\u2019t respond.", "[Dr. Gabriel Wardi], emergency doctor")}</div>
-  <p class="v-print">Is it for one of our guests? <a href="index.html#ask">Send us the question</a>, and we may ask it in an interview.</p>
+  <p class="v-print">Want us to ask an expert for you? <a href="index.html#ask">Send us your question</a>, and we may ask it in a future interview.</p>
   {pdf_link("Email_Someone_low-ink.pdf", "Print a fill-in copy (PDF)")}
 </section>
 </div></main>'''

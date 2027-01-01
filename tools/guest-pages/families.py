@@ -55,6 +55,6 @@ def body(series, gs, guest_href):
 </div></section>
 <section aria-labelledby="ask"><div class="wrap">
   <h2 id="ask">Ask us anything</h2>
-  <p>Your student can <a href="index.html#ask">send a question for a guest</a> without a name or email. If they are under 13, please send it for them. You can also <a href="index.html#contact">write to us</a>.</p>
+  <p>Your student can <a href="index.html#ask">send us a question</a> for a future interview, without a name or email. If they are under 13, please send it for them. You can also <a href="index.html#contact">write to us</a>.</p>
 </div></section>
 </main>'''
