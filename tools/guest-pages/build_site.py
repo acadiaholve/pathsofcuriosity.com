@@ -515,7 +515,7 @@ def series_page(q, eps, gs):
 </div></div>
 <section aria-labelledby="eps"><div class="wrap">
   <h2 id="eps">Episodes</h2>
-  <ul class="grid">{cards}</ul>
+  <ul class="grid eps">{cards}</ul>
 </div></section>
 <section class="band alt" aria-labelledby="res"><div class="wrap">
   <h2 id="res">Free resources for Q{q}</h2>
@@ -531,7 +531,7 @@ def episodes_page(eps, gs, nxt):
     for q, s in SERIES.items():
         cards = "".join(ep_card(ep, by.get((q, ep["ep"])), up, True) for ep in eps if ep["q"] == q)
         n = cards.count('<li class="card"')
-        blocks += f'''<div class="series-block" data-q="q{q}" data-fold="{n} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span><a href="{series_href(q)}">Q{q} \u00b7 {e(s['title'])}</a></h3><p class="meta" style="color:var(--gray)">{e(s['sub'])}</p><ul class="grid">{cards}</ul></div>'''
+        blocks += f'''<div class="series-block" data-q="q{q}" data-fold="{n} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(q, 22)}</span><a href="{series_href(q)}">Q{q} \u00b7 {e(s['title'])}</a></h3><p class="meta" style="color:var(--gray)">{e(s['sub'])}</p><ul class="grid eps">{cards}</ul></div>'''
     filt = '<button class="btn" type="button" data-filter="all" aria-pressed="true">All topics</button>' + "".join(
         f'<button class="btn" type="button" data-filter="q{q}" aria-pressed="false">{e(s["title"])}</button>' for q, s in SERIES.items())
     filt += f'<button class="btn" type="button" data-filter="{NEXT["key"]}" aria-pressed="false">{e(NEXT["title"])}</button>'
@@ -549,7 +549,7 @@ def episodes_page(eps, gs, nxt):
 <section aria-labelledby="y2"><div class="wrap">
   <h2 id="y2">Year 2 \u00b7 {NEXT_YEAR} season</h2>
   <p>New episodes come out on the first and third Tuesday of each month.</p>
-  <div class="series-block" data-q="{NEXT['key']}" data-fold="{y2.count('<li class="card"')} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(NEXT['icon'], 22)}</span><a href="{next_href()}">Q{NEXT['q']} \u00b7 {e(NEXT['title'])}</a></h3><ul class="grid">{y2}</ul></div>
+  <div class="series-block" data-q="{NEXT['key']}" data-fold="{y2.count('<li class="card"')} episodes"><h3 class="with-icon"><span class="q-tile sm" aria-hidden="true">{q_icon(NEXT['icon'], 22)}</span><a href="{next_href()}">Q{NEXT['q']} \u00b7 {e(NEXT['title'])}</a></h3><ul class="grid eps">{y2}</ul></div>
 </div></section>
 <section aria-labelledby="y1"><div class="wrap">
   <h2 id="y1"><a href="year-1.html" style="color:inherit">Year 1 \u00b7 {YEAR} season</a></h2>
@@ -576,7 +576,7 @@ def topic_page(q, eps, gs):
   <p class="eyebrow">{yr} \u00b7 Q{qq}</p>
   <h2 id="run-{yr}-q{qq}">{e(ss['sub'])}</h2>
   <p>{e(ss['desc'])} <a href="../{series_href(qq)}">Series page with Path Finders</a></p>
-  <ul class="grid">{cards}</ul>
+  <ul class="grid eps">{cards}</ul>
   <h3 style="margin-top:28px">Free resources</h3>
   <ul class="btns" style="list-style:none">{res}</ul>
 </div></section>'''
@@ -622,7 +622,7 @@ def next_series_page(nxt):
 <section aria-labelledby="eps"><div class="wrap">
   <h2 id="eps">Episodes</h2>
   <p>Expected dates may change.</p>
-  <ul class="grid">{cards}</ul>
+  <ul class="grid eps">{cards}</ul>
 </div></section>
 </main>''', footer(up)])
 
