@@ -1,6 +1,6 @@
-"""The "Not sure where to start? Try ..." line on the home page and Start here.
+"""Guest suggestions: "Not sure where to start? Try ..." on the home page and Start here, and "Pick a first episode" on Families.
 
-Each visit shows one Year 1 guest picked at random, so every guest gets an equal turn. The browser picks:
+We never pick a favorite (Acadia, Jan 1, 2027): each visit shows guests picked at random, so every guest gets an equal turn. The browser picks:
 nothing is saved, sent or counted. With scripts off, the line points to the full list of guests.
 Each hook finishes the sentence "Try <guest> on ...", and must be something that guest talks about in the episode.
 """
@@ -34,18 +34,32 @@ HOOKS = {
     "shohini-ghose": "how a particle can be in more than one state at once",
 }
 
+# Families page: one guest from each series, under what the student is into. Six guests each, so turns stay equal.
+INTO = {1: "Likes health or medicine", 2: "Cares about fairness or the law", 3: "Is curious about people, money or apps", 4: "Loves space or science"}
+
+def _phrase(g, minutes, guest_href):
+    """<guest> on <hook> (N minutes)."""
+    if g["slug"] not in HOOKS: raise SystemExit(f"guest_pick.py: add {g['slug']} to HOOKS")
+    note = '<a href="year-1.html#family-note" aria-label="Family member, see note">*</a>' if g["family"] else ""
+    m = minutes(g)
+    length = f" ({m} minutes)" if m else ""
+    return f'<a href="{guest_href(g)}">{e(g["name"])}</a>{note} on {e(HOOKS[g["slug"]], quote=False)}{length}.'
+
+def _spot(id, picks, fallback):
+    """Shows one of the picks at random. The script sits right after its spot, so the guest is in place before the page is drawn."""
+    data = json.dumps(picks, ensure_ascii=False).replace("</", "<\\/")
+    return (f'<span id="{id}">{fallback}</span>'
+            f'<script>(function(p){{document.getElementById("{id}").innerHTML=p[Math.floor(Math.random()*p.length)]}})({data})</script>')
+
 def line(gs, minutes, guest_href):
     """The sentence after "Not sure where to start?", as HTML. minutes(g) is the episode length."""
-    missing = [g["slug"] for g in gs if g["slug"] not in HOOKS]
-    if missing: raise SystemExit(f"guest_pick.py: add these guests to HOOKS: {missing}")
-    picks = []
-    for g in gs:
-        note = '<a href="year-1.html#family-note" aria-label="Family member, see note">*</a>' if g["family"] else ""
-        hook = e(HOOKS[g["slug"]], quote=False)
-        m = minutes(g)
-        length = f" ({m} minutes)" if m else ""
-        picks.append(f'Try <a href="{guest_href(g)}">{e(g["name"])}</a>{note} on {hook}{length}.')
-    data = json.dumps(picks, ensure_ascii=False).replace("</", "<\\/")
-    # The script sits right after the line, so the guest is in place before the page is drawn
-    return (f'<span id="guest-pick">Try <a href="year-1.html#guests">any of our {len(gs)} guests</a>.</span>'
-            f'<script>(function(p){{document.getElementById("guest-pick").innerHTML=p[Math.floor(Math.random()*p.length)]}})({data})</script>')
+    return _spot("guest-pick", [f"Try {_phrase(g, minutes, guest_href)}" for g in gs],
+                 f'Try <a href="year-1.html#guests">any of our {len(gs)} guests</a>.')
+
+def by_interest(series, gs, minutes, guest_href, series_href, heads_up):
+    """One pick per interest for the Families page. heads_up(g) is true when "Before you listen" has a note on that guest."""
+    out = ""
+    for q, into in INTO.items():
+        picks = [_phrase(g, minutes, guest_href) + (' <a href="#before">Read this before you listen</a>.' if heads_up(g) else "") for g in gs if g["q"] == q]
+        out += f'<div><h3>{e(into)}</h3><p>{_spot(f"guest-pick-{q}", picks, f"""Any guest in <a href="{series_href(q)}">{e(series[q]["title"])}</a>.""")}</p></div>'
+    return out
