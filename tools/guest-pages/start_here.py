@@ -66,7 +66,7 @@ def body(series, q_icon, pick):
   <h2 id="questions">Got a question?</h2>
   <div class="ways">
     <div><h3 id="finder">See what our guests said</h3><p>\u201cWill AI take people\u2019s jobs?\u201d \u201cWhat should you study?\u201d Read their answers in the <a href="topic-finder.html">topic finder</a>.</p></div>
-    <div><h3 id="ask">Ask a future guest</h3><p><a href="index.html#ask">Send us your question</a> and we may ask it in an interview. We don\u2019t ask for your name or email.</p></div>
+    <div><h3 id="ask">Ask an expert</h3><p>What would you ask about their job, their path, or AI? <a href="index.html#ask">Send us your question</a>, and we may ask it in a future interview. We don\u2019t ask for your name or email.</p></div>
   </div>
 </div></section>
 <section class="band alt" aria-labelledby="careers"><div class="wrap">

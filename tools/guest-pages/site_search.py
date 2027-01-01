@@ -29,7 +29,7 @@ PAGES = [
     ("How we make it", "Who does what, and where AI helps.", "how-we-make-it.html", "ai use used chatgpt claude behind the scenes about trust sources process"),
     ("Be a guest", "What we talk about, and how it works.", "be-a-guest.html", "guest speaker interview apply invite expert join"),
     ("Press", "Fact sheet, story ideas and photos.", "press.html", "media reporter news interview photo photos logo newspaper article"),
-    ("Contact us", "Send a message or a question for a guest.", "index.html#contact", "email contact message guest ask speaker"),
+    ("Contact us", "Send a message, or a question for an expert.", "index.html#contact", "email contact message guest ask speaker"),
     ("Privacy", "What we collect, and what we don\u2019t.", "privacy.html", "privacy cookies data"),
 ]
 

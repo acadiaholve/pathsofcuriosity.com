@@ -934,7 +934,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
     <div class="contact-left">
       <h2 style="color:white;">Contact <em>us</em></h2>
       <p>Questions, ideas, or want to <a href="be-a-guest.html" style="color:#8fb0ff;">be a guest</a>? We’d love to hear from you.</p>
-      <p><strong style="color:white;">Students:</strong> <a href="#ask" style="color:#8fb0ff;">Send a question for a guest</a>, and we may ask it in an interview.</p>
+      <p><strong style="color:white;">Students:</strong> What would you ask an expert about their job, their path, or AI? <a href="#ask" style="color:#8fb0ff;">Send us your question</a>, and we may ask it in a future interview.</p>
       <div class="contact-channels">
         <div class="contact-channel">
           <div class="channel-icon" aria-hidden="true"><svg class="q-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2" stroke="#5b87f5"/><path d="m3.5 7 8.5 6 8.5-6" stroke="#e8b84b"/></svg></div>
@@ -955,7 +955,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
         <span id="mistake"></span>
         <div class="form-group" id="ask">
           <label for="cf-topic">What are you sending?</label>
-          <select id="cf-topic" name="topic"><option>A message</option><option>A question for a guest</option><option>I spotted a mistake</option></select>
+          <select id="cf-topic" name="topic"><option>A message</option><option>A question for an expert</option><option>I spotted a mistake</option></select>
         </div>
         <p class="ask-note" id="ask-note" hidden>We don’t ask for your name or email. Please leave names, your school and anything private out of your question. If you’re under 13, ask a parent or teacher to send it.</p>
         <p class="ask-note" id="mistake-note" hidden>Thank you for helping us get it right. You can leave your name and email blank. If you’re under 13, ask a parent or teacher to send it.</p>
@@ -973,6 +973,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
           </select>
         </div>
         <div class="form-group"><label for="cf-message" id="cf-message-label">Message</label><textarea id="cf-message" name="message" placeholder="What's on your mind?" required></textarea></div>
+        <div class="form-group" id="cf-career-group" hidden><label for="cf-career">Is there a career you’d like us to cover? (optional)</label><input id="cf-career" type="text" name="career" maxlength="200" placeholder="For example, marine biologist" disabled/></div>
         <p style="font-size:13px;color:#4a5578;margin:-4px 0 12px;"><span id="cf-use">We use your details only to reply to you.</span> See our <a href="privacy.html" style="color:#0f38a0;">privacy note</a>.</p>
         <button type="submit" class="form-submit">Send Message →</button>
         <div id="form-status" role="status" aria-live="polite" style="display:none;margin-top:16px;padding:12px 16px;border-radius:10px;font-size:14px;line-height:1.5;"></div>
@@ -1106,12 +1107,12 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
     }
     // What changes with each choice in "What are you sending?", in the order of the menu.
     // hash: links to index.html#ask or #mistake open the form with that choice.
-    // A question for a guest needs no name or email, so those fields are switched off and never sent.
+    // A question for an expert needs no name or email, so those fields are switched off and never sent.
     // For a mistake they are optional, and ?page=majors/nursing.html fills in the page.
     var KINDS = [
       { who: 'required', label: 'Message', hint: "What's on your mind?", use: 'We use your details only to reply to you.',
         button: 'Send Message →', action: 'submit', thanks: 'Thank you! Your message was sent. We will get back to you soon.' },
-      { hash: '#ask', who: 'off', label: 'Your question', hint: 'What would you ask someone who works with AI?', use: 'We use your question only to plan interviews. We may read it in an episode, without saying who sent it.',
+      { hash: '#ask', who: 'off', label: 'Your question', hint: 'What would you ask an expert about their job, their path, or AI?', use: 'We use what you send only to plan interviews. We may read your question in an episode, without saying who sent it.',
         button: 'Send Question →', action: 'submit-question', subject: 'Question for a guest', thanks: 'Thank you! Your question was sent. We can’t ask every question, but we read them all.' },
       { hash: '#mistake', who: 'optional', label: 'What’s wrong?', hint: 'Tell us what it says, and what it should say if you know.', use: 'We use this only to fix the mistake, and to reply if you leave your email.',
         button: 'Send Report →', action: 'submit-mistake', subject: 'Mistake on the site', thanks: 'Thank you! Your report was sent. We’ll check it and fix what’s wrong.' }
@@ -1132,6 +1133,8 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
       form.querySelectorAll('.cf-opt').forEach(function(s) { s.hidden = k.who !== 'optional'; });
       page.disabled = !mistake;
       document.getElementById('cf-page-group').hidden = !mistake;
+      document.getElementById('cf-career').disabled = k.hash !== '#ask';
+      document.getElementById('cf-career-group').hidden = k.hash !== '#ask';
       document.getElementById('ask-note').hidden = k.hash !== '#ask';
       document.getElementById('mistake-note').hidden = !mistake;
       document.getElementById('cf-message-label').textContent = k.label;
@@ -1150,6 +1153,7 @@ html[data-view="light"] [style="font-size:15px; color:white;"] { color: #0a1140 
       var k = kind();
       if (k.subject) fd.append('_subject', k.subject + (fd.get('page') ? ': ' + fd.get('page') : ''));
       if (k.who === 'optional') ['name', 'email'].forEach(function(n) { if (!fd.get(n)) fd.delete(n); }); // left blank, so not sent
+      if (!fd.get('career')) fd.delete('career');
       trackEvent('Contact Form', k.action);
       if (FORM_ENDPOINT.indexOf('your-form-id') !== -1) {
         mailtoFallback(fd);
