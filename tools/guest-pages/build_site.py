@@ -755,6 +755,8 @@ def major_pages():
            majors.CHALLENGE: page(f"The three-major challenge{SUFFIX}", "Pick one college major you like, one you\u2019re curious about and one you\u2019ve never heard of. Then print a card to show your counselor.", "../", "Three-major challenge", majors.challenge_body(), crumb("Three-major challenge", majors.CHALLENGE), js=("majors-tools",)),
            majors.COUNSELORS: page(f"AI and college majors: one page for counselors{SUFFIX}", "For school counselors: a 15-minute conversation about AI and choosing a major, and what to watch for.", "../", "Majors guide for counselors", majors.counselors_body(), crumb("For counselors", majors.COUNSELORS)),
            majors.METHOD: page(f"How we made the guide to 100 majors{SUFFIX}", "Where the facts in our guide to AI and college majors come from, and what to be careful about.", "../", "Majors guide method", majors.method_body(), crumb("How we made this guide", majors.METHOD))}
+    for p in majors.plan_list():
+        out[majors.plan_href(p)] = page(f"{p['seo']}{SUFFIX}", f"{p['a']} {p['b']}", "../", f"Plan {p['name']}", majors.plan_body(p), crumb(p["name"], majors.plan_href(p)))
     for m in majors.all_majors():
         out[majors.href(m)] = page(f"{m['name']} major: AI, careers and pay{SUFFIX}", f"{majors.plain_text(m['take'])} A guessing game, what the jobs pay and one free thing to try.", "../", f"Major {m['name']}",
                                    majors.major_body(m), crumb(m["name"], majors.href(m)))
@@ -942,6 +944,7 @@ if __name__ == "__main__":
     for rel, page in pages.items():
         (OUT / rel).write_text(page, encoding="utf-8")
     (OUT / majors.WORDS).write_text(majors.words_json(), encoding="utf-8")
+    (OUT / majors.PLANS_JSON).write_text(majors.plans_json(), encoding="utf-8")
     (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")
     for rel in visitor_pages.PAGES: (OUT / rel).write_text(visitor_page(rel), encoding="utf-8")
     (OUT / "games.html").write_text(games_page(gs), encoding="utf-8")

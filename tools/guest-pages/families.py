@@ -8,6 +8,8 @@ QUESTIONS = ["What part of that job sounded fun, and what part sounded hard?",
              "What did AI do in that job, and what still needed a person?",
              "How did the guest get there? What would you have done at that turn?"]
 
+PLANS = [("pre-med", "Pre-med"), ("pre-law", "Pre-law"), ("business", "Business"), ("engineering", "Engineering"), ("undecided", "Undecided")]
+
 def body(series, gs, guest_href, first):
     by = {(g["q"], g["ep"]): g for g in gs}
     ask = "".join(f"<li>{e(q)}</li>" for q in QUESTIONS)
@@ -18,7 +20,7 @@ def body(series, gs, guest_href, first):
   <p class="eyebrow">For parents and families</p>
   <h1>Listen together</h1>
   <p class="lede">Students ask people how AI is changing their jobs. It\u2019s free, and you don\u2019t need to know anything about AI.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#first">First episode</a><a class="btn" href="#talk">Questions to ask</a><a class="btn" href="#know">Good to know</a><a class="btn" href="#before">Before you listen</a></nav>
+  <nav class="qnav" aria-label="On this page"><a class="btn" href="#first">First episode</a><a class="btn" href="#talk">Questions to ask</a><a class="btn" href="#know">Good to know</a><a class="btn" href="#plans">Pre-med and pre-law</a><a class="btn" href="#before">Before you listen</a></nav>
 </div></div>
 <section aria-labelledby="first"><div class="wrap">
   <h2 id="first">Pick a first episode</h2>
@@ -41,6 +43,11 @@ def body(series, gs, guest_href, first):
     <dt>Age</dt><dd>High school and early college. Younger listeners may like it with an adult.</dd>
     <dt>Who makes it</dt><dd>Two sisters, Acadia and Alora Holve. <a href="about.html">Meet them</a>.</dd>
   </dl>
+</div></section>
+<section aria-labelledby="plans"><div class="wrap">
+  <h2 id="plans">\u201cMy student wants to go pre-med\u201d</h2>
+  <p>Pre-med and pre-law are plans, and students add them to a major. See which majors fit, which classes to plan for and what to ask each college.</p>
+  <div class="btns">{"".join(f'<a class="btn" href="majors/{i}.html">{n}</a>' for i, n in PLANS)}<a class="btn" href="majors.html#plans">All of them</a></div>
 </div></section>
 <section class="band alt" aria-labelledby="before"><div class="wrap">
   <h2 id="before">Before you listen</h2>
