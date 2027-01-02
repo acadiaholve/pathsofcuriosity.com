@@ -31,41 +31,62 @@ def _play(t, G):
 
 def table(t, G, J):
     jobs = ", ".join(f'<a href="{careers.href(J[s])}">{e(J[s]["name"].lower() if J[s]["name"][1:].islower() else J[s]["name"])}</a>' for s in t["jobs"])
-    who = ""
-    if t["slug"]: who = f'<p><a href="guests/{t["slug"]}.html">{e(_who(t, G)[0])}</a>, {e(t["job"][0].lower() + t["job"][1:])}</p><p>{e(t["about"])} {_play(t, G)}.</p>'
+    if t["slug"]: who = f'<p><a href="guests/{t["slug"]}.html">{e(_who(t, G)[0])}</a>, {e(t["job"] if t["job"][1].isupper() else t["job"][0].lower() + t["job"][1:])}</p><p>{e(t["about"])} {_play(t, G)}.</p>'
     else: who = "<p>No clip here. Every job on this table is open to people without a four-year degree.</p>"
     return f'<li><span class="m">Table {t["n"]}</span><h3>{e(t["name"])}</h3><div>{who}<p><strong>Talk about it:</strong> {e(t["ask"])}</p><p><strong>Jobs:</strong> {jobs}</p></div></li>'
 
+def day(k, D, G, J):
+    """One ready-made day: who visits, the downloads, and the clips and tables in a fold-out"""
+    T, pre, n = D["together"], D["pre"], "Career Day" if k == 1 else f"Career Day {k}"
+    names = [_who(t, G)[0] for t in [T, *D["tables"]] if t["slug"]]
+    assert all(J[s]["school"] == "none" for s in D["tables"][4]["jobs"])
+    kit = "".join(f"<dt>{t}</dt><dd>" + " \u00b7 ".join(f'<a href="{F}{pre}{f}" data-track="{n} {t}|{"view" if f.endswith("pdf") else "download"}"{"" if f.endswith("pdf") else " download"}>{l}<span class="sr-only"> of the day {k} {t.lower()}</span></a>' for l, f in fs) + "</dd>" for t, fs in CAREER_DAY)
+    know = f'<p><strong>Know first:</strong> {e(D["know"])}</p>' if D["know"] else ""
+    return f'''<section class="wide" aria-labelledby="day-{k}">
+  <h2 id="day-{k}">Day {k}</h2>
+  <p>With {e(", ".join(names[:-1]))} and {e(names[-1])}.</p>
+  <div class="btns"><a class="btn ink" href="{F}{D["zip"]}.zip" download data-track="{n} Kit|download">Download the day {k} kit (ZIP)</a><a class="btn" href="{F}{pre}Organizer_Guide.pdf" data-track="{n} Organizer Guide|view">Organizer guide (PDF)<span class="sr-only">, day {k}</span></a></div>
+  <details class="cd-more"><summary>See the clips and the five tables<span class="sr-only"> for day {k}</span></summary>
+  <ol class="v-plan"><li><span class="m">Everyone</span><h3>{e(T["title"])}</h3><div><p>{e(T["who"])} {_play(T, G)}. Please stop it there.</p><p><strong>Listen for:</strong> {e(T["listen"])}</p><p><strong>Talk about it:</strong> {e(T["ask"])}</p></div></li>{"".join(table(t, G, J) for t in D["tables"])}</ol>{know}</details>
+  <details class="cd-more"><summary>Take one piece<span class="sr-only"> of the day {k} kit</span></summary><dl class="know-list v-know">{kit}</dl></details>
+</section>'''
+
+def every(G):
+    """A sign for each guest, under the four headings"""
+    out = ""; first = {t["slug"]: t for t in KIT.TABLES if t["slug"]}
+    for q, field in KIT.FIELDS.items():
+        li = ""
+        for s, g in G.items():
+            t = KIT.SIGNS.get(s) or first.get(s)
+            if g["q"] != q or not t: continue
+            fn = '<a href="year-1.html#family-note" aria-label="Family member, see note">*</a>' if g["family"] else ""
+            know = f'<span class="cd-know">Know first: {e(t["know"])}.</span>' if t.get("know") else "" if s != "clarence-okoh" else '<span class="cd-know">Know first: talks about unfair treatment by race, gender and disability.</span>'
+            li += f'<li><a href="{F}signs/{s}.pdf" data-track="Career Day Sign {html.escape(g["name"])}|view">{e(_who(t, G)[0])}<span class="sr-only"> table sign, PDF</span></a>{fn}<span>{e(t["title"])}</span>{know}</li>'
+        out += f'<div><h3>{field}</h3><ul>{li}</ul></div>'
+    return out
+
 def body(hero, plan):
-    G = {g["slug"]: g for g in guests()}; J = {c["slug"]: c for c in careers.CAREERS}; T = KIT.TOGETHER
-    assert all(J[s]["school"] == "none" for s in KIT.TABLES[4]["jobs"]) and sum(m for m, _, _ in KIT.PLAN) == 45
+    G = {g["slug"]: g for g in guests()}; J = {c["slug"]: c for c in careers.CAREERS}
+    assert sum(m for m, _, _ in KIT.PLAN) == 45
     pics = "".join(f'<li><a href="{F}{f}" data-track="Career Day {n}|view"><img src="img/career-day/{i}.webp" alt="{alt}" width="556" height="720" loading="lazy"/><span>{n} (PDF)</span></a></li>' for i, f, n, alt in PICTURES)
-    kit = "".join(f"<dt>{t}</dt><dd>" + " \u00b7 ".join(f'<a href="{F}{f}" data-track="Career Day {t}|{"view" if f.endswith("pdf") else "download"}"{"" if f.endswith("pdf") else " download"}>{l}<span class="sr-only"> of the {t.lower()}</span></a>' for l, f in fs) + "</dd>" for t, fs in CAREER_DAY)
     return f'''<main id="main" class="v mint">
 {hero("For counselors, teachers and librarians", "Career Day in a Box", "A free 45-minute career day for grades 9 to 12, with no speakers to book. Guests visit on video, and students move between five tables.", "tables")}
 <section class="wide" aria-labelledby="get">
-  <h2 id="get">Get the kit</h2>
-  <p>Everything to print and show, in one download. No account needed.</p>
-  <div class="btns"><a class="btn ink" href="{F}Career_Day_in_a_Box.zip" download data-track="Career Day Kit|download">Download the whole kit (ZIP)</a><a class="btn" href="{F}Organizer_Guide.pdf" data-track="Career Day Organizer Guide|view">Organizer guide (PDF)</a></div>
+  <h2 id="get">Two ready-made days</h2>
+  <p>Each kit has slides, a poster, table signs, a student passport, printed clips and emails to families. Ran <a href="#day-1">day 1</a> already? Every guest in <a href="#day-2">day 2</a> is new. You can also <a href="#swap">swap in any of our {len(KIT.SIGNS) + 4} guests</a>.</p>
   <ul class="cd-pics">{pics}</ul>
-  <h3>Or take one piece</h3>
-  <dl class="know-list v-know">{kit}</dl>
+  <p>Free, with no account. The poster and signs are light on ink, and they come in black and white too.</p>
+</section>
+{"".join(day(k, D, G, J) for k, D in KIT.DAYS.items())}
+<section class="wide tint" aria-labelledby="swap">
+  <h2 id="swap">Swap in any guest</h2>
+  <p>Print a guest\u2019s sign and put it on any table. Each one has a clip to scan, a question, jobs to explore, and the words of the clip on the next page.</p>
+  <div class="cd-all">{every(G)}</div>
+  <p>Or print <a href="{F}Every_Guest_Signs.pdf" data-track="Career Day Every Sign|view">every sign (PDF)</a>, also in <a href="{F}Every_Guest_Signs_low-ink.pdf" data-track="Career Day Every Sign|view">black and white<span class="sr-only"> (PDF)</span></a>.</p>
 </section>
 <section class="wide" aria-labelledby="plan">
   <h2 id="plan">The plan: 45 minutes</h2>
   {plan([(m, t, f"<p>{e(d)}</p>") for m, t, d in KIT.PLAN])}
-</section>
-<section class="wide tint" aria-labelledby="together">
-  <h2 id="together">The clip everyone watches</h2>
-  <p><a href="guests/{T["slug"]}.html">Jennifer Leonard</a>{e(T["who"].removeprefix("Jennifer Leonard"))} {_play(T, G)}. Please stop it there.</p>
-  <p><strong>Listen for:</strong> {e(T["listen"])}</p>
-  <p><strong>Then ask:</strong> {e(T["ask"])}</p>
-</section>
-<section class="wide" aria-labelledby="tables">
-  <h2 id="tables">The five tables</h2>
-  <p>Students visit three. At each one they play the clip, talk about one question and fill in a stop in their passport.</p>
-  <ol class="v-plan">{"".join(table(t, G, J) for t in KIT.TABLES)}</ol>
-  <p><strong>Know first:</strong> the clip at table 2 talks about unfair treatment by race, gender and disability.</p>
 </section>
 <section aria-labelledby="need">
   <h2 id="need">What you\u2019ll need</h2>
@@ -78,8 +99,8 @@ def body(hero, plan):
 </section>
 <section class="wide" aria-labelledby="after">
   <h2 id="after">Good to know</h2>
-  <p>This kit is new, and no school or library has tried it yet, so the times are our best guess. <a href="feedback.html">Tell us how it goes</a>.</p>
-  <p>It supports four <a href="counselors.html#standards">ASCA student standards</a>. You can copy or change it, as long as it stays free and keeps our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</p>
+  <p>These kits are new, and no school or library has tried them yet, so the times are our best guess. <a href="feedback.html">Tell us how it goes</a>.</p>
+  <p>They support four <a href="counselors.html#standards">ASCA student standards</a>. You can copy or change them, as long as they stay free and keep our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</p>
   <p>Shorter on time? See the <a href="counselors.html#group">25-minute group lesson</a> and the <a href="games.html">one-minute career games</a>.</p>
 </section>
 </div></main>'''
