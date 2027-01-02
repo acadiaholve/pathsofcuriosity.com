@@ -15,7 +15,7 @@ P = {
   ("studied", "Spark", "MD, UC Davis", "Wanted to \u201cmarry\u201d computers and medicine."),
   ("studied", "Turn", "MS in medical informatics, UC Davis", "**Paused medical school** to earn it."),
   ("job", "", "Pediatrician and tech leader, Stanford", ""),
-  ("job", "Leap", "UC San Diego Health", "Built a **mission control center**."),
+  ("job", "Leap", "UC San Diego Health", "Helped design a **mission control center**."),
   ("today", "", "CEO, Seattle Children\u2019s Hospital", "Using data and AI to make care better for kids."),
  ],
  about="He is an elected fellow of the American College of Medical Informatics. His master\u2019s thesis used AI to help diagnose heart murmurs in children.",
@@ -56,10 +56,10 @@ P = {
 "erin-holve": dict(
  stops=[
   ("studied", "Spark", "BA and BS, UC San Diego", "**Two degrees:** Third World studies and biology."),
-  ("studied", "Fork", "MPH and MPP, UC Berkeley", ""),
+  ("studied", "Fork", "MPH and MPP, UC Berkeley", "Moved from environmental science to public health."),
   ("studied", "", "PhD in public health, Johns Hopkins", ""),
   ("job", "", "Policy analyst, Kaiser Family Foundation", ""),
-  ("job", "Leap", "AcademyHealth, then DC\u2019s health care agency", "Found she was \u201c**a good translator**.\u201d"),
+  ("job", "Leap", "AcademyHealth, then DC\u2019s health care agency", "Her strength: being \u201c**a good translator**.\u201d"),
   ("today", "", "Health Services Researcher", "Works on the data systems behind trustworthy health AI."),
  ],
  about="She has spent two decades in government, research and policy, using health data to improve care. She has helped create shared terms and standards for AI and data in health policy.",
@@ -98,7 +98,7 @@ P = {
  try_this="Find a free labor law syllabus online. Pick one reading that looks interesting and start there."),
 "maura-grossman": dict(
  stops=[
-  ("studied", "Spark", "AB, Brown University", "**Hated math**, loved art, and was still exploring."),
+  ("studied", "Spark", "AB, Brown University", "**Hated math**, had some talent in art, and was still exploring."),
   ("studied", "", "MA and PhD in psychology, Adelphi", "Following her mom\u2019s path."),
   ("job", "", "Clinical psychologist", "**Close to a decade** treating patients."),
   ("studied", "Turn", "JD, Georgetown Law", "Went **back to school** and lived in a dorm."),
@@ -111,6 +111,7 @@ P = {
  stops=[
   ("studied", "Spark", "BS in industrial engineering, Stanford", "Also a **college radio DJ** who played in bands."),
   ("job", "Turn", "AI startup in Amsterdam", "DJed for a **pirate radio station** on the side."),
+  ("moment", "Leap", "Six months on the Silk Road", "\u201cThe big thing that **changed my life**.\u201d"),
   ("studied", "", "MS, MIT Media Lab", ""),
   ("studied", "", "PhD in design, Harvard", ""),
   ("today", "", "Professor, UCLA", "Author and podcaster asking who technology really serves."),
@@ -132,7 +133,7 @@ P = {
  stops=[
   ("studied", "Spark", "Liberal arts major in college", "\u201cYou could do anything with a law degree.\u201d"),
   ("studied", "", "JD, Penn Law", "Found it **very stressful**. Came back later to help students."),
-  ("job", "", "Lawyer at a big law firm", "Her first job as a lawyer."),
+  ("job", "", "Lawyer at a big law firm", "Sorted boxes of documents by hand."),
   ("job", "Turn", "City of Philadelphia Law Department", "\u201cThe emergency room for lawyers.\u201d"),
   ("job", "Leap", "Back at Penn Law", "Built a student career program, then became its **first innovation chief**."),
   ("today", "", "Founder, Creative Lawyers", "Helping the legal world adapt to AI."),
@@ -151,10 +152,10 @@ P = {
  try_this="Skim the short summaries (abstracts) in a recent issue of the American Economic Review. Which ones grab you?"),
 "aaron-klein": dict(
  stops=[
-  ("moment", "Spark", "High school class president", "His rally **flipped a vote** to rebuild his school."),
+  ("moment", "Spark", "High school class president", "Helped **flip a vote** to rebuild his school."),
   ("studied", "Fork", "BA, Dartmouth", "An internship with Senator John Kerry."),
   ("studied", "", "MPA in economics and public finance, Princeton", ""),
-  ("job", "", "Chief economist, Senate Banking Committee", ""),
+  ("job", "", "Chief economist, Senate Banking Committee", "Hired just before he turned 25, then rose to chief."),
   ("job", "Leap", "U.S. Treasury", "Helped write **Dodd-Frank** after the 2008 crisis."),
   ("today", "", "Senior fellow, Brookings", "Studies how fintech and AI open or close doors to credit."),
  ],
@@ -194,7 +195,7 @@ P = {
 "berkeley-dietvorst": dict(
  stops=[
   ("studied", "Spark", "Finance major, Wharton", "Investing is about prediction."),
-  ("studied", "Fork", "BS in economics, Wharton", "\u201c**Just by chance**,\u201d a class on how people decide."),
+  ("studied", "Fork", "BS in economics, Wharton", "\u201c**Just by chance**,\u201d took classes on how people decide."),
   ("studied", "", "PhD in decision processes, Wharton", ""),
   ("today", "", "Professor of marketing, Chicago Booth", "Coined the term **\u201calgorithm aversion.\u201d**"),
  ],
@@ -206,7 +207,7 @@ P = {
   ("studied", "", "BA in physics and computer science, Rice", "A **double major**."),
   ("job", "Turn", "Summer lab jobs", "Plasma physics, then lasers. **Neither was fun**, so he kept looking."),
   ("studied", "", "Fulbright fellow, Copenhagen", ""),
-  ("studied", "Fork", "PhD in physics, UC Berkeley", "Particle physics: \u201cthis was my thing.\u201d"),
+  ("studied", "Fork", "PhD in physics, UC Berkeley", "Chose it over computer science."),
   ("today", "", "Professor, UC Irvine", "Uses machine learning to hunt for new particles at CERN."),
  ],
  about="He is a fellow of the American Physical Society. He writes popular physics books with cartoonists and co-hosts the podcast Daniel and Kelly\u2019s Extraordinary Universe.",
@@ -234,12 +235,12 @@ P = {
  site=("https://michaelzevin.com/", "His website")),
 "brian-oshea": dict(
  stops=[
-  ("studied", "Spark", "Electrical engineering major, Illinois", "He enjoyed it."),
+  ("studied", "Spark", "Electrical engineering major, Illinois", "His first major, and he liked it."),
   ("studied", "Fork", "Engineering physics degree, Illinois", "One inspiring physics class **changed his major**."),
   ("job", "Leap", "Undergrad researcher, supercomputing center", "Offered to work **for free**. Simulated galaxies."),
   ("studied", "", "PhD in physics, Illinois", ""),
   ("job", "", "Postdoc, Los Alamos National Laboratory", ""),
-  ("today", "", "Professor, Michigan State", "Simulates galaxies and leads ICER."),
+  ("today", "", "Professor, Michigan State", "Runs virtual universes."),
  ],
  about="He co-wrote several open-source tools, including the Enzo simulation code used by astrophysicists around the world, and was elected a fellow of the American Physical Society in 2016.",
  site=("https://web.pa.msu.edu/people/osheabr/", "His Michigan State website")),
@@ -263,6 +264,27 @@ P = {
  about="She and her colleagues were the first to observe a link between chaos and quantum entanglement. She holds one of Canada’s five regional NSERC Chairs for Women in Science and Engineering.",
  site=("https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/shohini-ghose/index.html", "Her Laurier page")),
 }
+
+# Fuller lines for the guest pages (the guessing game keeps the short ones, so nothing gives the answer away). The printed card has less room,
+# so it keeps the short line above. (guest, headline exactly as above): line
+WEB = {
+ ("julia-adler-milstein", "AB in human biology, Stanford"): "She always knew she was interested in health care.",
+ ("julia-adler-milstein", "Health care consultant, Accenture"): "She learned how health care works, and that consulting wasn\u2019t her career.",
+ ("gabriel-wardi", "Emergency room volunteer, Atlanta"): "He handed out blankets and answered questions. It **shaped his idea of medicine**.",
+ ("natalie-pageler", "Informatics leader, Stanford"): "She led in a field that **didn\u2019t exist** when she was in college.",
+ ("nathan-wessler", "Election organizer, then ACLU organizer"): "He started with a job in an election year, right after college.",
+ ("ramesh-srinivasan", "Six months on the Silk Road"): "He backpacked from Amsterdam to western China. \u201cThe big thing that **changed my life**.\u201d",
+ ("daniel-whiteson", "Summer lab jobs"): "Plasma physics, then lasers. **Neither was fun**, so he kept looking until particle physics: \u201cthis was my thing.\u201d",
+ ("daniel-whiteson", "PhD in physics, UC Berkeley"): "He chose physics over computer science, to answer questions about the universe.",
+ ("michael-zevin", "Loved dinosaurs as a kid"): "Now he calls himself a \u201c**stellar paleontologist**\u201d because he studies what stars leave behind.",
+ ("brian-oshea", "Professor, Michigan State"): "Simulates galaxies and runs the university\u2019s supercomputing center.",
+ ("noah-kurinsky", "Lederman Fellow, Fermilab"): "He noticed that quantum chips had a lot in common with his detectors.",
+}
+_bad = [k for k in WEB if k[1] not in [s[2] for s in P[k[0]]["stops"]]]
+if _bad: raise SystemExit(f"paths.py: no such stop for a WEB line: {_bad}")
+def web(slug):
+    """A guest's stops with the fuller lines, for the guest page."""
+    return [(k, tag, h, WEB.get((slug, h), line)) for k, tag, h, line in P[slug]["stops"]]
 
 TRY = {
  "mayank-goel": "Each week, pick one new tech tool and look up what people are building with it.",

@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import site_data, search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors, started
+import paths, site_data, search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors, started
 import explore, games, visitor_pages, guest_pick
 from listening_notes import BEFORE
 from press_quotes import QUOTES
@@ -48,6 +48,8 @@ PF_ICONS = {
     "today": '<path d="M5 21V4"/><path d="M5 4h11l-2.5 4L16 12H5"/>',
 }
 PF_KIND = {"studied": "Studied", "job": "Worked", "moment": "Moment", "today": "Today"}
+# The small labels on a Path Finder, explained once above each map on the guest pages
+PF_KEY = [("Spark", "is an early interest"), ("Fork", "is a choice between paths"), ("Turn", "is a new direction"), ("Leap", "is a big step")]
 def pf_icon(k):
     return f'<svg class="ic" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{PF_ICONS[k]}</svg>'
 
@@ -405,15 +407,18 @@ def guest_page(g, all_guests):
 </div></section>''')
     if g["has_pf"]:
         li = ""
-        for k, tag, h, line in g["path"]:
+        for k, tag, h, line in paths.web(g["slug"]):
             dest = k == "today"
             tg = f'<span class="pf-lbl">{e(tag)}</span>' if tag and not dest else ""
             body = ('<span class="pf-lbl">Today</span>' if dest else "") + f'<div class="pf-hl"><h3><span class="vh">{PF_KIND[k]}: </span>{e(h)}</h3>{tg}</div>' + (f"<p>{rich(line)}</p>" if line else "")
             li += f'<li class="pf-stop{" dest" if dest else ""}"><span class="pf-mk">{pf_icon(k)}</span><div class="pf-box">{body}</div></li>'
+        used = [t for _, t, _, _ in g["path"][:-1]]
+        key = ", ".join(f"<b>{t}</b> {m}" for t, m in PF_KEY if t in used)
+        key = f'<p class="pf-key">{key}.</p>' if key else ""
         base = f"../path-finder/{pf_stem(g)}"
         out.append(f'''<section aria-labelledby="pf"><div class="wrap">
   <h2 id="pf">Path Finder <span class="tag">{label(g)}</span></h2>
-  <p class="pf-sub">From college to today: a few turning points along the way.</p>
+  <p class="pf-sub">From college to today: a few turning points along the way.</p>{key}
   <div class="pf-grid">
     <ol class="pf-trail" aria-label="Turning points in {pron[1]} path"><svg class="pf-line" width="100%" height="100%" aria-hidden="true" focusable="false"><path d=""/></svg>{li}</ol>
     <div class="pf-side">
