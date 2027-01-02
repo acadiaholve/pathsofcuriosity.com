@@ -28,6 +28,7 @@ const voice = box => { const p = document.createElement('p'); p.className = 'sr-
     box.querySelectorAll('.g-duo button').forEach(b => b.onclick = () => {
       const t = b.dataset.t, other = pair.find(x => x !== t); let m = '';
       if (!learning) { const ok = t === guess; right += ok; m = ok ? `It guessed ${t.toLowerCase()}. It knew.` : `It guessed ${guess.toLowerCase()}. You fooled it.`; }
+      else m = `It gave ${t.toLowerCase()} a point and took one from ${other.toLowerCase()}.`;
       like[t]++; like[other]--; round++; step(m, 1);
     });
     if (focus) box.querySelector('h3').focus();
@@ -60,7 +61,7 @@ const voice = box => { const p = document.createElement('p'); p.className = 'sr-
       if (o === p.a) {
         done = true; first += !wrong.size;
         draw(`Yes: ${p.a.charAt(0).toLowerCase() + p.a.slice(1)}. ${shown === 1 ? 'From one clue!' : `It took ${shown} clues.`}${n === ROUND ? ` You got ${first} of ${ROUND} on the first try.` : ''}`); box.querySelector('.f').focus();
-      } else { wrong.add(o); if (shown < p.stops.length) shown++; draw('Not this time. Here\u2019s what we know.'); box.querySelectorAll('.g')[i].focus(); }
+      } else { const more = shown < p.stops.length; wrong.add(o); if (more) shown++; draw(more ? 'Not this one. There\u2019s a new clue above.' : 'Not this one. You have every clue now.'); box.querySelectorAll('.g')[i].focus(); }
     });
     const f = box.querySelector('.f'); if (f) f.onclick = done ? () => next(1) : () => { shown++; draw(''); (box.querySelector('.f') || box.querySelector('.g')).focus(); };
   };
