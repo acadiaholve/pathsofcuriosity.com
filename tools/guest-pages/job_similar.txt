@@ -1,0 +1,179 @@
+# "Jobs with something in common" on each job page: three per job, each with what they share, in a few plain words.
+# @job-slug, then three lines:  other-job-slug | what they share
+# Mix the schooling where you can, so a student who likes the work sees more than one way into it. The build stops if a job is missing one.
+@registered-nurse
+medical-scribe | In the room with patients, with months of training
+emergency-physician | Fast decisions beside the same patients
+school-counselor | Listening closely and helping one person at a time
+@medical-scribe
+registered-nurse | The same clinics, with hands-on care
+judicial-law-clerk | Careful writing that someone else relies on
+health-informatics-specialist | Making sure health records are right
+@pediatrician
+registered-nurse | Caring for children, with a shorter route in
+school-counselor | Helping young people and their families
+clinical-psychologist | Getting to know patients over time
+@emergency-physician
+registered-nurse | The same emergency room, minute by minute
+judge | Deciding with the facts you have that day
+farm-equipment-mechanic | Working out what’s wrong, quickly
+@health-informatics-specialist
+chief-information-officer | The same systems, in charge of all of them
+project-manager | Getting a new tool working for a whole team
+software-developer | Building what other people will use at work
+@hospital-manager
+project-manager | Keeping people, money and time on track
+farmer | Running a place that never fully closes
+chief-information-officer | Leading a large team inside a hospital
+@chief-information-officer
+information-security-analyst | Keeping an organization’s data safe
+hospital-manager | Big budgets and a lot of people to lead
+project-manager | Large technology projects, one at a time
+@epidemiologist
+journalist | Following clues until the story holds up
+policy-analyst | Turning evidence into better rules
+research-assistant | Collecting and cleaning the same kind of data
+@biomedical-engineer
+machinist | Making precise parts with your hands
+electrical-engineer | Designing sensors and devices
+physicist | Building instruments to measure something new
+@community-organizer
+school-counselor | Helping people find their next step
+podcast-producer | Giving people a place to be heard
+policy-analyst | The same goals, from the research side
+@lawyer
+journalist | Asking hard questions and writing clearly
+judicial-law-clerk | Legal research, for a judge instead of a client
+community-organizer | Standing up for people
+@judge
+emergency-physician | Serious decisions, made carefully
+ai-auditor | Deciding whether something was fair
+high-school-teacher | Running a room so everyone gets a turn
+@judicial-law-clerk
+research-assistant | Digging through sources for an expert
+writer | Drafting, cutting and drafting again
+medical-scribe | Exact writing, with a shorter route in
+@policy-analyst
+economist | Comparing what different choices would do
+community-organizer | The same goals, out with people
+journalist | Explaining how rules affect people
+@ai-auditor
+information-security-analyst | Looking for weak spots before others do
+financial-analyst | Checking whether the numbers hold up
+lawyer | Asking what’s fair, and who is responsible
+@journalist
+podcast-producer | Interviews, editing and deadlines
+ethnographer | Getting to know people’s lives by asking
+lawyer | Finding evidence and building a case
+@clinical-psychologist
+school-counselor | Helping people through hard times, at school
+ethnographer | Trying to understand why people do what they do
+pediatrician | Caring for patients over many years
+@rideshare-driver
+farmer | Being your own boss, with the risks that brings
+electrician | On the road, in a new place each day
+musician | Choosing your hours, with pay that changes
+@bank-loan-officer
+financial-analyst | Judging whether money will be paid back
+school-counselor | Talking a big decision through with someone
+management-consultant | Studying how a business really works
+@research-assistant
+epidemiologist | The same work, leading your own studies
+judicial-law-clerk | Careful digging for someone else’s decision
+journalist | Checking facts until you’re sure
+@high-school-teacher
+school-counselor | The same students, one at a time
+podcast-producer | Explaining ideas so people stay interested
+college-professor | Teaching a subject you love to older students
+@school-counselor
+high-school-teacher | The same students, a class at a time
+clinical-psychologist | More training, and deeper help
+community-organizer | Helping people help each other
+@college-professor
+high-school-teacher | Teaching every day, with less research
+writer | Turning years of thinking into words
+research-assistant | Research, without running the lab
+@economist
+financial-analyst | Using numbers to see what may come next
+policy-analyst | Using evidence to compare choices
+epidemiologist | Finding patterns in what large groups do
+@ethnographer
+journalist | Asking questions and telling people’s stories
+podcast-producer | Long conversations that show how people live
+clinical-psychologist | Listening for what’s behind people’s words
+@financial-analyst
+bank-loan-officer | Money decisions, face to face with people
+economist | The bigger picture behind the numbers
+ai-auditor | Testing whether a prediction can be trusted
+@management-consultant
+project-manager | Fixing how a team works, from the inside
+ethnographer | Watching how people really do things
+policy-analyst | Studying a problem, then suggesting a fix
+@project-manager
+podcast-producer | Juggling people, parts and deadlines
+hospital-manager | Keeping a whole department moving
+electrician | Big building projects, with tools in hand
+@software-developer
+information-security-analyst | Knowing how programs break, and fixing them
+machinist | Writing exact instructions for a machine
+computer-scientist | Inventing new uses for computers, with more school
+@information-security-analyst
+software-developer | Writing the programs you’d be protecting
+ai-auditor | Testing a system by trying to make it fail
+electrician | Finding the fault and keeping people safe
+@computer-scientist
+software-developer | Building with code, often sooner after school
+physicist | Chasing questions nobody has answered
+electrical-engineer | Designing what computers are made of
+@electrical-engineer
+electrician | The same power and wiring, hands on
+biomedical-engineer | Small devices that help people heal
+software-developer | Making machines do what you want
+@chemical-engineer
+plumber | Pipes, pressure and flow, hands on
+farmer | Turning raw materials into food people use
+biomedical-engineer | Using science to solve health problems
+@physicist
+astronomer | The same physics, on the largest scale
+machinist | Making the parts experiments run on
+electrical-engineer | Physics turned into things people use
+@astronomer
+physicist | The same physics, often in a lab
+software-developer | Writing code to handle huge amounts of data
+cartoonist | Turning something nobody can see into pictures
+@electrician
+electrical-engineer | Designing the systems you’d install
+plumber | A similar apprenticeship, with water and gas
+farm-equipment-mechanic | Tracing a fault until you find it
+@plumber
+electrician | A similar apprenticeship, with power
+chemical-engineer | Designing how liquids and gases move
+farm-equipment-mechanic | Repairs that people are counting on today
+@machinist
+biomedical-engineer | Designing the parts you’d make
+electrician | Exact work with your hands
+cartoonist | A steady hand and an eye for detail
+@farm-equipment-mechanic
+machinist | Making the parts instead of fitting them
+farmer | The same machines, and the land they work
+electrician | Wiring, sensors and finding the fault
+@farmer
+farm-equipment-mechanic | The same machines, in a repair shop
+hospital-manager | Running a place where every day is different
+rideshare-driver | Working for yourself
+@cartoonist
+writer | Telling a story, in words instead of pictures
+musician | Practicing, performing and finding your fans
+software-developer | Drawing and building what people see on a screen
+@musician
+podcast-producer | Recording, mixing and finding an audience
+high-school-teacher | Many musicians teach too
+cartoonist | Making art your own way
+@podcast-producer
+journalist | Finding the story and checking the facts
+musician | Recording and mixing sound
+project-manager | Getting everyone’s part done on time
+@writer
+journalist | True stories, with deadlines
+lawyer | Making an argument in writing
+cartoonist | Stories told in pictures

@@ -12,6 +12,7 @@ GROUPS = [
         ("Pre-med, pre-law and more", "Which majors fit each plan", "majors.html#plans"),
         ("Compare two majors", "See them side by side", "majors/compare.html"),
         ("Career library", "What jobs pay, and ways in", "careers.html"),
+        ("Compare two jobs", "Pay, schooling and AI", "compare-jobs.html"),
         ("More ways in than college", "Apprenticeships, certificates and more", "other-ways.html"),
         ("Paying for it", "Grants, loans and free tools", "paying.html")]),
     ("Hear from our guests", [

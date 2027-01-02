@@ -571,14 +571,16 @@ def quote_html(q, gs, up):
     return f'''{f"<p class='c-lead'>{e(lead[0])}</p>" if lead else ""}<figure class="c-quote"><blockquote><p>\u201c{e(w)}\u201d</p></blockquote>
 <figcaption><a href="{up}guests/{slug}.html">{e(g["name"])}</a>{star}, {e(g["role_short"])} <span><a href="{url}">Watch this moment<span class="sr-only"> with {e(g["name"])} on YouTube, at</span> ({at})</a> \u00b7 <a href="{up}transcripts/{slug}.html">Transcript</a></span></figcaption></figure>'''
 
+GROWTH = {"Much faster than average (7% or higher)": "Growing much faster than most jobs", "Faster than average (5% to 6%)": "Growing faster than most jobs",
+          "Average (3% to 4%)": "Growing about as fast as most jobs", "Slower than average (1% to 2%)": "Growing slowly",
+          "Little or no change": "Staying about the same", "Decline (-1% or lower)": "Shrinking"}
+
 def pay_block(c):
     f = facts(c)
     if not f:
         return f'''<div class="c-fact"><dt>Typical pay</dt><dd>No official figure yet</dd></div><div class="c-fact"><dt>Usual schooling</dt><dd>{e(schooling(c))}</dd></div>'''
     per = "an hour" if hourly(f) else "a year"
-    growth = {"Much faster than average (7% or higher)": "Growing much faster than most jobs", "Faster than average (5% to 6%)": "Growing faster than most jobs",
-              "Average (3% to 4%)": "Growing about as fast as most jobs", "Slower than average (1% to 2%)": "Growing slowly",
-              "Little or no change": "Staying about the same", "Decline (-1% or lower)": "Shrinking"}[f["growth"]]
+    growth = GROWTH[f["growth"]]
     return f'''<div class="c-fact"><dt>Typical pay</dt><dd><strong>{money(f["pay"])} {per}</strong> Half earn more and half earn less. One in ten earns {money(f["low"])} or less, and one in ten earns {money(f["high"])} or more.</dd></div>
 <div class="c-fact"><dt>Usual schooling</dt><dd>{e(schooling(c))}</dd></div>
 <div class="c-fact"><dt>Outlook, {f["years"].replace("-", " to ")}</dt><dd><strong>{growth}</strong> About {f["openings"]} openings a year across the country, counting people who leave or retire.</dd></div>'''
@@ -612,6 +614,21 @@ def read_ai():
     return out
 AI = read_ai()
 AI_CHECKED = "2027-01-02"  # move this after each monthly check of job_ai.txt
+
+def read_similar():
+    """job_similar.txt: three jobs with something in common, for each job page."""
+    out, slug = {}, None
+    for n, line in enumerate((HERE / "job_similar.txt").read_text(encoding="utf-8").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"): continue
+        if line.startswith("@"): slug = line[1:]; out[slug] = []; continue
+        k, why = (x.strip() for x in line.split("|"))
+        if k not in BY or k == slug or not why: sys.exit(f"job_similar.txt: check line {n}")
+        out[slug].append((k, why))
+    bad = sorted(set(out) ^ set(BY)) + [s for s, x in out.items() if len({k for k, _ in x}) != 3]
+    if bad: sys.exit(f"job_similar.txt: every job needs three different jobs, check {bad}")
+    return out
+SIMILAR = read_similar()
 
 def ai_block(slug):
     """Three guesses. Without the script (and on paper) they read as three short facts with their sources."""
@@ -655,9 +672,7 @@ def career_body(c, gs, qr):
     heard = [gs[s] for s in guests_of(c)]
     listen = "".join(f'<li><a class="btn" href="{up}guests/{g["slug"]}.html">{e(g["name"])}</a></li>' for g in heard)
     fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c) + [g for g, _ in started.for_job(c["slug"])]) else ""
-    order = list(SHOWN[q]); i = order.index(c["slug"])
-    same = [BY[s] for s in sorted(order, key=lambda s: abs(order.index(s) - i))[1:6]]
-    rel = "".join(f'<li><a href="{x["slug"]}.html">{e(x["name"])}</a> <span>{SCHOOL[x["school"]]}</span></li>' for x in same)
+    rel = "".join(f'<li><a href="{k}.html">{e(BY[k]["name"])}</a> <span>{e(why)}</span><span class="c-sch">{SCHOOL[BY[k]["school"]]}</span></li>' for k, why in SIMILAR[c["slug"]])
     note = f'<p class="fine">{e(c["note"])}</p>' if c["note"] else ""
     stamp = f'<p class="fine">Pay is for {f["pay_year"]}, United States. Source: U.S. Bureau of Labor Statistics, shown on O*NET OnLine and My Next Move by the U.S. Department of Labor, Employment and Training Administration (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). We shortened the wording. Checked {nice(FACTS["checked"])}.</p>' if f else ""
     m = connect.for_job(c["slug"])
@@ -684,8 +699,8 @@ def career_body(c, gs, qr):
 <div class="wrap c-print"><div class="c-qr" aria-hidden="true">{qr}</div><p>Paths of Curiosity in an AI World, a free podcast about careers and AI.<br/>pathsofcuriosity.com/{href(c)}</p></div>
 <section class="band alt c-screen" aria-labelledby="listen"><div class="wrap">
   <h2 id="listen">Guests to hear next</h2><ul class="btns c-plain">{listen}</ul>
-  <h2 class="c-gap">More jobs from {e(field)}</h2><ul class="job-links">{rel}</ul>
-  <div class="btns"><a class="btn gold" href="../careers.html">All {len(CAREERS)} jobs</a><button class="btn" type="button" data-print>Print this page</button></div>{fam}
+  <h2 class="c-gap">Jobs with something in common</h2><ul class="job-links c-sim">{rel}</ul>
+  <div class="btns"><a class="btn" href="../compare-jobs.html#{c["slug"]}+{SIMILAR[c["slug"]][0][0]}">Compare it with another job</a><a class="btn gold" href="../careers.html">All {len(CAREERS)} jobs</a><button class="btn" type="button" data-print>Print this page</button></div>{fam}
 </div></section>
 </main>'''
 
@@ -720,7 +735,7 @@ def library_body(gs):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For students, families and counselors</p>
   <h1>Career library</h1>
-  <p class="lede">There are thousands of jobs out there. These {len(CAREERS)} came up in our interviews, and each one shows what AI is changing and who to listen to. You can start {n} without a four-year degree.</p>
+  <p class="lede">There are thousands of jobs out there. These {len(CAREERS)} came up in our interviews, and each one shows what AI is changing and who to listen to. You can start {n} without a four-year degree. Stuck between two? <a href="compare-jobs.html">Compare them</a>.</p>
   <div class="btns"><a class="btn" href="career-quiz.html">Not sure? Take the career quiz</a><a class="btn" href="majors.html">Thinking about college majors?</a></div>
 </div></div>
 <div class="wrap job-lib">

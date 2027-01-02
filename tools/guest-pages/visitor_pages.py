@@ -6,7 +6,7 @@ then run tools/a11y/fix_pdf_tags.py on them.
 Guest quotes must match the transcript word for word: said() in guest_quotes.py stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
-import ai_pages, majors, map_pages, money_pages, teacher_tools
+import ai_pages, compare_jobs, majors, map_pages, money_pages, teacher_tools
 from guest_quotes import said
 from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
@@ -34,6 +34,7 @@ ART = {
  "abc": _svg('<rect x="22" y="26" width="92" height="112" rx="9" fill="#0f38a0"/><rect x="136" y="26" width="92" height="112" rx="9" fill="#fff"/><path d="M125 30v112" stroke="#0a1140" stroke-width="7" stroke-linecap="round"/><text x="68" y="86" font-family="Georgia,serif" font-weight="700" font-size="40" fill="#fff" text-anchor="middle">Aa</text><path d="M40 106h56M40 120h36" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M154 52h56M154 70h40M154 92h56M154 110h30" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><circle cx="206" cy="116" r="13" fill="#f2c14e"/>'),
  "drawers": _svg('<rect x="40" y="14" width="170" height="130" rx="9" fill="#0f38a0"/><g fill="#fff"><rect x="52" y="26" width="146" height="32" rx="5"/><rect x="52" y="64" width="146" height="32" rx="5"/><rect x="52" y="102" width="146" height="32" rx="5"/></g><path d="M113 42h24M113 80h24M113 118h24" stroke="#0a1140" stroke-width="5" stroke-linecap="round"/><circle cx="72" cy="42" r="7" fill="#f2c14e"/><circle cx="72" cy="80" r="7" fill="#139a83"/><circle cx="72" cy="118" r="7" fill="#2f62d9"/>'),
  "bell": _svg('<rect x="20" y="22" width="150" height="96" rx="8" fill="#0f38a0"/><path d="M40 46h74M40 64h100M40 82h58" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><path d="M20 126h150" stroke="#0a1140" stroke-width="7" stroke-linecap="round"/><circle cx="196" cy="98" r="38" fill="#fff" stroke="#0a1140" stroke-width="5"/><path d="M196 74v24l16 10" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
+ "scales": _svg('<rect x="18" y="26" width="98" height="116" rx="9" fill="#fff"/><rect x="134" y="26" width="98" height="116" rx="9" fill="#0f38a0"/><circle cx="67" cy="54" r="15" fill="#f2c14e"/><circle cx="183" cy="54" r="15" fill="#139a83"/><path d="M36 88h62M36 104h44M36 120h54" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M152 88h50M152 104h62M152 120h36" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/>'),
  "think": _svg('<rect x="18" y="58" width="124" height="82" rx="8" fill="#fff"/><path d="M36 80h74M36 96h88M36 112h52" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M104 118 156 66l14 14-52 52-19 5z" fill="#f2c14e"/><path d="M156 66l14 14" stroke="#0a1140" stroke-width="4"/><path d="M150 10h78a11 11 0 0 1 11 11v32a11 11 0 0 1-11 11h-26l-16 16V64h-36a11 11 0 0 1-11-11V21a11 11 0 0 1 11-11z" fill="#139a83"/><path d="M182 30c0-10 17-10 17 0 0 7-8 7-8 12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="191" cy="52" r="3.4" fill="#fff"/>'),
  "mic": _svg('<rect x="28" y="30" width="150" height="100" rx="10" fill="#0a1140"/><rect x="38" y="40" width="62" height="80" rx="5" fill="#c4f1ea"/><rect x="106" y="40" width="62" height="80" rx="5" fill="#fff3c4"/><circle cx="69" cy="70" r="13" fill="#0f38a0"/><path d="M47 120c0-38 44-38 44 0z" fill="#0f38a0"/><circle cx="137" cy="70" r="13" fill="#139a83"/><path d="M115 120c0-38 44-38 44 0z" fill="#139a83"/><path d="M12 150h182l-12-20H24z" fill="#2f62d9"/><rect x="204" y="46" width="24" height="46" rx="12" fill="#2f62d9"/><path d="M196 74c0 34 40 34 40 0M216 100v50" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
 }
@@ -356,6 +357,11 @@ def guest_page():
 </div></main>"""
 
 PAGES = {
+ "compare-jobs.html": dict(name="Compare two jobs", title="Compare two jobs side by side: pay, schooling and AI \u00b7 Paths of Curiosity",
+    desc="Put two of 44 jobs side by side: what you might do, typical pay, usual schooling, outlook, what AI is changing and one thing to try.",
+    body=lambda: compare_jobs.page(hero), js=("compare-jobs",), nav="start",
+    card=("compare-jobs", "For students", "Compare Two Jobs", "Pay, schooling, outlook and what AI is changing", "compass"),
+    search=("Compare two jobs side by side", "Pay, schooling, outlook and AI.", "versus vs difference between careers which job should i choose better salary school side by side")),
  "find.html": dict(name="Find something to use", title="AI and careers activities, lessons and handouts: find what you need \u00b7 Paths of Curiosity",
     desc="Pick what you need and get a list: a 10-minute clip, a short activity, a full class or something to print, by subject, for teachers and counselors.",
     body=lambda: teacher_tools.find_page(hero, pdf_link), js=("find",), nav="teach",
