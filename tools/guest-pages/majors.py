@@ -248,6 +248,17 @@ def plans_json():
     return "[\n" + ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in R) + "\n]\n"
 def _plan_chips(base, skip=""): return "".join(f'<li><a href="{base}{p["id"]}.html">{e(p["name"])}</a></li>' for p in plan_list() if p["id"] != skip)
 
+def _extra_text(x, link=True):
+    """[words](major) in plans.py "extra" rows: a link on the page, plain words in print"""
+    slugs = {t["g"] for t in tiles()}
+    for g in re.findall(r"\]\(([^)]+)\)", x):
+        if g not in slugs: sys.exit(f"plans.py: no major called {g}")
+    return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2.html">\1</a>' if link else r"\1", _t(x))
+def _extra(p):
+    if not p.get("extra"): return ""
+    title, lead, rows, end = p["extra"]
+    return f'''<section class="cd wide" aria-labelledby="ex"><h2 id="ex">{_t(title)}</h2><p class="avg exl">{_t(lead)}</p><dl class="nx exg">{"".join(f"<div><dt>{_t(a)}</dt><dd>{_extra_text(b)}</dd></div>" for a, b in rows)}</dl>{f'<p class="end">{_t(end)}</p>' if end else ""}</section>\n'''
+
 def plan_body(p):
     by = {t["g"]: t for t in tiles()}; svg = short()[p["icon"]]["svg"]; kind, head = LEADS.get(p["id"], KIND[p["kind"]])
     li = lambda rows: "".join(f"<li>{_t(x)}</li>" for x in rows)
@@ -261,7 +272,7 @@ def plan_body(p):
     return f"""<main id="main"><div class="mj goal" style="--c:var(--{by[p['icon']]['f']})">
 <div class="mh"><div class="w"><div class="t"><a href="../majors.html#plans">{kind}</a><h1>{e(p['name'])}</h1><p class="wh"><b>{_t(p['a'])}</b></p><p>{_t(p['b'])}</p></div>{svg}</div></div>
 <div class="w cards"><section class="cd wide" aria-labelledby="ft"><h2 id="ft">{head} <small>Open one to see what AI is doing there.</small></h2><ul class="fitm">{fit}</ul><p class="avg">{_t(p['more'])}</p></section>
-<section class="cd arg" aria-labelledby="tk"><h2 id="tk">{"Classes to try first" if p["id"] == "undecided" else "Classes to plan for"}</h2><ul class="tick">{li(p['take'])}</ul><p class="end">{"Ask an advisor which ones count toward a degree." if p["id"] == "undecided" else "Every school has its own list, so check early."}</p></section>
+{_extra(p)}<section class="cd arg" aria-labelledby="tk"><h2 id="tk">{"Classes to try first" if p["id"] == "undecided" else "Classes to plan for"}</h2><ul class="tick">{li(p['take'])}</ul><p class="end">{"Ask an advisor which ones count toward a degree." if p["id"] == "undecided" else "None of these are required. They\u2019re good practice." if p["id"] == "pre-law" else "Every school has its own list, so check early."}</p></section>
 <section class="cd toy" id="toy" aria-label="Quick guess"><noscript><p>This quick guess needs JavaScript. Everything else on the page works without it.</p></noscript></section>
 <section class="cd" aria-labelledby="nx"><h2 id="nx">What comes next</h2><dl class="nx">{"".join(f"<div><dt>{_t(a)}</dt><dd>{_t(b)}</dd></div>" for a, b in p['next'])}</dl>{tip}</section>
 <section class="cd try" aria-labelledby="ak"><h2 id="ak">Ask each college</h2><ul class="qa">{li(p['ask'])}</ul></section>
@@ -278,12 +289,15 @@ def _plan_print(p):
     by = {t["g"]: t for t in tiles()}; rows = "".join(f'<tr><th scope="row">{e(by[g]["full"])}</th><td>{_t(why)}</td></tr>' for g, why in p["fit"])
     li = lambda r: "".join(f"<li>{_t(x)}</li>" for x in r); right = next(o for o in p["guess"][1] if o[1])
     pay = "; ".join(f"{j[0]}, ${j[1]:,} a year. {j[2]}" for j in p["job"]); ln = '<span class="wl"></span>'
+    ex = f"<h3>{_t(p['extra'][0])}</h3><ul>{''.join(f'<li><b>{_t(a)}:</b> {_extra_text(b, False)}</li>' for a, b in p['extra'][2])}</ul>{f'<p>{_t(p['extra'][3])}</p>' if p['extra'][3] else ''}" if p.get("extra") else ""
+    gs = f"""<div class="try"><h3>Quick guess: {_t(p['guess'][0])}</h3><p>{" &nbsp; ".join(f'<span class="box" aria-hidden="true"></span>{_t(o[0])}' for o in p['guess'][1])}</p></div>""" if not ex else ""  # a plan with an extra section has no room for the guess
+    an = f"<p><b>Answer.</b> {_t(right[0])}. {_t(right[2])}</p>" if gs else ""
     return f"""<section class="major planp"><h2>{e(p['name'])}</h2><p class="take"><b>{_t(p['a'])}</b> {_t(p['b'])}</p>
-<h3>{LEADS.get(p['id'], KIND[p['kind']])[1]}</h3><table class="c"><caption class="sr-only">Majors and why they fit</caption><tbody>{rows}</tbody></table><p>{_t(p['more'])}</p>
+<h3>{LEADS.get(p['id'], KIND[p['kind']])[1]}</h3><table class="c"><caption class="sr-only">Majors and why they fit</caption><tbody>{rows}</tbody></table><p>{_t(p['more'])}</p>{ex}
 <div class="two"><div><b>{"Classes to try first" if p["id"] == "undecided" else "Classes to plan for"}</b><ul>{li(p['take'])}</ul></div><div><b>What comes next</b><ul>{"".join(f"<li><b class='il'>{_t(a)}:</b> {_t(b)}</li>" for a, b in p['next'])}</ul></div></div>{f"<p>{_t(p['tip'])}</p>" if p.get("tip") else ""}
-<div class="try"><h3>Quick guess: {_t(p['guess'][0])}</h3><p>{" &nbsp; ".join(f'<span class="box" aria-hidden="true"></span>{_t(o[0])}' for o in p['guess'][1])}</p></div>
+{gs}
 <h3>Ask each college</h3><ul>{"".join(f"<li>{_t(x)}<br>{ln}</li>" for x in p['ask'])}</ul>{f"<h3>Typical US pay</h3><p>{_t(pay)}.</p>" if pay else ""}
-<div class="ans"><p><b>Answer.</b> {_t(right[0])}. {_t(right[2])}</p><p class="src">Names, classes and rules differ by college. <b>Sources and links:</b> pathsofcuriosity.com/{plan_href(p)}</p></div></section>"""
+<div class="ans">{an}<p class="src">Names, classes and rules differ by college. <b>Sources and links:</b> pathsofcuriosity.com/{plan_href(p)}</p></div></section>"""
 
 def _options(first): return (f'<option value="">{first}</option>' if first else "") + "".join(f'<optgroup label="{e(v)}">' + "".join(f'<option value="{t["g"]}">{e(t["full"])}</option>' for t in sorted(tiles(), key=lambda t: t["full"]) if t["f"] == k) + "</optgroup>" for k, v in F.items())
 def _tool_page(title, lead, body, page): return f"""<main id="main"><div class="mj" style="--c:var(--computing)">
