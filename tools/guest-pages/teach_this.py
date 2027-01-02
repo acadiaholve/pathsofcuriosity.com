@@ -1,4 +1,5 @@
 """The Teach This page (teach-this.html): guides, one-class plan, episodes by school subject."""
+from guest_pick import spot, clip
 import html
 import clip_guide
 from guest_quotes import said
@@ -45,15 +46,12 @@ SUBJECTS = [
     ("Advisory and careers", [((1, 2), "keeping humans in charge of AI"), ((1, 1), "running a hospital"), ((2, 6), "what law students need now")]),
 ]
 
-# The one clip we suggest to a teacher who is new here
-TRY_FIRST = (1, 2)
-
 PLAN = [(5, "Ask", "Read out the guide\u2019s opening question. Students write a quick guess."),
         (25, "Play", "Students fill in the Listening Sheet as they go."),
         (10, "Talk", "Use the discussion prompt, first in pairs, then together."),
         (10, "Compare", "Pass out the Path Finder. Which turn surprised you?")]
 
-def body(series, gs, q_icon, guest_href):
+def body(series, gs, q_icon, guest_href, turn):
     by = {(g["q"], g["ep"]): g for g in gs}
     rows = ""
     for q, s in series.items():
@@ -91,9 +89,17 @@ def body(series, gs, q_icon, guest_href):
         subj += f'<div><h3>{e(name)}</h3><ul>{li}</ul></div>'
     fits_class = sorted((m, k) for k, m in MINUTES.items() if k in by and m <= 25)
     short = ", ".join(f'<a href="{guest_href(by[k])}">{e(by[k]["name"])}</a>{"*" if by[k]["family"] else ""} ({m}&nbsp;min)' for m, k in fits_class)
-    c = next(c for c in clip_guide.clips() if (c["q"], c["ep"]) == TRY_FIRST)
-    tg = by[TRY_FIRST]
-    vid = clip_guide.video(tg["episode"], c["start"])
+    # "Try this first" shows a different guest's clip on every visit
+    tries = []
+    for tg in turn:
+        c = clip(tg)
+        if not c: continue
+        fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if tg["family"] else ""
+        heads = f'<p class="alt-plan"><strong>Before you play it:</strong> {e(c["heads_up"])}</p>' if c["heads_up"] else ""
+        tries.append(f'''<p>Ten minutes, one screen. Play {clip_guide.minutes(c)} minutes of <a href="{guest_href(tg)}">{e(tg["name"])}</a>{fn}, then ask your class:</p>
+  <p class="try-q">{e(c["question"])}</p>{heads}
+  <div class="btns"><a class="btn solid" href="{e(clip_guide.video(tg["episode"], c["start"]))}" data-track="Clip: {e(tg["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(tg["name"])}</span></a><span class="stop-at">Stop at {clip_guide.clock(c["stop"])}</span><a class="btn" href="clip-guide.html">Pick a different clip</a></div>''')
+    try_first = spot("try-clip", tries, '<p>Play a short clip, then ask your class one question.</p><div class="btns"><a class="btn solid" href="clip-guide.html">Pick a clip</a></div>', "div")
     missing = set(by) - {k for _, it in SUBJECTS for k, _ in it}
     if missing: raise SystemExit(f"teach_this.py: add these episodes to SUBJECTS: {sorted(missing)}")
     link = [f'<a href="teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">{e(s["title"])}</a>' for q, s in series.items()]
@@ -107,9 +113,7 @@ def body(series, gs, q_icon, guest_href):
 </div></div>
 <section class="try-first" aria-labelledby="first"><div class="wrap">
   <h2 id="first">New here? Try this first</h2>
-  <p>Ten minutes, one screen. Play {clip_guide.minutes(c)} minutes of <a href="{guest_href(tg)}">{e(tg["name"])}</a>, then ask your class:</p>
-  <p class="try-q">{e(c["question"])}</p>
-  <div class="btns"><a class="btn solid" href="{e(vid)}" data-track="Clip: {e(tg["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(tg["name"])}</span></a><span class="stop-at">Stop at {clip_guide.clock(c["stop"])}</span><a class="btn" href="clip-guide.html">Pick a different clip</a></div>
+  {try_first}
 </div></section>
 <section class="band alt" aria-labelledby="time"><div class="wrap">
   <h2 id="time">How much time do you have?</h2>

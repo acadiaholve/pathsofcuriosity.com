@@ -629,7 +629,7 @@ def career_body(c, gs, qr):
     note = f'<p class="fine">{e(c["note"])}</p>' if c["note"] else ""
     stamp = f'<p class="fine">Pay is for {f["pay_year"]}, United States. Source: U.S. Bureau of Labor Statistics, shown on O*NET OnLine and My Next Move by the U.S. Department of Labor, Employment and Training Administration (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). We shortened the wording. Checked {nice(FACTS["checked"])}.</p>' if f else ""
     m = connect.for_job(c["slug"])
-    maj = f'<h3 class="mj-h">{"Majors, if you go to college" if c["school"] in ("none", "some") else "Majors that can lead here"}</h3>{connect.chips(m, up)}' if m else ""
+    maj = f'<h3 class="mj-h">{"Majors, if you go to college" if c["school"] in ("none", "some") else "Majors that can lead here"}</h3>{connect.chips(m, up)}{connect.plan_for_job(c["slug"], up)}' if m else ""
     return f'''<main id="main" class="career">
 <div class="hero"><div class="wrap">
   <p class="eyebrow"><a href="../careers.html" style="color:inherit">Career library</a> \u00b7 {e(field)}</p>

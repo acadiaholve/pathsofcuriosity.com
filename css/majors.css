@@ -13,7 +13,7 @@ h1:focus{outline:none}
 .hook .ha{grid-column:1/-1;font:700 clamp(21px,2.4vw,26px)/1.25 'Playfair Display',Georgia,serif;margin-top:8px}
 .hook .hb{grid-column:1/-1;font-size:17px}
 .hook .btns{grid-column:1/-1;margin-top:10px}.hook .btn{border-color:var(--ink);color:var(--ink)}.hook .btn.f{background:var(--ink);color:#fff}
-.hook .btn:hover{background:rgba(10,17,64,.14)}.hook .btn.f:hover{background:#000}
+.hook .btn:hover{background:rgba(10,17,64,.14)}.hook .btn.f:hover{background:var(--ink);text-decoration:underline}
 .like{padding:30px 0 6px}.like h2,.sec h2{font-size:clamp(26px,3.6vw,36px)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips .btn[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
 .key{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:6px 0 26px}
@@ -130,12 +130,18 @@ h1:focus{outline:none}
 @media print{.toy,.ic,.links,.like,.hook,.src{display:none!important}body,.mh,.cd,.cards .cd,.bub,.bub:nth-child(2),.three,.top{background:none!important}.mj *,.top *,.three *{color:#000!important}.cd,.bub{border:1px solid #000;break-inside:avoid}.mh .w{display:block}}
 .cd .pay li p+p{margin-top:2px}.cd .avg{line-height:1.4;font-size:14px;margin-top:12px;max-width:none}
 .cr li a{display:inline-block;padding:3px 0}.toy .c+.out{margin-top:10px}
+/* pre-med, pre-law and other plans */
+.plans{background:#101a52;border:1.5px solid #7f9cf0;border-radius:12px;padding:14px 18px 16px;margin:0 0 20px;scroll-margin-top:20px}.plans p{font-size:16px;margin:0 0 10px;max-width:none}.pl{--c:#fff}.pl a{border:1.5px solid #66749c;min-height:34px;padding:3px 12px}
+.fitm{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px}.fitm li{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:4px 12px;align-items:center;color:var(--text);font-size:15px;line-height:1.35}.fitm a{background:var(--c);color:var(--ink);font-weight:700;border-radius:7px;padding:6px 11px;min-height:36px;display:flex;align-items:center;line-height:1.2;text-decoration:none}.fitm a:hover{text-decoration:underline}
+.tick,.qa{padding-left:20px;display:grid;gap:5px}.arg .tick li,.try .qa li{color:var(--ink);font-size:16px;line-height:1.4}.nx{display:grid;gap:9px}.nx dt{font-weight:700;color:#fff;font-size:16px}.nx dd{margin:0;color:var(--text);font-size:15px;line-height:1.4}.goal .cd .end{font-size:15px;margin-top:12px;max-width:none}.goal .mh p{max-width:52ch}.near h3.plh{font-size:17px;margin:14px 0 8px}
+.find .pn a{--c:#fff;border:1.5px solid #66749c}
+@media(max-width:860px){.fitm{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.fitm li{grid-template-columns:minmax(0,1fr)}.fitm a{justify-self:start}}
 /* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
 @media screen {
 html[data-view="light"] { --health: #e5f5f1; --science: #ebf4e6; --computing: #e9f2ff; --engineering: #faf0e3; --business: #fdf5dc; --society: #f1edfc; --education: #f3ede4; --humanities: #e3f3f6; --arts: #f0eef6; color-scheme: light; }
 html[data-view="light"] .hook .btn.f { background: #0a1140; color: #fff; }
 html[data-view="light"] .hook .btn:hover { background: rgba(10,17,64,.05); }
-html[data-view="light"] .hook .btn.f:hover { background: #fffdf9; }
+html[data-view="light"] .hook .btn.f:hover { background: #2c345a; }
 html[data-view="light"] .chips .btn[aria-pressed=true] { border-color: #0a1140; }
 html[data-view="light"] .key a:focus-visible, html[data-view="light"] .ms a:focus-visible { outline-color: #0a1140; }
 html[data-view="light"] .like h2.kh { color: #0a1140; }
@@ -179,6 +185,8 @@ html[data-view="light"] .cb { color: #0a1140; }
 html[data-view="light"] .st { background: #fffdf9; border-top-color: var(--c,#0a1140); }
 html[data-view="light"] .st fieldset label { color: #0a1140; }
 html[data-view="light"] #cs { color: #0a1140; }
+html[data-view="light"] .plans { background: #fffdf9; border-color: #66749c; }
+html[data-view="light"] .nx dt { color: #0a1140; }
 html[data-view="light"] .key a, html[data-view="light"] .ms a { box-shadow: inset 0 0 0 1px rgba(10,17,64,.14); }
 
 }
