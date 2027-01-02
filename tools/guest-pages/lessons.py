@@ -88,7 +88,7 @@ def body(series, gs, q_icon, guest_href):
 </div></section>
 {blocks}<section aria-labelledby="also"><div class="wrap">
   <h2 id="also">Need something shorter or longer?</h2>
-  <p>The <a href="clip-guide.html">clip guide</a> takes ten minutes. An <a href="teach-this.html#kits">activity kit</a> covers a whole series. You can copy or change the lessons, as long as they stay free and keep our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</p>
+  <p><a href="find.html">Find something to use</a> lists every clip, activity, lesson and handout in one place. The <a href="clip-guide.html">clip guide</a> takes ten minutes. An <a href="teach-this.html#kits">activity kit</a> covers a whole series. You can copy or change the lessons, as long as they stay free and keep our credit line (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</p>
   <p class="note" id="family-note"><span aria-hidden="true">* </span>{e(series[1]["family"])}</p>
   <div class="btns"><a class="btn" href="teach-this.html">Back to Teach This</a><a class="btn" href="feedback.html">Tell us how it went</a></div>
 </div></section>
