@@ -720,7 +720,7 @@ def library_body(gs):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For students, families and counselors</p>
   <h1>Career library</h1>
-  <p class="lede">There are thousands of jobs out there. These {len(CAREERS)} came up in our interviews, and each one shows you who to listen to. You can start {n} without a four-year degree.</p>
+  <p class="lede">There are thousands of jobs out there. These {len(CAREERS)} came up in our interviews, and each one shows what AI is changing and who to listen to. You can start {n} without a four-year degree.</p>
   <div class="btns"><a class="btn" href="career-quiz.html">Not sure? Take the career quiz</a><a class="btn" href="majors.html">Thinking about college majors?</a></div>
 </div></div>
 <div class="wrap job-lib">
