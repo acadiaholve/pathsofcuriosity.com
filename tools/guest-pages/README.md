@@ -22,7 +22,7 @@ Class slides: text is in `tools/teach/slide_data.py`. Run `python3 tools/teach/c
 
 Educator guides: the words are in `tools/teach/educator_guides/q1.txt` to `q4.txt`. Run `python3 tools/teach/educator_guides/build.py` (needs python-docx and LibreOffice; add quarter numbers to build only those) to remake the Word file, the PDF and the low-ink PDF in each `Q<N> Resources` folder. The standards page is read from the lessons, so rebuild the guides after changing a lesson's standards. Teach This links to `#page=3` for the group activities: keep them on page 3.
 
-Career Day in a Box: words, clip times and jobs are in `tools/teach/career_day/content.py`. Run `python3 tools/teach/career_day/build.py .` to remake every file and the ZIP in `teach/career-day/`. It reports pages that are too full. Run it again when a guest title, a transcript, a video or the job list changes.
+Career Day in a Box: words, clip times and jobs are in `tools/teach/career_day/content.py`. Run `python3 tools/teach/career_day/build.py .` to remake every file and the ZIP in `teach/career-day/`. It reports pages that are too full. Run it again when a guest title, a transcript, a video or the job list changes. Its page, `career-day.html`, uses the same words (`career_day_page.py`), so run `build_site.py` after any change.
 
 Activity kits: text is in `tools/teach/activity_kits/` (`kit_q1.py` to `kit_q4.py`, plus `extras.py` for twist cards, jobs and family notes). Run `python3 tools/teach/activity_kits/build_kits.py OUTDIR` and `build_slides.py OUTDIR`, then copy the `Q*` files to `teach/`. The kit build prints the spare inches on each page; none may be negative. If a clip changes, change its times there too.
 
