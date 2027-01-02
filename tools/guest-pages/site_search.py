@@ -18,7 +18,7 @@ PAGES = [
     ("Guest Bookshelf", "Books our guests wrote and recommend.", "bookshelf.html", "book reading read author"),
     ("Start here", "Four steps for students.", "start-here.html", "new begin student"),
     ("Teach This", "Free guides, handouts and slides for class.", "teach-this.html", "teacher educator classroom activity kit worksheet slides librarian library printable download pdf standards ngss free club"),
-    ("Lessons", "A lesson for every interview.", "lessons.html", "teacher educator classroom plan worksheet pdf standards ngss free"),
+    ("Lessons", "A lesson for every interview.", "lessons.html", "teacher educator classroom plan worksheet pdf standards ngss free rubric scoring answer key"),
     ("For counselors", "A 15-minute one-on-one and a group lesson.", "counselors.html", "counselor academic advisor adviser asca standards"),
     ("Career Day in a Box", "A ready-to-run career day for a school or library.", "counselors.html#career-day", "career fair event poster slides passport librarian counselor kit printable"),
     ("For families", "A first episode to try and questions to ask.", "families.html", "parent mom dad family teen"),
@@ -30,6 +30,11 @@ PAGES = [
     ("Be a guest", "What we talk about, and how it works.", "be-a-guest.html", "guest speaker interview apply invite expert join"),
     ("Press", "Fact sheet, story ideas and photos.", "press.html", "media reporter news interview photo photos logo newspaper article"),
     ("Contact us", "Send a message, or a question for an expert.", "index.html#contact", "email contact message guest ask speaker"),
+    ("Clip guide", "One short clip from every interview, with a question for your class.", "clip-guide.html", "short clips video teacher class bell ringer warm up starter discussion"),
+    ("The 2026 season", "Four series and 24 guests.", "year-1.html", "year one guests first season list"),
+    ("The majors guide, for counselors", "A 15-minute conversation about majors and AI.", "majors/for-counselors.html", "counselor advisor adviser conversation"),
+    ("Classroom feedback", "Tell us how it went with your students.", "feedback.html", "feedback review survey testimonial educator"),
+    ("Accessibility", "What works, and how to ask for another format.", "accessibility.html", "accessible screen reader large print captions dyslexia disability"),
     ("Privacy", "What we collect, and what we don\u2019t.", "privacy.html", "privacy cookies data"),
 ]
 
