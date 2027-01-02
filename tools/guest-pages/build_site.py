@@ -53,6 +53,13 @@ def watch(g, quote, a=" \u00b7 ", b=""):
     at = quote_times.link(g["slug"], quote, edited=True)
     return f'{a}<a href="{at[0]}">Watch this moment<span class="sr-only"> on YouTube, at</span> ({at[1]})</a>{b}' if at else ""
 
+def hear_stop(g, headline):
+    """On a map: a link to the moment the guest talks about this stop (MOMENTS in paths.py)"""
+    words = paths.MOMENTS.get((g["slug"], headline))
+    if not words: return ""
+    url, at = quote_times.link(g["slug"], words)
+    return f'<a class="pf-hear" href="{url}"><span aria-hidden="true">\u25b6</span> Hear this part<span class="sr-only"> ({e(headline)}) on YouTube, at</span> ({at})</a>'
+
 # The small labels on a Path Finder, explained once above each map on the guest pages
 PF_KEY = [("Spark", "is an early interest"), ("Fork", "is a choice between paths"), ("Turn", "is a new direction"), ("Leap", "is a big step")]
 def pf_icon(k):
@@ -415,7 +422,7 @@ def guest_page(g, all_guests):
         for k, tag, h, line in paths.web(g["slug"]):
             dest = k == "today"
             tg = f'<span class="pf-lbl">{e(tag)}</span>' if tag and not dest else ""
-            body = ('<span class="pf-lbl">Today</span>' if dest else "") + f'<div class="pf-hl"><h3><span class="vh">{PF_KIND[k]}: </span>{e(h)}</h3>{tg}</div>' + (f"<p>{rich(line)}</p>" if line else "")
+            body = ('<span class="pf-lbl">Today</span>' if dest else "") + f'<div class="pf-hl"><h3><span class="vh">{PF_KIND[k]}: </span>{e(h)}</h3>{tg}</div>' + (f"<p>{rich(line)}</p>" if line else "") + hear_stop(g, h)
             li += f'<li class="pf-stop{" dest" if dest else ""}"><span class="pf-mk">{pf_icon(k)}</span><div class="pf-box">{body}</div></li>'
         used = [t for _, t, _, _ in g["path"][:-1]]
         key = ", ".join(f"<b>{t}</b> {m}" for t, m in PF_KEY if t in used)

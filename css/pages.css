@@ -69,6 +69,7 @@ blockquote + p { margin-top: 12px; padding-left: 24px; }
 .pf-stop h3 { font-size: 19px; line-height: 1.25; color: #fff; margin: 0; }
 .pf-stop p { font-size: 15px; color: var(--text); margin-top: 2px; }
 .pf-stop p strong, .pf-idea p strong { color: #fff; font-weight: 700; }
+.pf-hear { display: inline-block; padding: 4px 0; font-size: 14px; font-weight: 600; } .pf-hear span[aria-hidden] { font-size: 11px; }
 .pf-stop.dest .pf-mk { background: var(--gold); color: #0d1545; margin-top: 14px; }
 .pf-stop.dest .pf-box { border: 2px solid var(--gold); background: rgba(232,184,75,.12); border-radius: 12px; padding: 10px 14px; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
