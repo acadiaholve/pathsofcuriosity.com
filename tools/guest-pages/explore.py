@@ -13,6 +13,7 @@ GROUPS = [
         ("Compare two majors", "See them side by side", "majors/compare.html"),
         ("Career library", "What jobs pay, and ways in", "careers.html")]),
     ("Hear from our guests", [
+        ("Every guest\u2019s map", "24 real paths, side by side", "guest-maps.html"),
         ("Guest Bookshelf", "Books they wrote and recommend", "bookshelf.html"),
         ("Big questions", "Can AI be fair? See what they said", "topic-finder.html#questions"),
         ("Short clips", "A few minutes from each interview", "clip-guide.html")]),

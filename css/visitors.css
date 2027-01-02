@@ -46,3 +46,7 @@ main.v > .v-grid > .tint { background: var(--c); }
 .v-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; } @media (max-width: 820px) { .v-pair { grid-template-columns: minmax(0, 1fr); } .v-moments > li { grid-template-columns: minmax(0, 1fr); } }
 @media print { main.v > .v-grid > section, main.v > .v-grid > .tint, .v .hero { background: none; border: 1pt solid #999; } .v-grid { display: block; } .v :is(h2, h3, p, li, a, span, strong, summary) { color: #000 !important; } .v-form, .v-copy, .v-step, .v-deal, .v .hero svg { display: none; } }
 .v.sun .v-plan { --w: 132px; }
+/* All the guests' maps (guest-maps.html) */
+.gm-row { margin-top: 12px; } .gm-b { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; } .v .gm-b .btn { min-height: 44px; font-size: 16px; } .v .gm-b .btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; } #gm-said { margin-top: 12px; font-weight: 600; color: var(--ink); }
+.gm { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 26px 34px; margin-top: 20px; } .gm > li[hidden] { display: none; } .gm > li { border-top: 2px solid var(--a); padding-top: 12px; } .v-grid .gm .v-turns li { font-size: 16px; line-height: 1.45; } .gm .v-turns b { color: var(--a); font-size: 14px; }
+.v-grid .v-note { font-size: 15px; margin-top: 18px; } .v-note + .v-note { margin-top: 6px; }
