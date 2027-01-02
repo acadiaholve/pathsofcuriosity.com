@@ -83,3 +83,12 @@ main.v > .v-grid > .tint { background: var(--c); }
 .sb-clips { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sb-go { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; } .v-grid ol.v-list li::marker { color: var(--a); }
 @media (max-width: 900px) { .f-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } } @media (max-width: 640px) { .f-list, .sb-clips { grid-template-columns: minmax(0, 1fr); } }
 @media print { #f-box, #f-more { display: none; } .f-list > li { break-inside: avoid; } }
+/* Compare two jobs (compare-jobs.html) */
+.cj-s { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; margin-top: 8px; } .v-grid .cj-s p { max-width: none; } .cj-s label { display: block; font-weight: 700; font-size: 16px; margin-bottom: 4px; } .cj-s select { width: 100%; font: inherit; font-size: 17px; font-weight: 600; min-height: 48px; padding: 8px 10px; border: 1.5px solid #66749c; border-radius: 10px; background: #fff; color: var(--ink); }
+.cj-p { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.cj-h, .cj-c { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; } .cj-h { margin-top: 22px; } .cj-h > div { background: var(--c); border-radius: 12px; padding: 14px 18px 16px; } .v-grid .cj-h h3 { font-size: 21px; } .cj-same { margin-top: 20px; font-weight: 600; }
+.cj-row { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 14px; } .v-grid .cj-row > h3 { color: var(--a); font-size: 17px; margin-bottom: 2px; } .cj-c > div { padding: 0 18px; } .cj-big { font-size: 22px; }
+.cj-c h4 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 560px) { .cj-s { grid-template-columns: minmax(0, 1fr); } .cj-h { grid-template-columns: minmax(0, 1fr); gap: 10px; } .cj-c { grid-template-columns: minmax(0, 1fr); gap: 14px; } .cj-c > div { padding: 0; } .cj-c h4 { position: static; width: auto; height: auto; clip-path: none; font-size: 16px; } }
+@media print { #cj { display: none; } .cj-row { break-inside: avoid; } }
+.v-grid .cj-s p { margin: 0; }

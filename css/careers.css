@@ -67,6 +67,9 @@
   .c-try .pf-lbl { color: #000; }
   .tag { border: 1px solid #000; }
 }
+
+/* Jobs with something in common */
+.c-sim li { column-gap: 18px; padding: 8px 0; } .c-sim .c-sch { margin-left: auto; font-size: 14px; } @media (max-width: 640px) { .c-sim .c-sch { margin-left: 0; flex-basis: 100%; } .c-sim a { min-height: 32px; } }
 /* LIGHT VIEW: made by tools/guest-pages/light_view.py. Don't edit below this line. */
 @media screen {
 html[data-view="light"] .job-tools input { background: #fff; }
