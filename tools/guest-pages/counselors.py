@@ -44,8 +44,8 @@ def body(series, turn, guest_href):
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For school counselors and college advisors</p>
-  <h1>Counselors</h1>
-  <p class="lede">Free ways to help a student picture a career they haven\u2019t met yet.</p>
+  <h1>Career activities for school counselors</h1>
+  <p class="lede">Free ways to help a student picture a career they haven\u2019t met yet, and see how AI is changing it.</p>
   <nav class="qnav" aria-label="On this page"><a class="btn" href="#one">One-on-one</a><a class="btn" href="#group">Group lesson</a><a class="btn" href="#career-day">Career day</a><a class="btn" href="#standards">Standards</a><a class="btn" href="#send">Note for families</a><a class="btn" href="undecided.html">Undecided college students</a></nav>
 </div></div>
 <section aria-labelledby="one"><div class="wrap">

@@ -474,6 +474,22 @@ main p a, .know-list a { text-underline-offset: 3px; }
 .lesson-files a { padding: 11px 2px; font-size: 15px; color: #8fb0ff; }
 @media (max-width: 720px) { .lesson { grid-template-columns: 1fr; } }
 @media print { .lesson-files li > span, .lesson .lesson-fits { color: #000; } }
+/* One page per lesson: lessons/ */
+.lesson h3 a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.lp-who a { color: var(--white); font-weight: 600; }
+.lp-fits { color: var(--gold); font-size: 16px; margin-top: 12px; }
+.lp-two { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 32px 56px; align-items: start; }
+.lp-get .fine { margin-top: 12px; }
+.lp-can { padding-left: 20px; } .lp-can li { margin-top: 6px; }
+.lp-clips, .lp-steps { list-style: none; padding: 0; margin: 12px 0 0; }
+.lp-clips li { padding: 12px 0; border-bottom: 1px solid var(--line); } .lp-clips a { display: inline-block; min-height: 24px; font-weight: 600; margin-right: 10px; }
+.lp-steps li { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.lp-steps .min { color: var(--gold); font-weight: 600; } .lp-steps h3 { font-size: 18px; margin: 0; } .lp-steps p { margin: 2px 0 0; }
+.lp-quote { margin: 12px 0; } .lp-quote blockquote p { font-family: 'Playfair Display', Georgia, serif; font-size: 21px; line-height: 1.5; color: var(--white); }
+.lp-quote figcaption { margin-top: 10px; }
+.lp-std dt { font-weight: 700; color: var(--white); margin-top: 14px; } .lp-std dd { margin: 4px 0 0; }
+@media (max-width: 800px) { .lp-two { grid-template-columns: 1fr; } }
+@media print { .lp-quote blockquote p, .lp-std dt, .lp-steps .min { color: #000; } }
 /* Clip and heads-up lines on guest pages; Teach This starter box; Families and Counselors pages */
 .before { margin-top: 18px; font-size: 16px; }
 .before strong { color: var(--gold); }

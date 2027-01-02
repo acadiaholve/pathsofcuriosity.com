@@ -51,7 +51,7 @@
     space: 'astronomy astronomer aerospace', star: 'astronomy astronomer', cheat: 'homework', sport: 'kinesiology', phone: 'app', art: 'artist studio design cartoonist', draw: 'illustrator animation studio architecture', code: 'software computer', robot: 'robotics mechatronics', therapy: 'psychologist counselor', build: 'construction architecture civil machinist',
     help: 'social nurse counselor', movie: 'film', food: 'chef nutrition', plant: 'farmer soil forestry', math: 'mathematics statistics actuarial', crime: 'criminology forensic', book: 'bookshelf writer', teacher: 'teach education', deepfake: 'cybersecurity journalist' };
   Object.keys(also).forEach(function (k) { ALSO[stem(k)] = also[k].split(' ').map(stem); });
-  var KINDS = [['Plan', 'Plans and starting points'], ['Job', 'Jobs'], ['Major', 'Majors'], ['Episode', 'Episodes'], ['Page', 'On this site']];
+  var KINDS = [['Plan', 'Plans and starting points'], ['Job', 'Jobs'], ['Major', 'Majors'], ['Episode', 'Episodes'], ['Lesson', 'Lesson plans'], ['Page', 'On this site']];
   // Points for a row: most for its name, then the words people type for it, then its one line
   function rowScore(r, typed) {
     var s = 0, got = 0;

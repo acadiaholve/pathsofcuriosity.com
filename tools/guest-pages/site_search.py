@@ -1,7 +1,7 @@
 """Everything besides the interviews that the site's search box finds: jobs, majors, episodes and other pages.
 topic_finder.py puts this list in js/topic-index.json. Each row is [kind, name, one line, address, other words people type]."""
 import html, pathlib, re
-import careers, majors, visitor_pages
+import careers, lessons, majors, search_text, visitor_pages
 HERE = pathlib.Path(__file__).resolve().parent
 plain = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s or "")).replace("**", "")
 
@@ -53,4 +53,6 @@ def rows(gs):
         out.append(["Major", t["full"], plain(t["a"]), f'majors/{t["g"]}.html', W[t["g"]].lower()])
     for g in gs:
         out.append(["Episode", g["name"], g["role_short"], f'guests/{g["slug"]}.html', plain(g["episode"]["focus"]).lower()])
+    for s, L in lessons.LESSONS.items():
+        out.append(["Lesson", lessons.text(L["title"]), lessons.text(L["sub"]), lessons.href(s), f"lesson plan class worksheet teacher {search_text.LESSON_TOPIC[s]} {L['fits']}".lower().replace(",", "")])
     return out + [["Page", *p] for p in PAGES] + [["Page", *v["search"][:2], rel, v["search"][2]] for rel, v in visitor_pages.PAGES.items()]
