@@ -36,6 +36,7 @@ arg|Will AI speed up chip design a lot?|It could|It can write some of the code.|
 fit|Hardware and code|Tiny things|Stubborn problems
 try|Build a computer|This free game starts with one switch and ends with a working processor. How far can you get in an hour?|Play Nandgame|0
 bits|Computers count with switches. Flip them to make
+say|shohini-ghose|We’ve moved beyond zeros and ones as our building blocks|quantum physicist, on quantum computers
 near|computer-science|electrical-engineering|robotics-and-mechatronics|cybersecurity
 @biomedical-engineering
 a|Turn thoughts of speech into words|A brain implant helped a man with paralysis write about 56 words a minute.
@@ -128,6 +129,7 @@ fit|Maps|Cities|Fairness
 try|Walk one block|Mark every spot that would be hard for a wheelchair, a child or an older adult.|See your block|0
 pick|A road is always jammed. You add a lane. What often happens?|No more traffic=For a while.|*It fills up again=Yes. More road invites more driving.|People slow down=Not for long.
 play|street|This street has four lanes. Move 15,000 people an hour. Tap a lane to change it.|Four lanes of cars move up to 6,400 people an hour.
+say|jathan-sadowski|I did my PhD research on smart cities and smart urbanism|who now teaches computer science students
 near|geography-and-mapping|architecture-and-landscape-architecture|civil-engineering|public-policy-and-administration
 @materials-science-and-engineering
 a|Dream up 2.2 million new crystals|Google’s AI predicted that many. Scientists had already made 736 of them.
@@ -138,6 +140,7 @@ fit|What things are made of|Chemistry|Breaking stuff on purpose
 try|Kill a paper clip|Bend one back and forth until it breaks. Count. Now bend another only half as far. How much longer does it last?|Build a molecule|0
 pick|A diamond and pencil lead are made of the same thing. What?|Lead=There’s no lead in a pencil.|*Carbon=Yes. The atoms are just stacked differently.|Glass=Glass is mostly sand.
 play|steel|Steel is iron with a little carbon. How much carbon does each order need?|Make the metal for this. Start low and test.
+say|noah-kurinsky|We have theoretical expectations that are broken, and that usually tells you there’s something interesting to find out.|who designs devices from superconductors
 near|chemistry|mechanical-engineering|chemical-engineering|physics
 @robotics-and-mechatronics
 b|Learn a new trick from five examples|One AI system taught a two-armed robot new skills from just one to five.
