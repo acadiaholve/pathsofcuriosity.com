@@ -25,7 +25,7 @@ p|Know what might explode|Someone in the room has to.
 arg|AI finds a new molecule. Who owns it?|The AI’s owner?|They built the tool.|A person?|Patent laws recognize only human inventors.|It isn’t settled.
 fit|Mixing things|Being careful|Asking what stuff is made of
 try|Cabbage chemistry|Soak red cabbage in hot water. Add a little to vinegar, baking soda and lemon juice. Watch the colors.|Why it works|0
-ph|Cabbage water changes color. Drop something in.
+ph|Purple cabbage water changes color. Can you crack the code?
 near|biochemistry-and-molecular-biology|materials-science-and-engineering|chemical-engineering|food-science
 @cybersecurity
 a|Write a scam email with no spelling mistakes|AI can do this now, so “look for typos” doesn’t work anymore.

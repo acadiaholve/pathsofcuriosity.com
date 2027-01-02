@@ -1,0 +1,151 @@
+# The two lines around every game: how to play (above it) and what it has to do with the work (below it).
+# kind|page|how to play|the point. The build stops if a game has no line here.
+# How to play: what to tap and what counts as done. The point: a real part of the job, without giving the answer away. Both short.
+
+# ---------- Job pages (careers/*.html) and games.html ----------
+job|registered-nurse|Compare each patient’s three checks, then tap the one who is getting worse.|Nurses see patients more often than anyone else on the team, so they’re often first to notice a change and speak up.
+job|medical-scribe|Compare the note with what the patient said. Three lines are wrong.|Scribes now check notes that AI drafts. The next doctor will trust whatever the note says.
+job|pediatrician|The gray lines show how children usually grow. Follow each child’s dots before you choose.|Children’s doctors compare a child with that child’s own past, not only with other children.
+job|emergency-physician|Tap the person you’d see first, then second, until all four are in order.|Emergency rooms don’t go by who came first. This sorting is called triage.
+job|health-informatics-specialist|Tap the three worth stopping a nurse for. Then test them.|This job includes deciding what a screen shows, and when. Too many warnings and people stop reading any of them.
+job|hospital-manager|Use + and − to move nurses until every unit says “Covered.”|Managers match staff to patients, then do it again when the day changes. California law sets these same limits for these units.
+job|chief-information-officer|Tap what you’ll pay for, up to $10 million. Then see how the year goes.|The job is choosing what to protect before anything goes wrong, with less money than you’d like.
+job|epidemiologist|Tap each food to see who got sick. Look for the one that fits best.|This is how outbreaks are traced: compare people who ate something with people who didn’t.
+job|biomedical-engineer|The tall spikes are heartbeats and the short ones are arm movement. Drag the line between them.|Every device that reads the body has to tell a real signal from noise. Engineers choose where that line goes.
+job|clinical-psychologist|Read each reply. Would the client say more after it, or stop?|Much of this job is helping people say more. Small word choices can open a talk or end it.
+job|community-organizer|Pick who can really make each change.|Organizers find out who has the power to say yes before they ask anyone to show up.
+job|lawyer|Read each line. Tap the three that could hurt the band.|Lawyers read for what could go wrong later, then ask for better words before anyone signs.
+job|judge|Pick a side after each new fact. You can change your mind.|Judges have to keep an open mind until both sides have finished.
+job|judicial-law-clerk|There are no right answers. Pick one and see the best point against you.|Clerks help judges work out what a law’s words cover, and they test both sides.
+job|policy-analyst|Tap rules to add or remove them. Watch what each one does to the three groups.|Policy analysts work out who gains and who loses before a rule is made, then look for a mix people can live with.
+job|ai-auditor|Each button sends the same résumé with one change. Find the change that moves the score.|Auditors change one thing at a time. That’s how they can show what an AI is really reacting to.
+job|journalist|Could a reporter prove this true or false, or is it someone’s view?|Reporters sort facts from opinions all day, then go and check the facts.
+job|rideshare-driver|Each offer shows the pay, the time and the miles. Take it or skip it. You have 60 minutes.|The fare isn’t what a driver keeps. Gas, wear and time come out of it.
+job|bank-loan-officer|Drag to choose the years. Get the payment to $300 or less, with the least interest.|Loan officers look for a loan the customer can pay back, and explain what it will cost in the end.
+job|research-assistant|Tap the three rows that can’t be true, or can’t be used.|Assistants clean the data before anyone studies it. A bad row can change the answer.
+job|high-school-teacher|Work out the mistake in the student’s thinking. Then predict their next answer.|Teachers look for the idea behind a wrong answer. Once you see it, you know what to teach.
+job|school-counselor|Tap a time for each class. No two can share a time.|Counselors build schedules like this for hundreds of students, and one change can move everything else.
+job|college-professor|Tap the three things that make this study hard to believe.|Professors check each other’s studies before they’re published. It’s called peer review.
+job|economist|Drag to choose your offer, then make it. Try a few strangers. What do they turn down?|Economists study what people really do, and it isn’t always about the most money.
+job|ethnographer|Read the scene, then tap the button. Three questions follow.|Ethnographers learn by watching everyday life closely. They write notes right away, because memory fades.
+job|financial-analyst|You can look at three things. Choose the ones that tell you who really makes money.|Analysts choose which numbers to trust. A big one isn’t always a good one.
+job|management-consultant|Tap to send a helper to a step. Get the line above 20 sandwiches an hour.|Consultants look for the one step holding everything back before they suggest a change.
+job|project-manager|Tap a job to run it late, and watch the opening week. Tap again to undo it.|Project managers keep track of which jobs can slip and which ones move the whole date.
+job|software-developer|Read what you type and what the site says. Did the site get it right?|Developers test the odd answers people might type, not only the normal ones.
+job|information-security-analyst|Tap the three signs that this email is a trick.|Security analysts teach people to spot these, because one click can let someone into a whole school.
+job|computer-scientist|Tap a stop next to you to go there. The numbers are minutes. Get to school.|Computer scientists look for methods that always find the best answer, even on a map with a million stops.
+job|electrical-engineer|Drag to change the resistor, the part that holds back the current.|Every part has a limit. Engineers do the math so nothing burns out.
+job|chemical-engineer|Drag to grow the tank. Keep it under 95°C. You may need the pipes.|What’s safe in a jar can overheat in a tank. Making it bigger safely is the heart of this job.
+job|physicist|Tap “Collect data” a few times. Then tap the bar that keeps standing out.|Physicists find new particles as small bumps in huge piles of data. They wait until luck can’t explain it.
+job|astronomer|Flip back and forth between the two photos, then tap the dot that moves.|Astronomers still find asteroids by comparing pictures over time. Software now does most of the flipping.
+job|electrician|Tap a number to test it. Power reaches every point before the break and none after it.|Electricians don’t open every wall. Each test rules out part of the wire.
+job|plumber|Small drains drop about a quarter inch for every foot of pipe. Work it out, drag, then run the water.|Most drains have no pump. Plumbers measure the slope so gravity does the work.
+job|machinist|Tap to cut, then measure. You want 10.00 mm.|Machinists measure again and again. One cut too deep and the part is scrap.
+job|farm-equipment-mechanic|You can make three checks. Use them to rule things out before you fix anything.|Good mechanics find the cause first. Guessing costs the farmer time and parts.
+job|farmer|Use + and − to choose what to plant. Find a mix that never has a losing year.|Farmers choose crops before they know the weather. Planning for the bad year keeps the farm going.
+job|cartoonist|Drag the eyebrows and the mouth until the face matches.|Cartoonists show a feeling with a few lines, and readers get it in a second.
+job|musician|Tap the circle each time it lights up. After four, keep the same speed for eight more.|Keeping steady time lets musicians play together, even when nobody is counting.
+job|podcast-producer|Tap each word or noise you’d take out. There are five.|Producers cut what gets in the way and keep what the person meant.
+job|writer|Telling names the feeling. Showing gives you something to see or hear, and you work out the rest.|Writers choose between the two in every scene. Readers remember what they work out for themselves.
+
+# ---------- Majors pages (majors/*.html) ----------
+major|accounting|The books are $27 too high. Flip the two digits in an amount and see if that explains it.|Accountants match the books to the bank, then track down every difference. Flipping two digits always leaves a gap you can divide by 9.
+major|actuarial-science|Drag to set the price, then run a few years. Try not to run out of money.|Actuaries set prices for things nobody can predict, and plan for the bad year as well as the average one.
+major|aerospace-engineering|Tap the arrows to steer. Plan ahead, because the rover reacts late.|Signals to Mars take minutes, so engineers design machines that can handle some things alone.
+major|agribusiness|Each month, sell a load or wait. All four have to be sold by month six.|Farm businesses decide when to sell without knowing the price. Many spread the risk by selling a little at a time.
+major|animal-and-veterinary-science|Read each sign and choose.|Animals can’t say what’s wrong. Reading their bodies keeps the animal calm and the vet safe.
+major|animation|Tap Play, then drag until the ball looks smooth. Use as few drawings as you can.|Every drawing takes time. Animators decide how many a moment needs.
+major|anthropology|Tap six squares to dig. Look for things that go together, then choose.|Archaeologists, who often study anthropology, learn how people lived from what they threw away.
+major|architecture-and-landscape-architecture|Drag the roof out until summer sun misses the window and winter sun reaches it.|Architects plan for where the sun will be. A good roof can save energy for as long as the building stands.
+major|artificial-intelligence|Tap photos to add or remove them, then run the test. Can it get the animal right for the right reason?|AI learns whatever pattern is in its examples, even the wrong one. Choosing examples is a big part of the work.
+major|astronomy-and-astrophysics|Look for a tiny dip that comes back on schedule.|Most of the planets we know around other stars were found this way, by watching for a small, regular dip.
+major|atmospheric-science-and-meteorology|Tap through the days and count the wet ones. Does it rain about 3 days in every 10?|One day can’t prove a 30% forecast right or wrong. Forecasters check themselves over many days.
+major|aviation|Drag to point the nose into the wind, then fly. Land within 3 miles.|Pilots work out the wind before and during every flight. Pointing at the airport isn’t enough.
+major|biochemistry-and-molecular-biology|-|A protein’s shape decides what it can do. Scientists study folding to understand illness and design medicines.
+major|bioinformatics|The top row is the usual DNA. The bottom row is one person’s. Tap the letter that’s different.|Bioinformatics uses computers to do this across billions of letters, then asks which changes matter.
+major|biology|Think one step at a time. For each one, will there be more or fewer?|Biologists study how living things depend on each other, so they can tell what one change might do.
+major|biomedical-engineering|Each bar is a pause between heartbeats. Striped ones are real problems. Drag the line to catch them all with few false alarms.|Engineers have to choose between missing a problem and crying wolf. They test that choice with real patients’ data.
+major|business-administration|Drag to choose the cups, then open for a week. Try to beat your best week.|Managers decide how much to make before they know who will buy it. Too much and too little both cost money.
+major|chemical-engineering|Drag to make the pot bigger, and watch the middle. How big can it get before it stays cold?|A recipe that works small can fail big. Chemical engineers work out what changes as things grow.
+major|chemistry|Test all five to learn the colors. Then use them to name the mystery liquid.|Chemists learn what something is by testing it next to things they already know.
+major|civil-engineering|Drag to heat the road. Then tap the button to close the gap, and heat it again.|Roads and bridges grow in the heat. Civil engineers leave room for it, which is the bump you feel driving over one.
+major|cognitive-science|Tap the color you see, not the word you read. First they match, then they don’t.|Nobody can see a thought. Scientists measure how long it takes instead, and compare.
+major|communication-and-media-studies|Tap posts you like, a few times. Watch what the feed does.|People in this field study how feeds choose what we see, and what that does to us.
+major|computer-engineering|Tap a switch to turn its number on. Add up the ones that are on.|Every number, photo and song in a computer is stored this way, as switches that are on or off.
+major|computer-science|-|Most programmers spend a lot of time on this: following the code one step at a time to see where it goes wrong.
+major|construction-management|Picture the jobs in order. Does this change the day the house is done?|Managers need to know which delays matter, so they put help where it counts.
+major|criminal-justice-and-criminology|Tap Watch and look for four seconds. Then answer three questions.|Honest witnesses get things wrong. People in this field learn how to ask, and why other evidence matters.
+major|cybersecurity|Drag to shift every letter along the alphabet until you can read it.|This code has only 25 keys, so anyone can try them all. Strong codes have too many to try.
+major|data-science-and-analytics|Drag until the last bar looks like a huge winner. The numbers stay the same.|The same data can be shown fairly or unfairly. Data scientists learn to spot the trick and avoid it.
+major|early-childhood-education|Think like a three-year-old, then choose.|Teachers of young children plan around how kids think now, not how adults do.
+major|economics|Choose Share or Steal five times. Can you get more than 10 points?|Economists use games like this to study when people work together, and what makes them stop.
+major|electrical-engineering|Tap bulbs in both rows and compare. Tap again to put one back.|Engineers choose how parts connect so that one failure doesn’t shut down everything.
+major|elementary-education|Find the pattern in the first two. Then use it on the third.|Most mistakes have a reason. Teachers who find it can fix the idea, not only the answer.
+major|english-literature-and-writing|Tap a line to cut it. Tap again to bring it back.|Much of writing is cutting. You keep what does a job and trust the reader with the rest.
+major|environmental-engineering|Test the water, tap what it needs, then serve it.|Clean-looking water can still be unsafe. Engineers test first, then treat what’s really there.
+major|environmental-science-and-studies|Drag until the water stops rising.|Scientists use models like this to show what a cut can and can’t do before anyone makes a plan.
+major|ethnic-and-gender-studies|Pick three, then see who your readers won’t hear about.|This field asks who gets left out of the story, why, and what changes when they’re put back.
+major|fashion-design|Drag from a quarter to the whole circle. Find the skirt that moves the way you’d like, and check the cloth it takes.|Designers think in flat shapes. They weigh how a piece moves against how much cloth it costs.
+major|film-and-video-production|Try all three. What does he seem to feel each time?|Editors change what a scene means by what they put next to it.
+major|finance|Drag to the left and right. How much does starting ten years earlier change?|Finance is about what money does over time. People in it show others the numbers before they choose.
+major|food-science|Drag to set the water, then wait an hour. Get the best rise you can.|Food scientists find the exact heat and time a recipe needs, so every loaf comes out the same.
+major|forensic-science|Ask of each line: could the print alone show this?|Forensic scientists must say only what the evidence shows. Someone’s freedom may depend on it.
+major|forestry-wildlife-and-natural-resources|Catch and tag 20, let them go, then catch 20 more. The tags give you a clue.|Nobody can count every animal. Biologists use this trick to decide how many can be caught each year.
+major|game-design|Drag both sliders, then let 100 people play. Too hard and they quit. Too easy and they get bored.|Designers don’t guess what’s fun. They watch people play, change one thing and watch again.
+major|geography-and-mapping|Drag Greenland slowly and watch its size.|Every flat map bends something. Mapmakers choose what to keep true and what to stretch.
+major|geology-and-earth-science|Picture the cliff. What had to be there first?|This is how geologists read the history of a place before any lab test.
+major|graphic-design|Drag until people could read it from across a room.|Designers check contrast so that everyone can read a sign, including people who don’t see well.
+major|health-care-administration|Drag to choose the beds, then run a month. Striped bars are days you ran out.|People who run hospitals plan for busy days, not only the average one.
+major|health-information-and-informatics|Tap facts to add them. Get the number down to one.|People in this field protect records. Taking the name off isn’t always enough.
+major|health-sciences|Drag your guess, then test 1,000 people.|A test result means more when you know how common an illness is. Health workers learn to ask that.
+major|history|Ask of each line: could someone have written this in 1916?|Historians check every source against what people knew at the time.
+major|hospitality-and-tourism|Drag to choose the bookings, then run 30 nights. Try to beat your best month.|Hotels and airlines often sell more than they have, because some people never come. Managers decide how far to go.
+major|human-computer-interaction|Tap three small dots, then three big ones. We’ll time you.|People in this field measure how fast and easily we use things, then design to fit.
+major|human-development-and-family-studies|Think of the two-year-olds you know. Can most do it?|Knowing what’s normal at each age helps people support families, and notice when a child needs help.
+major|human-resources|Would this question tell you about the job, or about the person’s private life?|HR makes hiring fair. Some questions can lead to choices the law doesn’t allow.
+major|industrial-engineering|Make your guess. Then open the store a few times and compare the longest waits.|Industrial engineers fix the system, not the people. Changing a line costs almost nothing.
+major|information-science|Compare each line with the one before it. Which one adds something new?|People in this field trace a claim back to where it started, and find where it changed.
+major|information-technology-and-information-systems|Pick a check, read the result, pick another. Then choose what’s broken.|IT people narrow a problem down one check at a time before they fix anything.
+major|interior-design|-|Designers plan how people will move through a room before they choose how it looks.
+major|international-relations|Make an offer, see what they say, then change it.|Good deals start with learning what the other side cares about most.
+major|journalism|Ask of each line: could you check it, or show who said it?|Reporters keep their own opinions out, so readers can make up their own minds.
+major|kinesiology-and-exercise-science|Stand up and jump once, slowly. What pushes?|Trainers and therapists need to know which muscles do the work, so they can build or heal the right ones.
+major|legal-studies|Say allowed or not allowed for each one. Try to be fair to all six.|Short rules can be hard to apply. Lawyers and judges argue about what the words were meant to do.
+major|linguistics|Use the examples to see what each piece means. Then tap pieces to build the new word.|Linguists work out a language’s rules this way, from examples, sometimes before anyone has written them down.
+major|marine-biology|Look at each one and choose.|Marine biologists have to know what’s alive, and how, before they can protect a reef.
+major|marketing|Show the ads to people, 10 at a time. Say which is better once you’re sure.|Marketers test ads on real people. They learn how many it takes before the answer isn’t luck.
+major|materials-science-and-engineering|Drag to set the carbon, then pour. You have three orders.|A tiny change in the recipe makes a different metal. Materials engineers match the recipe to the job.
+major|mathematics|Play a few rounds. Then let it play 100 and see who’s right.|Mathematicians don’t trust a gut feeling. They prove it, or test it until the pattern is clear.
+major|mechanical-engineering|Drag the big box until the board is level.|When it’s level, weight times distance is the same on both sides. Engineers use that to let small forces move big loads.
+major|medical-imaging-and-radiation-therapy|Drag all the way through before you choose.|People who run scanners learn to picture a whole body from flat slices.
+major|medical-laboratory-science|Check the name and the birthday, letter by letter.|A good test on the wrong tube gives someone another person’s answer.
+major|microbiology|The dark rings are where the medicine stopped the germs. Each medicine needs its own ring size to count as working.|Labs do this test to help doctors choose a medicine that works. Germs can stop responding to one that used to.
+major|music|Press play. It sounds unfinished. Change only the last note until it feels like the end.|Composers use this pull toward a home note to make you want the next one, or to let you rest.
+major|neuroscience|Tap when it turns yellow, three times. Then one more rule is added.|Scientists can’t watch a decision happen with their eyes, so they time it.
+major|nursing|Compare the doctor’s order with what’s in your hand. Give it, or say what’s wrong.|Nurses check the patient, the medicine, the dose, the time and the way it’s given, every time.
+major|nutrition-and-dietetics|Skip the name on the front. Look at which flour comes first.|Dietitians teach people to read labels, because the front of the package is an ad.
+major|pharmaceutical-sciences|Tap 10 people a few times, then 100, then 1,000.|Drug scientists need big, fair tests, because a small one can make a useless pill look great.
+major|philosophy|Swap planks one at a time. Stop when you think it’s a different ship, and say why.|There’s no answer key. Philosophers practice giving reasons, then testing them on harder cases.
+major|physics|Guess first. Then drop them in both places.|Physicists change one thing, like the air, to find out what’s really causing something.
+major|plant-and-soil-sciences|Tap to give or take away. Keep everything the same except the thing you’re testing.|A fair test changes one thing. That’s how scientists save farmers from paying for what their soil doesn’t need.
+major|political-science|Tap each way to count. Who wins?|The rules for counting can decide who wins. Political scientists compare those rules.
+major|psychology|Read the list once, then answer four questions.|Psychologists use short tests like this to show that memory fills in gaps, even when we feel sure.
+major|public-health|Drag it lower until the outbreak dies out.|Public health workers try to get that number under 1, with vaccines, clean water or staying home when sick.
+major|public-policy-and-administration|Tap choices until the gap is closed. Read who loses each time.|People who run cities make choices like these, then explain them to the people they affect.
+major|public-relations-and-advertising|Tap a line to cut it. Tap again to bring it back.|When something goes wrong, people in PR help say what happened clearly enough to be believed.
+major|religious-studies|Read the line and take a guess. The reply tells you where it’s from.|This field compares what people believe, closely and with respect, without deciding who’s right.
+major|respiratory-care|This patient needs about 6 liters of air a minute. Drag both sliders, then check. Breaths times size gives you the air.|Respiratory therapists set breathing machines. Enough air matters, and so does not stretching the lungs.
+major|robotics-and-mechatronics|Tap arrows to build the whole plan, then Go. If it bumps, fix that step.|Robots do exactly what they’re told. Engineers plan, test and fix, over and over.
+major|secondary-education|Tap to ask, watch the hands, then call on someone.|Silence feels long to a teacher. Waiting a little gives more students time to think.
+major|social-work|Pick what you’d say. Try to get her to tell you more.|Social workers listen before they help, because the first problem someone names is often not the whole story.
+major|sociology|Drag to set how many neighbors should be alike, then let them move. Start low.|Sociologists study how small choices by many people add up to something nobody planned.
+major|software-engineering|Drag to a version and test it. Each test tells you which side the bug is on.|Engineers find bugs this way in programs with thousands of versions.
+major|special-education|Is the goal the same, with a different way to get there? Or is the goal different?|Special education teachers keep the goal and change the path whenever they can.
+major|speech-language-and-hearing-sciences|Try it out loud before you tap.|Speech therapists teach people where and how each sound is made. Feeling the buzz is one way in.
+major|sport-management|Drag the price up and down. Find the one that brings in the most.|The highest price rarely makes the most money. People who run teams look for the balance.
+major|statistics|Guess first. Flip 20 a few times, then do it 100 times.|Statisticians study how much luck moves things around, so they can tell when something isn’t luck.
+major|studio-art|Drag until they match, then take the backgrounds away to check.|Artists learn that a color changes with what’s around it, so they look twice.
+major|supply-chain-and-logistics|Each week, choose how many to order. It arrives two weeks later.|People in this field order for a few weeks from now. A small change today can turn into empty shelves or a full warehouse.
+major|theatre|Say the sentence out loud, leaning on one word. Tap that word to see what it now means.|Actors choose which word to lean on, and that changes what the whole line means.
+major|urban-planning|Tap a lane to switch it: cars, buses, bikes. The big number is people an hour.|Planners count people, not cars, and decide how to share a street that can’t get wider.
+major|world-languages|Guess what people really mean by it.|Translators carry the meaning across, not the words. That takes knowing how people live.

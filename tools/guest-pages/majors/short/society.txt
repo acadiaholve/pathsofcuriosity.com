@@ -132,7 +132,7 @@ p|Design a test that settles the argument|That takes a clever person.
 arg|If AI can predict you, does it understand you?|Maybe|What else is there to understand?|No|Critics say it knows what you’ll do, and not why.|There’s no agreed test for a mind.
 fit|How minds work|Tricks and illusions|Code and people
 try|Fool your friends|Time five friends on the Stroop test. Then invent a harder version. Why is it harder?|Stroop test|0
-stroop|Tap the color of the ink. Ignore the word!
+stroop|Can you stop yourself from reading?
 near|psychology|neuroscience|human-computer-interaction|philosophy
 @forensic-science
 b|Match two fingerprints|AI found that prints from different fingers of one person are alike. Experts had long believed they weren’t.
