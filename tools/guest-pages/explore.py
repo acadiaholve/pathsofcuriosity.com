@@ -11,7 +11,9 @@ GROUPS = [
         ("100 college majors", "How AI is changing each one", "majors.html"),
         ("Pre-med, pre-law and more", "Which majors fit each plan", "majors.html#plans"),
         ("Compare two majors", "See them side by side", "majors/compare.html"),
-        ("Career library", "What jobs pay, and ways in", "careers.html")]),
+        ("Career library", "What jobs pay, and ways in", "careers.html"),
+        ("More ways in than college", "Apprenticeships, certificates and more", "other-ways.html"),
+        ("Paying for it", "Grants, loans and free tools", "paying.html")]),
     ("Hear from our guests", [
         ("Every guest\u2019s map", "24 real paths, side by side", "guest-maps.html"),
         ("Guest Bookshelf", "Books they wrote and recommend", "bookshelf.html"),
