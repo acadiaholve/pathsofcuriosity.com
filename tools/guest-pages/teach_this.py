@@ -113,7 +113,7 @@ def body(series, gs, q_icon, guest_href, turn):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For teachers</p>
   <h1>Teach This</h1>
-  <p class="lede">Free lessons, guides and handouts, ready for your next class. No account needed.</p>
+  <p class="lede">Free lesson plans, career activities and handouts for high school. No account needed.</p>
   <nav class="qnav" aria-label="On this page"><a class="btn" href="#time">Choose by time</a><a class="btn" href="#guides">Guides and kits</a><a class="btn" href="lessons.html">Lessons</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#librarians">For librarians</a><a class="btn" href="#lead">For student leaders</a></nav>
 </div></div>
 <section class="try-first" aria-labelledby="first"><div class="wrap">

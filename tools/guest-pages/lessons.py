@@ -28,6 +28,8 @@ def subjects_of(L):
     return out
 def for_subject(k): return [s for s, L in LESSONS.items() if k in subjects_of(L)]
 
+def href(slug): return f"lessons/{slug}.html"
+
 def text(s):
     """Straight quotes in the lesson files become curly ones, and **bold** marks go away."""
     out, open_ = "", True
@@ -50,7 +52,7 @@ def body(series, gs, q_icon, guest_href):
                 links += f'<li><span>{name}</span> <a href="{f}.pdf" data-track="Lesson {e(g["name"])} {k}|view"><span class="sr-only">{name} </span>PDF{sr}</a> <a href="{f}.docx" download data-track="Lesson {e(g["name"])} {k}|download"><span class="sr-only">{name} </span>Word{sr}</a></li>'
             warn = f'<p class="clip-heads"><strong>Before you play it:</strong> {e(text(L["warn"]))}</p>' if L.get("warn") else ""
             li += f'''<li class="clip lesson" id="{g["slug"]}" data-s="{" ".join(subjects_of(L))}">
-      <div class="clip-text"><h3>{e(title)}</h3>
+      <div class="clip-text"><h3><a href="{href(g["slug"])}">{e(title)}</a></h3>
         <p class="clip-who"><a href="{guest_href(g)}">{e(g["name"])}</a>{clip_guide._fn(g)}</p>
         <p class="lesson-fits">{e(L["fits"])}</p>
         <p>{e(text(L["big"]))}</p>{warn}</div>
@@ -66,8 +68,8 @@ def body(series, gs, q_icon, guest_href):
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For teachers</p>
-  <h1>Lessons</h1>
-  <p class="lede">One full class for every Year 1 interview. Play three short clips, do an activity and write one paragraph.</p>
+  <h1>AI and career lesson plans</h1>
+  <p class="lede">{len(LESSONS)} free lessons for high school, one for every Year 1 interview. Play three short clips, do an activity and write one paragraph.</p>
   <nav class="qnav" aria-label="Jump to a series">{nav}</nav>
 </div></div>
 <section class="subj-sec" id="subjects" aria-labelledby="teach" hidden><div class="wrap">
