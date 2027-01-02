@@ -45,7 +45,7 @@ PLANS = [
   tip="Some colleges have a \u201c3+3\u201d plan: a bachelor\u2019s and a law degree in six years instead of seven.",
   job=[("Lawyer", 159670, "Jobs growing 5% by 2035", "lawyer", "See what a lawyer does")],
   guess=("Maura Grossman is a lawyer. What did she do first?", [("Worked as a psychologist", 1, "Yes! She earned a PhD in psychology, worked as a clinical psychologist, then went to law school."), ("Studied pre-law", 0, "No. She took a longer, more interesting path."), ("Worked as a police officer", 0, "No. Think about how people feel.")]),
-  src=[("Majors and classes before law school (University of Wisconsin\u2013Madison, citing the American Bar Association)", "https://prelaw.wisc.edu/preparing-for-law-school/majorcoursework"), ("Who can take the patent exam, and which degrees count (US Patent and Trademark Office)", "https://www.uspto.gov/sites/default/files/documents/OED_GRB.pdf"), ("Majors that help with patent, environmental, tax and international law (Binghamton University)", "https://www.binghamton.edu/pre-law/plguidepage.html"), ("Where science and law meet (University of Illinois)", "https://publish.illinois.edu/prelawadvising/2026/04/07/the-intersection-of-stem-and-law/"), bls("legal/lawyers.htm", "Lawyers"), ("The 3+3 program (University of Cincinnati College of Law)", "https://www.law.uc.edu/jd-program/pathways/3-plus-3-program.html")],
+  src=[("Majors and classes before law school (University of Wisconsin\u2013Madison, citing the American Bar Association)", "https://prelaw.wisc.edu/preparing-for-law-school/majorcoursework"), ("Who can take the patent exam, and which degrees count (US Patent and Trademark Office)", "https://www.uspto.gov/sites/default/files/documents/OED_GRB.pdf"), ("Majors that help with patent, environmental, tax and international law (Binghamton University)", "https://www.binghamton.edu/pre-law/plguidepage.html"), ("Where science and law meet (University of Illinois)", "https://publish.illinois.edu/prelawadvising/2026/04/07/the-intersection-of-stem-and-law/"), bls("legal/lawyers.htm", "Lawyers"), ("A 3+3 law program (University of Cincinnati)", "https://www.artsci.uc.edu/programs-degrees/law.html")],
   words="prelaw, law, law school, lawyer, attorney, lsat, judge, politician, court"),
  dict(id="pre-dental", seo="Pre-dental: which majors fit, and what comes next", name="Pre-dental", kind=ADD, to="dental school", icon="health-sciences",
   a="Pick any major. Add the science classes.",
@@ -216,7 +216,7 @@ PLANS = [
   ask=["When do I have to choose?", "Which majors are hard to switch into later?"],
   job=[],
   guess=("How many bachelor\u2019s students change majors within three years?", [("Almost none", 0, "More than that."), ("About 1 in 3", 1, "Yes. You\u2019re in good company."), ("Everyone", 0, "Not quite.")]),
-  src=[NCES, ("Myths about majors, for parents (University of Central Florida)", "https://academicsuccess.ucf.edu/kmetc/faq/parent-myths")],
+  src=[NCES, ("Students who settled on a major by early junior year finished in four years, on average (Campus Technology, on a study of 78,000 students)", "https://campustechnology.com/articles/2016/08/25/study-switching-majors-increases-graduation-rates.aspx")],
   words="undeclared, exploratory, not sure, don't know, dont know, general studies, interdisciplinary, interdisciplinary studies, exploring, open option, no idea, liberal arts, double major, minor, easy majors"),
 ]
 
