@@ -15,6 +15,6 @@ def said(slug, quote, who, wrap=False, up=""):
     href = f"{up}guests/{slug}.html"
     url, at = link(slug, quote)
     name = who[who.index("[") + 1:who.index("]")]
-    box = (f'<div class="v-say"><blockquote><p>\u201c{"\u2026" if quote[0].islower() else ""}{html.escape(quote, quote=False)}\u201d</p></blockquote>\n'
+    box = (f'<div class="v-say"><blockquote><p>\u201c{"\u2026" if quote[0].islower() else ""}{html.escape(quote, quote=False).replace(chr(8220), chr(8216)).replace(chr(8221), chr(8217))}\u201d</p></blockquote>\n'
            f'  <p>{who.replace("[", f"""<a href="{href}">""").replace("]", "</a>")}. <a class="hear" href="{url}">Watch this moment<span class="sr-only"> with {name} on YouTube, at</span> ({at})</a></p></div>')
     return f'<div class="wrap">{box}</div>' if wrap else box
