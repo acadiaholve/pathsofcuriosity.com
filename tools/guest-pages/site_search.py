@@ -11,7 +11,7 @@ PAGES = [
     ("Teach the feed", "Can an app learn what you like in six taps?", "games.html#feed", "game algorithm social media tiktok recommend scroll"),
     ("Where did their path lead?", "Guess a guest\u2019s job from the turns they took.", "games.html#paths", "game path guess"),
     ("Career library", "44 jobs: the work, the pay and the ways in.", "careers.html", "jobs salary list"),
-    ("Jobs without a four-year degree", "Trades and other ways in.", "careers.html#no-degree", "no college trade apprenticeship certificate"),
+    ("Jobs without a four-year degree", "Trades and other ways in.", "careers.html#no-degree", "no college trade trades school vocational community apprenticeship certificate associate"),
     ("100 college majors", "How AI is changing each one.", "majors.html", "college degree list choose"),
     ("Compare two majors", "See them side by side.", "majors/compare.html", "difference between versus vs"),
     ("Three-major challenge", "Pick three, vote and print a card.", "majors/challenge.html", "undecided undeclared"),
@@ -42,6 +42,8 @@ def rows(gs):
     W = major_words(); out = []
     for c in careers.CAREERS:
         out.append(["Job", c["name"], plain(c["what"]), careers.href(c), careers.TAGS.get(c["slug"], "")])
+    for p in majors.plan_list():
+        out.append(["Plan", p["name"], p["a"], majors.plan_href(p), p["words"].lower().replace(" school", "")])
     for t in majors.tiles():
         out.append(["Major", t["full"], plain(t["a"]), f'majors/{t["g"]}.html', W[t["g"]].lower()])
     for g in gs:

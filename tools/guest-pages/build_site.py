@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
+import site_data, search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
 import explore, games, visitor_pages, guest_pick
 from listening_notes import BEFORE
 from press_quotes import QUOTES
@@ -696,8 +696,16 @@ def doc_page(name):
 </div></section>
 </main>''', footer("")])
 
+def new_guests():
+    """2027 guests who have a page (site_data.next_guests, once the first one is added)."""
+    return getattr(site_data, "next_guests", list)()
+
+def turn(gs):
+    """Everyone who takes a turn in the "try this guest" spots: Year 1, and each 2027 guest once their episode has links."""
+    return gs + [g for g in new_guests() if g["episode"]["listen"]]
+
 def pick_line(gs):
-    return guest_pick.line(gs, lambda g: teach_this.length(g["episode"]), guest_href)
+    return guest_pick.line(turn(gs), lambda g: teach_this.length(g["episode"]), guest_href)
 
 def start_page(gs):
     return "".join([head(f"AI and your future career: where students can start{SUFFIX}", "Four steps for students: take a career quiz, hear from someone who does the job, see how they got there, and check the facts on a career.", "", "Start here"),
@@ -705,7 +713,7 @@ def start_page(gs):
 
 def teach_page(gs):
     return "".join([head(f"Teach AI and careers: free classroom guides{SUFFIX}", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
-        header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href), footer("")])
+        header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href, turn(gs)), footer("")])
 
 def career_page(title, desc, up, page, body, extra="", game=False):
     # Same page frame as the rest of the site, plus the library's own stylesheet and script
@@ -755,6 +763,8 @@ def major_pages():
            majors.CHALLENGE: page(f"The three-major challenge{SUFFIX}", "Pick one college major you like, one you\u2019re curious about and one you\u2019ve never heard of. Then print a card to show your counselor.", "../", "Three-major challenge", majors.challenge_body(), crumb("Three-major challenge", majors.CHALLENGE), js=("majors-tools",)),
            majors.COUNSELORS: page(f"AI and college majors: one page for counselors{SUFFIX}", "For school counselors: a 15-minute conversation about AI and choosing a major, and what to watch for.", "../", "Majors guide for counselors", majors.counselors_body(), crumb("For counselors", majors.COUNSELORS)),
            majors.METHOD: page(f"How we made the guide to 100 majors{SUFFIX}", "Where the facts in our guide to AI and college majors come from, and what to be careful about.", "../", "Majors guide method", majors.method_body(), crumb("How we made this guide", majors.METHOD))}
+    for p in majors.plan_list():
+        out[majors.plan_href(p)] = page(f"{p['seo']}{SUFFIX}", f"{p['a']} {p['b']}", "../", f"Plan {p['name']}", majors.plan_body(p), crumb(p["name"], majors.plan_href(p)))
     for m in majors.all_majors():
         out[majors.href(m)] = page(f"{m['name']} major: AI, careers and pay{SUFFIX}", f"{majors.plain_text(m['take'])} A guessing game, what the jobs pay and one free thing to try.", "../", f"Major {m['name']}",
                                    majors.major_body(m), crumb(m["name"], majors.href(m)))
@@ -783,11 +793,11 @@ def update_sitemap(pages, before):
 
 def families_page(gs):
     return "".join([head(f"Talking with your teen about AI and careers{SUFFIX}", "For parents and families: a first episode to try, three questions to ask, and what to know about cost, ads, privacy and heavier topics.", "", "Families page"),
-        header("", "families"), families.body(SERIES, gs, guest_href, guest_pick.by_interest(SERIES, gs, lambda g: teach_this.length(g["episode"]), guest_href, series_href, lambda g: (g["q"], g["ep"]) in BEFORE)), footer("")])
+        header("", "families"), families.body(SERIES, gs, guest_href, guest_pick.by_interest(SERIES, turn(gs), lambda g: teach_this.length(g["episode"]), guest_href, series_href, lambda g: g.get("year", YEAR) == YEAR and (g["q"], g["ep"]) in BEFORE)), footer("")])
 
 def counselors_page(eps, gs):
     return "".join([head(f"AI and career counseling: free guide for school counselors{SUFFIX}", "For school counselors: a 15-minute one-on-one, a 25-minute group lesson, the ASCA standards they support and a note for families.", "", "Counselors page"),
-        header("", "counselors"), counselors.body(SERIES, eps, gs, guest_href), footer("")])
+        header("", "counselors"), counselors.body(SERIES, turn(gs), guest_href), footer("")])
 
 def clip_page(eps, gs):
     return "".join([head(f"Short AI and careers clips to play in class{SUFFIX}", "Short parts of our interviews to play in class, each with a start time and one question to ask.", "", "Clip guide"),
@@ -919,7 +929,7 @@ if __name__ == "__main__":
         (OUT / "series" / f"{YEAR}-q{q}.html").write_text(series_page(q, eps, gs), encoding="utf-8")
         (OUT / "topics" / f"{SERIES[q]['topic']}.html").write_text(topic_page(q, eps, gs), encoding="utf-8")
     (OUT / "episodes.html").write_text(episodes_page(eps, gs, nxt), encoding="utf-8")
-    (OUT / "bookshelf.html").write_text(bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_icon, ver), encoding="utf-8")
+    (OUT / "bookshelf.html").write_text(bookshelf_page(gs, turn(gs), SERIES, head, header, footer, guest_href, link_for, q_icon, ver), encoding="utf-8")
     (OUT / next_href()).write_text(next_series_page(nxt), encoding="utf-8")
     (OUT / "year-1.html").write_text(year1_page(gs), encoding="utf-8")
     (OUT / "about.html").write_text(about_page(), encoding="utf-8")
@@ -942,6 +952,7 @@ if __name__ == "__main__":
     for rel, page in pages.items():
         (OUT / rel).write_text(page, encoding="utf-8")
     (OUT / majors.WORDS).write_text(majors.words_json(), encoding="utf-8")
+    (OUT / majors.PLANS_JSON).write_text(majors.plans_json(), encoding="utf-8")
     (OUT / "career-quiz.html").write_text(quiz_page(gs), encoding="utf-8")
     for rel in visitor_pages.PAGES: (OUT / rel).write_text(visitor_page(rel), encoding="utf-8")
     (OUT / "games.html").write_text(games_page(gs), encoding="utf-8")
@@ -949,3 +960,5 @@ if __name__ == "__main__":
     link_previews.add_tags(OUT, ver)
     update_sitemap(listed, before)
     print(len(gs), "guests,", sum(g["has_pf"] for g in gs), "Path Finders")
+    jobs = guest_pick.todo(new_guests(), nxt)
+    if jobs: print("\nTO DO, so new guests get their turn (how: guest_pick.py):\n" + "\n".join("  - " + j for j in jobs))

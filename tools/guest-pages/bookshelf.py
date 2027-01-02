@@ -5,7 +5,8 @@ Covers are our own drawings (bookshelf_art.py), never the publishers' covers.
 """
 import html
 import bookshelf_art
-from shelf_data import START, SHELF, EXTRA, SKIP, NOTE
+from guest_pick import sample
+from shelf_data import SHELF, EXTRA, SKIP, NOTE
 
 e = html.escape
 FORMATS = {"book": ("Books", "book"), "podcast": ("Podcasts", "podcast"),
@@ -16,7 +17,6 @@ FORMAT_ICON = {
     "read": '<path d="M5 3h14v18H5zM8.5 8h7M8.5 12h7M8.5 16h4"/>',
     "video": '<rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9l5 2.5-5 2.5zM8 21h8"/>',
 }
-OPEN_FIRST = "michael-zevin"   # the open book when the page loads
 CLOTHS = 6   # cloth colors s0 to s5 in css/bookshelf.css
 SIZES = [(13.4, 19.6), (14.4, 21.2), (13, 18.6), (14.6, 20.2), (13.6, 21.8)]   # book width and height, in em
 WIDTH = {"podcast": 13.6, "read": 13.2, "video": 13.8}
@@ -39,14 +39,14 @@ def items_for(g, link_for):
         for b in src:
             if (g["slug"], b["title"]) in SKIP:
                 continue
-            extra = SHELF.get(g["slug"], {}).get(b["title"])
+            extra = SHELF.get(g["slug"], {}).get(b["title"]) or (b if "why" in b else None)   # newer guests keep it all in their own entry
             if extra is None:
                 raise SystemExit(f'shelf_data.py has no entry for {g["slug"]}: {b["title"]}')
             look = extra.get("look", "book")
             verb = {"book": "Find it at a library", "podcast": "Listen", "read": "Read it", "video": "Watch"}[look]
             if "q" in b:
                 verb = "Find it at a library"
-            out.append({"own": own, "title": b["title"], "short": extra["short"], "by": extra.get("by", ""), "look": look, "art": extra.get("art"),
+            out.append({"own": own, "title": b["title"], "short": extra.get("short", b["title"]), "by": extra.get("by", ""), "look": look, "art": extra.get("art"),
                         "kind": b.get("kind", "Book"), "meta": extra.get("meta", b["meta"]), "why": extra.get("why") or b.get("about", ""),
                         "hard": extra.get("hard"), "pub": pub_link(b) if own else "", "href": link_for(b), "verb": b.get("link", verb)})
     return out
@@ -104,7 +104,7 @@ def group(g, items, color, guest_href):
 </div>
 '''
 
-def bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_icon, ver):
+def bookshelf_page(gs, turn, SERIES, head, header, footer, guest_href, link_for, q_icon, ver):
     by_slug = {g["slug"]: g for g in gs}
     all_items = {g["slug"]: items_for(g, link_for) for g in gs}
     total = sum(len(v) for v in all_items.values())
@@ -115,15 +115,22 @@ def bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_ico
             looks[g["slug"]] = k
             k += len(all_items[g["slug"]]) + bool(all_items[g["slug"]])
 
-    start = ""
-    for slug, title, why in START:
-        g = by_slug[slug]
-        it = next(i for i in all_items[slug] if i["title"] == title)
-        who = "By" if it["own"] or it["by"] == g["name"].split()[-1] else "Picked by"
-        start += f'''<li>{cover(it, looks[slug] + all_items[slug].index(it))}<div class="say">
-  <p class="kind">{fmt_icon(it["look"])}{e(it["kind"])}</p><h3>{e(it["short"])}</h3>
-  <p class="why">{e(why)}</p><p class="by-line">{who} <a href="{guest_href(g)}">{e(g["name"])}</a></p>
-  <a class="go" href="{e(it["href"])}">{e(it["verb"])}<span class="sr-only">: {e(it["short"])}</span></a></div></li>'''
+    # "Start here": five guests at random on every visit, one thing from each. Harder ones only when a guest has nothing else.
+    start = []
+    for g in turn:
+        if g["slug"] not in all_items:   # a 2027 guest: on this row, not yet on the shelves below
+            all_items[g["slug"]] = items_for({**g, **{k: [b for b in g[k] if "why" in b] for k in ("books_by", "made_by", "recommended")}}, link_for)
+            looks[g["slug"]] = k; k += len(all_items[g["slug"]])
+        told = [it for it in all_items[g["slug"]] if it["why"]]
+        fn = '<a href="year-1.html#family-note" aria-label="Family member, see note">*</a>' if g["family"] else ""
+        cards = []
+        for it in [it for it in told if not it["hard"]] or told:
+            hard = '<span class="hard">For a challenge</span>' if it["hard"] else ""
+            cards.append(f'''<li>{cover(it, looks[g["slug"]] + all_items[g["slug"]].index(it))}<div class="say">
+  <p class="kind">{fmt_icon(it["look"])}{e(it["kind"])}{hard}</p><h3>{e(it["short"])}</h3>
+  <p class="why">{e(it["why"])}</p><p class="by-line">{"By" if it["own"] or it["by"] == g["name"].split()[-1] else "Picked by"} <a href="{guest_href(g)}">{e(g["name"])}</a>{fn}</p>
+  <a class="go" href="{e(it["href"])}">{e(it["verb"])}<span class="sr-only">: {e(it["short"])}</span></a></div></li>''')
+        if cards: start.append(cards)
 
     cases = ""
     for q in sorted(SERIES, reverse=True):
@@ -150,12 +157,12 @@ def bookshelf_page(gs, SERIES, head, header, footer, guest_href, link_for, q_ico
   <h1>Guest Bookshelf</h1>
   <p class="lede">What our guests made, and what they\u2019d hand a curious student next.</p>
 </div></div>
-<section class="start" aria-labelledby="start"><div class="wrap">
+<section class="start" aria-labelledby="start" hidden><div class="wrap">
   <h2 id="start">Start here</h2>
-  <p>Five friendly first picks.</p>
-  <ul class="display">{start}</ul>
-</div></section>
-<section class="library" data-open="{OPEN_FIRST}" aria-labelledby="shelves"><div class="wrap">
+  <p>Five things from five guests. They change each time you visit.</p>
+  <ul class="display" id="first-picks"></ul>{sample("first-picks", start, 5)}
+</div></section><script>document.querySelector(".start").hidden=false</script>
+<section class="library" aria-labelledby="shelves"><div class="wrap">
   <h2 id="shelves">Browse the shelves</h2>
   <p class="js-only">Choose a title to see what it\u2019s about and why it\u2019s here.</p>
   <div class="tools"><div class="show" role="group" aria-label="Show">{filt}</div>

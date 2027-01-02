@@ -26,7 +26,7 @@ arg|Can AI predict how proteins move?|Getting closer|Predicting shapes helped wi
 fit|Chemistry|Tiny things|Neat notebooks
 try|Look up insulin|The colors show how sure the AI is about each part. Where is it unsure?|AlphaFold database|0
 pick|Why does an egg turn white when you cook it?|It dries out=A little. Something bigger happens.|*Its proteins change shape=Yes. Heat unfolds them and they tangle together.|It freezes=Wrong direction!
-play|fold|Fold this protein. Tap a bead to bend the chain so the filled, sticky beads touch.|A protein only works when it folds into the right shape. Water pushes the sticky beads together.
+play|fold|Fold this protein so the oily beads sit side by side.|Proteins fold in water, and their oily parts hide inside. Tap a bead to swing the beads after it a quarter turn.
 near|chemistry|microbiology|pharmaceutical-sciences|bioinformatics
 @neuroscience
 b|Help a man with paralysis speak|A brain implant turned his tries at speech into about 56 words a minute. He said 92% of the sentences came out mostly right.

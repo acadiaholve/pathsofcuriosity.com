@@ -13,20 +13,6 @@ Here, per guest and full title:
 Every item in the guest files needs an entry here; the build stops if one is missing.
 """
 
-# Four or five beginner-friendly choices for the "Start here" row: (guest slug, full title, short reason)
-START = [
-    ("daniel-whiteson", "We Have No Idea: A Guide to the Unknown Universe",
-     "Full of cartoons. He wanted a physics book that was \u201creally accessible and understandable.\u201d"),
-    ("jennifer-leonard", "Hard Fork",
-     "\u201cIt\u2019s also very entertaining; the hosts are very funny.\u201d"),
-    ("syon-bhanot", "The Big Short: Inside the Doomsday Machine",
-     "\u201cHis stuff always reads like a thriller, even though it\u2019s nonfiction.\u201d"),
-    ("shohini-ghose", "Quantum Computing Explained in 10 Minutes",
-     "It\u2019s \u201cvery short, so it\u2019s a good place to start.\u201d"),
-    ("clarence-okoh", "Race After Technology: Abolitionist Tools for the New Jim Code",
-     "\u201cAbsolutely fantastic and a great read for understanding this issue.\u201d"),
-]
-
 # Items that are only on the bookshelf page
 EXTRA = {
     "mayank-goel": [{"kind": "Podcasts", "title": "Podcasts made by young people", "meta": "You can start with ours",

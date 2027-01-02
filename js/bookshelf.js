@@ -4,7 +4,7 @@
   root.classList.add('js');
   var groups = [].slice.call(document.querySelectorAll('.guest'));
   var status = document.getElementById('shelf-status'), allBtn = document.getElementById('open-all');
-  var show = 'all', openAll = false, current = document.querySelector('.library').dataset.open;
+  var show = 'all', openAll = false, current = groups[Math.floor(Math.random() * groups.length)].dataset.guest; // a different guest's book is open on every visit
 
   var panels = {};
   groups.forEach(function (g) { panels[g.dataset.guest] = document.getElementById('open-' + g.dataset.guest); });

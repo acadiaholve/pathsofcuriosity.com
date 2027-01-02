@@ -25,3 +25,4 @@
 .g-two { grid-template-columns: 1fr 1fr; } .jg-b.miss, .jg-b.miss:hover { background: transparent; border-style: dashed; color: var(--text); text-decoration: line-through; }
 @media (max-width: 520px) { .g-two { grid-template-columns: 1fr; } .g-duo button { padding: 14px; } .g-duo b { font-size: 17px; } }
 .games .v-say blockquote, .games .v-say blockquote p { font: 500 18px/1.5 'DM Sans', Arial, sans-serif; }
+@media (max-width: 360px) { .g-duo button { padding: 11px; } .g-duo b { font-size: 16px; } }
