@@ -6,7 +6,7 @@ then run tools/a11y/fix_pdf_tags.py on them.
 Guest quotes must match the transcript word for word: said() in guest_quotes.py stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
-import majors, map_pages
+import majors, map_pages, money_pages
 from guest_quotes import said
 from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
@@ -29,6 +29,8 @@ ART = {
  "signs": _svg('<g stroke="#0a1140" stroke-width="7" stroke-linecap="round"><path d="M48 80v70M125 66v84M202 80v70"/></g><rect x="14" y="36" width="68" height="50" rx="9" fill="#0f38a0"/><rect x="84" y="16" width="82" height="58" rx="9" fill="#fff"/><rect x="168" y="36" width="68" height="50" rx="9" fill="#139a83"/><g font-family="Georgia,serif" font-weight="700" text-anchor="middle"><text x="48" y="70" font-size="26" fill="#fff">AI</text><text x="125" y="53" font-size="24" fill="#0a1140">both</text></g><circle cx="202" cy="53" r="8" fill="#fff"/><path d="M186 78c0-20 32-20 32 0z" fill="#fff"/>'),
  "cards": _svg('<g transform="rotate(-9 62 100)"><rect x="24" y="40" width="70" height="100" rx="9" fill="#fff"/><path d="M40 62h38M40 76h28" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M34 52l50 76M84 52l-50 76" stroke="#d8453a" stroke-width="7" stroke-linecap="round"/></g><rect x="92" y="28" width="70" height="108" rx="9" fill="#0f38a0"/><path d="M108 52h38M108 66h26" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><circle cx="127" cy="102" r="15" fill="#f2c14e"/><g transform="rotate(9 200 100)"><rect x="164" y="40" width="70" height="100" rx="9" fill="#139a83"/><path d="M180 62h38M180 76h28" stroke="#d6f5ef" stroke-width="6" stroke-linecap="round"/><path d="M186 118l14-26 14 26z" fill="#fff"/></g>'),
  "talk": _svg('<path d="M20 12h104a13 13 0 0 1 13 13v58a13 13 0 0 1-13 13H62l-25 22V96H20A13 13 0 0 1 7 83V25a13 13 0 0 1 13-13z" fill="#0f38a0"/><path d="M58 42c0-17 28-17 28 0 0 11-14 11-14 22" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="72" cy="79" r="5" fill="#fff"/><path d="M130 62h98a13 13 0 0 1 13 13v36a13 13 0 0 1-13 13h-12v22l-26-22h-60a13 13 0 0 1-13-13V75a13 13 0 0 1 13-13z" fill="#fff" stroke="#0a1140" stroke-width="2.5"/><path d="M136 84h84M136 102h52" stroke="#9db8ea" stroke-width="7" stroke-linecap="round"/>'),
+ "ways": _svg('<g fill="none" stroke="#0a1140" stroke-width="6" stroke-linecap="round"><path d="M125 146V112M125 112C125 84 38 104 38 66M125 112C125 90 96 96 96 52M125 112c0-22 29-16 29-60M125 112c0-28 87-8 87-46"/></g><circle cx="38" cy="50" r="19" fill="#f2c14e"/><circle cx="96" cy="32" r="19" fill="#0f38a0"/><circle cx="154" cy="32" r="19" fill="#139a83"/><circle cx="212" cy="50" r="19" fill="#2f62d9"/>'),
+ "coins": _svg('<path d="M8 118h234" stroke="#0a1140" stroke-width="6" stroke-linecap="round"/><g stroke="#fff" stroke-width="3"><rect x="24" y="92" width="52" height="24" rx="6" fill="#f2c14e"/><rect x="98" y="68" width="52" height="24" rx="6" fill="#139a83"/><rect x="98" y="92" width="52" height="24" rx="6" fill="#f2c14e"/><rect x="172" y="44" width="52" height="24" rx="6" fill="#2f62d9"/><rect x="172" y="68" width="52" height="24" rx="6" fill="#139a83"/><rect x="172" y="92" width="52" height="24" rx="6" fill="#f2c14e"/></g><path d="M198 10 232 24l-34 14-34-14z" fill="#0a1140"/><path d="M232 24v16" stroke="#0a1140" stroke-width="4" stroke-linecap="round"/>'),
  "mic": _svg('<rect x="28" y="30" width="150" height="100" rx="10" fill="#0a1140"/><rect x="38" y="40" width="62" height="80" rx="5" fill="#c4f1ea"/><rect x="106" y="40" width="62" height="80" rx="5" fill="#fff3c4"/><circle cx="69" cy="70" r="13" fill="#0f38a0"/><path d="M47 120c0-38 44-38 44 0z" fill="#0f38a0"/><circle cx="137" cy="70" r="13" fill="#139a83"/><path d="M115 120c0-38 44-38 44 0z" fill="#139a83"/><path d="M12 150h182l-12-20H24z" fill="#2f62d9"/><rect x="204" y="46" width="24" height="46" rx="12" fill="#2f62d9"/><path d="M196 74c0 34 40 34 40 0M216 100v50" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
 }
 
@@ -360,6 +362,16 @@ PAGES = {
     body=map_pages.my_map_page, js=("my-map",), nav="start",
     card=("my-map", "For students", "Make Your Own Map", "Put a few stops on your path, then print it", "map"),
     search=("Make your own map", "Your classes, jobs and moments, on one card.", "my path finder career map template worksheet blank printable reflection timeline activity")),
+ "other-ways.html": dict(name="More ways in", title="Paths besides four years of college \u00b7 Paths of Curiosity",
+    desc="Apprenticeships, community college, certificates and the military: how each one works, what it costs, what to ask first and jobs it can lead to.",
+    body=lambda: money_pages.ways_page(hero, pdf_link), js=(), nav="start",
+    card=("other-ways", "For students", "More Ways In Than Four Years of College", "Four paths, what they cost and what to ask", "compass"),
+    search=("More ways in than four years of college", "Apprenticeships, community college, certificates, military.", "trade school trades vocational apprentice associate degree army navy air force marines enlist no college skip college transfer gi bill training alternative")),
+ "paying.html": dict(name="Paying for college or training", title="Paying for college or training: what to do first \u00b7 Paths of Curiosity",
+    desc="Where the money comes from, five steps for high school seniors, what college really costs after grants, and free official tools. Checked every month.",
+    body=lambda: money_pages.pay_page(hero, pdf_link), js=(), nav="start",
+    card=("paying", "For students and families", "Paying for College or Training", "What to do first, and the free tools that help", "home"),
+    search=("Paying for college or training", "What to do first, with free official tools.", "money cost tuition financial aid fafsa pell grant scholarship scholarships loan loans debt work-study afford free price scam")),
  "email-someone.html": dict(name="Email someone", title="How to email someone whose job you like \u00b7 Paths of Curiosity",
     desc="Write a short email to someone whose job you like: fill in five blanks, ask one good question, stay safe, and know what to do if nobody answers.",
     body=email_page, js=("email-helper",), nav="start",
@@ -386,7 +398,9 @@ PAGES = {
     card=("your-interview", "For our guests", "What to Expect", "Before, during and after your interview", "mail"),
     search=("What to expect as a guest", "Before, during and after your interview.", "guest prepare squadcast recording")),
 }
-PRINTS = {"My_Map_low-ink.pdf": ("My map", "my-map.html", map_pages.my_map_print),
+PRINTS = {"More_Ways_In_low-ink.pdf": ("More ways in than four years of college", "other-ways.html", money_pages.ways_print),
+ "Paying_for_College_or_Training_low-ink.pdf": ("Paying for college or training", "paying.html", money_pages.pay_print),
+ "My_Map_low-ink.pdf": ("My map", "my-map.html", map_pages.my_map_print),
  "Email_Someone_low-ink.pdf": ("Email someone whose job you like", "email-someone.html", email_print),
  "Who_Does_the_Job_low-ink.pdf": ("Who does the job? A 45-minute class", "who-does-the-job.html", teacher_print),
  "Undecided_Workshop_low-ink.pdf": ("Undecided? Cross one out: a 30-minute workshop", "undecided.html", advisor_print),

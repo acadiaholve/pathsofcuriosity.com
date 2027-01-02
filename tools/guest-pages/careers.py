@@ -623,6 +623,8 @@ def ai_block(slug):
 <div class="ai-a" aria-live="polite"><div><p><strong>{e(opts[0])}.</strong> {e(text)}</p><p class="ai-src">Source: <a href="{e(url)}">{e(src)}</a>{early}</p></div></div></li>'''
     return f'''<p class="ai-how" hidden>Guess first, then see what really happened.</p><ul class="jg ai-g">{li}</ul><div class="btns ai-all" hidden><button class="btn" type="button">Show all answers</button></div>'''
 
+WAYS_LINE = '<p class="c-screen c-ways">How <a href="../other-ways.html">apprenticeships, community college and certificates</a> work, and <a href="../paying.html">how to pay for them</a>.</p>'
+
 def career_body(c, gs, qr):
     up = "../"; f = facts(c)
     q = SERIES_OF[c["slug"]]; field = SERIES[q]["title"]
@@ -664,7 +666,7 @@ def career_body(c, gs, qr):
   <div><h2>The facts</h2><dl class="c-facts">{pay_block(c)}</dl>{note}{stamp}</div>
 </div></section>
 <section class="band alt" aria-labelledby="in"><div class="wrap">
-  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>{started_block(c["slug"], up)}{maj}
+  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>{WAYS_LINE if c["school"] in ("none", "some") else ""}{started_block(c["slug"], up)}{maj}
 </div></section>
 {who}{ai}
 <section aria-labelledby="try"><div class="wrap">
