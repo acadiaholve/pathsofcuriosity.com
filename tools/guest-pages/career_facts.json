@@ -111,6 +111,17 @@
    "openings": "2,900",
    "years": "2025-2035"
   },
+  "15-1232.00": {
+   "title": "Computer User Support Specialists",
+   "school": "bachelor's degree or certificate after high school",
+   "pay": "$61,860",
+   "low": "$40,980",
+   "high": "$100,540",
+   "pay_year": "2025",
+   "growth": "Decline (-1% or lower)",
+   "openings": "39,700",
+   "years": "2025-2035"
+  },
   "15-1252.00": {
    "title": "Software Developers",
    "school": "bachelor's degree",
@@ -164,6 +175,17 @@
    "pay_year": "2025",
    "growth": "Much faster than average (7% or higher)",
    "openings": "11,400",
+   "years": "2025-2035"
+  },
+  "17-3023.00": {
+   "title": "Electrical & Electronic Engineering Technologists & Technicians",
+   "school": "associate's degree or other 2-year degree or some college",
+   "pay": "$78,190",
+   "low": "$49,510",
+   "high": "$115,700",
+   "pay_year": "2025",
+   "growth": "Slower than average (1% to 2%)",
+   "openings": "8,100",
    "years": "2025-2035"
   },
   "19-1041.00": {
@@ -298,6 +320,17 @@
    "openings": "800",
    "years": "2025-2035"
   },
+  "23-2011.00": {
+   "title": "Paralegals & Legal Assistants",
+   "school": "bachelor's degree or associate's degree or other 2-year degree",
+   "pay": "$62,890",
+   "low": "$44,740",
+   "high": "$101,500",
+   "pay_year": "2025",
+   "growth": "Little or no change",
+   "openings": "40,800",
+   "years": "2025-2035"
+  },
   "25-1054.00": {
    "title": "Physics Teachers, Postsecondary",
    "school": "doctoral degree or master's degree",
@@ -373,6 +406,17 @@
    "pay_year": "2025",
    "growth": "Little or no change",
    "openings": "11,900",
+   "years": "2025-2035"
+  },
+  "27-3092.00": {
+   "title": "Court Reporters & Simultaneous Captioners",
+   "school": "associate's degree or other 2-year degree or certificate after high school",
+   "pay": "$72,420",
+   "low": "$42,130",
+   "high": "$130,560",
+   "pay_year": "2025",
+   "growth": "Little or no change",
+   "openings": "1,800",
    "years": "2025-2035"
   },
   "29-1071.00": {
@@ -452,6 +496,28 @@
    "openings": "1,000",
    "years": "2025-2035"
   },
+  "29-2034.00": {
+   "title": "Radiologic Technologists & Technicians",
+   "school": "associate's degree or other 2-year degree or bachelor's degree",
+   "pay": "$80,110",
+   "low": "$55,980",
+   "high": "$118,660",
+   "pay_year": "2025",
+   "growth": "Faster than average (5% to 6%)",
+   "openings": "13,000",
+   "years": "2025-2035"
+  },
+  "29-2042.00": {
+   "title": "Emergency Medical Technicians",
+   "school": "",
+   "pay": "$44,470",
+   "low": "$34,130",
+   "high": "$62,500",
+   "pay_year": "2025",
+   "growth": "Faster than average (5% to 6%)",
+   "openings": "13,800",
+   "years": "2025-2035"
+  },
   "31-9094.00": {
    "title": "Medical Transcriptionists",
    "school": "certificate after high school or some college",
@@ -472,6 +538,28 @@
    "pay_year": "2025",
    "growth": "Much faster than average (7% or higher)",
    "openings": "25,200",
+   "years": "2025-2035"
+  },
+  "43-4031.00": {
+   "title": "Court, Municipal, & License Clerks",
+   "school": "high school diploma/GED or associate's degree or other 2-year degree",
+   "pay": "$48,700",
+   "low": "$36,300",
+   "high": "$73,820",
+   "pay_year": "2025",
+   "growth": "Average (3% to 4%)",
+   "openings": "17,100",
+   "years": "2025-2035"
+  },
+  "43-4131.00": {
+   "title": "Loan Interviewers & Clerks",
+   "school": "high school diploma/GED or bachelor's degree",
+   "pay": "$50,020",
+   "low": "$37,330",
+   "high": "$69,770",
+   "pay_year": "2025",
+   "growth": "Decline (-1% or lower)",
+   "openings": "10,500",
    "years": "2025-2035"
   },
   "43-6013.00": {
@@ -527,6 +615,17 @@
    "pay_year": "2025",
    "growth": "Slower than average (1% to 2%)",
    "openings": "26,100",
+   "years": "2025-2035"
+  },
+  "51-9141.00": {
+   "title": "Semiconductor Processing Technicians",
+   "school": "high school diploma/GED or no high school diploma/GED",
+   "pay": "$51,430",
+   "low": "$37,690",
+   "high": "$82,540",
+   "pay_year": "2025",
+   "growth": "Much faster than average (7% or higher)",
+   "openings": "3,400",
    "years": "2025-2035"
   },
   "53-3054.00": {

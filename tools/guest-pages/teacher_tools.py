@@ -47,7 +47,7 @@ THINGS = [
  ("handout", "Listening sheet", "1 page", "Fits any episode.", "teach/Listening_Sheet.pdf", "t", ALL),
  ("handout", "Reflection page", "1 page", "For after an episode. Students keep it.", "teach/Student_Reflection_Page.pdf", "tc", ALL),
  ("handout", "Questions to ask at home", "1 page", "For families. Good with a newsletter.", V + "Questions_at_Home_low-ink.pdf", "c", "advisory"),
- *[("handout", f"Career map: {SERIES[q]['title']}", "1 to 2 pages", "Jobs in the field, and ways in.", f"Q{q}%20Resources/Q{q}_Career_Landscape_Map_low-ink.pdf", "tc", "advisory " + s) for q, s in ((1, "biology"), (2, "civics"), (3, "economics psychology"), (4, "physics"))],
+ *[("handout", f"Career map: {SERIES[q]['title']}", "3 pages", "Jobs in the field, and some you can start without a four-year degree.", f"Q{q}%20Resources/Q{q}_Career_Landscape_Map_low-ink.pdf", "tc", "advisory " + s) for q, s in ((1, "biology"), (2, "civics"), (3, "economics psychology"), (4, "physics"))],
  *[("handout", f"Path Finders: {SERIES[q]['title']}", "6 cards", "Each guest\u2019s path from college to today.", f"teach/Path_Finders_Q{q}_class_set.pdf", "tc", "advisory " + s) for q, s in ((1, "biology"), (2, "civics"), (3, "economics psychology"), (4, "physics"))],
  ("big", "Career Day in a Box", "45 min", "Five tables, and guests who visit on video. Everything to print is in the kit.", "career-day.html", "tc", "advisory"),
  ("big", "Teach a whole series", "2 weeks or more", "Episodes as homework, discussion in class and a reflection at the end.", "teach-this.html#guides", "t", ALL),

@@ -71,11 +71,19 @@ Pre-med, pre-law and other plans: the words, sources and search names for these 
 
 A guest quote on any page: `said()` in `guest_quotes.py` checks it word for word and links to the episode. Use a different guest on each page.
 
-Pages for one kind of visitor (`email-someone.html` and its neighbors): words, search words and printouts are in `visitor_pages.py`, looks in `css/visitors.css`. Run `python3 tools/guest-pages/visitor_pages.py .` for the PDFs in `teach/visitors/`. Nothing typed on them may be sent, saved or counted: the privacy page promises it.
+Pages for one kind of visitor (`email-someone.html` and its neighbors): words, search words and printouts are in `visitor_pages.py`, looks in `css/visitors.css`. Run `python3 tools/guest-pages/visitor_pages.py .` for the PDFs in `teach/visitors/`. Nothing typed on them may be sent, saved or counted: the privacy page promises it. Bigger pages have their own file:
+
+- `student_year.py`: What to try this year and My plan. Each new guest goes in one grade in `YEARS`; the build names anyone missing.
+- `money_pages.py` (more ways in, paying) and `ai_pages.py` (AI words, AI for schoolwork): figures and studies go out of date, so the monthly check reads them against their sources.
+- `teacher_tools.py`: Find something to use and the substitute plan. Anything new for teachers or counselors needs a line in `THINGS`.
+- `compare_jobs.py`: two jobs side by side, all from the career library. `job_similar.txt`: three jobs with something in common, for each job.
+- `job_ai.txt`: three guesses per job about what AI is changing, each with its source and year. Move `AI_CHECKED` in `careers.py` after checking them.
 
 PDFs, every time: after making or remaking any PDF, run `python3 tools/a11y/fix_pdf_tags.py` (needs pikepdf and pymupdf). It repairs the hidden tags screen readers use and changes nothing on the printed page. If it says "check by eye", compare that table's rows with the page.
 
 One series at a time: the clip guide, lessons and All episodes pages fold each `data-fold` block (`js/pages.js`). A link to anything inside a folded series opens it, the browser's own search still finds the words, and printing shows everything. The first series with something to play starts open.
+
+Career maps: made by hand, except "Jobs you can start without a four-year degree", which `map_jobs.py` writes from `career_facts.json` between two markers.
 
 Career map printouts: `QN_Career_Landscape_Map_low-ink.pdf` is the map page printed the same way as the quizzes below. It should stay three pages, with the fifth group starting page 3. Then run `tools/a11y/fix_pdf_tags.py`.
 
@@ -87,7 +95,7 @@ Every page opens in the light view (Acadia, Dec 30, 2026): its `<html>` tag has 
 
 ## Menu, home row and icons
 
-The menu has one link per kind of visitor (`header()` in `build_site.py`, and `index.html` has its own copy). The Explore menu beside them holds pages people might not find: its groups and links are `GROUPS` in `explore.py`, and `build_site.py` puts the same menu on every page, including the home page, quizzes, career maps and `404.html`. Keep it to about ten links. Its looks are in `css/explore.css` (both views). Everything else goes in the footer. The "I’m a" row under the top of the home page is the `who` block in `index.html`. The line icons on the majors pages are in `majors/icons.json` (Lucide, `majors/icons-license.txt`); `majors_art.py` holds the older cartoon drawings, not used now.
+The menu has one link per kind of visitor (`header()` in `build_site.py`, and `index.html` has its own copy). The Explore menu beside them holds pages people might not find: its groups and links are `GROUPS` in `explore.py`, and `build_site.py` puts the same menu on every page, including the home page, quizzes, career maps and `404.html`. Keep it to five links in each group. Its looks are in `css/explore.css` (both views). Everything else goes in the footer. The "I’m a" row under the top of the home page is the `who` block in `index.html`. The line icons on the majors pages are in `majors/icons.json` (Lucide, `majors/icons-license.txt`); `majors_art.py` holds the older cartoon drawings, not used now.
 
 Counting: `js/pages.js` counts each page opened (the name is `data-page` on `<body>`), each link with `data-track="Name|view"` or `"Name|download"`, and each `data-ep` listen link. Our own PDF, Word, PowerPoint and ZIP files and the show's own profiles are counted even without a label, under the file's name. The home page has its own copy of the same code in `index.html`: change both. Channel names for `?src=` links must be in the `ok` list in both, or the arrival is not counted. Never count searches, quiz answers, game moves or anything typed: the privacy page promises it. When testing in a browser, block script.google.com, or the test is counted.
 

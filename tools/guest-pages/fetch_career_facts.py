@@ -9,6 +9,7 @@ import datetime, html, json, pathlib, re, subprocess, sys, time
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from careers import CAREERS
+from map_jobs import CODES
 
 def text(url):
     page = subprocess.run(["curl", "-sSf", "-m", "60", "--retry", "3", url], capture_output=True, text=True, check=True).stdout
@@ -39,7 +40,7 @@ def facts(code):
 
 if __name__ == "__main__":
     out = {"checked": datetime.date.today().isoformat(), "jobs": {}}
-    for code in sorted({c["onet"] for c in CAREERS if c["onet"]}):
+    for code in sorted({c["onet"] for c in CAREERS if c["onet"]} | CODES):
         out["jobs"][code] = facts(code)
         print(code, out["jobs"][code]["title"], out["jobs"][code]["pay"])
     (HERE / "career_facts.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
