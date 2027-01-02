@@ -6,6 +6,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const base=location.pathname.includes('/majors/')?'':'majors/';
 let all;const load=()=>all||(all=fetch(base+'words.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{all=null;throw e}));
+let pl;const plans=()=>pl||(pl=fetch(base+'plans.json').then(r=>r.ok?r.json():[]).then(P=>P.map(p=>({...p,jobs:[],like:[]}))).catch(()=>{pl=null;return []}));
 const chip=(m,x='')=>`<a href="${base}${m.id}.html" style="--c:var(--${m.group})"${x}>${esc(m.name)}</a>`;
 const money=n=>n?'$'+n.toLocaleString('en-US'):'No yearly figure';
 // ---------- search ----------
@@ -17,8 +18,9 @@ const find=(L,text,loose)=>{const q=norm(text).split(' ').filter(w=>w.length>1&&
  return (s.length<3&&all.length&&all[0].score>=60?all.filter(x=>x.score>=60):all).slice(0,8)};
 const box=$('#ms');
 if(box){const r=$('#mr'),st=$('#mst');let n=0;$('.find').hidden=false;
- const go=async()=>{const t=box.value,k=++n;if(norm(t).length<2){r.innerHTML='';st.textContent='';return}let L;try{L=await load()}catch(e){st.textContent='The search didn’t load. The full list is below.';return}if(k!==n)return;let f=find(L,t),guess=false;if(!f.length){f=find(L,t,true);guess=true}
-  r.innerHTML=f.map(x=>`<li>${chip(x.m)}${x.why&&norm(x.why)!==norm(x.m.name)?`<span>${esc(x.why)}</span>`:''}</li>`).join('');st.textContent=f.length?`${guess?'Closest match':f.length===1?'1 major':f.length+' majors'}${guess?'':' to look at'}`:'No match. Try a shorter word, or a job you know.'};
+ const go=async()=>{const t=box.value,k=++n;if(norm(t).length<2){r.innerHTML='';st.textContent='';return}let L,P;try{[L,P]=await Promise.all([load(),plans()])}catch(e){st.textContent='The search didn’t load. The full list is below.';return}if(k!==n)return;const look=(q,l)=>{const f=find(L,q,l),m=l?20:f.length&&f[0].score>60?61:30;return[find(P,q,l).filter(x=>x.score>=m).slice(0,/^\s*pre?[\s-]*$/i.test(q)?9:2),f]};let [g,f]=look(t),guess=false;const no=()=>!f.length&&!g.length;if(no()){[g,f]=look(t,true);guess=true}
+  if(no())for(const w of norm(t.replace(/\bpre[\s-]+/gi,'pre')).split(' ').filter(w=>w.length>3)){const [a,b]=look(w);g.push(...a.filter(x=>!g.some(y=>y.m===x.m)));f.push(...b.slice(0,3).filter(x=>!f.some(y=>y.m===x.m)))}
+  r.innerHTML=g.map(x=>`<li class="pn"><a href="${esc(x.m.url)}">${esc(x.m.name)}</a><span>${esc(x.m.line)}</span></li>`).join('')+f.map(x=>`<li>${chip(x.m)}${x.why&&norm(x.why)!==norm(x.m.name)?`<span>${esc(x.why)}</span>`:''}</li>`).join('');st.textContent=!f.length&&g.length?'Start here':f.length?`${guess?'Closest match':f.length===1?'1 major':f.length+' majors'}${guess?'':' to look at'}`:'No match. Try a shorter word, or a job you know.'};
  box.addEventListener('focus',()=>load().catch(()=>{}),{once:true});box.addEventListener('input',go);$('.find').addEventListener('submit',e=>{e.preventDefault();const a=$('a',r);if(a)a.focus()});if(box.value)go()}
 // ---------- compare ----------
 const cmp=$('#cmp');
