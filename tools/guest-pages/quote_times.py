@@ -7,6 +7,7 @@ If an answer isn't listed yet, or its start time has changed, the link opens whe
 NEW GUEST, or a replaced recording: python3 tools/guest-pages/quote_times.py CAPTIONS_FOLDER [MORE_FOLDERS]
 Captions are .srt files with the guest's last name in the file name. Times count from the start of each answer, so captions
 made before a small cut elsewhere in the episode still work.
+On January 2, 2027 a computer listened at every link; 33 times that were off were set by hand in quote_times.json.
 """
 import difflib, functools, json, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
@@ -46,7 +47,7 @@ def second(slug, quote):
 
 def _sec(slug, at, n):
     part = [s for w, s in _data().get(slug, {}).get(str(at), []) if w <= n]
-    return at + (max(part[-1] - 1, 0) if part else 0)  # a second early, so the first word isn't cut off
+    return at + (part[-1] - 1 if part and part[-1] else 0)  # a second early, so the first word isn't cut off. A minus number: the answer starts before its time in the transcript
 
 def near(slug, quote):
     """The same for a lightly edited quote (guest pages): found by its longest run of matching words. None if there isn't one."""
