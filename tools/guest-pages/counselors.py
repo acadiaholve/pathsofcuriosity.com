@@ -12,9 +12,9 @@ PLAN = [(6, "Quiz", "Everyone takes one Spark quiz, on a phone or on paper."),
         (5, "Next step", "Each student writes down one job to look up and one person to ask about it.")]
 
 # Career Day in a Box: the files, made by tools/teach/career_day/build.py. Shown on career-day.html (career_day_page.py)
-CAREER_DAY = [("Slides", [("PowerPoint", "Career_Day_Slides.pptx"), ("PDF", "Career_Day_Slides.pdf"), ("Low-ink", "Career_Day_Slides_low-ink.pdf")]),
-              ("Poster", [("PDF", "Career_Day_Poster.pdf"), ("Low-ink", "Career_Day_Poster_low-ink.pdf")]),
-              ("Table signs", [("PDF", "Table_Signs.pdf"), ("Low-ink", "Table_Signs_low-ink.pdf")]),
+CAREER_DAY = [("Slides", [("PowerPoint", "Career_Day_Slides.pptx"), ("PDF", "Career_Day_Slides.pdf"), ("Black and white", "Career_Day_Slides_low-ink.pdf")]),
+              ("Poster", [("PDF", "Career_Day_Poster.pdf"), ("Black and white", "Career_Day_Poster_low-ink.pdf")]),
+              ("Table signs", [("PDF", "Table_Signs.pdf"), ("Black and white", "Table_Signs_low-ink.pdf")]),
               ("Student passport", [("PDF", "Student_Passport.pdf")]),
               ("Printed clips", [("PDF", "Printed_Clips.pdf")]),
               ("Emails to families", [("Word", "Emails_to_Families.docx")])]
@@ -74,8 +74,8 @@ def body(series, turn, guest_href):
 </div></section>
 <section aria-labelledby="career-day"><div class="wrap">
   <h2 id="career-day">Career Day in a Box</h2>
-  <p>A 45-minute career day for a school or library, with no speakers to book. Guests visit on video, and students move between five tables. One table is all jobs that don\u2019t need a four-year degree.</p>
-  <div class="btns"><a class="btn gold" href="career-day.html">See the plan and the kit</a><a class="btn" href="teach/career-day/Career_Day_in_a_Box.zip" download data-track="Career Day Kit|download">Download it all (ZIP)</a></div>
+  <p>A 45-minute career day for a school or library, with no speakers to book. Guests visit on video, and students move between five tables. One table is all jobs that don\u2019t need a four-year degree. There are two ready-made days, and a sign for every guest if you\u2019d like to choose your own.</p>
+  <div class="btns"><a class="btn gold" href="career-day.html">See the plan and the kit</a><a class="btn" href="teach/career-day/Career_Day_in_a_Box.zip" download data-track="Career Day Kit|download">Download day 1 (ZIP)</a></div>
 </div></section>
 <section class="band alt" aria-labelledby="standards"><div class="wrap">
   <h2 id="standards">Standards it supports</h2>

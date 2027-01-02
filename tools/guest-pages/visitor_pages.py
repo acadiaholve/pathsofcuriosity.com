@@ -425,7 +425,7 @@ PAGES = {
     card=("who-does-the-job", "For teachers", "One Class: Who Does the Job?", "Students guess what AI does at work, then argue about it", "board"),
     search=("One class: who does the job?", "A 45-minute class about AI and work.", "teacher lesson plan majors debate activity sub plan advisory")),
  "career-day.html": dict(name="Career Day in a Box", title="Free career day activities for high school \u00b7 Paths of Curiosity",
-    desc="A free 45-minute career day kit for schools and libraries, with no speakers to book: video guests, five tables, slides, signs, a poster and student passports.",
+    desc="Two free 45-minute career day kits for schools and libraries, with no speakers to book: video guests, table signs, slides, a poster and student passports.",
     body=lambda: career_day_page.body(hero, plan), js=(), nav="teach",
     card=("career-day", "For schools and libraries", "Career Day in a Box", "45 minutes, five tables and no speakers to book", "board"),
     search=("Career Day in a Box", "A ready-to-run career day for a school or library.", "career day ideas activities games career fair event expo poster slides signs passport middle school high school librarian counselor teacher kit printable")),
