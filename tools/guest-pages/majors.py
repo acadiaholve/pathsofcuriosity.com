@@ -7,7 +7,7 @@ build_site.py makes the pages; tools/handouts/render_majors.js makes the low-ink
 """
 from game_notes import note as game_note
 import functools, hashlib, html, json, pathlib, re, sys
-import majors_text, plans
+import majors_text, plans, started
 from guest_quotes import said
 
 HERE = pathlib.Path(__file__).resolve().parent / "majors"
@@ -182,6 +182,12 @@ def _lab(play):
     js = play and re.search(rf"^{play[0]}:\{{h:", (ROOT / "js/majors-lab.js").read_text(encoding="utf-8"), re.M)
     return f'<link rel="stylesheet" href="../css/majors-lab.css?v={v("css/majors-lab.css")}">' + (f'<script src="../js/majors-lab.js?v={v("js/majors-lab.js")}"></script>' if js else "")
 
+def _studied(slug, full):
+    """Guests whose own major this was (started.py)"""
+    rows = started.for_major(slug)
+    li = "".join(f'<li><a href="../guests/{g}.html"><span aria-hidden="true">\u25b6</span><span><b>{_t(s["name"])}</b> {f"Studied {_t(what)}. " if what else ""}Now: {_t(s["now"])}</span></a></li>' for g, s, what in rows)
+    return f'<section class="cd wide say" aria-labelledby="sd"><div><h2 id="sd">{"Guests who studied this" if len(rows) > 1 else "A guest who studied this"}</h2><ul class="ep">{li}</ul></div></section>' if rows else ""
+
 def major_body(m):
     t = next(x for x in tiles() if x["g"] == m["slug"]); d = short()[m["slug"]]; by = {x["g"]: x for x in tiles()}
     opts = "".join(f'<button type="button" data-o="{k}">{v}</button>' for k, v in OPT.items())
@@ -201,7 +207,7 @@ def major_body(m):
 <section class="cd arg" aria-labelledby="ar"><p class="kk">Two sides</p><h2 id="ar">{_t(a[0])}</h2><div class="two">{"".join(f'<div class="bub"><h3>{_t(x[0])}</h3><p>{_t(x[1])}</p></div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p></section>
 <section class="cd try" aria-labelledby="ty"><p class="kk">Try this</p><h2 id="ty">{_t(d['tt'])}</h2><p>{_t(d['tp'])}{link}</p><h3 class="lv">You might love it if you like</h3><ul class="fit">{"".join(f"<li>{_t(x)}</li>" for x in d['fit'])}</ul></section>
 <section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pays}</ul><p class="avg">{lead_note(pays)}</p></section>
-{heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul>{planned}</section></div>
+{heard}{_studied(m["slug"], t["full"])}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul>{planned}</section></div>
 <div class="w links"><a href="../majors.html">All 100 majors</a><a href="compare.html#{m['slug']}">Compare it with another major</a><a href="challenge.html">Three-major challenge</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(d['src'], PAY_NOTE)}</div>
 <script type="application/json" id="major-data">{data}</script>{_lab(_play(d) or [d["toy"]])}</main>"""
@@ -282,8 +288,8 @@ def plan_body(p):
 <script type="application/json" id="major-data">{data}</script>{_lab(None)}</main>"""
 
 def _plan_guests(p):
-    """(page, name, what they studied) for the guests on a plan's page. The words are in plans.py."""
-    return [(g, *plans.STUDIED[g]) for g in p.get("hear", [])]
+    """(page, name, what they studied) for the guests on a plan's page. The words are in started.py."""
+    return [(g, s["name"], f'{s["path"]} Now: {s["now"]}.') for g, s in started.for_plan(p["id"])]
 
 def _plan_print(p):
     by = {t["g"]: t for t in tiles()}; rows = "".join(f'<tr><th scope="row">{e(by[g]["full"])}</th><td>{_t(why)}</td></tr>' for g, why in p["fit"])
@@ -294,7 +300,7 @@ def _plan_print(p):
     an = f"<p><b>Answer.</b> {_t(right[0])}. {_t(right[2])}</p>" if gs else ""
     return f"""<section class="major planp"><h2>{e(p['name'])}</h2><p class="take"><b>{_t(p['a'])}</b> {_t(p['b'])}</p>
 <h3>{LEADS.get(p['id'], KIND[p['kind']])[1]}</h3><table class="c"><caption class="sr-only">Majors and why they fit</caption><tbody>{rows}</tbody></table><p>{_t(p['more'])}</p>{ex}
-<div class="two"><div><b>{"Classes to try first" if p["id"] == "undecided" else "Classes to plan for"}</b><ul>{li(p['take'])}</ul></div><div><b>What comes next</b><ul>{"".join(f"<li><b class='il'>{_t(a)}:</b> {_t(b)}</li>" for a, b in p['next'])}</ul></div></div>{f"<p>{_t(p['tip'])}</p>" if p.get("tip") else ""}
+<div class="two"><div><b>{"Classes to try first" if p["id"] == "undecided" else "Classes to plan for"}</b><ul>{li(p['take'])}</ul></div><div><b>What comes next</b><ul>{"".join(f"<li><b class='il'>{_t(a)}:</b> {_t(b)}</li>" for a, b in p['next'])}</ul></div></div>{f"<p>{_t(p['tip'])}</p>" if p.get("tip") and not (p.get("extra") and p["extra"][3]) else ""}
 {gs}
 <h3>Ask each college</h3><ul>{"".join(f"<li>{_t(x)}<br>{ln}</li>" for x in p['ask'])}</ul>{f"<h3>Typical US pay</h3><p>{_t(pay)}.</p>" if pay else ""}
 <div class="ans">{an}<p class="src">Names, classes and rules differ by college. <b>Sources and links:</b> pathsofcuriosity.com/{plan_href(p)}</p></div></section>"""

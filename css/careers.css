@@ -35,6 +35,7 @@
 .c-fact dd strong { display: block; color: #fff; font-size: 20px; line-height: 1.35; }
 .c-paths { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px 32px; margin-top: 16px; }
 .c-paths p { margin-top: 4px; }
+.c-start { margin-top: 8px; } .c-start h4 { font: inherit; font-weight: 600; margin: 0; } .c-start h4 a { display: inline-block; padding: 3px 0; }
 .c-lead { margin-top: 20px; }
 .c-quote { margin-top: 14px; }
 .c-quote + .c-quote { margin-top: 28px; }
