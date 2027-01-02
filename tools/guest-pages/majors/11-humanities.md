@@ -150,7 +150,7 @@ Pick a song you like in a language you are learning. Translate it yourself, then
 | [High school teacher](https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm) | $72,040 | Little or no change | Bachelor’s and a state license |
 | [Editor](https://www.bls.gov/ooh/media-and-communication/editors.htm) | $77,920 | 1% decline | Bachelor’s |
 | [Lodging manager](https://www.bls.gov/ooh/management/lodging-managers.htm) | $69,250 | 4% growth | High school diploma |
-| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $82,250 | 6% growth | Doctorate or professional degree |
+| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $85,330 | 7% growth | Doctorate or professional degree |
 
 **Worth knowing:** Certified interpreters in courts and hospitals often have to pass extra tests. Some of the languages in shortest supply are taught at few colleges.
 
@@ -194,7 +194,7 @@ Read one short essay at [1000-Word Philosophy](https://1000wordphilosophy.com/),
 | Career | Typical pay, May 2025 | Outlook, 2025–35 | Usual schooling |
 | --- | --- | --- | --- |
 | [Lawyer](https://www.bls.gov/ooh/legal/lawyers.htm) | $159,670 | 5% growth | Doctorate or professional degree |
-| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $82,250 | 6% growth | Doctorate or professional degree |
+| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $85,330 | 7% growth | Doctorate or professional degree |
 | [Management analyst](https://www.bls.gov/ooh/business-and-financial/management-analysts.htm) | $101,860 | 10% growth | Bachelor’s |
 | [Compliance officer](https://www.bls.gov/ooh/business-and-financial/compliance-officers.htm) | $80,730 | 4% growth | Bachelor’s |
 | [Writer or author](https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm) | $76,910 | Little or no change | Bachelor’s |
@@ -248,7 +248,7 @@ With permission, visit a service or open house of a faith you don’t know, with
 | [Social or community service manager](https://www.bls.gov/ooh/management/social-and-community-service-managers.htm) | $80,390 | 7% growth | Bachelor’s plus experience |
 | [High school teacher](https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm) | $72,040 | Little or no change | Bachelor’s and a state license |
 | [School or career counselor](https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm) | $64,330 | 3% growth | Master’s |
-| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $82,250 | 6% growth | Doctorate or professional degree |
+| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $85,330 | 7% growth | Doctorate or professional degree |
 
 **Worth knowing:** Some clergy need a graduate degree and others are chosen by their community. Each faith has its own path.
 
@@ -296,7 +296,7 @@ Interview an older relative or neighbor about a time they were treated unfairly,
 | [High school teacher](https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm) | $72,040 | Little or no change | Bachelor’s and a state license |
 | [Community health worker](https://www.bls.gov/ooh/community-and-social-service/community-health-workers.htm) | $51,850 | 13% growth | High school diploma |
 | [Lawyer](https://www.bls.gov/ooh/legal/lawyers.htm) | $159,670 | 5% growth | Doctorate or professional degree |
-| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $82,250 | 6% growth | Doctorate or professional degree |
+| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $85,330 | 7% growth | Doctorate or professional degree |
 
 On our site: [High school teacher](https://pathsofcuriosity.com/careers/high-school-teacher.html), [Lawyer](https://pathsofcuriosity.com/careers/lawyer.html), [College professor](https://pathsofcuriosity.com/careers/college-professor.html).
 
@@ -341,7 +341,7 @@ Solve a free practice puzzle from [NACLO](https://naclo.org/), a language puzzle
 | [Interpreter or translator](https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm) | $60,170 | 2% growth | Bachelor’s |
 | [Editor](https://www.bls.gov/ooh/media-and-communication/editors.htm) | $77,920 | 1% decline | Bachelor’s |
 | [Data scientist](https://www.bls.gov/ooh/math/data-scientists.htm) | $120,230 | 35% growth | Bachelor’s |
-| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $82,250 | 6% growth | Doctorate or professional degree |
+| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $85,330 | 7% growth | Doctorate or professional degree |
 
 **Worth knowing:** Working in language technology usually takes programming too. Speech-language pathology needs a specific master’s degree.
 
