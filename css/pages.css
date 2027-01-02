@@ -55,6 +55,7 @@ blockquote + p { margin-top: 12px; padding-left: 24px; }
 .tag { font-family: 'DM Sans', Arial, sans-serif; vertical-align: middle; display: inline-block; font-size: 13px; font-weight: 600; padding: 1px 10px; border-radius: 10px; background: rgba(232,184,75,0.18); color: #f1cf7e; align-self: flex-start; }
 /* Path Finder on guest pages: winding dotted trail from college to today (drawn by js/pages.js) */
 .pf-sub { color: var(--text); }
+.pf-key { color: var(--text); font-size: 15px; margin-top: 2px; }
 .pf-grid { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 40px; align-items: start; margin-top: 22px; }
 @media (max-width: 860px) { .pf-grid { grid-template-columns: 1fr; gap: 28px; } }
 .pf-trail { list-style: none; position: relative; display: grid; gap: 18px; margin: 0; padding: 0; }
