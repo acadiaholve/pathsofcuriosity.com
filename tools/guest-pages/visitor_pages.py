@@ -6,7 +6,7 @@ then run tools/a11y/fix_pdf_tags.py on them.
 Guest quotes must match the transcript word for word: said() in guest_quotes.py stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
-import majors
+import majors, map_pages
 from guest_quotes import said
 from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
@@ -350,6 +350,11 @@ def guest_page():
 </div></main>"""
 
 PAGES = {
+ "guest-maps.html": dict(name="Every guest\u2019s map", title="Real career paths: how 24 guests got there \u00b7 Paths of Curiosity",
+    desc="See the real paths of 24 scientists, lawyers, doctors and economists side by side. Filter by first major, switching majors or going back to school.",
+    body=map_pages.maps_page, js=("guest-maps",), nav="start",
+    card=("guest-maps", "For students", "Every Guest\u2019s Map", "24 real paths, from college to today", "map"),
+    search=("Every guest\u2019s map", "24 real paths, side by side.", "career path journey switched majors changed major back to school gap year law school medical school phd timeline")),
  "email-someone.html": dict(name="Email someone", title="How to email someone whose job you like \u00b7 Paths of Curiosity",
     desc="Write a short email to someone whose job you like: fill in five blanks, ask one good question, stay safe, and know what to do if nobody answers.",
     body=email_page, js=("email-helper",), nav="start",

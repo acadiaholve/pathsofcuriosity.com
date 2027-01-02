@@ -430,7 +430,7 @@ def guest_page(g, all_guests):
         base = f"../path-finder/{pf_stem(g)}"
         out.append(f'''<section aria-labelledby="pf"><div class="wrap">
   <h2 id="pf">Path Finder <span class="tag">{label(g)}</span></h2>
-  <p class="pf-sub">From college to today: a few turning points along the way.</p>{key}
+  <p class="pf-sub">From college to today: a few turning points along the way. <a href="../guest-maps.html">See every guest\u2019s map</a></p>{key}
   <div class="pf-grid">
     <ol class="pf-trail" aria-label="Turning points in {pron[1]} path"><svg class="pf-line" width="100%" height="100%" aria-hidden="true" focusable="false"><path d=""/></svg>{li}</ol>
     <div class="pf-side">
