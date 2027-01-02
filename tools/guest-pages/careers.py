@@ -611,6 +611,7 @@ def read_ai():
     if bad: sys.exit(f"job_ai.txt: every job needs three guesses, check {bad}")
     return out
 AI = read_ai()
+AI_CHECKED = "2027-01-02"  # move this after each monthly check of job_ai.txt
 
 def ai_block(slug):
     """Three guesses. Without the script (and on paper) they read as three short facts with their sources."""
@@ -621,7 +622,7 @@ def ai_block(slug):
         b = "".join(f'<button type="button" class="jg-b"{" data-ok" if o == opts[0] else ""}>{e(o)}</button>' for o in mixed)
         li += f'''<li><h3 id="ai-{i}">{e(topic)}</h3><p class="ai-q">{e(q)}</p><div class="ai-o" role="group" aria-labelledby="ai-{i}" hidden>{b}</div>
 <div class="ai-a" aria-live="polite"><div><p><strong>{e(opts[0])}.</strong> {e(text)}</p><p class="ai-src">Source: <a href="{e(url)}">{e(src)}</a>{early}</p></div></div></li>'''
-    return f'''<p class="ai-how" hidden>Guess first, then see what really happened.</p><ul class="jg ai-g">{li}</ul><div class="btns ai-all" hidden><button class="btn" type="button">Show all answers</button></div>'''
+    return f'''<p class="ai-how" hidden>Guess first, then see what really happened.</p><ul class="jg ai-g">{li}</ul><div class="btns ai-all" hidden><button class="btn" type="button">Show all answers</button></div><p class="fine">AI keeps changing, so we look for newer studies all year. Last checked {nice(AI_CHECKED)}.</p>'''
 
 WAYS_LINE = '<p class="c-screen c-ways">How <a href="../other-ways.html">apprenticeships, community college and certificates</a> work, and <a href="../paying.html">how to pay for them</a>.</p>'
 

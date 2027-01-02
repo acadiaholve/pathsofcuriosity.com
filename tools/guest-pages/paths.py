@@ -165,12 +165,13 @@ P = {
  stops=[
   ("studied", "", "BA in history, McGill", "A **history major** who now studies tech."),
   ("studied", "", "MA in sociology, Queen\u2019s University", ""),
-  ("job", "Spark", "Researcher, Data & Society", "When it had a couple of employees."),
-  ("job", "Fork", "Author of Uberland", "Rode 5,000+ miles with drivers in 25 cities."),
-  ("job", "Turn", "Head of marketplace policy, Uber", "**Three years inside** the company she had studied."),
+  ("job", "Spark", "Researcher, Data & Society", ""),
+  ("job", "Fork", "Author of Uberland", "Rode **5,000+ miles** with drivers."),
+  ("job", "Turn", "Head of marketplace policy, Uber", "**Three years** on the inside."),
+  ("studied", "", "PhD in sociology, Portsmouth, 2026", ""),
   ("today", "", "Research director, The Markup", "Investigating AI and patient privacy."),
  ],
- about="She holds a PhD in sociology from the University of Portsmouth. Her work and commentary have been featured in The New York Times and The Wall Street Journal.",
+ about="Her PhD thesis at the University of Portsmouth is called The Algorithmic Manager. Her work and commentary have been featured in The New York Times and The Wall Street Journal.",
  site=("https://alexrosenblat.com/", "Her website")),
 "jathan-sadowski": dict(
  stops=[
@@ -268,6 +269,10 @@ P = {
 # Fuller lines for the guest pages (the guessing game keeps the short ones, so nothing gives the answer away). The printed card has less room,
 # so it keeps the short line above. (guest, headline exactly as above): line
 WEB = {
+ ("alex-rosenblat", "Researcher, Data & Society"): "When it had a couple of employees.",
+ ("alex-rosenblat", "Author of Uberland"): "Rode 5,000+ miles with drivers in 25 cities.",
+ ("alex-rosenblat", "Head of marketplace policy, Uber"): "**Three years inside** the company she had studied.",
+ ("alex-rosenblat", "PhD in sociology, Portsmouth, 2026"): "Her thesis draws on her fieldwork with drivers. By then she was already writing for The Markup.",
  ("julia-adler-milstein", "AB in human biology, Stanford"): "She always knew she was interested in health care.",
  ("julia-adler-milstein", "Health care consultant, Accenture"): "She learned how health care works, and that consulting wasn\u2019t her career.",
  ("gabriel-wardi", "Emergency room volunteer, Atlanta"): "He handed out blankets and answered questions. It **shaped his idea of medicine**.",

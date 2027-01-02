@@ -1,7 +1,7 @@
 """The Teach This page (teach-this.html): guides, one-class plan, episodes by school subject."""
 from guest_pick import spot, clip
 import html
-import clip_guide
+import clip_guide, lessons
 from guest_quotes import said
 e = html.escape
 
@@ -35,14 +35,19 @@ LEAD = [("Before", "Get ready", "Listen to an episode you like and find its <a h
         ("20 min", "Do", "Run the group activity from that series\u2019 <a href=\"#guides\">guide</a>."),
         ("10 min", "Wrap up", "Everyone names one job they want to look up. Hand out the <a href=\"teach/Student_Reflection_Page.pdf\" data-track=\"Student Reflection Page|view\">Student Reflection Page</a> to keep.")]
 
+# Heading, its button on the Lessons page (SUBJECTS in lessons.py), then the episodes. A guest can be under more than one.
 SUBJECTS = [
-    ("Biology and health", [((1, 3), "AI in the ICU"), ((1, 4), "AI tools for kids\u2019 hospitals"), ((1, 5), "medical privacy and research"), ((1, 6), "devices that notice you\u2019re sick")]),
-    ("Physics and space", [((4, 1), "new particles at CERN"), ((4, 2), "how stars made the elements"), ((4, 3), "colliding black holes"), ((4, 6), "quantum computing")]),
-    ("Computer science", [((4, 5), "quantum sensors and dark matter"), ((4, 4), "galaxies on a supercomputer"), ((2, 3), "AI that searches evidence")]),
-    ("Civics and government", [((2, 1), "phones, police and privacy"), ((2, 5), "fighting unfair algorithms"), ((2, 4), "who controls the internet")]),
-    ("Economics and business", [((3, 1), "nudges and defaults"), ((3, 2), "fair lending"), ((2, 2), "when an app is the boss")]),
-    ("Psychology and sociology", [((3, 6), "why we distrust algorithms"), ((3, 3), "riding along with Uber drivers"), ((3, 5), "technology and poverty"), ((3, 4), "who gains from smart devices")]),
-    ("Advisory and careers", [((1, 2), "keeping humans in charge of AI"), ((1, 1), "running a hospital"), ((2, 6), "what law students need now")]),
+    ("Biology and health", "biology", [((1, 3), "AI in the ICU"), ((1, 4), "AI tools for kids\u2019 hospitals"), ((1, 5), "medical privacy and research"), ((1, 6), "devices that notice you\u2019re sick")]),
+    ("Physics and space", "physics", [((4, 1), "new particles at CERN"), ((4, 3), "colliding black holes"), ((4, 6), "quantum computing")]),
+    ("Chemistry", "chemistry", [((4, 2), "how stars made the elements")]),
+    ("Statistics and math", "statistics", [((1, 3), "how often an alarm is right"), ((3, 6), "why we distrust algorithms"), ((3, 1), "testing a nudge in Kenya"), ((4, 1), "finding a signal in the noise")]),
+    ("Computer science", "computer-science", [((4, 5), "quantum sensors and dark matter"), ((4, 4), "galaxies on a supercomputer"), ((2, 3), "AI that searches evidence")]),
+    ("Civics and government", "civics", [((2, 1), "phones, police and privacy"), ((2, 5), "fighting unfair algorithms"), ((2, 4), "who controls the internet")]),
+    ("History", "history", [((2, 1), "the Fourth Amendment meets the smartphone"), ((3, 4), "the Luddites and their machines")]),
+    ("English and media", "english", [((2, 4), "writing and storytelling about tech"), ((3, 3), "turning 5,000 miles of rides into a book")]),
+    ("Economics and business", "economics", [((3, 1), "nudges and defaults"), ((3, 2), "fair lending"), ((2, 2), "when an app is the boss")]),
+    ("Psychology and sociology", "psychology", [((3, 6), "why we distrust algorithms"), ((3, 3), "riding along with Uber drivers"), ((3, 5), "technology and poverty"), ((3, 4), "who gains from smart devices")]),
+    ("Advisory and careers", "advisory", [((1, 2), "keeping humans in charge of AI"), ((1, 1), "running a hospital"), ((2, 6), "what law students need now")]),
 ]
 
 PLAN = [(5, "Ask", "Read out the guide\u2019s opening question. Students write a quick guess."),
@@ -79,13 +84,14 @@ def body(series, gs, q_icon, guest_href, turn):
     steps = "".join(f'<li style="--m:{m}"><span class="min">{m} min</span><h3>{t}</h3><p>{e(d)}</p></li>' for m, t, d in PLAN)
     lead = "".join(f'<li><span class="min">{m}</span><h3>{t}</h3><p>{d}</p></li>' for m, t, d in LEAD)
     subj = ""
-    for name, items in SUBJECTS:
+    for name, key, items in SUBJECTS:
         li = ""
         for k, about in items:
             g = by[k]
             fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
             li += f'<li><a href="{guest_href(g)}">{e(g["name"])}</a>{fn}<span>{e(about)} \u00b7&nbsp;{MINUTES[k]}&nbsp;min</span></li>'
-        subj += f'<div><h3>{e(name)}</h3><ul>{li}</ul></div>'
+        n = len(lessons.for_subject(key))
+        subj += f'<div><h3>{e(name)}</h3><ul>{li}</ul><p class="subj-go"><a href="lessons.html#for-{key}">{n} {"lessons" if n > 1 else "lesson"}<span class="sr-only"> for {e(name)}</span></a></p></div>'
     fits_class = sorted((m, k) for k, m in MINUTES.items() if k in by and m <= 25)
     short = ", ".join(f'<a href="{guest_href(by[k])}">{e(by[k]["name"])}</a>{"*" if by[k]["family"] else ""} ({m}&nbsp;min)' for m, k in fits_class)
     # "Try this first" shows a different guest's clip on every visit
@@ -99,7 +105,7 @@ def body(series, gs, q_icon, guest_href, turn):
   <p class="try-q">{e(c["question"])}</p>{heads}
   <div class="btns"><a class="btn solid" href="{e(clip_guide.video(tg["episode"], c["start"]))}" data-track="Clip: {e(tg["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(tg["name"])}</span></a><span class="stop-at">Stop at {clip_guide.clock(c["stop"])}</span><a class="btn" href="clip-guide.html">Pick a different clip</a></div>''')
     try_first = spot("try-clip", tries, '<p>Play a short clip, then ask your class one question.</p><div class="btns"><a class="btn solid" href="clip-guide.html">Pick a clip</a></div>', "div")
-    missing = set(by) - {k for _, it in SUBJECTS for k, _ in it}
+    missing = set(by) - {k for *_, it in SUBJECTS for k, _ in it}
     if missing: raise SystemExit(f"teach_this.py: add these episodes to SUBJECTS: {sorted(missing)}")
     link = [f'<a href="teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">{e(s["title"])}</a>' for q, s in series.items()]
     sets = ", ".join(link[:-1]) + " or " + link[-1]
@@ -140,7 +146,7 @@ def body(series, gs, q_icon, guest_href, turn):
 </div></section>
 <section aria-labelledby="subjects"><div class="wrap">
   <h2 id="subjects">What do you teach?</h2>
-  <p>Each guest\u2019s page has the episode and its lesson.</p>
+  <p>Pick an episode, or open every lesson for your subject.</p>
   <div class="subjects">{subj}</div>
   <p class="note" id="family-note"><span aria-hidden="true">* </span>{e(series[1]["family"])}</p>
 </div></section>
