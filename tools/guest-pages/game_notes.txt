@@ -47,6 +47,9 @@ job|cartoonist|Drag the eyebrows and the mouth until the face matches.|Cartoonis
 job|musician|Tap the circle each time it lights up. After four, keep the same speed for eight more.|Keeping steady time lets musicians play together, even when nobody is counting.
 job|podcast-producer|Tap each word or noise you’d take out. There are five.|Producers cut what gets in the way and keep what the person meant.
 job|writer|Telling names the feeling. Showing gives you something to see or hear, and you work out the rest.|Writers choose between the two in every scene. Readers remember what they work out for themselves.
+job|computational-biologist|Tap each change to see who has it. Then pick one.|Computational biologists do this with thousands of people and millions of DNA changes, so they write programs to do it.
+job|animal-behavior-scientist|Read each note. Did you see it happen, or are you guessing why?|Scientists write down what an animal did before they say why. Then other people can check it.
+job|synthetic-biologist|Pick four parts, then start your cell.|Scientists learn what life needs by building the simplest cell they can, one part at a time.
 
 # ---------- Majors pages (majors/*.html) ----------
 major|accounting|The books are $27 too high. Flip the two digits in an amount and see if that explains it.|Accountants match the books to the bank, then track down every difference. Flipping two digits always leaves a gap you can divide by 9.

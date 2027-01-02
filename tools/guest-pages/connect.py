@@ -33,6 +33,9 @@ ONLY = {
     "clinical-psychologist": "psychology neuroscience cognitive-science",
     "journalist": "journalism english-literature-and-writing communication-and-media-studies political-science",
     "astronomer": "astronomy-and-astrophysics physics",
+    "computational-biologist": "bioinformatics biology computer-science data-science-and-analytics",
+    "animal-behavior-scientist": "biology psychology animal-and-veterinary-science forestry-wildlife-and-natural-resources",
+    "synthetic-biologist": "biochemistry-and-molecular-biology chemistry microbiology chemical-engineering",
     "college-professor": "",  # any subject, so no short list
 }
 
@@ -75,7 +78,7 @@ def quiz_majors(job_slugs):
 NEXT = {
     "study": [("majors.html", "See what AI is doing to 100 majors"), ("career-quiz.html", "Take the career quiz")],
     "not-sure": [("career-quiz.html", "Take the career quiz"), ("majors.html", "Browse 100 majors"), ("careers.html", "Look up a job")],
-    "jobs": [("careers.html", "Look up 44 jobs"), ("majors.html", "Browse 100 majors")],
+    "jobs": [("careers.html", "Look up 47 jobs"), ("majors.html", "Browse 100 majors")],
     "new-jobs": [("careers/ai-auditor.html", "Try being an AI auditor"), ("careers.html", "Look up more jobs")],
     "coding": [("careers/software-developer.html", "Try being a software developer"), ("majors/computer-science.html", "Computer science as a major")],
     "health-care": [("careers.html", "Look up health jobs"), ("majors.html#group-health", "Health majors")],
