@@ -700,7 +700,7 @@ def career_body(c, gs, qr):
 <section class="band alt c-screen" aria-labelledby="listen"><div class="wrap">
   <h2 id="listen">Guests to hear next</h2><ul class="btns c-plain">{listen}</ul>
   <h2 class="c-gap">Jobs with something in common</h2><ul class="job-links c-sim">{rel}</ul>
-  <div class="btns"><a class="btn" href="../compare-jobs.html#{c["slug"]}+{SIMILAR[c["slug"]][0][0]}">Compare it with another job</a><a class="btn gold" href="../careers.html">All {len(CAREERS)} jobs</a><button class="btn" type="button" data-print>Print this page</button></div>{fam}
+  <div class="btns"><a class="btn" href="../compare-jobs.html#{c["slug"]}+{SIMILAR[c["slug"]][0][0]}">Compare it with another job</a><a class="btn" href="../my-plan.html#{c["slug"]}">Put it on my plan</a><a class="btn gold" href="../careers.html">All {len(CAREERS)} jobs</a><button class="btn" type="button" data-print>Print this page</button></div>{fam}
 </div></section>
 </main>'''
 

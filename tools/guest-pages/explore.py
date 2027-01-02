@@ -2,31 +2,27 @@
 
 header() in build_site.py uses menu(). The home page, the quizzes, the career maps and 404.html have their own menus, so
 sync() rewrites the part between the explore markers there. To change a link, edit GROUPS and run build_site.py.
-Keep it easy to scan: about ten links, each with a few plain words."""
+Keep it easy to scan: no more than five links in each group, each with a few plain words."""
 import html, re
 
 GROUPS = [
     ("Find your path", [
         ("Career quiz", "Seven questions, then jobs to look up", "career-quiz.html"),
-        ("100 college majors", "How AI is changing each one", "majors.html"),
-        ("Pre-med, pre-law and more", "Which majors fit each plan", "majors.html#plans"),
-        ("Compare two majors", "See them side by side", "majors/compare.html"),
         ("Career library", "What jobs pay, and ways in", "careers.html"),
-        ("Compare two jobs", "Pay, schooling and AI", "compare-jobs.html"),
+        ("100 college majors", "And plans like pre-med and pre-law", "majors.html"),
         ("More ways in than college", "Apprenticeships, certificates and more", "other-ways.html"),
         ("Paying for it", "Grants, loans and free tools", "paying.html")]),
     ("Hear from our guests", [
         ("Every guest\u2019s map", "24 real paths, side by side", "guest-maps.html"),
-        ("Guest Bookshelf", "Books they wrote and recommend", "bookshelf.html"),
-        ("Big questions", "Can AI be fair? See what they said", "topic-finder.html#questions"),
         ("Short clips", "A few minutes from each interview", "clip-guide.html"),
-        ("AI words", "What they mean, in plain English", "ai-words.html"),
-        ("AI for schoolwork", "Use it and still learn", "ai-for-school.html")]),
+        ("Big questions", "Can AI be fair? See what they said", "topic-finder.html#questions"),
+        ("Guest Bookshelf", "Books they wrote and recommend", "bookshelf.html"),
+        ("AI words", "What they mean, in plain English", "ai-words.html")]),
     ("Try something", [
+        ("What to try this year", "Small things for grades 9 to 12", "this-year.html"),
+        ("My plan, on one page", "One job, one way in, one next step", "my-plan.html"),
         ("Games", "Do a small part of a real job", "games.html"),
-        ("Three-major challenge", "Pick three, then print a card", "majors/challenge.html"),
-        ("Make your own map", "Your stops so far, on one card", "my-map.html"),
-        ("Email someone", "Write to a person whose job you like", "email-someone.html"),
+        ("AI for schoolwork", "Use it and still learn", "ai-for-school.html"),
         ("Free resources", "Maps, quizzes and guides to print", "index.html#resources")]),
 ]
 A, B = "<!-- explore:start (made by explore.py) -->", "<!-- explore:end -->"
