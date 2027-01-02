@@ -163,14 +163,14 @@ def body(series, gs, q_icon, guest_href, turn):
   <p>For high school and early college readers. It\u2019s all free to print and share.</p>
   <div class="ways">
     <div><h3>Make a display</h3><p>Pick titles from the <a href="bookshelf.html">Guest Bookshelf</a> and put a Path Finder next to each guest\u2019s book. Print all six cards for {sets}.</p></div>
-    <div><h3>Host a meetup</h3><p>Use the <a href="#lead">40-minute session plan</a>. A student can lead it. For a bigger event, there\u2019s <a href="counselors.html#career-day">Career Day in a Box</a>.</p></div>
+    <div><h3>Host a meetup</h3><p>Use the <a href="#lead">40-minute session plan</a>. A student can lead it. For a bigger event, there\u2019s <a href="career-day.html">Career Day in a Box</a>.</p></div>
     <div><h3>Help one student</h3><p>Start with the <a href="career-quiz.html">career quiz</a>, then look up a job in the <a href="careers.html">career library</a>.</p></div>
   </div>
 </div></section>
 <section class="band alt" aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
   <div class="ways">
-    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one, a 25-minute group lesson and <a href="counselors.html#career-day">Career Day in a Box</a>.</p></div>
+    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one, a 25-minute group lesson and <a href="career-day.html">Career Day in a Box</a>.</p></div>
     <div><h3>Families</h3><p>The <a href="families.html">families page</a> has a first episode to try and questions to ask. A full series also works as a homeschool unit.</p></div>
   </div>
   <h3 class="know">Good to know</h3>

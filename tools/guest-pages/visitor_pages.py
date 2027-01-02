@@ -6,7 +6,7 @@ then run tools/a11y/fix_pdf_tags.py on them.
 Guest quotes must match the transcript word for word: said() in guest_quotes.py stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
-import ai_pages, compare_jobs, majors, map_pages, money_pages, student_year, teacher_tools
+import ai_pages, career_day_page, compare_jobs, majors, map_pages, money_pages, student_year, teacher_tools
 from guest_quotes import said
 from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
@@ -36,6 +36,7 @@ ART = {
  "drawers": _svg('<rect x="40" y="14" width="170" height="130" rx="9" fill="#0f38a0"/><g fill="#fff"><rect x="52" y="26" width="146" height="32" rx="5"/><rect x="52" y="64" width="146" height="32" rx="5"/><rect x="52" y="102" width="146" height="32" rx="5"/></g><path d="M113 42h24M113 80h24M113 118h24" stroke="#0a1140" stroke-width="5" stroke-linecap="round"/><circle cx="72" cy="42" r="7" fill="#f2c14e"/><circle cx="72" cy="80" r="7" fill="#139a83"/><circle cx="72" cy="118" r="7" fill="#2f62d9"/>'),
  "bell": _svg('<rect x="20" y="22" width="150" height="96" rx="8" fill="#0f38a0"/><path d="M40 46h74M40 64h100M40 82h58" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><path d="M20 126h150" stroke="#0a1140" stroke-width="7" stroke-linecap="round"/><circle cx="196" cy="98" r="38" fill="#fff" stroke="#0a1140" stroke-width="5"/><path d="M196 74v24l16 10" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
  "scales": _svg('<rect x="18" y="26" width="98" height="116" rx="9" fill="#fff"/><rect x="134" y="26" width="98" height="116" rx="9" fill="#0f38a0"/><circle cx="67" cy="54" r="15" fill="#f2c14e"/><circle cx="183" cy="54" r="15" fill="#139a83"/><path d="M36 88h62M36 104h44M36 120h54" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M152 88h50M152 104h62M152 120h36" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/>'),
+ "tables": _svg('<g stroke="#0a1140" stroke-width="5" stroke-linecap="round"><path d="M20 140l8-34M88 140l-8-34M162 140l8-34M230 140l-8-34M91 92l8-28M159 92l-8-28"/></g><rect x="10" y="98" width="88" height="14" rx="5" fill="#0f38a0"/><rect x="152" y="98" width="88" height="14" rx="5" fill="#139a83"/><rect x="82" y="54" width="86" height="13" rx="5" fill="#2f62d9"/><path d="M34 98l8-36h28l8 36z" fill="#f2c14e"/><path d="M176 98l8-36h28l8 36z" fill="#f2c14e"/><path d="M107 54l7-36h24l7 36z" fill="#f2c14e"/><path d="M48 76h16M190 76h16M118 32h16" stroke="#0a1140" stroke-width="5" stroke-linecap="round"/>'),
  "think": _svg('<rect x="18" y="58" width="124" height="82" rx="8" fill="#fff"/><path d="M36 80h74M36 96h88M36 112h52" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M104 118 156 66l14 14-52 52-19 5z" fill="#f2c14e"/><path d="M156 66l14 14" stroke="#0a1140" stroke-width="4"/><path d="M150 10h78a11 11 0 0 1 11 11v32a11 11 0 0 1-11 11h-26l-16 16V64h-36a11 11 0 0 1-11-11V21a11 11 0 0 1 11-11z" fill="#139a83"/><path d="M182 30c0-10 17-10 17 0 0 7-8 7-8 12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="191" cy="52" r="3.4" fill="#fff"/>'),
  "mic": _svg('<rect x="28" y="30" width="150" height="100" rx="10" fill="#0a1140"/><rect x="38" y="40" width="62" height="80" rx="5" fill="#c4f1ea"/><rect x="106" y="40" width="62" height="80" rx="5" fill="#fff3c4"/><circle cx="69" cy="70" r="13" fill="#0f38a0"/><path d="M47 120c0-38 44-38 44 0z" fill="#0f38a0"/><circle cx="137" cy="70" r="13" fill="#139a83"/><path d="M115 120c0-38 44-38 44 0z" fill="#139a83"/><path d="M12 150h182l-12-20H24z" fill="#2f62d9"/><rect x="204" y="46" width="24" height="46" rx="12" fill="#2f62d9"/><path d="M196 74c0 34 40 34 40 0M216 100v50" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
 }
@@ -423,6 +424,11 @@ PAGES = {
     body=teacher_page, js=("visitors",), nav="teach",
     card=("who-does-the-job", "For teachers", "One Class: Who Does the Job?", "Students guess what AI does at work, then argue about it", "board"),
     search=("One class: who does the job?", "A 45-minute class about AI and work.", "teacher lesson plan majors debate activity sub plan advisory")),
+ "career-day.html": dict(name="Career Day in a Box", title="Free career day activities for high school \u00b7 Paths of Curiosity",
+    desc="A free 45-minute career day kit for schools and libraries, with no speakers to book: video guests, five tables, slides, signs, a poster and student passports.",
+    body=lambda: career_day_page.body(hero, plan), js=(), nav="teach",
+    card=("career-day", "For schools and libraries", "Career Day in a Box", "45 minutes, five tables and no speakers to book", "board"),
+    search=("Career Day in a Box", "A ready-to-run career day for a school or library.", "career day ideas activities games career fair event expo poster slides signs passport middle school high school librarian counselor teacher kit printable")),
  "undecided.html": dict(name="Undecided workshop", title="Undecided major workshop: free, 30 minutes \u00b7 Paths of Curiosity",
     desc="A free 30-minute workshop for college advisors: undecided students cross out a major, compare two and leave with one small test to run.",
     body=advisor_page, js=(), nav="",

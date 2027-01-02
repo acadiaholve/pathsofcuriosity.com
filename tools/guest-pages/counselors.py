@@ -11,7 +11,7 @@ PLAN = [(6, "Quiz", "Everyone takes one Spark quiz, on a phone or on paper."),
         (10, "Play and talk", "Play one short clip, then ask the question that goes with it."),
         (5, "Next step", "Each student writes down one job to look up and one person to ask about it.")]
 
-# Career Day in a Box: made by tools/teach/career_day/build.py
+# Career Day in a Box: the files, made by tools/teach/career_day/build.py. Shown on career-day.html (career_day_page.py)
 CAREER_DAY = [("Slides", [("PowerPoint", "Career_Day_Slides.pptx"), ("PDF", "Career_Day_Slides.pdf"), ("Low-ink", "Career_Day_Slides_low-ink.pdf")]),
               ("Poster", [("PDF", "Career_Day_Poster.pdf"), ("Low-ink", "Career_Day_Poster_low-ink.pdf")]),
               ("Table signs", [("PDF", "Table_Signs.pdf"), ("Low-ink", "Table_Signs_low-ink.pdf")]),
@@ -38,7 +38,6 @@ def body(series, turn, guest_href):
         heads = f' Heads-up: {e(c["heads_up"][0].lower() + c["heads_up"][1:])}' if c["heads_up"] else ""
         ways.append(f'<strong>{e(c["title"])}</strong> Guest: <a href="{guest_href(g)}">{e(g["name"])}</a>{fn}. <a href="{e(clip_guide.video(g["episode"], c["start"]))}" data-track="Clip: {e(g["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(g["name"])}</span></a>, about {clip_guide.minutes(c)} minutes.{heads}')
       picks += f'<div><h3>{e(likes)}</h3><p>{spot(f"clip-pick-{q}", ways, f'''<a href="clip-guide.html#q{q}">See clips for this interest</a>.''')}</p></div>'
-    kit = "".join(f"<dt>{t}</dt><dd>" + " \u00b7 ".join(f'<a href="teach/career-day/{f}" data-track="Career Day {t}|{"view" if f.endswith("pdf") else "download"}"{"" if f.endswith("pdf") else " download"}>{l}<span class="sr-only"> of the {t.lower()}</span></a>' for l, f in fs) + "</dd>" for t, fs in CAREER_DAY)
     asca = "".join(f"<dt>{c}</dt><dd>{e(t)}</dd>" for c, t in ASCA)
     quizzes = "".join(f'<li><a class="btn" href="{next(h for t, h, n in s["res"] if "quiz" in t)}" data-track="{"" if q == 1 else f"Q{q} "}Whats Your Spark|view">{e(s["title"])}</a></li>' for q, s in series.items())
     return f'''<main id="main">
@@ -76,10 +75,7 @@ def body(series, turn, guest_href):
 <section aria-labelledby="career-day"><div class="wrap">
   <h2 id="career-day">Career Day in a Box</h2>
   <p>A 45-minute career day for a school or library, with no speakers to book. Guests visit on video, and students move between five tables. One table is all jobs that don\u2019t need a four-year degree.</p>
-  <div class="btns"><a class="btn gold" href="teach/career-day/Career_Day_in_a_Box.zip" download data-track="Career Day Kit|download">Download the whole kit (ZIP)</a><a class="btn" href="teach/career-day/Organizer_Guide.pdf" data-track="Career Day Organizer Guide|view">Organizer guide (PDF)</a></div>
-  <h3 class="know">Or take one piece</h3>
-  <dl class="know-list">{kit}</dl>
-  <p class="fine">This kit is new, and no school or library has tried it yet. <a href="feedback.html">Tell us how it goes</a>.</p>
+  <div class="btns"><a class="btn gold" href="career-day.html">See the plan and the kit</a><a class="btn" href="teach/career-day/Career_Day_in_a_Box.zip" download data-track="Career Day Kit|download">Download it all (ZIP)</a></div>
 </div></section>
 <section class="band alt" aria-labelledby="standards"><div class="wrap">
   <h2 id="standards">Standards it supports</h2>

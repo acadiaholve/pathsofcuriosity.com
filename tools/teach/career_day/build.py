@@ -283,3 +283,4 @@ with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as o:
     for f in sorted(OUT.iterdir()):
         if f != z: o.write(f, f"Career_Day_in_a_Box/{f.name}")
 print("made", *sorted(f.name for f in OUT.iterdir()), sep="\n  ")
+import pictures; pictures.make(REPO)  # small pictures for career-day.html
