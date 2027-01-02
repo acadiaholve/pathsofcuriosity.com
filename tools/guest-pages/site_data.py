@@ -2,7 +2,7 @@
 import json, pathlib, sys
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import guests_q1, guests_q2, guests_q3, guests_q4
+import guests_q1, guests_q2, guests_q3, guests_q4, guests_y2q1
 from paths import P as PATHS, TRY
 
 YEAR = 2026
@@ -49,13 +49,14 @@ DATA_EP_FIX = {(1, 7): "Episode 07", (2, 1): "Episode 08", (2, 3): "Episode 10",
 # "open": when we expect episodes with no confirmed guest yet; each shows a "Coming soon" card on the season page. When a guest
 # is confirmed, add the episode and delete its entry here. "recap": the last card, until the recap is an episode.
 # On release day paste the links into "links" and rebuild: the buttons turn into normal ones everywhere.
+# Guest pages for these episodes come from guests_y2q1.py (and the guest's trail in paths.py).
 NEXT_YEAR = 2027
 NEXT = {"q": 1, "key": "y2q1", "title": "Life, Decoded", "icon": 1, "starts": "January 5, 2027",
         "desc": "Our first series of 2027 opens with a computer scientist who teaches machines to read the genome.",
         "episodes": [
             {"q": 1, "ep": 1, "key": "y2q1", "guest": "Maxwell Libbrecht, PhD",
              "title": "Associate Professor of Computing Science, Simon Fraser University",
-             "focus": "Your genome is a very long string of letters, and most of it is still hard to read. Prof. Libbrecht builds machine learning tools that help work out what each part does and how genes get switched on and off.",
+             "focus": "Your genome is a very long string of letters, and most of it is still hard to read. Prof. Libbrecht uses machine learning to work out what each part does.",
              "tag": "Genomics & Machine Learning", "release": "2027-01-05", "links": [], "data_ep": "Episode 29"},
             {"q": 1, "ep": 2, "key": "y2q1", "guest": "César de la Fuente, PhD",
              "title": "Presidential Associate Professor, University of Pennsylvania",
@@ -96,10 +97,23 @@ def next_episodes():
     return _add_listen([dict(e) for e in NEXT["episodes"]])
 
 def guests():
-    eps = {(e["q"], e["ep"]): e for e in episodes()}
+    """The Year 1 guests."""
+    return _join(guests_q1.G + guests_q2.G + guests_q3.G + guests_q4.G, episodes())
+
+def next_guests():
+    """The 2027 guests who have a page."""
+    return _join(guests_y2q1.G, next_episodes())
+
+def released_next_guests():
+    """2027 guests whose episode is out (it has at least one listen link). Everything that suggests guests uses these, so nobody shows up early."""
+    return [g for g in next_guests() if g["episode"]["listen"]]
+
+def _join(people, episode_list):
+    eps = {(e["q"], e["ep"]): e for e in episode_list}
     out = []
-    for g in guests_q1.G + guests_q2.G + guests_q3.G + guests_q4.G:
+    for g in people:
         g = dict(g)
+        g.setdefault("year", YEAR)
         e = eps[(g["q"], g["ep"])]
         g["episode"] = e
         name_creds = e["guest"]

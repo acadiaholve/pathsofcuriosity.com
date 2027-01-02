@@ -8,7 +8,7 @@ import json, pathlib, sys, urllib.request
 import xml.etree.ElementTree as ET
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from site_data import guests
+from site_data import guests, next_guests
 
 FEED = "https://feeds.buzzsprout.com/2563986.rss"
 LENGTH = "{http://www.itunes.com/dtds/podcast-1.0.dtd}duration"
@@ -23,7 +23,7 @@ def seconds(text):
 if __name__ == "__main__":
     with urllib.request.urlopen(FEED, timeout=60) as r: items = ET.fromstring(r.read()).findall("./channel/item")
     found = {}
-    for g in guests():
+    for g in guests() + next_guests():
         hits = [i for i in items if straight(g["name"]) in straight(i.findtext("title"))]
         if len(hits) != 1:
             print(f"{g['name']}: {len(hits)} episodes in the feed, so no play button"); continue

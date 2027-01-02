@@ -36,6 +36,7 @@ TOPIC = {
     "brian-oshea": "simulating the universe",
     "noah-kurinsky": "the search for dark matter",
     "shohini-ghose": "quantum physics and computing",
+    "maxwell-libbrecht": "using AI to read the human genome",
 }
 # The start of each lesson page's title, before "lesson plan for high school": what a teacher would type
 LESSON_TOPIC = {

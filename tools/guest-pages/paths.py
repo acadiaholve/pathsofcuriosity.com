@@ -266,6 +266,17 @@ P = {
  site=("https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/shohini-ghose/index.html", "Her Laurier page")),
 }
 
+P["maxwell-libbrecht"] = dict(
+ stops=[
+  ("moment", "Spark", "Articles he read online", "In high school, they convinced him computer science was \u201c**an exciting place to be**.\u201d"),
+  ("studied", "Fork", "BS in computer science, Stanford", "Joined a **biology** research group."),
+  ("job", "", "Software engineer, DNAnexus", ""),
+  ("studied", "", "PhD, University of Washington", "His first talks were \u201cquite terrible,\u201d but speaking well \u201c**just comes with practice**.\u201d"),
+  ("today", "", "Associate professor, SFU", "Uses machine learning to map the human genome."),
+ ],
+ about="He is one of the data analysts in ENCODE, a large group of researchers working out what each part of the human genome does. His group also studies how the bacteria that cause tuberculosis become resistant to antibiotics.",
+ site=("https://www.sfu.ca/fas/computing/people/faculty/faculty-members/maxwl.html", "His Simon Fraser University page"))
+
 # Fuller lines for the guest pages (the guessing game keeps the short ones, so nothing gives the answer away). The printed card has less room,
 # so it keeps the short line above. (guest, headline exactly as above): line
 WEB = {

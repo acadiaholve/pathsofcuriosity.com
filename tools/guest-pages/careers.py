@@ -17,7 +17,7 @@ from guest_quotes import said
 from quote_times import link
 from job_games import GAMES
 from game_notes import note as game_note
-from site_data import SERIES, NEXT, NEXT_YEAR
+from site_data import SERIES, NEXT, NEXT_YEAR, released_next_guests
 HERE = pathlib.Path(__file__).resolve().parent
 e = html.escape
 
@@ -476,7 +476,7 @@ def quoted(c):
     return q
 
 def guests_of(c):
-    return list(dict.fromkeys(quoted(c) + list(c["more_guests"]) + [g for g, _ in [SOON.get(c["slug"], ("", ""))] if is_out(g)]))
+    return list(dict.fromkeys(quoted(c) + list(c["more_guests"]) + [s for s in RELEASED if c["slug"] in ALSO.get(s, {})] + [g for g, _ in [SOON.get(c["slug"], ("", ""))] if is_out(g)]))
 
 # The job each guest does now, listed first on the guest's page
 OWN = {L: "hospital-manager", AM: "health-informatics-specialist", WA: "emergency-physician", PA: "chief-information-officer", HO: "epidemiologist", GO: "computer-scientist",
@@ -497,7 +497,7 @@ def hourly(f): return "." in f["pay"]
 
 def guest_section(g):
     """The "Jobs like these" block on a guest page."""
-    li = "".join(f'<li><a href="{href(c, "../")}">{e(c["name"])}</a> <span>{SCHOOL[c["school"]]}</span></li>' for c in for_guest(g["slug"]))
+    li = "".join(f'<li><a href="{href(c, "../")}">{e(c["name"])}</a> <span>{SCHOOL[c["school"]]}</span></li>' for c in ([BY[s] for s in g["jobs"]] if g.get("jobs") else for_guest(g["slug"])))
     m = connect.for_guest(g["slug"])
     maj = f'<h3 class="mj-h">Majors that fit this episode</h3>{connect.chips(m, "../")}' if m else ""
     return f'''<section class="band alt" aria-labelledby="jobs"><div class="wrap">
@@ -564,6 +564,18 @@ SHOWN = {
         "project-manager": (GH, "[Dr. Shohini Ghose] says the quantum industry needs this skill."),
     },
 }
+# 2027 guests, by the jobs they do, have done or really talk about: guest -> job slug -> line. Each line is added under the job's
+# first one once the guest's episode is out. Their own new job, if it has one, goes in SOON instead. Add quotes to the job itself when the transcript is on the site.
+ALSO = {
+    "maxwell-libbrecht": {
+        "computer-scientist": "[Dr. Maxwell Libbrecht] does this job too. He uses AI to map our DNA.",
+        "college-professor": "[Dr. Maxwell Libbrecht] does it too, and spends most of his time on research.",
+        "software-developer": "[Dr. Maxwell Libbrecht] did this job before his PhD.",
+    },
+}
+RELEASED = [g["slug"] for g in released_next_guests()]
+_miss = [s for s in RELEASED if s not in ALSO] + [j for jobs in ALSO.values() for j in jobs if j not in BY]
+if _miss: sys.exit(f"careers.py: fix ALSO: {', '.join(_miss)}")
 # Jobs a guest only named in passing, taken out Jan 1, 2027 (Acadia). Their old addresses lead to careers.html.
 LEFT_OUT = ("respiratory-therapist", "medical-receptionist", "nurse-practitioner", "physician-assistant", "veterinarian", "biostatistician", "chef")
 # Jobs from guests we have recorded whose episodes aren't out yet: job slug -> (guest, line). Same rules as SHOWN. Until the
@@ -771,7 +783,7 @@ def library_body(gs):
             pay = f'Typical pay: {money(f["pay"])} {"an hour" if hourly(f) else "a year"}{star("pay for " + c["name"])}' if f else "No official pay figure yet"
             names = " ".join(gs[s]["name"] for s in guests_of(c)) or line.split("]")[0]
             came = link_line(guest, line) if slug in SERIES_OF or is_out(guest) else f'<p class="job-from">{soon_line(slug)}</p>'
-            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + FIELDS[c["field"]][0] + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3>{came}<p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}{star("schooling for " + c["name"]) if c["school"] == "none" else ""}</p></li>'''
+            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + FIELDS[c["field"]][0] + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3>{came}{"".join(link_line(s, ALSO[s][slug]) for s in RELEASED if slug in ALSO[s])}<p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}{star("schooling for " + c["name"]) if c["school"] == "none" else ""}</p></li>'''
         groups += f'''<section class="job-group" aria-labelledby="s-{q}"><h2 id="s-{q}">{e(title)}</h2><p class="job-series">{about}</p><ul class="jobs">{cards}</ul></section>'''
     btn = '<button class="btn" type="button" data-school="all" aria-pressed="true">All jobs</button>' + "".join(
         f'<button class="btn" type="button" data-school="{k}" aria-pressed="false">{v}</button>' for k, v in SCHOOL.items())
