@@ -11,7 +11,7 @@ Every job here is one a Year 1 guest has done, or one that came up in an intervi
 Duties and training come from My Next Move and O*NET OnLine (U.S. Department of Labor), checked Dec 25, 2026.
 Pay, schooling and outlook are in career_facts.json: run fetch_career_facts.py once a year, then the build.
 """
-import html, json, pathlib, re, sys
+import hashlib, html, json, pathlib, re, sys
 import connect, started
 from guest_quotes import said
 from quote_times import link
@@ -597,6 +597,32 @@ def started_block(slug, up):
     li = "".join(f'<li><h4><a href="{up}guests/{g}.html">{e(s["name"])}</a>{star(g)}</h4><p>{e(s["path"])} Now: {e(s["now"])}.</p></li>' for g, s in started.for_job(slug))
     return f'<div class="c-screen"><h3 class="mj-h">Where our guests started</h3><ul class="c-paths c-start">{li}</ul></div>' if li else ""
 
+def read_ai():
+    """job_ai.txt: three guesses per job about what AI is changing. Stops the build if a job is missing or a line is incomplete."""
+    out, slug = {}, None
+    for n, line in enumerate((HERE / "job_ai.txt").read_text(encoding="utf-8").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"): continue
+        if line.startswith("@"): slug = line[1:]; out[slug] = []; continue
+        p = [x.strip() for x in line.split("|")]
+        if len(p) not in (8, 9) or not all(p) or not p[7].startswith("https://") or len({*p[2:5]}) != 3 or (len(p) == 9 and p[8] != "early"): sys.exit(f"job_ai.txt: check line {n}")
+        out[slug].append(p)
+    bad = sorted(set(out) ^ set(BY)) + [s for s, x in out.items() if len(x) != 3]
+    if bad: sys.exit(f"job_ai.txt: every job needs three guesses, check {bad}")
+    return out
+AI = read_ai()
+
+def ai_block(slug):
+    """Three guesses. Without the script (and on paper) they read as three short facts with their sources."""
+    li = ""
+    for i, (topic, q, *opts, text, src, url) in enumerate(x[:8] for x in AI[slug]):
+        early = "<br/>Other scientists hadn\u2019t reviewed this study yet when we read it." if len(AI[slug][i]) == 9 else ""
+        mixed = sorted(opts, key=lambda o: hashlib.md5((q + o).encode()).hexdigest())
+        b = "".join(f'<button type="button" class="jg-b"{" data-ok" if o == opts[0] else ""}>{e(o)}</button>' for o in mixed)
+        li += f'''<li><h3 id="ai-{i}">{e(topic)}</h3><p class="ai-q">{e(q)}</p><div class="ai-o" role="group" aria-labelledby="ai-{i}" hidden>{b}</div>
+<div class="ai-a" aria-live="polite"><div><p><strong>{e(opts[0])}.</strong> {e(text)}</p><p class="ai-src">Source: <a href="{e(url)}">{e(src)}</a>{early}</p></div></div></li>'''
+    return f'''<p class="ai-how" hidden>Guess first, then see what really happened.</p><ul class="jg ai-g">{li}</ul><div class="btns ai-all" hidden><button class="btn" type="button">Show all answers</button></div>'''
+
 def career_body(c, gs, qr):
     up = "../"; f = facts(c)
     q = SERIES_OF[c["slug"]]; field = SERIES[q]["title"]
@@ -607,11 +633,11 @@ def career_body(c, gs, qr):
   <h2 id="heard">What we heard on the show</h2>{quotes}
   <p class="fine">Quotes are lightly edited for length and clarity.</p>
 </div></section>''' if quotes else ""
-    ai = ""
+    more = ""
     if c["ai"]:
-        inner = quote_html(c["ai"], gs, up) if isinstance(c["ai"], tuple) else f'<p>{e(c["ai"])}</p>'
-        ai = f'''<section aria-labelledby="ai"><div class="wrap">
-  <h2 id="ai">What AI is changing</h2>{inner}
+        more = '<h3 class="mj-h">From the show</h3>' + (quote_html(c["ai"], gs, up) if isinstance(c["ai"], tuple) else f'<p>{e(c["ai"])}</p>')
+    ai = f'''<section aria-labelledby="ai"><div class="wrap">
+  <h2 id="ai">What AI is changing</h2>{ai_block(c["slug"])}{more}
 </div></section>'''
     app = '<li><a href="https://www.apprenticeship.gov/apprenticeship-job-finder">Find paid apprenticeships</a> <span>Apprenticeship.gov, U.S. Department of Labor</span></li>' if c["field"] == "trades" and c["slug"] in ("electrician", "plumber", "machinist", "farm-equipment-mechanic", "chef") else ""
     src = f'''<li><a href="{MNM}{c["onet"]}">{e(f["title"])} on My Next Move</a> <span>pay in your state, skills and more</span></li>
