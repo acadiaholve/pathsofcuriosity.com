@@ -75,7 +75,7 @@ def quiz_majors(job_slugs):
 NEXT = {
     "study": [("majors.html", "See what AI is doing to 100 majors"), ("career-quiz.html", "Take the career quiz")],
     "not-sure": [("career-quiz.html", "Take the career quiz"), ("majors.html", "Browse 100 majors"), ("careers.html", "Look up a job")],
-    "jobs": [("careers.html", "See what AI is changing in 44 jobs"), ("majors.html", "Browse 100 majors")],
+    "jobs": [("careers.html", "Look up 44 jobs"), ("majors.html", "Browse 100 majors")],
     "new-jobs": [("careers/ai-auditor.html", "Try being an AI auditor"), ("careers.html", "Look up more jobs")],
     "coding": [("careers/software-developer.html", "Try being a software developer"), ("majors/computer-science.html", "Computer science as a major")],
     "health-care": [("careers.html", "Look up health jobs"), ("majors.html#group-health", "Health majors")],
