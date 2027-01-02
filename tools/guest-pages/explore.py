@@ -18,7 +18,9 @@ GROUPS = [
         ("Every guest\u2019s map", "24 real paths, side by side", "guest-maps.html"),
         ("Guest Bookshelf", "Books they wrote and recommend", "bookshelf.html"),
         ("Big questions", "Can AI be fair? See what they said", "topic-finder.html#questions"),
-        ("Short clips", "A few minutes from each interview", "clip-guide.html")]),
+        ("Short clips", "A few minutes from each interview", "clip-guide.html"),
+        ("AI words", "What they mean, in plain English", "ai-words.html"),
+        ("AI for schoolwork", "Use it and still learn", "ai-for-school.html")]),
     ("Try something", [
         ("Games", "Do a small part of a real job", "games.html"),
         ("Three-major challenge", "Pick three, then print a card", "majors/challenge.html"),

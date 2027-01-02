@@ -55,6 +55,7 @@ def body(series, q_icon, pick):
   <p class="alt-plan"><strong>Finished listening?</strong> Use the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to note what surprised you and your next step. It\u2019s yours. Nothing you write is sent to us.</p>
   <p class="alt-plan"><strong>Like someone\u2019s job?</strong> <a href="email-someone.html">Write them a short email</a>. We\u2019ll help you with the words.</p>
   <p class="alt-plan"><strong>Not sure about four years of college?</strong> See <a href="other-ways.html">more ways in</a>, and <a href="paying.html">how to pay for college or training</a>.</p>
+  <p class="alt-plan"><strong>Want to understand AI better?</strong> Start with <a href="ai-words.html">AI words in plain English</a>, then <a href="ai-for-school.html">use it for schoolwork and still learn</a>.</p>
   <p class="alt-plan"><strong>Want to share it?</strong> <a href="teach-this.html#lead">Lead a session</a> for a club or study group. It takes 40 minutes.</p>
 </div></section>
 <section class="band alt" aria-labelledby="quiz"><div class="wrap">
