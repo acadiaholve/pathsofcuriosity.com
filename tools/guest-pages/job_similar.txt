@@ -177,3 +177,15 @@ project-manager | Getting everyone’s part done on time
 journalist | True stories, with deadlines
 lawyer | Making an argument in writing
 cartoonist | Stories told in pictures
+@computational-biologist
+computer-scientist | Teaching machines to find patterns
+epidemiologist | Health questions answered with data
+software-developer | Writing code all day, with less school
+@animal-behavior-scientist
+ethnographer | Watching closely, but with people
+farmer | Days spent with animals, no degree needed
+research-assistant | A first step into research
+@synthetic-biologist
+chemical-engineer | Turning chemistry into something useful
+biomedical-engineer | Building new tools for medicine
+research-assistant | Hands-on experiments, a shorter way in

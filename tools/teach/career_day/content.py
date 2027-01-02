@@ -49,7 +49,7 @@ PLAN = [(5, "Start", "Students write their first answer (page 1 of the passport)
 ROUND = ["Play the clip on the sign (2 to 4 minutes).", "Talk about the question together.", "Fill in one stop in your passport."]
 OPENING = "Name a job you\u2019d like to know more about. Why that one?"
 NEXT = [("One job to look up", "Find it in the career library."), ("One person to ask", "Who does this job, or knows someone who does?"), ("One thing to try", "A class, a club, a book or a visit.")]
-FACTS = "Training and pay for 44 jobs: pathsofcuriosity.com/careers"
+FACTS = "Training and pay for 47 jobs: pathsofcuriosity.com/careers"
 LICENSE = "Free to share and adapt for non-commercial use (CC BY-NC-SA 4.0)"
 COPY = "\u00a9 2026 Paths of Curiosity in an AI World \u00b7 Created by Acadia & Alora Holve"
 

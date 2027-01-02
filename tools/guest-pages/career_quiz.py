@@ -98,6 +98,7 @@ JOBS = {
     "management-consultant": "money:3 plan:3", "project-manager": "tech:3 plan:3", "software-developer": "tech:3 numbers:3", "information-security-analyst": "tech:3 law:2 dig numbers",
     "computer-scientist": "tech:3 numbers:2 dig:2", "electrical-engineer": "tech:3 space hands fix:3", "chemical-engineer": "tech:2 space:2 fix:2 dig", "physicist": "space:3 dig:3 numbers", "astronomer": "space:3 numbers:2 dig",
     "electrician": "hands:3 tech fix:3", "plumber": "hands:3 fix:3", "machinist": "hands:3 space:2 numbers fix:2", "farm-equipment-mechanic": "hands:3 tech:2 fix:3", "farmer": "hands:3 care plan fix",
+    "computational-biologist": "health:2 tech:2 numbers:3 dig", "animal-behavior-scientist": "hands:2 health dig:3 care", "synthetic-biologist": "health:2 tech:2 space fix:2 dig:2",
     "cartoonist": "arts:3 make:3", "musician": "arts:3 make:2 learn", "podcast-producer": "arts:3 tech plan make:2", "writer": "arts:3 dig:2 make:2",
 }
 

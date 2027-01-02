@@ -73,7 +73,7 @@ ask() {
 },
 keep() {
   const items = mix(d.items); let on = new Set;
-  html(`<div class="jg-list">${items.map(t => btn(`${t[0]}${d.money ? ` <b>$${t[1]} million</b>` : ''}`, 'k', 'aria-pressed="false"')).join('')}</div>${row(btn(d.money ? 'See the year' : 'Try it on a shift', 'f go'))}`);
+  html(`<div class="jg-list">${items.map(t => btn(`${t[0]}${d.money ? ` <b>$${t[1]} million</b>` : ''}`, 'k', 'aria-pressed="false"')).join('')}</div>${row(btn(d.go || (d.money ? 'See the year' : 'Try it on a shift'), 'f go'))}`);
   const sum = () => [...on].reduce((a, i) => a + items[i][1], 0), tell = () => say(d.money ? `$${sum()} of $${d.cap} million spent.` : `${sum()} of ${d.cap} picked.`);
   all('.k').forEach((b, i) => b.onclick = () => {
     if (on.has(i)) on.delete(i); else { if (sum() + items[i][1] > d.cap) { say(d.money ? 'Not enough money left. Take something out first.' : 'That\u2019s too many. Drop one first.'); return; } on.add(i); }
