@@ -7,6 +7,7 @@ fit|Talking|Media|Reading the room
 try|Spot the troll|Take the quiz. Then watch your own feed for a day. What made you angry? What does the app want you to do?|Take the quiz|0
 pick|A post makes you furious. What’s the smartest first move?|Share it=That’s what it was made for.|Write a comment=The app loves that too.|*Check who posted it=Yes. Anger is how a lot of false stories travel.
 play|feed|This is your feed. Like something.
+say|ramesh-srinivasan|We could both be on TikTok, we could both be on X, slash Twitter, we could both be on Bluesky, and we could be presented with completely non-overlapping worlds.|UCLA professor
 near|public-relations-and-advertising|journalism|film-and-video-production|sociology
 @studio-art
 b|Make more art, faster|On one big art site, artists who used AI made more work. On average, each piece was less original.
@@ -17,6 +18,7 @@ fit|Making things|Looking closely|Getting messy
 try|Seven days, one thing|Draw the same object every day for a week. New angle or material each time. Which one feels like you?
 mix|Mix paint. Tap two colors and see what you get.
 play|gray|Make the two small squares the same gray. Trust your eyes.|Slide until they look the same.
+say|clarence-okoh|Art has this really powerful ability to bridge the reality of injustice and the advocacy to respond to it.|civil rights lawyer
 near|graphic-design|animation|interior-design|history
 @public-relations-and-advertising
 b|Write the first draft|Guides to AI in PR are mostly about speed. They say little about ethics.
@@ -27,6 +29,7 @@ fit|Writing|Persuading people|Staying cool in a crisis
 try|One cause, three messages|Write to students, parents and the principal. Under 60 words each, all true. What did you change?
 pick|Your company messed up. What do you say first?|Nothing, wait it out=People notice.|“Mistakes were made.”=By whom?|*“We got this wrong. Here’s what we’re doing.”=Yes. Say it, own it, fix it.
 play|trim|A bakery sold bread with nuts in it and didn’t say so. Cut the three lines that dodge the blame.|Now it says what happened, who did it, and what comes next.|On Tuesday, we sold bread with nuts in it and no warning label.~Keep it. It says plainly what happened.|*We’re sorry if anyone was upset.~“If” makes it their problem. They were in danger, not upset.|That was our mistake.~Keep it. Short, and it takes the blame.|*Mistakes were made.~By whom? It hides who did it.|*We have been a family bakery since 1982.~Nice, but not now. It sounds like asking for a pass.|If you bought the seeded loaf, don’t eat it. Bring it back for your money.~Keep it. This is the part people need most.|We now check every label twice.~Keep it. It says what will change.
+say|kentaro-toyama|your attention is your time, and your time is your life.|who studies technology and communities, on what social media sells
 near|marketing|communication-and-media-studies|journalism|graphic-design
 @theatre
 b|Write a script|Fifteen theatre and film pros tried an AI helper. They saw uses for it, and worried about copying.
@@ -36,6 +39,7 @@ arg|Should AI “actors” get parts?|Only if…|Screen actors agreed in June 20
 fit|Being on stage|Or running it from backstage|Pretending
 try|Enemies, then friends|Read one Shakespeare scene twice with a friend. First as enemies, then as old friends. Don’t change a word.|Pick a scene|0
 stress|Tap the word you want to lean on.
+say|clarence-okoh|they sat down and watched that puppet show, and you could see the light bulbs going off, one after another.|civil rights lawyer, on a show about surveillance in schools
 near|film-and-video-production|music|english-literature-and-writing|fashion-design
 @film-and-video-production
 a|Make a clip from one sentence|AI can. In a large test, it still had trouble with the laws of physics.
@@ -65,6 +69,7 @@ arg|What’s ahead for designers?|Plenty of openings|The government expects thou
 fit|Color|Lettering|Making it clear
 try|Fix a bad sign|Redesign one at your school. Can a stranger get it in three seconds?|Play a type game|0
 contrast|Make the sign readable. Drag the letters from light to dark.
+say|daniel-whiteson|I also like the flow of having both text and images, because the text can tell one story and the images can tell another|physicist who writes books with cartoonists
 near|studio-art|marketing|animation|human-computer-interaction
 @interior-design
 b|Show a client an idea|In one company’s survey, 69% of designers had used AI to picture ideas. (It sells design software.)

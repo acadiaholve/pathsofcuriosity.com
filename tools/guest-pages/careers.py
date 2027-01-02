@@ -14,6 +14,7 @@ Pay, schooling and outlook are in career_facts.json: run fetch_career_facts.py o
 import html, json, pathlib, re, sys
 import connect, started
 from guest_quotes import said
+from quote_times import link
 from job_games import GAMES
 from game_notes import note as game_note
 from site_data import SERIES
@@ -562,13 +563,13 @@ def schooling(c):
 
 def quote_html(q, gs, up):
     slug, words, *lead = q
-    g = gs[slug]; at = when(slug, words)
+    g = gs[slug]; when(slug, words); url, at = link(slug, words)
     # an excerpt that starts or stops mid-sentence says so
     w = curly(words)
     w = ("" if w[0].isupper() else "\u2026") + w + ("" if re.search(r"[.?!][\u201d]?$", w) else "\u2026")
     star = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if slug in FAMILY else ""
     return f'''{f"<p class='c-lead'>{e(lead[0])}</p>" if lead else ""}<figure class="c-quote"><blockquote><p>\u201c{e(w)}\u201d</p></blockquote>
-<figcaption><a href="{up}guests/{slug}.html">{e(g["name"])}</a>{star}, {e(g["role_short"])} <span>answer starts at {at}, <a href="{up}transcripts/{slug}.html">transcript</a></span></figcaption></figure>'''
+<figcaption><a href="{up}guests/{slug}.html">{e(g["name"])}</a>{star}, {e(g["role_short"])} <span><a href="{url}">Watch this moment<span class="sr-only"> with {e(g["name"])} on YouTube, at</span> ({at})</a> \u00b7 <a href="{up}transcripts/{slug}.html">Transcript</a></span></figcaption></figure>'''
 
 def pay_block(c):
     f = facts(c)

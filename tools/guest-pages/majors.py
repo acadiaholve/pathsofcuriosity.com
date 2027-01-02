@@ -9,6 +9,7 @@ from game_notes import note as game_note
 import functools, hashlib, html, json, pathlib, re, sys
 import majors_text, plans, started
 from guest_quotes import said
+from quote_times import link
 
 HERE = pathlib.Path(__file__).resolve().parent / "majors"
 SITE = "https://pathsofcuriosity.com"
@@ -182,6 +183,11 @@ def _lab(play):
     js = play and re.search(rf"^{play[0]}:\{{h:", (ROOT / "js/majors-lab.js").read_text(encoding="utf-8"), re.M)
     return f'<link rel="stylesheet" href="../css/majors-lab.css?v={v("css/majors-lab.css")}">' + (f'<script src="../js/majors-lab.js?v={v("js/majors-lab.js")}"></script>' if js else "")
 
+def _cap(s): return s[:1].upper() + s[1:]
+def _watch(slug, quote, name):
+    url, at = link(slug, quote)
+    return f'<p><a href="{url}">Watch this moment<span class="sr-only"> with {_t(name)} on YouTube, at</span> ({at})</a></p>'
+
 def _studied(slug, full):
     """Guests whose own major this was (started.py)"""
     rows = started.for_major(slug)
@@ -195,7 +201,7 @@ def major_body(m):
     pays = "".join(f'<li><h3>{f"""<a href="../careers/{p[3]}.html">{_t(p[0])}</a>""" if len(p) > 3 else _t(p[0])}</h3><span class="m">{f"${p[1]:,}" if p[1] else "No yearly figure"}</span>{"".join(f"<p>{_t(x)}</p>" for x in p[2] if x)}</li>' for p in d["pay"])
     ep = "".join(f'<li><div class="sn"><span aria-hidden="true">\u25f7</span><span><b>{_t(h[2])}</b> {_t(h[1])}. Coming {h[4]}</span></div></li>' if h[4] else
                  f'<li><a href="../guests/{h[0]}.html"><span aria-hidden="true">\u25b6</span><span><b>{_t(h[2])}</b> {_t(h[1])}, {h[3]} minutes</span></a></li>' for h in d["hear"])
-    say = f'<div><blockquote>\u201c{_t(d["say"][0])}\u201d</blockquote><p>{_t(d["say"][2])}, {_t(d["say"][3])}</p></div>' if "say" in d else ""
+    say = f'<div><blockquote>\u201c{"\u2026" if d["say"][0][0].islower() else ""}{_t(d["say"][0])}\u201d</blockquote><p>{_t(_cap(d["say"][2]))}, {_t(d["say"][3])}</p>{_watch(d["say"][1], d["say"][0], d["say"][2])}</div>' if "say" in d else ""
     heard = f'<section class="cd wide say" aria-labelledby="he"><div><h2 id="he">Hear it on our show</h2><ul class="ep">{ep}</ul></div>{say}</section>' if ep else ""
     P = plans_for(m["slug"]); planned = f'<h3 class="plh">This major can fit these plans</h3><ul class="ms pl">{"".join(f"""<li><a href="{x["id"]}.html">{e(x["name"])}</a></li>""" for x in P)}</ul>' if P else ""
     a = d["arg"]; link = f' <a href="{e(d["link"][1])}">{_t(d["link"][0])}</a>' if "link" in d else ""
@@ -272,7 +278,11 @@ def plan_body(p):
     pay = "".join(f'<li><h3>{f"""<a href="../careers/{j[3]}.html">{_t(j[0])}</a>""" if j[3] else _t(j[0])}</h3><span class="m">${j[1]:,}</span><p>{_t(j[2])}</p>{f"<p>{_t(j[4])}</p>" if j[3] else ""}</li>' for j in p["job"])
     pay = f'<section class="cd wide" aria-labelledby="py"><h2 id="py">Where it can lead <small>Typical US pay for a year. New graduates often start lower.</small></h2><ul class="pay">{pay}</ul></section>' if pay else ""
     hear = "".join(f'<li><a href="../guests/{g}.html"><span aria-hidden="true">\u25b6</span><span><b>{_t(n)}</b> {_t(x)}</span></a></li>' for g, n, x in _plan_guests(p))
-    hear = f'<section class="cd wide say" aria-labelledby="he"><div><h2 id="he">Hear how they got there</h2><ul class="ep">{hear}</ul></div></section>' if hear else ""
+    say = ""
+    if p["id"] in SAY:
+        g, q, what = SAY[p["id"]]
+        say = f'<div><blockquote>\u201c{_t(("" if q[0].isupper() else "\u2026") + q)}\u201d</blockquote><p>{_t(_cap(majors_text.who(g)))}, {_t(what)}</p>{_watch(g, q, majors_text.who(g))}</div>'
+    hear = f'<section class="cd wide say" aria-labelledby="he"><div><h2 id="he">Hear how they got there</h2><ul class="ep">{hear}</ul></div>{say}</section>' if hear else f'<section class="cd wide say" aria-labelledby="he"><div><h2 id="he">Heard on our show</h2></div>{say}</section>' if say else ""
     tip = f'<p class="end">{_t(p["tip"])}</p>' if p.get("tip") else ""
     data = _json(dict(q=[], toy="pick", td=[p["guess"][0], [list(o) for o in p["guess"][1]]]))
     return f"""<main id="main"><div class="mj goal" style="--c:var(--{by[p['icon']]['f']})">
@@ -286,6 +296,18 @@ def plan_body(p):
 <div class="w links"><a href="../majors.html">All 100 majors</a><a href="compare.html#{p['fit'][0][0]}+{p['fit'][1][0]}">Compare the first two majors</a><a href="challenge.html">Three-major challenge</a><a href="../{PLANS_PDF}">Print these plans (PDF)</a><a href="../index.html?page=majors/{p['id']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(p['src'], "Names, classes and rules differ by college." + (" Pay is the midpoint for May 2025, and job growth is a government estimate for 2025 to 2035. Both are from the US Bureau of Labor Statistics." if p["job"] else ""))}</div>
 <script type="application/json" id="major-data">{data}</script>{_lab(None)}</main>"""
+
+# One guest quote for a plan's page: (guest page name, words from the transcript, who they are)
+SAY = {
+    "pre-med": ("gabriel-wardi", "asking to volunteer is probably the easiest way in.", "emergency doctor, on trying out a hospital"),
+    "pre-law": ("veena-dubal", "you shouldn\u2019t write off law school because of the expense you anticipate. There are ways to fund your way through law school.", "law professor"),
+    "pre-vet": ("christopher-longhurst", "I guarantee you that we\u2019ll still have veterinarians and doctors and others delivering healthcare in ten years.", "hospital leader"),
+    "engineering": ("noah-kurinsky", "I have a system and a model for how it works. How do I turn that into something novel, a new type of device to do a new type of measurement?", "physicist who took engineering classes"),
+    "teaching": ("artemis-spyrou", "I knew that I liked math and physics and was good at them, and I also liked to explain things.", "who planned to teach high school and now teaches at a university"),
+    "business": ("jennifer-leonard", "now I\u2019m a small business owner.", "a lawyer who started her own company"),
+    "therapist": ("maura-grossman", "To be a really good clinical psychologist, you have to be a really good listener.", "who was a clinical psychologist for close to a decade"),
+    "undecided": ("syon-bhanot", "You just have to make a reasonable choice and move on from there", "economist, on not needing the perfect choice"),
+}
 
 def _plan_guests(p):
     """(page, name, what they studied) for the guests on a plan's page. The words are in started.py."""
@@ -366,6 +388,8 @@ def _doc(name, title, cls="doc"):
     return f'<section class="{cls}"><h2>{e(title)}</h2>{blocks(top, links=False) if top else ""}' + "".join(f"<h3>{_t(k)}</h3>{blocks(v, links=False)}" for k, v in s.items()) + "</section>"
 
 # These need slightly smaller type to stay on one page. render_majors.js says so if another one gets too long.
+# Printed pages with no room for the episode list (it is on the website)
+NO_HEAR = {"nutrition-and-dietetics", "medical-imaging-and-radiation-therapy", "atmospheric-science-and-meteorology", "elementary-education", "secondary-education"}
 LONG = {"computer-science", "information-science", "software-engineering", "history", "communication-and-media-studies", "biology", "psychology", "health-care-administration", "criminal-justice-and-criminology", "international-relations", "business-administration", "health-information-and-informatics", "information-technology-and-information-systems", "ethnic-and-gender-studies", "astronomy-and-astrophysics", "anthropology", "biochemistry-and-molecular-biology", "animal-and-veterinary-science", "forestry-wildlife-and-natural-resources", "biomedical-engineering", "philosophy", "health-sciences", "sociology", "social-work", "human-resources", "public-policy-and-administration", "english-literature-and-writing", "urban-planning", "linguistics"}
 
 def _major_print(m):
@@ -379,7 +403,7 @@ def _major_print(m):
     elif d["toy"] == "pick":
         game = f'<h3>{_t(d["td"][0])}</h3><ul class="opts">' + "".join(f'<li>{box}{_t(o[0])}</li>' for o in d["td"][1]) + "</ul>"; right = [o for o in d["td"][1] if o[1]]
         ans += " <b>Quick question:</b> " + " ".join(f'{_t(o[0])}{"" if o[0][-1] in ".?!" else "."} {_t(o[2])}' for o in right or d["td"][1])
-    a = d["arg"]; hear = "".join(f'<li><b>{_t(h[2])}</b> {_t(h[1])}{f", out {h[4]}, 2027" if h[4] else f", {h[3]} minutes"}</li>' for h in d["hear"])
+    a = d["arg"]; hear = "".join(f'<li><b>{_t(h[2])}</b> {_t(h[1])}{f", out {h[4]}, 2027" if h[4] else f", {h[3]} minutes"}</li>' for h in d["hear"]) if m["slug"] not in NO_HEAR else ""
     return f"""<section class="major{" tight" if m["slug"] in LONG else ""}">{f'<p class="part">{F[t["f"]]}</p>' if len(t['full']) < 34 else ''}<h2>{e(t['full'])}</h2>{"" if m["slug"] in LONG else f'<p>{_t(what()[m["slug"]])}</p>'}<p class="take">{_t(what()[m["slug"]]) + " " if m["slug"] in LONG else ""}{_t(t['a'])} <b>{_t(t['b'])}</b></p>
 <h3>Who does it today? Take a guess.</h3><table class="t"><caption class="sr-only">Who does each task: AI, a person or both</caption><tbody>{rows}</tbody></table>
 {game}<h3>{_t(a[0])}</h3><div class="two">{"".join(f'<div><b>{_t(x[0])}</b>{_t(x[1])}</div>' for x in a[1:3])}</div><p class="end">{_t(a[3])}</p>
