@@ -15,6 +15,7 @@ import html, json, pathlib, re, sys
 import connect
 from guest_quotes import said
 from job_games import GAMES
+from game_notes import note as game_note
 from site_data import SERIES
 HERE = pathlib.Path(__file__).resolve().parent
 e = html.escape
@@ -584,9 +585,9 @@ def pay_block(c):
 def game(c):
     """The small game under "What you might do". Hidden until js/job-games.js has drawn it."""
     kind, q, data = GAMES[c["slug"]]
-    blob = json.dumps({"kind": kind, "data": data}, ensure_ascii=False).replace("</", "<\\/")
+    n = game_note("job", c["slug"]); blob = json.dumps({"kind": kind, "data": data}, ensure_ascii=False).replace("</", "<\\/")
     return f'''<div class="jg" id="job-game" data-field="{c["field"]}" role="group" aria-labelledby="jg-h" hidden>
-    <h2 id="jg-h">Try the job</h2><p class="jg-q">{e(q)}</p><div class="jg-area"></div><p class="jg-out" role="status"></p>
+    <h2 id="jg-h">Try the job</h2><p class="jg-q">{e(q)}</p><p class="jg-how">{e(n["how"])}</p><div class="jg-area"></div><p class="jg-out" role="status"></p><p class="jg-why"><b>On the job</b> <span>{e(n["why"])}</span></p>
     <script type="application/json" id="job-game-data">{blob}</script></div>'''
 
 def career_body(c, gs, qr):

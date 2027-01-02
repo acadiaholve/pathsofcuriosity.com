@@ -5,6 +5,7 @@ majors/what.txt (one line on what you study), majors/table.txt (groups and "What
 The facts and sources behind it are in majors/*.md (one file for each part, one ## heading for each major).
 build_site.py makes the pages; tools/handouts/render_majors.js makes the low-ink PDFs from print_html().
 """
+from game_notes import note as game_note
 import functools, hashlib, html, json, pathlib, re, sys
 import majors_text, plans
 from guest_quotes import said
@@ -192,7 +193,7 @@ def major_body(m):
     heard = f'<section class="cd wide say" aria-labelledby="he"><div><h2 id="he">Hear it on our show</h2><ul class="ep">{ep}</ul></div>{say}</section>' if ep else ""
     P = plans_for(m["slug"]); planned = f'<h3 class="plh">This major can fit these plans</h3><ul class="ms pl">{"".join(f"""<li><a href="{x["id"]}.html">{e(x["name"])}</a></li>""" for x in P)}</ul>' if P else ""
     a = d["arg"]; link = f' <a href="{e(d["link"][1])}">{_t(d["link"][0])}</a>' if "link" in d else ""
-    data = _json(dict(q=[[q[1], q[2]] for q in d["q"]], toy=_play(d)[0] if _play(d) else d["toy"], td=_play(d)[1:] if _play(d) else d["td"]))
+    data = _json(dict(q=[[q[1], q[2]] for q in d["q"]], toy=_play(d)[0] if _play(d) else d["toy"], td=_play(d)[1:] if _play(d) else d["td"], **game_note("major", m["slug"])))
     return f"""<main id="main"><div class="mj" style="--c:var(--{t['f']})">
 <div class="mh"><div class="w"><div class="t"><a href="../majors.html#group-{t['f']}">{F[t['f']]}</a><h1>{e(t['full'])}</h1><p class="wh">{_t(what()[m['slug']])}</p><p>{_t(t['a'])} <b>{_t(t['b'])}</b></p></div>{d['svg']}</div></div>
 <div class="w cards"><section class="cd game" aria-labelledby="g"><h2 id="g">Who does it today? <small>Take a guess.</small></h2>{qs}</section>
@@ -203,7 +204,7 @@ def major_body(m):
 {heard}<section class="wide near" aria-labelledby="nr"><h2 id="nr">Try one of these next</h2><ul class="ms">{"".join(_tile(by[g], "") for g in d['near'])}</ul>{planned}</section></div>
 <div class="w links"><a href="../majors.html">All 100 majors</a><a href="compare.html#{m['slug']}">Compare it with another major</a><a href="challenge.html">Three-major challenge</a><a href="../majors.html#print">Printable copies</a><a href="../index.html?page=majors/{m['slug']}.html#mistake">Spot a mistake? Tell us</a></div>
 {_src(d['src'], PAY_NOTE)}</div>
-<script type="application/json" id="major-data">{data}</script>{_lab(_play(d))}</main>"""
+<script type="application/json" id="major-data">{data}</script>{_lab(_play(d) or [d["toy"]])}</main>"""
 
 def _fold(id_, title, inner): return f'<div class="src"><div class="w"><details id="{id_}"><summary>{title}</summary>{inner}</details></div></div>'
 

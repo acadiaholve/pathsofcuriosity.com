@@ -43,17 +43,17 @@ sort() {
   all('.jg-b').forEach((b, k) => b.onclick = () => {
     if (i >= items.length) return; const [, a, why] = items[i], ok = a === k; right += ok;
     let t = open ? why : `${ok ? 'Yes.' : `No: ${d.bins[a] === 'Congress' ? d.bins[a] : d.bins[a].toLowerCase()}.`} ${why}`;
-    if (++i < items.length) show(); else { $('.jg-card').textContent = open ? 'That\u2019s all five.' : `${right} of ${items.length}`; all('.jg-b').forEach(off); t += ' ' + d.end; again(G.sort); }
+    if (++i < items.length) show(); else { $('.jg-card').textContent = open ? 'That\u2019s all of them.' : `${right} of ${items.length}`; all('.jg-b').forEach(off); t += ' ' + d.end; again(G.sort); }
     say(t);
   });
-  show();
+  show(); say(`${items.length} to go through.`);
 },
 order() {
   let list; do list = mix(d.items); while (list[0] === d.items[0]);
   let n = 0; html(`<div class="jg-list">${list.map(t => btn(t)).join('')}</div>`);
   all('.jg-b').forEach((b, i) => b.onclick = () => {
     if (isOff(b)) return;
-    if (list[i] !== d.items[n]) { say('Someone needs you sooner.'); return; }
+    if (list[i] !== d.items[n]) { say('Someone else can\u2019t wait that long. Who\u2019s in the most danger?'); return; }
     n++; off(b); b.classList.add('ok'); b.innerHTML = `<b>${n}</b> ${list[i]}`; say(n === list.length ? d.end : 'Right. Who\u2019s next?');
     if (n === list.length) again(G.order);
   });
@@ -112,15 +112,19 @@ pulse() {
   };
 },
 // ----- health -----
-watch() {
-  const sick = [[78, 98, 16], [80, 97, 16], [84, 96, 18], [92, 94, 21], [104, 92, 24], [118, 88, 29]], clip = [[76, 98, 15], [77, 98, 15], [77, 84, 15], [76, 98, 16], [77, 97, 15], [76, 98, 15]];
-  const real = Math.random() < .5, S = real ? sick : clip; let i = 0;
-  html(`<table class="jg-t"><thead><tr><th scope="col">Check</th><th scope="col">Heart rate</th><th scope="col">Oxygen</th><th scope="col">Breaths</th></tr></thead><tbody></tbody></table>${row(btn('Next check', 'nx') + btn('Get help now', 'f'))}`);
-  const add = () => $('tbody').insertAdjacentHTML('beforeend', `<tr><th scope="row">${i + 1}</th><td>${S[i][0]}</td><td>${S[i][1]}%</td><td>${S[i][2]}</td></tr>`), done = t => { say(t); all('.jg-b').forEach(off); again(G.watch); };
-  $('.nx').onclick = () => { if (isOff($('.nx'))) return; i++; add(); const [h, o, b] = S[i]; say(`Heart ${h}, oxygen ${o}%, breaths ${b}.`); if (i === 5) done(real ? 'Now it\u2019s an emergency. All three numbers had been drifting the wrong way for a while.' : 'Quiet shift. That one odd number was the clip slipping off a finger.'); };
-  $('.f').onclick = () => { if (isOff($('.f'))) return; if (i < 2) { say('Nothing has changed yet. Keep watching.'); return; }
-    done(!real ? 'Look at the patient first. The finger clip had slipped. Heart and breathing never changed.' : i === 2 ? 'Early, but good eye. Small changes, all in the wrong direction.' : 'Good call. Three numbers were all moving the wrong way.'); };
-  add(); say('Watch how the numbers move together. A real hospital has its own rules.');
+nurse() {
+  // three patients, three checks each: [name, heart, breaths, oxygen], why
+  const P = mix([
+    ['Ms. Park', [76, 86, 98], [14, 17, 20], [98, 96, 95], 1, 'Yes. Each number is still in the usual range, but all three are moving the wrong way, hour after hour.'],
+    ['Mr. Cole', [96, 97, 96], [18, 18, 17], [96, 96, 96], 0, 'His numbers run high, but they haven\u2019t changed all afternoon. Someone else\u2019s have.'],
+    ['Mr. Diaz', [72, 73, 72], [14, 14, 14], [98, 84, 98], 0, 'One odd number, then back to normal, and nothing else moved. The clip on his finger probably slipped. Check it, but someone needs you first.']]);
+  const Q = [['You\u2019re in Ms. Park\u2019s room. What do you do first?', [['Ask how she feels and check her again', 1, 'Yes. She says she feels dizzy, and the numbers are real.'], ['Check again in an hour', 0, 'An hour is a long time when things are getting worse.'], ['Call the doctor right away', 0, 'Soon. The doctor will ask how she looks, so find out first.']]],
+    ['Now you call the doctor. What do you say?', [['\u201cShe\u2019s dizzy, and her heart rate went from 76 to 98 in two hours.\u201d', 1, 'Yes. The doctor knows what changed and how fast, and is on the way. You noticed, you checked, and you spoke up.'], ['\u201cAll her numbers are in the normal range.\u201d', 0, 'True, but it hides the problem. What changed?'], ['\u201cI have a bad feeling about Ms. Park.\u201d', 0, 'That feeling matters. Add what you saw, so the doctor can act on it.']]]];
+  html(`<p class="jg-note">Usual for a resting adult: heart rate 60 to 100, breaths 12 to 20 a minute, oxygen 95% or more.</p><div class="jg-list">${P.map(p => `<div class="jg-pt"><table class="jg-t"><caption>${p[0]}</caption><thead><tr><td></td><th scope="col">1:00</th><th scope="col">2:00</th><th scope="col">3:00</th></tr></thead><tbody>${['Heart rate', 'Breaths', 'Oxygen'].map((n, k) => `<tr><th scope="row">${n}</th>${p[k + 1].map(v => `<td>${v}${k === 2 ? '%' : ''}</td>`).join('')}</tr>`).join('')}</tbody></table>${btn(`See ${p[0]} first`, 'g')}<p class="jg-tip" role="status"></p></div>`).join('')}</div>`);
+  const ask = k => { const [q, o] = Q[k], m = mix(o); html(`<p class="jg-then">${q}</p><div class="jg-list">${m.map(x => btn(x[0], 'g')).join('')}</div>`); wire(m, k); },
+    wire = (m, k) => all('.g').forEach((b, i) => b.onclick = () => { if (isOff(b)) return; const r = m[i], ok = r[r.length - 2]; off(b); b.classList.add(ok ? 'ok' : 'bad'); if (k < 0) { all('.jg-tip').forEach(x => { x.textContent = ''; }); b.nextElementSibling.textContent = r[r.length - 1]; } else say(r[r.length - 1]); if (!ok) return; all('.g').forEach(off);
+      if (k === 1) return again(G.nurse); (k < 0 ? b.parentNode : area).insertAdjacentHTML('beforeend', row(btn(k < 0 ? 'Go to her room' : 'Make the call', 'f'))); $('.f').onclick = () => { say(''); ask(k + 1); $('.g').focus(); }; });
+  wire(P, -1); say('');
 },
 growth() {
   const base = [0, .5, 1], line = k => x => 88 - k * 24 - x * (24 + k * 6), kids = mix([['Small, but right on their own line. That\u2019s healthy.', 0, 0], ['Tall, and staying tall. That\u2019s healthy.', 2, 2], ['Yes. Dropping from line to line is worth a closer look, whatever the size.', 2, 0]]);
@@ -138,11 +142,16 @@ xray() {
   all('g').forEach((g, i) => hot(g, () => { n++; if (i === hit) { g.classList.add('hit'); say(n === 1 ? 'First try! That thin line is a break.' : `There it is, on try ${n}. That thin line is a break.`); if (!$('.f')) again(G.xray); } else say('That one looks smooth all the way along.'); }));
 },
 alloc() {
-  const U = [['Intensive care', 6, 2], ['Emergency room', 8, 4], ['Main ward', 20, 5]], n = [3, 3, 3]; let crash = 0;
-  const draw = () => { html(`${U.map((u, i) => { const ok = n[i] * u[2] >= u[1]; return `<div class="jg-slot"><p><b>${u[0]}</b> ${u[1]} patients, ${u[2]} for each nurse</p><div class="jg-row">${btn('\u2212', 'q', `data-i="${i}" data-s="-1" aria-label="One nurse fewer in ${u[0]}"`)}<b class="jg-n">${num(n[i], 'nurse')}</b>${btn('+', 'q', `data-i="${i}" data-s="1" aria-label="One more nurse in ${u[0]}"`)}<span>${ok ? 'Covered' : `${u[1] - n[i] * u[2]} waiting`}</span></div></div>`; }).join('')}`);
-    all('.q').forEach(b => b.onclick = () => { const i = +b.dataset.i, s = +b.dataset.s, sum = n.reduce((a, x) => a + x, 0); if (s > 0 && sum === 9) { say('No spare nurses. Take one from another unit first.'); return; } if (n[i] + s < 0) return; n[i] += s; draw(); $(`[data-i="${i}"][data-s="${s}"]`).focus();
-      const fine = U.every((u, k) => n[k] * u[2] >= u[1]); if (fine && !crash) { crash = 1; U[1][1] = 16; draw(); $(`[data-i="${i}"][data-s="${s}"]`).focus(); say('All covered! Then a bus crashes, and eight more people reach the emergency room.'); } else if (crash) say(U[1][1] <= n[1] * U[1][2] ? 'The emergency room is covered, but another unit is short. Time to call in extra staff. That happens a lot.' : 'You can\u2019t cover everyone. Who can wait?'); else say(`${num(9 - n.reduce((a, x) => a + x, 0), 'nurse')} free.`); }); };
-  draw(); say('Three nurses each isn\u2019t working.');
+  const U = [['Intensive care', 6, 2], ['Emergency room', 8, 4], ['Main ward', 20, 5]], n = [3, 3, 3]; let have = 9, step = 0; // 0 a normal day, 1 after the crash, 2 more nurses called, 3 done
+  const sum = () => n.reduce((a, x) => a + x, 0), ok = () => U.every((u, k) => n[k] * u[2] >= u[1]), free = () => sum() < have ? `${num(have - sum(), 'nurse')} free.` : 'Every nurse is placed.';
+  const draw = () => { html(`${U.map((u, i) => { const gap = u[1] - n[i] * u[2]; return `<div class="jg-slot"><p><b>${u[0]}</b> ${u[1]} patients. One nurse can care for ${u[2]}.</p><div class="jg-row">${btn('\u2212', 'q', `data-i="${i}" data-s="-1" aria-label="One nurse fewer in ${u[0]}"`)}<b class="jg-n">${num(n[i], 'nurse')}</b>${btn('+', 'q', `data-i="${i}" data-s="1" aria-label="One more nurse in ${u[0]}"`)}<span>${gap > 0 ? `${num(gap, 'patient')} without a nurse` : 'Covered'}</span></div></div>`; }).join('')}${step === 1 ? row(btn('Call in two more nurses', 'f call')) : ''}`);
+    if (step === 3) { all('.q').forEach(off); again(G.alloc); return; }
+    if ($('.call')) $('.call').onclick = () => { step = 2; have = 11; draw(); $('.q').focus(); say('Two more are here. Where do they go?'); };
+    all('.q').forEach(b => b.onclick = () => { const i = +b.dataset.i, s = +b.dataset.s, stay = () => $(`[data-i="${i}"][data-s="${s}"]`).focus(); if (s > 0 && sum() === have) { say('No spare nurses. Take one from another unit first.'); return; } if (n[i] + s < 0) return; n[i] += s;
+      if (ok() && !step) { step = 1; U[1][1] = 16; draw(); stay(); say('All covered! Then a bus crashes, and eight more people reach the emergency room. Can you move people, or do you need help?'); return; }
+      if (ok() && step === 2) { step = 3; draw(); say('Everyone is covered again. You moved the people you had, saw it wasn\u2019t enough, and called for help.'); return; }
+      draw(); stay(); say(step === 1 && U[1][1] <= n[1] * U[1][2] ? 'The emergency room is covered, but now another unit is short. Nine nurses can\u2019t do it.' : free()); }); };
+  draw(); say('Three nurses each isn\u2019t working. One unit is short.');
 },
 luck() {
   html(`${range('jg1', 'People in each group: <b id="jgv"></b>', 0, 4, 0)}<div class="jg-bars" aria-hidden="true"><div><i></i><span>Pill</span></div><div><i></i><span>Sugar pill</span></div></div>${row(btn('Run the study', 'f'))}`);
@@ -214,10 +223,17 @@ late() {
     all('.q').forEach((b, i) => b.onclick = () => { const was = s; add[i] = add[i] ? 0 : 1; draw([i, was]); all('.q')[i].focus(); });
     if (m) { const [i, was] = m; say(s > was ? `${T[i][0]} pushed the whole show back.` : s < was ? 'Back on time.' : add[i] ? `${T[i][0]} ran late, and the show didn\u2019t move. It had time to spare.` : 'No change.'); } else say('The set and costumes can happen during rehearsals.'); }; draw();
 },
-guess() {
-  let lo = 1, hi = 100, n = 0, g; const next = () => { if (lo > hi) { say('Hmm, those answers don\u2019t fit together. Start over?'); html(''); again(G.guess); return; } g = lo + hi >> 1; n++; $('.jg-big').textContent = `Is it ${g}?`; say(n === 1 ? 'Got your number? Don\u2019t tell me.' : `${hi - lo + 1} number${hi > lo ? 's' : ''} left.`); };
-  html(`<p class="jg-big" aria-live="polite"></p>${row(btn('Higher') + btn('Lower') + btn('That\u2019s it!', 'f'))}`); const [a, b, c] = all('.jg-b'); a.onclick = () => { lo = g + 1; next(); }; b.onclick = () => { hi = g - 1; next(); };
-  c.onclick = () => { html(`<p class="jg-big">${g}!</p>`); say(`${n} ${n === 1 ? 'try' : 'tries'}. Each guess throws away half the numbers. A million numbers would take only 20.`); again(G.guess); }; next();
+route() {
+  const N = [['Home', 22, 62], ['Park', 88, 22], ['Bank', 92, 102], ['Mall', 172, 20], ['Lake', 178, 98], ['School', 250, 58]], E = [[0, 1, 2], [0, 2, 4], [1, 2, 4], [1, 3, 6], [2, 3, 5], [2, 4, 3], [3, 4, 1], [3, 5, 5], [4, 5, 3]];
+  const len = (a, b) => (E.find(x => (x[0] === a && x[1] === b) || (x[0] === b && x[1] === a)) || [])[2], ways = []; (function go(p, t) { const a = p[p.length - 1]; if (a === 5) { ways.push(t); return; } N.forEach((_, b) => { const l = len(a, b); if (l && !p.includes(b)) go([...p, b], t + l); }); })([0], 0);
+  const best = Math.min(...ways); let path = [0], t = 0, tries = 0;
+  html(`<svg class="jg-map" viewBox="0 0 272 124" role="group" aria-label="Map with six stops">${E.map(([a, b]) => `<path d="M${N[a][1]} ${N[a][2]}L${N[b][1]} ${N[b][2]}"/>`).join('')}<path class="go"/>${E.map(([a, b, l]) => { const x = (N[a][1] + N[b][1]) / 2, y = (N[a][2] + N[b][2]) / 2; return `<rect x="${x - 8}" y="${y - 8}" width="16" height="16" rx="3"/><text x="${x}" y="${y + 4}">${l}</text>`; }).join('')}${N.map((n, i) => `<g role="button" tabindex="0" data-i="${i}"><circle cx="${n[1]}" cy="${n[2]}" r="17"/><text x="${n[1]}" y="${n[2] + 3.5}">${n[0]}</text></g>`).join('')}</svg>${row(btn('Start over', 'r'))}`);
+  const g = all('.jg-map g'), draw = () => { const a = path[path.length - 1]; $('.go').setAttribute('d', 'M' + path.map(i => `${N[i][1]} ${N[i][2]}`).join('L')); g.forEach((x, i) => { const l = len(a, i), ok = a !== 5 && l && !path.includes(i); x.classList.toggle('on', path.includes(i)); x.classList.toggle('nx', !!ok); x.setAttribute('aria-disabled', !ok); x.setAttribute('aria-label', path.includes(i) ? `${N[i][0]}, ${i === a ? 'you are here' : 'visited'}` : ok ? `${N[i][0]}, ${num(l, 'minute')} away` : `${N[i][0]}, not next to you`); }); };
+  const reset = () => { path = [0]; t = 0; draw(); say('You\u2019re at home.'); };
+  g.forEach((x, i) => hot(x, () => { const a = path[path.length - 1]; if (a === 5) { say('You\u2019re at school. Start over to try another way.'); return; } if (i === a) return; if (path.includes(i)) { say('You\u2019ve been there. Pick a new stop, or start over.'); return; } const l = len(a, i); if (!l) { say(`No road goes straight from ${N[a][0]} to ${N[i][0]}.`); return; } path.push(i); t += l; draw();
+    if (i !== 5) { say(`${N[i][0]}. ${num(t, 'minute')} so far.`); return; } tries++;
+    say(t === best ? `${t} minutes, the fastest there is. ${tries > 1 ? '' : 'But how could you be sure? '}This little map has ${ways.length} ways to go, and the shortest first step isn\u2019t on the best one.` : `${t} minutes. It can be done in less. Did you take the shortest road each time? Try starting another way.`); }));
+  $('.r').onclick = reset; reset();
 },
 led() {
   html(`<div class="jg-led" aria-hidden="true"></div>${range('jg1', 'Resistor: <b id="jgv"></b>', 100, 2400, 2400, 50)}`); const r = $('#jg1'); let dead = 0;
@@ -249,14 +265,16 @@ probe() {
   all('.p').forEach((b, k) => b.onclick = () => { if (isOff(b)) return; const i = k + 1, live = i <= cut; known[i] = live; n++; off(b); b.classList.add(live ? 'ok' : 'bad'); const l = Math.max(...Object.keys(known).filter(x => known[x]).map(Number)), h = Math.min(...Object.keys(known).filter(x => !known[x]).map(Number));
     if (h - l === 1) { say(`Found it in ${n} test${n > 1 ? 's' : ''}! The break is between ${l || 'the power'} and ${h === 8 ? 'the lamp' : h}. ${n <= 3 ? 'Nice work.' : 'Start in the middle and you never need more than three.'}`); all('.p').forEach(off); again(G.probe); } else say(live ? `Point ${i} has power. The break is farther along.` : `Point ${i} is dead. The break is before it.`); });
 },
-pipes() {
-  // sides: 0 up, 1 right, 2 down, 3 left. A bend joins 0 and 1 at turn 0; a straight joins 0 and 2.
-  const W = 4, H = 3, kind = ['L', 'L', 'I', 'L', 'L', 'I', 'L', 'I', 'I', 'L', 'L', 'L'], turn = kind.map(k => rnd(k === 'I' ? 2 : 4)), open = i => (kind[i] === 'L' ? [0, 1] : [0, 2]).map(s => (s + turn[i]) % 4), step = [-W, 1, W, -1]; let taps = 0;
-  const wet = () => { const S = []; let i = 4, from = 3; while (true) { const o = open(i); if (!o.includes(from)) return [S, 0]; S.push(i); const to = o.find(s => s !== from); if (i === 7 && to === 1) return [S, 1]; const x = i % W; if ((to === 1 && x === W - 1) || (to === 3 && !x)) return [S, 0]; i += step[to]; if (i < 0 || i >= W * H || S.includes(i)) return [S, 0]; from = (to + 2) % 4; } };
-  while (wet()[0].length > 1) turn[4]++;
-  html(`<div class="jg-pipes"><b>In \u2192</b><div>${kind.map((k, i) => `<button type="button"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="${k === 'L' ? 'M20 0V20H40' : 'M20 0V40'}"/></svg></button>`).join('')}</div><b>\u2192 Tap</b></div>`);
-  const P = all('.jg-pipes button'), side = ['up', 'right', 'down', 'left'], draw = () => { const [S, ok] = wet(); P.forEach((b, i) => { b.firstChild.style.transform = `rotate(${turn[i] * 90}deg)`; b.classList.toggle('wet', S.includes(i)); b.setAttribute('aria-label', `Row ${(i / W | 0) + 1}, pipe ${i % W + 1}: opens ${open(i).map(s => side[s]).join(' and ')}${S.includes(i) ? ', has water' : ''}`); }); if (ok) { say(`Water! ${taps} turns. Now check every joint for leaks.`); if (!$('.f')) again(G.pipes); } else say(S.length ? `Water reaches ${S.length} pipe${S.length > 1 ? 's' : ''}.` : 'The water comes in on the left, in the middle row.'); };
-  P.forEach((b, i) => b.onclick = () => { turn[i]++; taps++; draw(); }); draw();
+drain() {
+  const J = [[12, 'Job 1: a sink. The pipe is 12 feet long.'], [20, 'Job 2: a shower. The pipe is 20 feet long.'], [16, 'Job 3: a washing machine. The pipe is 16 feet long.']]; let k = 0;
+  const show = () => { const [ft, t] = J[k], need = ft / 4;
+    html(`<p class="jg-then">${t}</p><svg class="jg-drain" viewBox="0 0 300 92" aria-hidden="true"><path class="fl" d="M0 8H300"/><path class="bm" d="M0 86H300"/><path class="pp"/><path class="wa"/></svg>${range('jg1', 'The far end is lower by <b id="jgv"></b>', 0, 8, 0, .5)}${row(btn('Run the water', 'f'))}`); say('');
+    const r = $('#jg1'), b = $('.f'), f = () => { const y = 26 + r.value * 6.5; $('#jgv').textContent = `${r.value} ${+r.value === 1 ? 'inch' : 'inches'}`; $('.pp').setAttribute('d', `M14 26L286 ${y}`); $('.wa').setAttribute('d', ''); };
+    r.oninput = f; f(); b.onclick = () => { if (isOff(b)) return; const v = +r.value, y = 26 + v * 6.5, ok = Math.abs(v - need) < .1; $('.wa').setAttribute('d', v < need ? `M14 27L${40 + v / need * 180} ${27 + (26 + v / need * 180) / 272 * (y - 26)}` : `M14 27L286 ${y + 1}`);
+      if (!ok) { say(v < need ? `${v ? 'Too flat. The water crawls and leaves gunk behind.' : 'Level. The water just sits there.'} A quarter inch for each of ${ft} feet is how much?` : 'It drains, but it\u2019s steeper than it needs to be. Water can run ahead and leave solids behind, and the pipe takes up space under the floor.'); return; }
+      off(b); off(r); r.disabled = true; say(`It all washes away. ${ft} feet, a quarter inch for each: ${need} inches.${k === 2 ? ' That\u2019s three drains, done right.' : ''}`);
+      if (k === 2) { k = 0; again(G.drain); return; } area.insertAdjacentHTML('beforeend', row(btn('Next job', 'nx'))); $('.nx').focus({ preventScroll: true }); $('.nx').onclick = () => { k++; show(); $('#jg1').focus(); }; }; };
+  show();
 },
 lathe() {
   let mm = 11.6 + rnd(200) / 100, cuts = 0, end = 0; const worn = 1.04 + rnd(5) / 100;
@@ -282,15 +300,14 @@ timers() {
 },
 // ----- arts and media -----
 face() {
-  html(`<svg class="jg-face" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><ellipse cx="42" cy="56" rx="5" ry="7"/><ellipse cx="78" cy="56" rx="5" ry="7"/><path class="b1"/><path class="b2"/><path class="m"/></svg>${range('jg1', 'Eyebrows', -10, 10, 0)}${range('jg2', 'Mouth', -14, 14, 0)}`);
-  const a = $('#jg1'), b = $('#jg2'), f = () => { const e = +a.value, m = +b.value; $('.b1').setAttribute('d', `M30 ${40 - e * .7}L52 ${40 + e * .7}`); $('.b2').setAttribute('d', `M68 ${40 + e * .7}L90 ${40 - e * .7}`); $('.m').setAttribute('d', `M38 ${84 - m * .4}Q60 ${84 + m} 82 ${84 - m * .4}`);
-    const E = e > 3 ? 2 : e < -3 ? 0 : 1, K = m > 4 ? 2 : m < -4 ? 0 : 1; say([['Heartbroken.', 'Worried.', 'Hopeful, but nervous.'], ['Disappointed.', 'Nothing at all. Move something!', 'Happy.'], ['Furious.', 'Suspicious.', 'Up to something.']][E][K]); }; a.oninput = b.oninput = f; f();
-},
-story() {
-  const W = mix(['Grandma', 'robot', 'never', 'stole', 'the', 'moon', 'my', 'left', 'forgot', 'door', 'she', 'quietly', 'again', 'last', 'letter', 'returned', 'nobody', 'was', 'empty', 'home', 'a', 'we', 'waited', 'and']); let s = [];
-  const draw = () => { const t = s.map(i => W[i]).join(' '); html(`<p class="jg-paper" aria-live="polite">${t ? t[0].toUpperCase() + t.slice(1) + (s.length === 6 ? '.' : '') : '\u2026'}</p><div class="jg-words">${W.map((w, i) => btn(w, 'w', `aria-pressed="${s.includes(i)}"`)).join('')}</div>${row(btn('Undo', 'f u') + btn('New words', 'f n'))}`);
-    all('.w').forEach((b, i) => b.onclick = () => { if (s.includes(i)) s = s.filter(x => x !== i); else if (s.length === 6) { say('That\u2019s six already. What could you cut?'); return; } else s.push(i); draw(); all('.w')[i].focus(); }); $('.u').onclick = () => { s.pop(); draw(); $('.u').focus(); }; $('.n').onclick = () => { G.story(); $('.n').focus(); };
-    say(s.length === 6 ? 'Six words. Read it out loud. What would you change?' : `${6 - s.length} to go.`); }; draw();
+  const T = mix([['furious', 2, 0, 'Brows down in the middle, mouth down.'], ['worried', 0, 1, 'Brows up in the middle, and the mouth stays flat.'], ['up to something', 2, 2, 'Angry brows and a smile. Mixing two feelings makes a third.'], ['hopeful, but nervous', 0, 2, 'Worried brows and a smile, both at once.'], ['disappointed', 1, 0, 'Only the mouth moves. Small changes say a lot.']]).slice(0, 3); let k = 0;
+  const NOW = [['heartbroken', 'worried', 'hopeful, but nervous'], ['disappointed', 'blank', 'happy'], ['furious', 'suspicious', 'up to something']];
+  const show = () => { let won = 0; const [w, we, wk, tip] = T[k];
+    html(`<p class="jg-then">Face ${k + 1} of 3. Make them look ${w}.</p><svg class="jg-face" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><ellipse cx="42" cy="56" rx="5" ry="7"/><ellipse cx="78" cy="56" rx="5" ry="7"/><path class="b1"/><path class="b2"/><path class="m"/></svg>${range('jg1', 'Eyebrows', -10, 10, 0)}${range('jg2', 'Mouth', -14, 14, 0)}`);
+    const a = $('#jg1'), b = $('#jg2'), f = () => { const e = +a.value, m = +b.value; $('.b1').setAttribute('d', `M30 ${40 - e * .7}L52 ${40 + e * .7}`); $('.b2').setAttribute('d', `M68 ${40 + e * .7}L90 ${40 - e * .7}`); $('.m').setAttribute('d', `M38 ${84 - m * .4}Q60 ${84 + m} 82 ${84 - m * .4}`);
+      const E = e > 3 ? 2 : e < -3 ? 0 : 1, K = m > 4 ? 2 : m < -4 ? 0 : 1, hit = E === we && K === wk; if (!hit && !won) { say(`Right now they look ${NOW[E][K]}.`); return; } if (!hit || won) return;
+      won = 1; say(`That\u2019s it: ${w}. ${tip}`); if (k === 2) { again(G.face); return; } area.insertAdjacentHTML('beforeend', row(btn('Next face', 'f'))); $('.f').onclick = () => { k++; show(); $('#jg1').focus(); }; }; a.oninput = b.oninput = f; f(); };
+  show();
 },
 };
 if (!Array.isArray(page)) G[page.kind]();
@@ -303,6 +320,7 @@ else {
     now = left[field].pop(); d = now.data; say('');
     box.dataset.field = now.field;
     id('jg-h').textContent = now.name; box.querySelector('.jg-q').textContent = now.q;
+    box.querySelector('.jg-how').textContent = now.how; box.querySelector('.jg-why span').textContent = now.why;
     id('jg-more').href = now.href; id('jg-more').textContent = `About this job: ${now.name}`;
     G[now.kind](); if (focus) id('jg-h').focus();
   };

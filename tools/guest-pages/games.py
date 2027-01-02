@@ -6,6 +6,7 @@ import html, json
 import careers, majors, path_game
 from guest_quotes import said
 from job_games import GAMES
+from game_notes import note
 e = html.escape
 SHORT = {"health": "Health", "law": "Law", "people": "People and money", "science": "Science", "trades": "Hands-on", "arts": "Arts"}
 
@@ -21,7 +22,7 @@ FEED = {
 _blob = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
 
 def body(gs):
-    deck = [dict(name=c["name"], href=careers.href(c), field=c["field"], q=GAMES[c["slug"]][1], kind=GAMES[c["slug"]][0], data=GAMES[c["slug"]][2]) for c in careers.CAREERS]
+    deck = [dict(name=c["name"], href=careers.href(c), field=c["field"], q=GAMES[c["slug"]][1], kind=GAMES[c["slug"]][0], data=GAMES[c["slug"]][2], **note("job", c["slug"])) for c in careers.CAREERS]
     blob = _blob(deck)
     fields = "".join(f'<button class="jg-pick" type="button" data-field="{k}" aria-pressed="false">{t}</button>' for k, t in SHORT.items())
     n = len(majors.all_majors())
@@ -38,7 +39,7 @@ def body(gs):
   <p>{len(deck)} jobs, one small part of each.</p>
   <div class="g-picks" role="group" aria-label="Kind of job" hidden><button class="jg-pick" type="button" data-field="all" aria-pressed="true">Surprise me</button>{fields}</div>
   <div class="jg" id="job-game" role="group" aria-labelledby="jg-h" hidden>
-    <h3 id="jg-h" tabindex="-1"></h3><p class="jg-q"></p><div class="jg-area"></div><p class="jg-out" role="status"></p>
+    <h3 id="jg-h" tabindex="-1"></h3><p class="jg-q"></p><p class="jg-how"></p><div class="jg-area"></div><p class="jg-out" role="status"></p><p class="jg-why"><b>On the job</b> <span></span></p>
     <div class="jg-row jg-next"><button type="button" class="jg-b f" id="jg-deal">Try another job</button><a id="jg-more" href="careers.html"></a></div>
     <script type="application/json" id="job-game-data">{blob}</script></div>
   <p><a href="careers.html">See all {len(deck)} jobs</a></p>
@@ -46,13 +47,13 @@ def body(gs):
 </div></section>
 <section class="g-band" id="feed" aria-labelledby="g-feed"><div class="wrap">
   <h2 id="g-feed">Teach the feed</h2>
-  <p>Pick what you\u2019d tap. Then see if it can guess you. The posts are made up.</p>
+  <p>Tap the post you\u2019d open, six times. Then see if it can guess you. Real feeds learn from you, too, including what you tap and how long you stay. The posts are made up.</p>
   <div class="jg" id="feed-game" role="group" aria-labelledby="g-feed" hidden></div>
   <script type="application/json" id="feed-data">{_blob({k: p for k, p in FEED.items()})}</script>
 </div></section>
 <section class="g-band" id="paths" aria-labelledby="g-paths"><div class="wrap">
   <h2 id="g-paths">Where did their path lead?</h2>
-  <p>Real turns from our guests\u2019 lives. Guess early if you dare.</p>
+  <p>Read a clue and guess the job, or ask for the next clue. These are real turns from our guests\u2019 lives, and they show how much a path can change.</p>
   <div class="jg" id="path-game" role="group" aria-labelledby="g-paths" hidden></div>
   <script type="application/json" id="path-data">{_blob(path_game.people(gs))}</script>
 </div></section>

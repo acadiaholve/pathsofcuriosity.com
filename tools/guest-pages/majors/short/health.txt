@@ -108,6 +108,6 @@ p|Help with CPR|Respiratory therapists are there in emergencies.
 arg|The computer says the patient is ready. You don’t think so.|Trust the computer|It has seen more patients than you ever will.|Trust yourself|You can see this one.|There’s no single accepted answer. What would you do?
 fit|Staying calm|How bodies work|Helping right now
 try|Watch the air|Check your air quality every day for a week. Who in your town would the worst day hurt most?|How the lungs work|0
-breathe|Try to breathe with the circle.
+vent|Set the breathing machine for a patient who can’t breathe alone.
 say|natalie-pageler|we really need to gain the perspectives of all of our caregivers across the health system, our pediatricians, our nurses, our respiratory therapists|children’s doctor
 near|nursing|medical-imaging-and-radiation-therapy|biology|kinesiology-and-exercise-science

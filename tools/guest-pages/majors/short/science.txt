@@ -35,7 +35,7 @@ p|Earn a patient’s trust|People share something very personal in these studies
 arg|Could a machine read thoughts you didn’t mean to share?|A little|In a study of four people, researchers picked up some inner speech.|It can be blocked|They also showed ways to stop it.|People are still debating the rules.
 fit|How minds work|Biology and code|Big questions
 try|Catch the ruler|A friend drops it and you catch it. Ten times with each hand. Which hand wins?|3D brain|0
-react|Wait for the circle to turn yellow. Then tap it as fast as you can.
+react|How long does it take your brain to decide?
 near|psychology|cognitive-science|biology|biomedical-engineering
 @animal-and-veterinary-science
 b|Read a dog’s X-ray|In one study AI was almost as good as the best animal radiologist. In another, six services often missed problems.
@@ -85,7 +85,7 @@ p|Keep the germs alive (and in the dish)|It takes training and care that can’t
 arg|Will this bring new medicines soon?|Looks promising|Killing germs in a dish is a real first step.|Not so fast|A dish is a long way from a person.|Most ideas fail somewhere along the way.
 fit|Things too small to see|Chemistry|Very clean hands
 try|Yeast vs. balloon|Mix yeast, warm water and sugar in a jar. Skip the sugar in a second jar. Put a balloon on each. Which one grows?|Find out why|0
-double|One germ splits in two every 20 minutes. How many are there after eight splits?
+plate|Someone has an infection. Which medicine stops this germ?
 near|biology|medical-laboratory-science|biochemistry-and-molecular-biology|food-science
 @plant-and-soil-sciences
 b|Name what’s wrong with a leaf|Many tools can do it from a photo. Messy real life can still throw them off.
@@ -135,5 +135,5 @@ arg|Will AI replace the coding part?|Some of it|It already writes some of the co
 fit|Biology and code|Patterns|Puzzles
 try|Solve one on paper|Pick an early puzzle and work it out with a pencil. You can read them without an account.|Rosalind puzzles|0
 pick|DNA pairs A with T, and C with G. What pairs with A C G T?|A C G T=That’s the same strand. Swap each letter.|*T G C A=Yes. You just did bioinformatics.|G T A C=Check the first letter. What goes with A?
-play|dna|Build the matching strand of DNA.
+play|dna|What changed in this person’s DNA?
 near|biology|computer-science|statistics|data-science-and-analytics
