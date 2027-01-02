@@ -36,6 +36,8 @@ THINGS = [
  ("handout", "Use AI for schoolwork, and still learn", "1 page", "Five habits and six things to ask.", V + "Using_AI_for_Schoolwork_low-ink.pdf", "tc", ALL),
  ("handout", "More ways in than four years of college", "1 page", "Apprenticeships, community college, certificates and the military.", V + "More_Ways_In_low-ink.pdf", "tc", "advisory"),
  ("handout", "Paying for college or training", "1 page", "What to do first, and the free official tools.", V + "Paying_for_College_or_Training_low-ink.pdf", "c", "advisory economics"),
+ ("handout", "What to try this year", "2 pages", "24 small things for grades 9 to 12, each from a guest.", V + "What_to_Try_This_Year_low-ink.pdf", "tc", "advisory"),
+ ("handout", "My plan, on one page", "1 page", "One job, one way in and one next step. Good for a counselor meeting.", V + "My_Plan_low-ink.pdf", "c", "advisory"),
  ("handout", "My map", "1 page", "Students put their own classes, jobs and moments on a path.", V + "My_Map_low-ink.pdf", "tc", "advisory"),
  ("handout", "Email someone whose job you like", "1 page", "Five blanks to fill in, and how to stay safe.", V + "Email_Someone_low-ink.pdf", "tc", "advisory english"),
  ("handout", "Three-major challenge card", "1 page", "Pick three, vote, and bring it to a counselor.", "teach/majors/Three_Major_Challenge_low-ink.pdf", "tc", "advisory"),

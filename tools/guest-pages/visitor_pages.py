@@ -6,7 +6,7 @@ then run tools/a11y/fix_pdf_tags.py on them.
 Guest quotes must match the transcript word for word: said() in guest_quotes.py stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
-import ai_pages, compare_jobs, majors, map_pages, money_pages, teacher_tools
+import ai_pages, compare_jobs, majors, map_pages, money_pages, student_year, teacher_tools
 from guest_quotes import said
 from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
@@ -25,6 +25,7 @@ def hero(eyebrow, h1, lede, art):
 # Flat drawings for the top of each page: the majors guide's style
 _svg = lambda x: f'<svg viewBox="0 0 250 150" width="250" height="150" aria-hidden="true">{x}</svg>'
 ART = {
+ "steps": _svg('<g stroke="#fff" stroke-width="3"><rect x="14" y="112" width="52" height="30" rx="6" fill="#f2c14e"/><rect x="70" y="86" width="52" height="56" rx="6" fill="#139a83"/><rect x="126" y="60" width="52" height="82" rx="6" fill="#2f62d9"/><rect x="182" y="34" width="52" height="108" rx="6" fill="#0f38a0"/></g><path d="M208 30V6l24 8-24 8" fill="#f2c14e" stroke="#0a1140" stroke-width="4" stroke-linejoin="round"/>'),
  "letter": _svg('<path d="M30 70 125 18l95 52v80H30z" fill="#0f38a0"/><rect x="52" y="30" width="146" height="110" rx="5" fill="#fff"/><path d="M70 52h64M70 68h108M70 82h108M70 96h72" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M30 70l95 56 95-56v80H30z" fill="#2f62d9"/><path d="M30 150l78-34M220 150l-78-34" stroke="#0f38a0" stroke-width="3"/><circle cx="178" cy="50" r="13" fill="#f2c14e"/>'),
  "signs": _svg('<g stroke="#0a1140" stroke-width="7" stroke-linecap="round"><path d="M48 80v70M125 66v84M202 80v70"/></g><rect x="14" y="36" width="68" height="50" rx="9" fill="#0f38a0"/><rect x="84" y="16" width="82" height="58" rx="9" fill="#fff"/><rect x="168" y="36" width="68" height="50" rx="9" fill="#139a83"/><g font-family="Georgia,serif" font-weight="700" text-anchor="middle"><text x="48" y="70" font-size="26" fill="#fff">AI</text><text x="125" y="53" font-size="24" fill="#0a1140">both</text></g><circle cx="202" cy="53" r="8" fill="#fff"/><path d="M186 78c0-20 32-20 32 0z" fill="#fff"/>'),
  "cards": _svg('<g transform="rotate(-9 62 100)"><rect x="24" y="40" width="70" height="100" rx="9" fill="#fff"/><path d="M40 62h38M40 76h28" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M34 52l50 76M84 52l-50 76" stroke="#d8453a" stroke-width="7" stroke-linecap="round"/></g><rect x="92" y="28" width="70" height="108" rx="9" fill="#0f38a0"/><path d="M108 52h38M108 66h26" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><circle cx="127" cy="102" r="15" fill="#f2c14e"/><g transform="rotate(9 200 100)"><rect x="164" y="40" width="70" height="100" rx="9" fill="#139a83"/><path d="M180 62h38M180 76h28" stroke="#d6f5ef" stroke-width="6" stroke-linecap="round"/><path d="M186 118l14-26 14 26z" fill="#fff"/></g>'),
@@ -357,6 +358,16 @@ def guest_page():
 </div></main>"""
 
 PAGES = {
+ "this-year.html": dict(name="What to try this year", title="What to do in 9th, 10th, 11th and 12th grade to explore careers \u00b7 Paths of Curiosity",
+    desc="Small things to try in grades 9, 10, 11 and 12, each from a scientist, lawyer, doctor or economist we interviewed. Tick a few and print your list.",
+    body=lambda: student_year.year_page(hero, pdf_link), js=("this-year",), nav="start",
+    card=("this-year", "For grades 9 to 12", "What to Try This Year", "24 small things, each from a guest", "compass"),
+    search=("What to try this year, grades 9 to 12", "24 small things, each from a guest.", "freshman sophomore junior senior 9th 10th 11th 12th grade checklist to do first steps summer explore careers high school timeline")),
+ "my-plan.html": dict(name="My plan", title="One-page career plan for high school students, free to print \u00b7 Paths of Curiosity",
+    desc="Put one job, one way in and one next step on a single page and print it for yourself, your family or your counselor. Nothing you type is saved.",
+    body=lambda: student_year.plan_page(hero, pdf_link), js=("my-plan",), nav="start",
+    card=("my-plan", "For students", "My Plan, on One Page", "One job, one way in and one next step", "map"),
+    search=("My plan, on one page", "One job, one way in and one next step.", "career plan template worksheet printable goals goal setting counselor meeting postsecondary plan graduation individual learning plan summary")),
  "compare-jobs.html": dict(name="Compare two jobs", title="Compare two jobs side by side: pay, schooling and AI \u00b7 Paths of Curiosity",
     desc="Put two of 44 jobs side by side: what you might do, typical pay, usual schooling, outlook, what AI is changing and one thing to try.",
     body=lambda: compare_jobs.page(hero), js=("compare-jobs",), nav="start",
@@ -428,7 +439,9 @@ PAGES = {
     card=("your-interview", "For our guests", "What to Expect", "Before, during and after your interview", "mail"),
     search=("What to expect as a guest", "Before, during and after your interview.", "guest prepare squadcast recording")),
 }
-PRINTS = {"Substitute_Plan_low-ink.pdf": ("A 45-minute class, ready to go", "substitute.html", teacher_tools.sub_print),
+PRINTS = {"What_to_Try_This_Year_low-ink.pdf": ("What to try this year", "this-year.html", student_year.year_print),
+ "My_Plan_low-ink.pdf": ("My plan, on one page", "my-plan.html", student_year.plan_print),
+ "Substitute_Plan_low-ink.pdf": ("A 45-minute class, ready to go", "substitute.html", teacher_tools.sub_print),
  "AI_Words_low-ink.pdf": ("AI words in plain English", "ai-words.html", ai_pages.words_print),
  "Using_AI_for_Schoolwork_low-ink.pdf": ("Use AI for schoolwork, and still learn", "ai-for-school.html", ai_pages.school_print),
  "More_Ways_In_low-ink.pdf": ("More ways in than four years of college", "other-ways.html", money_pages.ways_print),

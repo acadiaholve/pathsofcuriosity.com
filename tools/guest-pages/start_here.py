@@ -28,7 +28,7 @@ CAREERS = {
 STEPS = [
     ("Find your spark", "<a href=\"career-quiz.html\">Take the career quiz</a>. Your result names a guest to hear first and jobs to look up."),
     ("Hear from someone who does it", "<a href=\"year-1.html#guests\">Pick a guest</a> and play their episode."),
-    ("See how they got there", "On the same page, read the guest\u2019s Path Finder: the path from college to today, with all its turns."),
+    ("See how they got there", "On the same page, read the guest\u2019s Path Finder: the path from college to today, with all its turns. Then <a href=\"my-map.html\">make your own</a>."),
     ("Keep going", "Look up a job in the <a href=\"careers.html\">career library</a>, <a href=\"games.html\">play a game</a>, or pick a book from the <a href=\"bookshelf.html\">Guest Bookshelf</a>."),
 ]
 
@@ -53,6 +53,7 @@ def body(series, q_icon, pick):
   <ol class="student-steps">{steps}</ol>
   <p class="alt-plan"><strong>Not sure where to start?</strong> {pick}</p>
   <p class="alt-plan"><strong>Finished listening?</strong> Use the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to note what surprised you and your next step. It\u2019s yours. Nothing you write is sent to us.</p>
+  <p class="alt-plan"><strong>In grades 9 to 12?</strong> See <a href="this-year.html">what to try this year</a>, then put <a href="my-plan.html">your plan on one page</a>.</p>
   <p class="alt-plan"><strong>Like someone\u2019s job?</strong> <a href="email-someone.html">Write them a short email</a>. We\u2019ll help you with the words.</p>
   <p class="alt-plan"><strong>Not sure about four years of college?</strong> See <a href="other-ways.html">more ways in</a>, and <a href="paying.html">how to pay for college or training</a>.</p>
   <p class="alt-plan"><strong>Want to understand AI better?</strong> Start with <a href="ai-words.html">AI words in plain English</a>, then <a href="ai-for-school.html">use it for schoolwork and still learn</a>.</p>
