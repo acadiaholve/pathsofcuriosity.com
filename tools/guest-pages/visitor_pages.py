@@ -355,6 +355,11 @@ PAGES = {
     body=map_pages.maps_page, js=("guest-maps",), nav="start",
     card=("guest-maps", "For students", "Every Guest\u2019s Map", "24 real paths, from college to today", "map"),
     search=("Every guest\u2019s map", "24 real paths, side by side.", "career path journey switched majors changed major back to school gap year law school medical school phd timeline")),
+ "my-map.html": dict(name="Make your own map", title="Make your own career path map, free \u00b7 Paths of Curiosity",
+    desc="Students: map the classes, jobs, clubs and moments that got you here, then print it. Free, no account, and nothing you type is saved.",
+    body=map_pages.my_map_page, js=("my-map",), nav="start",
+    card=("my-map", "For students", "Make Your Own Map", "Put a few stops on your path, then print it", "map"),
+    search=("Make your own map", "Your classes, jobs and moments, on one card.", "my path finder career map template worksheet blank printable reflection timeline activity")),
  "email-someone.html": dict(name="Email someone", title="How to email someone whose job you like \u00b7 Paths of Curiosity",
     desc="Write a short email to someone whose job you like: fill in five blanks, ask one good question, stay safe, and know what to do if nobody answers.",
     body=email_page, js=("email-helper",), nav="start",
@@ -381,7 +386,8 @@ PAGES = {
     card=("your-interview", "For our guests", "What to Expect", "Before, during and after your interview", "mail"),
     search=("What to expect as a guest", "Before, during and after your interview.", "guest prepare squadcast recording")),
 }
-PRINTS = {"Email_Someone_low-ink.pdf": ("Email someone whose job you like", "email-someone.html", email_print),
+PRINTS = {"My_Map_low-ink.pdf": ("My map", "my-map.html", map_pages.my_map_print),
+ "Email_Someone_low-ink.pdf": ("Email someone whose job you like", "email-someone.html", email_print),
  "Who_Does_the_Job_low-ink.pdf": ("Who does the job? A 45-minute class", "who-does-the-job.html", teacher_print),
  "Undecided_Workshop_low-ink.pdf": ("Undecided? Cross one out: a 30-minute workshop", "undecided.html", advisor_print),
  "Questions_at_Home_low-ink.pdf": ("Questions to ask at home", "talk-at-home.html", parent_print)}

@@ -58,5 +58,64 @@ def maps_page():
   <p class="v-note">We only sort a guest by college major when we could confirm it. Spark is an early interest, Fork is a choice, Turn is a new direction and Leap is a big step.</p>
   <p class="v-note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>
 </section>
-<!--yours-->
+<section class="wide tint" aria-labelledby="yours"><h2 id="yours">Now yours</h2>
+  <p>You have stops already. <a href="my-map.html">Make your own map</a> and print it.</p></section>
 </div></main>'''
+
+# ---------- Students: make your own map ----------
+LABELS = [("", "No label"), ("Spark", "Spark: an early interest"), ("Fork", "Fork: a choice"), ("Turn", "Turn: a new direction"), ("Leap", "Leap: a big step")]
+STUCK = [("Spark", "What could you talk about for an hour?"), ("Fork", "When did you pick one thing over another?"), ("Turn", "What did you stop doing, and what did you do instead?"), ("Leap", "What did you try before you felt ready?")]
+EX = [("Took apart my grandpa\u2019s radio", "Spark", "I wanted to know where the voices came from."), ("Joined stage crew", "Turn", "I signed up for acting and liked the lights more."), ("Took physics", "", "The unit on circuits went fast for me.")]
+MAX = 6
+
+def my_map_page():
+    def stop(i):
+        what, label, why = EX[i] if i < len(EX) else ("Something you did", "", "Why it mattered")
+        opt = "".join(f'<option value="{v}">{e(t)}</option>' for v, t in LABELS)
+        return f'''<fieldset class="mm-stop" data-i="{i}"{"" if i < 3 else " hidden"}><legend>Stop {i + 1}</legend>
+        <div><label class="v-f" for="mm-w{i}">What happened?</label><input type="text" id="mm-w{i}" maxlength="48" autocomplete="off" placeholder="{e(what)}"/></div>
+        <div><label class="v-f" for="mm-y{i}">Why does it matter to you?</label><input type="text" id="mm-y{i}" maxlength="90" autocomplete="off" placeholder="{e(why)}"/></div>
+        <div><label class="v-f" for="mm-l{i}">Label</label><select id="mm-l{i}">{opt}</select></div></fieldset>'''
+    shown = "".join(f'<li><strong>{e(a)}</strong>{f" <b>{b}</b>" if b else ""}<span>{e(c)}</span></li>' for a, b, c in EX)
+    return f'''<main id="main" class="v mint">
+{top("For students", "Make your own map", "You already have a path. Put a few stops on it, then print it.")}
+<section class="wide" aria-labelledby="make">
+  <h2 id="make">Your stops so far</h2>
+  <p>Classes, jobs, clubs, helping at home and small moments all count. Nothing you type is sent, saved or counted, so print it before you close the page.</p>
+  <div class="v-mail plain" id="mm">
+    <form id="mm-form" hidden>
+      <div><label class="v-f" for="mm-name">Your first name</label><input type="text" id="mm-name" maxlength="24" autocomplete="off" placeholder="Sam"/></div>
+      {"".join(stop(i) for i in range(MAX))}
+      <div class="mm-more"><button type="button" class="btn" id="mm-add">Add a stop</button><button type="button" class="btn" id="mm-less">Take one off</button></div>
+      <div><label class="v-f" for="mm-next">What might you try next?</label><input type="text" id="mm-next" maxlength="70" autocomplete="off" placeholder="Ask to help wire the spring show"/></div>
+    </form>
+    <div>
+      <div class="mm-card" id="mm-card" role="group" aria-label="Your map">
+        <p class="mm-top">Path Finder</p><p class="mm-name" id="mm-who">Sam\u2019s map</p>
+        <ol class="v-turns" id="mm-list">{shown}</ol>
+        <p class="mm-next"><span>Next, maybe</span><strong id="mm-then">Ask to help wire the spring show</strong></p>
+        <p class="mm-foot">pathsofcuriosity.com/my-map</p>
+      </div>
+      <div class="v-copy" id="mm-row" hidden><button type="button" class="btn ink" id="mm-print">Print my map</button><p id="mm-said" role="status"></p></div>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="stuck"><h2 id="stuck">Stuck? Start here</h2>
+  <ul class="v-list">{"".join(f"<li><strong>{a}:</strong> {e(b)}</li>" for a, b in STUCK)}</ul></section>
+<section class="tint" aria-labelledby="look"><h2 id="look">See how theirs began</h2>
+  <p>Our guests\u2019 maps include college radio, lab jobs that weren\u2019t fun and a school project left unfinished. <a href="guest-maps.html">Look at their maps</a>.</p>
+  {said("shohini-ghose", "Your career is not going to be a one-track career. It\u2019s going to have lots of unexpected turns.", "[Dr. Shohini Ghose], quantum physicist")}
+  <p class="v-print"><a href="teach/visitors/My_Map_low-ink.pdf" data-track="My Map|view">Print a blank map (PDF)</a></p></section>
+</div></main>'''
+
+def my_map_print():
+    row = '<li><span class="ln full"></span><span class="ln full"></span><p class="tg">Spark &nbsp; Fork &nbsp; Turn &nbsp; Leap</p></li>'
+    return f'''<style>.mp{{list-style:none;padding:0;margin-top:4pt}}.mp li{{position:relative;padding:0 0 7pt 30pt;margin:0}}.mp li::before{{content:"";position:absolute;left:3pt;top:8pt;width:13pt;height:13pt;border:1.5pt solid #000;border-radius:50%}}.mp li:not(:last-child)::after{{content:"";position:absolute;left:10pt;top:25pt;bottom:-6pt;border-left:2pt dotted #000}}.mp .ln{{display:block;height:23pt}}.tg{{font-size:11pt;margin-top:3pt}}</style>
+<h1>My map</h1>
+<p class="sub">Classes, jobs, clubs, helping at home and small moments all count.</p>
+<p>Name: <span class="ln"></span></p>
+<p style="margin-top:6pt">For each stop, write <strong>what happened</strong>, then <strong>why it matters to you</strong>. Circle a label if one fits.</p>
+<ol class="mp">{row * 5}</ol>
+<p><strong>Next, I might try:</strong></p><p><span class="ln full"></span></p>
+<h2>Stuck? Start here</h2>
+<ul>{"".join(f"<li><strong>{a}:</strong> {e(b)}</li>" for a, b in STUCK)}</ul>'''
