@@ -10,6 +10,24 @@ e = html.escape
 LESSONS = {L["slug"]: L for m in (q1, q2, q3, q4) for L in m.LESSONS}
 FILES = [("teacher-pack", "Teacher pack"), ("student-worksheet", "Student worksheet"), ("clip-transcript", "Printed clips")]
 
+# "What do you teach?" buttons, and the subjects in each lesson\u2019s "fits" line that belong to each. Teach This links here too (lessons.html#for-statistics).
+SUBJECTS = [("statistics", "Statistics and math", "statistics, math, research methods"), ("computer-science", "Computer science", "computer science"),
+            ("civics", "Civics and law", "civics, government, law"), ("history", "History", "u.s. history, world history"),
+            ("economics", "Economics and money", "economics, personal finance"), ("english", "English and media", "english, media literacy"),
+            ("psychology", "Psychology and sociology", "psychology, sociology, global studies, education"), ("biology", "Biology and health", "biology, health science"),
+            ("physics", "Physics and space", "physics, physical science, astronomy, earth and space science"), ("chemistry", "Chemistry", "chemistry"),
+            ("environment", "Environmental science", "environmental science"), ("arts", "Art and philosophy", "art and design, philosophy"),
+            ("advisory", "Advisory and careers", "advisory, career readiness")]
+def subjects_of(L):
+    """The button ids a lesson belongs to. Stops the build if a lesson names a subject no button covers."""
+    out = []
+    for x in (x.strip().lower() for x in L["fits"].split(",")):
+        k = next((k for k, _, words in SUBJECTS if x in words.split(", ")), None)
+        if not k: sys.exit(f"lessons.py: add the subject \u201c{x}\u201d to SUBJECTS")
+        if k not in out: out.append(k)
+    return out
+def for_subject(k): return [s for s, L in LESSONS.items() if k in subjects_of(L)]
+
 def text(s):
     """Straight quotes in the lesson files become curly ones, and **bold** marks go away."""
     out, open_ = "", True
@@ -31,7 +49,7 @@ def body(series, gs, q_icon, guest_href):
                 f = f'teach/lessons/{g["slug"]}_{k}'; sr = f'<span class="sr-only"> for {e(title)}</span>'
                 links += f'<li><span>{name}</span> <a href="{f}.pdf" data-track="Lesson {e(g["name"])} {k}|view"><span class="sr-only">{name} </span>PDF{sr}</a> <a href="{f}.docx" download data-track="Lesson {e(g["name"])} {k}|download"><span class="sr-only">{name} </span>Word{sr}</a></li>'
             warn = f'<p class="clip-heads"><strong>Before you play it:</strong> {e(text(L["warn"]))}</p>' if L.get("warn") else ""
-            li += f'''<li class="clip lesson" id="{g["slug"]}">
+            li += f'''<li class="clip lesson" id="{g["slug"]}" data-s="{" ".join(subjects_of(L))}">
       <div class="clip-text"><h3>{e(title)}</h3>
         <p class="clip-who"><a href="{guest_href(g)}">{e(g["name"])}</a>{clip_guide._fn(g)}</p>
         <p class="lesson-fits">{e(L["fits"])}</p>
@@ -44,6 +62,7 @@ def body(series, gs, q_icon, guest_href):
 </div></section>
 '''
     nav = "".join(f'<a class="btn" href="#q{q}">{e(series[q]["short"])}</a>' for q in series)
+    pick = "".join(f'<button type="button" class="btn" data-s="{k}" aria-pressed="false">{e(n)} <span class="pick-n">{len(for_subject(k))}<span class="sr-only"> lesson{"s" * (len(for_subject(k)) > 1)}</span></span></button>' for k, n, _ in SUBJECTS)
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For teachers</p>
@@ -51,7 +70,12 @@ def body(series, gs, q_icon, guest_href):
   <p class="lede">One full class for every Year 1 interview. Play three short clips, do an activity and write one paragraph.</p>
   <nav class="qnav" aria-label="Jump to a series">{nav}</nav>
 </div></div>
-<section aria-labelledby="in"><div class="wrap">
+<section class="subj-sec" id="subjects" aria-labelledby="teach" hidden><div class="wrap">
+  <h2 id="teach">What do you teach?</h2>
+  <div class="subj-pick" role="group" aria-labelledby="teach">{pick}</div>
+  <div class="pick-on" hidden><p role="status"></p><button type="button" class="btn">Show every lesson</button></div>
+</div></section>
+<section aria-labelledby="in" class="pick-off"><div class="wrap">
   <h2 id="in">What you get</h2>
   <div class="ways">
     <div><h3>Teacher pack</h3><p>A 45 or 50-minute plan, discussion questions, answers, a scoring guide and standards.</p></div>
