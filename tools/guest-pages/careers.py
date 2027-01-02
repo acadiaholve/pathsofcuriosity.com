@@ -12,7 +12,7 @@ Duties and training come from My Next Move and O*NET OnLine (U.S. Department of 
 Pay, schooling and outlook are in career_facts.json: run fetch_career_facts.py once a year, then the build.
 """
 import html, json, pathlib, re, sys
-import connect
+import connect, started
 from guest_quotes import said
 from job_games import GAMES
 from game_notes import note as game_note
@@ -590,6 +590,12 @@ def game(c):
     <h2 id="jg-h">Try the job</h2><p class="jg-q">{e(q)}</p><p class="jg-how">{e(n["how"])}</p><div class="jg-area"></div><p class="jg-out" role="status"></p><p class="jg-why"><b>On the job</b> <span>{e(n["why"])}</span></p>
     <script type="application/json" id="job-game-data">{blob}</script></div>'''
 
+def started_block(slug, up):
+    """"Where our guests started": the first majors and turns of guests who do this job or have done it (started.py)"""
+    star = lambda g: '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g in FAMILY else ""
+    li = "".join(f'<li><h4><a href="{up}guests/{g}.html">{e(s["name"])}</a>{star(g)}</h4><p>{e(s["path"])} Now: {e(s["now"])}.</p></li>' for g, s in started.for_job(slug))
+    return f'<div class="c-screen"><h3 class="mj-h">Where our guests started</h3><ul class="c-paths c-start">{li}</ul></div>' if li else ""
+
 def career_body(c, gs, qr):
     up = "../"; f = facts(c)
     q = SERIES_OF[c["slug"]]; field = SERIES[q]["title"]
@@ -611,7 +617,7 @@ def career_body(c, gs, qr):
 <li><a href="{ONETL}{c["onet"]}">{e(f["title"])} on O*NET OnLine</a> <span>the full details</span></li>''' if f else '<li><a href="https://www.mynextmove.org/">Search My Next Move</a> <span>the U.S. Department of Labor\u2019s free career site for students</span></li>'
     heard = [gs[s] for s in guests_of(c)]
     listen = "".join(f'<li><a class="btn" href="{up}guests/{g["slug"]}.html">{e(g["name"])}</a></li>' for g in heard)
-    fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c)) else ""
+    fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c) + [g for g, _ in started.for_job(c["slug"])]) else ""
     order = list(SHOWN[q]); i = order.index(c["slug"])
     same = [BY[s] for s in sorted(order, key=lambda s: abs(order.index(s) - i))[1:6]]
     rel = "".join(f'<li><a href="{x["slug"]}.html">{e(x["name"])}</a> <span>{SCHOOL[x["school"]]}</span></li>' for x in same)
@@ -631,7 +637,7 @@ def career_body(c, gs, qr):
   <div><h2>The facts</h2><dl class="c-facts">{pay_block(c)}</dl>{note}{stamp}</div>
 </div></section>
 <section class="band alt" aria-labelledby="in"><div class="wrap">
-  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>{maj}
+  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>{started_block(c["slug"], up)}{maj}
 </div></section>
 {who}{ai}
 <section aria-labelledby="try"><div class="wrap">
