@@ -6,7 +6,7 @@ then run tools/a11y/fix_pdf_tags.py on them.
 Guest quotes must match the transcript word for word: said() in guest_quotes.py stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
-import majors
+import ai_pages, career_day_page, compare_jobs, majors, map_pages, money_pages, student_year, teacher_tools
 from guest_quotes import said
 from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
@@ -25,10 +25,19 @@ def hero(eyebrow, h1, lede, art):
 # Flat drawings for the top of each page: the majors guide's style
 _svg = lambda x: f'<svg viewBox="0 0 250 150" width="250" height="150" aria-hidden="true">{x}</svg>'
 ART = {
+ "steps": _svg('<g stroke="#fff" stroke-width="3"><rect x="14" y="112" width="52" height="30" rx="6" fill="#f2c14e"/><rect x="70" y="86" width="52" height="56" rx="6" fill="#139a83"/><rect x="126" y="60" width="52" height="82" rx="6" fill="#2f62d9"/><rect x="182" y="34" width="52" height="108" rx="6" fill="#0f38a0"/></g><path d="M208 30V6l24 8-24 8" fill="#f2c14e" stroke="#0a1140" stroke-width="4" stroke-linejoin="round"/>'),
  "letter": _svg('<path d="M30 70 125 18l95 52v80H30z" fill="#0f38a0"/><rect x="52" y="30" width="146" height="110" rx="5" fill="#fff"/><path d="M70 52h64M70 68h108M70 82h108M70 96h72" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M30 70l95 56 95-56v80H30z" fill="#2f62d9"/><path d="M30 150l78-34M220 150l-78-34" stroke="#0f38a0" stroke-width="3"/><circle cx="178" cy="50" r="13" fill="#f2c14e"/>'),
  "signs": _svg('<g stroke="#0a1140" stroke-width="7" stroke-linecap="round"><path d="M48 80v70M125 66v84M202 80v70"/></g><rect x="14" y="36" width="68" height="50" rx="9" fill="#0f38a0"/><rect x="84" y="16" width="82" height="58" rx="9" fill="#fff"/><rect x="168" y="36" width="68" height="50" rx="9" fill="#139a83"/><g font-family="Georgia,serif" font-weight="700" text-anchor="middle"><text x="48" y="70" font-size="26" fill="#fff">AI</text><text x="125" y="53" font-size="24" fill="#0a1140">both</text></g><circle cx="202" cy="53" r="8" fill="#fff"/><path d="M186 78c0-20 32-20 32 0z" fill="#fff"/>'),
  "cards": _svg('<g transform="rotate(-9 62 100)"><rect x="24" y="40" width="70" height="100" rx="9" fill="#fff"/><path d="M40 62h38M40 76h28" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M34 52l50 76M84 52l-50 76" stroke="#d8453a" stroke-width="7" stroke-linecap="round"/></g><rect x="92" y="28" width="70" height="108" rx="9" fill="#0f38a0"/><path d="M108 52h38M108 66h26" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><circle cx="127" cy="102" r="15" fill="#f2c14e"/><g transform="rotate(9 200 100)"><rect x="164" y="40" width="70" height="100" rx="9" fill="#139a83"/><path d="M180 62h38M180 76h28" stroke="#d6f5ef" stroke-width="6" stroke-linecap="round"/><path d="M186 118l14-26 14 26z" fill="#fff"/></g>'),
  "talk": _svg('<path d="M20 12h104a13 13 0 0 1 13 13v58a13 13 0 0 1-13 13H62l-25 22V96H20A13 13 0 0 1 7 83V25a13 13 0 0 1 13-13z" fill="#0f38a0"/><path d="M58 42c0-17 28-17 28 0 0 11-14 11-14 22" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="72" cy="79" r="5" fill="#fff"/><path d="M130 62h98a13 13 0 0 1 13 13v36a13 13 0 0 1-13 13h-12v22l-26-22h-60a13 13 0 0 1-13-13V75a13 13 0 0 1 13-13z" fill="#fff" stroke="#0a1140" stroke-width="2.5"/><path d="M136 84h84M136 102h52" stroke="#9db8ea" stroke-width="7" stroke-linecap="round"/>'),
+ "ways": _svg('<g fill="none" stroke="#0a1140" stroke-width="6" stroke-linecap="round"><path d="M125 146V112M125 112C125 84 38 104 38 66M125 112C125 90 96 96 96 52M125 112c0-22 29-16 29-60M125 112c0-28 87-8 87-46"/></g><circle cx="38" cy="50" r="19" fill="#f2c14e"/><circle cx="96" cy="32" r="19" fill="#0f38a0"/><circle cx="154" cy="32" r="19" fill="#139a83"/><circle cx="212" cy="50" r="19" fill="#2f62d9"/>'),
+ "coins": _svg('<path d="M8 118h234" stroke="#0a1140" stroke-width="6" stroke-linecap="round"/><g stroke="#fff" stroke-width="3"><rect x="24" y="92" width="52" height="24" rx="6" fill="#f2c14e"/><rect x="98" y="68" width="52" height="24" rx="6" fill="#139a83"/><rect x="98" y="92" width="52" height="24" rx="6" fill="#f2c14e"/><rect x="172" y="44" width="52" height="24" rx="6" fill="#2f62d9"/><rect x="172" y="68" width="52" height="24" rx="6" fill="#139a83"/><rect x="172" y="92" width="52" height="24" rx="6" fill="#f2c14e"/></g><path d="M198 10 232 24l-34 14-34-14z" fill="#0a1140"/><path d="M232 24v16" stroke="#0a1140" stroke-width="4" stroke-linecap="round"/>'),
+ "abc": _svg('<rect x="22" y="26" width="92" height="112" rx="9" fill="#0f38a0"/><rect x="136" y="26" width="92" height="112" rx="9" fill="#fff"/><path d="M125 30v112" stroke="#0a1140" stroke-width="7" stroke-linecap="round"/><text x="68" y="86" font-family="Georgia,serif" font-weight="700" font-size="40" fill="#fff" text-anchor="middle">Aa</text><path d="M40 106h56M40 120h36" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M154 52h56M154 70h40M154 92h56M154 110h30" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><circle cx="206" cy="116" r="13" fill="#f2c14e"/>'),
+ "drawers": _svg('<rect x="40" y="14" width="170" height="130" rx="9" fill="#0f38a0"/><g fill="#fff"><rect x="52" y="26" width="146" height="32" rx="5"/><rect x="52" y="64" width="146" height="32" rx="5"/><rect x="52" y="102" width="146" height="32" rx="5"/></g><path d="M113 42h24M113 80h24M113 118h24" stroke="#0a1140" stroke-width="5" stroke-linecap="round"/><circle cx="72" cy="42" r="7" fill="#f2c14e"/><circle cx="72" cy="80" r="7" fill="#139a83"/><circle cx="72" cy="118" r="7" fill="#2f62d9"/>'),
+ "bell": _svg('<rect x="20" y="22" width="150" height="96" rx="8" fill="#0f38a0"/><path d="M40 46h74M40 64h100M40 82h58" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><path d="M20 126h150" stroke="#0a1140" stroke-width="7" stroke-linecap="round"/><circle cx="196" cy="98" r="38" fill="#fff" stroke="#0a1140" stroke-width="5"/><path d="M196 74v24l16 10" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
+ "scales": _svg('<rect x="18" y="26" width="98" height="116" rx="9" fill="#fff"/><rect x="134" y="26" width="98" height="116" rx="9" fill="#0f38a0"/><circle cx="67" cy="54" r="15" fill="#f2c14e"/><circle cx="183" cy="54" r="15" fill="#139a83"/><path d="M36 88h62M36 104h44M36 120h54" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M152 88h50M152 104h62M152 120h36" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/>'),
+ "tables": _svg('<g stroke="#0a1140" stroke-width="5" stroke-linecap="round"><path d="M20 140l8-34M88 140l-8-34M162 140l8-34M230 140l-8-34M91 92l8-28M159 92l-8-28"/></g><rect x="10" y="98" width="88" height="14" rx="5" fill="#0f38a0"/><rect x="152" y="98" width="88" height="14" rx="5" fill="#139a83"/><rect x="82" y="54" width="86" height="13" rx="5" fill="#2f62d9"/><path d="M34 98l8-36h28l8 36z" fill="#f2c14e"/><path d="M176 98l8-36h28l8 36z" fill="#f2c14e"/><path d="M107 54l7-36h24l7 36z" fill="#f2c14e"/><path d="M48 76h16M190 76h16M118 32h16" stroke="#0a1140" stroke-width="5" stroke-linecap="round"/>'),
+ "think": _svg('<rect x="18" y="58" width="124" height="82" rx="8" fill="#fff"/><path d="M36 80h74M36 96h88M36 112h52" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M104 118 156 66l14 14-52 52-19 5z" fill="#f2c14e"/><path d="M156 66l14 14" stroke="#0a1140" stroke-width="4"/><path d="M150 10h78a11 11 0 0 1 11 11v32a11 11 0 0 1-11 11h-26l-16 16V64h-36a11 11 0 0 1-11-11V21a11 11 0 0 1 11-11z" fill="#139a83"/><path d="M182 30c0-10 17-10 17 0 0 7-8 7-8 12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="191" cy="52" r="3.4" fill="#fff"/>'),
  "mic": _svg('<rect x="28" y="30" width="150" height="100" rx="10" fill="#0a1140"/><rect x="38" y="40" width="62" height="80" rx="5" fill="#c4f1ea"/><rect x="106" y="40" width="62" height="80" rx="5" fill="#fff3c4"/><circle cx="69" cy="70" r="13" fill="#0f38a0"/><path d="M47 120c0-38 44-38 44 0z" fill="#0f38a0"/><circle cx="137" cy="70" r="13" fill="#139a83"/><path d="M115 120c0-38 44-38 44 0z" fill="#139a83"/><path d="M12 150h182l-12-20H24z" fill="#2f62d9"/><rect x="204" y="46" width="24" height="46" rx="12" fill="#2f62d9"/><path d="M196 74c0 34 40 34 40 0M216 100v50" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
 }
 
@@ -167,7 +176,7 @@ def teacher_page():
   <dl class="know-list v-know">
     <dt>20 minutes</dt><dd>Warm up, guess together, look back.</dd>
     <dt>Homework</dt><dd>The <a href="majors/challenge.html">three-major challenge</a>: pick three, vote and print a card.</dd>
-    <dt>Early finishers</dt><dd><a href="games.html">Try a small part of 44 jobs</a>.</dd>
+    <dt>Early finishers</dt><dd><a href="games.html">Try a small part of 47 jobs</a>.</dd>
     <dt>\u201cWill AI take my job?\u201d</dt><dd>\u201cNobody knows yet\u201d is an honest answer. Here is <a href="majors/for-counselors.html">what two studies found</a>.</dd>
     <dt>Standards</dt><dd>Common Core ELA {STD["sl1"][1]} (discussion) and {STD["sl4"][1]} (presenting evidence). We matched these ourselves.</dd>
   </dl>
@@ -313,7 +322,7 @@ def parent_page():
   <h2 id="more">Next step together</h2>
   <ul class="v-cols across">
     <li><h3><a href="families.html">Listen to an episode</a></h3><p>Pick one that fits your student.</p></li>
-    <li><h3><a href="games.html">Play a game</a></h3><p>Try a small part of 44 jobs.</p></li>
+    <li><h3><a href="games.html">Play a game</a></h3><p>Try a small part of 47 jobs.</p></li>
     <li><h3><a href="email-someone.html">Email someone</a></h3><p>Read it with them before they send it.</p></li>
   </ul>
 </section>
@@ -350,17 +359,77 @@ def guest_page():
 </div></main>"""
 
 PAGES = {
+ "this-year.html": dict(name="What to try this year", title="What to do in 9th, 10th, 11th and 12th grade to explore careers \u00b7 Paths of Curiosity",
+    desc="Small things to try in grades 9, 10, 11 and 12, each from a scientist, lawyer, doctor or economist we interviewed. Tick a few and print your list.",
+    body=lambda: student_year.year_page(hero, pdf_link), js=("this-year",), nav="start",
+    card=("this-year", "For grades 9 to 12", "What to Try This Year", "24 small things, each from a guest", "compass"),
+    search=("What to try this year, grades 9 to 12", "24 small things, each from a guest.", "freshman sophomore junior senior 9th 10th 11th 12th grade checklist to do first steps summer explore careers high school timeline")),
+ "my-plan.html": dict(name="My plan", title="One-page career plan for high school students, free to print \u00b7 Paths of Curiosity",
+    desc="Put one job, one way in and one next step on a single page and print it for yourself, your family or your counselor. Nothing you type is saved.",
+    body=lambda: student_year.plan_page(hero, pdf_link), js=("my-plan",), nav="start",
+    card=("my-plan", "For students", "My Plan, on One Page", "One job, one way in and one next step", "map"),
+    search=("My plan, on one page", "One job, one way in and one next step.", "career plan template worksheet printable goals goal setting counselor meeting postsecondary plan graduation individual learning plan summary")),
+ "compare-jobs.html": dict(name="Compare two jobs", title="Compare two jobs side by side: pay, schooling and AI \u00b7 Paths of Curiosity",
+    desc="Put two of 47 jobs side by side: what you might do, typical pay, usual schooling, outlook, what AI is changing and one thing to try.",
+    body=lambda: compare_jobs.page(hero), js=("compare-jobs",), nav="start",
+    card=("compare-jobs", "For students", "Compare Two Jobs", "Pay, schooling, outlook and what AI is changing", "compass"),
+    search=("Compare two jobs side by side", "Pay, schooling, outlook and AI.", "versus vs difference between careers which job should i choose better salary school side by side")),
+ "find.html": dict(name="Find something to use", title="AI and careers activities, lessons and handouts: find what you need \u00b7 Paths of Curiosity",
+    desc="Pick what you need and get a list: a 10-minute clip, a short activity, a full class or something to print, by subject, for teachers and counselors.",
+    body=lambda: teacher_tools.find_page(hero, pdf_link), js=("find",), nav="teach",
+    card=("find", "For teachers and counselors", "Find Something to Use", "A clip, an activity, a full class or a handout", "compass"),
+    search=("Find a lesson, activity or handout", "Pick the kind, the time and the subject.", "filter browse all resources ten minute 10-minute activity worksheet printable class period bell ringer warm up advisory materials quick")),
+ "substitute.html": dict(name="Substitute plan", title="Substitute teacher plan: a 45-minute class on AI and work \u00b7 Paths of Curiosity",
+    desc="A no-prep, 45-minute class for a substitute teacher, grades 9 to 12: pick one of four short clips, follow six steps and hand out one page.",
+    body=lambda: teacher_tools.sub_page(hero, pdf_link), js=(), nav="teach",
+    card=("substitute", "For substitute teachers", "A 45-Minute Class, Ready to Go", "One clip, six steps and one page to hand out", "board"),
+    search=("A plan for a substitute teacher", "45 minutes, no prep.", "sub plans emergency no prep absent cover lesson folder")),
+ "ai-words.html": dict(name="AI words", title="AI words in plain English: a glossary for students \u00b7 Paths of Curiosity",
+    desc=f"{ai_pages.COUNT} AI words explained in one line each, from algorithm to token, with a guest using each one, a short quiz and a class handout.",
+    body=lambda: ai_pages.words_page(hero, pdf_link), js=("careers",), css=("job-games",), nav="start",
+    card=("ai-words", "For students and teachers", "AI Words in Plain English", "What each one means, and a guest who used it", "book"),
+    search=("AI words in plain English", "What algorithm, model, token and more mean.", "glossary vocabulary definitions dictionary terms define meaning " + " ".join(w[0].lower() for _, ws in ai_pages.WORDS for w in ws))),
+ "ai-for-school.html": dict(name="AI for schoolwork", title="How to use AI for schoolwork and still learn \u00b7 Paths of Curiosity",
+    desc="Five good habits, six things to ask AI that keep you thinking, how to credit it, and what studies have found about AI and learning.",
+    body=lambda: ai_pages.school_page(hero, pdf_link), js=("careers",), css=("job-games",), nav="start",
+    card=("ai-for-school", "For students", "Use AI for Schoolwork, and Still Learn", "Five habits and six things to ask", "compass"),
+    search=("Use AI for schoolwork, and still learn", "Five habits and six things to ask.", "chatgpt claude gemini homework essay cheating plagiarism study tips prompts cite citation mla apa policy honest tutor")),
+ "guest-maps.html": dict(name="Every guest\u2019s map", title="Career path examples: how 24 guests got there \u00b7 Paths of Curiosity",
+    desc="See the real paths of 24 scientists, lawyers, doctors and economists side by side. Filter by first major, switching majors or going back to school.",
+    body=map_pages.maps_page, js=("guest-maps",), nav="start",
+    card=("guest-maps", "For students", "Every Guest\u2019s Map", "24 real paths, from college to today", "map"),
+    search=("Every guest\u2019s map", "24 real paths, side by side.", "career path journey switched majors changed major back to school gap year law school medical school phd timeline")),
+ "my-map.html": dict(name="Make your own map", title="Make your own career path map, free \u00b7 Paths of Curiosity",
+    desc="Students: map the classes, jobs, clubs and moments that got you here, then print it. Free, no account, and nothing you type is saved.",
+    body=map_pages.my_map_page, js=("my-map",), nav="start",
+    card=("my-map", "For students", "Make Your Own Map", "Put a few stops on your path, then print it", "map"),
+    search=("Make your own map", "Your classes, jobs and moments, on one card.", "my path finder career map template worksheet blank printable reflection timeline activity")),
+ "other-ways.html": dict(name="More ways in", title="Careers without a four-year college degree: where to start \u00b7 Paths of Curiosity",
+    desc="Apprenticeships, community college, certificates and the military: how each one works, what it costs, what to ask first and jobs it can lead to.",
+    body=lambda: money_pages.ways_page(hero, pdf_link), js=(), nav="start",
+    card=("other-ways", "For students", "More Ways In Than Four Years of College", "Four paths, what they cost and what to ask", "compass"),
+    search=("More ways in than four years of college", "Apprenticeships, community college, certificates, military.", "trade school trades vocational apprentice associate degree army navy air force marines enlist no college skip college transfer gi bill training alternative")),
+ "paying.html": dict(name="Paying for college or training", title="How to pay for college or training: what to do first \u00b7 Paths of Curiosity",
+    desc="Where the money comes from, five steps for high school seniors, what college really costs after grants, and free official tools. Checked every month.",
+    body=lambda: money_pages.pay_page(hero, pdf_link), js=(), nav="start",
+    card=("paying", "For students and families", "Paying for College or Training", "What to do first, and the free tools that help", "home"),
+    search=("Paying for college or training", "What to do first, with free official tools.", "money cost tuition financial aid fafsa pell grant scholarship scholarships loan loans debt work-study afford free price scam")),
  "email-someone.html": dict(name="Email someone", title="How to email someone whose job you like \u00b7 Paths of Curiosity",
     desc="Write a short email to someone whose job you like: fill in five blanks, ask one good question, stay safe, and know what to do if nobody answers.",
     body=email_page, js=("email-helper",), nav="start",
     card=("email-someone", "For students", "Email Someone Whose Job You Like", "Fill in five blanks and ask one good question", "mail"),
     search=("Email someone whose job you like", "Fill in five blanks and copy your email.", "write letter contact professional mentor network informational interview reach out shadow volunteer")),
- "who-does-the-job.html": dict(name="Who does the job", title="AI and jobs: a 45-minute class plan \u00b7 Paths of Curiosity",
+ "who-does-the-job.html": dict(name="Who does the job", title="AI and jobs lesson plan: one 45-minute class \u00b7 Paths of Curiosity",
     desc="A free, ready-to-teach class: students guess what AI does at work, dig into one college major in groups, and argue a side. Plan, answers and student sheet.",
     body=teacher_page, js=("visitors",), nav="teach",
     card=("who-does-the-job", "For teachers", "One Class: Who Does the Job?", "Students guess what AI does at work, then argue about it", "board"),
     search=("One class: who does the job?", "A 45-minute class about AI and work.", "teacher lesson plan majors debate activity sub plan advisory")),
- "undecided.html": dict(name="Undecided workshop", title="A workshop for undecided college students \u00b7 Paths of Curiosity",
+ "career-day.html": dict(name="Career Day in a Box", title="Free career day activities for high school \u00b7 Paths of Curiosity",
+    desc="Two free 45-minute career day kits for schools and libraries, with no speakers to book: video guests, table signs, slides, a poster and student passports.",
+    body=lambda: career_day_page.body(hero, plan), js=(), nav="teach",
+    card=("career-day", "For schools and libraries", "Career Day in a Box", "45 minutes, five tables and no speakers to book", "board"),
+    search=("Career Day in a Box", "A ready-to-run career day for a school or library.", "career day ideas activities games career fair event expo poster slides signs passport middle school high school librarian counselor teacher kit printable")),
+ "undecided.html": dict(name="Undecided workshop", title="Undecided major workshop: free, 30 minutes \u00b7 Paths of Curiosity",
     desc="A free 30-minute workshop for college advisors: undecided students cross out a major, compare two and leave with one small test to run.",
     body=advisor_page, js=(), nav="",
     card=("undecided", "For college advisors", "Undecided? Cross One Out", "A 30-minute workshop for undecided students", "compass"),
@@ -376,7 +445,15 @@ PAGES = {
     card=("your-interview", "For our guests", "What to Expect", "Before, during and after your interview", "mail"),
     search=("What to expect as a guest", "Before, during and after your interview.", "guest prepare squadcast recording")),
 }
-PRINTS = {"Email_Someone_low-ink.pdf": ("Email someone whose job you like", "email-someone.html", email_print),
+PRINTS = {"What_to_Try_This_Year_low-ink.pdf": ("What to try this year", "this-year.html", student_year.year_print),
+ "My_Plan_low-ink.pdf": ("My plan, on one page", "my-plan.html", student_year.plan_print),
+ "Substitute_Plan_low-ink.pdf": ("A 45-minute class, ready to go", "substitute.html", teacher_tools.sub_print),
+ "AI_Words_low-ink.pdf": ("AI words in plain English", "ai-words.html", ai_pages.words_print),
+ "Using_AI_for_Schoolwork_low-ink.pdf": ("Use AI for schoolwork, and still learn", "ai-for-school.html", ai_pages.school_print),
+ "More_Ways_In_low-ink.pdf": ("More ways in than four years of college", "other-ways.html", money_pages.ways_print),
+ "Paying_for_College_or_Training_low-ink.pdf": ("Paying for college or training", "paying.html", money_pages.pay_print),
+ "My_Map_low-ink.pdf": ("My map", "my-map.html", map_pages.my_map_print),
+ "Email_Someone_low-ink.pdf": ("Email someone whose job you like", "email-someone.html", email_print),
  "Who_Does_the_Job_low-ink.pdf": ("Who does the job? A 45-minute class", "who-does-the-job.html", teacher_print),
  "Undecided_Workshop_low-ink.pdf": ("Undecided? Cross one out: a 30-minute workshop", "undecided.html", advisor_print),
  "Questions_at_Home_low-ink.pdf": ("Questions to ask at home", "talk-at-home.html", parent_print)}

@@ -82,6 +82,7 @@
       if (F) { if (!F.on) only(F); t.scrollIntoView(); }
       return F;
     }
+    window.foldFirst = function () { only(folds[0]); };
     window.foldOpen = function (q) { folds.forEach(function (x) { set(x, q === 'all' || x.el.getAttribute('data-q') === q); }); };
     // start with the first series that has something to play or open
     only(folds.filter(function (x) { return x.list.querySelector('.btns a, a.btn, .lesson-files a'); })[0] || folds[0]);
@@ -95,6 +96,28 @@
     });
     window.addEventListener('hashchange', function () { go(location.hash); });
     if (go(location.hash)) window.addEventListener('load', function () { go(location.hash); });
+  })();
+
+  // Lessons page: "What do you teach?" shows only the lessons for one subject. lessons.html#for-statistics opens one directly.
+  (function () {
+    var box = document.getElementById('subjects'); if (!box || !document.querySelector('.lesson[data-s]')) return;
+    var bs = [].slice.call(box.querySelectorAll('.subj-pick button')), on = box.querySelector('.pick-on'), say = on.querySelector('p'), cards = [].slice.call(document.querySelectorAll('.lesson[data-s]'));
+    box.hidden = false;
+    function pick(k) {
+      var n = 0, b = bs.filter(function (x) { return x.getAttribute('data-s') === k; })[0];
+      if (!b) k = '';
+      bs.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      cards.forEach(function (c) { var ok = !k || c.getAttribute('data-s').split(' ').indexOf(k) > -1; c.hidden = !ok; if (ok) n++; });
+      [].forEach.call(document.querySelectorAll('[data-fold]'), function (w) { w.parentNode.hidden = !w.querySelector('.lesson:not([hidden])'); w.classList.toggle('picked', !!k); });
+      [].forEach.call(document.querySelectorAll('.pick-off, .hero .qnav'), function (x) { x.hidden = !!k; });
+      if (window.foldOpen) { if (k) window.foldOpen('all'); else window.foldFirst(); }
+      on.hidden = !k;
+      say.textContent = k ? (n === 1 ? '1 lesson fits ' : n + ' lessons fit ') + b.firstChild.textContent.trim() + '.' : '';
+    }
+    bs.forEach(function (b) { b.addEventListener('click', function () { pick(b.getAttribute('aria-pressed') === 'true' ? '' : b.getAttribute('data-s')); }); });
+    on.querySelector('button').addEventListener('click', function () { pick(''); bs[0].focus(); });
+    function go() { var m = /^#for-([a-z-]+)$/.exec(location.hash); if (m) { pick(m[1]); box.scrollIntoView(); } else if (location.hash.length > 1 && !on.hidden) pick(''); }
+    window.addEventListener('hashchange', go); go();
   })();
 
   // Phone menu (same behavior as the home page)

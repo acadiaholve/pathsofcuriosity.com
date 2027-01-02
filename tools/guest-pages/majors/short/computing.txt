@@ -25,7 +25,8 @@ p|Know what might explode|Someone in the room has to.
 arg|AI finds a new molecule. Who owns it?|The AI’s owner?|They built the tool.|A person?|Patent laws recognize only human inventors.|It isn’t settled.
 fit|Mixing things|Being careful|Asking what stuff is made of
 try|Cabbage chemistry|Soak red cabbage in hot water. Add a little to vinegar, baking soda and lemon juice. Watch the colors.|Why it works|0
-ph|Cabbage water changes color. Drop something in.
+ph|Purple cabbage water changes color. Can you crack the code?
+say|artemis-spyrou|The number of neutrons doesn’t change the element, but it changes the isotope.|physicist who makes rare isotopes
 near|biochemistry-and-molecular-biology|materials-science-and-engineering|chemical-engineering|food-science
 @cybersecurity
 a|Write a scam email with no spelling mistakes|AI can do this now, so “look for typos” doesn’t work anymore.
@@ -35,6 +36,7 @@ arg|Who gains more from AI?|The attackers|Better scams, faster.|The defenders|Th
 fit|Thinking like a burglar|Puzzles|Keeping people safe
 try|Play Bandit|It’s a free game that teaches security one level at a time. Only practice on systems that invite you in.|Start level 0|0
 cipher|A secret message! Slide until you can read it.|PHHW PH DW WKH OLEUDUB
+say|nathan-wessler|there are many really smart people with computer science degrees and engineering backgrounds working on those protections at a technical level.|privacy lawyer at the ACLU, on keeping data private and secure
 near|computer-science|information-technology-and-information-systems|criminal-justice-and-criminology|mathematics
 @information-science
 b|Catch a chatbot making things up|Researchers built a method that warns when one is probably inventing an answer.
@@ -45,6 +47,7 @@ fit|Finding things|Helping people|Asking where that came from
 try|Check its homework|Ask a chatbot about your town’s history and ask for sources. Look up each one. How many are real?
 pick|Two websites disagree. What should you do first?|Pick the nicer-looking one=Looks are cheap.|Pick the first result=First doesn’t mean right.|*See who wrote each one=Yes. Then look for a third source.
 play|spot|Follow one story from the study to your phone. Tap the line where it stops being true.|Study: “In a group of 30 students, those who ate chocolate scored slightly higher on one quiz.”=0=Small and careful. That’s how a study should sound.|News: “Chocolate eaters did a little better on a quiz, small study finds.”=0=Shorter, but still fair.|Blog: “Chocolate makes you smarter, study shows.”=1=Yes. The study saw two things happen together. It never showed that one caused the other.|Post: “Eat chocolate before every test!”=0=Bad advice, but it only repeats a mistake that was already there. Go back one step.
+say|ramesh-srinivasan|An algorithm is a recipe, a set of rules applied to a body of data.|UCLA professor
 near|history|data-science-and-analytics|human-computer-interaction|communication-and-media-studies
 @physics
 a|Decide in 50 billionths of a second|Particle smashers make too much data to keep. One team’s AI flags the odd events that fast.
@@ -65,6 +68,7 @@ arg|AI lets anyone run an analysis. Good news?|Yes|More people can ask questions
 fit|Games of chance|Doubting headlines|Patterns
 try|Flip a coin|Flip it 20 times and count the heads. Do that ten times. How often did you get exactly 10?|Play with real data|0
 coins|Flip 20 coins. How often do you get exactly 10 heads?
+say|julia-adler-milstein|for someone who really loves math, it’s a great career, because I get to use math every day, but it’s not just number crunching.|health researcher, on doing research
 near|mathematics|data-science-and-analytics|actuarial-science|public-health
 @data-science-and-analytics
 b|Clean up messy data|Teams tested 26 AI models on data work. They found real strengths and clear weaknesses.
@@ -85,6 +89,7 @@ fit|Building with a team|Fixing it again|Making things people use
 try|Program a sandwich|Write exact instructions. A friend follows them word for word. What went wrong?|Build with Scratch|0
 pick|Your app crashes for one user. What’s your first question?|“Is it your fault?”=They’ll love that. Try again.|*“What did you do just before?”=Yes. If you can make it happen again, you can fix it.|“Can you use another app?”=Tempting!
 play|bisect|Version 1 works. Version 100 crashes. Which version broke it?|Find it in as few tests as you can.
+say|brian-oshea|it’s really important to know how to program, so that when the tools don’t work correctly, you have some idea of why.|who simulates galaxies
 near|computer-science|game-design|computer-engineering|human-computer-interaction
 @game-design
 b|Write side stories for a role-playing game|Researchers built AI that does it, with checks to keep the characters consistent.
@@ -105,6 +110,7 @@ fit|Math with money in it|“What if?”|Planning ahead
 try|Insure a water bottle|How often do they get lost at your school? What do they cost? What would you charge?|About the job|0
 pick|100 students each risk losing a $20 bottle. About 10 will. What’s the least you can charge each and break even?|$20=You’d make a fortune. Nobody would buy it.|*$2=Yes. 10 bottles × $20 = $200, split 100 ways.|20 cents=You’d run out of money fast.
 play|insure|Run a water bottle insurance company. What will you charge each student?
+say|berkeley-dietvorst|it’s really important to remember that a prediction is just part of a decision.|who studies how people use predictions
 near|mathematics|finance|statistics|economics
 @astronomy-and-astrophysics
 a|Sort millions of alerts from the sky|The Rubin Observatory in Chile expects to send up to seven million a night. Software, including AI, will sort them.

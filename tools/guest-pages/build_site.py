@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests, next_guests, released_next_guests
 from quarter_icons import icon as q_icon
-import site_data, search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors
+import lesson_pages, paths, quote_times, site_data, search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors, started
 import explore, games, visitor_pages, guest_pick
 from listening_notes import BEFORE
 from press_quotes import QUOTES
@@ -48,6 +48,21 @@ PF_ICONS = {
     "today": '<path d="M5 21V4"/><path d="M5 4h11l-2.5 4L16 12H5"/>',
 }
 PF_KIND = {"studied": "Studied", "job": "Worked", "moment": "Moment", "today": "Today"}
+def watch(g, quote, a=" \u00b7 ", b=""):
+    """A link to the moment of the guest's video where they say this. These quotes are lightly edited, so the match is a close one."""
+    if not transcripts.has(g): return ""  # a new guest gets these links once the transcript is up
+    at = quote_times.link(g["slug"], quote, edited=True)
+    return f'{a}<a href="{at[0]}">Watch this moment<span class="sr-only"> on YouTube, at</span> ({at[1]})</a>{b}' if at else ""
+
+def hear_stop(g, headline):
+    """On a map: a link to the moment the guest talks about this stop (MOMENTS in paths.py)"""
+    words = paths.MOMENTS.get((g["slug"], headline))
+    if not words: return ""
+    url, at = quote_times.link(g["slug"], words)
+    return f'<a class="pf-hear" href="{url}"><span aria-hidden="true">\u25b6</span> Hear this part<span class="sr-only"> ({e(headline)}) on YouTube, at</span> ({at})</a>'
+
+# The small labels on a Path Finder, explained once above each map on the guest pages
+PF_KEY = [("Spark", "is an early interest"), ("Fork", "is a choice between paths"), ("Turn", "is a new direction"), ("Leap", "is a big step")]
 def pf_icon(k):
     return f'<svg class="ic" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{PF_ICONS[k]}</svg>'
 
@@ -276,7 +291,7 @@ def footer(up):
     <p>{FOOT_LICENSE}</p>
     <p>Follow the show on <a href="https://www.instagram.com/pathsofcuriositypod/">Instagram</a> and <a href="https://www.tiktok.com/@pathsofcuriositypod">TikTok</a></p>
   </div>
-  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Search</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}career-quiz.html">Career quiz</a><a href="{up}games.html">Games</a><a href="{up}careers.html">Career library</a><a href="{up}majors.html">100 college majors</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}how-we-make-it.html">How we make it</a><a href="{up}be-a-guest.html">Be a guest</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
+  <div class="footer-links"><div><p class="foot-h">Listen</p><a href="{up}episodes.html">All episodes</a><a href="{up}index.html#about">2027 season</a><a href="{up}year-1.html">2026 season</a><a href="{up}topic-finder.html">Search</a><a href="{up}transcripts.html">Transcripts</a></div><div><p class="foot-h">Students</p><a href="{up}start-here.html">Start here</a><a href="{up}career-quiz.html">Career quiz</a><a href="{up}this-year.html">What to try this year</a><a href="{up}games.html">Games</a><a href="{up}careers.html">Career library</a><a href="{up}majors.html">100 college majors</a><a href="{up}other-ways.html">More ways in</a><a href="{up}paying.html">Paying for it</a><a href="{up}ai-words.html">AI words</a><a href="{up}bookshelf.html">Guest Bookshelf</a><a href="{up}families.html">Families</a></div><div><p class="foot-h">Educators</p><a href="{up}find.html">Find something to use</a><a href="{up}teach-this.html">Teach This</a><a href="{up}lessons.html">Lessons</a><a href="{up}index.html#resources">Resources</a><a href="{up}counselors.html">Counselors</a><a href="{up}feedback.html">Classroom feedback</a></div><div><p class="foot-h">About</p><a href="{up}about.html">About us</a><a href="{up}how-we-make-it.html">How we make it</a><a href="{up}be-a-guest.html">Be a guest</a><a href="{up}press.html">Press</a><a href="mailto:pathsofcuriosity@gmail.com">Email us</a><a href="{up}privacy.html">Privacy</a><a href="{up}accessibility.html">Accessibility</a></div></div>
 </div></footer>
 <script src="{up}js/site.js?v={ver("js/site.js")}"></script>
 <script src="{up}js/pages.js?v={ver("js/pages.js")}"></script>
@@ -379,7 +394,7 @@ def guest_page(g, all_guests):
         photo = f'<img class="guest-photo guest-cover" src="../img/guests/{g["cover"]["file"]}" width="{cw}" height="{ch}" alt="{e(g["cover"]["alt"])}">'
     fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
     transcript = f'<p class="t-link"><a href="{transcripts.href(g, up)}">Read the transcript</a></p>' if transcripts.has(g) else ""
-    lesson = f'<p class="t-link"><a href="{up}lessons.html#{g["slug"]}">Teachers: get the free lesson</a></p>' if g["slug"] in lessons.LESSONS else ""
+    lesson = f'<p class="t-link"><a href="{up}{lessons.href(g["slug"])}">Teachers: get the free lesson</a></p>' if g["slug"] in lessons.LESSONS else ""
     # The short clip (with its own heads-up) and what to know before the full episode
     clip = CLIPS.get(spot); clip_line = ""
     if clip:
@@ -407,23 +422,26 @@ def guest_page(g, all_guests):
 </div></div></div>''')
     if g.get("key_quote"):
         out.append(f'''<section class="band alt" aria-label="Key quote"><div class="wrap">
-  <blockquote><p>\u201c{e(g['key_quote'])}\u201d</p></blockquote><p>{e(g['short'])}</p>
+  <blockquote><p>\u201c{e(g['key_quote'])}\u201d</p></blockquote><p>{e(g['short'])}{watch(g, g['key_quote'])}</p>
 </div></section>''')
     if g["has_pf"]:
         li = ""
-        for k, tag, h, line in g["path"]:
+        for k, tag, h, line in paths.web(g["slug"]):
             dest = k == "today"
             tg = f'<span class="pf-lbl">{e(tag)}</span>' if tag and not dest else ""
-            body = ('<span class="pf-lbl">Today</span>' if dest else "") + f'<div class="pf-hl"><h3><span class="vh">{PF_KIND[k]}: </span>{e(h)}</h3>{tg}</div>' + (f"<p>{rich(line)}</p>" if line else "")
+            body = ('<span class="pf-lbl">Today</span>' if dest else "") + f'<div class="pf-hl"><h3><span class="vh">{PF_KIND[k]}: </span>{e(h)}</h3>{tg}</div>' + (f"<p>{rich(line)}</p>" if line else "") + hear_stop(g, h)
             li += f'<li class="pf-stop{" dest" if dest else ""}"><span class="pf-mk">{pf_icon(k)}</span><div class="pf-box">{body}</div></li>'
+        used = [t for _, t, _, _ in g["path"][:-1]]
+        key = ", ".join(f"<b>{t}</b> {m}" for t, m in PF_KEY if t in used)
+        key = f'<p class="pf-key">{key}.</p>' if key else ""
         base = f"../path-finder/{pf_stem(g)}"
         out.append(f'''<section aria-labelledby="pf"><div class="wrap">
   <h2 id="pf">Path Finder <span class="tag">{label(g)}</span></h2>
-  <p class="pf-sub">From college to today: a few turning points along the way.</p>
+  <p class="pf-sub">From college to today: a few turning points along the way. <a href="../guest-maps.html">See every guest\u2019s map</a></p>{key}
   <div class="pf-grid">
     <ol class="pf-trail" aria-label="Turning points in {pron[1]} path"><svg class="pf-line" width="100%" height="100%" aria-hidden="true" focusable="false"><path d=""/></svg>{li}</ol>
     <div class="pf-side">
-      <div class="pf-quote"><span class="pf-lbl">{e(g['advice_label'])}</span><blockquote><p><span class="q">\u201c</span>{e(g['advice'])}<span class="q">\u201d</span></p></blockquote></div>
+      <div class="pf-quote"><span class="pf-lbl">{e(g['advice_label'])}</span><blockquote><p><span class="q">\u201c</span>{e(g['advice'])}<span class="q">\u201d</span></p></blockquote>{watch(g, g['advice'], "<p>", "</p>")}</div>
       <div class="pf-idea"><span class="pf-lbl">Big idea</span><h3>{e(g['big_idea'][0])}</h3><p>{e(g['big_idea'][1])}</p></div>
       <div class="pf-try"><span class="pf-lbl">Try this</span><p>{e(g['try_this'])}</p></div>
     </div>
@@ -546,12 +564,12 @@ def episodes_page(eps, gs, nxt, ngs):
     filt += f'<button class="btn" type="button" data-filter="{NEXT["key"]}" aria-pressed="false">{e(NEXT["title"])}</button>'
     n = len(eps) + len(nxt)
     y2 = "".join(ep_card(ep, nby.get((ep["q"], ep["ep"])), up, True) for ep in nxt)
-    return "".join([head(f"AI and careers podcast for students: all episodes{SUFFIX}", "Every episode of Paths of Curiosity in an AI World, grouped by year and series, with topic filters.", up, "All episodes"),
+    return "".join([head(f"Career podcast for high school students: all episodes{SUFFIX}", "Experts in health, law, economics and science tell students how AI is changing their jobs, and how they got there. Every episode, with topic filters.", up, "All episodes"),
         header(up, "episodes"),
         f'''<main id="main">
 <div class="hero"><div class="wrap">
   <h1>All episodes</h1>
-  <p class="lede">Listen in any order. Prefer to read? Open the <a href="transcripts.html" style="color:inherit">transcripts</a>, or search them with the <a href="topic-finder.html" style="color:inherit">topic finder</a>.</p>
+  <p class="lede">Our career podcast for students. Listen in any order. Prefer to read? Open the <a href="transcripts.html" style="color:inherit">transcripts</a>, or search them with the <a href="topic-finder.html" style="color:inherit">topic finder</a>.</p>
   <div class="filters" role="group" aria-label="Filter by topic">{filt}</div>
   <p id="filter-status" class="meta" role="status" data-noun="episodes" style="margin-top:10px">Showing {n} episodes.</p>
 </div></div>
@@ -591,7 +609,7 @@ def topic_page(q, eps, gs):
 </div></section>'''
     fam = f'<p class="note" id="family-note"><span aria-hidden="true">* </span>{e(s["family"])}</p>' if s.get("family") else ""
     tnav = "".join(f'<a class="btn" href="{SERIES[n]["topic"]}.html"{" aria-current=\"page\"" if n == q else ""}>{e(SERIES[n]["short"])}</a>' for n in SERIES)
-    return "".join([head(f"{s['title']} \u00b7 Paths of Curiosity in an AI World", f"Every Paths of Curiosity in an AI World series on {s['title']}: {s['areas']}.", up, f"Topic {s['short']}"),
+    return "".join([head(f"{search_text.TOPIC_TITLE[q]}: {s['title']}{SUFFIX}", f"Podcast interviews, lessons and a career map for students. {s['areas']}: every series we make on this topic.", up, f"Topic {s['short']}"),
         header(up, "topics"),
         f'''<main id="main">
 <div class="hero"><div class="wrap">
@@ -718,11 +736,11 @@ def pick_line(gs):
     return guest_pick.line(turn(gs), lambda g: teach_this.length(g["episode"]), guest_href)
 
 def start_page(gs):
-    return "".join([head(f"AI and your future career: where students can start{SUFFIX}", "Four steps for students: take a career quiz, hear from someone who does the job, see how they got there, and check the facts on a career.", "", "Start here"),
+    return "".join([head(f"Career exploration for high school students: start here{SUFFIX}", "Four steps for students: take a career quiz, hear from someone who does the job, see how they got there, and check the facts on a career.", "", "Start here"),
         header("", "start"), start_here.body(SERIES, q_icon, pick_line(gs)), footer("")])
 
 def teach_page(gs):
-    return "".join([head(f"Teach AI and careers: free classroom guides{SUFFIX}", "Free classroom guides, a one-class plan, student handouts and episodes by school subject, from Paths of Curiosity in an AI World.", "", "Teach This page"),
+    return "".join([head(f"Career exploration lessons and activities for high school{SUFFIX}", "Free lesson plans, career activities, slides and handouts on AI and real jobs, sorted by school subject and by how much time you have.", "", "Teach This page"),
         header("", "teach"), teach_this.body(SERIES, gs, q_icon, guest_href, turn(gs)), footer("")])
 
 def career_page(title, desc, up, page, body, extra="", game=False):
@@ -736,12 +754,12 @@ def career_page(title, desc, up, page, body, extra="", game=False):
 
 def career_pages(gs):
     by = {g["slug"]: g for g in gs}
-    out = {"careers.html": career_page(f"Career library: {len(careers.CAREERS)} jobs and how AI is changing work{SUFFIX}", f"{len(careers.CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, the ways in and what AI is changing.",
+    out = {"careers.html": career_page(f"Careers and AI: {len(careers.CAREERS)} jobs, what they pay and what\u2019s changing{SUFFIX}", f"{len(careers.CAREERS)} jobs our guests have done or talked about: what the work is like, what it pays, the ways in and what AI is changing.",
                                        "", "Career library", careers.library_body(by))}
     for old in careers.LEFT_OUT:
         out[f"careers/{old}.html"] = f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="UTF-8"/><title>Career library</title><meta name="robots" content="noindex"/>\n<link rel="canonical" href="{SITE}/careers.html"/>\n<meta http-equiv="refresh" content="0; url=../careers.html"/></head>\n<body><p>This page has moved. <a href="../careers.html">Open the career library</a>.</p></body></html>\n'
     for c in careers.CAREERS:
-        out[careers.href(c)] = career_page(f"{c['name']} career: pay, schooling and daily work{SUFFIX}", f"{c['what']} Pay, ways in and what our guests said.",
+        out[careers.href(c)] = career_page(f"{c['name']} career: pay, schooling and how AI is changing it{SUFFIX}", f"{c['what']} What AI is changing, the pay and the ways in.",
                                            "../", f"Career {c['name']}", careers.career_body(c, by, qr_svg(f"{SITE}/{careers.href(c)}?src=qr")),
                                            search_text.crumbs(("Career library", "careers.html"), (c["name"], careers.href(c))), game=True)
     return out
@@ -753,12 +771,12 @@ def games_page(gs):
 
 def visitor_page(rel):
     v = visitor_pages.PAGES[rel]
-    top = head(v["title"], v["desc"], "", v["name"]).replace("</head>", f'<link rel="stylesheet" href="css/visitors.css?v={ver("css/visitors.css")}"/>\n</head>', 1)
+    top = head(v["title"], v["desc"], "", v["name"]).replace("</head>", "".join(f'<link rel="stylesheet" href="css/{c}.css?v={ver(f"css/{c}.css")}"/>\n' for c in (*v.get("css", ()), "visitors")) + "</head>", 1)
     end = footer("").replace("</body>", "".join(f'<script src="js/{j}.js?v={ver(f"js/{j}.js")}"></script>\n' for j in v["js"]) + "</body>", 1)
     return "".join([top, header("", v["nav"]), v["body"](), end])
 
 def quiz_page(gs):
-    top = head(f"Career quiz for teens: find a job and an episode to try{SUFFIX}", "A seven-question career quiz for students. Get a podcast episode to start with, two more guests to hear and five jobs to look up.", "", "Career quiz")
+    top = head(f"Free career quiz for high school students{SUFFIX}", "Not sure what career is right for you? Answer seven questions. Get a podcast episode to start with, two more guests to hear and five jobs to look up.", "", "Career quiz")
     return "".join([top.replace("</head>", f'<link rel="stylesheet" href="css/career-quiz.css?v={ver("css/career-quiz.css")}"/>\n</head>', 1), header("", "start"), career_quiz.body(SERIES, gs, qr_svg(f"{SITE}/career-quiz.html?src=qr")),
         footer("").replace("</body>", f'<script src="js/career-quiz.js?v={ver("js/career-quiz.js")}"></script>\n</body>', 1)])
 
@@ -773,6 +791,7 @@ def major_pages():
            majors.CHALLENGE: page(f"The three-major challenge{SUFFIX}", "Pick one college major you like, one you\u2019re curious about and one you\u2019ve never heard of. Then print a card to show your counselor.", "../", "Three-major challenge", majors.challenge_body(), crumb("Three-major challenge", majors.CHALLENGE), js=("majors-tools",)),
            majors.COUNSELORS: page(f"AI and college majors: one page for counselors{SUFFIX}", "For school counselors: a 15-minute conversation about AI and choosing a major, and what to watch for.", "../", "Majors guide for counselors", majors.counselors_body(), crumb("For counselors", majors.COUNSELORS)),
            majors.METHOD: page(f"How we made the guide to 100 majors{SUFFIX}", "Where the facts in our guide to AI and college majors come from, and what to be careful about.", "../", "Majors guide method", majors.method_body(), crumb("How we made this guide", majors.METHOD))}
+    started.check([g["slug"] for g in gs] if isinstance(gs, list) else list(gs), {c["slug"] for c in careers.CAREERS}, {t["g"] for t in majors.tiles()}, {p["id"] for p in majors.plan_list()})
     for p in majors.plan_list():
         out[majors.plan_href(p)] = page(f"{p['seo']}{SUFFIX}", f"{p['a']} {p['b']}", "../", f"Plan {p['name']}", majors.plan_body(p), crumb(p["name"], majors.plan_href(p)))
     for m in majors.all_majors():
@@ -806,16 +825,21 @@ def families_page(gs):
         header("", "families"), families.body(SERIES, gs, guest_href, guest_pick.by_interest(SERIES, turn(gs), lambda g: teach_this.length(g["episode"]), guest_href, series_href, lambda g: g.get("year", YEAR) == YEAR and (g["q"], g["ep"]) in BEFORE)), footer("")])
 
 def counselors_page(eps, gs):
-    return "".join([head(f"AI and career counseling: free guide for school counselors{SUFFIX}", "For school counselors: a 15-minute one-on-one, a 25-minute group lesson, the ASCA standards they support and a note for families.", "", "Counselors page"),
+    return "".join([head(f"Career counseling activities for high school students{SUFFIX}", "Free for school counselors: a 15-minute one-on-one, a 25-minute group lesson, a career day kit, the ASCA standards they support and a note for families.", "", "Counselors page"),
         header("", "counselors"), counselors.body(SERIES, turn(gs), guest_href), footer("")])
 
 def clip_page(eps, gs):
-    return "".join([head(f"Short AI and careers clips to play in class{SUFFIX}", "Short parts of our interviews to play in class, each with a start time and one question to ask.", "", "Clip guide"),
+    return "".join([head(f"Short podcast clips for class, with discussion questions{SUFFIX}", "Short parts of our interviews to play in class, each with a start time and one question to ask.", "", "Clip guide"),
         header("", "teach"), clip_guide.body(SERIES, eps, gs, q_icon, guest_href), footer("")])
 
 def lessons_page(gs):
-    return "".join([head(f"Free AI and careers lesson plans for high school{SUFFIX}", f"{len(lessons.LESSONS)} free lesson plans on AI and careers, 45 or 50 minutes each: a teacher pack, a student worksheet and printed clips, in PDF and Word.", "", "Lessons"),
+    return "".join([head(f"AI lesson plans for high school: {len(lessons.LESSONS)} free career lessons{SUFFIX}", f"{len(lessons.LESSONS)} free lesson plans on AI and careers, 45 or 50 minutes each: a teacher pack, a student worksheet and printed clips, in PDF and Word.", "", "Lessons"),
         header("", "teach"), lessons.body(SERIES, gs, q_icon, guest_href), footer("")])
+
+def lesson_page(g, gs):
+    L = lessons.LESSONS[g["slug"]]; rel = lessons.href(g["slug"])
+    return "".join([head(lesson_pages.title(L), lesson_pages.desc(L), "../", f"Lesson {g['name']}", search_text.crumbs(("Lessons", "lessons.html"), (lessons.text(L["title"]), rel))),
+        header("../", "teach"), lesson_pages.body(g, gs, SERIES, guest_href), footer("../")])
 
 def transcript_page(g):
     up = "../"
@@ -923,6 +947,7 @@ if __name__ == "__main__":
     if "--clip-guide-print" in sys.argv:  # used by tools/teach/render_clip_guide.js
         print(clip_guide.print_html(SERIES, eps, gs, qr_svg, LICENSE)); sys.exit()
     explore.sync(OUT, ver)
+    import map_jobs; map_jobs.sync(OUT)
     light_view.run(OUT)  # the light view's colors, at the end of each style sheet
     listed = list(link_previews.cards())
     before = {rel: plain((OUT / rel).read_text(encoding="utf-8")) for rel in listed if (OUT / rel).exists()}
@@ -950,6 +975,9 @@ if __name__ == "__main__":
     (OUT / "counselors.html").write_text(counselors_page(eps, gs), encoding="utf-8")
     (OUT / "clip-guide.html").write_text(clip_page(eps, gs), encoding="utf-8")
     (OUT / "lessons.html").write_text(lessons_page(gs), encoding="utf-8")
+    (OUT / "lessons").mkdir(exist_ok=True)
+    for g in gs:
+        if g["slug"] in lessons.LESSONS: (OUT / lessons.href(g["slug"])).write_text(lesson_page(g, gs), encoding="utf-8")
     (OUT / "transcripts.html").write_text(transcripts_page(gs, eps), encoding="utf-8")
     questions = topic_finder.load(gs)
     (OUT / topic_finder.INDEX).write_text(topic_finder.index(live, questions), encoding="utf-8")

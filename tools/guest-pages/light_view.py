@@ -57,7 +57,8 @@ footer.site { background: #efece3; border-color: #d5d2c8; } .mj-chips.mj-chips.m
 .show [aria-pressed="true"], .all[aria-pressed="true"] { background: #0a1140; color: #fff; border-color: #0a1140; }
 """,
 "spark": ".start-action { font-style: normal; color: #2c345a; } .start-action.start-action strong { color: #0f38a0; } .spark-card .cluster-pill.cluster-pill { background: #e9f2ff; color: #0f38a0; border-color: #c9d8fb; } .calc-btn, .calc-btn:hover { background: #0a1140; color: #fff; }",
-"majors.css": ".key a, .ms a { " + THIN + " }",
+"majors.css": "body { color-scheme: light; } .key a, .ms a { " + THIN + " }",
+"career-quiz.css": ".cq-bar span { background: #0f38a0; } .cq-opt:has(input:checked) { background: #e9f2ff; border-color: #0f38a0; box-shadow: inset 0 0 0 1.5px #0f38a0; } .cq-opt:has(input:focus-visible) { outline-color: #0f38a0; }",
 "index.html": """
 body { background: #fffdf9; } nav { background: rgba(255,253,249,.98); border-color: #d5d2c8; } .nav-search { color: #0a1140; } .hero-glow, .hero-glow-2 { display: none; }
 h1 em { background: none; color: #0f38a0; -webkit-text-fill-color: #0f38a0; } .res-tab.active, .res-tab.active * { color: #fff; opacity: 1; } .hero-do a { """ + THIN + """ } .res-tab.active .res-tab-sub { color: #fff; } .teach-teaser blockquote footer { background: none; } .who { background: #fffdf9; }

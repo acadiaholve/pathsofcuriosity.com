@@ -17,7 +17,7 @@ arg|Will AI show us the whole past?|More of it|Teams are using it to read burned
 fit|Detective work|Old stuff|A good story
 try|Read a real letter|Pick an old one from the National Archives. Write down five questions about it.|Citizen Archivist|0
 order|Which came first? Tap from oldest to newest.|Right. Your great-grandparents may have been around for the last three.|Printing press|Telephone|Moon landing|World Wide Web|ChatGPT
-play|spot|This soldier’s letter is dated 1916. One line proves it’s a fake. Tap it.|We marched eleven miles in the rain today.=0=Armies marched everywhere. Nothing wrong here.|The gas came before dawn. We got our masks on in time.=0=Poison gas was used from 1915, so this fits.|They say World War One will be over by spring.=1=Yes. Nobody called it “One” until there was a second. People said “the Great War,” or just “the war.”|I read your letter by candlelight until it went out.=0=Candles were common in the trenches. This fits.
+play|spot|This soldier’s letter is dated 1916. One line proves it’s a fake. Tap it.|We marched eleven miles in the rain today.=0=Armies marched everywhere. Nothing wrong here.|The gas came before dawn. We got our masks on in time.=0=Poison gas was used from 1915, so this fits.|They say World War One will be over by spring.=1=Yes. In 1916, people said “the Great War,” or just “the war.” The “One” came into use after there was a second.|I read your letter by candlelight until it went out.=0=Candles were common in the trenches. This fits.
 say|jathan-sadowski|my book is really trying to recover the original meaning of who the Luddites were.|who studies technology and power, on the workers who smashed machines 200 years ago
 near|political-science|anthropology|english-literature-and-writing|legal-studies
 @world-languages
@@ -29,6 +29,7 @@ fit|Travel|Talking to people|Music and movies from everywhere
 try|Translate a song|Do it yourself, then run it through an app. Where does it lose the joke or the feeling?
 pick|In Spanish, “tomar el pelo” means “to take the hair.” What is it really saying?|To get a haircut=An app might think so too.|*To tease someone=Yes. In English, we pull your leg instead. Also strange!|To be bald=No, but good guess.
 play|rounds|Word for word, it makes no sense. What does it really mean?|A dictionary gives you the words. Knowing people gives you the meaning.|Spanish: “tomar el pelo,” to take the hair~To tease someone~To cut it short~To worry a lot~In English, we pull your leg instead.|Japanese: “neko no te mo karitai,” to want to borrow a cat’s paws~To be very, very busy~To be good with animals~To want a rest~You’d take help from anyone, even a cat.|German: “Tomaten auf den Augen haben,” to have tomatoes on your eyes~To miss something obvious~To be very hungry~To feel embarrassed~Everyone else can see it.|Portuguese: “pagar o pato,” to pay the duck~To take the blame for someone else~To spend too much money~To make a bad trade~You didn’t do it, but you pay for it.
+say|ramesh-srinivasan|I encourage anyone and everyone who’s checking out this podcast to go study abroad.|who moved to Amsterdam after college
 near|linguistics|international-relations|hospitality-and-tourism|secondary-education
 @philosophy
 b|Give advice about right and wrong|Americans rated an AI’s advice slightly more moral than a newspaper ethics expert’s. That doesn’t make it right.
@@ -60,6 +61,7 @@ fit|Fairness|People’s stories|Asking who’s missing
 try|Ask, then check|Ask an older relative about a time they were treated unfairly. Does your history textbook cover it?
 pick|Your history book has 40 people in it. Three are women. Why?|Women did less=Think about who wrote the book.|*Someone chose who to put in=Yes. Every history leaves people out. Who else is missing?|There were fewer women=There were not!
 play|page|You’re writing the page on the first Moon landing. There’s room for three people. Who goes in?|Tap three names.|Neil Armstrong~was the first person to walk on the Moon.|Michael Collins~flew the ship around the Moon, alone, while the others landed.|Katherine Johnson~worked out flight paths and checked the math.|Margaret Hamilton~led the team that wrote the ship’s software.|Farouk El-Baz~helped choose where to land and trained the crews to read the Moon from above.|Hazel Fellows~sewed the spacesuits with a team of seamstresses. Each one had 21 thin layers.|The memory weavers~wove the computer’s memory by hand, wire by wire.|John Houbolt~pushed the plan for how to land when others said no.
+say|shohini-ghose|behind every major physics discovery, there are hidden stories that are not celebrated and are not known.|physicist who wrote a book about women in science
 near|sociology|history|political-science|communication-and-media-studies
 @linguistics
 b|Test a theory about language|Linguists asked if AI could learn languages no human could. In one study it struggled, a bit as people would.

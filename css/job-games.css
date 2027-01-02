@@ -5,6 +5,8 @@
 .jg h2 { font: 700 15px/1.3 'DM Sans', Arial, sans-serif; color: var(--a); margin: 0 0 4px; }
 .jg .jg-q { font: 700 21px/1.35 'DM Sans', Arial, sans-serif; color: var(--ink); margin-bottom: 14px; }
 .jg p { color: var(--ink); margin: 0; }
+.jg .jg-how { color: var(--text); font-size: 16px; line-height: 1.5; margin: -8px 0 14px; max-width: 62ch; }
+.jg .jg-why { border-top: 1px solid var(--soft); margin-top: 12px; padding-top: 12px; font-size: 16px; line-height: 1.5; max-width: none; } .jg-why b { display: block; color: var(--a); font-size: 15px; }
 .jg .jg-out { min-height: 52px; margin-top: 12px; font-size: 17px; line-height: 1.55; }
 .jg-b { font: 600 16px/1.35 'DM Sans', Arial, sans-serif; min-height: 44px; padding: 8px 14px; border-radius: 10px; border: 1.5px solid var(--edge); background: #fff; color: var(--ink); cursor: pointer; text-align: left; }
 .jg-b:hover { background: var(--c); }
@@ -53,8 +55,22 @@
 .jg-tank { height: 130px; width: 130px; margin: 0 auto; border: 1.5px dashed var(--edge); display: flex; align-items: flex-end; justify-content: center; } .jg-tank i { background: #7d95cf; border-radius: 4px; } .jg-tank .hot { background: var(--stripes); }
 .jg-sky { display: block; width: 100%; height: auto; background: #0a1140; border-radius: 12px; } .jg-sky g { cursor: pointer; } .jg-sky .s { fill: #fff; } .jg-sky g.hit .s { fill: #ffd21f; stroke: #ffd21f; stroke-width: 3; }
 .jg-wire { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; color: var(--ink); font-size: 15px; } .jg-wire .jg-b { min-width: 44px; text-align: center; border-radius: 50%; padding: 8px 4px; }
-.jg-pipes { display: flex; align-items: center; justify-content: center; gap: 6px; color: var(--ink); font-size: 14px; } .jg-pipes div { display: grid; grid-template-columns: repeat(4, 58px); gap: 2px; } .jg-pipes button { height: 58px; padding: 0; border: 0; background: #eeece5; cursor: pointer; } .jg-pipes button:hover { background: #dfe9fb; } .jg-pipes svg { display: block; width: 100%; height: 100%; transition: transform .15s; } .jg-pipes path { fill: none; stroke: #8a90a3; stroke-width: 9; } .jg-pipes .wet path { stroke: #1f63d8; stroke-width: 17; }
+.jg-pt { border: 1px solid var(--soft); border-radius: 12px; padding: 8px 12px 12px; background: #fff; } .jg-pt caption { text-align: left; font: 700 16px/1.5 'DM Sans', Arial, sans-serif; color: var(--ink); padding: 0 8px; } .jg-pt .jg-t { margin-bottom: 10px; } .jg .jg-tip { margin-top: 8px; font-size: 16px; line-height: 1.45; } .jg .jg-tip:empty { display: none; }
+.jg-list:has(.jg-pt) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); align-items: start; }
+.jg-map { display: block; width: 100%; max-width: 470px; height: auto; margin: 0 auto; } .jg-map path { stroke: #97a2bf; stroke-width: 2; fill: none; } .jg-map .go { stroke: var(--a); stroke-width: 5; stroke-linejoin: round; } .jg-map rect { fill: #fffdf9; } .jg-map text { font: 700 11px 'DM Sans', Arial, sans-serif; text-anchor: middle; fill: var(--ink); } .jg-map g text { font-size: 9px; } .jg-map circle { fill: #fff; stroke: #97a2bf; stroke-width: 1.5; } .jg-map g { cursor: pointer; } .jg-map .nx circle { stroke: var(--a); stroke-width: 2.5; fill: var(--c); } .jg-map .on circle { fill: var(--ink); stroke: var(--ink); } .jg-map .on text { fill: #fff; } .jg-map g:focus-visible circle { stroke: #b27a00; stroke-width: 4; }
+.jg-drain { display: block; width: 100%; max-width: 470px; height: auto; margin: 0 auto; } .jg-drain .fl { stroke: #8a6b4a; stroke-width: 12; } .jg-drain .bm { stroke: var(--soft); stroke-width: 8; } .jg-drain .pp { stroke: #97a2bf; stroke-width: 14; stroke-linecap: round; } .jg-drain .wa { stroke: #1f63d8; stroke-width: 6; stroke-linecap: round; }
 .jg-face { display: block; width: 150px; margin: 0 auto; } .jg-face circle { fill: #fdf3d3; stroke: var(--ink); stroke-width: 2.5; } .jg-face ellipse { fill: var(--ink); } .jg-face path { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }
-@media (max-width: 480px) { .jg { padding: 16px; } .jg-meters.l div { grid-template-columns: 1fr 86px 88px; } .jg-meters.l i { display: none; } .jg-pipes b { white-space: nowrap; } .jg-pipes div { grid-template-columns: repeat(4, minmax(44px, 54px)); } .jg-pipes button { height: 54px; } .jg-gantt div { grid-template-columns: 112px 1fr; } }
-@media (prefers-reduced-motion: reduce) { .jg-pipes svg { transition: none; } }
+@media (max-width: 480px) { .jg { padding: 16px; } .jg-meters.l div { grid-template-columns: 1fr 86px 88px; } .jg-meters.l i { display: none; } .jg-gantt div { grid-template-columns: 112px 1fr; } }
 @media print { .jg { display: none; } }
+/* "What AI is changing" on the job pages: three guesses. Without the script, and on paper, the answers are simply there. */
+.ai-how { margin-bottom: 14px; }
+.ai-g { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 0; padding: 22px 0; } .ai-g > li { padding: 0 22px; } .ai-g > li + li { border-left: 1px solid var(--soft); }
+.ai-g h3 { font: 700 15px/1.3 'DM Sans', Arial, sans-serif; color: var(--a); margin: 0 0 4px; }
+.jg .ai-q { font: 700 17px/1.4 'DM Sans', Arial, sans-serif; }
+.ai-o:not([hidden]) { display: grid; gap: 7px; margin-top: 12px; }
+.jg .ai-a p { color: var(--text); font-size: 16px; line-height: 1.5; margin-top: 12px; } .ai-a strong { color: var(--ink); }
+.jg .ai-a .ai-src { font-size: 14px; margin-top: 8px; } .ai-src a { color: var(--a); }
+.ai-g.on li:not(.done) .ai-a > div { display: none; } .ai-g.on .done strong { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 860px) { .ai-g { grid-template-columns: 1fr; } .ai-g > li + li { border-left: 0; border-top: 1px solid var(--soft); padding-top: 22px; } }
+@media print { .jg.ai-g { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 0; border: 0; gap: 0; } .ai-g > li { padding: 0 10px; break-inside: avoid; } .ai-g > li:first-child { padding-left: 0; } .ai-o.ai-o, .ai-how, .ai-all { display: none !important; } .ai-g .ai-a > div { display: block !important; } .ai-g.ai-g > li + li { border-top: 0; padding-top: 0; } .ai-g.ai-g li strong { position: static !important; clip-path: none !important; }
+  .jg .ai-q, .jg .ai-a p { font-size: 13px; margin-top: 4px; } .jg .ai-a .ai-src { font-size: 11px; } }

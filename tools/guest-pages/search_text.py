@@ -38,7 +38,37 @@ TOPIC = {
     "shohini-ghose": "quantum physics and computing",
     "maxwell-libbrecht": "using AI to read the human genome",
 }
+# The start of each lesson page's title, before "lesson plan for high school": what a teacher would type
+LESSON_TOPIC = {
+    "christopher-longhurst": "AI in health care",
+    "julia-adler-milstein": "AI mistakes and attention",
+    "gabriel-wardi": "Medical AI and false alarms",
+    "natalie-pageler": "AI predictions and fairness",
+    "erin-holve": "HIPAA and health data privacy",
+    "mayank-goel": "Wearable sensors and privacy",
+    "nathan-wessler": "Fourth Amendment and phone data",
+    "veena-dubal": "Gig economy and fair pay",
+    "maura-grossman": "AI in the courts",
+    "ramesh-srinivasan": "Social media algorithms",
+    "clarence-okoh": "AI bias in hiring",
+    "jennifer-leonard": "AI and entry-level jobs",
+    "syon-bhanot": "Behavioral economics",
+    "aaron-klein": "Credit score",
+    "alex-rosenblat": "Dark patterns",
+    "jathan-sadowski": "Luddites and technology",
+    "kentaro-toyama": "Technology and society",
+    "berkeley-dietvorst": "Algorithm aversion",
+    "daniel-whiteson": "Chance and evidence in science",
+    "artemis-spyrou": "Origin of the elements",
+    "michael-zevin": "Black holes",
+    "brian-oshea": "Scientific models",
+    "noah-kurinsky": "Checking AI answers",
+    "shohini-ghose": "Quantum entanglement",
+}
 SERIES_TOPIC = {1: "AI in health care careers", 2: "AI and law careers", 3: "AI, data and behavior careers", 4: "AI in science careers"}
+
+# The start of each topic page's title
+TOPIC_TITLE = {1: "Careers in health and biology", 2: "Careers in law and government", 3: "Careers in economics and behavior", 4: "Careers in physics and space"}
 
 def topic(g):
     """What this guest talks about; a new guest without a line above uses the tag on their episode card."""

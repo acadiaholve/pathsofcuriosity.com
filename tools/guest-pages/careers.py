@@ -1,6 +1,6 @@
 """The career library: careers.html and one page per job in careers/.
 
-Every job here is one a Year 1 guest has done, or one that came up in an interview.
+Every job here is one a guest has done, or one that came up in an interview.
   onet    O*NET code for pay, schooling and outlook (None when the Labor Department has no matching job)
   school  how much school it usually takes: a key of SCHOOL below
   what    one or two plain sentences; day = things you might do; paths = ways in, shortest first
@@ -11,11 +11,13 @@ Every job here is one a Year 1 guest has done, or one that came up in an intervi
 Duties and training come from My Next Move and O*NET OnLine (U.S. Department of Labor), checked Dec 25, 2026.
 Pay, schooling and outlook are in career_facts.json: run fetch_career_facts.py once a year, then the build.
 """
-import html, json, pathlib, re, sys
-import connect
+import hashlib, html, json, pathlib, re, sys
+import connect, started
 from guest_quotes import said
+from quote_times import link
 from job_games import GAMES
-from site_data import SERIES, released_next_guests
+from game_notes import note as game_note
+from site_data import SERIES, NEXT, NEXT_YEAR, released_next_guests
 HERE = pathlib.Path(__file__).resolve().parent
 e = html.escape
 
@@ -403,6 +405,29 @@ job("writer", "Writer or author", "arts", "27-3043.00", "college",
      (AM, "learning to be a good writer", "On the most important part of her research training:")],
     "Rewrite one page of a textbook so that a sixth grader would enjoy it.", guests=(SA, TO, GH, RO, SR))
 
+# ---------- Life, Decoded (2027 guests, recorded and coming soon: see SOON below) ----------
+job("computational-biologist", "Computational biologist", "science", "19-1029.01", "grad",
+    "Computational biologists use computers to study living things. They write programs that find patterns in DNA and other huge sets of data.",
+    ["Write code that sorts and compares DNA", "Build a model, then test whether it gets real cells right", "Plan studies with scientists who run the lab experiments"],
+    [("Start from either side", "Study biology and learn to code, or study computing and join a biology lab. Both lead here."),
+     ("After college", "Most of these jobs ask for a master\u2019s degree or a PhD.")],
+    [], "Look up one gene you\u2019ve heard of on MedlinePlus Genetics, a free government site. Write down what it does in one sentence a friend would understand.",
+    note="The pay and outlook are for bioinformatics scientists, the closest job the Labor Department tracks. It counts them together with several other kinds of biologists.")
+job("animal-behavior-scientist", "Animal behavior scientist", "science", "19-1023.00", "college",
+    "Animal behavior scientists study what animals do and why: how they call, learn, feel and get along.",
+    ["Watch or record animals and note exactly what they do", "Design fair tests, then study the results on a computer", "Share what you learn with farmers, zoos or people who protect wildlife"],
+    [("Start with college", "Biology, zoology and psychology are all good places to begin. A four-year degree is enough for many first jobs."),
+     ("To lead your own research", "That usually takes a PhD.")],
+    [], "Watch one animal for ten minutes: a pet, a pigeon or a squirrel. Write down only what you see. Then write one question you could test.",
+    note="The pay and outlook are for zoologists and wildlife biologists, the closest job the Labor Department tracks.")
+job("synthetic-biologist", "Synthetic biologist", "science", "19-1021.00", "grad",
+    "Synthetic biologists build with the parts of living things. They design new proteins, new abilities for cells and sometimes whole simple cells.",
+    ["Design a change on a computer, then try it in the lab", "Run an experiment, see what failed and change one thing", "Follow safety rules and keep careful notes"],
+    [("With a four-year degree", "Graduates in biology, chemistry or biochemistry can start by helping run experiments in a lab."),
+     ("To lead a lab", "That usually takes a PhD and a few more years of training in someone else\u2019s lab.")],
+    [], "Ask your chemistry or biology teacher how a cell makes a protein. Then draw it as a comic with four boxes.",
+    note="The pay and outlook are for biochemists and biophysicists, the closest job the Labor Department tracks.")
+
 # Extra words the search box should find, for topics that aren't in a job's own text
 TAGS = {
     "astronomer": "space stars", "physicist": "space quantum particles math", "musician": "music band singing", "cartoonist": "art drawing comics",
@@ -414,6 +439,7 @@ TAGS = {
     "school-counselor": "education guidance", "lawyer": "attorney court law", "judge": "court law", "judicial-law-clerk": "court law", "policy-analyst": "government politics", "community-organizer": "activism government politics civil rights",
     "ai-auditor": "ethics fairness bias", "journalist": "news writing reporter", "writer": "books author", "research-assistant": "science data", "electrical-engineer": "engineering electronics", "chemical-engineer": "engineering chemistry",
     "biomedical-engineer": "engineering devices", "health-informatics-specialist": "data technology hospital", "chief-information-officer": "technology it", "ethnographer": "people culture anthropology", "management-consultant": "business",
+    "computational-biologist": "bioinformatics genetics genome dna coding programming", "animal-behavior-scientist": "animals zoology zoologist wildlife ethology pets farm", "synthetic-biologist": "biochemist biochemistry chemistry cells genetics lab bioengineering",
     "project-manager": "business planning quantum", "hospital-manager": "business leadership", 
 }
 
@@ -450,7 +476,7 @@ def quoted(c):
     return q
 
 def guests_of(c):
-    return list(dict.fromkeys(quoted(c) + list(c["more_guests"]) + [s for s in RELEASED if c["slug"] in ALSO.get(s, {})]))
+    return list(dict.fromkeys(quoted(c) + list(c["more_guests"]) + [s for s in RELEASED if c["slug"] in ALSO.get(s, {})] + [g for g, _ in [SOON.get(c["slug"], ("", ""))] if is_out(g)]))
 
 # The job each guest does now, listed first on the guest's page
 OWN = {L: "hospital-manager", AM: "health-informatics-specialist", WA: "emergency-physician", PA: "chief-information-officer", HO: "epidemiologist", GO: "computer-scientist",
@@ -539,7 +565,7 @@ SHOWN = {
     },
 }
 # 2027 guests, by the jobs they do, have done or really talk about: guest -> job slug -> line. Each line is added under the job's
-# first one once the guest's episode is out. Add quotes to the job itself when the transcript is on the site.
+# first one once the guest's episode is out. Their own new job, if it has one, goes in SOON instead. Add quotes to the job itself when the transcript is on the site.
 ALSO = {
     "maxwell-libbrecht": {
         "computer-scientist": "[Dr. Maxwell Libbrecht] does this job too. He uses AI to map our DNA.",
@@ -552,9 +578,27 @@ _miss = [s for s in RELEASED if s not in ALSO] + [j for jobs in ALSO.values() fo
 if _miss: sys.exit(f"careers.py: fix ALSO: {', '.join(_miss)}")
 # Jobs a guest only named in passing, taken out Jan 1, 2027 (Acadia). Their old addresses lead to careers.html.
 LEFT_OUT = ("respiratory-therapist", "medical-receptionist", "nurse-practitioner", "physician-assistant", "veterinarian", "biostatistician", "chef")
-_placed = [s for jobs in SHOWN.values() for s in jobs]
-if sorted(_placed) != sorted(BY): sys.exit("careers.py: every job must be in SHOWN exactly once")
+# Jobs from guests we have recorded whose episodes aren't out yet: job slug -> (guest, line). Same rules as SHOWN. Until the
+# episode is out the page shows the name and "Episode coming soon", with no link and no quotes (Acadia, Jan 2, 2027).
+# Once the episode has links in site_data.py and guests/<slug>.html exists, the name turns into a link by itself (build twice).
+SOON = {
+    "computational-biologist": ("maxwell-libbrecht", "[Dr. Maxwell Libbrecht] does this job."),
+    "animal-behavior-scientist": ("elodie-mandel-briefer", "[Dr. Elodie Mandel-Briefer] does this job."),
+    "synthetic-biologist": ("kate-adamala", "[Dr. Kate Adamala] does this job."),
+}
+_NEXT_EP = {x["guest"].split(",")[0].lower().replace(" ", "-"): x for x in NEXT["episodes"]}
+def is_out(slug): return bool(slug) and bool(_NEXT_EP[slug]["links"]) and (HERE.parents[1] / "guests" / f"{slug}.html").exists()
+_bad = [g for g, _ in SOON.values() if g not in _NEXT_EP]
+if _bad: sys.exit(f"careers.py: SOON names a guest who is not in site_data.py: {_bad}")
+_placed = [s for jobs in SHOWN.values() for s in jobs] + list(SOON)
+if sorted(_placed) != sorted(BY): sys.exit("careers.py: every job must be in SHOWN or SOON exactly once")
 SERIES_OF = {s: q for q, jobs in SHOWN.items() for s in jobs}
+NEXT_PAGE = f"series/{NEXT_YEAR}-q{NEXT['q']}.html"
+def series_title(slug): return SERIES[SERIES_OF[slug]]["title"] if slug in SERIES_OF else NEXT["title"]
+
+def soon_line(slug):
+    """Plain words for a guest whose episode isn't out yet."""
+    return e(SOON[slug][1].replace("[", "").replace("]", "")) + " <b>Episode coming soon.</b>"
 
 def link_line(slug, line):
     """The line under a job's name that says which guest it came from."""
@@ -573,22 +617,24 @@ def schooling(c):
 
 def quote_html(q, gs, up):
     slug, words, *lead = q
-    g = gs[slug]; at = when(slug, words)
+    g = gs[slug]; when(slug, words); url, at = link(slug, words)
     # an excerpt that starts or stops mid-sentence says so
     w = curly(words)
     w = ("" if w[0].isupper() else "\u2026") + w + ("" if re.search(r"[.?!][\u201d]?$", w) else "\u2026")
     star = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if slug in FAMILY else ""
     return f'''{f"<p class='c-lead'>{e(lead[0])}</p>" if lead else ""}<figure class="c-quote"><blockquote><p>\u201c{e(w)}\u201d</p></blockquote>
-<figcaption><a href="{up}guests/{slug}.html">{e(g["name"])}</a>{star}, {e(g["role_short"])} <span>answer starts at {at}, <a href="{up}transcripts/{slug}.html">transcript</a></span></figcaption></figure>'''
+<figcaption><a href="{up}guests/{slug}.html">{e(g["name"])}</a>{star}, {e(g["role_short"])} <span><a href="{url}">Watch this moment<span class="sr-only"> with {e(g["name"])} on YouTube, at</span> ({at})</a> \u00b7 <a href="{up}transcripts/{slug}.html">Transcript</a></span></figcaption></figure>'''
+
+GROWTH = {"Much faster than average (7% or higher)": "Growing much faster than most jobs", "Faster than average (5% to 6%)": "Growing faster than most jobs",
+          "Average (3% to 4%)": "Growing about as fast as most jobs", "Slower than average (1% to 2%)": "Growing slowly",
+          "Little or no change": "Staying about the same", "Decline (-1% or lower)": "Shrinking"}
 
 def pay_block(c):
     f = facts(c)
     if not f:
         return f'''<div class="c-fact"><dt>Typical pay</dt><dd>No official figure yet</dd></div><div class="c-fact"><dt>Usual schooling</dt><dd>{e(schooling(c))}</dd></div>'''
     per = "an hour" if hourly(f) else "a year"
-    growth = {"Much faster than average (7% or higher)": "Growing much faster than most jobs", "Faster than average (5% to 6%)": "Growing faster than most jobs",
-              "Average (3% to 4%)": "Growing about as fast as most jobs", "Slower than average (1% to 2%)": "Growing slowly",
-              "Little or no change": "Staying about the same", "Decline (-1% or lower)": "Shrinking"}[f["growth"]]
+    growth = GROWTH[f["growth"]]
     return f'''<div class="c-fact"><dt>Typical pay</dt><dd><strong>{money(f["pay"])} {per}</strong> Half earn more and half earn less. One in ten earns {money(f["low"])} or less, and one in ten earns {money(f["high"])} or more.</dd></div>
 <div class="c-fact"><dt>Usual schooling</dt><dd>{e(schooling(c))}</dd></div>
 <div class="c-fact"><dt>Outlook, {f["years"].replace("-", " to ")}</dt><dd><strong>{growth}</strong> About {f["openings"]} openings a year across the country, counting people who leave or retire.</dd></div>'''
@@ -596,14 +642,71 @@ def pay_block(c):
 def game(c):
     """The small game under "What you might do". Hidden until js/job-games.js has drawn it."""
     kind, q, data = GAMES[c["slug"]]
-    blob = json.dumps({"kind": kind, "data": data}, ensure_ascii=False).replace("</", "<\\/")
+    n = game_note("job", c["slug"]); blob = json.dumps({"kind": kind, "data": data}, ensure_ascii=False).replace("</", "<\\/")
     return f'''<div class="jg" id="job-game" data-field="{c["field"]}" role="group" aria-labelledby="jg-h" hidden>
-    <h2 id="jg-h">Try the job</h2><p class="jg-q">{e(q)}</p><div class="jg-area"></div><p class="jg-out" role="status"></p>
+    <h2 id="jg-h">Try the job</h2><p class="jg-q">{e(q)}</p><p class="jg-how">{e(n["how"])}</p><div class="jg-area"></div><p class="jg-out" role="status"></p><p class="jg-why"><b>On the job</b> <span>{e(n["why"])}</span></p>
     <script type="application/json" id="job-game-data">{blob}</script></div>'''
+
+def started_block(slug, up):
+    """"Where our guests started": the first majors and turns of guests who do this job or have done it (started.py)"""
+    star = lambda g: '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g in FAMILY else ""
+    li = "".join(f'<li><h4><a href="{up}guests/{g}.html">{e(s["name"])}</a>{star(g)}</h4><p>{e(s["path"])} Now: {e(s["now"])}.</p></li>' for g, s in started.for_job(slug))
+    return f'<div class="c-screen"><h3 class="mj-h">Where our guests started</h3><ul class="c-paths c-start">{li}</ul></div>' if li else ""
+
+def read_ai():
+    """job_ai.txt: three guesses per job about what AI is changing. Stops the build if a job is missing or a line is incomplete."""
+    out, slug = {}, None
+    for n, line in enumerate((HERE / "job_ai.txt").read_text(encoding="utf-8").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"): continue
+        if line.startswith("@"): slug = line[1:]; out[slug] = []; continue
+        p = [x.strip() for x in line.split("|")]
+        if len(p) not in (8, 9) or not all(p) or not p[7].startswith("https://") or len({*p[2:5]}) != 3 or (len(p) == 9 and p[8] != "early"): sys.exit(f"job_ai.txt: check line {n}")
+        out[slug].append(p)
+    bad = sorted(set(out) ^ set(BY)) + [s for s, x in out.items() if len(x) != 3]
+    if bad: sys.exit(f"job_ai.txt: every job needs three guesses, check {bad}")
+    return out
+AI = read_ai()
+AI_CHECKED = "2027-01-02"  # move this after each monthly check of job_ai.txt
+
+def read_similar():
+    """job_similar.txt: three jobs with something in common, for each job page."""
+    out, slug = {}, None
+    for n, line in enumerate((HERE / "job_similar.txt").read_text(encoding="utf-8").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"): continue
+        if line.startswith("@"): slug = line[1:]; out[slug] = []; continue
+        k, why = (x.strip() for x in line.split("|"))
+        if k not in BY or k == slug or not why: sys.exit(f"job_similar.txt: check line {n}")
+        out[slug].append((k, why))
+    bad = sorted(set(out) ^ set(BY)) + [s for s, x in out.items() if len({k for k, _ in x}) != 3]
+    if bad: sys.exit(f"job_similar.txt: every job needs three different jobs, check {bad}")
+    return out
+SIMILAR = read_similar()
+
+def ai_block(slug):
+    """Three guesses. Without the script (and on paper) they read as three short facts with their sources."""
+    return guess_block(AI[slug], "Guess first, then see what really happened.", nice(AI_CHECKED))
+
+def guess_block(rows, how, checked):
+    """Rows like read_ai() gives: topic, question, right, other, other, what happened, source, link (source can be empty), maybe "early". js/careers.js plays it."""
+    li = ""
+    for i, row in enumerate(rows):
+        topic, q, *opts, text, src, url = row[:8]
+        early = "<br/>Other scientists hadn\u2019t reviewed this study yet when we read it." if len(row) == 9 else ""
+        mixed = sorted(opts, key=lambda o: hashlib.md5((q + o).encode()).hexdigest())
+        b = "".join(f'<button type="button" class="jg-b"{" data-ok" if o == opts[0] else ""}>{e(o)}</button>' for o in mixed)
+        src = f'<p class="ai-src">Source: <a href="{e(url)}">{e(src)}</a>{early}</p>' if src else ""
+        li += f'''<li><h3 id="ai-{i}">{e(topic)}</h3><p class="ai-q">{e(q)}</p><div class="ai-o" role="group" aria-labelledby="ai-{i}" hidden>{b}</div>
+<div class="ai-a" aria-live="polite"><div><p><strong>{e(opts[0])}.</strong> {e(text)}</p>{src}</div></div></li>'''
+    fine = f'<p class="fine">AI keeps changing, so we look for newer studies all year. Last checked {checked}.</p>' if checked else ""
+    return f'''<p class="ai-how" hidden>{how}</p><ul class="jg ai-g">{li}</ul><div class="btns ai-all" hidden><button class="btn" type="button">Show all answers</button></div>{fine}'''
+
+WAYS_LINE = '<p class="c-screen c-ways">How <a href="../other-ways.html">apprenticeships, community college and certificates</a> work, and <a href="../paying.html">how to pay for them</a>.</p>'
 
 def career_body(c, gs, qr):
     up = "../"; f = facts(c)
-    q = SERIES_OF[c["slug"]]; field = SERIES[q]["title"]
+    field = series_title(c["slug"])
     day = "".join(f"<li>{e(d)}</li>" for d in c["day"])
     paths = "".join(f"<li><h3>{e(a)}</h3><p>{e(b)}</p></li>" for a, b in c["paths"])
     quotes = "".join(quote_html(x, gs, up) for x in c["quotes"])
@@ -611,21 +714,19 @@ def career_body(c, gs, qr):
   <h2 id="heard">What we heard on the show</h2>{quotes}
   <p class="fine">Quotes are lightly edited for length and clarity.</p>
 </div></section>''' if quotes else ""
-    ai = ""
+    more = ""
     if c["ai"]:
-        inner = quote_html(c["ai"], gs, up) if isinstance(c["ai"], tuple) else f'<p>{e(c["ai"])}</p>'
-        ai = f'''<section aria-labelledby="ai"><div class="wrap">
-  <h2 id="ai">What AI is changing</h2>{inner}
+        more = '<h3 class="mj-h">From the show</h3>' + (quote_html(c["ai"], gs, up) if isinstance(c["ai"], tuple) else f'<p>{e(c["ai"])}</p>')
+    ai = f'''<section aria-labelledby="ai"><div class="wrap">
+  <h2 id="ai">What AI is changing</h2>{ai_block(c["slug"])}{more}
 </div></section>'''
     app = '<li><a href="https://www.apprenticeship.gov/apprenticeship-job-finder">Find paid apprenticeships</a> <span>Apprenticeship.gov, U.S. Department of Labor</span></li>' if c["field"] == "trades" and c["slug"] in ("electrician", "plumber", "machinist", "farm-equipment-mechanic", "chef") else ""
     src = f'''<li><a href="{MNM}{c["onet"]}">{e(f["title"])} on My Next Move</a> <span>pay in your state, skills and more</span></li>
 <li><a href="{ONETL}{c["onet"]}">{e(f["title"])} on O*NET OnLine</a> <span>the full details</span></li>''' if f else '<li><a href="https://www.mynextmove.org/">Search My Next Move</a> <span>the U.S. Department of Labor\u2019s free career site for students</span></li>'
     heard = [gs[s] for s in guests_of(c)]
-    listen = "".join(f'<li><a class="btn" href="{up}guests/{g["slug"]}.html">{e(g["name"])}</a></li>' for g in heard)
-    fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c)) else ""
-    order = list(SHOWN[q]); i = order.index(c["slug"])
-    same = [BY[s] for s in sorted(order, key=lambda s: abs(order.index(s) - i))[1:6]]
-    rel = "".join(f'<li><a href="{x["slug"]}.html">{e(x["name"])}</a> <span>{SCHOOL[x["school"]]}</span></li>' for x in same)
+    listen = '<ul class="btns c-plain">' + "".join(f'<li><a class="btn" href="{up}guests/{g["slug"]}.html">{e(g["name"])}</a></li>' for g in heard) + "</ul>" if heard else f'<p>{soon_line(c["slug"])} <a href="{up}{NEXT_PAGE}">See who\u2019s in {e(NEXT["title"])}</a></p>'
+    fam = '<p class="note" id="family-note"><span aria-hidden="true">* </span>Erin Holve and Christopher Longhurst are our aunt and uncle. Every other guest came through outreach.</p>' if FAMILY & set(quoted(c) + [g for g, _ in started.for_job(c["slug"])]) else ""
+    rel = "".join(f'<li><a href="{k}.html">{e(BY[k]["name"])}</a> <span>{e(why)}</span><span class="c-sch">{SCHOOL[BY[k]["school"]]}</span></li>' for k, why in SIMILAR[c["slug"]])
     note = f'<p class="fine">{e(c["note"])}</p>' if c["note"] else ""
     stamp = f'<p class="fine">Pay is for {f["pay_year"]}, United States. Source: U.S. Bureau of Labor Statistics, shown on O*NET OnLine and My Next Move by the U.S. Department of Labor, Employment and Training Administration (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). We shortened the wording. Checked {nice(FACTS["checked"])}.</p>' if f else ""
     m = connect.for_job(c["slug"])
@@ -642,7 +743,7 @@ def career_body(c, gs, qr):
   <div><h2>The facts</h2><dl class="c-facts">{pay_block(c)}</dl>{note}{stamp}</div>
 </div></section>
 <section class="band alt" aria-labelledby="in"><div class="wrap">
-  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>{maj}
+  <h2 id="in">Ways in</h2><ul class="c-paths">{paths}</ul>{WAYS_LINE if c["school"] in ("none", "some") else ""}{started_block(c["slug"], up)}{maj}
 </div></section>
 {who}{ai}
 <section aria-labelledby="try"><div class="wrap">
@@ -651,9 +752,9 @@ def career_body(c, gs, qr):
 </div></section>
 <div class="wrap c-print"><div class="c-qr" aria-hidden="true">{qr}</div><p>Paths of Curiosity in an AI World, a free podcast about careers and AI.<br/>pathsofcuriosity.com/{href(c)}</p></div>
 <section class="band alt c-screen" aria-labelledby="listen"><div class="wrap">
-  <h2 id="listen">Guests to hear next</h2><ul class="btns c-plain">{listen}</ul>
-  <h2 class="c-gap">More jobs from {e(field)}</h2><ul class="job-links">{rel}</ul>
-  <div class="btns"><a class="btn gold" href="../careers.html">All {len(CAREERS)} jobs</a><button class="btn" type="button" data-print>Print this page</button></div>{fam}
+  <h2 id="listen">Guests to hear next</h2>{listen}
+  <h2 class="c-gap">Jobs with something in common</h2><ul class="job-links c-sim">{rel}</ul>
+  <div class="btns"><a class="btn" href="../compare-jobs.html#{c["slug"]}+{SIMILAR[c["slug"]][0][0]}">Compare it with another job</a><a class="btn" href="../my-plan.html#{c["slug"]}">Put it on my plan</a><a class="btn gold" href="../careers.html">All {len(CAREERS)} jobs</a><button class="btn" type="button" data-print>Print this page</button></div>{fam}
 </div></section>
 </main>'''
 
@@ -673,22 +774,24 @@ def library_body(gs):
     year = max(f["pay_year"] for f in FACTS["jobs"].values())
     n = sum(c["school"] == "none" for c in CAREERS)
     groups = ""
-    for q, jobs in SHOWN.items():
-        title = SERIES[q]["title"]
+    shelves = [(q, SERIES[q]["title"], f'Jobs from our {["health", "law", "behavior", "science"][q - 1]} series. <a href="series/2026-q{q}.html">Meet the six guests</a>', jobs) for q, jobs in SHOWN.items()]
+    shelves.append((NEXT["key"], NEXT["title"], f'Jobs from our new {NEXT_YEAR} series. <a href="{NEXT_PAGE}">Meet the guests</a>', SOON))
+    for q, title, about, jobs in shelves:
         cards = ""
         for slug, (guest, line) in jobs.items():
             c = BY[slug]; f = facts(c)
             pay = f'Typical pay: {money(f["pay"])} {"an hour" if hourly(f) else "a year"}{star("pay for " + c["name"])}' if f else "No official pay figure yet"
-            names = " ".join(gs[s]["name"] for s in guests_of(c))
-            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + FIELDS[c["field"]][0] + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3>{link_line(guest, line)}{"".join(link_line(s, ALSO[s][slug]) for s in RELEASED if slug in ALSO[s])}<p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}{star("schooling for " + c["name"]) if c["school"] == "none" else ""}</p></li>'''
-        groups += f'''<section class="job-group" aria-labelledby="s-{q}"><h2 id="s-{q}">{e(title)}</h2><p class="job-series">Jobs from our {["health", "law", "behavior", "science"][q - 1]} series. <a href="series/2026-q{q}.html">Meet the six guests</a></p><ul class="jobs">{cards}</ul></section>'''
+            names = " ".join(gs[s]["name"] for s in guests_of(c)) or line.split("]")[0]
+            came = link_line(guest, line) if slug in SERIES_OF or is_out(guest) else f'<p class="job-from">{soon_line(slug)}</p>'
+            cards += f'''<li class="job" data-school="{c["school"]}" data-find="{e((c["name"] + " " + title + " " + FIELDS[c["field"]][0] + " " + c["what"] + " " + " ".join(c["day"]) + " " + TAGS.get(c["slug"], "") + " " + names).lower())}"><h3><a href="{href(c)}">{e(c["name"])}</a></h3>{came}{"".join(link_line(s, ALSO[s][slug]) for s in RELEASED if slug in ALSO[s])}<p>{e(blurb(c))}</p><p class="job-pay">{pay}</p><p class="job-school">{SCHOOL[c["school"]]}{star("schooling for " + c["name"]) if c["school"] == "none" else ""}</p></li>'''
+        groups += f'''<section class="job-group" aria-labelledby="s-{q}"><h2 id="s-{q}">{e(title)}</h2><p class="job-series">{about}</p><ul class="jobs">{cards}</ul></section>'''
     btn = '<button class="btn" type="button" data-school="all" aria-pressed="true">All jobs</button>' + "".join(
         f'<button class="btn" type="button" data-school="{k}" aria-pressed="false">{v}</button>' for k, v in SCHOOL.items())
     return f'''<main id="main">
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For students, families and counselors</p>
   <h1>Career library</h1>
-  <p class="lede">There are thousands of jobs out there. These {len(CAREERS)} came up in our interviews, and each one shows you who to listen to. You can start {n} without a four-year degree.</p>
+  <p class="lede">There are thousands of jobs out there. These {len(CAREERS)} came up in our interviews, and each one shows what AI is changing and who to listen to. You can start {n} without a four-year degree. Stuck between two? <a href="compare-jobs.html">Compare them</a>.</p>
   <div class="btns"><a class="btn" href="career-quiz.html">Not sure? Take the career quiz</a><a class="btn" href="majors.html">Thinking about college majors?</a></div>
 </div></div>
 <div class="wrap job-lib">

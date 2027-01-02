@@ -35,7 +35,7 @@ chemistry:artemis-spyrou
 cybersecurity:nathan-wessler
 information-science:kentaro-toyama ramesh-srinivasan
 physics:noah-kurinsky daniel-whiteson artemis-spyrou
-statistics:syon-bhanot
+statistics:syon-bhanot julia-adler-milstein
 data-science-and-analytics:noah-kurinsky berkeley-dietvorst
 software-engineering:brian-oshea
 astronomy-and-astrophysics:michael-zevin brian-oshea
@@ -60,7 +60,7 @@ economics:syon-bhanot aaron-klein
 sociology:alex-rosenblat veena-dubal
 social-work:kentaro-toyama
 anthropology:alex-rosenblat ramesh-srinivasan
-international-relations:ramesh-srinivasan kentaro-toyama
+international-relations:ramesh-srinivasan kentaro-toyama syon-bhanot
 legal-studies:maura-grossman jennifer-leonard
 public-policy-and-administration:erin-holve aaron-klein
 cognitive-science:berkeley-dietvorst
@@ -68,9 +68,23 @@ forensic-science:maura-grossman
 english-literature-and-writing:jennifer-leonard
 history:jathan-sadowski
 philosophy:jathan-sadowski kentaro-toyama
-ethnic-and-gender-studies:clarence-okoh ramesh-srinivasan
+ethnic-and-gender-studies:clarence-okoh ramesh-srinivasan shohini-ghose
 communication-and-media-studies:ramesh-srinivasan
-journalism:ramesh-srinivasan alex-rosenblat'''.split('\n'))
+journalism:ramesh-srinivasan alex-rosenblat
+actuarial-science:berkeley-dietvorst
+secondary-education:daniel-whiteson
+elementary-education:kentaro-toyama
+environmental-science-and-studies:erin-holve
+biology:mayank-goel
+animal-and-veterinary-science:christopher-longhurst
+atmospheric-science-and-meteorology:shohini-ghose
+world-languages:ramesh-srinivasan
+theatre:clarence-okoh
+studio-art:clarence-okoh
+graphic-design:daniel-whiteson
+public-relations-and-advertising:kentaro-toyama
+nutrition-and-dietetics:syon-bhanot
+medical-imaging-and-radiation-therapy:artemis-spyrou'''.split('\n'))
 # 2027 episodes. Each says "Coming" until its links are in site_data.py and its guest page is built; then it turns into a link by itself.
 SOON = {
     "maxwell-libbrecht": dict(name="Dr. Maxwell Libbrecht", title="Can AI read your DNA?", mins=34, majors="bioinformatics biology biochemistry-and-molecular-biology computer-science"),

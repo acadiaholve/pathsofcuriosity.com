@@ -59,6 +59,7 @@ fit|Cooking|Chemistry you can eat|Spotting bad advice
 try|Quiz a chatbot|Ask it how much protein is in five foods you like. Then check the government’s numbers. (Skip this if counting food isn’t good for you.)|FoodData Central|0
 pick|Which is the best sign a diet tip is worth trusting?|A celebrity does it=Fame isn’t evidence.|It works in three days=Quick promises are a warning sign.|*It links to a real study=A good start. Now see who was in the study.
 play|spot|Ingredients are listed from most to least. Which bread is mostly whole grain?|Hearty Multigrain: wheat flour, water, oats, barley, honey=0=Many grains, but the main one is wheat flour. That isn’t whole grain.|Honey Wheat: enriched wheat flour, water, honey, whole wheat flour=0=There’s some whole wheat, in fourth place. Less of it than honey.|Plain Sandwich: whole wheat flour, water, yeast, salt=1=Yes. The first ingredient is whole wheat. The fancy names on the others were on the front, not in the list.|Dark Country: wheat flour, water, molasses, rye flour=0=The dark color comes from molasses.
+say|syon-bhanot|maybe you should put the fruit at eye level|economist, on planning a school cafeteria
 near|food-science|kinesiology-and-exercise-science|biology|public-health
 @medical-laboratory-science
 b|Look for germs under a microscope|A 2026 review found AI microscopes about as accurate as the standard methods for several tests in small labs.
@@ -79,6 +80,7 @@ fit|How bodies look inside|Machines|Being the calm one
 try|Explain a scan|Pick two scans, like an MRI and a CT. Make a one-page chart for a nervous patient. What will it feel like?|RadiologyInfo.org|0
 pick|Which scan uses a giant magnet?|X-ray=That one uses radiation.|CT=That’s many X-rays put together.|*MRI=Yes. That’s why you leave metal outside the room.
 play|slice|A scan shows a mystery object one slice at a time. Drag through it. What is it?
+say|artemis-spyrou|rare isotopes specifically are used to diagnose and treat disease, like cancer, for example.|physicist who makes rare isotopes
 near|nursing|physics|respiratory-care|biomedical-engineering
 @pharmaceutical-sciences
 b|Dream up a new medicine|One company used AI to pick a target and design a drug for lung scarring. It took about 18 months to find a candidate.
@@ -108,6 +110,6 @@ p|Help with CPR|Respiratory therapists are there in emergencies.
 arg|The computer says the patient is ready. You don’t think so.|Trust the computer|It has seen more patients than you ever will.|Trust yourself|You can see this one.|There’s no single accepted answer. What would you do?
 fit|Staying calm|How bodies work|Helping right now
 try|Watch the air|Check your air quality every day for a week. Who in your town would the worst day hurt most?|How the lungs work|0
-breathe|Try to breathe with the circle.
+vent|Set the breathing machine for a patient who can’t breathe alone.
 say|natalie-pageler|we really need to gain the perspectives of all of our caregivers across the health system, our pediatricians, our nurses, our respiratory therapists|children’s doctor
 near|nursing|medical-imaging-and-radiation-therapy|biology|kinesiology-and-exercise-science

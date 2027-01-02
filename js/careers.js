@@ -2,6 +2,31 @@
 // Searches stay on the page and are never sent anywhere.
 (function () {
   document.querySelectorAll('[data-print]').forEach(function (b) { b.addEventListener('click', function () { window.print(); }); });
+  // "What AI is changing": guess, then read the answer. Picks stay on the page.
+  var ai = document.querySelector('.ai-g');
+  if (ai) {
+    var items = [].slice.call(ai.children), all = document.querySelector('.ai-all'), allB = all.querySelector('button');
+    var done = function (li, pick) {
+      li.classList.add('done');
+      li.querySelectorAll('.ai-o button').forEach(function (b) {
+        b.setAttribute('aria-disabled', 'true');
+        if (b.hasAttribute('data-ok')) { b.classList.add('ok'); b.setAttribute('aria-label', b.textContent + ', right answer'); }
+        else if (b === pick) { b.classList.add('bad'); b.setAttribute('aria-label', b.textContent + ', not the answer'); }
+      });
+      if (items.every(function (x) { return x.classList.contains('done'); })) allB.textContent = 'Guess again';
+    };
+    ai.classList.add('on');
+    document.querySelector('.ai-how').hidden = all.hidden = false;
+    items.forEach(function (li) {
+      li.querySelector('.ai-o').hidden = false;
+      li.querySelectorAll('.ai-o button').forEach(function (b) { b.addEventListener('click', function () { if (!li.classList.contains('done')) done(li, b); }); });
+    });
+    allB.addEventListener('click', function () {
+      if (items.some(function (x) { return !x.classList.contains('done'); })) { items.forEach(function (x) { if (!x.classList.contains('done')) done(x); }); return; }
+      items.forEach(function (x) { x.classList.remove('done'); x.querySelectorAll('.ai-o button').forEach(function (b) { b.classList.remove('ok', 'bad'); b.removeAttribute('aria-disabled'); b.removeAttribute('aria-label'); }); });
+      allB.textContent = 'Show all answers';
+    });
+  }
   var box = document.getElementById('job-search');
   if (!box) return;
   var buttons = [].slice.call(document.querySelectorAll('.job-filters button'));

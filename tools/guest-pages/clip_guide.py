@@ -39,7 +39,7 @@ def body(series, eps, gs, q_icon, guest_href):
         for c in (c for c in got if c["q"] == q):
             g = g_by[(q, c["ep"])]
             heads = f'<p class="clip-heads"><strong>Before you play it:</strong> {e(c["heads_up"])}</p>' if c["heads_up"] else ""
-            li += f'''<li class="clip">
+            li += f'''<li class="clip" id="{g["slug"]}">
       <div class="clip-text"><h3>{e(c["title"])}</h3>
         <p class="clip-who"><a href="{guest_href(g)}">{e(g["name"])}</a>{_fn(g)}</p>
         <p>{e(c["about"])}</p>
@@ -58,7 +58,7 @@ def body(series, eps, gs, q_icon, guest_href):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For teachers</p>
   <h1>Clip guide</h1>
-  <p class="lede">Play one short part of an interview, then ask one question. Each button opens the video at the right moment.</p>
+  <p class="lede">Short podcast clips for class. Play one, then ask one question. Each button opens the video at the right moment.</p>
   <nav class="qnav" aria-label="Jump to a series">{nav}</nav>
   <div class="btns"><a class="btn gold" href="teach/Clip_Guide.pdf" data-track="Clip Guide|view">Print the guide (PDF)</a></div>
 </div></div>

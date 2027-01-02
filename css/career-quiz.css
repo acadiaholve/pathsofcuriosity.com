@@ -69,6 +69,9 @@ html[data-view="light"] .cq-guest { background: #fffdf9; }
 html[data-view="light"] #cq-first .cq-guest { border-color: #d5d2c8; }
 html[data-view="light"] .cq-guest .cq-why { color: #0f38a0; }
 html[data-view="light"] .cq-job .cq-school { color: #0f38a0; }
+html[data-view="light"] .cq-bar span { background: #0f38a0; }
+html[data-view="light"] .cq-opt:has(input:checked) { background: #e9f2ff; border-color: #0f38a0; box-shadow: inset 0 0 0 1.5px #0f38a0; }
+html[data-view="light"] .cq-opt:has(input:focus-visible) { outline-color: #0f38a0; }
 
 }
 /* END LIGHT VIEW */

@@ -184,7 +184,7 @@ Make a short tune with the free [Song Maker](https://musiclab.chromeexperiments.
 | [Music director or composer](https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm) | $73,710 | 1% growth | Bachelor’s |
 | [Sound engineering technician](https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm) | $73,130 | 3% decline | Certificate after high school |
 | [High school music teacher](https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm) | $72,040 | Little or no change | Bachelor’s and a state license |
-| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $82,250 | 6% growth | Doctorate or professional degree |
+| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $85,330 | 7% growth | Doctorate or professional degree |
 
 **Worth knowing:** BLS lists no yearly pay for musicians because so many work part-time or by the job. Many combine playing with teaching.
 

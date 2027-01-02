@@ -604,7 +604,7 @@ Sort real pictures of galaxies at [Galaxy Zoo](https://www.zooniverse.org/projec
 | [Physicist](https://www.bls.gov/ooh/life-physical-and-social-science/physicists-and-astronomers.htm) | $172,250 | 7% growth | Doctorate or professional degree |
 | [Data scientist](https://www.bls.gov/ooh/math/data-scientists.htm) | $120,230 | 35% growth | Bachelor’s |
 | [Software developer](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) | $135,980 | 10% growth | Bachelor’s |
-| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $82,250 | 6% growth | Doctorate |
+| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $85,330 | 7% growth | Doctorate |
 
 **Worth knowing:** Astronomer jobs are few and usually ask for a doctorate. The math and coding skills carry over to many other jobs.
 

@@ -25,6 +25,6 @@ G = [
  "clip": {"title": "How does a computer draw a map of our DNA?",
           "question": "Nobody told the computer the right answers, and it still found patterns. How would you check that the patterns are real?",
           "start": 588, "stop": 802, "heads_up": ""},
- "jobs": ["computer-scientist", "college-professor", "software-developer"],
+ "jobs": ["computational-biologist", "computer-scientist", "college-professor", "software-developer"],
 },
 ]

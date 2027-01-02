@@ -502,7 +502,7 @@ Watch video from a deep-sea dive at [NOAA Ocean Exploration](https://oceanexplor
 | [Environmental scientist or specialist](https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm) | $82,220 | 6% growth | Bachelor’s |
 | [Biological technician](https://www.bls.gov/ooh/life-physical-and-social-science/biological-technicians.htm) | $57,510 | 7% growth | Bachelor’s |
 | [Geoscientist, including oceanographer](https://www.bls.gov/ooh/life-physical-and-social-science/geoscientists.htm) | $101,920 | 5% growth | Bachelor’s |
-| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $82,250 | 6% growth | Doctorate or master’s |
+| [College professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $85,330 | 7% growth | Doctorate or master’s |
 
 **Worth knowing:** Many people love this field and there are few jobs with the title "marine biologist." Strong skills in statistics, chemistry or coding open more doors.
 

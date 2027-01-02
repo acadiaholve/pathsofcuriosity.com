@@ -2,7 +2,7 @@
 const { chromium } = require('playwright'), path = require('path'), fs = require('fs');
 (async () => {
   const [src, out] = process.argv.slice(2), b = await chromium.launch(), fields = {};
-  await Promise.all(fs.readdirSync(src).filter(f => /^cd_.*\.html$/.test(f)).map(async f => {
+  const todo = fs.readdirSync(src).filter(f => /^cd_.*\.html$/.test(f)), one = async f => {
     const slides = f.includes('Slides'), p = await b.newPage({ viewport: slides ? { width: 1920, height: 1080 } : { width: 816, height: 1056 } });
     await p.goto('file://' + path.join(src, f)); await p.emulateMedia({ media: 'print' }); await p.evaluate(() => document.fonts.ready);
     const bad = await p.evaluate(() => [...document.querySelectorAll('.pg, section')].flatMap((s, i) => {
@@ -18,9 +18,10 @@ const { chromium } = require('playwright'), path = require('path'), fs = require
       }
       o.push(`page ${i + 1}: ${Math.round(top - low)}px spare`); return o; }));
     const name = f.slice(3, -5);
-    await p.pdf({ path: path.join(out, name + '.pdf'), preferCSSPageSize: true, printBackground: true, tagged: true, outline: true });
+    await p.pdf({ path: path.join(out, name.replace('~', '/') + '.pdf'), preferCSSPageSize: true, printBackground: true, tagged: true, outline: true });
     fields[name] = await p.evaluate(() => [...document.querySelectorAll('[data-field]')].map(d => { const r = d.getBoundingClientRect(); return [d.dataset.field, r.left, r.top, r.right, r.bottom]; }));
     console.error(name, bad.join(' | ')); await p.close();
-  }));
+  };
+  await Promise.all([1, 2, 3, 4, 5, 6].map(async () => { while (todo.length) await one(todo.shift()); }));
   await b.close(); console.log(JSON.stringify(fields));
 })();

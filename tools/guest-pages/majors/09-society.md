@@ -638,7 +638,7 @@ Try the [Stroop test](https://faculty.washington.edu/chudler/words.html) from th
 | [Data scientist](https://www.bls.gov/ooh/math/data-scientists.htm) | $120,230 | 35% growth | Bachelor’s |
 | [Computer and information research scientist](https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm) | $140,300 | 22% growth | Master’s |
 | [Market research analyst or marketing specialist](https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm) | $78,760 | 7% growth | Bachelor’s |
-| [Psychology professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $82,250 | 6% growth | Doctorate or professional degree |
+| [Psychology professor](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | $80,340 | 4% growth | Doctorate or professional degree |
 
 On our site: [Computer scientist](https://pathsofcuriosity.com/careers/computer-scientist.html), [College professor](https://pathsofcuriosity.com/careers/college-professor.html).
 

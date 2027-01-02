@@ -10,7 +10,7 @@ Cards use words and line icons only: no guest photos.
 import hashlib, html, json, pathlib, re, sys, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, guests, next_guests
-import transcripts, careers, majors, visitor_pages
+import transcripts, careers, lessons, majors, visitor_pages
 from quarter_icons import ICONS, SITE_ICONS
 
 SITE = "https://pathsofcuriosity.com"
@@ -50,6 +50,7 @@ def cards():
     add("teach-this.html", "teach-this", "For educators", "Teach This", "Free classroom guides, student handouts and a one-class plan", SITE_ICONS["board"])
     add("clip-guide.html", "clip-guide", "For educators", "Clip Guide", "Short parts of our interviews to play in class, with a question to ask", MIC)
     add("lessons.html", "lessons", "For educators", "A Lesson for Every Interview", "Teacher pack, student worksheet and printed clips, all free", SITE_ICONS["board"])
+    for s in lessons.LESSONS: c[lessons.href(s)] = dict(c["lessons.html"], desc=None)  # each lesson page shares the picture
     add("families.html", "families", "For families", "Listen Together", "A first episode to try and questions to ask", MIC)
     add("counselors.html", "counselors", "For counselors", "Career Conversations", "A 15-minute one-on-one and a 25-minute group lesson", SITE_ICONS["map"])
     add("bookshelf.html", "bookshelf", "From our guests", "Guest Bookshelf", "Books our guests wrote and the ones they recommend", SITE_ICONS["book"])
@@ -62,7 +63,7 @@ def cards():
     add("press.html", "press", "Press kit", "Press", "Fact sheet, story ideas, guest list and photos", SITE_ICONS["mail"])
     add("careers.html", "careers", "For students", "Career Library", "What the work is like, what it pays and how people get in", SITE_ICONS["compass"])
     add("career-quiz.html", "career-quiz", "For students", "Career Quiz", "Find an episode to start with and jobs to look up", SITE_ICONS["spark"])
-    add("games.html", "games", "For students", "Play a Game", "Try a small part of 44 jobs", SITE_ICONS["spark"])
+    add("games.html", "games", "For students", "Play a Game", "Try a small part of 47 jobs", SITE_ICONS["spark"])
     for rel, v in visitor_pages.PAGES.items():
         img, *words, icon = v["card"]; add(rel, img, *words, SITE_ICONS[icon])
     # Each job page shares the library's picture

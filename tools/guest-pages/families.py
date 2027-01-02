@@ -1,5 +1,6 @@
 """The page for parents and families (families.html)."""
 import html
+from guest_quotes import said
 from teach_this import MINUTES
 from listening_notes import BEFORE
 e = html.escape
@@ -31,7 +32,9 @@ def body(series, gs, guest_href, first):
 <section class="band alt" aria-labelledby="talk"><div class="wrap">
   <h2 id="talk">Three questions for the car or the dinner table</h2>
   <ol class="talk">{ask}</ol>
+  {said("kentaro-toyama", "your attention is your time, and your time is your life.", "[Dr. Kentaro Toyama], who studies technology and communities")}
   <p class="alt-plan"><strong>Want more?</strong> Here are <a href="talk-at-home.html">12 questions to ask at home</a>, and they print as cards.</p>
+  <p class="alt-plan"><strong>Thinking about cost?</strong> Start with <a href="paying.html">paying for college or training</a>, or see <a href="other-ways.html">paths besides four years of college</a>.</p>
   <p class="alt-plan"><strong>Want to go further?</strong> Look up a job in the <a href="careers.html">career library</a>. It has official pay figures and <a href="careers.html#no-degree">jobs that don\u2019t need a four-year degree</a>.</p>
 </div></section>
 <section aria-labelledby="know"><div class="wrap">

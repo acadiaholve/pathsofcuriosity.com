@@ -1,7 +1,7 @@
 """The Teach This page (teach-this.html): guides, one-class plan, episodes by school subject."""
 from guest_pick import spot, clip
 import html
-import clip_guide
+import clip_guide, lessons
 from guest_quotes import said
 e = html.escape
 
@@ -36,14 +36,19 @@ LEAD = [("Before", "Get ready", "Listen to an episode you like and find its <a h
         ("20 min", "Do", "Run the group activity from that series\u2019 <a href=\"#guides\">guide</a>."),
         ("10 min", "Wrap up", "Everyone names one job they want to look up. Hand out the <a href=\"teach/Student_Reflection_Page.pdf\" data-track=\"Student Reflection Page|view\">Student Reflection Page</a> to keep.")]
 
+# Heading, its button on the Lessons page (SUBJECTS in lessons.py), then the episodes. A guest can be under more than one.
 SUBJECTS = [
-    ("Biology and health", [((1, 3), "AI in the ICU"), ((1, 4), "AI tools for kids\u2019 hospitals"), ((1, 5), "medical privacy and research"), ((1, 6), "devices that notice you\u2019re sick")]),
-    ("Physics and space", [((4, 1), "new particles at CERN"), ((4, 2), "how stars made the elements"), ((4, 3), "colliding black holes"), ((4, 6), "quantum computing")]),
-    ("Computer science", [((4, 5), "quantum sensors and dark matter"), ((4, 4), "galaxies on a supercomputer"), ((2, 3), "AI that searches evidence")]),
-    ("Civics and government", [((2, 1), "phones, police and privacy"), ((2, 5), "fighting unfair algorithms"), ((2, 4), "who controls the internet")]),
-    ("Economics and business", [((3, 1), "nudges and defaults"), ((3, 2), "fair lending"), ((2, 2), "when an app is the boss")]),
-    ("Psychology and sociology", [((3, 6), "why we distrust algorithms"), ((3, 3), "riding along with Uber drivers"), ((3, 5), "technology and poverty"), ((3, 4), "who gains from smart devices")]),
-    ("Advisory and careers", [((1, 2), "keeping humans in charge of AI"), ((1, 1), "running a hospital"), ((2, 6), "what law students need now")]),
+    ("Biology and health", "biology", [((1, 3), "AI in the ICU"), ((1, 4), "AI tools for kids\u2019 hospitals"), ((1, 5), "medical privacy and research"), ((1, 6), "devices that notice you\u2019re sick")]),
+    ("Physics and space", "physics", [((4, 1), "new particles at CERN"), ((4, 3), "colliding black holes"), ((4, 6), "quantum computing")]),
+    ("Chemistry", "chemistry", [((4, 2), "how stars made the elements")]),
+    ("Statistics and math", "statistics", [((1, 3), "how often an alarm is right"), ((3, 6), "why we distrust algorithms"), ((3, 1), "testing a nudge in Kenya"), ((4, 1), "finding a signal in the noise")]),
+    ("Computer science", "computer-science", [((4, 5), "quantum sensors and dark matter"), ((4, 4), "galaxies on a supercomputer"), ((2, 3), "AI that searches evidence")]),
+    ("Civics and government", "civics", [((2, 1), "phones, police and privacy"), ((2, 5), "fighting unfair algorithms"), ((2, 4), "who controls the internet")]),
+    ("History", "history", [((2, 1), "the Fourth Amendment meets the smartphone"), ((3, 4), "the Luddites and their machines")]),
+    ("English and media", "english", [((2, 4), "writing and storytelling about tech"), ((3, 3), "turning 5,000 miles of rides into a book")]),
+    ("Economics and business", "economics", [((3, 1), "nudges and defaults"), ((3, 2), "fair lending"), ((2, 2), "when an app is the boss")]),
+    ("Psychology and sociology", "psychology", [((3, 6), "why we distrust algorithms"), ((3, 3), "riding along with Uber drivers"), ((3, 5), "technology and poverty"), ((3, 4), "who gains from smart devices")]),
+    ("Advisory and careers", "advisory", [((1, 2), "keeping humans in charge of AI"), ((1, 1), "running a hospital"), ((2, 6), "what law students need now")]),
 ]
 
 PLAN = [(5, "Ask", "Read out the guide\u2019s opening question. Students write a quick guess."),
@@ -80,13 +85,14 @@ def body(series, gs, q_icon, guest_href, turn):
     steps = "".join(f'<li style="--m:{m}"><span class="min">{m} min</span><h3>{t}</h3><p>{e(d)}</p></li>' for m, t, d in PLAN)
     lead = "".join(f'<li><span class="min">{m}</span><h3>{t}</h3><p>{d}</p></li>' for m, t, d in LEAD)
     subj = ""
-    for name, items in SUBJECTS:
+    for name, key, items in SUBJECTS:
         li = ""
         for k, about in items:
             g = by[k]
             fn = '<a class="fn" href="#family-note" aria-label="Family member, see note below">*</a>' if g["family"] else ""
             li += f'<li><a href="{guest_href(g)}">{e(g["name"])}</a>{fn}<span>{e(about)} \u00b7&nbsp;{MINUTES[k]}&nbsp;min</span></li>'
-        subj += f'<div><h3>{e(name)}</h3><ul>{li}</ul></div>'
+        n = len(lessons.for_subject(key))
+        subj += f'<div><h3>{e(name)}</h3><ul>{li}</ul><p class="subj-go"><a href="lessons.html#for-{key}">{n} {"lessons" if n > 1 else "lesson"}<span class="sr-only"> for {e(name)}</span></a></p></div>'
     fits_class = sorted((m, k) for k, m in MINUTES.items() if k in by and m <= 25)
     short = ", ".join(f'<a href="{guest_href(by[k])}">{e(by[k]["name"])}</a>{"*" if by[k]["family"] else ""} ({m}&nbsp;min)' for m, k in fits_class)
     # "Try this first" shows a different guest's clip on every visit
@@ -100,7 +106,7 @@ def body(series, gs, q_icon, guest_href, turn):
   <p class="try-q">{e(c["question"])}</p>{heads}
   <div class="btns"><a class="btn solid" href="{e(clip_guide.video(tg["episode"], c["start"]))}" data-track="Clip: {e(tg["name"])}|youtube">Play from {clip_guide.clock(c["start"])}<span class="sr-only"> on YouTube, {e(tg["name"])}</span></a><span class="stop-at">Stop at {clip_guide.clock(c["stop"])}</span><a class="btn" href="clip-guide.html">Pick a different clip</a></div>''')
     try_first = spot("try-clip", tries, '<p>Play a short clip, then ask your class one question.</p><div class="btns"><a class="btn solid" href="clip-guide.html">Pick a clip</a></div>', "div")
-    missing = set(by) - {k for _, it in SUBJECTS for k, _ in it}
+    missing = set(by) - {k for *_, it in SUBJECTS for k, _ in it}
     if missing: raise SystemExit(f"teach_this.py: add these episodes to SUBJECTS: {sorted(missing)}")
     link = [f'<a href="teach/Path_Finders_Q{q}_class_set.pdf" data-track="Path Finders Q{q} class set|view">{e(s["title"])}</a>' for q, s in series.items()]
     sets = ", ".join(link[:-1]) + " or " + link[-1]
@@ -108,8 +114,8 @@ def body(series, gs, q_icon, guest_href, turn):
 <div class="hero"><div class="wrap">
   <p class="eyebrow">For teachers</p>
   <h1>Teach This</h1>
-  <p class="lede">Free lessons, guides and handouts, ready for your next class. No account needed.</p>
-  <nav class="qnav" aria-label="On this page"><a class="btn" href="#time">Choose by time</a><a class="btn" href="#guides">Guides and kits</a><a class="btn" href="lessons.html">Lessons</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#librarians">For librarians</a><a class="btn" href="#lead">For student leaders</a></nav>
+  <p class="lede">Free lesson plans, career activities and handouts for high school. No account needed.</p>
+  <nav class="qnav" aria-label="On this page"><a class="btn solid" href="find.html">Find what you need</a><a class="btn" href="#time">Choose by time</a><a class="btn" href="#guides">Guides and kits</a><a class="btn" href="lessons.html">Lessons</a><a class="btn" href="#subjects">Episodes by subject</a><a class="btn" href="#librarians">For librarians</a><a class="btn" href="#lead">For student leaders</a></nav>
 </div></div>
 <section class="try-first" aria-labelledby="first"><div class="wrap">
   <h2 id="first">New here? Try this first</h2>
@@ -119,6 +125,7 @@ def body(series, gs, q_icon, guest_href, turn):
   <h2 id="time">How much time do you have?</h2>
   <dl class="know-list by-time">
     <dt>10 minutes</dt><dd>Play a <a href="clip-guide.html">short clip</a> and ask one question.</dd>
+    <dt>A substitute</dt><dd>Leave the <a href="substitute.html">substitute plan</a>. It needs no prep.</dd>
     <dt>20 minutes</dt><dd>Take a <a href="#guides">Spark quiz</a>, then read one Path Finder with a partner.</dd>
     <dt id="lessons">One class</dt><dd>Teach a <a href="lessons.html">ready-made lesson</a>, run an <a href="#guides">activity kit</a>, try <a href="who-does-the-job.html">Who does the job?</a> with the majors guide, or <a href="#plan">play a full episode</a>.</dd>
     <dt>Two weeks or more</dt><dd>Assign episodes as homework, talk about them in class, and finish with the <a href="#guides">guide\u2019s</a> reflection.</dd>
@@ -137,11 +144,12 @@ def body(series, gs, q_icon, guest_href, turn):
   <ol class="plan">{steps}</ol>
   <div class="btns"><a class="btn gold" href="teach/Listening_Sheet.pdf" data-track="Listening Sheet|view">Listening Sheet (PDF)</a><a class="btn" href="teach/Listening_Sheet.docx" download data-track="Listening Sheet|download">Listening Sheet (Word)</a></div>
   <p class="alt-plan"><strong>After listening?</strong> Students fill in the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to keep.</p>
+  <p class="alt-plan"><strong>New words?</strong> Hand out <a href="ai-words.html">AI words in plain English</a>, and <a href="ai-for-school.html">how to use AI for schoolwork and still learn</a>.</p>
   <p class="alt-plan"><strong>Rather read it?</strong> Every interview has a <a href="transcripts.html">transcript</a>, and the <a href="topic-finder.html">topic finder</a> compares what guests said about one question.</p>
 </div></section>
 <section aria-labelledby="subjects"><div class="wrap">
   <h2 id="subjects">What do you teach?</h2>
-  <p>Each guest\u2019s page has the episode and its lesson.</p>
+  <p>Pick an episode, or open every lesson for your subject.</p>
   <div class="subjects">{subj}</div>
   <p class="note" id="family-note"><span aria-hidden="true">* </span>{e(series[1]["family"])}</p>
 </div></section>
@@ -156,14 +164,14 @@ def body(series, gs, q_icon, guest_href, turn):
   <p>For high school and early college readers. It\u2019s all free to print and share.</p>
   <div class="ways">
     <div><h3>Make a display</h3><p>Pick titles from the <a href="bookshelf.html">Guest Bookshelf</a> and put a Path Finder next to each guest\u2019s book. Print all six cards for {sets}.</p></div>
-    <div><h3>Host a meetup</h3><p>Use the <a href="#lead">40-minute session plan</a>. A student can lead it. For a bigger event, there\u2019s <a href="counselors.html#career-day">Career Day in a Box</a>.</p></div>
+    <div><h3>Host a meetup</h3><p>Use the <a href="#lead">40-minute session plan</a>. A student can lead it. For a bigger event, there\u2019s <a href="career-day.html">Career Day in a Box</a>.</p></div>
     <div><h3>Help one student</h3><p>Start with the <a href="career-quiz.html">career quiz</a>, then look up a job in the <a href="careers.html">career library</a>.</p></div>
   </div>
 </div></section>
 <section class="band alt" aria-labelledby="more"><div class="wrap">
   <h2 id="more">Other ways to use it</h2>
   <div class="ways">
-    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one, a 25-minute group lesson and <a href="counselors.html#career-day">Career Day in a Box</a>.</p></div>
+    <div><h3>Counselors</h3><p>The <a href="counselors.html">counselors page</a> has a 15-minute one-on-one, a 25-minute group lesson and <a href="career-day.html">Career Day in a Box</a>.</p></div>
     <div><h3>Families</h3><p>The <a href="families.html">families page</a> has a first episode to try and questions to ask. A full series also works as a homeschool unit.</p></div>
   </div>
   <h3 class="know">Good to know</h3>

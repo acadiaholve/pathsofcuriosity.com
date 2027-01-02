@@ -38,7 +38,7 @@ arg|The AI suggests an answer. Another model disagrees. Now what?|Go with it|It�
 fit|Things that add up|Catching mistakes|Being trusted
 try|Follow your money|Write down every dollar you spend for two weeks. Sort it into groups. What surprised you?|Free tax lessons|0
 pick|Expenses: $20, $35, $15. The report says the total is $80. What do you do?|Sign it=Add it up again.|*Ask about $10=Yes. It adds up to $70. Somebody has some explaining to do.|Round it off=Accountants everywhere just shivered.
-play|spot|One line in this report is wrong. Tap it.|Paint, 4 cans at $5: $20=0=4 × 5 is 20. That’s right.|Wood, 7 boards at $5: $35=0=7 × 5 is 35. That’s right.|Nails, 3 boxes at $5: $15=0=3 × 5 is 15. That’s right.|Total: $80=1=You caught it! It adds up to $70. Somebody has some explaining to do.
+play|spot|Your club’s books say $463. The bank says $436. Somebody typed one amount with two digits flipped. Which one?|Tickets: $140=0=Flip it and you get $104 or $410. Those are off by $36 or $270, not $27.|Snacks: $85=1=Yes. It was really $58. 85 minus 58 is 27, exactly the gap.|Shirts: $172=0=Flip it and you get $127 or $712. Those are off by $45 or $540, not $27.|Raffle: $66=0=Flip the digits and it’s still $66.
 near|finance|business-administration|actuarial-science|criminal-justice-and-criminology
 @sport-management
 b|Call a strike|Since the 2026 season, Major League players can challenge the call. Cameras track the pitch and settle it.
@@ -58,6 +58,7 @@ fit|People|Fairness|Keeping a secret
 try|Write five questions|For a job you know, like lifeguard. Would each one be fair to everyone who applies?|Your rights at work|0
 pick|Which question is the fair one to ask?|“Do you plan to have kids?”=It has nothing to do with the job, and it can break the law.|*“Tell me about a time you fixed a problem.”=Yes. Everyone can answer it, and it’s about the work.|“What’s that accent?”=No. Ask about the job.
 play|sort|You’re hiring. Is it OK to ask this in the interview?|Fine to ask|Don’t ask|The trick: ask about the job, not about the person’s life.|“Are you allowed to work in the United States?”=1=Fine, if you ask everyone.|“Where were you born?”=2=It points to national origin. That can’t decide who gets hired.|“Can you work Saturdays?”=1=Fine, if the job needs it and you ask everyone.|“Do you go to church on Sundays?”=2=Ask about the schedule, never about religion.|“Have you ever been arrested?”=2=An arrest doesn’t mean someone did anything wrong.|“Which languages do you speak well?”=1=Fine, if the job uses them.|“What do you speak at home?”=2=Almost the same question, but this one is about family.
+say|clarence-okoh|it’s possible no human being ever sees your application|civil rights lawyer, on applying for a job today
 near|business-administration|psychology|sociology|legal-studies
 @hospitality-and-tourism
 b|Plan a trip|Chatbots can suggest one. Sometimes they make things up.
