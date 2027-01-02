@@ -187,6 +187,7 @@ html[data-view="light"] .st fieldset label { color: #0a1140; }
 html[data-view="light"] #cs { color: #0a1140; }
 html[data-view="light"] .plans { background: #fffdf9; border-color: #66749c; }
 html[data-view="light"] .nx dt { color: #0a1140; }
+html[data-view="light"] body { color-scheme: light; }
 html[data-view="light"] .key a, html[data-view="light"] .ms a { box-shadow: inset 0 0 0 1px rgba(10,17,64,.14); }
 
 }
