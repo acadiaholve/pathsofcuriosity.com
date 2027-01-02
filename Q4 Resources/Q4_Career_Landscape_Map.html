@@ -634,6 +634,8 @@
   .quarter-label a:hover, .footer .site a:hover { text-decoration: underline; }
   @media (max-width: 700px) { .site-bar .home { flex-basis: 100%; } }
   .map-next { margin: 20px 0 14px; font-size: 16px; line-height: 1.6; } .map-next a { color: #8fb0ff; font-weight: 600; }
+  .map-jobs { margin-top: 20px; } @media (max-width: 480px) { .map-jobs .paths-grid { grid-template-columns: 1fr; } } .map-jobs .path-card h3 a { color: inherit; } .map-jobs .path-card p + p { margin-top: 8px; } .map-src { margin-top: 12px; font-size: 14px; line-height: 1.5; color: #a9b4d4; } .map-src a { color: #8fb0ff; }
+  @media print { main.page { padding-left: 0 !important; padding-right: 0 !important; max-width: none !important; } .map-jobs { break-inside: avoid; margin-top: 0 !important; } .map-src, .map-src a { color: #444 !important; font-size: 12px; line-height: 1.35; } .map-src { margin-top: 6px; } .path-section { margin: 0 !important; padding: 5px 0 !important; } .path-section-title { margin-bottom: 7px !important; } .path-card { padding: 7px 9px !important; } .path-card p { line-height: 1.32 !important; } .map-jobs .path-card p + p { margin-top: 3px; } .cluster-full { margin-bottom: 4px !important; } .cluster-full .role { padding-top: 8px !important; padding-bottom: 6px !important; } .cluster-full .cluster-header { padding-top: 8px !important; padding-bottom: 8px !important; } .footer { display: flex !important; gap: 18px; margin-top: 4px !important; padding-top: 6px !important; } .footer-left p { line-height: 1.3 !important; margin-top: 2px !important; } .footer-right { flex: none; margin-top: 0 !important; } .footer-right .footer-text { display: none; } }
   @media print { .site-bar, .map-next { display: none !important; } }
  .view-btn { display: none; order: 2; margin-left: 0; flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #8fb0ff; background: none; color: #fff; font: 600 14px/1 'DM Sans', Arial, sans-serif; white-space: nowrap; cursor: pointer; } html[data-js] .view-btn { display: inline-flex; align-items: center; } .view-btn:hover { background: rgba(143,176,255,0.2); } .view-btn .to-dark, html[data-view="light"] .view-btn .to-light { display: none; } html[data-view="light"] .view-btn .to-dark { display: inline; } html[data-view="light"] .view-btn { color: #0a1140; border-color: #0f38a0; } @media print { .view-btn { display: none !important; } }
 /* Bigger words on screen. Printed pages keep their size. */
@@ -673,6 +675,8 @@ html[data-view="light"] .site-bar a { color: #0a1140; }
 html[data-view="light"] .site-bar .home span { color: #0f38a0; }
 html[data-view="light"] .site-bar a:focus-visible, html[data-view="light"] .next-links a:focus-visible, html[data-view="light"] .copy-btn:focus-visible, html[data-view="light"] .quarter-label a:focus-visible { outline-color: #d5d2c8; }
 html[data-view="light"] .map-next a { color: #0f38a0; }
+html[data-view="light"] .map-src { color: #2c345a; }
+html[data-view="light"] .map-src a { color: #0f38a0; }
 html[data-view="light"] .view-btn { border-color: #66749c; color: #0a1140; }
 html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"] { color: #4a5578 !important; }
 }
@@ -971,6 +975,35 @@ html[data-view="light"] [style="font-weight:400;font-size:11.5px;color:#8892b0"]
       </div>
     </div>
   </div>
+
+<!-- map jobs:start (made by map_jobs.py) -->
+  <div class="path-section map-jobs">
+    <div class="path-section-title" role="heading" aria-level="2">Jobs You Can Start Without a Four-Year Degree</div>
+    <div class="paths-grid">
+      <div class="path-card">
+        <h3><a href="../careers/electrician.html">Electrician</a></h3>
+        <p>Wire buildings, labs and the machines inside them.</p>
+        <p><strong>Certificate after high school or high school diploma/GED.</strong> $63,190 a year. Growing much faster than most jobs.</p>
+      </div>
+      <div class="path-card">
+        <h3><a href="../careers/machinist.html">Machinist</a></h3>
+        <p>Cut metal parts to an exact size, sometimes for experiments.</p>
+        <p><strong>High school diploma/GED or certificate after high school.</strong> $58,750 a year. Growing slowly.</p>
+      </div>
+      <div class="path-card">
+        <h3><a href="https://www.mynextmove.org/profile/summary/51-9141.00">Semiconductor technician</a></h3>
+        <p>Run the machines that make computer chips.</p>
+        <p><strong>High school diploma/GED or less.</strong> $51,430 a year. Growing much faster than most jobs.</p>
+      </div>
+      <div class="path-card">
+        <h3><a href="https://www.mynextmove.org/profile/summary/17-3023.00">Electronics technician</a></h3>
+        <p>Build, test and repair circuits with engineers.</p>
+        <p><strong>Two-year degree or some college.</strong> $78,190 a year. Growing slowly.</p>
+      </div>
+    </div>
+    <p class="map-src">The schooling shown is what people usually have, so some have a bachelor’s degree. Typical pay is for 2025, United States: half earn more and half earn less. Source: U.S. Department of Labor, My Next Move and O*NET OnLine, CC BY 4.0, shortened. See <a href="../other-ways.html">more ways in</a>.</p>
+  </div>
+  <!-- map jobs:end -->
 
   <p class="map-next"><strong>See a job you like?</strong> Our <a href="../careers.html">career library</a> shows pay and ways in. You can also <a href="../majors.html">browse 100 majors</a>.</p>
   <!-- FOOTER -->
