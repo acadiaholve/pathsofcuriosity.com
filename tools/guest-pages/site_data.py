@@ -60,7 +60,7 @@ NEXT = {"q": 1, "key": "y2q1", "title": "Life, Decoded", "icon": 1, "starts": "J
             {"q": 1, "ep": 2, "key": "y2q1", "guest": "César de la Fuente, PhD",
              "title": "Presidential Associate Professor, University of Pennsylvania",
              "focus": "Some germs no longer respond to the medicines we have. Dr. de la Fuente’s lab uses AI to search for new antibiotics, even in the genes of extinct animals. The results so far come from lab and mouse studies.",
-             "tag": "AI & Antibiotic Discovery", "release": "2027-01-19", "expected": True, "links": [], "data_ep": "Episode 30"},
+             "tag": "AI & Antibiotic Discovery", "expected": True, "links": [], "data_ep": "Episode 30"},
             # No date yet: "ep" is a stand-in. When the date is set, add "release", "data_ep" and the right "ep".
             {"q": 1, "ep": 3, "key": "y2q1", "guest": "Elizabeth Spelke, PhD",
              "title": "Marshall L. Berkman Professor of Psychology, Harvard University",
