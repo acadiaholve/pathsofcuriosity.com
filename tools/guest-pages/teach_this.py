@@ -142,6 +142,7 @@ def body(series, gs, q_icon, guest_href, turn):
   <ol class="plan">{steps}</ol>
   <div class="btns"><a class="btn gold" href="teach/Listening_Sheet.pdf" data-track="Listening Sheet|view">Listening Sheet (PDF)</a><a class="btn" href="teach/Listening_Sheet.docx" download data-track="Listening Sheet|download">Listening Sheet (Word)</a></div>
   <p class="alt-plan"><strong>After listening?</strong> Students fill in the <a href="teach/Student_Reflection_Page.pdf" data-track="Student Reflection Page|view">Student Reflection Page (PDF)</a> to keep.</p>
+  <p class="alt-plan"><strong>New words?</strong> Hand out <a href="ai-words.html">AI words in plain English</a>, and <a href="ai-for-school.html">how to use AI for schoolwork and still learn</a>.</p>
   <p class="alt-plan"><strong>Rather read it?</strong> Every interview has a <a href="transcripts.html">transcript</a>, and the <a href="topic-finder.html">topic finder</a> compares what guests said about one question.</p>
 </div></section>
 <section aria-labelledby="subjects"><div class="wrap">

@@ -63,3 +63,12 @@ main.v > .v-grid > .tint { background: var(--c); }
 .v-src { margin-top: 14px; } .v-src summary { cursor: pointer; font-weight: 600; color: var(--ink); min-height: 32px; } .v-grid .v-src li { font-size: 16px; max-width: none; }
 .v-scroll { overflow-x: auto; margin: 12px 0; } .v-t { border-collapse: collapse; width: 100%; } .v-t th, .v-t td { text-align: left; padding: 10px 16px 10px 0; border-bottom: 1px solid #b9c4de; font-size: 17px; color: var(--ink); vertical-align: top; } .v-t td { font-weight: 700; } .v-t thead th { font-size: 15px; } .v-t tbody th { font-weight: 500; } @media (max-width: 520px) { .v-t th, .v-t td { font-size: 15px; padding-right: 10px; } }
 .v-tools { list-style: none; margin-top: 6px; } .v-grid .v-tools li { padding: 9px 0; border-top: 1px solid var(--line); max-width: none; } .v-tools li:first-child { border: 0; } .v-tools a { font-weight: 600; } .v-tools span { color: var(--text); }
+
+/* AI words (ai-words.html) and AI for schoolwork (ai-for-school.html): ai_pages.py */
+.w-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; margin-top: 6px; } .w-list > div { border-top: 1px solid var(--line); padding: 14px 0 16px; } .w-list dt { font-weight: 700; font-size: 19px; color: var(--a); }
+.v-grid .w-list .w-say { font-size: 16px; line-height: 1.5; color: var(--text); margin-top: 8px; padding-left: 12px; border-left: 3px solid #b7c9ea; } .w-say a { white-space: nowrap; } .w-say .hear { margin-left: 8px; }
+.w-asks { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; } .w-asks li { background: #fffdf9; border-radius: 12px; padding: 14px 18px 16px; } .w-asks h3 { color: var(--a); font-size: 16px; }
+@media (max-width: 820px) { .w-list, .w-asks { grid-template-columns: minmax(0, 1fr); } }
+.v .ai-g { --c: #e9f2ff; } @media (min-width: 861px) { .ai-g > li:nth-child(3n+4) { border-left: 0; } .ai-g > li:nth-child(n+4) { border-top: 1px solid var(--soft); padding-top: 22px; } }
+.v .v-say + .v-say { margin-top: 16px; }
+.v .fine { color: #4c567a; max-width: none; margin-top: 12px; }

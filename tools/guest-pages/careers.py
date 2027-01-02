@@ -615,14 +615,21 @@ AI_CHECKED = "2027-01-02"  # move this after each monthly check of job_ai.txt
 
 def ai_block(slug):
     """Three guesses. Without the script (and on paper) they read as three short facts with their sources."""
+    return guess_block(AI[slug], "Guess first, then see what really happened.", nice(AI_CHECKED))
+
+def guess_block(rows, how, checked):
+    """Rows like read_ai() gives: topic, question, right, other, other, what happened, source, link (source can be empty), maybe "early". js/careers.js plays it."""
     li = ""
-    for i, (topic, q, *opts, text, src, url) in enumerate(x[:8] for x in AI[slug]):
-        early = "<br/>Other scientists hadn\u2019t reviewed this study yet when we read it." if len(AI[slug][i]) == 9 else ""
+    for i, row in enumerate(rows):
+        topic, q, *opts, text, src, url = row[:8]
+        early = "<br/>Other scientists hadn\u2019t reviewed this study yet when we read it." if len(row) == 9 else ""
         mixed = sorted(opts, key=lambda o: hashlib.md5((q + o).encode()).hexdigest())
         b = "".join(f'<button type="button" class="jg-b"{" data-ok" if o == opts[0] else ""}>{e(o)}</button>' for o in mixed)
+        src = f'<p class="ai-src">Source: <a href="{e(url)}">{e(src)}</a>{early}</p>' if src else ""
         li += f'''<li><h3 id="ai-{i}">{e(topic)}</h3><p class="ai-q">{e(q)}</p><div class="ai-o" role="group" aria-labelledby="ai-{i}" hidden>{b}</div>
-<div class="ai-a" aria-live="polite"><div><p><strong>{e(opts[0])}.</strong> {e(text)}</p><p class="ai-src">Source: <a href="{e(url)}">{e(src)}</a>{early}</p></div></div></li>'''
-    return f'''<p class="ai-how" hidden>Guess first, then see what really happened.</p><ul class="jg ai-g">{li}</ul><div class="btns ai-all" hidden><button class="btn" type="button">Show all answers</button></div><p class="fine">AI keeps changing, so we look for newer studies all year. Last checked {nice(AI_CHECKED)}.</p>'''
+<div class="ai-a" aria-live="polite"><div><p><strong>{e(opts[0])}.</strong> {e(text)}</p>{src}</div></div></li>'''
+    fine = f'<p class="fine">AI keeps changing, so we look for newer studies all year. Last checked {checked}.</p>' if checked else ""
+    return f'''<p class="ai-how" hidden>{how}</p><ul class="jg ai-g">{li}</ul><div class="btns ai-all" hidden><button class="btn" type="button">Show all answers</button></div>{fine}'''
 
 WAYS_LINE = '<p class="c-screen c-ways">How <a href="../other-ways.html">apprenticeships, community college and certificates</a> work, and <a href="../paying.html">how to pay for them</a>.</p>'
 

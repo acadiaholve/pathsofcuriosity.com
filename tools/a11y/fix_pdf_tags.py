@@ -12,7 +12,7 @@ Chrome's PDF export leaves these gaps, and this closes them:
   - blank table cells are dropped, which shifts the column headings
   - heading levels sometimes jump, for example from 1 to 3
   - the title is missing from the file's metadata
-  - links to our own pages point at the computer that made the PDF (file:///...) instead of the website
+  - links to our own pages point at the computer that made the PDF (file:///... or http://localhost:...) instead of the website
 """
 import re
 import subprocess
@@ -192,6 +192,9 @@ def fix_table(pdf, table, edges):
 
 def web_link(uri):
     """Chrome turns a link like ../guests/x.html into file:///.../pathsofcuriosity.com/guests/x.html. Return the website address."""
+    made_here = re.match(r"https?://(?:localhost|127\.0\.0\.1)(?::\d+)?/(.*)", uri)  # printed from a test server on that computer
+    if made_here:
+        return "https://pathsofcuriosity.com/" + re.sub(r"^index\.html(?=$|[?#])", "", made_here[1])
     if not uri.startswith("file:"):
         return uri
     inside = uri.split("/pathsofcuriosity.com/", 1)

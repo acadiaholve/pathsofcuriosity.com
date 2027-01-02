@@ -6,7 +6,7 @@ then run tools/a11y/fix_pdf_tags.py on them.
 Guest quotes must match the transcript word for word: said() in guest_quotes.py stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
-import majors, map_pages, money_pages
+import ai_pages, majors, map_pages, money_pages
 from guest_quotes import said
 from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
@@ -31,6 +31,8 @@ ART = {
  "talk": _svg('<path d="M20 12h104a13 13 0 0 1 13 13v58a13 13 0 0 1-13 13H62l-25 22V96H20A13 13 0 0 1 7 83V25a13 13 0 0 1 13-13z" fill="#0f38a0"/><path d="M58 42c0-17 28-17 28 0 0 11-14 11-14 22" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="72" cy="79" r="5" fill="#fff"/><path d="M130 62h98a13 13 0 0 1 13 13v36a13 13 0 0 1-13 13h-12v22l-26-22h-60a13 13 0 0 1-13-13V75a13 13 0 0 1 13-13z" fill="#fff" stroke="#0a1140" stroke-width="2.5"/><path d="M136 84h84M136 102h52" stroke="#9db8ea" stroke-width="7" stroke-linecap="round"/>'),
  "ways": _svg('<g fill="none" stroke="#0a1140" stroke-width="6" stroke-linecap="round"><path d="M125 146V112M125 112C125 84 38 104 38 66M125 112C125 90 96 96 96 52M125 112c0-22 29-16 29-60M125 112c0-28 87-8 87-46"/></g><circle cx="38" cy="50" r="19" fill="#f2c14e"/><circle cx="96" cy="32" r="19" fill="#0f38a0"/><circle cx="154" cy="32" r="19" fill="#139a83"/><circle cx="212" cy="50" r="19" fill="#2f62d9"/>'),
  "coins": _svg('<path d="M8 118h234" stroke="#0a1140" stroke-width="6" stroke-linecap="round"/><g stroke="#fff" stroke-width="3"><rect x="24" y="92" width="52" height="24" rx="6" fill="#f2c14e"/><rect x="98" y="68" width="52" height="24" rx="6" fill="#139a83"/><rect x="98" y="92" width="52" height="24" rx="6" fill="#f2c14e"/><rect x="172" y="44" width="52" height="24" rx="6" fill="#2f62d9"/><rect x="172" y="68" width="52" height="24" rx="6" fill="#139a83"/><rect x="172" y="92" width="52" height="24" rx="6" fill="#f2c14e"/></g><path d="M198 10 232 24l-34 14-34-14z" fill="#0a1140"/><path d="M232 24v16" stroke="#0a1140" stroke-width="4" stroke-linecap="round"/>'),
+ "abc": _svg('<rect x="22" y="26" width="92" height="112" rx="9" fill="#0f38a0"/><rect x="136" y="26" width="92" height="112" rx="9" fill="#fff"/><path d="M125 30v112" stroke="#0a1140" stroke-width="7" stroke-linecap="round"/><text x="68" y="86" font-family="Georgia,serif" font-weight="700" font-size="40" fill="#fff" text-anchor="middle">Aa</text><path d="M40 106h56M40 120h36" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M154 52h56M154 70h40M154 92h56M154 110h30" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><circle cx="206" cy="116" r="13" fill="#f2c14e"/>'),
+ "think": _svg('<rect x="18" y="58" width="124" height="82" rx="8" fill="#fff"/><path d="M36 80h74M36 96h88M36 112h52" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M104 118 156 66l14 14-52 52-19 5z" fill="#f2c14e"/><path d="M156 66l14 14" stroke="#0a1140" stroke-width="4"/><path d="M150 10h78a11 11 0 0 1 11 11v32a11 11 0 0 1-11 11h-26l-16 16V64h-36a11 11 0 0 1-11-11V21a11 11 0 0 1 11-11z" fill="#139a83"/><path d="M182 30c0-10 17-10 17 0 0 7-8 7-8 12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="191" cy="52" r="3.4" fill="#fff"/>'),
  "mic": _svg('<rect x="28" y="30" width="150" height="100" rx="10" fill="#0a1140"/><rect x="38" y="40" width="62" height="80" rx="5" fill="#c4f1ea"/><rect x="106" y="40" width="62" height="80" rx="5" fill="#fff3c4"/><circle cx="69" cy="70" r="13" fill="#0f38a0"/><path d="M47 120c0-38 44-38 44 0z" fill="#0f38a0"/><circle cx="137" cy="70" r="13" fill="#139a83"/><path d="M115 120c0-38 44-38 44 0z" fill="#139a83"/><path d="M12 150h182l-12-20H24z" fill="#2f62d9"/><rect x="204" y="46" width="24" height="46" rx="12" fill="#2f62d9"/><path d="M196 74c0 34 40 34 40 0M216 100v50" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
 }
 
@@ -352,6 +354,16 @@ def guest_page():
 </div></main>"""
 
 PAGES = {
+ "ai-words.html": dict(name="AI words", title="AI words in plain English: a glossary for students \u00b7 Paths of Curiosity",
+    desc=f"{ai_pages.COUNT} AI words explained in one line each, from algorithm to token, with a guest using each one, a short quiz and a class handout.",
+    body=lambda: ai_pages.words_page(hero, pdf_link), js=("careers",), css=("job-games",), nav="start",
+    card=("ai-words", "For students and teachers", "AI Words in Plain English", "What each one means, and a guest who used it", "book"),
+    search=("AI words in plain English", "What algorithm, model, token and more mean.", "glossary vocabulary definitions dictionary terms define meaning " + " ".join(w[0].lower() for _, ws in ai_pages.WORDS for w in ws))),
+ "ai-for-school.html": dict(name="AI for schoolwork", title="How to use AI for schoolwork and still learn \u00b7 Paths of Curiosity",
+    desc="Five good habits, six things to ask AI that keep you thinking, how to credit it, and what studies have found about AI and learning.",
+    body=lambda: ai_pages.school_page(hero, pdf_link), js=("careers",), css=("job-games",), nav="start",
+    card=("ai-for-school", "For students", "Use AI for Schoolwork, and Still Learn", "Five habits and six things to ask", "compass"),
+    search=("Use AI for schoolwork, and still learn", "Five habits and six things to ask.", "chatgpt claude gemini homework essay cheating plagiarism study tips prompts cite citation mla apa policy honest tutor")),
  "guest-maps.html": dict(name="Every guest\u2019s map", title="Career path examples: how 24 guests got there \u00b7 Paths of Curiosity",
     desc="See the real paths of 24 scientists, lawyers, doctors and economists side by side. Filter by first major, switching majors or going back to school.",
     body=map_pages.maps_page, js=("guest-maps",), nav="start",
@@ -398,7 +410,9 @@ PAGES = {
     card=("your-interview", "For our guests", "What to Expect", "Before, during and after your interview", "mail"),
     search=("What to expect as a guest", "Before, during and after your interview.", "guest prepare squadcast recording")),
 }
-PRINTS = {"More_Ways_In_low-ink.pdf": ("More ways in than four years of college", "other-ways.html", money_pages.ways_print),
+PRINTS = {"AI_Words_low-ink.pdf": ("AI words in plain English", "ai-words.html", ai_pages.words_print),
+ "Using_AI_for_Schoolwork_low-ink.pdf": ("Use AI for schoolwork, and still learn", "ai-for-school.html", ai_pages.school_print),
+ "More_Ways_In_low-ink.pdf": ("More ways in than four years of college", "other-ways.html", money_pages.ways_print),
  "Paying_for_College_or_Training_low-ink.pdf": ("Paying for college or training", "paying.html", money_pages.pay_print),
  "My_Map_low-ink.pdf": ("My map", "my-map.html", map_pages.my_map_print),
  "Email_Someone_low-ink.pdf": ("Email someone whose job you like", "email-someone.html", email_print),

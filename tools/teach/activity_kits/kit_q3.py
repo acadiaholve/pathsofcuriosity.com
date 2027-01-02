@@ -23,7 +23,7 @@ KIT = dict(q=3, title="The Nudge Test", series="Data, Behavior & Human Systems",
   (6, "Share, talk and write", "Each group says A, B or C with one reason. Use one or two questions from page 4. Students finish their sheet.")],
  short="Skip the video and idea cards. Read the challenge, test “eye level” with dice, add up the class, then meet.",
  homework="assign Dr. Syon Bhanot’s episode (45 minutes). He planned to work in foreign policy, then found economics in graduate school.",
- video=("RGEZPqk_GMA", 542),
+ video=("RGEZPqk_GMA", 536),
  answers=table(["Idea", "Our view", "Why"], [[f"{i}. {c[0]}", c[2], c[3]] for i, c in enumerate(IDEAS, 1)], "key keyw") + '''
 <h3>The secret rule for the dice</h3><p>Don’t share this until every group has written down all 24 rolls. Each roll is one student.</p>
 <p class="rule"><strong>Usual library:</strong> 1 or 2 means the student borrowed a book.<br/><strong>With the nudge:</strong> 1, 2 or 3 means the student borrowed a book.</p>
