@@ -6,7 +6,7 @@ then run tools/a11y/fix_pdf_tags.py on them.
 Guest quotes must match the transcript word for word: said() in guest_quotes.py stops the build if one doesn't.
 """
 import html, pathlib, re, subprocess, sys, tempfile
-import ai_pages, majors, map_pages, money_pages
+import ai_pages, majors, map_pages, money_pages, teacher_tools
 from guest_quotes import said
 from paths import P
 HERE = pathlib.Path(__file__).resolve().parent
@@ -32,6 +32,8 @@ ART = {
  "ways": _svg('<g fill="none" stroke="#0a1140" stroke-width="6" stroke-linecap="round"><path d="M125 146V112M125 112C125 84 38 104 38 66M125 112C125 90 96 96 96 52M125 112c0-22 29-16 29-60M125 112c0-28 87-8 87-46"/></g><circle cx="38" cy="50" r="19" fill="#f2c14e"/><circle cx="96" cy="32" r="19" fill="#0f38a0"/><circle cx="154" cy="32" r="19" fill="#139a83"/><circle cx="212" cy="50" r="19" fill="#2f62d9"/>'),
  "coins": _svg('<path d="M8 118h234" stroke="#0a1140" stroke-width="6" stroke-linecap="round"/><g stroke="#fff" stroke-width="3"><rect x="24" y="92" width="52" height="24" rx="6" fill="#f2c14e"/><rect x="98" y="68" width="52" height="24" rx="6" fill="#139a83"/><rect x="98" y="92" width="52" height="24" rx="6" fill="#f2c14e"/><rect x="172" y="44" width="52" height="24" rx="6" fill="#2f62d9"/><rect x="172" y="68" width="52" height="24" rx="6" fill="#139a83"/><rect x="172" y="92" width="52" height="24" rx="6" fill="#f2c14e"/></g><path d="M198 10 232 24l-34 14-34-14z" fill="#0a1140"/><path d="M232 24v16" stroke="#0a1140" stroke-width="4" stroke-linecap="round"/>'),
  "abc": _svg('<rect x="22" y="26" width="92" height="112" rx="9" fill="#0f38a0"/><rect x="136" y="26" width="92" height="112" rx="9" fill="#fff"/><path d="M125 30v112" stroke="#0a1140" stroke-width="7" stroke-linecap="round"/><text x="68" y="86" font-family="Georgia,serif" font-weight="700" font-size="40" fill="#fff" text-anchor="middle">Aa</text><path d="M40 106h56M40 120h36" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M154 52h56M154 70h40M154 92h56M154 110h30" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><circle cx="206" cy="116" r="13" fill="#f2c14e"/>'),
+ "drawers": _svg('<rect x="40" y="14" width="170" height="130" rx="9" fill="#0f38a0"/><g fill="#fff"><rect x="52" y="26" width="146" height="32" rx="5"/><rect x="52" y="64" width="146" height="32" rx="5"/><rect x="52" y="102" width="146" height="32" rx="5"/></g><path d="M113 42h24M113 80h24M113 118h24" stroke="#0a1140" stroke-width="5" stroke-linecap="round"/><circle cx="72" cy="42" r="7" fill="#f2c14e"/><circle cx="72" cy="80" r="7" fill="#139a83"/><circle cx="72" cy="118" r="7" fill="#2f62d9"/>'),
+ "bell": _svg('<rect x="20" y="22" width="150" height="96" rx="8" fill="#0f38a0"/><path d="M40 46h74M40 64h100M40 82h58" stroke="#c9d8fb" stroke-width="6" stroke-linecap="round"/><path d="M20 126h150" stroke="#0a1140" stroke-width="7" stroke-linecap="round"/><circle cx="196" cy="98" r="38" fill="#fff" stroke="#0a1140" stroke-width="5"/><path d="M196 74v24l16 10" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
  "think": _svg('<rect x="18" y="58" width="124" height="82" rx="8" fill="#fff"/><path d="M36 80h74M36 96h88M36 112h52" stroke="#9db8ea" stroke-width="6" stroke-linecap="round"/><path d="M104 118 156 66l14 14-52 52-19 5z" fill="#f2c14e"/><path d="M156 66l14 14" stroke="#0a1140" stroke-width="4"/><path d="M150 10h78a11 11 0 0 1 11 11v32a11 11 0 0 1-11 11h-26l-16 16V64h-36a11 11 0 0 1-11-11V21a11 11 0 0 1 11-11z" fill="#139a83"/><path d="M182 30c0-10 17-10 17 0 0 7-8 7-8 12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="191" cy="52" r="3.4" fill="#fff"/>'),
  "mic": _svg('<rect x="28" y="30" width="150" height="100" rx="10" fill="#0a1140"/><rect x="38" y="40" width="62" height="80" rx="5" fill="#c4f1ea"/><rect x="106" y="40" width="62" height="80" rx="5" fill="#fff3c4"/><circle cx="69" cy="70" r="13" fill="#0f38a0"/><path d="M47 120c0-38 44-38 44 0z" fill="#0f38a0"/><circle cx="137" cy="70" r="13" fill="#139a83"/><path d="M115 120c0-38 44-38 44 0z" fill="#139a83"/><path d="M12 150h182l-12-20H24z" fill="#2f62d9"/><rect x="204" y="46" width="24" height="46" rx="12" fill="#2f62d9"/><path d="M196 74c0 34 40 34 40 0M216 100v50" stroke="#0a1140" stroke-width="5" fill="none" stroke-linecap="round"/>'),
 }
@@ -354,6 +356,16 @@ def guest_page():
 </div></main>"""
 
 PAGES = {
+ "find.html": dict(name="Find something to use", title="AI and careers activities, lessons and handouts: find what you need \u00b7 Paths of Curiosity",
+    desc="Pick what you need and get a list: a 10-minute clip, a short activity, a full class or something to print, by subject, for teachers and counselors.",
+    body=lambda: teacher_tools.find_page(hero, pdf_link), js=("find",), nav="teach",
+    card=("find", "For teachers and counselors", "Find Something to Use", "A clip, an activity, a full class or a handout", "compass"),
+    search=("Find a lesson, activity or handout", "Pick the kind, the time and the subject.", "filter browse all resources ten minute 10-minute activity worksheet printable class period bell ringer warm up advisory materials quick")),
+ "substitute.html": dict(name="Substitute plan", title="Substitute teacher plan: a 45-minute class on AI and work \u00b7 Paths of Curiosity",
+    desc="A no-prep, 45-minute class for a substitute teacher, grades 9 to 12: pick one of four short clips, follow six steps and hand out one page.",
+    body=lambda: teacher_tools.sub_page(hero, pdf_link), js=(), nav="teach",
+    card=("substitute", "For substitute teachers", "A 45-Minute Class, Ready to Go", "One clip, six steps and one page to hand out", "board"),
+    search=("A plan for a substitute teacher", "45 minutes, no prep.", "sub plans emergency no prep absent cover lesson folder")),
  "ai-words.html": dict(name="AI words", title="AI words in plain English: a glossary for students \u00b7 Paths of Curiosity",
     desc=f"{ai_pages.COUNT} AI words explained in one line each, from algorithm to token, with a guest using each one, a short quiz and a class handout.",
     body=lambda: ai_pages.words_page(hero, pdf_link), js=("careers",), css=("job-games",), nav="start",
@@ -410,7 +422,8 @@ PAGES = {
     card=("your-interview", "For our guests", "What to Expect", "Before, during and after your interview", "mail"),
     search=("What to expect as a guest", "Before, during and after your interview.", "guest prepare squadcast recording")),
 }
-PRINTS = {"AI_Words_low-ink.pdf": ("AI words in plain English", "ai-words.html", ai_pages.words_print),
+PRINTS = {"Substitute_Plan_low-ink.pdf": ("A 45-minute class, ready to go", "substitute.html", teacher_tools.sub_print),
+ "AI_Words_low-ink.pdf": ("AI words in plain English", "ai-words.html", ai_pages.words_print),
  "Using_AI_for_Schoolwork_low-ink.pdf": ("Use AI for schoolwork, and still learn", "ai-for-school.html", ai_pages.school_print),
  "More_Ways_In_low-ink.pdf": ("More ways in than four years of college", "other-ways.html", money_pages.ways_print),
  "Paying_for_College_or_Training_low-ink.pdf": ("Paying for college or training", "paying.html", money_pages.pay_print),

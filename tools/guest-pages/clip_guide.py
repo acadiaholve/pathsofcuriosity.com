@@ -39,7 +39,7 @@ def body(series, eps, gs, q_icon, guest_href):
         for c in (c for c in got if c["q"] == q):
             g = g_by[(q, c["ep"])]
             heads = f'<p class="clip-heads"><strong>Before you play it:</strong> {e(c["heads_up"])}</p>' if c["heads_up"] else ""
-            li += f'''<li class="clip">
+            li += f'''<li class="clip" id="{g["slug"]}">
       <div class="clip-text"><h3>{e(c["title"])}</h3>
         <p class="clip-who"><a href="{guest_href(g)}">{e(g["name"])}</a>{_fn(g)}</p>
         <p>{e(c["about"])}</p>
