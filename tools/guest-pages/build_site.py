@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from search_text import SUFFIX
 from site_data import SERIES, YEAR, NEXT, NEXT_YEAR, episodes, next_episodes, guests
 from quarter_icons import icon as q_icon
-import paths, site_data, search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors, started
+import paths, quote_times, site_data, search_text, teach_this, link_previews, start_here, clip_guide, transcripts, families, counselors, careers, topic_finder, lessons, career_quiz, majors, started
 import explore, games, visitor_pages, guest_pick
 from listening_notes import BEFORE
 from press_quotes import QUOTES
@@ -48,6 +48,11 @@ PF_ICONS = {
     "today": '<path d="M5 21V4"/><path d="M5 4h11l-2.5 4L16 12H5"/>',
 }
 PF_KIND = {"studied": "Studied", "job": "Worked", "moment": "Moment", "today": "Today"}
+def watch(g, quote, a=" \u00b7 ", b=""):
+    """A link to the moment of the guest's video where they say this. These quotes are lightly edited, so the match is a close one."""
+    at = quote_times.link(g["slug"], quote, edited=True)
+    return f'{a}<a href="{at[0]}">Watch this moment<span class="sr-only"> on YouTube, at</span> ({at[1]})</a>{b}' if at else ""
+
 # The small labels on a Path Finder, explained once above each map on the guest pages
 PF_KEY = [("Spark", "is an early interest"), ("Fork", "is a choice between paths"), ("Turn", "is a new direction"), ("Leap", "is a big step")]
 def pf_icon(k):
@@ -403,7 +408,7 @@ def guest_page(g, all_guests):
 </div></div></div>''')
     if g.get("key_quote"):
         out.append(f'''<section class="band alt" aria-label="Key quote"><div class="wrap">
-  <blockquote><p>\u201c{e(g['key_quote'])}\u201d</p></blockquote><p>{e(g['short'])}</p>
+  <blockquote><p>\u201c{e(g['key_quote'])}\u201d</p></blockquote><p>{e(g['short'])}{watch(g, g['key_quote'])}</p>
 </div></section>''')
     if g["has_pf"]:
         li = ""
@@ -422,7 +427,7 @@ def guest_page(g, all_guests):
   <div class="pf-grid">
     <ol class="pf-trail" aria-label="Turning points in {pron[1]} path"><svg class="pf-line" width="100%" height="100%" aria-hidden="true" focusable="false"><path d=""/></svg>{li}</ol>
     <div class="pf-side">
-      <div class="pf-quote"><span class="pf-lbl">{e(g['advice_label'])}</span><blockquote><p><span class="q">\u201c</span>{e(g['advice'])}<span class="q">\u201d</span></p></blockquote></div>
+      <div class="pf-quote"><span class="pf-lbl">{e(g['advice_label'])}</span><blockquote><p><span class="q">\u201c</span>{e(g['advice'])}<span class="q">\u201d</span></p></blockquote>{watch(g, g['advice'], "<p>", "</p>")}</div>
       <div class="pf-idea"><span class="pf-lbl">Big idea</span><h3>{e(g['big_idea'][0])}</h3><p>{e(g['big_idea'][1])}</p></div>
       <div class="pf-try"><span class="pf-lbl">Try this</span><p>{e(g['try_this'])}</p></div>
     </div>

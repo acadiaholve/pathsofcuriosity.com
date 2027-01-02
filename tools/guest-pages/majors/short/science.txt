@@ -7,6 +7,7 @@ fit|Being outside|Asking why|Trying again when it fails
 try|One square of ground|Mark off a patch the size of a pizza box. List everything alive in it for 15 minutes. Come back in a week.|Read about ecology|0
 order|Who eats whom? Start with the plant and tap your way up.|Right. That’s a food chain. Take out the frogs and see what happens to the snakes.|Grass|Grasshopper|Frog|Snake|Hawk
 play|sort|In this field, grasshoppers eat grass, frogs eat grasshoppers, snakes eat frogs and hawks eat snakes. All the frogs die. What happens next?|More|Fewer|Take out one animal and the whole field changes. Real food webs have many more links, so they’re harder to predict.|Grasshoppers=1=Nothing is eating them now.|Grass=2=More grasshoppers are eating it.|Snakes=2=They lost their food.|Hawks=2=Fewer snakes means less food for them, too.
+say|mayank-goel|basic sciences are definitely the most important thing, because those are the things that don’t change|who builds health sensors
 near|microbiology|environmental-science-and-studies|neuroscience|bioinformatics
 @environmental-science-and-studies
 b|Warn a town about a flood|AI can predict floods on rivers with no measuring stations. It feeds a free warning system.
@@ -17,6 +18,7 @@ fit|Being outdoors|Chemistry|Fixing what’s broken
 try|Search your town|Pick one site near you. What is it allowed to release? Who checks?|Envirofacts|0
 num|An AI flood warning system went worldwide. How many countries did it cover when the study came out?|80|5|200||More than 80.
 play|tub|The air is like a bathtub. We pour in CO2, and oceans and plants drain about half of it. How big a cut stops it from rising?
+say|erin-holve|I started in high school thinking more about environmental science and environmental issues, which actually has a really good pathway and transition to public health.|health researcher
 near|biology|geology-and-earth-science|urban-planning|environmental-engineering
 @biochemistry-and-molecular-biology
 b|Hunt for a germ-killing protein|Machine learning listed nearly a million that might work. Scientists made 100, and 79 were active in the lab.
@@ -46,6 +48,7 @@ fit|Animals, even the smelly ones|Biology|Noticing small things
 try|Watch one animal|Twenty minutes. Every 30 seconds, write down what it’s doing. What did you miss in between?
 pick|Your cat hides and stops eating. What is it telling you?|It’s being rude=Cats are polite in their own way. Try again.|*It may be sick=Yes. Many animals hide when they feel bad. Call the vet.|It wants a toy=Probably not.
 play|sort|Is this dog relaxed or worried?|Relaxed|Worried|A dog that wags isn’t always happy. Vets watch the whole body.|Yawns, but isn’t tired=2=Yawning can be a sign of stress.|Big, loose, circling tail=1=A circling tail is a happy one.|Tail high and stiff, wagging fast=2=That’s a dog on alert.|Licks its lips, no food around=2=Often a sign of nerves.|Soft eyes, leaning on you=1=That’s trust.|You can see the whites of its eyes=2=Give this dog some room.
+say|christopher-longhurst|I guarantee you that we’ll still have veterinarians and doctors and others delivering healthcare in ten years.|hospital leader
 near|biology|agribusiness|forestry-wildlife-and-natural-resources|marine-biology
 @forestry-wildlife-and-natural-resources
 b|Name the animal in the photo|One system, tested on 120,000 pictures of 24 kinds of mammals, scored 96%.
@@ -126,6 +129,7 @@ fit|Watching the sky|Math|Explaining “maybe”
 try|Beat the weather app|Write your own forecast every evening for ten days. Who did better?|Weather Service|0
 pick|The forecast says 30% chance of rain. It rains. Was it wrong?|Yes=Not so fast. 30% isn’t zero.|*You can’t tell from one day=Yes. Look at many 30% days. It should rain on about 3 in 10.|No, never=It could be. Check many days.
 play|rain|The forecast says 30% chance of rain, every day. Is it any good?
+say|shohini-ghose|A tiny perturbation in one of the initial values of whatever model you’re using to predict the weather can completely change your prediction.|physicist, on chaos
 near|physics|environmental-science-and-studies|data-science-and-analytics|mathematics
 @bioinformatics
 b|Write code for a biology problem|In a 2024 test, the best chatbots got about half the tasks right. Newer ones may do better.

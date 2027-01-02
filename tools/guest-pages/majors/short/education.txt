@@ -7,6 +7,7 @@ fit|Kids|Explaining things|A little chaos
 try|Teach a trick|Show a younger kid a card trick or a knot in ten minutes. What confused them? Teach it better the second time.|Reading ideas|0
 pick|A kid says 12 + 9 = 111. What happened?|They guessed=Look closer. There’s a reason.|*They didn’t carry the 1=Yes. 2 + 9 is 11, so they wrote it next to the 1. Now you know what to teach.|They can’t do math=They can. They missed one step.
 play|rounds|Each kid makes the same mistake every time. What will they write next?|Now you know what to teach, instead of saying “wrong.”|12 + 9 = 111, and 25 + 8 = 213.<br>What about 34 + 7?~311~41~47~This kid adds each column and writes the whole answer down. 4 + 7 is 11, so: 3, then 11.|42 − 17 = 35, and 63 − 28 = 45.<br>What about 51 − 26?~35~25~77~This kid always takes the small number from the big one, even when it’s upside down.|½ + ⅓ = 2/5, and ¼ + ⅔ = 3/7.<br>What about ⅕ + ½?~2/7~7/10~1/7~This kid adds the tops, then adds the bottoms. It’s a neat idea, but the pieces have to be the same size first.
+say|kentaro-toyama|plug in as many mice as there were children, and rewrite the software so there were multiple differently colored cursors on the screen.|on helping a whole group of students share one computer
 near|early-childhood-education|special-education|secondary-education|human-development-and-family-studies
 @early-childhood-education
 b|Play pretend|Researchers watched young kids play with an AI toy. It struggled with pretend play and could misread feelings.
@@ -37,5 +38,6 @@ fit|One subject you love|Teenagers|Good arguments
 try|Beat the chatbot|Take a homework question. Rewrite it so a chatbot’s answer isn’t enough. Show a teacher.
 pick|What’s the best way to study for a test?|Read it again=It feels good. It fades fast.|Highlight everything=Now your book is yellow.|*Quiz yourself=Yes. Pulling it out of your memory makes it stick.
 play|wait|You’re the teacher. Ask a question. How long do you wait before you call on someone?|Try it once before you think about it.
+say|daniel-whiteson|I like teaching, I like students, and I like all of it.|physics professor
 near|elementary-education|english-literature-and-writing|mathematics|history
 pay|1|2|3|4
