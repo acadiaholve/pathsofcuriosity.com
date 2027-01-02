@@ -130,9 +130,9 @@ Sorting notes | Ethnographers can end up with years of notes. What did a test of
 Pretend people | Could you ask AI instead of real people? Researchers had ChatGPT answer surveys as many different Americans. What went missing? | The differences between people | The answers most people give | The answers about politics | The averages looked right, but the answers were too alike. Real people surprise you more. | Political Analysis | https://doi.org/10.1017/pan.2024.5
 
 @financial-analyst
-Picking stocks | Researchers built an AI analyst and tested it on stock prices from 2001 to 2018. How often did it beat human analysts? | 54.5% of the time | 74.5% of the time | 94.5% of the time | It won a bit more than half the time, so people still won often. | National Bureau of Economic Research | https://www.nber.org/papers/w28800 | early
-Working together | In that same study, what worked best of all? | People and AI together | The AI working by itself | The most experienced people | Together they did best. People know things that aren’t in the numbers, and AI gets through far more data. | National Bureau of Economic Research | https://www.nber.org/papers/w28800 | early
-Finding fraud | AI can flag odd records for people to check. What’s the catch in many of the tests? | They use old records | They use fake names | They use tiny companies | Many tests use old data, so results at work may differ. | EDPACS, a journal for auditors | https://doi.org/10.1080/07366981.2024.2376793
+Picking stocks | Researchers built an AI analyst and tested it on stock prices from 2001 to 2018. How often did it beat human analysts? | 54.5% of the time | 74.5% of the time | 94.5% of the time | It won a bit more than half the time, so people still won often. | University of Maryland | https://www.rhsmith.umd.edu/research/why-man-machine-adds-better-stock-picks
+Working together | In that same study, what worked best of all? | People and AI together | The AI working by itself | The most experienced people | Together they did best. People know things that aren’t in the numbers, and AI gets through far more data. | University of Maryland | https://www.rhsmith.umd.edu/research/why-man-machine-adds-better-stock-picks
+Finding fraud | AI can flag card payments that look like fraud. What does a 2025 review warn about many of the tests? | They may make AI look too good | They may make AI look too weak | They may break privacy laws | Fraud is rare in real life, but many studies change their data so it shows up more often. Results at work may not be as good. | Computers, a research journal | https://doi.org/10.3390/computers14100437
 
 @management-consultant
 Everyday tasks | At a consulting company, people did a set of work tasks with or without AI. What did AI help with? | Speed and quality | Speed, not quality | Quality, not speed | With AI, people finished 12.2% more tasks, worked 25.1% faster and did better work. | Organization Science | https://doi.org/10.1287/orsc.2025.21838
@@ -141,7 +141,7 @@ Email | Researchers followed 7,137 workers at 66 companies. What did people who 
 
 @project-manager
 Meetings and email | Researchers followed 7,137 workers at 66 companies who got an AI helper. What didn’t change? | Time in meetings | Time on email | Both of them | Email took about two hours a week less. Meetings took just as long, since they depend on other people. | Research paper on arXiv | https://arxiv.org/html/2504.11436v4 | early
-Building sites | A review looked at how AI is used in construction. What was it mostly used to do? | Read images and reports | Drive the heavy machines | Order the materials | It mostly reads images and text from the site. The review said there’s still much to explore. | Frontiers of Engineering Management | https://doi.org/10.1007/s42524-024-3128-5
+Building sites | A review looked at how AI is used in construction. What did most of the research focus on? | Safety and keeping work on track | Designing taller buildings | Replacing the building crews | Many of the tools read photos and written reports from the site. The review said there’s still much to explore. | Frontiers of Engineering Management | https://doi.org/10.1007/s42524-024-3128-5
 When to trust it | In an experiment, people used AI on a task it wasn’t good at. What happened? | More wrong answers | More time spent | More arguments | They were 19% less likely to get it right than people without AI. Managers decide which jobs to give it. | Organization Science | https://doi.org/10.1287/orsc.2025.21838
 
 @software-developer
@@ -211,7 +211,7 @@ Who owns it? | You type a prompt and AI draws a picture. What does the US Copyri
 
 @musician
 A flood of songs | In spring 2026, how many of the songs uploaded to the music service Deezer each day were made by AI? | About 44% | About 4% | About 84% | Close to half of uploads, but only 1% to 3% of what people listened to. | Mixmag | https://mixmag.net/read/almost-half-all-music-uploaded-deezer-daily-ai-generated-news
-Can you tell? | In studies in German, people heard AI songs and human songs without being told which was which. How did they do? | Most couldn’t tell | Most could tell | Only musicians could tell | When people were told a song used AI, they liked it less and would pay less for it. | CESifo Working Papers | https://doi.org/10.65864/037zzswq22
+Can you tell? | In studies in German, people heard AI songs and human songs without being told which was which. How did they do? | Most couldn’t tell | Most could tell | Only musicians could tell | When people were told a song used AI, they liked it less and would pay less for it. | CESifo Working Papers | https://doi.org/10.65864/037zzswq22 | early
 Who owns it? | A song is made by AI from a typed prompt. What does US copyright protect? | Only the part a person made | The whole song, for the typer | The whole song, for the AI company | A prompt alone isn’t enough. Words, melodies and changes you make yourself can be protected. | U.S. Copyright Office | https://www.copyright.gov/newsnet/2025/1060.html
 
 @podcast-producer
