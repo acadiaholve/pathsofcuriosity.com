@@ -22,7 +22,7 @@ has = lambda g, pat: any(re.search(pat, s[2]) for s in P[g]["stops"] if s[0] == 
 SWITCHED = {"jathan-sadowski", "brian-oshea", "berkeley-dietvorst"}
 WORKED = {"julia-adler-milstein", "nathan-wessler", "veena-dubal", "maura-grossman", "ramesh-srinivasan", "clarence-okoh", "syon-bhanot", "michael-zevin", "natalie-pageler"}
 WAYS = [("switch", "Switched majors", lambda g: g in SWITCHED), ("work", "Worked, then went back to school", lambda g: g in WORKED),
-        ("md", "Medical school", lambda g: has(g, r"\bMD\b")), ("law", "Law school", lambda g: has(g, r"\bJD\b")), ("phd", "Earned a PhD", lambda g: has(g, r"\bPhD\b") or g == "alex-rosenblat")]
+        ("md", "Medical school", lambda g: has(g, r"\bMD\b")), ("law", "Law school", lambda g: has(g, r"\bJD\b")), ("phd", "Earned a PhD", lambda g: has(g, r"\bPhD\b"))]
 
 PATH_ART = '<svg viewBox="0 0 250 150" width="250" height="150" aria-hidden="true"><path d="M24 128c52 6 30-50 76-48s26 46 66 34 8-64 50-82" fill="none" stroke="#0f38a0" stroke-width="5" stroke-dasharray="1 12" stroke-linecap="round"/><circle cx="24" cy="128" r="14" fill="#139a83"/><circle cx="100" cy="80" r="14" fill="#f2c14e"/><circle cx="166" cy="114" r="14" fill="#2f62d9"/><path d="M216 50V6" stroke="#0a1140" stroke-width="6" stroke-linecap="round"/><path d="M216 6h28l-8 10 8 10h-28z" fill="#d8453a"/></svg>'
 
